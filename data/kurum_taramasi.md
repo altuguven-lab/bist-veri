@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-11-28 20:43
+# Kurum taramasi - 2026-11-29 00:44
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -127,8 +127,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Takvim (bugun-1 .. +14 gun)
 
-- 2026-11-27 saat ? H14 ilk resmi karar mumkun haftasi (ic takvim) (teyitli)
-- 2026-11-27 saat ? TCMB Finansal Istikrar Raporu (teyitli)
 - 2026-11-30 saat ? MSCI Kasim 2026 endeks incelemesi degisiklikleri kapanista yururluk (SAHOL ve ASTOR MSCI Turkey'den Small Cap'e; Small Cap'ten 18 hisse cikiyor) (teyitli)
 - 2026-12-03 10:00 TUIK TUFE (tahmini tarih) (TEYITSIZ)
 - 2026-12-03 16:30 ABD haftalik issizlik basvurulari (kurala gore)
