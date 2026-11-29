@@ -1,5 +1,5 @@
 {
- "olusturma_utc": "2026-11-28T00:37:02.753239Z",
+ "olusturma_utc": "2026-11-29T15:12:57.715307Z",
  "on_kayit_surumu": 2,
  "on_kayit_tarihi": "2026-10-11",
  "h1": {
@@ -15,8 +15,8 @@
      "2026-11-05",
      "2026-11-23"
     ],
-    "taban_ort_t5_pct": 0.299,
-    "taban_ort_t10_pct": 0.579
+    "taban_ort_t5_pct": 0.282,
+    "taban_ort_t10_pct": 0.564
    },
    "HAVACILIK": {
     "uye_sayisi": 3,
@@ -28,8 +28,8 @@
      "2026-10-19",
      "2026-11-03"
     ],
-    "taban_ort_t5_pct": -0.095,
-    "taban_ort_t10_pct": -0.271
+    "taban_ort_t5_pct": -0.097,
+    "taban_ort_t10_pct": -0.255
    },
    "SINAI": {
     "uye_sayisi": 3,
@@ -42,7 +42,7 @@
      "2026-11-19"
     ],
     "taban_ort_t5_pct": 0.196,
-    "taban_ort_t10_pct": 0.423
+    "taban_ort_t10_pct": 0.417
    },
    "ENERJI": {
     "uye_sayisi": 4,
@@ -54,8 +54,8 @@
      "2026-10-27",
      "2026-11-26"
     ],
-    "taban_ort_t5_pct": 0.664,
-    "taban_ort_t10_pct": 1.349
+    "taban_ort_t5_pct": 0.678,
+    "taban_ort_t10_pct": 1.346
    },
    "OTOMOTIV": {
     "uye_sayisi": 3,
@@ -67,17 +67,17 @@
      "2026-10-26",
      "2026-11-11"
     ],
-    "taban_ort_t5_pct": -0.318,
-    "taban_ort_t10_pct": -0.765
+    "taban_ort_t5_pct": -0.311,
+    "taban_ort_t10_pct": -0.742
    }
   },
   "guncel": {
    "BANKACILIK": {
-    "tarih": "2026-11-26",
-    "breadth_simdi": 0.33,
-    "breadth_5g_once": 0.33,
-    "sektor_rs5_pct": -1.42,
-    "durum": "NORMAL",
+    "tarih": "2026-11-27",
+    "breadth_simdi": 0.0,
+    "breadth_5g_once": 0.5,
+    "sektor_rs5_pct": -4.94,
+    "durum": "DAGILIYOR",
     "uyeler": [
      "AKBNK",
      "YKBNK",
@@ -88,11 +88,11 @@
     ]
    },
    "HAVACILIK": {
-    "tarih": "2026-11-26",
-    "breadth_simdi": 1.0,
+    "tarih": "2026-11-27",
+    "breadth_simdi": 0.33,
     "breadth_5g_once": 1.0,
-    "sektor_rs5_pct": 1.58,
-    "durum": "GUCLU-YAYILMIS",
+    "sektor_rs5_pct": -0.63,
+    "durum": "DAGILIYOR",
     "uyeler": [
      "THYAO",
      "PGSUS",
@@ -100,11 +100,11 @@
     ]
    },
    "SINAI": {
-    "tarih": "2026-11-26",
-    "breadth_simdi": 0.33,
-    "breadth_5g_once": 0.67,
-    "sektor_rs5_pct": -2.2,
-    "durum": "DAGILIYOR",
+    "tarih": "2026-11-27",
+    "breadth_simdi": 0.67,
+    "breadth_5g_once": 0.33,
+    "sektor_rs5_pct": 0.24,
+    "durum": "YAYILIYOR",
     "uyeler": [
      "EREGL",
      "SISE",
@@ -112,10 +112,10 @@
     ]
    },
    "ENERJI": {
-    "tarih": "2026-11-26",
+    "tarih": "2026-11-27",
     "breadth_simdi": 0.75,
     "breadth_5g_once": 0.0,
-    "sektor_rs5_pct": 2.28,
+    "sektor_rs5_pct": 4.76,
     "durum": "YAYILIYOR",
     "uyeler": [
      "TUPRS",
@@ -125,10 +125,10 @@
     ]
    },
    "OTOMOTIV": {
-    "tarih": "2026-11-26",
+    "tarih": "2026-11-27",
     "breadth_simdi": 0.67,
     "breadth_5g_once": 1.0,
-    "sektor_rs5_pct": 1.5,
+    "sektor_rs5_pct": 1.84,
     "durum": "GUCLU-YAYILMIS",
     "uyeler": [
      "FROTO",
@@ -141,37 +141,37 @@
    "t5_kesif": {
     "n_olay": 86,
     "olay_ort_pct": -0.326,
-    "taban_ort_pct": 0.149,
-    "fark_ort_pct": -0.45,
+    "taban_ort_pct": 0.15,
+    "fark_ort_pct": -0.451,
     "t": -1.31,
-    "p": 0.191,
+    "p": 0.1902,
     "verdikt": "KESIFSEL (verdikt yok)"
    },
    "t5_teyit": {
     "n_olay": 9,
     "olay_ort_pct": 1.754,
-    "taban_ort_pct": 0.149,
-    "fark_ort_pct": 1.662,
+    "taban_ort_pct": 0.15,
+    "fark_ort_pct": 1.663,
     "t": 1.1,
-    "p": 0.2722,
+    "p": 0.2721,
     "verdikt": "ORNEK YETERSIZ"
    },
    "t10_kesif": {
     "n_olay": 87,
     "olay_ort_pct": 0.277,
-    "taban_ort_pct": 0.263,
-    "fark_ort_pct": 0.064,
-    "t": 0.12,
-    "p": 0.9061,
+    "taban_ort_pct": 0.266,
+    "fark_ort_pct": 0.06,
+    "t": 0.11,
+    "p": 0.9118,
     "verdikt": "KESIFSEL (verdikt yok)"
    },
    "t10_teyit": {
     "n_olay": 8,
     "olay_ort_pct": 2.715,
-    "taban_ort_pct": 0.263,
-    "fark_ort_pct": 2.608,
-    "t": 1.15,
-    "p": 0.2521,
+    "taban_ort_pct": 0.266,
+    "fark_ort_pct": 2.603,
+    "t": 1.14,
+    "p": 0.2524,
     "verdikt": "ORNEK YETERSIZ"
    }
   }
