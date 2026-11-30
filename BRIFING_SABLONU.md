@@ -1,9 +1,11 @@
-# Brifing şablonu (18.11.2026; 19.11, 20.11 ve 26.11 güncellemeleri)
+# Brifing şablonu (18.11.2026; 19.11, 20.11, 26.11 ve 30.11 güncellemeleri)
 
 **Neden:**
 - **18.11:** Açılmamış kaynaklar için "yeni duyuru görmedim" yazıldı.
 - **19.11:** Öğle brifinginde depoda hazır duran veri ("BIST öğle seviyesi") ve açılabilecek bir PDF (Takasbank pozisyon limitleri) için "kontrol edilemedi" yazıldı.
 - **26.11:** "Teyit edilemeyenler" bölümü her gün aynı 8-10 maddeyle doluyordu. Çoğu, brifing ortamının erişemediği ama depoda artık özeti bulunan kaynaklardı (KAP PDF, SPK bülteni, TCMB kuru), saati gelmemiş veriye yazılan ✖'lerdi ya da kısa geçmişli klon yüzünden yanlış "commit yok" tespitleriydi.
+
+- **30.11:** Sabah ve öğle brifinglerinde resmi sayfaların hiçbiri açılamadı (WebFetch izin kuralı, "PROVENANCE_REQUIRED"). "Teyitsiz" listesi bu ✖'lerle ve gerçek olmayan çelişkilerle doldu: arama motorunun eski kopyasından okunan PPK sayfası, aylık EVDS serisi ile PPK kararı, farklı vade kontratlarına ait Brent kapanışları.
 
 Bu şablon iki şeyi önler: kontrol edilmemiş bir şeyin "yok" diye yazılmasını ve denenmemiş bir şeyin "kontrol edilemedi" diye yazılmasını.
 
@@ -30,6 +32,16 @@ Bu şablon iki şeyi önler: kontrol edilmemiş bir şeyin "yok" diye yazılmas�
 - Takvim bilgisi `data/takvim.json` (olaylar ve kurallar) ile `data/makro_takvim.json`'dan alınır.
 - "Kurala göre" ve "teyitli" olaylar saatiyle yazılır. Diğerleri "teyitsiz" diye yazılır.
 
+## Hazırlık dosyası (30.11)
+
+Brifing yazılmadan önce klonda `python3 brifing_on_kontrol.py --cikti /tmp/hazirlik` çalıştırılır (ağ erişimi gerekmez, depoya yazmaz). Çıktı `brifing_hazirlik.json` / `.md`:
+- `resmi_maddeler`: TCMB duyuruları (numara, oranlar, tutarlar, yürürlük ifadeleri; `data/tcmb_duyuru.json`), politika faizi (`data/tcmb_ppk.json` esas), TCMB gösterge kuru, SPK bülteni, KAP PDF özetleri ve hak kullanımı adayları, BIST resmi kapanış, endeks uyarıları, bugünün takvimi.
+- `celiskiler`: her biri için iki değer, karar ve durum (`cozuldu` / `acik`).
+- `acik_maddeler`: "Teyitsiz" listesinin başlangıcıdır. Brifing kendi bulduğu gerçek açıkları buna ekler.
+- `tazelik`: dosya yaşları (iş günü ve tatil hesabıyla).
+
+Depoda birincil kaydı olan resmi madde ✅ ile verilir ("kurumun kendi sayfası, Actions okuması, saat"). Brifing ortamında aynı sayfanın açılması izin kuralı yüzünden başarısız olursa madde "Teyitsiz"e yazılmaz; birincil kayıt depodadır. Başarısız denemeler "Teyit edilemeyenler" altında tek satırda toplanır: "Brifing ortamından açılamayan resmi sayfalar (izin kuralı): ...".
+
 ## Sıra
 
 1. **Depo verisi** (önce bunlar okunur; web aramasından önce gelir):
@@ -39,7 +51,9 @@ Bu şablon iki şeyi önler: kontrol edilmemiş bir şeyin "yok" diye yazılmas�
    | `data/kurum_kumesi.json` | Son 14 günde 5 ve daha fazla hisseyi kapsayan kurum kümeleri |
    | `data/kurum_taramasi.json` / `.md` | Kaynak durum tablosu; Takasbank'ın bütün PDF özetleri; SPK bülteninin karar türleri ve karar bölümüne göre kodları; KAP kurum bildirimleri; izleme listesi ve devre kesici sayımı; takvim |
    | `data/kap_pdf_ozet.json` / `.md` | KAP bildirim PDF özetleri (09:02, 12:56, 18:56): BIST 100'ün önemli bildirimleri ve kurum duyuruları; hak kullanımı türü, temettü, teorik fiyat, kredi notu alanları. Kişi içerebilecek konularda metin yoktur, yalnız kod |
-   | `data/tcmb_evds_veri.json` | TCMB gösterge kurları (USD/EUR alış-satış, `doviz_kayitlar`), politika faizi |
+   | `data/tcmb_evds_veri.json` | TCMB gösterge kurları (USD/EUR alış-satış, `doviz_kayitlar`). Politika faizi alanı AYLIK BIS serisidir (TP.BISPOLFAIZ.TUR); karar için `tcmb_ppk.json` |
+   | `data/tcmb_duyuru.json` | TCMB basın duyurusu ve PPK sayfalarının metni (6000 karakter) ve alanları: duyuru no, oranlar, tutarlar, yürürlük ifadeleri (Actions, tcmb.gov.tr ✅) |
+   | `data/tcmb_ppk.json` | PPK karar geçmişi: politika faizi, önceki oran, karar türü, gecelik borç verme/alma (duyuru metninden ✅). Politika faizi için esas |
    | `data/endeks_intraday.json` | XU100, XU030, XBANK, XHOLD, XUSIN, USDTRY, EURTRY, Brent, S&P/Nasdaq vadelileri, ABD 10 yıllık, dolar endeksi, altın (15 dk, Yahoo, gecikmeli) |
    | `data/piyasa_gunluk.json` | TL tahvil getirileri TR02Y, TR05Y, TR10Y (günlük, TradingView TVC → köprü; seans sonu son değer). Bugünün tarihi yoksa 🕒 (seans bitmedi) ya da ✖ (alarm/köprü sorunu) |
    | `data/bist_resmi.json` / `bist_resmi_gecmis.json` | borsaistanbul.com ana sayfasından XU100, XU030, XBANK vb. gün sonu değerleri (18:20 TR). Durum OK değilse ✖ + neden |
@@ -77,7 +91,13 @@ Bu şablon iki şeyi önler: kontrol edilmemiş bir şeyin "yok" diye yazılmas�
    - 🕒 maddeleri bu bölüme yazılmaz.
 10. Kaynaklar (markdown bağlantı) ve "Gözlem amaçlıdır, tavsiye değildir".
 
-## Çelişki kuralları (20.11.2026)
+## Çelişki kuralları (20.11.2026; 30.11 eki)
+
+- **Aynı tarih, aynı tanım (30.11):** Çelişki ancak iki değer aynı tarihe/ana ve aynı tanıma aitse yazılır (aynı günün kapanışı, aynı seri, aynı kontrat). Tanım ya da zaman farkından doğan fark "çözüldü: <neden>" diye bir kez yazılır, "Teyitsiz"e girmez.
+- **Arama özeti (30.11):** Arama motoru özeti tek başına çelişki kaynağı olamaz. Sayfanın kendi tarihi görülmeden kullanılmaz.
+- **Öncelik (30.11):** Depodaki birincil kayıt (kurumun kendi sayfasından Actions ile okunmuş) > TCMB EVDS > haber sitesi.
+- **Politika faizi (30.11):** Esas `data/tcmb_ppk.json`. EVDS'teki aylık BIS serisi farklı görünürse bu tanım farkıdır.
+- **Vadeli kontratlar (30.11):** `endeks_intraday.json`'da `degisim_guvenilir: false` olan göstergenin değişim yüzdesi tek başına yazılmaz; `uyari` ve `degisim_son_bara_gore_yuzde` birlikte verilir (Brent, S&P ve Nasdaq vadelilerinde vade geçişi).
 
 - **Veri tarihi:** `data/bist_resmi.json` içindeki `veri_tarihi` ve `okuma_notu` alanları kullanılır. Seans öncesi okuma bir önceki işlem gününün kapanışıdır. "Bugün %0,00" diye yazılmaz, "<veri_tarihi> kapanışı" diye yazılır.
 - **Takvim önceliği:** TCMB veri saatlerinde `data/tcmb_yayin.json` (TCMB Veri Yayımlama Takvimi) önce gelir. `takvim.json`'daki saatsiz ya da "bekliyor" kaydı TCMB takvimiyle çelişirse TCMB takvimi esas alınır. Çelişki "Teyit edilemeyenler"de belirtilir.
