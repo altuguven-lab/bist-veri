@@ -1,46 +1,50 @@
 {
   "asya": {
-    "guncelleme_zamani_utc": "2026-11-30T05:21:21.440800+00:00",
+    "guncelleme_zamani_utc": "2026-11-30T19:42:38.086987+00:00",
     "seans_tarihleri": [
-      "2026-11-30"
+      "2026-11-27"
     ],
-    "uyari": null,
+    "uyari": "bolumdeki bazi endeksler bugunun seansi degil",
     "endeksler": [
       {
         "isim": "Nikkei 225",
         "kod": "^N225",
         "bolge": "Japonya",
-        "seans_tarihi": "2026-11-30",
-        "onceki_seans_tarihi": "2026-11-27",
-        "degisim_yuzde": 2.05
+        "seans_tarihi": "2026-11-27",
+        "onceki_seans_tarihi": "2026-11-26",
+        "uyari": "bugun_degil: son kapanis 27.11 (tatil ya da veri gecikmesi)",
+        "degisim_yuzde": 2.11
       },
       {
         "isim": "Kospi",
         "kod": "^KS11",
         "bolge": "G.Kore",
-        "seans_tarihi": "2026-11-30",
-        "onceki_seans_tarihi": "2026-11-27",
-        "degisim_yuzde": 4.96
+        "seans_tarihi": "2026-11-27",
+        "onceki_seans_tarihi": "2026-11-26",
+        "uyari": "bugun_degil: son kapanis 27.11 (tatil ya da veri gecikmesi)",
+        "degisim_yuzde": 4.34
       },
       {
         "isim": "Sanghay Bilesik",
         "kod": "000001.SS",
         "bolge": "Cin",
-        "seans_tarihi": "2026-11-30",
-        "onceki_seans_tarihi": "2026-11-27",
-        "degisim_yuzde": 1.6
+        "seans_tarihi": "2026-11-27",
+        "onceki_seans_tarihi": "2026-11-26",
+        "uyari": "bugun_degil: son kapanis 27.11 (tatil ya da veri gecikmesi)",
+        "degisim_yuzde": 3.73
       },
       {
         "isim": "Hang Seng",
         "kod": "^HSI",
         "bolge": "H.Kong",
-        "seans_tarihi": "2026-11-30",
-        "onceki_seans_tarihi": "2026-11-27",
-        "degisim_yuzde": 0.94
+        "seans_tarihi": "2026-11-27",
+        "onceki_seans_tarihi": "2026-11-26",
+        "uyari": "bugun_degil: son kapanis 27.11 (tatil ya da veri gecikmesi)",
+        "degisim_yuzde": 2.11
       }
     ],
     "ozet_yon": "RISK-ON",
-    "ozet_ortalama_yuzde": 2.39
+    "ozet_ortalama_yuzde": 3.07
   },
   "avrupa": {
     "guncelleme_zamani_utc": "2026-11-30T09:21:22.631078+00:00",
@@ -78,7 +82,8 @@
       }
     ],
     "ozet_yon": "RISK-OFF",
-    "ozet_ortalama_yuzde": -0.36
+    "ozet_ortalama_yuzde": -0.36,
+    "onceki_gun": false
   },
   "amerika": {
     "guncelleme_zamani_utc": "2026-11-30T14:51:28.616332+00:00",
@@ -116,6 +121,7 @@
       }
     ],
     "ozet_yon": "NOTR",
-    "ozet_ortalama_yuzde": 0.1
+    "ozet_ortalama_yuzde": 0.1,
+    "onceki_gun": false
   }
 }
