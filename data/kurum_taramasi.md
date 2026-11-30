@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-11-30 16:43
+# Kurum taramasi - 2026-11-30 20:22
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -9,8 +9,8 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-11-27 | 3 |
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-11-27 | 2 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-11-24 | 1 |
-| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-11-30 | 1 |
-| KAP arsivi | **OK** | 2026-11-30 | 81 kurum bildirimi |
+| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-11-30 | 2 |
+| KAP arsivi | **OK** | 2026-11-30 | 90 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -37,10 +37,20 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## bist (son 7 gun)
 
+- 2026-11-30 [30 Kasım 2026 Pay Piyasasında Pay Bazında Yukarı Yönlü Devre Kesicinin Uygulanmaya Başlaması Hk.](https://www.borsaistanbul.com/duyuru/15647/pay-piyasasinda-pay-bazinda-yukari-yonlu-devre-kesicinin-uygulanmaya-baslamasi-hk)
 - 2026-11-30 [30 Kasım 2026 Kıymetli Madenler ve Kıymetli Taşlar Piyasası (KMKTP) Prosedüründe 17. revizyon kapsamında yapılan değişikliklere ilişkin Duyuru](https://www.borsaistanbul.com/duyuru/15646/kiymetli-madenler-ve-kiymetli-taslar-piyasasi-kmktp-prosedurunde-17-revizyon-kapsaminda-yapilan-degisikliklere-iliskin-duyuru)
 
 ## KAP: kurum bildirimleri (SPK, BIST, Takasbank, MKK, KAP)
 
+- **[KRITIK]** 30.11.2026 18:32:57 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1703956) Pay Piyasasında Volatilite Bazlı Tedbir Sistemi
+- **[KRITIK]** 30.11.2026 18:31:39 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1703951) Pay Piyasasında Volatilite Bazlı Tedbir Sistemi
+- 30.11.2026 18:28:38 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1703945) Pazar Değişikliği
+- **[KRITIK]** 30.11.2026 17:56:06 MERKEZİ KAYIT KURULUŞU A.Ş. - [SPK İşlem Yasağı Nedeniyle Pay Duyurusu](https://www.kap.org.tr/tr/Bildirim/1703880) SPK İşlem Yasağı Nedeniyle Pay Duyurusu
+- 30.11.2026 17:42:37 MERKEZİ KAYIT KURULUŞU A.Ş. - [Merkezi Kayıt Kuruluşu A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1703866) Gerçekleşmeyen İtfa/Kupon/Getiri Ödemesi
+- **[KRITIK]** 30.11.2026 17:37:56 BORSA İSTANBUL A.Ş. - [İşlem İptali](https://www.kap.org.tr/tr/Bildirim/1703862) BAP İşlem İptali
+- 30.11.2026 16:45:20 MERKEZİ KAYIT KURULUŞU A.Ş. - [Borsada İşlem Gören Tipe Dönüşüm Duyurusu](https://www.kap.org.tr/tr/Bildirim/1703789) DÖNÜŞÜM
+- **[KRITIK]** 30.11.2026 15:38:18 İSTANBUL TAKAS VE SAKLAMA BANK - [Temerrüt İşlemi](https://www.kap.org.tr/tr/Bildirim/1703702) Temerrüt İşleminin Tamamlanması
+- 30.11.2026 15:36:08 KAMUYU AYDINLATMA PLATFORMU - [Finansal Rapor Ek Süre Taleplerine İlişkin SPK Değerlendirmesi](https://www.kap.org.tr/tr/Bildirim/1703700) Finansal Rapor Ek Süre Taleplerine İlişkin SPK Değerlendirmesi
 - **[KRITIK]** 30.11.2026 14:22:34 İSTANBUL TAKAS VE SAKLAMA BANK - [Temerrüt İşlemi](https://www.kap.org.tr/tr/Bildirim/1703639) Temerrüt İşleminin Tamamlanması
 - **[KRITIK]** 30.11.2026 14:10:12 İSTANBUL TAKAS VE SAKLAMA BANK - [Temerrüt İşlemi](https://www.kap.org.tr/tr/Bildirim/1703629) Temerrüt İşleminin Tamamlanması
 - 30.11.2026 14:05:53 BORSA İSTANBUL A.Ş. - [Endeks Şirketlerinde Değişiklik](https://www.kap.org.tr/tr/Bildirim/1703627) 
@@ -72,15 +82,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 27.11.2026 09:15:12 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1703132) Hak Kullanımı
 - 27.11.2026 09:00:11 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1703113) Yatırım Fonlarına İlişkin Rehberin 9.8. maddesi gereğince yapılan açıklama
 - 27.11.2026 09:00:04 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1703112) Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama
-- **[KRITIK]** 26.11.2026 17:51:17 MERKEZİ KAYIT KURULUŞU A.Ş. - [SPK İşlem Yasağı Nedeniyle Pay Duyurusu](https://www.kap.org.tr/tr/Bildirim/1703037) SPK İşlem Yasağı Nedeniyle Pay Duyurusu
-- **[KRITIK]** 26.11.2026 17:49:26 BORSA İSTANBUL A.Ş. - [İşlem İptali](https://www.kap.org.tr/tr/Bildirim/1703035) BAP İşlem İptali
-- 26.11.2026 17:24:13 MERKEZİ KAYIT KURULUŞU A.Ş. - [Borsada İşlem Gören Tipe Dönüşüm Duyurusu](https://www.kap.org.tr/tr/Bildirim/1703016) DÖNÜŞÜM
-- 26.11.2026 11:43:40 KAMUYU AYDINLATMA PLATFORMU - [Finansal Rapor Ek Süre Taleplerine İlişkin SPK Değerlendirmesi](https://www.kap.org.tr/tr/Bildirim/1702910) Finansal Rapor Ek Süre Taleplerine İlişkin SPK Değerlendirmesi
-- 26.11.2026 09:17:20 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1702843) Yatırım Fonlarına İlişkin Rehberin 9.8. maddesi gereğince yapılan açıklama
-- 26.11.2026 09:13:31 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1702840) Hak Kullanımı
-- 26.11.2026 09:12:13 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1702838) Varant Sıralarının Geçici Olarak İşleme Kapatılması
-- 26.11.2026 09:10:30 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1702836) Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama
-- **[KRITIK]** 26.11.2026 09:08:23 KAMUYU AYDINLATMA PLATFORMU - [Sermaye Piyasası Kurulu Tedbir Kararı](https://www.kap.org.tr/tr/Bildirim/1702832) Sermaye Piyasası Kurulu Tedbir Kararı
 
 ## KAP: tasfiye / tedbir / kayyum gecen diger bildirimler
 
@@ -96,6 +97,9 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Izleme listesi eslesmeleri
 
+- 30.11.2026 18:47:14 HEDEF PORTFÖY YÖNETİMİ A.Ş. - [Genel Açıklama](https://www.kap.org.tr/tr/Bildirim/1703976) eslesen: TEHOL
+- 30.11.2026 18:10:25 KATILIMEVİM TASARRUF FİNANSMAN A.Ş. - [Genel Kurul İşlemlerine İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1703890) eslesen: KTLEV
+- 30.11.2026 17:56:06 MERKEZİ KAYIT KURULUŞU A.Ş. - [SPK İşlem Yasağı Nedeniyle Pay Duyurusu](https://www.kap.org.tr/tr/Bildirim/1703880) eslesen: TEHOL
 - 30.11.2026 14:22:34 İSTANBUL TAKAS VE SAKLAMA BANKASI A - [Temerrüt İşlemi](https://www.kap.org.tr/tr/Bildirim/1703639) eslesen: SELEC
 - 30.11.2026 12:07:05 İSTANBUL TAKAS VE SAKLAMA BANKASI A - [Temerrüt İşlemi](https://www.kap.org.tr/tr/Bildirim/1703581) eslesen: SELEC
 - 28.11.2026 00:32:02 KAMUYU AYDINLATMA PLATFORMU - [Sermaye Piyasası Kurulu Tedbir Kararı](https://www.kap.org.tr/tr/Bildirim/1703474) eslesen: PEKGY
@@ -113,19 +117,16 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 25.11.2026 18:37:37 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1702711) eslesen: SELEC
 - 25.11.2026 08:58:42 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1702149) eslesen: KTLEV
 - 24.11.2026 18:31:58 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1702073) eslesen: ODINE
-- 24.11.2026 11:35:40 BORSA İSTANBUL A.Ş. - [Endekslerde Kullanılan Fiili Dolaşımdaki Pay Oranı Değişiklikleri](https://www.kap.org.tr/tr/Bildirim/1701746) eslesen: fiili dolaşım, IEYHO
-- 23.11.2026 19:09:00 GÜNDOĞDU GIDA SÜT ÜRÜNLERİ SANAYİ V - [Hak Kullanım Süreç İptal Bildirimi](https://www.kap.org.tr/tr/Bildirim/1701554) eslesen: GUNDG
-- 23.11.2026 19:06:39 DESTEK FİNANS FAKTORİNG A.Ş. - [Halka Arz Fiyatının Belirlenmesinde Esas Alınan Varsayımlara İlişkin Değerlendirme Raporu](https://www.kap.org.tr/tr/Bildirim/1701553) eslesen: DSTKF
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
-- ANELE: 11-23: 2, 11-26: 1, 11-27: 2
-- DSTKF: 11-26: 1, 11-27: 2
-- IEYHO: 11-23: 2, 11-27: 2, 11-30: 1
-- KTLEV: 11-23: 2, 11-24: 1, 11-27: 3
-- ODINE: 11-23: 1, 11-24: 2, 11-25: 2, 11-27: 1
+- ANELE: 11-23: 2, 11-26: 1, 11-27: 2, 11-30: 1
+- DSTKF: 11-26: 1, 11-27: 2, 11-30: 1
+- IEYHO: 11-23: 2, 11-27: 2, 11-30: 2
+- KTLEV: 11-23: 2, 11-24: 1, 11-27: 3, 11-30: 2
+- ODINE: 11-23: 1, 11-24: 2, 11-25: 2, 11-27: 1, 11-30: 1
 - OZATD: 11-27: 2, 11-30: 1
-- SELEC: 11-23: 1, 11-25: 2, 11-27: 1
+- SELEC: 11-23: 1, 11-25: 2, 11-27: 1, 11-30: 1
 - TEHOL: 11-23: 3, 11-24: 1, 11-27: 5
 - VSNMD: 11-23: 1
 
