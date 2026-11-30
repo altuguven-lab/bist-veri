@@ -1,11 +1,13 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-11-30 09:03 TR · durum SECILEN_YOK · seçilen 0 · yeni 0 · hata 0
+Üretim: 2026-11-30 12:57 TR · durum OK · seçilen 2 · yeni 2 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 30.11.2026 11:31:29 | RYGYO,RYSAS | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703567) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 30.11.2026 08:58:05 | BORLS,DAGI,DHS,FORMT,GSIPD,MANAS,PETKM,PHN,PKART,PKZ,SAHOL,SKYLP | [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1703488) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 27.11.2026 18:27:44 | GARAN,TGB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703415) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 27.11.2026 18:23:39 | GSDHO,GARAN,TGB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703409) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 27.11.2026 18:17:27 | KCAER | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703398) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
