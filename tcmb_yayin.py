@@ -82,6 +82,193 @@ def rss_oku(ad, url):
     return out, "metin-yedek"
 
 
+# ---------------------------------------------------------------------------------------------------------------
+# 30.11 (paket62): BASIN DUYURUSU VE PPK METINLERI
+# Neden: Brifing ortami tcmb.gov.tr sayfalarini acamiyor (WebFetch izin kurali, "PROVENANCE_REQUIRED"). Akista
+# yalniz baslik vardi; 2026-51/52 gibi duyurularin sayilari habere gore degisiyor, politika faizi icin EVDS'teki
+# AYLIK BIS serisi (TP.BISPOLFAIZ.TUR) PPK karariyla "celiskili" gorunuyordu. GitHub Actions bu sayfalara erisebildigi
+# icin metin burada okunur ve yapilandirilmis alanlarla saklanir. Resmi kurum duyurusudur (kamuya acik); yine de
+# metin 6000 karakterle sinirli tutulur. Her sayfa bir kez indirilir (onbellek: data/tcmb_duyuru.json).
+# ---------------------------------------------------------------------------------------------------------------
+DUYURU_JSON = "data/tcmb_duyuru.json"
+PPK_JSON = "data/tcmb_ppk.json"
+METIN_AKIS = ("Basin Duyurulari", "PPK Kararlari")
+AZAMI_YENI_SAYFA = 25
+METIN_SINIR = 6000
+SAKLAMA_GUN = 120
+SAYI = r"(\d{1,3}(?:\.\d{3})*(?:,\d+)?|\d+(?:,\d+)?)"
+
+
+def sayi_coz(s):
+    try:
+        return float(s.replace(".", "").replace(",", "."))
+    except Exception:
+        return None
+
+
+def sayfa_metni(ham, baslik):
+    """HTML -> duz metin. Gezinme/alt bilgi gurultusunu azaltmak icin baslik gecen yerden itibaren alinir."""
+    h = re.sub(r"(?is)<(script|style|noscript|header|footer|nav)[^>]*>.*?</\1>", " ", ham)
+    h = re.sub(r"(?i)<br\s*/?>|</p>|</li>|</h\d>|</tr>|</div>", "\n", h)
+    t = html.unescape(re.sub(r"<[^>]+>", " ", h))
+    t = "\n".join(re.sub(r"[ \t\xa0]+", " ", x).strip() for x in t.splitlines())
+    t = re.sub(r"\n{2,}", "\n", t).strip()
+    bas = 0
+    if baslik:
+        anahtar = re.escape(baslik[:40]).replace(r"\ ", r"\s+")
+        bul = [m.start() for m in re.finditer(anahtar, t)]
+        if bul:
+            bas = bul[-1]          # sayfa basligi ve icerik basligi ikisi de olabilir; sonuncusu icerik basligidir
+    t = t[bas:]
+    for son in ("Sayfa Başı", "Bu sayfayı paylaş", "Paylaş\n", "© Türkiye Cumhuriyet Merkez Bankası", "İLGİLİ BAĞLANTILAR"):
+        i = t.find(son)
+        if i > 200:
+            t = t[:i]
+    return t.strip()
+
+
+def alanlar_cikar(metin):
+    """Kararin sayilari: yuzdeler ve tutarlar baglamlariyla. Yorum yapilmaz, yalniz metinde gecen ifade alinir."""
+    tek = re.sub(r"\s+", " ", metin)
+    yuzde, tutar, gor = [], [], set()
+    for m in re.finditer(r"(?:yüzde|%)\s*" + SAYI, tek, re.I):
+        bag = tek[max(0, m.start() - 110): m.end() + 40].strip()
+        if bag not in gor:
+            gor.add(bag)
+            yuzde.append({"deger": sayi_coz(m.group(1)), "baglam": bag})
+    for m in re.finditer(SAYI + r"\s*(milyar|milyon|bin)\s*(TL|Türk lirası|ABD doları|dolar|avro|euro)?", tek, re.I):
+        bag = tek[max(0, m.start() - 90): m.end() + 30].strip()
+        if bag not in gor:
+            gor.add(bag)
+            tutar.append({"deger": sayi_coz(m.group(1)), "birim": " ".join(x for x in m.groups()[1:] if x), "baglam": bag})
+    yururluk = [tek[max(0, m.start() - 80): m.end() + 60].strip()
+                for m in re.finditer(r"(?:itibar[ıi]yla|itibaren|yürürlüğe|geçerli olmak üzere|başlayarak)", tek, re.I)][:5]
+    return {"yuzdeler": yuzde[:20], "tutarlar": tutar[:15], "yururluk_ifadeleri": yururluk}
+
+
+def ppk_karar_cikar(metin):
+    """Politika faizi karari: 'bir hafta vadeli repo ihale faiz oranini yuzde X'ten yuzde Y'ye' ya da '... sabit'."""
+    tek = re.sub(r"\s+", " ", metin)
+    kok = r"(?:politika faizi|bir hafta vadeli repo ihale faiz oran\w*)"
+    m = re.search(kok + r"[^.]{0,220}?yüzde\s*" + SAYI + r"[’'`]?\s*\w{0,4}\s*(?:den|dan|ten|tan)\s*yüzde\s*" + SAYI, tek, re.I)
+    if m:
+        once, yeni = sayi_coz(m.group(1)), sayi_coz(m.group(2))
+        karar = "indirim" if yeni is not None and once is not None and yeni < once else ("artirim" if yeni and once and yeni > once else "belirsiz")
+        return {"politika_faizi": yeni, "onceki": once, "karar": karar, "ifade": m.group(0)[:300]}
+    m = re.search(kok + r"[^.]{0,220}?yüzde\s*" + SAYI + r"[^.]{0,80}?sabit", tek, re.I)
+    if m:
+        v = sayi_coz(m.group(1))
+        return {"politika_faizi": v, "onceki": v, "karar": "sabit", "ifade": m.group(0)[:300]}
+    return None
+
+
+def gecelik_cikar(metin):
+    tek = re.sub(r"\s+", " ", metin)
+    out = {}
+    for ad, kal in (("gecelik_borc_verme", r"gecelik borç verme faiz oran\w*"), ("gecelik_borc_alma", r"gecelik borç alma faiz oran\w*")):
+        m = re.search(kal + r"[^.]{0,200}?yüzde\s*" + SAYI + r"(?:[^.]{0,30}?yüzde\s*" + SAYI + r")?", tek, re.I)
+        if m:
+            out[ad] = sayi_coz(m.group(2) or m.group(1))
+    return out
+
+
+def duyuru_metinleri(yayin, simdi):
+    try:
+        onbellek = json.load(open(DUYURU_JSON, encoding="utf-8"))
+    except Exception:
+        onbellek = {"kayitlar": {}}
+    kay = onbellek.get("kayitlar") or {}
+    sinir = (simdi.date() - dt.timedelta(days=SAKLAMA_GUN)).isoformat()
+    yeni, hata = 0, 0
+    for y in yayin:
+        if y["akis"] not in METIN_AKIS or not y.get("link"):
+            continue
+        anahtar = y["link"].replace("http://", "https://")
+        eski = kay.get(anahtar)
+        if eski and eski.get("durum") == "OK":
+            continue
+        if eski and eski.get("deneme", 0) >= 3:
+            continue
+        if yeni >= AZAMI_YENI_SAYFA:
+            break
+        no = re.search(r"\((\d{4}-\d{1,3})\)", y["baslik"])
+        kayit = {"akis": y["akis"], "baslik": y["baslik"], "duyuru_no": no.group(1) if no else None,
+                 "tarih": y.get("tarih"), "saat": y.get("saat"), "link": anahtar,
+                 "deneme": (eski or {}).get("deneme", 0) + 1, "cekim_utc": simdi.isoformat()}
+        try:
+            r = urllib.request.Request(anahtar, headers={"User-Agent": UA, "Accept": "text/html,*/*"})
+            with urllib.request.urlopen(r, timeout=40) as yy:
+                ham = yy.read().decode("utf-8", errors="replace")
+            metin = sayfa_metni(ham, y["baslik"])
+            kayit["metin_karakter"] = len(metin)
+            if len(metin) < 150:
+                kayit["durum"] = "METIN_YETERSIZ"
+                os.makedirs("data/tcmb_yayin_ham", exist_ok=True)
+                open("data/tcmb_yayin_ham/son_yetersiz_duyuru.html", "w", encoding="utf-8").write(ham[:300000])
+            else:
+                kayit["durum"] = "OK"
+            kayit["metin"] = metin[:METIN_SINIR]
+            kayit["alanlar"] = alanlar_cikar(metin)
+            if y["akis"] == "PPK Kararlari" or re.search(r"faiz oranlar[ıi]na ili[şs]kin", y["baslik"], re.I):
+                k = ppk_karar_cikar(metin)
+                if k:
+                    kayit["ppk"] = k | gecelik_cikar(metin)
+            yeni += 1
+            import time
+            time.sleep(1)
+        except Exception as e:
+            kayit["durum"] = "ERISILEMEDI"
+            kayit["hata"] = str(e)[:200]
+            hata += 1
+        kay[anahtar] = kayit
+    kay = {k: v for k, v in kay.items() if (v.get("tarih") or "9") >= sinir}
+    json.dump({"uretim_utc": simdi.isoformat(), "kaynak": "tcmb.gov.tr basin duyurusu ve PPK sayfalari (birincil)",
+               "not": "Metin 6000 karakterle sinirli; alanlar metinde gecen ifadelerdir, yorum degildir. Salt veri, tavsiye degildir.",
+               "kayitlar": dict(sorted(kay.items(), key=lambda kv: (kv[1].get("tarih") or "", kv[1].get("saat") or ""), reverse=True))},
+              open(DUYURU_JSON, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # PPK karar gecmisi (birikimli; eski kararlar silinmez)
+    try:
+        ppk = json.load(open(PPK_JSON, encoding="utf-8"))
+    except Exception:
+        ppk = {"kararlar": {}}
+    for v in kay.values():
+        if v.get("ppk") and v.get("tarih"):
+            ppk["kararlar"][v["tarih"]] = {"tarih": v["tarih"], "duyuru_no": v.get("duyuru_no"), "link": v["link"], **v["ppk"]}
+    sirali = sorted(ppk["kararlar"].values(), key=lambda x: x["tarih"])
+    ppk.update({"uretim_utc": simdi.isoformat(), "son_karar": sirali[-1] if sirali else None,
+                "not": ("PPK basin duyurusu metninden. EVDS TP.BISPOLFAIZ.TUR AYLIK BIS serisidir; PPK karar tarihindeki oranla "
+                        "ayni ay icinde farkli gorunebilir ve celiski sayilmaz. Politika faizi icin esas bu dosyadir.")})
+    json.dump(ppk, open(PPK_JSON, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    adet = sum(1 for v in kay.values() if v.get("durum") == "OK")
+    return {"durum": "OK" if not hata else ("KISMI" if adet else "ERISILEMEDI"), "yeni_indirilen": yeni, "hata": hata,
+            "adet": adet,
+            "metinli": sum(1 for v in kay.values() if v.get("durum") == "OK"),
+            "ppk_son": (sirali[-1]["tarih"], sirali[-1].get("politika_faizi")) if sirali else None}
+
+
+def duyuru_md(yedi):
+    L = []
+    try:
+        kay = json.load(open(DUYURU_JSON, encoding="utf-8"))["kayitlar"].values()
+    except Exception:
+        return ["- (duyuru dosyası yok)"]
+    for v in kay:
+        if (v.get("tarih") or "") < yedi:
+            continue
+        yz = "; ".join(f"%{x['deger']:g}" for x in (v.get("alanlar") or {}).get("yuzdeler", [])[:6] if x.get("deger") is not None)
+        pk = v.get("ppk")
+        pk = f" · PPK: politika faizi %{pk['politika_faizi']:g} ({pk['karar']})" if pk and pk.get("politika_faizi") is not None else ""
+        L.append(f"- {v.get('tarih')} {v.get('duyuru_no') or ''} [{v['baslik']}]({v['link']}) · {v.get('durum')}"
+                 + (f" · metindeki oranlar: {yz}" if yz else "") + pk)
+    try:
+        sk = json.load(open(PPK_JSON, encoding="utf-8")).get("son_karar")
+        if sk:
+            L.append(f"- Son PPK kararı ({sk['tarih']}, {sk.get('duyuru_no')}): politika faizi %{sk.get('politika_faizi')} ({sk.get('karar')})")
+    except Exception:
+        pass
+    return L or ["- (son 7 günde duyuru yok)"]
+
+
 def takvim_api(bugun):
     """Bugunden itibaren bu ay ve gelecek ayin kayitlari. tarih alani UTC ise TR saatine (+3) cevrilir."""
     olay = []
@@ -191,6 +378,11 @@ def main():
     if not yayin and not takvim:
         print("HATA: hicbir kaynak veri vermedi; mevcut dosya korundu", file=sys.stderr)
         return 1
+    try:
+        durum["Duyuru metinleri"] = duyuru_metinleri(yayin, simdi)
+    except Exception as e:
+        durum["Duyuru metinleri"] = {"durum": "HATA", "hata": str(e)[:200]}
+        print("UYARI: duyuru metinleri:", e, file=sys.stderr)
     tek, gor = [], set()
     for o in sorted(takvim, key=lambda o: (o["tarih"], o["saat"] or "", o["ad"])):
         if (o["tarih"], o["saat"], o["ad"]) not in gor:
@@ -210,6 +402,8 @@ def main():
         [f"| {a} | {v['durum']} | {v.get('adet', v.get('hata', ''))} |" for a, v in durum.items()] + \
         ["", "## Son 7 gün yayımlananlar", ""] + \
         ([f"- {y['tarih']} {y['saat'] or ''} [{y['akis']}] [{y['baslik']}]({y['link']})" for y in son[:40]] or ["- (yok)"]) + \
+        ["", "## Basın duyuruları ve PPK: birincil metinden alanlar (data/tcmb_duyuru.json, data/tcmb_ppk.json)", ""] + \
+        duyuru_md(yedi) + \
         ["", "## Önümüzdeki 14 gün (Veri Yayımlama Takvimi)", ""] + \
         ([f"- {o['tarih']} {o['saat'] or ''} {o['ad']}{' (RİP)' if o.get('rip') else ''}" for o in gelecek[:60]] or ["- (ayrıştırılamadı ya da kayıt yok; data/tcmb_yayin_ham/ incelenmeli)"]) + \
         ["", "Gözlem amaçlıdır, tavsiye değildir."]
