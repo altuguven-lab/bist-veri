@@ -1,32 +1,11 @@
 {
-  "cekim_zamani_utc": "2026-11-27T17:14:53.618016+00:00",
+  "cekim_zamani_utc": "2026-11-30T07:01:13.963517+00:00",
   "kaynak": "TCMB EVDS - resmi Merkez Bankasi veri sistemi",
-  "baslangic_tarihi": "2026-10-28",
+  "baslangic_tarihi": "2026-10-31",
   "bitis_tarihi_sorgu": "2999-01-01",
-  "cekim_tarihi": "2026-11-27",
+  "cekim_tarihi": "2026-11-30",
   "usd_try_seri_kodu": "TP.DK.USD.A.YTL",
   "usd_try_kayitlar": [
-    {
-      "Tarih": "28-10-2026",
-      "TP_DK_USD_A_YTL": "49.69970000",
-      "UNIXTIME": {
-        "$numberLong": "1793134800"
-      }
-    },
-    {
-      "Tarih": "29-10-2026",
-      "TP_DK_USD_A_YTL": null,
-      "UNIXTIME": {
-        "$numberLong": "1793221200"
-      }
-    },
-    {
-      "Tarih": "30-10-2026",
-      "TP_DK_USD_A_YTL": "49.69970000",
-      "UNIXTIME": {
-        "$numberLong": "1793307600"
-      }
-    },
     {
       "Tarih": "31-10-2026",
       "TP_DK_USD_A_YTL": null,
@@ -248,13 +227,6 @@
   "politika_faiz_seri_kodu": "TP.BISPOLFAIZ.TUR",
   "politika_faiz_kayitlar": [
     {
-      "Tarih": "2026-5",
-      "TP_BISPOLFAIZ_TUR": "37.00000000",
-      "UNIXTIME": {
-        "$numberLong": "1777582800"
-      }
-    },
-    {
       "Tarih": "2026-6",
       "TP_BISPOLFAIZ_TUR": "37.00000000",
       "UNIXTIME": {
@@ -297,20 +269,6 @@
     "TP.DK.EUR.S.YTL": "EUR_satis"
   },
   "doviz_kayitlar": [
-    {
-      "Tarih": "28-10-2026",
-      "USD_alis": 49.6997,
-      "USD_satis": 49.7892,
-      "EUR_alis": 55.4243,
-      "EUR_satis": 55.5241
-    },
-    {
-      "Tarih": "30-10-2026",
-      "USD_alis": 49.6997,
-      "USD_satis": 49.7892,
-      "EUR_alis": 55.4243,
-      "EUR_satis": 55.5241
-    },
     {
       "Tarih": "02-11-2026",
       "USD_alis": 49.7747,
@@ -461,27 +419,6 @@
   ],
   "doviz_not": "TCMB gosterge (doviz) kurlari, alis ve satis ayri. 'Tarih' EVDS kayit tarihidir; brifingde hangi serinin (alis/satis) verildigi yazilmalidir.",
   "kayitlar": [
-    {
-      "Tarih": "28-10-2026",
-      "TP_DK_USD_A_YTL": "49.69970000",
-      "UNIXTIME": {
-        "$numberLong": "1793134800"
-      }
-    },
-    {
-      "Tarih": "29-10-2026",
-      "TP_DK_USD_A_YTL": null,
-      "UNIXTIME": {
-        "$numberLong": "1793221200"
-      }
-    },
-    {
-      "Tarih": "30-10-2026",
-      "TP_DK_USD_A_YTL": "49.69970000",
-      "UNIXTIME": {
-        "$numberLong": "1793307600"
-      }
-    },
     {
       "Tarih": "31-10-2026",
       "TP_DK_USD_A_YTL": null,
