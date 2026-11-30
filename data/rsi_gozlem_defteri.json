@@ -55,14 +55,6 @@
       "kurumsal_teyit": "BILINMIYOR",
       "sektor": "Perakende",
       "pozisyon_birim_yuzde": 12.0
-    },
-    "ULKER": {
-      "giris_tarih": "2026-11-27",
-      "giris_fiyat": 64.6500015258789,
-      "giris_rsi": 31.8,
-      "kurumsal_teyit": "BILINMIYOR",
-      "sektor": "Gida-Icecek",
-      "pozisyon_birim_yuzde": 12.0
     }
   },
   "kapanan_pozisyonlar": [
@@ -317,9 +309,21 @@
       "net_getiri_pct": 6.549,
       "kurumsal_teyit": "BILINMIYOR",
       "sektor": "Otomotiv"
+    },
+    {
+      "sembol": "ULKER",
+      "giris_tarih": "2026-11-27",
+      "cikis_tarih": "2026-11-30",
+      "tutma_gun": 3,
+      "giris_fiyat": 64.6500015258789,
+      "cikis_fiyat": 61.04999923706055,
+      "sebep": "BASARISIZ_SICRAMA",
+      "net_getiri_pct": -5.818,
+      "kurumsal_teyit": "BILINMIYOR",
+      "sektor": "Gida-Icecek"
     }
   ],
-  "son_guncelleme_utc": "2026-11-27T23:31:50.815156+00:00",
+  "son_guncelleme_utc": "2026-11-30T15:21:23.903253+00:00",
   "reddedilen_sinyaller": [
     {
       "sembol": "TOASO",
@@ -335,8 +339,8 @@
     }
   ],
   "ozet": {
-    "toplam_kapanan": 21,
-    "isabet_pct": 14.3,
-    "ort_net_getiri_pct": -4.352
+    "toplam_kapanan": 22,
+    "isabet_pct": 13.6,
+    "ort_net_getiri_pct": -4.419
   }
 }
