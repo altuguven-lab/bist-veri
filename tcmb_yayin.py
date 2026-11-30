@@ -94,7 +94,7 @@ DUYURU_JSON = "data/tcmb_duyuru.json"
 PPK_JSON = "data/tcmb_ppk.json"
 METIN_AKIS = ("Basin Duyurulari", "PPK Kararlari")
 AZAMI_YENI_SAYFA = 25
-AYRISTIRICI_SURUM = 2      # degisince eski kayitlar yeniden indirilir
+AYRISTIRICI_SURUM = 3      # degisince eski kayitlar yeniden indirilir (v3: kisi adlari ayiklanir)
 METIN_SINIR = 6000
 SAKLAMA_GUN = 120
 SAYI = r"(\d{1,3}(?:\.\d{3})*(?:,\d+)?|\d+(?:,\d+)?)"
@@ -134,11 +134,24 @@ def sayfa_metni(ham, baslik):
     else:
         t = "\n".join(x for x in t.splitlines() if len(x) >= 60)
     for son in ("Sayfa Başı", "Bu sayfayı paylaş", "© Türkiye Cumhuriyet Merkez Bankası", "İLGİLİ BAĞLANTILAR",
-                "Erişilebilirlik Menüsü"):
+                "Erişilebilirlik Menüsü", "\nİletişim\nAyrıntılı bilgi için"):
         i = t.find(son)
         if i > 200:
             t = t[:i]
-    return t.strip()
+    return kisi_ayikla(t.strip())
+
+
+def kisi_ayikla(t):
+    """30.11 v3: Depo herkese acik; kisi adi saklanmaz (proje kurali). PPK duyurularindaki 'Toplantiya Katilan Kurul
+    Uyeleri' blogu ve ardindaki ad satirlari, karar paragrafina kadar silinir."""
+    m = re.search(r"Toplantıya Katılan (?:Kurul )?Üyeleri", t)
+    if not m:
+        return t
+    son = re.search(r"\n(?=Para Politikası Kurulu|Kurul[ ,(])", t[m.end():])
+    if son:
+        return t[:m.start()] + "[Toplantıya katılan üyeler: kişi adları saklanmaz]" + t[m.end() + son.start():]
+    satirlar = t[m.end():].split("\n")
+    return t[:m.start()] + "[Toplantıya katılan üyeler: kişi adları saklanmaz]\n" + "\n".join(satirlar[2:])
 
 
 def alanlar_cikar(metin):
@@ -179,7 +192,8 @@ def ppk_karar_cikar(metin):
 def gecelik_cikar(metin):
     tek = re.sub(r"\s+", " ", metin)
     out = {}
-    for ad, kal in (("gecelik_borc_verme", r"gecelik borç verme faiz oran\w*"), ("gecelik_borc_alma", r"gecelik borç alma faiz oran\w*")):
+    for ad, kal in (("gecelik_borc_verme", r"gecelik (?:vadede )?borç verme faiz oran\w*"),
+                    ("gecelik_borc_alma", r"gecelik (?:vadede )?(?:borç alma|borçlanma) faiz oran\w*")):
         m = re.search(kal + r"[^.]{0,200}?yüzde\s*" + SAYI + r"(?:[^.]{0,30}?yüzde\s*" + SAYI + r")?", tek, re.I)
         if m:
             out[ad] = sayi_coz(m.group(2) or m.group(1))
@@ -221,11 +235,12 @@ def duyuru_metinleri(yayin, simdi):
             metin = sayfa_metni(ham, y["baslik"])
             kayit["metin_karakter"] = len(metin)
             os.makedirs("data/tcmb_yayin_ham", exist_ok=True)
-            if yeni == 0:   # ayristirici bakimi icin her calismada ilk sayfanin ham HTML'i (kamuya acik resmi sayfa)
+            if yeni == 0 and not ppk_mi:   # ayristirici bakimi icin ilk basin duyurusunun ham HTML'i (PPK sayfasi kisi adi icerir: saklanmaz)
                 open("data/tcmb_yayin_ham/son_duyuru.html", "w", encoding="utf-8").write(ham[:400000])
             if len(metin) < 300 or _uzun_satir(metin) == 0:
                 kayit["durum"] = "METIN_YETERSIZ"
-                open("data/tcmb_yayin_ham/son_yetersiz_duyuru.html", "w", encoding="utf-8").write(ham[:400000])
+                if not ppk_mi:
+                    open("data/tcmb_yayin_ham/son_yetersiz_duyuru.html", "w", encoding="utf-8").write(ham[:400000])
             else:
                 kayit["durum"] = "OK"
             kayit["metin"] = metin[:METIN_SINIR]
