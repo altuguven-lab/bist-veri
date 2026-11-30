@@ -1,11 +1,16 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-11-30 18:57 TR · durum OK · seçilen 9 · yeni 7 · hata 0
+Üretim: 2026-11-30 21:57 TR · durum OK · seçilen 14 · yeni 5 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 30.11.2026 19:52:18 | TCELL | [İhale Süreci / Sonucu](https://www.kap.org.tr/tr/Bildirim/1704001) | 30 Kasım 2026 (bugün) tarihli özel durum açıklamamıza ilişkin olarak bağlı ortaklıklarımızdan Lifecell Dijital Servisler ve Çözümler A.Ş. ("Lifecell")'nin katılmış olduğu "TFF Süper Lig ve TFF 1. Lig Müsabakaları Yayın H | OK |
+| 30.11.2026 19:19:47 | VESTL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703990) | derecelendirme_notu=B (tr) · JCR-Eurasia Rating Vestel Elektronik Sanayi ve [kişi]'nin konsolide yapısını değerlendirerek Uzun Vadeli Ulusal Notu'nu "B (tr)" ve söz konusu nota ilişkin görünümü ise " Negatif" olarak revi | OK |
+| 30.11.2026 19:15:18 | HALKB,THL | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1703987) | İlgi: 28.11.2025 tarihli özel durum açıklamamız. JCR Eurasia Rating, Bankamızı en yüksek düzeyde yatırım yapılabilir kategori içerisinde değerlendirerek Uzun Vadeli Ulusal Notunu "AAA (tr)", Kısa Vadeli Ulusal Notunu "J1 | OK |
+| 30.11.2026 18:44:56 | TSK,TSKB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703967) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
+| 30.11.2026 18:44:37 | TSK,TSKB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703966) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 30.11.2026 18:17:25 | JCRAV,VESTL | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1703922) | Vestel Elektronik [kişi] Avrasya Derecelendirme Anonim Şirketi tarafından değerlendirilmiştir. Ayrıntılı bilgilere ekteki PDF dosyasından ulaşabilirsiniz. Kredi Derecelendirmesi | OK |
 | 30.11.2026 18:16:14 | JCRAV,HALKB,THL | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1703916) | [kişi] Avrasya Derecelendirme Anonim Şirketi tarafından değerlendirilmiştir. Ayrıntılı bilgilere ekteki PDF dosyasından ulaşabilirsiniz. Kredi Derecelendirmesi | OK |
 | 30.11.2026 18:15:19 | KCHOL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703912) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
