@@ -94,7 +94,14 @@ DUYURU_JSON = "data/tcmb_duyuru.json"
 PPK_JSON = "data/tcmb_ppk.json"
 METIN_AKIS = ("Basin Duyurulari", "PPK Kararlari")
 AZAMI_YENI_SAYFA = 25
-AYRISTIRICI_SURUM = 3      # degisince eski kayitlar yeniden indirilir (v3: kisi adlari ayiklanir)
+AYRISTIRICI_SURUM = 4      # degisince eski kayitlar yeniden indirilir (v3: kurul uyeleri; v4: karar disi duyuru metni saklanmaz)
+# 30.11 v4: Karar disi duyurularda (konferans, banknot, rapor toplantisi, yarisma) kisi adlari geciyor. Depo herkese
+# acik ve kisi adi saklanmaz; bu yuzden METIN yalniz piyasa karari iceren duyurularda saklanir. Digerlerinde yalniz
+# numara, tarih, baslik ve baglanti tutulur.
+KARAR_BASLIK = re.compile(r"Faiz Oranlar|Likidite|Makroihtiyati|Para Politikası Kurulu|Zorunlu Karşılık|Rezerv|Döviz|"
+                          r"Swap|Kur Rejimi|Açık Piyasa|Reeskont|Menkul Kıymet|Mevduat|Kredi", re.I)
+UNVAN_AD = re.compile(r"\b(?:Başkan(?:ımız|ı)?|Başkan Yardımcı(?:sı|mız)|Genel Müdür(?:ü)?|Dr\.|Prof\.|Doç\.)"
+                      r"(?:\s+(?:Dr\.|Prof\.|Doç\.))*\s+(?:[A-ZÇĞİÖŞÜ][a-zçğıöşü]+\s*){1,3}(?:[’'][a-zçğıöşü]+)?")
 METIN_SINIR = 6000
 SAKLAMA_GUN = 120
 SAYI = r"(\d{1,3}(?:\.\d{3})*(?:,\d+)?|\d+(?:,\d+)?)"
@@ -146,12 +153,12 @@ def kisi_ayikla(t):
     Uyeleri' blogu ve ardindaki ad satirlari, karar paragrafina kadar silinir."""
     m = re.search(r"Toplantıya Katılan (?:Kurul )?Üyeleri", t)
     if not m:
-        return t
+        return UNVAN_AD.sub("[kişi]", t)
     son = re.search(r"\n(?=Para Politikası Kurulu|Kurul[ ,(])", t[m.end():])
     if son:
-        return t[:m.start()] + "[Toplantıya katılan üyeler: kişi adları saklanmaz]" + t[m.end() + son.start():]
+        return UNVAN_AD.sub("[kişi]", t[:m.start()] + "[Toplantıya katılan üyeler: kişi adları saklanmaz]" + t[m.end() + son.start():])
     satirlar = t[m.end():].split("\n")
-    return t[:m.start()] + "[Toplantıya katılan üyeler: kişi adları saklanmaz]\n" + "\n".join(satirlar[2:])
+    return UNVAN_AD.sub("[kişi]", t[:m.start()] + "[Toplantıya katılan üyeler: kişi adları saklanmaz]\n" + "\n".join(satirlar[2:]))
 
 
 def alanlar_cikar(metin):
@@ -237,14 +244,18 @@ def duyuru_metinleri(yayin, simdi):
             os.makedirs("data/tcmb_yayin_ham", exist_ok=True)
             if yeni == 0 and not ppk_mi:   # ayristirici bakimi icin ilk basin duyurusunun ham HTML'i (PPK sayfasi kisi adi icerir: saklanmaz)
                 open("data/tcmb_yayin_ham/son_duyuru.html", "w", encoding="utf-8").write(ham[:400000])
-            if len(metin) < 300 or _uzun_satir(metin) == 0:
+            if len(metin) < 200 or _uzun_satir(metin) == 0:
                 kayit["durum"] = "METIN_YETERSIZ"
                 if not ppk_mi:
                     open("data/tcmb_yayin_ham/son_yetersiz_duyuru.html", "w", encoding="utf-8").write(ham[:400000])
             else:
                 kayit["durum"] = "OK"
-            kayit["metin"] = metin[:METIN_SINIR]
-            kayit["alanlar"] = alanlar_cikar(metin)
+            if ppk_mi or KARAR_BASLIK.search(y["baslik"]):
+                kayit["metin"] = metin[:METIN_SINIR]
+                kayit["alanlar"] = alanlar_cikar(metin)
+            else:
+                kayit["metin"] = None
+                kayit["metin_saklanmadi"] = "karar disi duyuru (kisi adi icerebilir); metin icin baglantiya bakilir"
             if ppk_mi:
                 k = ppk_karar_cikar(metin)
                 if k:
