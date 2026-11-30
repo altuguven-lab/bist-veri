@@ -13,6 +13,7 @@ Cikti: data/endeks_intraday.json  {guncelleme_zamani_utc, kaynak, gostergeler: {
 Bos sonuc korumasi: hicbir gosterge cekilemezse mevcut dosya ezilmez.
 fetch_bist.py'den AYRI tutuldu: bist_quotes.json'i okuyan betikler (karne, saglik vb.) etkilenmesin.
 """
+import json
 import math
 import datetime
 import sys
@@ -63,6 +64,53 @@ def arsiv_onceki(yahoo_kod, son_bar_tarihi):
         if v and v[3]:
             return float(v[3]), datetime.date.fromisoformat(d["tarih"]), "depo_gunluk_arsiv"
     return None, None, None
+
+
+# 30.11 (paket62): Brent'te sabah ve ogle brifingi ayni "27.11 onceki kapanis" icin 90,24 ve 95,44 yazdi; degisim
+# -%7,2 gorundu. Neden: 15 dk serinin 27.11 son bari (90,24) ile gunluk serinin 27.11 kapanisi (95,44) farkli vade
+# kontratlarina ait (vade gecisi). Her gostergenin gun sonu son bar degeri (gun_sonlari) saklanir; onceki kapanis
+# bir onceki gunun son barindan esikten fazla ayrisirsa uyari yazilir, degisim "guvenilir degil" isaretlenir ve
+# son bara gore alternatif degisim de verilir. Brifing bu durumda yuzdeyi tek basina kullanmaz.
+SAPMA_ESIGI = {"vadeli": 0.02, "diger": 0.015}
+GUN_SONU_SAKLA = 7
+
+
+def onceki_dosya():
+    try:
+        return json.load(open("data/endeks_intraday.json", encoding="utf-8")).get("gostergeler") or {}
+    except Exception:
+        return {}
+
+
+def gun_sonu_kontrol(ad, v, eski):
+    """v: bu calismanin sonucu (seri, bar_zamani, son, onceki_kapanis). eski: onceki dosyadaki ayni gosterge."""
+    gs = dict((eski or {}).get("gun_sonlari") or {})
+    if v["seri"]:
+        for x in v["seri"]:
+            gs[x["t"][:10]] = x["k"]          # her tarihin son bari (seri zaman sirali)
+    elif v.get("bar_zamani"):
+        gs[v["bar_zamani"][:10]] = v["son"]
+    gs = dict(sorted(gs.items())[-GUN_SONU_SAKLA:])
+    v["gun_sonlari"] = gs
+    v["degisim_guvenilir"] = True
+    bugun_bar = (v.get("bar_zamani") or "")[:10]
+    onceki_gunler = [t for t in gs if t < bugun_bar]
+    if not onceki_gunler or not v.get("onceki_kapanis"):
+        return v
+    t0 = onceki_gunler[-1]
+    son_bar = gs[t0]
+    v["onceki_gun_son_bar"] = {"tarih": t0, "deger": son_bar}
+    esik = SAPMA_ESIGI["vadeli"] if v["kod"].endswith("=F") else SAPMA_ESIGI["diger"]
+    sapma = v["onceki_kapanis"] / son_bar - 1
+    if abs(sapma) > esik:
+        v["degisim_guvenilir"] = False
+        v["degisim_son_bara_gore_yuzde"] = round((v["son"] / son_bar - 1) * 100, 2)
+        neden = "vade gecisi olasi (farkli kontrat)" if v["kod"].endswith("=F") else "kapanis/son bar farki"
+        ek = (f"onceki kapanis {v['onceki_kapanis']} ({v.get('onceki_kapanis_kaynak')}) ile {t0} son okunan bari {son_bar} "
+              f"%{round(sapma * 100, 2)} ayrisiyor: {neden}; degisim_yuzde guvenilir degil, "
+              f"son bara gore %{v['degisim_son_bara_gore_yuzde']}")
+        v["uyari"] = f"{v['uyari']} | {ek}" if v.get("uyari") else ek
+    return v
 
 
 def cek(ad, kod, yedek):
@@ -126,9 +174,14 @@ def cek(ad, kod, yedek):
 
 def main():
     sonuc = {}
+    eski = onceki_dosya()
     for ad, (kod, yedek) in GOSTERGELER.items():
         v = cek(ad, kod, yedek)
         if v:
+            try:
+                v = gun_sonu_kontrol(ad, v, eski.get(ad))
+            except Exception as e:
+                print(f"UYARI: {ad} gun sonu kontrolu: {e}", file=sys.stderr)
             sonuc[ad] = v
         else:
             print(f"UYARI: {ad} bos", file=sys.stderr)
