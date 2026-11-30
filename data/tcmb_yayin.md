@@ -10,7 +10,7 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 | PPK Kararlari | OK | 21 |
 | Baskanin Konusmalari | OK | 30 |
 | Veri Yayimlama Takvimi | OK | 21 |
-| Duyuru metinleri | OK | 40 |
+| Duyuru metinleri | OK | 41 |
 
 ## Son 7 gün yayımlananlar
 
