@@ -7,10 +7,10 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | Kaynak | Durum | Adet |
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
-| hedeffiyat | OK | 11 |
+| hedeffiyat | OK | 30 |
 | haber | OK | 39 |
 | kurum_yayin_sayfalari | OK | 47 |
-| kuresel_gorunum | OK | 12 |
+| kuresel_gorunum | OK | 10 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -19,6 +19,21 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 | Tarih | Sembol | Kurum (kademe) | Hedef TL | Tavsiye | Revizyon | Kaynak |
 |---|---|---|---|---|---|---|
+| 2026-11-30 | ULKER | Garanti BBVA Yatırım (A-) | 119.8 | Endeks Üstü Getiri | ASAGI (172.5 → -30.6%) | ✅ (toplayıcı) |
+| 2026-11-30 | TUPRS | Garanti BBVA Yatırım (A-) | 403.6 | Endekse Paralel Getiri | YUKARI (367.3 → 9.9%) | ✅ (toplayıcı) |
+| 2026-11-30 | TTKOM | Garanti BBVA Yatırım (A-) | 86.0 | Endeks Üstü Getiri | ASAGI (88.0 → -2.3%) | ✅ (toplayıcı) |
+| 2026-11-30 | TCELL | Garanti BBVA Yatırım (A-) | 164.0 | Endeks Üstü Getiri | YUKARI (159.0 → 3.1%) | ✅ (toplayıcı) |
+| 2026-11-30 | THYAO | Garanti BBVA Yatırım (A-) | 536.0 | Endeks Üstü Getiri | YUKARI (490.0 → 9.4%) | ✅ (toplayıcı) |
+| 2026-11-30 | MGROS | Garanti BBVA Yatırım (A-) | 856.1 | Endeks Üstü Getiri | ASAGI (970.0 → -11.7%) | ✅ (toplayıcı) |
+| 2026-11-30 | TRALT | Garanti BBVA Yatırım (A-) | 62.0 | Endeks Üstü Getiri | YUKARI (58.0 → 6.9%) | ✅ (toplayıcı) |
+| 2026-11-30 | SISE | Garanti BBVA Yatırım (A-) | 50.8 | Endekse Paralel Getiri | ASAGI (57.0 → -10.9%) | ✅ (toplayıcı) |
+| 2026-11-30 | PGSUS | Garanti BBVA Yatırım (A-) | 260.0 | Endeks Üstü Getiri | ASAGI (266.0 → -2.3%) | ✅ (toplayıcı) |
+| 2026-11-30 | TAVHL | Garanti BBVA Yatırım (A-) | 472.0 | Endeks Üstü Getiri | YUKARI (448.0 → 5.4%) | ✅ (toplayıcı) |
+| 2026-11-30 | TRMET | Garanti BBVA Yatırım (A-) | 160.0 | Endekse Paralel Getiri | YUKARI (142.0 → 12.7%) | ✅ (toplayıcı) |
+| 2026-11-30 | BIMAS | Garanti BBVA Yatırım (A-) | 596.1 | Endeks Üstü Getiri | YUKARI (508.0 → 17.3%) | ✅ (toplayıcı) |
+| 2026-11-30 | FROTO | Garanti BBVA Yatırım (A-) | 128.6 | Endeks Üstü Getiri | ASAGI (148.5 → -13.4%) | ✅ (toplayıcı) |
+| 2026-11-30 | EKGYO | Garanti BBVA Yatırım (A-) | 42.0 | Endeks Üstü Getiri | YUKARI (41.0 → 2.4%) | ✅ (toplayıcı) |
+| 2026-11-30 | AEFES | Garanti BBVA Yatırım (A-) | 22.5 | Endekse Paralel Getiri | ASAGI (25.0 → -10.0%) | ✅ (toplayıcı) |
 | 2026-11-27 | ULKER | Deniz Yatırım (B) | 140.0 | AL | ASAGI (156.9 → -10.8%) | ✅ (toplayıcı) |
 | 2026-11-27 | ENJSA | Gedik Yatırım (B) | 204.92 | Endeks Üstü Getiri | YUKARI (202.4 → 1.2%) | ✅ (toplayıcı) |
 | 2026-11-26 | PGSUS | Deniz Yatırım (B) | 260.0 | AL | ASAGI (305.5 → -14.9%) | ✅ (toplayıcı) |
@@ -28,6 +43,21 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 | Tarih | Sembol | Kurum (kademe) | Hedef TL | Tavsiye | Revizyon | Kaynak |
 |---|---|---|---|---|---|---|
+| 2026-11-30 | YATAS | Garanti BBVA Yatırım (A-) | 33.6 | Endeks Üstü Getiri | ASAGI (62.5 → -46.2%) | ✅ (toplayıcı) |
+| 2026-11-30 | SOKM | Garanti BBVA Yatırım (A-) | 90.0 | Endeks Üstü Getiri | YUKARI (80.0 → 12.5%) | ✅ (toplayıcı) |
+| 2026-11-30 | LMKDC | Garanti BBVA Yatırım (A-) | 56.0 | Endeks Üstü Getiri | YUKARI (52.0 → 7.7%) | ✅ (toplayıcı) |
+| 2026-11-30 | KCAER | Garanti BBVA Yatırım (A-) | 20.0 | Endeks Üstü Getiri | ASAGI (21.4 → -6.5%) | ✅ (toplayıcı) |
+| 2026-11-30 | KRDMD | Garanti BBVA Yatırım (A-) | 47.0 | Endekse Paralel Getiri | AYNI | ✅ (toplayıcı) |
+| 2026-11-30 | DOAS | Garanti BBVA Yatırım (A-) | 206.8 | Endeks Üstü Getiri | ASAGI (242.7 → -14.8%) | ✅ (toplayıcı) |
+| 2026-11-30 | CIMSA | Garanti BBVA Yatırım (A-) | 71.4 | Endeks Üstü Getiri | YUKARI (64.3 → 11.0%) | ✅ (toplayıcı) |
+| 2026-11-30 | GWIND | Garanti BBVA Yatırım (A-) | 31.6 | Endeks Üstü Getiri | ASAGI (39.6 → -20.2%) | ✅ (toplayıcı) |
+| 2026-11-30 | ENTRA | Garanti BBVA Yatırım (A-) | 6.9 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
+| 2026-11-30 | ISGYO | Garanti BBVA Yatırım (A-) | 27.8 | Endekse Paralel Getiri | YUKARI (22.4 → 24.1%) | ✅ (toplayıcı) |
+| 2026-11-30 | AVPGY | Garanti BBVA Yatırım (A-) | 96.0 | Endeks Üstü Getiri | YUKARI (85.0 → 12.9%) | ✅ (toplayıcı) |
+| 2026-11-30 | TRGYO | Garanti BBVA Yatırım (A-) | 168.0 | Endeks Üstü Getiri | YUKARI (111.0 → 51.4%) | ✅ (toplayıcı) |
+| 2026-11-30 | RGYAS | Garanti BBVA Yatırım (A-) | 398.0 | Endeks Üstü Getiri | YUKARI (341.0 → 16.7%) | ✅ (toplayıcı) |
+| 2026-11-30 | ARCLK | Garanti BBVA Yatırım (A-) | 101.0 | Endekse Paralel Getiri | ASAGI (130.0 → -22.3%) | ✅ (toplayıcı) |
+| 2026-11-30 | AKCNS | Garanti BBVA Yatırım (A-) | 305.0 | Endeks Üstü Getiri | ASAGI (308.0 → -1.0%) | ✅ (toplayıcı) |
 | 2026-11-27 | SOKM | Deniz Yatırım (B) | 74.0 | AL | AYNI | ✅ (toplayıcı) |
 | 2026-11-27 | GWIND | Gedik Yatırım (B) | 26.18 | Endekse Paralel Getiri | ASAGI (31.69 → -17.4%) | ✅ (toplayıcı) |
 | 2026-11-27 | AKSEN | Gedik Yatırım (B) | 113.02 | Endeks Üstü Getiri | ASAGI (118.3 → -4.5%) | ✅ (toplayıcı) |
@@ -38,6 +68,14 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-11-30 [ELÜS Günlük Bülteni 30/11/2026](https://arastirma.isyatirim.com.tr/2026/11/30/elus-gunluk-bulteni-30-11-2026/) (diger)
+- 2026-11-30 [FX Teknik Analiz Raporu 30/11/2026](https://arastirma.isyatirim.com.tr/2026/11/30/fx-teknik-analiz-raporu-30-11-2026/) (diger)
+- 2026-11-30 [Piyasalarda Bugün 30/11/2026](https://arastirma.isyatirim.com.tr/2026/11/30/piyasalarda-bugun-30-11-2026/) (diger)
+- 2026-11-30 [Sermaye Artırımları/Azaltımları ve Temettü Ödemeleri 30/11/2026](https://arastirma.isyatirim.com.tr/2026/11/30/sermaye-artirimlari-azaltimlari-ve-temettu-odemeleri-30-11-2026/) (diger)
+- 2026-11-30 [Pay Geri Alımları 30/11/2026](https://arastirma.isyatirim.com.tr/2026/11/30/pay-geri-alimlari-30-11-2026/) (diger)
+- 2026-11-30 [En Çok Önerilenler Listesinde Değişiklikler](https://arastirma.isyatirim.com.tr/2026/11/30/en-cok-onerilenler-listesinde-degisiklikler-51/) (diger)
+- 2026-11-30 [Teknik Bülten 30/11/2026](https://arastirma.isyatirim.com.tr/2026/11/30/teknik-bulten-30-11-2026/) (diger)
+- 2026-11-30 [Günlük Yabancı Oranları 30/11/2026](https://arastirma.isyatirim.com.tr/2026/11/30/gunluk-yabanci-oranlari-30-11-2026/) (diger)
 - 2026-11-30 [Günlük Açığa Satış Bilgileri 30/11/2026](https://arastirma.isyatirim.com.tr/2026/11/30/gunluk-aciga-satis-bilgileri-30-11-2026/) (diger)
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
@@ -47,6 +85,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-11-29 **HSBC**: [ASTOR Hissesinde HSBC Alımı: 986 Milyon TL'lik Hareket - Finans Hattı](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUVdLc3dHZmxOVzlJT1pZRm00QnRXZkpTQ25Ob1FUN0VYVWx0akVOZ244dFV1QTRjbHlSTDUyRVg4MDA5eHhLemtCT2FlZ3U3aUgtNnFVZ3FjT0QyZGdLY1dObi1BYnVPdGRfRmhiTjAtNDFXQ05OOFB6M2NCc3NfaUJLSGpORmVCQU84M0NR?oc=5)
 - 2026-11-29 **HSBC**: [Astor Enerji (ASTOR) hisselerinde HSBC üzerinden yüklü alım - Rota Borsa](https://news.google.com/rss/articles/CBMiigFBVV95cUxOTXNSTGhOXzVQOTNZd18yVlVpQW1xSGk5enI2QlVlMGlmQlg1Tzl2eVlybk1uT2xSMEV1LUZVSnMtbDVOYktSc3FwOWNxRmwtSkVVdmM2eGgwNWdIY0RUVjVxSHFUcTNCaFNaU2l0T2QzOUVFX2xKWVdEc2VyNlBFS3VxQXF1N211elE?oc=5)
 - 2026-11-29 **Deutsche Bank**: [Deutsche Bank'ın En Fazla Aldığı 9 BIST Hissesi - Finans Hattı](https://news.google.com/rss/articles/CBMijwFBVV95cUxNc2c0cDZQYWVONW5WR3NFbmJ1eVFQd2FMUkFvU3plTG5uWVh3M3JOYWludnhQbGQtNHFZaks3MkZHVS1qaFh2TGhiUkNvM2tCUlpNT2I1MVN4NVVVdExZOXhhTUlzRFN6bUZ1OFZmdno0Z3hsanhlaGl5cVhtbXNYaHhwbFZkYlp4ZzlMSFdDUQ?oc=5)
+- 2026-11-27 **JPMorgan**: [JPMorgan Türkiye’nin para politikası tahminlerini güncelledi - Kent Gazetesi](https://news.google.com/rss/articles/CBMikwFBVV95cUxNcGI4Z3JnZm5CN0RXTmVxQ3Vtd0k1M2tHLXNOYkxtNWdYQ0NrenFLQ3pJaFdFRTFPbFlTZE02UzIxSi1DaEtOeHRzLTRvb0ZrOWhHcnQtbGplR2d4YWk5VE1nOURyUGktVHRFYzFxU3NaaElOWllMSkVJQUgydDFnaXdEemlJeTI3UUlHS2pDdXMwTFk?oc=5)
 - 2026-11-27 **JPMorgan**: [JPMorgan TCMB faiz tahminini değiştirdi: İndirimler erteleniyor - Borsa Gundem](https://news.google.com/rss/articles/CBMimAFBVV95cUxQX2xfTXF4TzR3c1VNeU1hc3l2bXdFZS1OM1NjYzIwdXhidFJBdkVONWlNa2JuSGZpYVVKdGZvVE9SQkZQZmVSeFYtbklZSGtXeDJSMWVrSmxmSUlYQnBZMnBSYjhuOHBKV2s1N2ZDRW5IRXJ0QnN1ejZQUWxPdGJfc0xzMnZMd0I1dl9zSlFhaWhkbXljcE5zdA?oc=5)
 - 2026-11-27 **JPMorgan**: [JPMorgan TCMB tahminlerini değiştirdi - Bloomberght](https://news.google.com/rss/articles/CBMifkFVX3lxTFA5Q0xvdmxIaERDLWN0WWI0ZkZwRkZuenc2bEx3SUtZR256LXRKb0Q3U3p0NXpEd2daZ0pOaFZJYmNmS3J4bHlOaFZ1QnFaamFQY2JvLUpRb3NncW9yelhsb0d4Yzc0UDNPeVVZaHJteHk1XzAzZEN5MTlOWXBXUQ?oc=5)
 - 2026-11-27 **JPMorgan**: [JPMorgan Türkiye için faiz tahminini değiştirdi - Doviz.com](https://news.google.com/rss/articles/CBMingFBVV95cUxObE1ycU1GU3dBZ0tpak5QeWpEUTBPYmU4YjlNSmt4Zl92LWFTQkQ2Q0dqeEdhYXNlU1M0VGcwaGtTdlktdFZvQXZJQ2lpSmRudzFZUi1lUlAxYVYxcW5Qdi0wV2VWSkpHc1lMamNXVl96RHF1UWVTdUpoNFAwV3A3Y01tRGxmMFJFNGt5bG1EQUdQRDd5WUdQNW9zaFZhd9IBowFBVV95cUxQZy1QR3RIdkw2VHBMY24yMDRSNGNGU2pnVnVhbXRzdmtEUjlBV19oT0JwZlpidkpoNTR6aEMtTlR4dW9pM3ZGMGZsTjJITklDUm16c0padlZNbWkzNW9IUTRzV1R4ck5OdWVza0hRd1dlVHFCQy1lT1pySFByRU42LV9rVDNyOHNuM1NxeXVpSlNmbnIxaUlrbjkwZnJ4T0VJMkI0?oc=5)
@@ -64,9 +103,8 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-11-25 **Bank of America**: [Bank of America’dan Türk Altın İşletmeleri (TRALT) pay sahipliği açıklaması - Rota Borsa](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTmswTHBRNW9QdDJ0SE9sc3Z6V251cW1hWF93Zkw1N19pX08wZ2RxeGx6UG83NFpTb1lOOWk0RlhnMExrSy0yaFFUT01rZHNxbkt5LWhVRmE4X0ltVVV6dEc0OWY2WVNOd3kzSVJjWWl5QUt2ZnB5Uk5kZ3ZUMWhtQ29pTXQtOVc5ajliZEtwQ2Fwd3RXSkdrbE9pbw?oc=5)
 - 2026-11-25 **Fitch**: [Fitch: Fon Krizinin Türkiye Kredi Notuna Kısa Vadeli Etkisi Yok - Bölge Gündemi](https://news.google.com/rss/articles/CBMisAFBVV95cUxQeUNrRHdsRHIwMkEzOHlvOHdVbm5uRmVkTnFRWTFsMG1SVV82dWptVzhrNTZlTVdWejhudlhBV05FbUZyaDI2dDZvSU0zeTN0WWM0YkktdHFlY3ljb19VNGpiYmpDbV9XOWlBVTBfcWlnU3U0blBFVGFJVnVSS002VGFvVER6ZXF6djVfUG9XWXdKeXlVeVNpdllvWUY0TzJ6akcxQUlzQ0cwOWlyeWZPUw?oc=5)
 - 2026-11-25 **Goldman Sachs**: [Goldman Sachs’tan TCMB analizi: Rezervler ekim kaybını fazlasıyla kapattı - Sanayi Gazetesi](https://news.google.com/rss/articles/CBMiowFBVV95cUxPX28yTGdJTndVOFMyampDRnc2R3J6Mm5IWGUwNUxpMk9NdWtPR1hTNWxyR3hWSGd0NmNMTlBFUlR1UW5kZ3ZEX3RPUWg1enNTT1RYREo4N3RFUkZMbmtFT0w0TV9BX25JdEdJWkloY0NwV0FfNkpDQ0JhTk5Ud1FMM1J6UjVvTkd2MVFJLUUwMkItQVJjWjVIMU90RXN6Rm1MSW1F?oc=5)
+- 2026-11-24 **Fitch**: [FİTCH’ten Türkiye Ekonomisine Üç Kritik Mesaj - Ege Saati](https://news.google.com/rss/articles/CBMifEFVX3lxTFBVZTNiREExLWlzT3FqcGE2MW55U09nTThodEQ0dGNOemF6WmFiTm1IZWlwLTAwNm9MZUVhZjBWOEpoMkhYaHp1R3VySGNJZU9uT3B5OTQxbHhvSXJKRnFOQXZEOGY3QVRfTkFycjczUll3emo5bFlIeVoxejc?oc=5)
 - 2026-11-24 **Fitch**: [Fitch: TCMB'den yıl sonuna kadar bir faiz indirimi daha gelebilir - Doviz.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWUxfTXpnalloc19wYXFpWkhBcGZiUWc2TUliXzRTYXo4ZTlzejFKS3lNQ1dfWTZDbFAwUkdZUFd6QlFtTEpqcFRITVRjdVVRNDhsVjgzbkZyZTlUeGRsTTZQSVp0Ny1JdHotd2c5VklsQmlXVnpxSEw4YWpnWlFoVHU4S0lqUU1OSVZzYS1yTFFRSXFZZ192ZDJKeDk3b09ucmhhS01BcUtJM3A5cGVOS2lB0gG6AUFVX3lxTFBtdHgydi1hVWtYM2prdG1IMU0td2NlZkg4YmVJOUlFRnM0cS1EaElaazhtN3hyTlFzWWg0WHNNNzBYVWU0YUVhVHU5SVdrdWxTWWdkeTllR0RfMHVzVkdlUm5GdFM1M3BaVzRBWHlCZlR4S2ZRMVdvT3g0RG5mYlF6eVRwOUMzNDl5S0NuZU8tRVpEQ2Z0SFhwU3lRV1AxWU5UV1o0LU1ZVU00Yl9jQjNWcDNxUUdUNWdVQQ?oc=5)
-- 2026-11-24 **Fitch**: [Fitch’ten Türkiye Ekonomisine Fon, Faiz ve Enflasyon Mesajı - Ekonomi Dünya](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQW1HczFQSzgzVHdqQ0NTcnB2V2syUlJjYXd5T1R4RFpnaDlRTzc5dzJXOFFvQnYwX0JoejAxY2hPdWJmS0lpR1d2eHAxMGtDM2tZcUwyV2NPWW02NmZTaTlOaU9TQ1ljNFJMOWZ6OURuN1pXMlhpTEt3eXBfMTJmMmVGbGxYZDN2c0VRRVhnMFhzMTA5UHlLVg?oc=5)
-- 2026-11-24 **Fitch**: [Fitch'ten Türkiye Değerlendirmesi: Faiz Ve Enflasyon Mesajı - Finans Hattı](https://news.google.com/rss/articles/CBMikgFBVV95cUxQa1dOY292cEk2UWxHcFQ2MkotQk1zUm43VWYwMXlHX000MDJIbllpaUhTYVUxTmxJeml0VU9PdkVDbE5JMld3SEloNDhaVjJlUGJnNzlXR1pLSXNITXc2WDRZZ1lJV25XVUt3aTBlVGhzbkdkUV8ycUszR0ZhWjNrS09XWVM2RmVHVW40SW1DY2dyUQ?oc=5)
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
@@ -83,6 +121,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Küresel kurum görünümleri ve yayınları (son 14 gün; haber ◐, kurum sayfası ✅)
 
+- 2026-11-27 **ING**: [Swedish Krona: Can the Riksbank tightening outlook support the recovery? – ING - www.tmgm.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxNLVd0ZE9nWFJDdS1PRi1QU1duTWRKREVFRWw1LTBqU1hxSVhocE95R0lLbW9oaV8xWVZseEY5dFdEaF9YYS0yb0oySVRsUFZCczdNMmp6MGdYSFg5ZlhraFRoTmJWZjZKN1lyd1FVWGRReDI3NjFmcFVzTXdoU0JmSjBZSmZaRG9YMjRGUWUtenRkdTdBX0VZN3V1aGlVSWZUbkc2SHhnU25KbXdWVHlrMzlabG05eHNhMUZUSVdFYkxXRk84bko5NjlISlU?oc=5)
 - 2026-11-27 **Invesco**: [Invesco Mortgage Capital Stock Price Forecast. Should You Buy IVR? - StockInvest.us](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5id2dELUcyZHNoMDdRakNqTW5HMEd0QUNGWHBiYjFtcHp0ZDNkLVJPSTYwbjZpRWYyLThlMWM1emhJYmllZmZR?oc=5)
 - 2026-11-27 **JPMorgan**: [JPMorgan faiz indirimi tahminini değiştirdi: Mart 2027’yi işaret etti - TR724](https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWV4WEdMcWlPUG4yYXIyeElMQkFrYmNKUXpUY1U3RjBTU3RLX2FCa0tPbEpEUV9TaXBNUDU1UFRQdk5XUm1FdzdHWV9FUXY5cnNJVjUyR0U0LU1WbjZoaVp2UEh5OEtZa2lCN3gzX05MeGpCelJJQUxzSFlhVkhMX3dCT0J3TzRLZ3ViMDhxSWJsY1pC?oc=5)
 - 2026-11-25 **JPMorgan**: [J.P. Morgan's 2027 Outlook: A Year of Moderation — The AI Boom Meets the Reality of Higher Rates - The Dark Side Of The Boom](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTl9sS01HdnZ0ak5SOHJOWC1fZkdXX0VZLWFjVmt3TlBmc1BOX3lrWkpHTjRaRmJybzliak95aTBxVEtWNTlHRTZvSVRNelZJUk00R3Q1eGtNamM0SGo4cGdZdEdGY19pWjNLTVBkcWduRHlJUi1xbTdLcVB1U2JVSDhQNA?oc=5)
@@ -92,6 +131,8 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-11-23 **Goldman Sachs**: [Will gold go back up? What Goldman Sachs, Morgan Stanley and UBS now forecast after the sell-off - Nacionale](https://news.google.com/rss/articles/CBMirwFBVV95cUxNc1pEM2NKcC05RUJnd1FBdEtiWXl6c3ZfRVRsNmpBeDlURDFOZTI3Y2NHQVlnUzdGQzNJanVyOVhEWjNGNjVFUGEtOWw1cWtBWXpQd2JqMWFzamY4UUJJTmZkRDk1VkxZME11WVY4TV9qSVBhQkNaU01EcmVoMEtJUlQyclRGcFZtTXlzWEZkaFlXUmZudFc4OU9RVFdkQVZuUllfcVJEUWhYODhxOTYw?oc=5)
 - 2026-11-23 **Goldman Sachs**: [Goldman Sachs and Morgan Stanley’s 2027 stock market outlook - Finimize](https://news.google.com/rss/articles/CBMilwFBVV95cUxPOENFWURlQlhzV0F2NU1HOVBURUV4N1VYY0lFQXBKWk9XTGxXNFZoTW1YWWlDRWFLTlRaN2VhaWZoekhLM3pJem5jWW9xY1ZMUlBnMFhUSmk4UmhsWVgzS1RrVHRjSnJ0VkxBYTB1TVZOYTZ2emRxWUpscHNZdkhFUG8wTl9zNE1pcTdqUGRfVWlBNTJ3cjNz?oc=5)
 - 2026-11-23 **ING**: [ING FX Outlook: Dollar Supported Until Spring 2027, EUR/USD Range 1.10-1.15 - News and Statistics - IndexBox](https://news.google.com/rss/articles/CBMinwFBVV95cUxOeXBWaXZaT3laUFc1UTZrajYzYjlicXhfOTFyeFJ0bXRyTFZVdW1tWm5Qa0xxMGVidEIxX3ZoVnJiRnNzMVFyWVN5SFEyai1xOV9fQ0djZE1HQmZMRTFaZldZd0pxWHQ1X0prNGw1bmExOTdWcm5icTRoUngwTG1pQmEzMlZ2TS1aY0hKV1JySi1sZDVIa1U0cUFMQmpDdjA?oc=5)
+- 2026-11-30 **ING**: [Published 07:44 FX Daily: Jobs data to keep dollar supported this week Despite a better risk-seeking environment, the dollar looks set to stay strong this week](https://think.ing.com/articles/fx-daily-jobs-data-to-keep-dollar-supported-this-week/)
+- 2026-11-30 **ING**: [Commodities daily Today, 02:26 The Commodities Feed: OPEC+ delays production quota decision Oil flows from the Persian Gulf have held up well despite ongoing attacks on vessels](https://think.ing.com/articles/the-commodities-feed-opec-pushes-back-production-quota-decision301126/)
 - 2026-11-30 **ING**: [Commodities daily Published 02:26 The Commodities Feed: OPEC+ delays production quota decision Oil flows from the Persian Gulf have held up well despite ongoing attacks on vessels](https://think.ing.com/articles/the-commodities-feed-opec-pushes-back-production-quota-decision301126/)
 - 2026-11-30 **ING**: [Romania 27 November Monitoring Romania: A recovery is taking shape, but the margin for error… We maintain our growth forecasts of 2.2% for 2027 and 2.4% for 2028](https://think.ing.com/articles/monitoring-romania-the-recovery-is-taking-shape-but-the-margin-for-error-remains-narrow/)
 - 2026-11-30 **ING**: [Hungary Poland 27 November CEE & CCA week ahead: Rate decisions in Poland, Kazakhstan to accompany… A look ahead at next week's economic events across the CEE and CCA regions](https://think.ing.com/articles/cee-cca-week-ahead-poland-and-kazakhstan-rate-decisions-alongside-gdp-and-inflation-data/)
@@ -100,9 +141,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-11-30 **ING**: [Commodities daily 27 November The Commodities Feed: Copper and gold rebound while oil extends gains Copper and gold continued to recover on Friday as risk appetite improved](https://think.ing.com/articles/the-commodities-feed-copper-and-gold-rebound-while-oil-extends-gains/)
 - 2026-11-30 **ING**: [FX 27 November FX Daily: Green Friday US equities are set for a rebound today](https://think.ing.com/articles/fx-daily-green-friday/)
 - 2026-11-30 **ING**: [Rates Spark 27 November Rates Spark: Rates resist bearish pressure as France faces rating risk Bearish dynamics remain contained in European rates despite the ECB’s tightening bias and firmer energy p](https://think.ing.com/articles/rates-spark-rates-resist-bearish-pressure-as-france-faces-rating-risk/)
-- 2026-11-30 **ING**: [Asia week ahead China India 27 November Asia week ahead: RBI rate hike, and data on China, Japan, Korea The Reserve Bank of India seen raising its policy rate 25bp to 5.75%](https://think.ing.com/articles/asia-week-ahead-271126a/)
-- 2026-11-30 **ING**: [26 November Minutes of ECB's October meeting confirm tightening bias ECB minutes suggest that a December rate hike is almost a done deal](https://think.ing.com/articles/minutes-of-ecbs-october-meeting-confirm-tightening-bias/)
-- 2026-11-30 **ING**: [Spain 26 November How Spain's parties plan to raise incomes as low earners gain ground Ahead of the election, the political parties are offering various ways to increase pay](https://think.ing.com/articles/how-spain-political-parties-plan-to-raise-incomes-as-low-earners-gain-ground/)
 
 ## Yabancı aracı kurum takas haberleri (son 7 gün, ◐; araştırma değil, işlem akışı)
 
@@ -110,6 +148,8 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Diğer kurum haberleri (son 7 gün, ◐)
 
+- 2026-11-30 İş Yatırım: [İş Yatırım'ın öneri listesi güncellendi: CCOLA da radarda - Dosya Haber](https://news.google.com/rss/articles/CBMimwFBVV95cUxOcXpwQ3pURVR5LWFDV01DRGMtUlVUWEdVT2pKOWhtRHZMNGFTLXBsaE9Jb2t1OWJnQ3VsRFZBLVNEczdMMC1IUzM5blBzU0hzazlLODBRYjFJY0hVc3FxMllHcjRndTVlNDdVTkFWZVNFbmRFN2wtWGtYdFQtVUk2VW0wZTl0MUxVdlk3MFB3cnNHYTV3ZzVBb3QtMA?oc=5)
+- 2026-11-30 Garanti BBVA Yatırım: [Garanti BBVA Yatırım 2027 için BIST 100 stratejisini açıkladı - Paratic Haber](https://news.google.com/rss/articles/CBMiigFBVV95cUxON2dJU081bWdKX1pXZC12bEhNNzlfVlNMT2k2X3hQY0tyTjBHRHVGUHFQWUlRdEF3dWpPdlBoS1V5M1FKeElSNjF1WGgwMHZPME96d0VaZDBVZ1ExaTJhOU0wWkFrTWs4VnJfbW1PSUhld1ZvbkZFSFduTzMzYy1kc3E3azZiZ1ljV0E?oc=5)
 - 2026-11-27 Gedik Yatırım: [ENJSA Hisse Hedef Fiyat 2027: Gedik Yatırım Güncelledi - Finans Hattı](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZkR5Zl84c1ZBdmFBTFFOYUJmS0JmZWc0M3h1anlDb0lXc0plNTJHRXgxLS1WdERLNnQ4MTdfbW9aNnV6VEl3REVZMzY5NUR1cTZTcE9iRWRQdEN1S0g5X29EUmpiLXBqM2ROODlGbGN5Skk0LW4wc0Y5N2ZHV0hpajluejNTUFFUa1JZ?oc=5)
 - 2026-11-26 QNB Yatırım: [QNB Business: QNB Türkiye'den Tüzel Müşterilere Yeni Program - Banka Dünyası](https://news.google.com/rss/articles/CBMibkFVX3lxTE5rLUdiUk5JOU91b2pTSmxtNHF2RFpmNWViWFR6cGdpTlNKamJPQUNOektDczNXNXVVUmJJMmZWdEZLSV92ZXdfRnB3WlB2VURtLWpGa3g5MWgxVnNwZTRmSkVWWEtkMU5Xd0xFUlFR?oc=5)
 - 2026-11-26 : [EBEBK, PGSUS Ve AVPGY İçin Hedef Fiyatlar Güncellendi - Finans Hattı](https://news.google.com/rss/articles/CBMihwFBVV95cUxPeVdmaWZrNGpaNGw2SmRNbjJhUG9NRVVLdVNXMkVhdUE3eTVoMDlXdnZZQ0tHOE9ZeE1HZmZHWmp3T3dLNzIzQUR6em9obmRiLWpBX3Q0VVZWajZMaWRGeHFMeXFrS2pPMTNRUnE4YVQ1TEhIQTI5S051d2RMVzZsMkd5bU9HQlU?oc=5)
