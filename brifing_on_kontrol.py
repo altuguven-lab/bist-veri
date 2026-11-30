@@ -1,0 +1,336 @@
+"""
+BRIFING ON KONTROLU (30.11.2026, paket62) - SALT VERI, TAVSIYE DEGILDIR.
+
+Neden: 30.11 sabah ve ogle brifinglerinin "Teyitsiz" listesi iki tur maddeyle doluydu:
+  1) Brifing ortaminin acamadigi resmi sayfalar (WebFetch izin kurali, "PROVENANCE_REQUIRED"). Bu sayfalarin
+     cogunun ozeti depoda zaten vardi ya da GitHub Actions'ta okunabiliyor.
+  2) Gercek olmayan "celiskiler": arama motorunun eski kopyasi (PPK sayfasi), farkli tanimli seriler (EVDS aylik
+     BIS politika faizi <-> PPK karari) ve farkli vade kontratlari (Brent gunluk kapanis <-> 15 dk son bar).
+Bu betik brifingden ONCE, yalniz depodaki dosyalari okuyarak (ag erisimi yok) tek bir hazirlik dosyasi uretir:
+  - her resmi madde icin deger, kaynak ve kaynagin kendi saati,
+  - dosya tazeligi (is gunu ve tatil hesabiyla),
+  - bilinen celiskiler ve hangi kuralla cozuldugu (cozulemeyenler "acik"),
+  - erisilemeyen kaynaklar (gercek neden ile).
+Brifing "Teyitsiz" listesini bu dosyanin `acik_maddeler` alanindan baslatir; kendi bulduklarini ekler.
+
+Kullanim:  python3 brifing_on_kontrol.py [--cikti KLASOR]   (varsayilan: data/)
+Cikti:     brifing_hazirlik.json, brifing_hazirlik.md
+"""
+import argparse
+import datetime as dt
+import json
+import os
+import re
+
+TR = dt.timezone(dt.timedelta(hours=3))
+SIMDI = dt.datetime.now(dt.timezone.utc)
+BUGUN_TR = SIMDI.astimezone(TR).date()
+
+CELISKI_KURALLARI = [
+    "Celiski ancak iki deger AYNI tarihe/ana ve AYNI tanima aitse yazilir (ayni gun kapanisi, ayni seri, ayni kontrat).",
+    "Arama motoru ozeti (snippet) tek basina celiski kaynagi olamaz; sayfanin kendi tarihi gorulmeden kullanilmaz.",
+    "Oncelik: depodaki birincil kayit (kurumun kendi sayfasindan Actions ile okunmus) > TCMB EVDS > haber sitesi.",
+    "Politika faizi icin esas data/tcmb_ppk.json (PPK duyuru metni). EVDS TP.BISPOLFAIZ.TUR aylik BIS serisidir; farki celiski degil tanim farkidir.",
+    "Kapanista borsaistanbul.com (bist_resmi), kurda TCMB gosterge kuru esastir; Yahoo gecikmeli akistir ve yalniz gun ici seyir icin kullanilir.",
+    "endeks_intraday.json'da degisim_guvenilir=false olan gostergenin degisim yuzdesi tek basina yazilmaz; uyari ve son bara gore degisim birlikte verilir.",
+    "Tanim/zaman farkindan dogan fark 'cozuldu' diye yazilir ve Teyitsiz'e girmez.",
+]
+
+
+def oku(yol):
+    try:
+        with open(yol, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return None
+
+
+def zaman(s):
+    """ISO metin -> UTC datetime (saat dilimi yoksa UTC kabul)."""
+    if not s:
+        return None
+    try:
+        s = s.replace("Z", "+00:00")
+        z = dt.datetime.fromisoformat(s)
+        return z if z.tzinfo else z.replace(tzinfo=dt.timezone.utc)
+    except Exception:
+        try:
+            return dt.datetime.fromisoformat(s[:10]).replace(tzinfo=TR)
+        except Exception:
+            return None
+
+
+def tatiller():
+    t = set()
+    try:
+        for m in re.finditer(r'date:\s*"?(\d{4}-\d{2}-\d{2})', open("config/market_calendar.yml", encoding="utf-8").read()):
+            t.add(m.group(1))
+    except Exception:
+        pass
+    return t
+
+
+TATIL = tatiller()
+
+
+def is_gunu(g):
+    return g.weekday() < 5 and g.isoformat() not in TATIL
+
+
+def izinli_yas_saat(baz_saat, uretim):
+    """Baz yas sinirina, uretim gunu (dahil) ile bugun arasindaki is gunu olmayan her gun icin 24 saat eklenir.
+    (Cuma kapanisini Cumartesi gecesi okuyan dosya Pazartesi ogleden sonra bayat sayilmasin.)"""
+    ek, g = 0, uretim.astimezone(TR).date()
+    while g <= BUGUN_TR:
+        if not is_gunu(g):
+            ek += 24
+        g += dt.timedelta(days=1)
+    return baz_saat + ek
+
+
+def tazelik(ad, yol, alan_bul, baz_saat):
+    d = oku(yol)
+    if d is None:
+        return {"dosya": yol, "ad": ad, "durum": "YOK"}
+    try:
+        u = zaman(alan_bul(d))
+    except Exception:
+        u = None
+    if not u:
+        return {"dosya": yol, "ad": ad, "durum": "ZAMAN_ALANI_YOK"}
+    yas = (SIMDI - u).total_seconds() / 3600
+    izin = izinli_yas_saat(baz_saat, u)
+    return {"dosya": yol, "ad": ad, "uretim_tr": u.astimezone(TR).strftime("%Y-%m-%d %H:%M"), "yas_saat": round(yas, 1),
+            "izin_saat": izin, "durum": "GUNCEL" if yas <= izin else "BAYAT"}
+
+
+def tr_tarih(s):
+    """'30-11-2026' -> '2026-11-30'"""
+    m = re.match(r"(\d{1,2})-(\d{1,2})-(\d{4})", s or "")
+    return f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}" if m else s
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--cikti", default="data")
+    a = ap.parse_args()
+
+    taze = [
+        tazelik("TCMB yayin akisi", "data/tcmb_yayin.json", lambda d: d["uretim_utc"], 8),
+        tazelik("TCMB duyuru metinleri", "data/tcmb_duyuru.json", lambda d: d["uretim_utc"], 8),
+        tazelik("TCMB PPK karar gecmisi", "data/tcmb_ppk.json", lambda d: d["uretim_utc"], 8),
+        tazelik("TCMB EVDS (kur, politika faizi)", "data/tcmb_evds_veri.json", lambda d: d["cekim_zamani_utc"], 26),
+        tazelik("Kurum taramasi (SPK/Takasbank/TSPB/BIST)", "data/kurum_taramasi.json", lambda d: d["uretim_utc"], 26),
+        tazelik("KAP PDF ozetleri", "data/kap_pdf_ozet.json", lambda d: d["uretim_utc"], 26),
+        tazelik("Arastirma akisi", "data/arastirma_akisi.json", lambda d: d["uretim_utc"], 26),
+        tazelik("Kurum kumesi", "data/kurum_kumesi.json", lambda d: d["uretim_utc"], 26),
+        tazelik("Endeks/kur (Yahoo)", "data/endeks_intraday.json", lambda d: d["guncelleme_zamani_utc"], 18),
+        tazelik("BIST resmi", "data/bist_resmi.json", lambda d: d["uretim_utc"], 26),
+        tazelik("TL tahvil", "data/piyasa_gunluk.json", lambda d: d["son_guncelleme_utc"], 26),
+        tazelik("Takvim (takvim.json)", "data/takvim.json", lambda d: d["guncelleme"] + "T12:00:00+03:00", 24 * 7),
+    ]
+    kg = oku("data/kuresel_gosterge.json") or {}
+    for b in ("asya", "avrupa", "amerika"):
+        x = kg.get(b) or {}
+        t = tazelik(f"Kuresel {b}", "data/kuresel_gosterge.json", lambda d, b=b: d[b]["guncelleme_zamani_utc"], 26)
+        t["onceki_gun"] = bool(x.get("onceki_gun"))
+        t["uyari"] = x.get("uyari")
+        taze.append(t)
+
+    resmi, celiski, erisilemeyen = {}, [], []
+
+    # --- TCMB duyurulari ---
+    yedi = (BUGUN_TR - dt.timedelta(days=7)).isoformat()
+    duy = oku("data/tcmb_duyuru.json")
+    if duy:
+        L = []
+        for v in duy.get("kayitlar", {}).values():
+            if (v.get("tarih") or "") < yedi:
+                continue
+            al = v.get("alanlar") or {}
+            L.append({"duyuru_no": v.get("duyuru_no"), "tarih": v.get("tarih"), "saat": v.get("saat"), "baslik": v.get("baslik"),
+                      "link": v.get("link"), "durum": v.get("durum"), "hata": v.get("hata"), "ppk": v.get("ppk"),
+                      "yuzdeler": [{"deger": y["deger"], "baglam": y["baglam"][:160]} for y in al.get("yuzdeler", [])[:8]],
+                      "tutarlar": [{"deger": y["deger"], "birim": y.get("birim"), "baglam": y["baglam"][:160]} for y in al.get("tutarlar", [])[:6]],
+                      "yururluk": al.get("yururluk_ifadeleri", [])[:3],
+                      "teyit": "✅ tcmb.gov.tr (depo, Actions okumasi)" if v.get("durum") == "OK" else "✖ " + str(v.get("durum"))})
+            if v.get("durum") != "OK":
+                erisilemeyen.append({"kaynak": f"TCMB duyuru {v.get('duyuru_no') or v.get('baslik')}", "neden": v.get("hata") or v.get("durum")})
+        resmi["tcmb_duyurulari_7gun"] = L
+    else:
+        ty = oku("data/tcmb_yayin.json") or {}
+        resmi["tcmb_duyurulari_7gun"] = [{"baslik": y["baslik"], "tarih": y["tarih"], "link": y["link"], "durum": "METIN_DEPODA_YOK"}
+                                        for y in ty.get("son_7_gun_yayinlar", []) if y["akis"] in ("Basin Duyurulari", "PPK Kararlari")]
+
+    # --- Politika faizi ---
+    ppk = oku("data/tcmb_ppk.json") or {}
+    evds = oku("data/tcmb_evds_veri.json") or {}
+    ev = [x for x in evds.get("politika_faiz_kayitlar") or [] if x.get("TP_BISPOLFAIZ_TUR")]
+    ev_son = {"donem": ev[-1]["Tarih"], "deger": float(ev[-1]["TP_BISPOLFAIZ_TUR"]), "seri": "TP.BISPOLFAIZ.TUR (aylik, BIS)"} if ev else None
+    sk = ppk.get("son_karar")
+    resmi["politika_faizi"] = {"ppk_son_karar": sk, "evds_aylik": ev_son,
+                               "esas": "ppk_son_karar" if sk else "yok (PPK metni depoda yok)"}
+    if sk and ev_son and sk.get("politika_faizi") is not None and abs(sk["politika_faizi"] - ev_son["deger"]) > 1e-9:
+        celiski.append({"konu": "Politika faizi", "a": f"PPK {sk['tarih']} ({sk.get('duyuru_no')}): %{sk['politika_faizi']:g}",
+                        "b": f"EVDS {ev_son['donem']}: %{ev_son['deger']:g} (aylik BIS serisi)",
+                        "karar": f"Esas PPK metni: %{sk['politika_faizi']:g}. Fark tanim farki (aylik seri).", "durum": "cozuldu"})
+    elif not sk:
+        celiski.append({"konu": "Politika faizi", "a": f"EVDS {ev_son['donem']}: %{ev_son['deger']:g}" if ev_son else "EVDS yok",
+                        "b": "PPK karar metni depoda yok", "karar": "PPK metni tcmb_yayin.py ile gelene kadar EVDS 'aylik seri' notuyla verilir.",
+                        "durum": "acik"})
+
+    # --- TCMB gosterge kuru ---
+    dk = [x for x in evds.get("doviz_kayitlar") or [] if x.get("USD_satis")]
+    resmi["tcmb_gosterge_kur"] = ({"tarih": tr_tarih(dk[-1]["Tarih"]), **{k: dk[-1].get(k) for k in ("USD_alis", "USD_satis", "EUR_alis", "EUR_satis")},
+                                   "kaynak": "TCMB EVDS TP.DK.*", "teyit": "✅ depo"} if dk else None)
+
+    # --- SPK, kurum taramasi ---
+    kt = oku("data/kurum_taramasi.json") or {}
+    for k in kt.get("kaynaklar") or []:
+        if k.get("durum") != "OK":
+            erisilemeyen.append({"kaynak": f"kurum_taramasi/{k.get('kaynak')}", "neden": k.get("hata") or k.get("durum")})
+        if k.get("kaynak") == "spk_bulten":
+            sb = k.get("son_bulten_ozet") or {}
+            son = (k.get("son_7_gun") or [{}])[0]
+            resmi["spk_bulten"] = {"bulten_no": sb.get("bulten_no") or son.get("bulten_no"), "tarih": son.get("tarih"), "pdf": son.get("url"),
+                                   "durum": sb.get("durum"), "metin_yetersiz": sb.get("metin_yetersiz"),
+                                   "karar_turleri": sb.get("karar_turleri"), "bist100_gecen": sb.get("bist100_gecen"),
+                                   "kontrol_tr": k.get("kontrol_tr"), "teyit": "✅ spk.gov.tr (depo, Actions okumasi)"}
+    yarin = (BUGUN_TR + dt.timedelta(days=1)).isoformat()
+    ileri_takvim = []
+    for m in kt.get("kontrol_edilemeyenler") or []:
+        t = re.search(r"(\d{4}-\d{2}-\d{2})", m)
+        if t and t.group(1) > yarin:
+            ileri_takvim.append(m)          # ileri tarihli takvim maddesi: bugunun acigi degil, haftalik bakim listesi
+        else:
+            erisilemeyen.append({"kaynak": "kurum_taramasi/kontrol_edilemeyen", "neden": m})
+    resmi["ileri_tarihli_teyitsiz_takvim"] = ileri_takvim
+
+    # --- KAP PDF ---
+    kp = oku("data/kap_pdf_ozet.json") or {}
+    if kp:
+        if kp.get("durum") != "OK":
+            erisilemeyen.append({"kaynak": "KAP PDF ozet", "neden": kp.get("durum")})
+        dun = (BUGUN_TR - dt.timedelta(days=1)).strftime("%d.%m.%Y")
+        bugun = BUGUN_TR.strftime("%d.%m.%Y")
+        hk = []
+        for v in (kp.get("kayitlar") or {}).values():
+            if not (v.get("zaman") or "").startswith((bugun, dun)):
+                continue
+            metin = json.dumps(v, ensure_ascii=False).lower()
+            if any(s in metin for s in ("hak kullan", "temettü", "kar payı", "kâr payı", "bedelsiz", "sermaye artırımı")):
+                hk.append({"zaman": v.get("zaman"), "kodlar": v.get("kodlar"), "konu": v.get("konu"), "id": v.get("id"), "url": v.get("url")})
+            if v.get("durum") not in ("OK", None):
+                erisilemeyen.append({"kaynak": f"KAP {v.get('id')}", "neden": v.get("durum")})
+        resmi["kap_pdf"] = {"uretim_tr": kp.get("uretim_tr"), "durum": kp.get("durum"), "secilen": kp.get("secilen"),
+                            "hata": kp.get("hata"), "hak_kullanimi_adaylari_24s": hk[:15]}
+
+    # --- BIST resmi kapanis ve Yahoo karsilastirmasi ---
+    br = oku("data/bist_resmi.json") or {}
+    ei = oku("data/endeks_intraday.json") or {}
+    g = ei.get("gostergeler") or {}
+    x100 = (br.get("endeksler") or {}).get("XU100") or {}
+    resmi["bist_resmi"] = {"veri_tarihi": br.get("veri_tarihi"), "okuma_notu": br.get("okuma_notu"), "XU100": x100.get("son"),
+                           "XU100_degisim": x100.get("degisim_yuzde"), "durum": br.get("durum"), "teyit": "✅ borsaistanbul.com (depo)"}
+    if br.get("durum") not in ("OK", None):
+        erisilemeyen.append({"kaynak": "borsaistanbul.com (bist_resmi)", "neden": br.get("hata") or br.get("durum")})
+    y = g.get("XU100") or {}
+    if x100.get("son") and y.get("onceki_kapanis") and y.get("onceki_kapanis_tarihi") == br.get("veri_tarihi"):
+        fark = (y["onceki_kapanis"] / x100["son"] - 1) * 100
+        if abs(fark) > 0.3:
+            celiski.append({"konu": f"XU100 {br.get('veri_tarihi')} kapanisi", "a": f"borsaistanbul.com {x100['son']:.2f}",
+                            "b": f"Yahoo onceki kapanis {y['onceki_kapanis']}", "karar": "Esas borsaistanbul.com; Yahoo yuzdesi buna gore okunur.",
+                            "durum": "cozuldu"})
+
+    # --- USDTRY: TCMB <-> Yahoo (zaman farki yazilir) ---
+    u = g.get("USDTRY") or {}
+    if dk and u.get("son"):
+        tc = dk[-1]["USD_satis"]
+        fark = (u["son"] / tc - 1) * 100
+        if abs(fark) > 0.5:
+            celiski.append({"konu": "USDTRY", "a": f"TCMB gosterge USD satis {tc} ({tr_tarih(dk[-1]['Tarih'])} 15:30)",
+                            "b": f"Yahoo {u['son']} ({u.get('bar_zamani')})", "karar": "Farkli zaman: kur icin TCMB esas; Yahoo gun ici seyir.",
+                            "durum": "cozuldu" if tr_tarih(dk[-1]["Tarih"]) != BUGUN_TR.isoformat() else "acik"})
+
+    # --- Endeks uyarilari (vade gecisi vb.) ---
+    resmi["endeks_uyarilari"] = []
+    for ad, v in g.items():
+        if v.get("uyari") or v.get("degisim_guvenilir") is False:
+            resmi["endeks_uyarilari"].append({"gosterge": ad, "kod": v.get("kod"), "degisim_yuzde": v.get("degisim_yuzde"),
+                                              "degisim_guvenilir": v.get("degisim_guvenilir", True),
+                                              "son_bara_gore_yuzde": v.get("degisim_son_bara_gore_yuzde"), "uyari": v.get("uyari")})
+            if v.get("degisim_guvenilir") is False:
+                celiski.append({"konu": f"{ad} onceki kapanis", "a": f"onceki_kapanis {v.get('onceki_kapanis')} ({v.get('onceki_kapanis_kaynak')})",
+                                "b": f"onceki gun son bar {(v.get('onceki_gun_son_bar') or {}).get('deger')}",
+                                "karar": f"Vade/kontrat farki olasi; yuzde tek basina yazilmaz, son bara gore %{v.get('degisim_son_bara_gore_yuzde')} birlikte verilir.",
+                                "durum": "cozuldu"})
+
+    # --- Ayni kurum + ayni hisse icin farkli hedef (7 gun) ---
+    ak = oku("data/arastirma_akisi.json") or {}
+    for kd, dv in (ak.get("kaynak_durumu") or {}).items():
+        if (dv or {}).get("durum") != "OK":
+            erisilemeyen.append({"kaynak": f"arastirma/{kd}", "neden": (dv or {}).get("hata") or (dv or {}).get("durum")})
+    grup = {}
+    for r in ak.get("kayitlar_7gun") or []:
+        if r.get("hedef_tl") and r.get("kurum") and r.get("semboller"):
+            for s in r["semboller"]:
+                grup.setdefault((r["kurum"], s), set()).add((r["hedef_tl"], r.get("tarih")))
+    for (kurum, s), hs in grup.items():
+        if len({h for h, _ in hs}) > 1:
+            sirali = sorted(hs, key=lambda x: x[1] or "")
+            celiski.append({"konu": f"{s} hedef ({kurum})", "a": ", ".join(f"{h} TL ({t})" for h, t in sirali), "b": "ayni kurum, 7 gun",
+                            "karar": "Tarihler farkliysa revizyon (sonuncusu esas); ayni gunse kaynak farki - kurumun raporuna bakilir.",
+                            "durum": "cozuldu" if len({t for _, t in sirali}) == len(sirali) else "acik"})
+
+    # --- Bugunun takvimi ---
+    ty = oku("data/tcmb_yayin.json") or {}
+    tk = oku("data/takvim.json") or {}
+    bg = BUGUN_TR.isoformat()
+    takvim_bugun = [{"saat": o.get("saat"), "olay": o.get("ad"), "kaynak": "TCMB Veri Yayimlama Takvimi ✅"}
+                    for o in ty.get("gelecek_14_gun_takvim") or [] if o.get("tarih") == bg]
+    for o in tk.get("olaylar") or []:
+        if o.get("tarih") == bg:
+            takvim_bugun.append({"saat": o.get("saat_tr"), "olay": o.get("olay"), "kaynak": f"takvim.json ({o.get('teyit')})", "link": o.get("kaynak")})
+    resmi["takvim_bugun"] = sorted(takvim_bugun, key=lambda x: x.get("saat") or "99")
+    for k, v in (ty.get("kaynak_durumu") or {}).items():
+        if (v or {}).get("durum") not in ("OK", None):
+            erisilemeyen.append({"kaynak": f"tcmb_yayin/{k}", "neden": (v or {}).get("hata") or (v or {}).get("durum")})
+
+    acik = [f"{c['konu']}: {c['a']} ↔ {c['b']}" for c in celiski if c["durum"] == "acik"]
+    acik += [f"{e['kaynak']}: {e['neden']}" for e in erisilemeyen]
+    acik += [f"Bayat dosya: {t['ad']} (son uretim {t['uretim_tr']})" if t.get("uretim_tr") else f"Dosya yok/okunamadi: {t['ad']} ({t['dosya']})"
+             for t in taze if t["durum"] in ("BAYAT", "YOK", "ZAMAN_ALANI_YOK")]
+    acik += [f"Takvim teyitsiz: {o['olay']} ({o['kaynak']})" for o in resmi["takvim_bugun"]
+             if ("bekliyor" in o["kaynak"] or "kismi" in o["kaynak"]) and not any((o["olay"] or "")[:30] in x for x in acik)]
+
+    out = {"uretim_utc": SIMDI.isoformat(), "uretim_tr": SIMDI.astimezone(TR).strftime("%Y-%m-%d %H:%M"), "bugun": bg,
+           "is_gunu": is_gunu(BUGUN_TR), "tazelik": taze, "resmi_maddeler": resmi, "celiskiler": celiski,
+           "erisilemeyen": erisilemeyen, "acik_maddeler": acik, "celiski_kurallari": CELISKI_KURALLARI,
+           "not": "Yalniz depo dosyalarindan uretilir (ag erisimi yok). Salt veri, tavsiye degildir."}
+    os.makedirs(a.cikti, exist_ok=True)
+    json.dump(out, open(os.path.join(a.cikti, "brifing_hazirlik.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+    L = [f"# Brifing hazırlık ({out['uretim_tr']} TR)", "", "Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.", "",
+         "## Açık maddeler (Teyitsiz listesinin başlangıcı)", ""] + ([f"- {x}" for x in acik] or ["- (yok)"]) + \
+        ["", "## Çelişkiler ve kararlar", "", "| Konu | A | B | Karar | Durum |", "|---|---|---|---|---|"] + \
+        [f"| {c['konu']} | {c['a']} | {c['b']} | {c['karar']} | {c['durum']} |" for c in celiski] + \
+        ["", "## Dosya tazeliği", "", "| Kaynak | Üretim (TR) | Yaş (sa) | İzin (sa) | Durum |", "|---|---|---|---|---|"] + \
+        [f"| {t['ad']} | {t.get('uretim_tr', '-')} | {t.get('yas_saat', '-')} | {t.get('izin_saat', '-')} | {t['durum']}"
+         f"{' (önceki gün)' if t.get('onceki_gun') else ''} |" for t in taze] + ["", "## TCMB duyuruları (son 7 gün)", ""]
+    for d in resmi.get("tcmb_duyurulari_7gun") or []:
+        oran = "; ".join(f"%{y['deger']:g}" for y in d.get("yuzdeler") or [] if y.get("deger") is not None)
+        L.append(f"- {d.get('tarih')} {d.get('duyuru_no') or ''} [{d.get('baslik')}]({d.get('link')}) · {d.get('teyit', d.get('durum'))}"
+                 + (f" · oranlar: {oran}" if oran else ""))
+    pf = resmi["politika_faizi"]
+    L += ["", "## Politika faizi", "",
+          f"- PPK son karar: {pf['ppk_son_karar']}" if pf["ppk_son_karar"] else "- PPK karar metni depoda yok",
+          f"- EVDS (aylık BIS serisi): {pf['evds_aylik']}", "",
+          "## İleri tarihli teyitsiz takvim maddeleri (haftalık bakım; bugünün açığı değil)", ""] + \
+        ([f"- {m}" for m in resmi.get("ileri_tarihli_teyitsiz_takvim") or []] or ["- (yok)"]) + ["", "## Çelişki kuralları", ""] + [f"- {k}" for k in CELISKI_KURALLARI] + \
+        ["", "Gözlem amaçlıdır, tavsiye değildir."]
+    open(os.path.join(a.cikti, "brifing_hazirlik.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
+    print(f"Tamam: {len(acik)} acik madde, {len(celiski)} celiski ({sum(c['durum'] == 'acik' for c in celiski)} acik)")
+
+
+if __name__ == "__main__":
+    main()
