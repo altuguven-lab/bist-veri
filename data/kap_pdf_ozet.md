@@ -1,11 +1,18 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-11-30 12:57 TR · durum OK · seçilen 2 · yeni 2 · hata 0
+Üretim: 2026-11-30 18:57 TR · durum OK · seçilen 9 · yeni 7 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 30.11.2026 18:17:25 | JCRAV,VESTL | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1703922) | Vestel Elektronik [kişi] Avrasya Derecelendirme Anonim Şirketi tarafından değerlendirilmiştir. Ayrıntılı bilgilere ekteki PDF dosyasından ulaşabilirsiniz. Kredi Derecelendirmesi | OK |
+| 30.11.2026 18:16:14 | JCRAV,HALKB,THL | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1703916) | [kişi] Avrasya Derecelendirme Anonim Şirketi tarafından değerlendirilmiştir. Ayrıntılı bilgilere ekteki PDF dosyasından ulaşabilirsiniz. Kredi Derecelendirmesi | OK |
+| 30.11.2026 18:15:19 | KCHOL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703912) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 30.11.2026 17:56:06 | AKBNK,AKFIS,AKSA,AKSEN,AKYHO,ALKLC,BIGEN,BIOEN,BRMEN,BTCIM,CCOLA,CEMAS,CEMTS,CITAS,DMRGD,DURKN,EFOR,EGEGY,ENKAI,EREGL,GESAN,HDFGS,HEKTS,HRKET,IHEVA,IHLAS,IHLGM,IHYAY,INFO,ISCTR,ISGYO,ISMEN,IZFAS,KLGYO,KOTON,LILAK,LOGO,MARMR,MAVI,MTRYO,ODAS,ORCAY,PETKM,SISE,SMRTG,TEHOL,TEKTU,TERA,TKFEN,TKNKA,TRENJ,TUPRS,YESIL | [SPK İşlem Yasağı Nedeniyle Pay Duyurusu](https://www.kap.org.tr/tr/Bildirim/1703880) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
+| 30.11.2026 16:47:52 |  | [Hak Kullanımı](https://www.kap.org.tr/tr/Bildirim/1703791) | - Hak Kullanımı | OK |
+| 30.11.2026 15:49:14 | EKGYO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703713) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 30.11.2026 13:59:32 | TCELL | [İhale Süreci / Sonucu](https://www.kap.org.tr/tr/Bildirim/1703624) | Şirketimiz Yönetim Kurulu, Türkiye Futbol Federasyonu tarafından 30 Kasım 2026 tarihinde (bugün) gerçekleştirilecek olan "TFF Süper Lig ve TFF 1. Lig Müsabakaları Yayın Hakları İhalesi" ("İşlem")'ne, bağlı ortaklıklarımı | OK |
 | 30.11.2026 11:31:29 | RYGYO,RYSAS | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703567) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 30.11.2026 08:58:05 | BORLS,DAGI,DHS,FORMT,GSIPD,MANAS,PETKM,PHN,PKART,PKZ,SAHOL,SKYLP | [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1703488) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 27.11.2026 18:27:44 | GARAN,TGB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703415) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
