@@ -28,12 +28,26 @@ jobs:
       - run: pip install feedparser==6.0.11 playwright==1.63.0 && python -m playwright install --with-deps chromium
       - name: Topla
         run: python tcmb_yayin.py
+      # 30.11 (paket62): TUIK takvimi brifinglerde her gun "teyitsiz" kaliyor; brifing ortami tuik.gov.tr'ye ulasamiyor.
+      # Actions'in ulasip ulasamadigini olcmek icin yalniz durum kodu okunur (icerik indirilmez). Sonuc sonraki pakette kullanilacak.
+      - name: TUIK erisim yoklamasi
+        if: always()
+        continue-on-error: true
+        run: |
+          mkdir -p data/tcmb_yayin_ham
+          {
+            echo "zaman_utc $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            for u in https://www.tuik.gov.tr/robots.txt https://data.tuik.gov.tr/ https://veriportali.tuik.gov.tr/; do
+              echo "$u $(curl -s -o /dev/null -m 20 -A 'Mozilla/5.0 (bist-veri arastirma botu)' -w '%{http_code}' "$u" || echo hata)"
+            done
+          } > data/tcmb_yayin_ham/tuik_yoklama.txt
+          cat data/tcmb_yayin_ham/tuik_yoklama.txt
       - name: Commit
         if: always()
         run: |
           git config user.name "tcmb-yayin-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/tcmb_yayin.json data/tcmb_yayin.md data/tcmb_yayin_ham 2>/dev/null || true
+          for f in data/tcmb_yayin.json data/tcmb_yayin.md data/tcmb_yayin_ham data/tcmb_duyuru.json data/tcmb_ppk.json; do if [ -e "$f" ]; then git add "$f"; fi; done
           git diff --staged --quiet && exit 0
           git commit -m "TCMB yayin $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
           for i in 1 2 3 4 5; do
