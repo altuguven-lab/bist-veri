@@ -94,6 +94,7 @@ DUYURU_JSON = "data/tcmb_duyuru.json"
 PPK_JSON = "data/tcmb_ppk.json"
 METIN_AKIS = ("Basin Duyurulari", "PPK Kararlari")
 AZAMI_YENI_SAYFA = 25
+AYRISTIRICI_SURUM = 2      # degisince eski kayitlar yeniden indirilir
 METIN_SINIR = 6000
 SAKLAMA_GUN = 120
 SAYI = r"(\d{1,3}(?:\.\d{3})*(?:,\d+)?|\d+(?:,\d+)?)"
@@ -106,21 +107,34 @@ def sayi_coz(s):
         return None
 
 
+def _uzun_satir(t, n=80):
+    return sum(1 for x in t.splitlines() if len(x) >= n)
+
+
 def sayfa_metni(ham, baslik):
-    """HTML -> duz metin. Gezinme/alt bilgi gurultusunu azaltmak icin baslik gecen yerden itibaren alinir."""
-    h = re.sub(r"(?is)<(script|style|noscript|header|footer|nav)[^>]*>.*?</\1>", " ", ham)
-    h = re.sub(r"(?i)<br\s*/?>|</p>|</li>|</h\d>|</tr>|</div>", "\n", h)
+    """HTML -> duz metin.
+    30.11 v2: ilk surum basligin SON gecisinden itibaren aliyordu; TCMB sayfasinda baslik erisilebilirlik menusunden
+    once tekrar geciyor ve icerik yerine menu metni alindi (279 karakter). Simdi <head> atilir, basligin her gecisi
+    icin sonraki 8000 karakter puanlanir (80+ karakterlik cumle satiri sayisi) ve en yuksek puanli bolum secilir.
+    Baslik hic bulunamazsa ya da hicbir bolumde cumle yoksa butun govdedeki uzun satirlar alinir."""
+    h = re.sub(r"(?is)<head\b.*?</head>", " ", ham)
+    h = re.sub(r"(?is)<(script|style|noscript|header|footer|nav|svg|button|select)[^>]*>.*?</\1>", " ", h)
+    h = re.sub(r"(?i)<br\s*/?>|</p>|</li>|</h\d>|</tr>|</div>|</td>", "\n", h)
     t = html.unescape(re.sub(r"<[^>]+>", " ", h))
     t = "\n".join(re.sub(r"[ \t\xa0]+", " ", x).strip() for x in t.splitlines())
     t = re.sub(r"\n{2,}", "\n", t).strip()
-    bas = 0
+    adaylar = []
     if baslik:
         anahtar = re.escape(baslik[:40]).replace(r"\ ", r"\s+")
-        bul = [m.start() for m in re.finditer(anahtar, t)]
-        if bul:
-            bas = bul[-1]          # sayfa basligi ve icerik basligi ikisi de olabilir; sonuncusu icerik basligidir
-    t = t[bas:]
-    for son in ("Sayfa Başı", "Bu sayfayı paylaş", "Paylaş\n", "© Türkiye Cumhuriyet Merkez Bankası", "İLGİLİ BAĞLANTILAR"):
+        for m in re.finditer(anahtar, t):
+            parca = t[m.start(): m.start() + 8000]
+            adaylar.append((_uzun_satir(parca[:4000]), m.start(), parca))
+    if adaylar and max(adaylar)[0] > 0:
+        t = max(adaylar, key=lambda x: (x[0], -x[1]))[2]
+    else:
+        t = "\n".join(x for x in t.splitlines() if len(x) >= 60)
+    for son in ("Sayfa Başı", "Bu sayfayı paylaş", "© Türkiye Cumhuriyet Merkez Bankası", "İLGİLİ BAĞLANTILAR",
+                "Erişilebilirlik Menüsü"):
         i = t.find(son)
         if i > 200:
             t = t[:i]
@@ -185,31 +199,38 @@ def duyuru_metinleri(yayin, simdi):
             continue
         anahtar = y["link"].replace("http://", "https://")
         eski = kay.get(anahtar)
+        if eski and eski.get("surum") != AYRISTIRICI_SURUM:
+            eski = None                                  # eski ayristiriciyla okunmus: yeniden indir
         if eski and eski.get("durum") == "OK":
             continue
         if eski and eski.get("deneme", 0) >= 3:
             continue
+        ppk_mi = y["akis"] == "PPK Kararlari" or bool(re.search(r"faiz oranlar[ıi]na ili[şs]kin", y["baslik"], re.I))
+        if not ppk_mi and (y.get("tarih") or "9") < sinir:
+            continue                                     # eski basin duyurusu: indirilmez (PPK gecmisi icin PPK indirilir)
         if yeni >= AZAMI_YENI_SAYFA:
             break
         no = re.search(r"\((\d{4}-\d{1,3})\)", y["baslik"])
         kayit = {"akis": y["akis"], "baslik": y["baslik"], "duyuru_no": no.group(1) if no else None,
                  "tarih": y.get("tarih"), "saat": y.get("saat"), "link": anahtar,
-                 "deneme": (eski or {}).get("deneme", 0) + 1, "cekim_utc": simdi.isoformat()}
+                 "deneme": (eski or {}).get("deneme", 0) + 1, "cekim_utc": simdi.isoformat(), "surum": AYRISTIRICI_SURUM}
         try:
             r = urllib.request.Request(anahtar, headers={"User-Agent": UA, "Accept": "text/html,*/*"})
             with urllib.request.urlopen(r, timeout=40) as yy:
                 ham = yy.read().decode("utf-8", errors="replace")
             metin = sayfa_metni(ham, y["baslik"])
             kayit["metin_karakter"] = len(metin)
-            if len(metin) < 150:
+            os.makedirs("data/tcmb_yayin_ham", exist_ok=True)
+            if yeni == 0:   # ayristirici bakimi icin her calismada ilk sayfanin ham HTML'i (kamuya acik resmi sayfa)
+                open("data/tcmb_yayin_ham/son_duyuru.html", "w", encoding="utf-8").write(ham[:400000])
+            if len(metin) < 300 or _uzun_satir(metin) == 0:
                 kayit["durum"] = "METIN_YETERSIZ"
-                os.makedirs("data/tcmb_yayin_ham", exist_ok=True)
-                open("data/tcmb_yayin_ham/son_yetersiz_duyuru.html", "w", encoding="utf-8").write(ham[:300000])
+                open("data/tcmb_yayin_ham/son_yetersiz_duyuru.html", "w", encoding="utf-8").write(ham[:400000])
             else:
                 kayit["durum"] = "OK"
             kayit["metin"] = metin[:METIN_SINIR]
             kayit["alanlar"] = alanlar_cikar(metin)
-            if y["akis"] == "PPK Kararlari" or re.search(r"faiz oranlar[ıi]na ili[şs]kin", y["baslik"], re.I):
+            if ppk_mi:
                 k = ppk_karar_cikar(metin)
                 if k:
                     kayit["ppk"] = k | gecelik_cikar(metin)
@@ -221,7 +242,15 @@ def duyuru_metinleri(yayin, simdi):
             kayit["hata"] = str(e)[:200]
             hata += 1
         kay[anahtar] = kayit
-    kay = {k: v for k, v in kay.items() if (v.get("tarih") or "9") >= sinir}
+    # Saklama: basin duyurulari 120 gun; PPK kayitlari tutulur (karar gecmisi; eski olanlarin metni kisaltilir)
+    yeni_kay = {}
+    for k, v in kay.items():
+        if (v.get("tarih") or "9") >= sinir:
+            yeni_kay[k] = v
+        elif v.get("ppk") or "PPK" in (v.get("akis") or ""):
+            v["metin"] = (v.get("metin") or "")[:1500]
+            yeni_kay[k] = v
+    kay = yeni_kay
     json.dump({"uretim_utc": simdi.isoformat(), "kaynak": "tcmb.gov.tr basin duyurusu ve PPK sayfalari (birincil)",
                "not": "Metin 6000 karakterle sinirli; alanlar metinde gecen ifadelerdir, yorum degildir. Salt veri, tavsiye degildir.",
                "kayitlar": dict(sorted(kay.items(), key=lambda kv: (kv[1].get("tarih") or "", kv[1].get("saat") or ""), reverse=True))},
