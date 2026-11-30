@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-11-30 08:43
+# Kurum taramasi - 2026-11-30 12:44
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -10,7 +10,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-11-27 | 2 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-11-24 | 1 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-11-04 | 0 |
-| KAP arsivi | **OK** | 2026-11-29 | 69 kurum bildirimi |
+| KAP arsivi | **OK** | 2026-11-30 | 74 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -37,6 +37,11 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## KAP: kurum bildirimleri (SPK, BIST, Takasbank, MKK, KAP)
 
+- 30.11.2026 10:24:56 BORSA İSTANBUL A.Ş. - [VİOP Son İşlem Günü ve Vade Sonu Duyuruları](https://www.kap.org.tr/tr/Bildirim/1703548) VİOP Son İşlem Günü ve Vade Sonu Duyuruları
+- 30.11.2026 09:41:11 BORSA İSTANBUL A.Ş. - [Kod Değişikliği](https://www.kap.org.tr/tr/Bildirim/1703523) İşlem Kodu Değişen Girişim Sermayesi Yatırım Fonu Katılma Belgeleri
+- 30.11.2026 09:20:02 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1703504) Hak Kullanımı
+- 30.11.2026 08:58:17 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1703489) Yatırım Fonlarına İlişkin Rehberin 9.8. maddesi gereğince yapılan açıklama
+- 30.11.2026 08:58:05 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1703488) Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama
 - **[KRITIK]** 28.11.2026 00:32:02 KAMUYU AYDINLATMA PLATFORMU - [Sermaye Piyasası Kurulu Tedbir Kararı](https://www.kap.org.tr/tr/Bildirim/1703474) Sermaye Piyasası Kurulu Tedbir Kararı
 - 28.11.2026 00:00:41 SERMAYE PİYASASI KURULU - [SPK Bülteni](https://www.kap.org.tr/tr/Bildirim/1703473) SPK BÜLTENİ
 - 27.11.2026 18:59:26 BORSA İSTANBUL A.Ş. - [Pazar Değişikliği](https://www.kap.org.tr/tr/Bildirim/1703440) Payların Yakın İzleme Pazarına Alınması
@@ -72,11 +77,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 25.11.2026 17:44:39 MERKEZİ KAYIT KURULUŞU A.Ş. - [Merkezi Kayıt Kuruluşu A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1702602) Gerçekleşmeyen İtfa/Kupon/Getiri Ödemesi
 - **[KRITIK]** 25.11.2026 17:33:58 BORSA İSTANBUL A.Ş. - [İşlem İptali](https://www.kap.org.tr/tr/Bildirim/1702580) BAP İşlem İptali
 - **[KRITIK]** 25.11.2026 17:08:23 MERKEZİ KAYIT KURULUŞU A.Ş. - [SPK İşlem Yasağı Nedeniyle Pay Duyurusu](https://www.kap.org.tr/tr/Bildirim/1702557) SPK İşlem Yasağı Nedeniyle Pay Duyurusu
-- 25.11.2026 16:35:43 MERKEZİ KAYIT KURULUŞU A.Ş. - [Borsada İşlem Gören Tipe Dönüşüm Duyurusu](https://www.kap.org.tr/tr/Bildirim/1702515) DÖNÜŞÜM
-- **[KRITIK]** 25.11.2026 16:14:29 BORSA İSTANBUL A.Ş. - [VİOP İşlem İptali Duyuruları](https://www.kap.org.tr/tr/Bildirim/1702488) VİOP İşlem İptali Duyuruları
-- 25.11.2026 15:57:13 KAMUYU AYDINLATMA PLATFORMU - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1702465) Özel Durum Açıklaması (Genel)
-- **[KRITIK]** 25.11.2026 13:54:54 BORSA İSTANBUL A.Ş. - [VİOP İşlem İptali Duyuruları](https://www.kap.org.tr/tr/Bildirim/1702335) VİOP İşlem İptali Duyuruları
-- 25.11.2026 10:22:43 MERKEZİ KAYIT KURULUŞU A.Ş. - [Merkezi Kayıt Kuruluşu A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1702207) Hak Kullanım İşlemleri
 
 ## KAP: tasfiye / tedbir / kayyum gecen diger bildirimler
 
@@ -127,15 +127,36 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Takvim (bugun-1 .. +14 gun)
 
+- 2026-11-30 10:00 TUIK Dis Ticaret Istatistikleri (Ekim) ve Isgucu Istatistikleri (Ekim) (TEYITSIZ)
 - 2026-11-30 saat ? MSCI Kasim 2026 endeks incelemesi degisiklikleri kapanista yururluk (SAHOL ve ASTOR MSCI Turkey'den Small Cap'e; Small Cap'ten 18 hisse cikiyor) (teyitli)
+- 2026-12-01 10:00 TUIK 3. ceyrek GSYH (TEYITSIZ)
+- 2026-12-01 10:00 ISO Turkiye Imalat PMI (Kasim) (TEYITSIZ)
+- 2026-12-01 18:00 ABD ISM Imalat PMI (Kasim) (TEYITSIZ)
+- 2026-12-01 18:00 ABD JOLTS (Ekim) (teyitli)
+- 2026-12-02 16:15 ABD ADP istihdam (Kasim) (TEYITSIZ)
+- 2026-12-03 10:00 TUIK TUFE ve Yi-UFE (Kasim) (TEYITSIZ)
 - 2026-12-03 10:00 TUIK TUFE (tahmini tarih) (TEYITSIZ)
 - 2026-12-03 16:30 ABD haftalik issizlik basvurulari (kurala gore)
+- 2026-12-03 18:00 ABD ISM Hizmet PMI (Kasim) (TEYITSIZ)
+- 2026-12-04 16:30 ABD Kasim istihdam raporu (Employment Situation) (teyitli)
+- 2026-12-07 saat ? HMB ihaleleri: 14 ay kuponsuz (ilk ihrac, itfa 09.02.2028) ve 4 yil sabit kuponlu (yeniden ihrac, itfa 16.04.2031); valor 09.12 (teyitli)
+- 2026-12-08 16:30 ABD dis ticaret (Ekim, BEA) (teyitli)
+- 2026-12-08 saat ? HMB ihaleleri: 4 yil TLREF'e endeksli (itfa 11.09.2030) ve 8 yil sabit kuponlu (itfa 27.09.2034); valor 09.12 (teyitli)
 - 2026-12-09 21:00 Fed FOMC faiz karari (teyitli)
+- 2026-12-09 22:00 Fed FOMC karari (toplanti 8-9.12; basin toplantisi 22:30) (teyitli)
 - 2026-12-10 14:00 TCMB PPK faiz karari (teyitli)
+- 2026-12-10 16:30 ABD TUFE (Kasim) (teyitli)
 - 2026-12-10 16:30 ABD haftalik issizlik basvurulari (kurala gore)
 
 ## Kontrol edilemeyenler
 
+- takvim: 2026-11-30 TUIK Dis Ticaret Istatistikleri (Ekim) ve Isgucu Istatistikleri (Ekim) - birincil kaynakla teyit edilmedi
+- takvim: 2026-12-01 TUIK 3. ceyrek GSYH - birincil kaynakla teyit edilmedi
+- takvim: 2026-12-01 ISO Turkiye Imalat PMI (Kasim) - birincil kaynakla teyit edilmedi
+- takvim: 2026-12-01 ABD ISM Imalat PMI (Kasim) - birincil kaynakla teyit edilmedi
+- takvim: 2026-12-02 ABD ADP istihdam (Kasim) - birincil kaynakla teyit edilmedi
+- takvim: 2026-12-03 TUIK TUFE ve Yi-UFE (Kasim) - birincil kaynakla teyit edilmedi
 - takvim: 2026-12-03 TUIK TUFE (tahmini tarih) - birincil kaynakla teyit edilmedi
+- takvim: 2026-12-03 ABD ISM Hizmet PMI (Kasim) - birincil kaynakla teyit edilmedi
 
 Gozlem amaclidir, tavsiye degildir.

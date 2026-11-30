@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2026-11-30T05:43:36.885494+00:00",
- "uretim_tr": "2026-11-30 08:43",
+ "uretim_utc": "2026-11-30T09:44:02.605088+00:00",
+ "uretim_tr": "2026-11-30 12:44",
  "pencere_gun": 7,
  "not": "Salt veri toplama; tavsiye degildir. Brifing bu dosyayi kurum_kumesi.json ile birlikte okur. Durumu OK olmayan kaynak icin 'yok' denmez.",
  "kaynaklar": [
@@ -10,7 +10,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-11-27",
-   "kontrol_tr": "2026-11-30 08:43",
+   "kontrol_tr": "2026-11-30 12:43",
    "son_7_gun": [
     {
      "tarih": "2026-11-27",
@@ -82,7 +82,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-11-27",
-   "kontrol_tr": "2026-11-30 08:43",
+   "kontrol_tr": "2026-11-30 12:43",
    "son_7_gun": [
     {
      "tarih": "2026-11-27",
@@ -166,7 +166,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-11-24",
-   "kontrol_tr": "2026-11-30 08:43",
+   "kontrol_tr": "2026-11-30 12:43",
    "son_7_gun": [
     {
      "tarih": "2026-11-24",
@@ -181,14 +181,69 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-11-04",
-   "kontrol_tr": "2026-11-30 08:43",
+   "kontrol_tr": "2026-11-30 12:44",
    "son_7_gun": []
   }
  ],
  "kap": {
-  "arsiv_son_gun": "2026-11-29",
+  "arsiv_son_gun": "2026-11-30",
   "arsiv_durum": "OK",
   "kurum_bildirimleri": [
+   {
+    "gun": "2026-11-30",
+    "zaman": "30.11.2026 10:24:56",
+    "kurum": "BORSA İSTANBUL A.Ş.",
+    "konu": "VİOP Son İşlem Günü ve Vade Sonu Duyuruları",
+    "ozet": "VİOP Son İşlem Günü ve Vade Sonu Duyuruları",
+    "kod": "",
+    "ilgili": "",
+    "kritik": false,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1703548"
+   },
+   {
+    "gun": "2026-11-30",
+    "zaman": "30.11.2026 09:41:11",
+    "kurum": "BORSA İSTANBUL A.Ş.",
+    "konu": "Kod Değişikliği",
+    "ozet": "İşlem Kodu Değişen Girişim Sermayesi Yatırım Fonu Katılma Belgeleri",
+    "kod": "",
+    "ilgili": "IPBIR",
+    "kritik": false,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1703523"
+   },
+   {
+    "gun": "2026-11-30",
+    "zaman": "30.11.2026 09:20:02",
+    "kurum": "BORSA İSTANBUL A.Ş.",
+    "konu": "BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu",
+    "ozet": "Hak Kullanımı",
+    "kod": "",
+    "ilgili": "DESA",
+    "kritik": false,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1703504"
+   },
+   {
+    "gun": "2026-11-30",
+    "zaman": "30.11.2026 08:58:17",
+    "kurum": "KAMUYU AYDINLATMA PLATFORMU",
+    "konu": "Kamuyu Aydınlatma Platformu Duyurusu",
+    "ozet": "Yatırım Fonlarına İlişkin Rehberin 9.8. maddesi gereğince yapılan açıklama",
+    "kod": "",
+    "ilgili": "DOL, EPC, EPJ, FPK, IST, IZS, KTI, MLT, MPE, NBZ, NME, NZT, OKP, PIP, TLE, ZMT",
+    "kritik": false,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1703489"
+   },
+   {
+    "gun": "2026-11-30",
+    "zaman": "30.11.2026 08:58:05",
+    "kurum": "KAMUYU AYDINLATMA PLATFORMU",
+    "konu": "Kamuyu Aydınlatma Platformu Duyurusu",
+    "ozet": "Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama",
+    "kod": "",
+    "ilgili": "BORLS, DAGI, DHS, FORMT, GSIPD, MANAS, PETKM, PHN, PKART, PKZ, SAHOL, SKYLP",
+    "kritik": false,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1703488"
+   },
    {
     "gun": "2026-11-28",
     "zaman": "28.11.2026 00:32:02",
@@ -1086,7 +1141,7 @@
    }
   ],
   "rutin_sayim": {
-   "Pay Alım Satım Bildirimi": 80,
+   "Pay Alım Satım Bildirimi": 95,
    "Borçlanma Araçları, Yatırım Fonları ve Varant İtfa/Kupon/Getiri/ Nakdi Uzlaşı Ödeme İşlemleri": 5,
    "Takasbank Ödünç Pay Piyasası Günlük Bülten": 5,
    "Hak Kullanımı": 5,
@@ -1542,8 +1597,16 @@
  },
  "takvim": {
   "durum": "OK",
-  "dosya_guncelleme": "2026-11-26",
+  "dosya_guncelleme": "2026-11-28",
   "olaylar": [
+   {
+    "tarih": "2026-11-30",
+    "saat_tr": "10:00",
+    "olay": "TUIK Dis Ticaret Istatistikleri (Ekim) ve Isgucu Istatistikleri (Ekim)",
+    "teyit": "bekliyor",
+    "kaynak": null,
+    "aciklama": "◐ foreks (TUIK 2026 takvimi haberi). TUIK sayfasi 28.11'de acilamadi (robots.txt okunamadi). Saat teyitsiz."
+   },
    {
     "tarih": "2026-11-30",
     "saat_tr": null,
@@ -1551,6 +1614,54 @@
     "teyit": "birincil",
     "kaynak": "https://www.msci.com/downloads/web/msci-com/indexes/quarterly-index-review/insights-from-msci-november-2026-index-review.pdf",
     "aciklama": "MSCI: 'implemented ... as of the close of November 30, 2026' (birincil). Turkiye freeze bu incelemede ilk kez uygulandi. Hisse bazli ayrinti (SAHOL, ASTOR, 18 cikarma) ◐ CNBC-e 12.11.2026: https://www.cnbce.com/borsa/mscidan-turkiye-karari-sabanci-holding-ve-astorun-endeksi-degisti-18-hisse-cikarildi-h41619 ."
+   },
+   {
+    "tarih": "2026-12-01",
+    "saat_tr": "10:00",
+    "olay": "TUIK 3. ceyrek GSYH",
+    "teyit": "bekliyor",
+    "kaynak": null,
+    "aciklama": "◐ foreks. TUIK birincil acilamadi (28.11). Saat teyitsiz."
+   },
+   {
+    "tarih": "2026-12-01",
+    "saat_tr": "10:00",
+    "olay": "ISO Turkiye Imalat PMI (Kasim)",
+    "teyit": "bekliyor",
+    "kaynak": "https://pmi.spglobal.com/Public/Release/ReleaseDates",
+    "aciklama": "S&P Global takvim sayfasinda Aralik gorunmedi (28.11); 'ayin ilk is gunu' cikarimi."
+   },
+   {
+    "tarih": "2026-12-01",
+    "saat_tr": "18:00",
+    "olay": "ABD ISM Imalat PMI (Kasim)",
+    "teyit": "bekliyor",
+    "kaynak": "https://www.ismworld.org",
+    "aciklama": "ISM: 'first business day of the month at 10:00 a.m.' (ET). TR = ET+8 (kis). Kural birincil sayfada goruldu; bu ayin tarihi sayfada gorulmedi."
+   },
+   {
+    "tarih": "2026-12-01",
+    "saat_tr": "18:00",
+    "olay": "ABD JOLTS (Ekim)",
+    "teyit": "birincil",
+    "kaynak": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+    "aciklama": "BLS: 'Tue, Dec 1, 10:00 AM JOLTS for October 2026'."
+   },
+   {
+    "tarih": "2026-12-02",
+    "saat_tr": "16:15",
+    "olay": "ABD ADP istihdam (Kasim)",
+    "teyit": "bekliyor",
+    "kaynak": null,
+    "aciklama": "ADP sayfasi bos geldi (28.11); gun/saat olagan duzene gore."
+   },
+   {
+    "tarih": "2026-12-03",
+    "saat_tr": "10:00",
+    "olay": "TUIK TUFE ve Yi-UFE (Kasim)",
+    "teyit": "bekliyor",
+    "kaynak": null,
+    "aciklama": "◐ Milliyet Uzmanpara ve Endeks24: '3 Aralik 2026 saat 10:00'. TUIK UVYT PDF 28.11'de acilamadi (robots.txt okunamadi)."
    },
    {
     "tarih": "2026-12-03",
@@ -1569,12 +1680,60 @@
     "aciklama": "DOL bulteni: 'EMBARGOED UNTIL 8:30 A.M. (Eastern) Thursday' (19.11 goruldu). Resmi tatil haftalarinda gun kayabilir."
    },
    {
+    "tarih": "2026-12-03",
+    "saat_tr": "18:00",
+    "olay": "ABD ISM Hizmet PMI (Kasim)",
+    "teyit": "bekliyor",
+    "kaynak": "https://www.ismworld.org",
+    "aciklama": "ISM: 'third business day ... 10:00 a.m.' (ET). Kural birincil sayfada goruldu; bu ayin tarihi sayfada gorulmedi."
+   },
+   {
+    "tarih": "2026-12-04",
+    "saat_tr": "16:30",
+    "olay": "ABD Kasim istihdam raporu (Employment Situation)",
+    "teyit": "birincil",
+    "kaynak": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+    "aciklama": "BLS: 'Fri, Dec 4, 8:30 AM Employment Situation for November 2026'."
+   },
+   {
+    "tarih": "2026-12-07",
+    "saat_tr": null,
+    "olay": "HMB ihaleleri: 14 ay kuponsuz (ilk ihrac, itfa 09.02.2028) ve 4 yil sabit kuponlu (yeniden ihrac, itfa 16.04.2031); valor 09.12",
+    "teyit": "birincil",
+    "kaynak": "https://ms.hmb.gov.tr/uploads/2026/10/Tr11-Kasim-2026-Ocak-2027-Ic-Borclanma-Stratejisi-14f1e8a35cf73f7b.pdf",
+    "aciklama": "HMB Kasim 2026-Ocak 2027 Ic Borclanma Stratejisi."
+   },
+   {
+    "tarih": "2026-12-08",
+    "saat_tr": "16:30",
+    "olay": "ABD dis ticaret (Ekim, BEA)",
+    "teyit": "birincil",
+    "kaynak": "https://www.bea.gov/news/schedule",
+    "aciklama": "BEA takvimi."
+   },
+   {
+    "tarih": "2026-12-08",
+    "saat_tr": null,
+    "olay": "HMB ihaleleri: 4 yil TLREF'e endeksli (itfa 11.09.2030) ve 8 yil sabit kuponlu (itfa 27.09.2034); valor 09.12",
+    "teyit": "birincil",
+    "kaynak": "https://ms.hmb.gov.tr/uploads/2026/10/Tr11-Kasim-2026-Ocak-2027-Ic-Borclanma-Stratejisi-14f1e8a35cf73f7b.pdf",
+    "aciklama": "Ayni PDF."
+   },
+   {
     "tarih": "2026-12-09",
     "saat_tr": "21:00",
     "olay": "Fed FOMC faiz karari",
     "teyit": "birincil",
     "kaynak": "TCMB: tcmb.gov.tr/Takvim | Fed: federalreserve.gov/monetarypolicy/fomccalendars.htm",
     "aciklama": "makro_takvim.json, dogrulama 2026-11-20"
+   },
+   {
+    "tarih": "2026-12-09",
+    "saat_tr": "22:00",
+    "olay": "Fed FOMC karari (toplanti 8-9.12; basin toplantisi 22:30)",
+    "teyit": "birincil",
+    "kaynak": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+    "aciklama": "Fed: 'FOMC Meeting Dec. 8-9, 2:00 p.m.' ET = 22:00 TR (kis saati). makro_takvim.json notundaki 21:00 yaz saatine gore; celisiyor."
    },
    {
     "tarih": "2026-12-10",
@@ -1587,6 +1746,14 @@
    {
     "tarih": "2026-12-10",
     "saat_tr": "16:30",
+    "olay": "ABD TUFE (Kasim)",
+    "teyit": "birincil",
+    "kaynak": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+    "aciklama": "BLS Aralik takvimi."
+   },
+   {
+    "tarih": "2026-12-10",
+    "saat_tr": "16:30",
     "olay": "ABD haftalik issizlik basvurulari",
     "teyit": "kural",
     "kaynak": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261561.pdf",
@@ -1595,17 +1762,80 @@
   ],
   "teyitsiz": [
    {
+    "tarih": "2026-11-30",
+    "saat_tr": "10:00",
+    "olay": "TUIK Dis Ticaret Istatistikleri (Ekim) ve Isgucu Istatistikleri (Ekim)",
+    "teyit": "bekliyor",
+    "kaynak": null,
+    "aciklama": "◐ foreks (TUIK 2026 takvimi haberi). TUIK sayfasi 28.11'de acilamadi (robots.txt okunamadi). Saat teyitsiz."
+   },
+   {
+    "tarih": "2026-12-01",
+    "saat_tr": "10:00",
+    "olay": "TUIK 3. ceyrek GSYH",
+    "teyit": "bekliyor",
+    "kaynak": null,
+    "aciklama": "◐ foreks. TUIK birincil acilamadi (28.11). Saat teyitsiz."
+   },
+   {
+    "tarih": "2026-12-01",
+    "saat_tr": "10:00",
+    "olay": "ISO Turkiye Imalat PMI (Kasim)",
+    "teyit": "bekliyor",
+    "kaynak": "https://pmi.spglobal.com/Public/Release/ReleaseDates",
+    "aciklama": "S&P Global takvim sayfasinda Aralik gorunmedi (28.11); 'ayin ilk is gunu' cikarimi."
+   },
+   {
+    "tarih": "2026-12-01",
+    "saat_tr": "18:00",
+    "olay": "ABD ISM Imalat PMI (Kasim)",
+    "teyit": "bekliyor",
+    "kaynak": "https://www.ismworld.org",
+    "aciklama": "ISM: 'first business day of the month at 10:00 a.m.' (ET). TR = ET+8 (kis). Kural birincil sayfada goruldu; bu ayin tarihi sayfada gorulmedi."
+   },
+   {
+    "tarih": "2026-12-02",
+    "saat_tr": "16:15",
+    "olay": "ABD ADP istihdam (Kasim)",
+    "teyit": "bekliyor",
+    "kaynak": null,
+    "aciklama": "ADP sayfasi bos geldi (28.11); gun/saat olagan duzene gore."
+   },
+   {
+    "tarih": "2026-12-03",
+    "saat_tr": "10:00",
+    "olay": "TUIK TUFE ve Yi-UFE (Kasim)",
+    "teyit": "bekliyor",
+    "kaynak": null,
+    "aciklama": "◐ Milliyet Uzmanpara ve Endeks24: '3 Aralik 2026 saat 10:00'. TUIK UVYT PDF 28.11'de acilamadi (robots.txt okunamadi)."
+   },
+   {
     "tarih": "2026-12-03",
     "saat_tr": "10:00",
     "olay": "TUIK TUFE (tahmini tarih)",
     "teyit": "bekliyor",
     "kaynak": null,
     "aciklama": "Kural: takip eden ayin normalde 3'u, saat 10:00 TSI - ama hafta sonu/resmi tatile denk gelirse ilk uygun is gunune kayar (ornek: Mayis verisi 3'u degil 5 Haziran'da acikladi). tuik_enflasyon_tahmini listesi bu yuzden KESIN degil - her ay yaklasirken TUIK'in resmi 'Ulusal Veri Yayimlama Takvimi' ile teyit edilmeli."
+   },
+   {
+    "tarih": "2026-12-03",
+    "saat_tr": "18:00",
+    "olay": "ABD ISM Hizmet PMI (Kasim)",
+    "teyit": "bekliyor",
+    "kaynak": "https://www.ismworld.org",
+    "aciklama": "ISM: 'third business day ... 10:00 a.m.' (ET). Kural birincil sayfada goruldu; bu ayin tarihi sayfada gorulmedi."
    }
   ],
   "uyari": null
  },
  "kontrol_edilemeyenler": [
-  "takvim: 2026-12-03 TUIK TUFE (tahmini tarih) - birincil kaynakla teyit edilmedi"
+  "takvim: 2026-11-30 TUIK Dis Ticaret Istatistikleri (Ekim) ve Isgucu Istatistikleri (Ekim) - birincil kaynakla teyit edilmedi",
+  "takvim: 2026-12-01 TUIK 3. ceyrek GSYH - birincil kaynakla teyit edilmedi",
+  "takvim: 2026-12-01 ISO Turkiye Imalat PMI (Kasim) - birincil kaynakla teyit edilmedi",
+  "takvim: 2026-12-01 ABD ISM Imalat PMI (Kasim) - birincil kaynakla teyit edilmedi",
+  "takvim: 2026-12-02 ABD ADP istihdam (Kasim) - birincil kaynakla teyit edilmedi",
+  "takvim: 2026-12-03 TUIK TUFE ve Yi-UFE (Kasim) - birincil kaynakla teyit edilmedi",
+  "takvim: 2026-12-03 TUIK TUFE (tahmini tarih) - birincil kaynakla teyit edilmedi",
+  "takvim: 2026-12-03 ABD ISM Hizmet PMI (Kasim) - birincil kaynakla teyit edilmedi"
  ]
 }
