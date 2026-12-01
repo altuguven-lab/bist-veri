@@ -8,6 +8,10 @@ data/kap_pdf_ozet.json'a yazilir; brifing ozeti depodan (✅) okur.
 Kapsam (gunde birkac on bildirim, en fazla AZAMI_PDF):
   - BIST 100 sirketlerinin (config/bist100_uyeler.txt) ONEMLI konulu kendi bildirimleri (ONEMLI_SIRKET).
   - Kurum bildirimleri (Borsa Istanbul, KAP, MKK, SPK) icinde ONEMLI_KURUM konulari.
+  - 01.12 (teyitsiz azaltma): config/kurum_izleme.yml'deki izlenen kodlar BIST 100 disinda olsa da kapsanir
+    (TRHOL islem sirasi kapatma, KARTN temerrut gibi bildirimler oglen brifinginde "icerik okunamadi" kaliyordu).
+    KRITIK kurum konulari (islem sirasi kapatma/acma, temerrut, gerceklesmeyen itfa/kupon, tedbir, islem yasagi,
+    kayyum, tasfiye) BIST 100 uyeligine bakilmadan alinir; bunlar once siralanir.
   Rutin bildirimler (pay geri alim, faiz iceren arac, piyasa yapicilik, genel bilgi formu, varant, devre kesici)
   alinmaz; bunlarin KAP ozet satiri zaten arsivde var.
 
@@ -45,14 +49,18 @@ ONEMLI_SIRKET = r"Özel Durum Açıklaması|Kredi Derecelendirme|Kar Payı|Ortak
                 r"Ödenmeyen|Temerrüt|Konkordato|İflas|Tasfiye|Kayyum|Kayyım|Borsada İşlem Görmeye"
 ONEMLI_KURUM = r"Hak Kullanımı|Pazar Değişikliği|İşlem Sırası|Alım Satım Sistemi Duyurusu|Fiili Dolaşım|" \
                r"Borsa İstanbul A\.Ş\. Duyurusu|Kamuyu Aydınlatma Platformu Duyurusu|Merkezi Kayıt Kuruluşu A\.Ş\. Duyurusu|" \
-               r"Tedbir Kararı|İşlem Yasağı|Kayyum|Kayyım|Tasfiye|Volatilite|Devre Kesici Kural|Brüt Takas|Kredili İşlem|Açığa Satış"
+               r"Tedbir Kararı|İşlem Yasağı|Kayyum|Kayyım|Tasfiye|Volatilite|Devre Kesici Kural|Brüt Takas|Kredili İşlem|Açığa Satış|" \
+               r"Temerrüt|Gerçekleşmeyen İtfa|Kupon|Getiri Ödemesi"
+# 01.12: uyelikten bagimsiz alinan kurum konulari (piyasa disi kalma, odeme/teslim sorunu, hukuki tedbir)
+KRITIK_KURUM = r"İşlem Sırası|Sırasının İşleme|Temerrüt|Gerçekleşmeyen İtfa|Kupon|Getiri Ödemesi|Tedbir Kararı|İşlem Yasağı|" \
+               r"Kayyum|Kayyım|Tasfiye"
 KISI_ICEREN = r"Tedbir Kararı|İşlem Yasağı|Pay Alım Satım|Yönetim Kurulu|Görev Değişikliği|Atama|Genel Müdür|İstifa|" \
               r"Dava|12-\(4\)|Kamuyu Aydınlatma Platformu Duyurusu|Merkezi Kayıt Kuruluşu A\.Ş\. Duyurusu"
 # 26.11 (bagimsiz inceleme): ad maskeleme her kalibi yakalamiyor. Bu yuzden METIN yalniz kisi icermesi beklenmeyen
 # konularda saklanir (beyaz liste); digerlerinde yalniz yapilandirilmis alanlar ve kodlar tutulur.
 METIN_GUVENLI = r"Hak Kullanım|Kredi Derecelendirme|Kar Payı|Yeni İş İlişkisi|İhale Süreci|Finansal Duran Varlık|" \
                 r"Maddi Duran Varlık|Sermaye Artırım|Pazar Değişikliği|İşlem Sırası|Fiili Dolaşım|Volatilite|" \
-                r"Birleşme|Bölünme|Borsada İşlem Görmeye"
+                r"Birleşme|Bölünme|Borsada İşlem Görmeye|Temerrüt|Gerçekleşmeyen İtfa"
 AZAMI_SAYFA = 3          # uzun belgelerde yalniz ilk sayfalar ayristirilir
 AZAMI_DENEME = 3         # basarisiz bir bildirim en fazla bu kadar yeniden denenir
 ARDISIK_HATA_SINIR = 5   # art arda bu kadar hata -> calisma durur (site geneli engel olabilir)
@@ -71,6 +79,15 @@ def evren():
         return {l.strip() for l in open("config/bist100_uyeler.txt", encoding="utf-8")
                 if l.strip() and not l.startswith("#")}
     except OSError:
+        return set()
+
+
+def izlenen_kodlar(yol="config/kurum_izleme.yml"):
+    """01.12: kurum izleme listesindeki borsa kodlari (kurum_taramasi.izleme_yukle ile ayni kaynak)."""
+    try:
+        return set(kt.izleme_yukle(yol)[1])
+    except Exception as e:
+        print(f"UYARI: izleme listesi okunamadi: {e}", file=sys.stderr)
         return set()
 
 
@@ -93,21 +110,27 @@ def arsiv_bildirimleri(bugun):
     return out
 
 
-def sec(bildirimler, uy):
-    """(oncelik, bildirim, tur) listesi. Oncelik: kurum > BIST100 sirket."""
+def sec(bildirimler, uy, izlenen=frozenset()):
+    """(oncelik, bildirim, tur) listesi. Oncelik: kritik kurum > kurum > BIST100/izlenen sirket.
+    01.12: izlenen kodlar (kurum_izleme.yml) BIST 100 uyeleri gibi kapsanir; KRITIK_KURUM konulari uyelikten
+    bagimsiz alinir (ör. BIST 100 disindaki TRHOL'un islem sirasi kapatma bildirimi)."""
     secilen = []
+    kapsam = set(uy) | set(izlenen)
     for b in bildirimler:
         konu = b.get("subject") or ""
         tam = f"{konu} {b.get('summary') or ''}"        # kurum bildiriminde asil konu ozet satirinda (ör. "Hak Kullanımı")
         kod = kodlar_of(b)
         if not b.get("stockCodes") or b.get("kapTitle", "").startswith(("BORSA İSTANBUL", "KAMUYU AYDINLATMA", "MERKEZİ KAYIT",
-                                                         "SERMAYE PİYASASI KURULU")):
+                                                         "SERMAYE PİYASASI KURULU", "İSTANBUL TAKAS")):
             # piyasa geneli (kodsuz) ya da BIST 100 sirketini ilgilendiren kurum bildirimleri; devre kesici ve
             # islem iptali bildirimleri rutin (KAP ozet satiri yeterli)
-            if re.search(ONEMLI_KURUM, tam, re.I) and (not kod or set(kod) & uy) \
-                    and not re.search(r"Devre Kesici Bildirimi|VİOP İşlem İptal|^İşlem İptali", konu, re.I):
+            if re.search(r"Devre Kesici Bildirimi|VİOP İşlem İptal|^İşlem İptali", konu, re.I):
+                continue
+            if re.search(KRITIK_KURUM, tam, re.I):
+                secilen.append((-1, b, "kurum"))
+            elif re.search(ONEMLI_KURUM, tam, re.I) and (not kod or set(kod) & kapsam):
                 secilen.append((0, b, "kurum"))
-        elif set(kod) & uy and re.search(ONEMLI_SIRKET, konu, re.I):
+        elif set(kod) & kapsam and re.search(ONEMLI_SIRKET, konu, re.I):
             secilen.append((1, b, "sirket"))
     secilen.sort(key=lambda x: (x[0], -(x[1].get("disclosureIndex") or 0)))
     return secilen
@@ -231,7 +254,7 @@ def main():
 
     kayit = {k: v for k, v in kayit.items() if gun_of(v) >= sinir or (gun_of(v) == "9999" and (v.get("ilk_gorulme") or "9") >= sinir)}
 
-    secilen = sec(arsiv_bildirimleri(bugun), evren())
+    secilen = sec(arsiv_bildirimleri(bugun), evren(), izlenen_kodlar())
     robots = None
     indirilen = hata = ardisik = 0
     for _, b, tur in secilen:

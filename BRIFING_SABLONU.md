@@ -1,4 +1,4 @@
-# Brifing şablonu (18.11.2026; 19.11, 20.11, 26.11, 30.11, 01.12 ve 01.12-paket64 güncellemeleri)
+# Brifing şablonu (18.11.2026; 19.11, 20.11, 26.11, 30.11, 01.12, 01.12-paket64 ve 01.12-teyitsiz güncellemeleri)
 
 **Neden:**
 - **18.11:** Açılmamış kaynaklar için "yeni duyuru görmedim" yazıldı.
@@ -6,6 +6,8 @@
 - **26.11:** "Teyit edilemeyenler" bölümü her gün aynı 8-10 maddeyle doluyordu. Çoğu, brifing ortamının erişemediği ama depoda artık özeti bulunan kaynaklardı (KAP PDF, SPK bülteni, TCMB kuru), saati gelmemiş veriye yazılan ✖'lerdi ya da kısa geçmişli klon yüzünden yanlış "commit yok" tespitleriydi.
 
 - **30.11:** Sabah ve öğle brifinglerinde resmi sayfaların hiçbiri açılamadı (WebFetch izin kuralı, "PROVENANCE_REQUIRED"). "Teyitsiz" listesi bu ✖'lerle ve gerçek olmayan çelişkilerle doldu: arama motorunun eski kopyasından okunan PPK sayfası, aylık EVDS serisi ile PPK kararı, farklı vade kontratlarına ait Brent kapanışları.
+
+- **01.12 öğle:** "Teyitsiz" listesinde 5 madde kaldı. Biri (EKGYO bilançosu) yanlış alarmdı: rapor Cumartesi 07.11'de yayımlanmış, toplayıcı hafta sonlarını sorgulamıyordu. Biri (borsaistanbul.com duyurular) depoda zaten ✅ okunan bir sayfanın brifing ortamından tekrar açılamamasıydı. TÜİK/İSO rakamları ve KAP içerikleri ise depoya hiç çekilmiyordu.
 
 Bu şablon iki şeyi önler: kontrol edilmemiş bir şeyin "yok" diye yazılmasını ve denenmemiş bir şeyin "kontrol edilemedi" diye yazılmasını.
 
@@ -27,6 +29,7 @@ Bu şablon iki şeyi önler: kontrol edilmemiş bir şeyin "yok" diye yazılmas�
   - TCMB basın duyurusu metinleri → `data/tcmb_duyuru.json` (`metin` alanı, 30.11'den beri).
   - TCMB gösterge kuru → `data/tcmb_evds_veri.json` → `doviz_kayitlar` (USD/EUR alış ve satış ayrı). Hangi seri verildiği yazılır ("TCMB gösterge, USD satış"). EVDS'te bugün 15:30'da ilan edilen kur ertesi günün tarihiyle kayıtlıdır; 16:20 sonrası ikinci çekim bu kaydı getirir.
   - Politika faizi → `data/tcmb_ppk.json` (PPK basın duyurularından, TCMB'nin PPK RSS akışıyla güncel; son karar ve gecelik oranlar ✅ depo). Teyit için TCMB faiz tabloları (1 Hafta Repo, Gecelik, GLP). PPK karar **liste sayfası** güncel değildir (30.11'de son kayıt 23.07 görünüyordu); o sayfa kullanılmaz.
+  - TÜİK haber bültenleri ve İSO imalat PMI → `data/makro_bulten.json` / `.md` (01.12-teyitsiz; Actions, 10:20 / 14:50 / 17:20 tcmb_yayin çalışmasında; bülten başlığı, sayfa tarihi, "%" içeren ilk cümleler, PMI değeri). Bugün tarihli kayıt varsa rakam ✅ depodan verilir, haber ◐ yalnız yorum için kullanılır. Dosya yoksa ya da `durum: KESIF` ise rakam ◐ verilir ve bu tek başına "Teyitsiz" maddesi değildir.
   - TÜİK veri yayımlama takvimi → `data/tuik_takvim.json` (01.12; Actions, TÜİK'in kendi sayfaları). `durum: OK` ise olaylar ✅ birincil (depo) verilir; `durum: KESIF` ise henüz ayrıştırılamadı ve madde "Teyitsiz"de kalır. e-Devlet takvim sayfası oturum istediği için kullanılmaz.
 - **Resmi sayfa erişimi (01.12):**
   (1) Her resmi sayfa için ÖNCE WebSearch yap (mode: standard). Sorguya kurumu ve sayfayı yaz (öneriler aşağıda). Sonuçta çıkan resmi adresi AYNEN aç. web-fetch ajanı kullanıyorsan adresin bu oturumdaki WebSearch sonucundan geldiğini yaz. Alt sayfalara (duyuru metni, bülten PDF'i) yalnız açılan sayfanın içindeki bağlantılarla in.
@@ -49,6 +52,8 @@ Bu şablon iki şeyi önler: kontrol edilmemiş bir şeyin "yok" diye yazılmas�
   - Takasbank duyuruları: https://www.takasbank.com.tr/tr/duyurular
   - TÜİK ulusal veri yayımlama takvimi: https://www.turkiye.gov.tr/tuik-ulusal-veri-yayimlama-takvimi
   - MSCI Kasım 2026 endeks gözden geçirme sayfası: https://www.msci.com/indexes/markets-in-motion/visualizations/november-2026-index-review
+- **Depo OK ise sayfa denemesi Teyitsiz değildir (01.12-teyitsiz):** Hazırlık dosyasının "Depoda ✅ okunan kurum sayfaları" bölümündeki bir kaynak (ör. `bist` = borsaistanbul.com/duyurular, `spk_bulten`, `takasbank`, `tspb`) Actions tarafından bugün okunmuşsa, aynı sayfanın brifing ortamından açılamaması, eski sayfa göstermesi ya da sayfalama yüzünden güncel listeyi vermemesi **"Teyitsiz"e yazılmaz**. İçerik depodan ✅ verilir; başarısız deneme "(iii)" altındaki tek satıra girer: "Brifing ortamından açılamayan resmi sayfalar: <sayfa> (<neden>); içerik depodan ✅". Sayfa yine her zaman denenir (27.11 talimatı). Depo ile açılan sayfa **çelişirse** (aynı tarih, farklı içerik) madde Teyitsiz'e girer.
+- **KAP bildirim içeriği (01.12-teyitsiz):** `kap_pdf_ozet.py` artık izleme listesindeki kodları (BIST 100 dışında olsa da) ve kritik kurum konularını (işlem sırası kapatma/açma, temerrüt, gerçekleşmeyen itfa/kupon, tedbir, işlem yasağı, kayyum, tasfiye) üyelikten bağımsız seçer. Bu tür bir bildirimin içeriği kap.org.tr açılamadığı için okunamadıysa, kontrol saati bir sonraki KAP PDF okumasıdır (09:02 / 12:56 / 18:56); o okumada da yoksa Teyitsiz'de kalır.
 - **Commit ve iş akışı sayımı:** Depo kısa geçmişle klonlanmışsa commit sayılmaz; sayım GitHub API'den yapılır (`https://api.github.com/repos/altuguven-lab/bist-veri/commits?since=...` ve `/actions/runs`). Köprü commit adları: `TV sinyal: <SEMBOL> <TÜR>` (Pipedream hattı), `TV sinyal: CF <n> kayit` (Cloudflare yalnız Pipedream'in kaçırdığı kayıtları yazar; 0 olması normaldir) ve `Piyasa gunluk: CF <tarih>` (TL tahvil, ~18:12).
 - **Önceki gün işareti (01.12):** `kuresel_gosterge.json`'da `onceki_gun` alanı yoktur. Bölümün `seans_tarihleri` bugün değilse o bölüm "dünkü/son kapanış" diye verilir; bölüm bugünün okuması değilse (Avrupa 12:20'den, ABD 17:50'den önce) 🕒 yazılır. Avrupa/ABD'de `degisim_yuzde` bugünkü AÇILIŞA göredir; `onceki_seans_son_bara_gore_yuzde` önceki seansa göre yaklaşık değişimdir. `endeks_intraday.json` ve `bist_resmi.json` endeks kayıtlarında `uyari` ya da `onceki_kapanis_kaynak` alanı varsa yazılır (ör. `degisim_yaklasik_sifir`).
 - **Hak kullanımı günü:** `kap_pdf_ozet.json`'da bugün hak kullanımı (temettü, bedelsiz, bedelli) olan hissede gün içi düşüş ve o hissedeki çıkış alarmları "fiyat düzeltmesi kaynaklı olabilir (teorik fiyat X TL)" notuyla verilir.
@@ -138,7 +143,7 @@ Depoda birincil kaydı olan resmi madde ✅ ile verilir ("kurumun kendi sayfası
 6. **"Bugün izlenecekler":** Yalnız dışarıdan gelecek olaylar yazılır (veri yayınları, PPK, KAP, bilanço, ihale, yurt dışı veriler). Sistemin kendi iş akışı saatleri (tcmb_yayin, kurum taraması, karne, öğle/akşam brifingi) bu listeye yazılmaz.
 7. **Kurul K numaraları:** K numaraları kurul tutanağındaki numaradır ve sabittir. Brifing yeni K numarası vermez, numaraları yeniden sıralamaz. Kurulda olmayan bir konu "kurula öneri" diye numarasız yazılır.
 8. **Kontrol saatleri:** Sabahın Teyitsiz listesindeki her kontrol saatli madde, öğle brifinginde ✅/✖/"hâlâ açık (yeni saat)" olarak kapatılır. Öğlenin açık bıraktıkları akşamda kapatılır. Akşam hâlâ açık kalanlar ertesi sabaha "dünden devreden" başlığıyla taşınır.
-9. **Bilanço:** Bilanço bölümü `data/denetim/bilanco_uyari.json`'dan (hazırlık dosyasında `bilanco`) yazılır. `son_tarihi_gecmis_eksik` maddeleri Teyitsiz'e "yasal son tarih geçti, KAP'ta açıklama yok" diye girer. `kosu_sirasinda_eklenen` doluysa takvim dosyasına işlenmesi gerektiği bir satırla belirtilir.
+9. **Bilanço:** Bilanço bölümü `data/denetim/bilanco_uyari.json`'dan (hazırlık dosyasında `bilanco`) yazılır. `son_tarihi_gecmis_eksik` maddeleri Teyitsiz'e "yasal son tarih geçti, KAP'ta açıklama yok" diye girer. **01.12-teyitsiz:** Bu liste artık günlük KAP arşivine (hafta sonları dahil) ve SPK'nın "Finansal Rapor Ek Süre Taleplerine İlişkin SPK Değerlendirmesi" bildirimlerine karşı da kontrol edilir. `gunluk_arsivde_bulunan` maddeleri "çözüldü: rapor <tarih> KAP'ta" diye bir kez yazılır. `ek_sure_verilen` maddeleri Teyitsiz'e girmez, "SPK ek süre verdi (<bildirim tarihi>)" notuyla bilanço satırında kalır. `kosu_sirasinda_eklenen` doluysa takvim dosyasına işlenmesi gerektiği bir satırla belirtilir.
 10. **SPK bülteni:** Son 7 günde birden çok bülten varsa her biri hazırlık dosyasındaki `spk_bulten_ozetleri`'nden ayrı satırla verilir. Rapor metni aktarılmaz; yalnız karar türleri ve BIST100'den geçen kodlar yazılır.
 
 ## Haftalık bakım (Cuma)

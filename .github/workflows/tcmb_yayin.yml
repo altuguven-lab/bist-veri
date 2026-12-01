@@ -35,12 +35,19 @@ jobs:
         continue-on-error: true
         timeout-minutes: 6
         run: python3 tuik_takvim.py
+      # 01.12 (teyitsiz azaltma): aciklanan TUIK bultenleri ve ISO imalat PMI (baslik, tarih, '%' cumleleri, PMI degeri).
+      # 10:20 calismasi 10:00 yayinlarini yakalar. Hata TCMB adimlarini etkilemez.
+      - name: Makro bultenler (TUIK, ISO PMI)
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 6
+        run: pip install pypdf==7.1.1 && python3 makro_bulten.py
       - name: Commit
         if: always()
         run: |
           git config user.name "tcmb-yayin-bot"
           git config user.email "actions@users.noreply.github.com"
-          for f in data/tcmb_yayin.json data/tcmb_yayin.md data/tcmb_yayin_ham data/tcmb_duyuru.json data/tcmb_ppk.json data/tuik_takvim.json data/tuik_ham; do if [ -e "$f" ]; then git add "$f"; fi; done
+          for f in data/tcmb_yayin.json data/tcmb_yayin.md data/tcmb_yayin_ham data/tcmb_duyuru.json data/tcmb_ppk.json data/tuik_takvim.json data/tuik_ham data/makro_bulten.json data/makro_bulten.md data/makro_bulten_ham; do if [ -e "$f" ]; then git add "$f"; fi; done
           git diff --staged --quiet && exit 0
           git commit -m "TCMB yayin $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
           for i in 1 2 3 4 5; do

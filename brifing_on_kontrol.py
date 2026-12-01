@@ -266,6 +266,12 @@ def main():
         else:
             erisilemeyen.append({"kaynak": "kurum_taramasi/kontrol_edilemeyen", "neden": m})
     resmi["ileri_tarihli_teyitsiz_takvim"] = ileri_takvim
+    # 01.12 (teyitsiz azaltma, sablon kurali "depo OK ise sayfa denemesi Teyitsiz'e yazilmaz"): Actions'in kendi
+    # sayfasindan basariyla okudugu kurum kaynaklari. Brifing ortaminda ayni sayfa acilamazsa (izin kurali,
+    # sayfalama, client_error) madde Teyitsiz'e girmez; "brifing ortamindan acilamayan sayfalar" tek satirina yazilir.
+    resmi["depo_teyitli_kaynaklar"] = [{"kaynak": k.get("kaynak"), "url": k.get("url"), "en_son_kayit": k.get("en_son_kayit"),
+                                        "kontrol_tr": k.get("kontrol_tr") or kt.get("uretim_tr")}
+                                       for k in kt.get("kaynaklar") or [] if k.get("durum") == "OK"]
 
     # --- KAP PDF ---
     kp = oku("data/kap_pdf_ozet.json") or {}
@@ -385,9 +391,20 @@ def main():
                             "bekleyen": bu.get("bekleyen"), "son_tarihi_gecmis_eksik": bu.get("son_tarihi_gecmis_eksik"),
                             "risk_bayragi": bu.get("risk_bayragi"), "kosu_sirasinda_eklenen": bu.get("kosu_sirasinda_eklenen"),
                             "teyit": "✅ depo (bilanco_takvimi.py; tarihler KAP arsivinden dolduruldu)"}
+        resmi["bilanco"]["gunluk_arsivde_bulunan"] = bu.get("gunluk_arsivde_bulunan") or []
+        resmi["bilanco"]["ek_sure_verilen"] = bu.get("ek_sure_verilen") or []
         for x in bu.get("son_tarihi_gecmis_eksik") or []:
             erisilemeyen.append({"kaynak": f"bilanco {x.get('sembol')} {x.get('donem')}",
                                  "neden": f"yasal son tarih {x.get('son_tarih')} gecti, KAP arsivinde aciklama yok"})
+
+    # --- 01.12 (teyitsiz azaltma): TUIK bultenleri ve ISO PMI (makro_bulten.py, Actions) ---
+    mbu = oku("data/makro_bulten.json")
+    if mbu:
+        bgun = BUGUN_TR.isoformat()
+        resmi["makro_bulten"] = {"uretim_tr": mbu.get("uretim_tr"), "durum": mbu.get("durum"),
+                                 "bugun": [{k: b.get(k) for k in ("kurum", "baslik", "url", "sayfa_tarihi", "pmi", "cumleler")}
+                                           for b in mbu.get("bultenler") or [] if b.get("sayfa_tarihi") == bgun and b.get("durum") == "OK"],
+                                 "teyit": "✅ depo (makro_bulten.py; TÜİK / İSO kendi sayfasi, Actions okumasi)"}
 
     # --- Bugunun takvimi ---
     ty = oku("data/tcmb_yayin.json") or {}
@@ -475,7 +492,24 @@ def main():
         bb = resmi["bilanco"]
         L += ["", "## Bilanço (bilanco_uyari.json)", "", f"- Kapsama: {bb['kapsama']}",
               f"- Son tarihi geçmiş, açıklama yok: {[(x.get('sembol'), x.get('donem')) for x in bb['son_tarihi_gecmis_eksik'] or []]}",
+              f"- Günlük KAP arşivinde bulunan (çözüldü): {[(x.get('sembol'), x.get('donem'), x.get('tarih')) for x in bb.get('gunluk_arsivde_bulunan') or []]}",
+              f"- SPK ek süre verilen (açık değil): {[(x.get('sembol'), x.get('donem'), x.get('ek_sure_bildirim_tarihi')) for x in bb.get('ek_sure_verilen') or []]}",
               f"- Bekleyen: {len(bb['bekleyen'] or [])} kayıt"]
+    L += ["", "## Depoda ✅ okunan kurum sayfaları", "",
+          "Brifing ortamında aynı sayfa açılamazsa madde Teyitsiz'e yazılmaz; tek satırda 'brifing ortamından açılamayan sayfalar' olarak geçer.", ""] + \
+        ([f"- {k['kaynak']}: en son kayıt {k['en_son_kayit']} · kontrol {k['kontrol_tr']} · {k['url'] or ''}" for k in resmi.get("depo_teyitli_kaynaklar") or []] or ["- (yok)"])
+    mb = resmi.get("makro_bulten")
+    L += ["", "## Bugün açıklanan TÜİK bültenleri ve İSO PMI (makro_bulten.json)", ""]
+    if not mb:
+        L.append("- data/makro_bulten.json yok (ilk çalışma bekleniyor); rakamlar haber kaynağından ◐ verilir")
+    else:
+        L.append(f"- Üretim {mb['uretim_tr']} TR · durum {mb['durum']}")
+        for b in mb["bugun"]:
+            ek = f" · PMI {b['pmi']}" if b.get("pmi") else ""
+            L.append(f"- {b['kurum']}: [{(b.get('baslik') or '')[:90]}]({b.get('url')}){ek}")
+            L += [f"  - {c}" for c in b.get("cumleler") or []]
+        if not mb["bugun"]:
+            L.append("- Bugün tarihli bülten bulunamadı")
     L += ["", "## İleri tarihli teyitsiz takvim maddeleri (haftalık bakım; bugünün açığı değil)", ""] + \
         ([f"- {m}" for m in resmi.get("ileri_tarihli_teyitsiz_takvim") or []] or ["- (yok)"]) + ["", "## Çelişki kuralları", ""] + [f"- {k}" for k in CELISKI_KURALLARI] + \
         ["", "Gözlem amaçlıdır, tavsiye değildir."]
