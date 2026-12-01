@@ -21,12 +21,35 @@ Bu şablon iki şeyi önler: kontrol edilmemiş bir şeyin "yok" diye yazılmas�
 
 **Kurallar:**
 - Bir maddeye ✖ yazılmadan önce açılması mutlaka denenir.
-- **Önce depo (26.11):** Depoda özeti olan kaynak için web'e gidilmez; depo dosyası ✅ ile verilir. Brifing ortamından erişilemeyen şu kaynaklar artık YALNIZ depodan okunur ve doğrudan denenmez:
-  - KAP bildirim PDF'leri → `data/kap_pdf_ozet.json` / `.md` (GitHub Actions, robots.txt'e uyar). Bildirim listede yoksa ya da durumu OK değilse "KAP özeti yok (durum)" yazılır; PDF elle denenmez.
+- **Önce depo, sonra her zaman resmi sayfa (27.11; 01.12 güncellemesi):** Önce depo özeti ✅ okunur, ardından resmi kurumun kendi sayfası her zaman denenir (Altuğ'un 27.11 talimatı; eski "doğrudan denenmez" kuralı kaldırıldı). Depo kaynakları:
+  - KAP bildirim PDF'leri → `data/kap_pdf_ozet.json` / `.md` (GitHub Actions, robots.txt'e uyar).
   - SPK bülteni PDF → `data/kurum_taramasi.json` → `son_bulten_ozet` (karar_turleri, karar_kodlari, bist100_gecen).
-  - TCMB gösterge kuru → `data/tcmb_evds_veri.json` → `doviz_kayitlar` (USD/EUR alış ve satış ayrı). Hangi seri verildiği yazılır ("TCMB gösterge, USD satış"). `today.xml` denenmez.
+  - TCMB basın duyurusu metinleri → `data/tcmb_duyuru.json` (`metin` alanı, 30.11'den beri).
+  - TCMB gösterge kuru → `data/tcmb_evds_veri.json` → `doviz_kayitlar` (USD/EUR alış ve satış ayrı). Hangi seri verildiği yazılır ("TCMB gösterge, USD satış"). EVDS'te bugün 15:30'da ilan edilen kur ertesi günün tarihiyle kayıtlıdır; 16:20 sonrası ikinci çekim bu kaydı getirir.
+  - Politika faizi → TCMB faiz tabloları (1 Hafta Repo, Gecelik, GLP). PPK karar listesi sayfası güncel değildir (30.11'de son kayıt 23.07 görünüyordu).
+- **Resmi sayfa erişimi (01.12):**
+  (1) Her resmi sayfa için ÖNCE WebSearch yap (mode: standard). Sorguya kurumu ve sayfayı yaz (öneriler aşağıda). Sonuçta çıkan resmi adresi AYNEN aç. web-fetch ajanı kullanıyorsan adresin bu oturumdaki WebSearch sonucundan geldiğini yaz. Alt sayfalara (duyuru metni, bülten PDF'i) yalnız açılan sayfanın içindeki bağlantılarla in.
+  (2) Arama hedef sayfayı vermezse aşağıdaki başvuru adresini WebFetch ile dene. O da açılmazsa ✖ yaz: "izin kuralı (PROVENANCE_REQUIRED); arama ve başvuru adresi denendi".
+  (3) Adres tahmin etme, adresi elle değiştirme.
+  (4) Politika faizi: PPK karar listesi sayfası güncel değil (30.11'de son kayıt olarak 23.07 kararını gösteriyordu). Güncel faiz TCMB faiz tablolarından okunur: 1 Hafta Repo, Gecelik (O/N) ve Geç Likidite Penceresi sayfaları. 01.12 itibarıyla politika faizi %36 (23.10.2026'dan beri); O/N borç verme %39, borç alma %34,5; GLP borç verme %42. Yedek: EVDS (tcmb-mcp aracı). PPK liste sayfası yalnız karar duyurusunun metni için kullanılır.
+  (5) TCMB gösterge kuru: TCMB kur sayfasında rakam yok. Değer depodan (data/tcmb_evds_veri.json doviz_kayitlar) ya da EVDS aracından (TP.DK.USD.A.YTL alış, TP.DK.USD.S.YTL satış) ✅ alınır. EVDS'te bugün 15:30'da ilan edilen kur ERTESİ GÜNÜN tarihiyle kayıtlıdır.
+  Arama sorgusu önerileri: "TCMB basın duyuruları 2026" · "TCMB 1 hafta repo faiz oranları" · "TCMB gecelik faiz oranları" · "TCMB geç likidite penceresi" · "TCMB PPK toplantı kararları" · "TCMB veri yayımlama takvimi" · "2026 yılı SPK bültenleri" ya da "SPK bülteni 2026/<no>" · "SPK basın duyuruları" · "KAP <şirket> <konu> bildirim" · "Borsa İstanbul duyurular" · "Takasbank duyurular" · "TÜİK ulusal veri yayımlama takvimi" · "MSCI November 2026 index review".
+  Başvuru adresleri (arama sonucu yoksa denenir):
+  - TCMB basın duyuruları 2026: https://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/basin/2026
+  - TCMB 1 hafta repo: https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Merkez+Bankasi+Faiz+Oranlari/1+Hafta+Repo
+  - TCMB gecelik faiz oranları: https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Merkez+Bankasi+Faiz+Oranlari/faiz-oranlari
+  - TCMB geç likidite penceresi: https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Merkez+Bankasi+Faiz+Oranlari/Gec+Likidite+Penceresi+%28LON%29
+  - TCMB PPK kararları: https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/PPK/PPK+Toplanti+Kararlari
+  - TCMB veri yayın takvimi: https://www3.tcmb.gov.tr/veriyaytakvim/calendar.php
+  - SPK 2026 bültenleri: https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri
+  - SPK basın duyuruları: https://spk.gov.tr/duyurular/basin-duyurulari
+  - KAP bildirim sorgu: https://kap.org.tr/tr/bildirim-sorgu
+  - Borsa İstanbul duyuruları: https://www.borsaistanbul.com/duyurular
+  - Takasbank duyuruları: https://www.takasbank.com.tr/tr/duyurular
+  - TÜİK ulusal veri yayımlama takvimi: https://www.turkiye.gov.tr/tuik-ulusal-veri-yayimlama-takvimi
+  - MSCI Kasım 2026 endeks gözden geçirme sayfası: https://www.msci.com/indexes/markets-in-motion/visualizations/november-2026-index-review
 - **Commit ve iş akışı sayımı:** Depo kısa geçmişle klonlanmışsa commit sayılmaz; sayım GitHub API'den yapılır (`https://api.github.com/repos/altuguven-lab/bist-veri/commits?since=...` ve `/actions/runs`). Köprü commit adları: `TV sinyal: <SEMBOL> <TÜR>` (Pipedream hattı), `TV sinyal: CF <n> kayit` (Cloudflare yalnız Pipedream'in kaçırdığı kayıtları yazar; 0 olması normaldir) ve `Piyasa gunluk: CF <tarih>` (TL tahvil, ~18:12).
-- **Önceki gün işareti:** `kuresel_gosterge.json` içinde `onceki_gun: true` olan bölüm "dünkü kapanış" diye verilir, bugünün verisi gibi sunulmaz. `endeks_intraday.json` içinde `uyari` ya da `onceki_kapanis_kaynak` alanı varsa yazılır.
+- **Önceki gün işareti (01.12):** `kuresel_gosterge.json`'da `onceki_gun` alanı yoktur. Bölümün `seans_tarihleri` bugün değilse o bölüm "dünkü/son kapanış" diye verilir; bölüm bugünün okuması değilse (Avrupa 12:20'den, ABD 17:50'den önce) 🕒 yazılır. Avrupa/ABD'de `degisim_yuzde` bugünkü AÇILIŞA göredir; `onceki_seans_son_bara_gore_yuzde` önceki seansa göre yaklaşık değişimdir. `endeks_intraday.json` ve `bist_resmi.json` endeks kayıtlarında `uyari` ya da `onceki_kapanis_kaynak` alanı varsa yazılır (ör. `degisim_yaklasik_sifir`).
 - **Hak kullanımı günü:** `kap_pdf_ozet.json`'da bugün hak kullanımı (temettü, bedelsiz, bedelli) olan hissede gün içi düşüş ve o hissedeki çıkış alarmları "fiyat düzeltmesi kaynaklı olabilir (teorik fiyat X TL)" notuyla verilir.
 - Hafızadan tarih, saat ya da sayı yazılmaz.
 - Takvim bilgisi `data/takvim.json` (olaylar ve kurallar) ile `data/makro_takvim.json`'dan alınır.
