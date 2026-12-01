@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-28",
+  "guncelleme": "2026-12-01",
   "not": "Brifing takvimi bu dosyadan (ve data/makro_takvim.json'dan) verir; hafizadan tarih/saat yazilmaz. teyit: 'birincil' = tarih ve saat kurumun kendi sayfasinda goruldu; 'kural' = duzenli yayin, kurali birincil kaynakta goruldu (kurallar bolumu, saat yerel saat diliminden TR'ye otomatik cevrilir); 'kismi' = tarih belli, saat teyitsiz; 'bekliyor' = birincil teyit yok. 'birincil' ve 'kural' disindakiler brifingde TEYITSIZ yazilir. Her Cuma gelecek haftanin olaylari eklenir.",
   "olaylar": [
     {
@@ -61,7 +61,7 @@
       "olay": "TUIK Dis Ticaret Istatistikleri (Ekim) ve Isgucu Istatistikleri (Ekim)",
       "teyit": "bekliyor",
       "kaynak": null,
-      "aciklama": "◐ foreks (TUIK 2026 takvimi haberi). TUIK sayfasi 28.11'de acilamadi (robots.txt okunamadi). Saat teyitsiz."
+      "aciklama": "30.11 10:01'de yayimlandi ◐ (Alo Maliye, Doviz.com haberleri). TUIK bulteni birincil olarak acilamadi. ◐ foreks (TUIK 2026 takvimi haberi). TUIK sayfasi 28.11'de acilamadi (robots.txt okunamadi). Saat teyitsiz."
     },
     {
       "tarih": "2026-12-01",
@@ -113,11 +113,27 @@
     },
     {
       "tarih": "2026-12-03",
+      "saat_tr": "14:30",
+      "olay": "TCMB haftalik para ve banka istatistikleri + uluslararasi rezervler (48. hafta)",
+      "teyit": "birincil",
+      "kaynak": "data/tcmb_yayin.json (TCMB Veri Yayimlama Takvimi, takvim-api)",
+      "aciklama": "Ayni gun 15:30 zorunlu karsiliga tabi mevduatlar, 17:00 haftalik akim faiz istatistikleri."
+    },
+    {
+      "tarih": "2026-12-03",
       "saat_tr": "18:00",
       "olay": "ABD ISM Hizmet PMI (Kasim)",
       "teyit": "bekliyor",
       "kaynak": "https://www.ismworld.org",
       "aciklama": "ISM: 'third business day ... 10:00 a.m.' (ET). Kural birincil sayfada goruldu; bu ayin tarihi sayfada gorulmedi."
+    },
+    {
+      "tarih": "2026-12-04",
+      "saat_tr": "14:30",
+      "olay": "TCMB Reel Efektif Doviz Kuru (Kasim)",
+      "teyit": "birincil",
+      "kaynak": "data/tcmb_yayin.json (TCMB Veri Yayimlama Takvimi, takvim-api)",
+      "aciklama": null
     },
     {
       "tarih": "2026-12-04",
@@ -158,6 +174,14 @@
       "teyit": "birincil",
       "kaynak": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "aciklama": "Fed: 'FOMC Meeting Dec. 8-9, 2:00 p.m.' ET = 22:00 TR (kis saati). makro_takvim.json notundaki 21:00 yaz saatine gore; celisiyor."
+    },
+    {
+      "tarih": "2026-12-10",
+      "saat_tr": "14:00",
+      "olay": "TCMB PPK faiz karari",
+      "teyit": "kismi",
+      "kaynak": "data/makro_takvim.json (tcmb.gov.tr Takvim, 20.11 dogrulandi)",
+      "aciklama": "Politika faizi su an %36 (23.10.2026'dan beri; TCMB 1 Hafta Repo tablosu, 01.12 acildi). Tarih birincil (makro_takvim); 14:00 saati olagan karar saati, bu kayitta sayfadan teyit edilmedi."
     },
     {
       "tarih": "2026-12-10",
