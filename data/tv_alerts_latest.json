@@ -1,10 +1,10 @@
 {
-  "son_guncelleme_utc": "2026-12-01T12:30:30.247Z",
+  "son_guncelleme_utc": "2026-12-01T12:30:34.041Z",
   "kaynak": "TradingView Webhook (Pipedream uzerinden)",
-  "sinyal_sayisi": 318,
+  "sinyal_sayisi": 319,
   "ay_sayac": {
     "ay": "2026-12",
-    "adet": 118
+    "adet": 119
   },
   "son_sinyal": {
     "zaman_utc": "2026-12-01T12:30:19.822Z",
@@ -188,6 +188,32 @@
       "faktor": "TREND",
       "sinyal": "IC_STOP",
       "eventId": "TTKOM|15|IC_STOP|2026-12-01T12:15:00Z"
+    },
+    {
+      "zaman_utc": "2026-12-01T12:30:17.521Z",
+      "sembol": "TRMET",
+      "interval": "15",
+      "fiyat": "107.7",
+      "skor": "75.27",
+      "kgs": "73",
+      "stop": "106.8",
+      "rejim": "1",
+      "relvol": "0.35",
+      "v112n": "260",
+      "v112wr": "?",
+      "p3ozet": "7102032",
+      "pozsebep": "0",
+      "schemaVersion": "v163.2",
+      "carrierLagBars": "1",
+      "skor0": "80.53",
+      "kgs0": "82",
+      "relvol0": "0.81",
+      "manuel_poz": "0",
+      "poz_kaynak": "RESEARCH",
+      "karar": "AL",
+      "faktor": "TREND",
+      "sinyal": "TASIMA",
+      "eventId": "TRMET|15|TASIMA|2026-12-01T12:15:00Z"
     },
     {
       "zaman_utc": "2026-12-01T12:30:16.992Z",
