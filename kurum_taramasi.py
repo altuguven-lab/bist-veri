@@ -39,7 +39,9 @@ TR = dt.timezone(dt.timedelta(hours=3))
 CIKTI_JSON = "data/kurum_taramasi.json"
 CIKTI_MD = "data/kurum_taramasi.md"
 PENCERE_GUN = 7
-MIN_ARALIK_SAAT = float(os.environ.get("KURUM_MIN_ARALIK_SAAT", "3"))   # siteleri yormamak icin
+# 01.12 (paket64): 3 saatlik esik, 2 saatte bir gelen tetikle birlesince 14:43 ve 18:43 taramalarini atliyordu
+# (27.11 aksam denetimi). Elle zorlanmis bir kosudan sonraki zamanli kosu da kaybolmasin diye 1,5 saat.
+MIN_ARALIK_SAAT = float(os.environ.get("KURUM_MIN_ARALIK_SAAT", "1.5"))   # siteleri yormamak icin
 UA_AD = "bist-veri-arastirma"
 UA = {"User-Agent": f"Mozilla/5.0 (compatible; {UA_AD}/1.0; kisisel arastirma)",
       "Accept-Language": "tr-TR,tr;q=0.9", "Accept-Encoding": "gzip, deflate"}
@@ -266,10 +268,39 @@ def spk_bulten(bugun):
         kay = sorted(tek.values(), key=lambda x: (x["tarih"], int(x["bulten_no"].split("/")[1])), reverse=True)
         ek = {}
         if kay:
-            ek["son_bulten_ozet"] = spk_pdf_ozet(kay[0])
+            # 01.12 (paket64): ayni hafta iki bulten cikinca (2026/84 + 2026/85) yalniz sonuncusu ozetleniyordu.
+            # Son 7 gundeki her bulten (en fazla 4) ayri ozetlenir; onceki calismanin ozeti varsa PDF yeniden indirilmez.
+            onceki = onceki_bulten_ozetleri()
+            sinir = (bugun - dt.timedelta(days=7)).isoformat()
+            ozetler = {}
+            for k in kay[:4]:
+                if k is not kay[0] and (k.get("tarih") or "") < sinir:
+                    continue
+                no = k["bulten_no"]
+                oz = onceki.get(no)
+                if not oz or oz.get("durum") != "OK":
+                    oz = spk_pdf_ozet(k)
+                oz = dict(oz, tarih=k.get("tarih"), pdf=k.get("url"))
+                ozetler[no] = oz
+            ek["son_bulten_ozet"] = ozetler.get(kay[0]["bulten_no"]) or spk_pdf_ozet(kay[0])
+            ek["bulten_ozetleri"] = ozetler
         return kaynak_sonucu("spk_bulten", url, kay, bugun, ek=ek)
     except Exception as e:
         return kaynak_sonucu("spk_bulten", url, [], bugun, hata=e)
+
+
+def onceki_bulten_ozetleri():
+    try:
+        d = json.load(open(CIKTI_JSON, encoding="utf-8"))
+        k = next(x for x in d.get("kaynaklar", []) if x.get("kaynak") == "spk_bulten")
+        out = dict(k.get("bulten_ozetleri") or {})
+        so = k.get("son_bulten_ozet") or {}
+        if so.get("bulten_no") and so.get("durum") == "OK":
+            out.setdefault(so["bulten_no"], so)
+        return out
+    except Exception:
+        return {}
+
 
 
 KARAR_TURLERI = [("islem_yasagi", r"işlem yasağı|islem yasagi"), ("tedbir", r"tedbir"),
@@ -666,6 +697,12 @@ def md_yaz(r):
                     L.append("  - Evren kodlari: " + ", ".join(f"{a} {b}" for a, b in list(po["evren_satirlari"].items())[:12]))
             elif po.get("hata"):
                 L.append(f"  - PDF okunamadi: {po['hata'][:120]}")
+        for no, ob in (k.get("bulten_ozetleri") or {}).items():
+            if no == (k.get("son_bulten_ozet") or {}).get("bulten_no") or ob.get("durum") != "OK":
+                continue
+            L.append(f"- Bulten {no} ({ob.get('tarih')}): karar turleri {ob.get('karar_turleri') or '-'}; "
+                     f"gecen kodlar {', '.join(ob.get('gecen_kodlar') or []) or '-'}"
+                     + (f"; BIST 100: {', '.join(ob['bist100_gecen'])}" if ob.get("bist100_gecen") else ""))
         oz = k.get("son_bulten_ozet")
         if oz and oz.get("durum") == "OK":
             L.append(f"- Son bulten {oz.get('bulten_no')}: karar turleri {oz['karar_turleri'] or '-'}; "
