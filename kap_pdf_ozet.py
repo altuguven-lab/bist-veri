@@ -129,7 +129,9 @@ def pdf_metin(ham):
     return max((" ".join(y.split()) for y in yazilar), key=len, default="")
 
 
-KISI_DESEN = re.compile(r"\b(?:Sayın\s+|Sn\.\s*)?[A-ZÇĞİÖŞÜ][a-zçğıöşü]+(?:\s+[A-ZÇĞİÖŞÜ][a-zçğıöşü]+)?\s+[A-ZÇĞİÖŞÜ]{2,}\b"
+# 01.12: buyuk harfli kurum kisaltmalari (JCR, KAP, SPK...) soyad sanilmasin ("Halk Bankası JCR Avrasya" -> "[kişi] Avrasya" hatasi).
+KURUM_KISALTMA = r"(?:JCR|KAP|SPK|BIST|BİST|MKK|TCMB|BDDK|TMSF|EPDK|SGK|TFF|PDF|USD|EUR|TL|AŞ|A\.Ş|PwC|KPMG|EY|IFRS|TFRS|VİOP|VIOP)\b"
+KISI_DESEN = re.compile(r"\b(?:Sayın\s+|Sn\.\s*)?[A-ZÇĞİÖŞÜ][a-zçğıöşü]+(?:\s+[A-ZÇĞİÖŞÜ][a-zçğıöşü]+)?\s+(?!" + KURUM_KISALTMA + r")[A-ZÇĞİÖŞÜ]{2,}\b"
                         r"(?!\s*(?:A\.Ş|AŞ|LTD|A\.S))")
 
 
@@ -145,7 +147,7 @@ def maskele(t):
     # 26.11 (bagimsiz inceleme): tamami buyuk harf ad-soyad ("AHMET YILMAZ") ve "[kişi] YILMAZ" artiklari.
     # Sirket/kurum sozcugu iceren buyuk harfli diziler (FORD OTOMOTİV SANAYİ, BORSA İSTANBUL) maskelenmez.
     t = BUYUK_AD.sub(lambda m: m.group(0) if re.search(SIRKET_SOZCUK, m.group(0)) else "[kişi]", t)
-    t = re.sub(r"\[kişi\](?:\s+(?:\[kişi\]|[A-ZÇĞİÖŞÜ]{2,}\b))+", "[kişi]", t)
+    t = re.sub(r"\[kişi\](?:\s+(?:\[kişi\]|(?!" + KURUM_KISALTMA + r")[A-ZÇĞİÖŞÜ]{2,}\b))+", "[kişi]", t)
     # "[kişi]" onundeki baslik harfli ad parcalari ("Ayşe [kişi]") da maskelenir (fazla maskeleme kabul)
     return re.sub(r"(?:\b[A-ZÇĞİÖŞÜ][a-zçğıöşü]+\s+){1,3}\[kişi\]", "[kişi]", t)
 
