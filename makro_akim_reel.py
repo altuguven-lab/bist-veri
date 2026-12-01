@@ -29,6 +29,7 @@ import datetime as dt
 import json
 import os
 import sys
+import urllib.error
 import urllib.request
 
 URL = "https://evds3.tcmb.gov.tr/igmevdsms-dis/series={seri}&startDate={bas}&endDate={bit}&type=json"
@@ -71,8 +72,21 @@ def cek(seri, bas, bit, anahtar):
     url = URL.format(seri=seri, bas=bas.strftime("%d-%m-%Y"), bit=bit.strftime("%d-%m-%Y"))
     istek = urllib.request.Request(url, headers={"User-Agent": "bist-veri-arastirma-botu",
                                                  "Accept": "application/json", "key": anahtar})
-    with urllib.request.urlopen(istek, timeout=30) as y:
-        ham = y.read().decode("utf-8", errors="replace")
+    # 01.12 (paket63): 30.11'de rkge_yatirim_harcamasi_MA "SSL handshake timed out" ile bos kaldi (gecici ag hatasi).
+    # Ag/zaman asimi hatalarinda 2 kez daha denenir (3 sn, 8 sn bekleme); HTTP 4xx tekrar denenmez.
+    import time
+    for deneme in range(3):
+        try:
+            with urllib.request.urlopen(istek, timeout=30) as y:
+                ham = y.read().decode("utf-8", errors="replace")
+            break
+        except urllib.error.HTTPError as e:
+            if e.code < 500 or deneme == 2:
+                raise
+        except (urllib.error.URLError, TimeoutError, OSError):
+            if deneme == 2:
+                raise
+        time.sleep((3, 8)[deneme] if deneme < 2 else 0)
     if not ham.strip():
         raise ValueError("EVDS bos yanit")
     alan = seri.replace(".", "_")
