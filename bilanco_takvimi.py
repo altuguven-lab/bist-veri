@@ -93,6 +93,48 @@ def kap_doldur(semboller):
     return doldurulan, celiski
 
 
+def evren():
+    """config/universe.yml symbols listesi (yalniz '- KOD' satirlari)."""
+    try:
+        out, bolum = [], None
+        for l in open("config/universe.yml", encoding="utf-8"):
+            if l and not l[0].isspace() and l.strip().endswith(":"):
+                bolum = l.strip()[:-1]
+            elif bolum == "symbols" and l.strip().startswith("- "):
+                out.append(l.strip()[2:].split("#")[0].strip())
+        return out
+    except Exception:
+        return []
+
+
+def evren_tamamla(takvim, bugun):
+    """01.12 (paket64, kurul 21.11 aksiyon 5): takvim dosyasinda olmayan evren hisseleri (TCELL, TRALT) ve
+    henuz tanimlanmamis cari donem (2026Q4) yalniz BU KOSUNUN bellegine eklenir; tarih alanlari bos (null) acilir,
+    boylece KAP arsivi doldurur. Takvim DOSYASI degismez ve TAHMIN TASIMAZ (son tarih uydurulmaz)."""
+    eklenen_sembol, eklenen_donem = [], []
+    semboller = takvim["semboller"]
+    yil = bugun.year
+    # bugunun ceyregi ve bir onceki ceyrek izlenir (Q4: donem sonu 31.12; son tarih bilinmiyor)
+    cari = [f"{yil}Q{(bugun.month - 1) // 3 + 1}"]
+    onceki_q = (bugun.month - 1) // 3
+    cari.insert(0, f"{yil}Q{onceki_q}" if onceki_q else f"{yil - 1}Q4")
+    for ad in cari:
+        if ad not in takvim["donemler"]:
+            ay = {"Q1": "03-31", "Q2": "06-30", "Q3": "09-30", "Q4": "12-31"}[ad[4:]]
+            takvim["donemler"][ad] = {"donem_sonu": f"{ad[:4]}-{ay}", "son_tarih_konsolide": None,
+                                      "dogrulama_durumu": "TANIMSIZ",
+                                      "dogrulama_notu": "Kosu sirasinda eklendi (paket64); yasal son tarih birincil kaynaktan girilmeli."}
+            eklenen_donem.append(ad)
+    for s in evren():
+        if s not in semboller:
+            semboller[s] = {"sirket": None, "sektor": None, "kaynak": "BILINMIYOR",
+                            "not": "Evrende var, takvim dosyasinda yok (kosu sirasinda eklendi, paket64)."}
+            eklenen_sembol.append(s)
+        for ad in cari:
+            semboller[s].setdefault(f"{ad}_aciklama", None)
+    return eklenen_sembol, eklenen_donem
+
+
 def main():
     try:
         with open(TAKVIM_YOL, encoding="utf-8") as f:
@@ -100,6 +142,8 @@ def main():
     except Exception as e:
         print(f"HATA: takvim okunamadi -> {e}", file=sys.stderr)
         return
+    _bugun = datetime.datetime.now(datetime.timezone.utc).date()
+    eklenen_sembol, eklenen_donem = evren_tamamla(takvim, _bugun)
 
     try:
         with open(PORTFOY_YOL, encoding="utf-8") as f:
@@ -190,6 +234,8 @@ def main():
                       + kap_celiski,
         "son_tarihi_gecmis_eksik": eksik_donem,
         "kap_doldurulan": kap_doldurulan,
+        "kosu_sirasinda_eklenen": {"semboller": eklenen_sembol, "donemler": eklenen_donem,
+                                   "not": "takvim dosyasina islenmesi gerekir (Baskan commit eder)"},
         "kapsama": {
             "toplam_sembol": len(semboller),
             "tarihi_olan": len(semboller) - len(bilinmeyen),
