@@ -1,0 +1,47 @@
+# H10D ESLESTIRILMIS - SALT OLCUM, Pine'a dokunmaz, emir uretmez, TAVSIYE DEGILDIR.
+# Kurallar ON_KAYIT_H10D.md'de. Is akisi yalniz on kayitta "**Durum:** ONAYLANDI" satiri varsa calisir.
+# Haftalik ara bakis: Cumartesi 07:17 UTC (Asama 2 hukmu en az 60 rapor gunu sonra).
+name: H10d Eslestirilmis
+on:
+  schedule:
+    - cron: "17 7 * * 6"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: h-testleri
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0          # kayit tarihi git gecmisinden okunur
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: On kayit onayli mi
+        id: onay
+        run: |
+          if grep -q '^\*\*Durum:\*\* ONAYLANDI' ON_KAYIT_H10D.md; then echo "ok=1" >> "$GITHUB_OUTPUT"; else echo "ON_KAYIT_H10D.md onayli degil (TASLAK); calismiyor."; fi
+      - if: steps.onay.outputs.ok == '1'
+        run: pip install yfinance==0.2.66 pandas numpy PyYAML==6.0.2
+      - name: Calistir
+        if: steps.onay.outputs.ok == '1'
+        run: python h10d_eslestirilmis.py
+      - name: Commit
+        if: always() && steps.onay.outputs.ok == '1'
+        run: |
+          git config user.name "h-test-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/h10d
+          git diff --staged --quiet && exit 0
+          git commit -m "H10d Eslestirilmis $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
+          for i in 1 2 3 4 5; do
+            if git push; then exit 0; fi
+            sleep $(( (RANDOM % 8) + 3 ))
+            git pull --rebase -X theirs origin main
+          done
+          exit 1
