@@ -87,9 +87,9 @@
     "ozet_ortalama_yuzde": -0.13
   },
   "amerika": {
-    "guncelleme_zamani_utc": "2026-12-01T04:09:21.686344+00:00",
+    "guncelleme_zamani_utc": "2026-12-01T14:51:31.312171+00:00",
     "seans_tarihleri": [
-      "2026-11-30"
+      "2026-12-01"
     ],
     "uyari": null,
     "endeksler": [
@@ -97,32 +97,37 @@
         "isim": "S&P 500",
         "kod": "^GSPC",
         "bolge": "ABD",
-        "seans_tarihi": "2026-11-30",
-        "bar_sayisi": 78,
-        "son_bar_utc": "20:55",
-        "degisim_yuzde": 0.03
+        "seans_tarihi": "2026-12-01",
+        "bar_sayisi": 5,
+        "son_bar_utc": "14:50",
+        "onceki_seans_tarihi": "2026-11-30",
+        "onceki_seans_son_bara_gore_yuzde": 0.68,
+        "degisim_yuzde": 0.26
       },
       {
         "isim": "Dow Jones",
         "kod": "^DJI",
         "bolge": "ABD",
-        "seans_tarihi": "2026-11-30",
-        "bar_sayisi": 78,
-        "son_bar_utc": "20:55",
-        "degisim_yuzde": -0.23
+        "seans_tarihi": "2026-12-01",
+        "bar_sayisi": 5,
+        "son_bar_utc": "14:50",
+        "onceki_seans_tarihi": "2026-11-30",
+        "onceki_seans_son_bara_gore_yuzde": 0.18,
+        "degisim_yuzde": 0.12
       },
       {
         "isim": "Nasdaq",
         "kod": "^IXIC",
         "bolge": "ABD",
-        "seans_tarihi": "2026-11-30",
-        "bar_sayisi": 78,
-        "son_bar_utc": "20:55",
-        "degisim_yuzde": 0.54
+        "seans_tarihi": "2026-12-01",
+        "bar_sayisi": 5,
+        "son_bar_utc": "14:50",
+        "onceki_seans_tarihi": "2026-11-30",
+        "onceki_seans_son_bara_gore_yuzde": 0.77,
+        "degisim_yuzde": 0.52
       }
     ],
     "ozet_yon": "NOTR",
-    "ozet_ortalama_yuzde": 0.11,
-    "onceki_gun": true
+    "ozet_ortalama_yuzde": 0.3
   }
 }
