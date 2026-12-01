@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-01 08:43
+# Kurum taramasi - 2026-12-01 12:44
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -6,18 +6,21 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 | Kaynak | Durum | En son kayit | Son 7 gun |
 |---|---|---|---|
-| [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-11-27 | 2 |
+| [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-01 | 3 |
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-11-27 | 2 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-11-24 | 1 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-11-30 | 2 |
-| KAP arsivi | **OK** | 2026-12-01 | 72 kurum bildirimi |
+| KAP arsivi | **OK** | 2026-12-01 | 77 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
+- 2026-12-01 [Bülten No : 2026/87 Yayımlanma : 01 Aralık 2026 Salı](https://spk.gov.tr/data/6b0e65438f95db11440f11cc/2026-87-.pdf)
 - 2026-11-27 [Bülten No : 2026/86 Yayımlanma : 27 Kasım 2026 Cuma](https://spk.gov.tr/data/6b09e5fe8f95db29b4c8c2c9/2026-86.pdf)
 - 2026-11-25 [Bülten No : 2026/85 Yayımlanma : 25 Kasım 2026 Çarşamba](https://spk.gov.tr/data/6b074a0b8f95db1270c37ee7/2026-85.pdf)
-- Son bulten 2026/86: karar turleri {'islem_yasagi': 10, 'tedbir': 17, 'suc_duyurusu': 29, 'idari_para_cezasi': 9, 'izin_iptali': 1, 'ilke_karari': 7, 'halka_arz_onayi': 4}; gecen kodlar BIGEN, PASEU, PEKGY, SKYLP, TERA
-  - Karar turune gore kodlar: suc_duyurusu: BIGEN, PASEU, PEKGY, SKYLP, TERA; islem_yasagi+tedbir: SKYLP; izin_iptali: BIGEN, PASEU, PEKGY, SKYLP, TERA
+- Bulten 2026/86 (2026-11-27): karar turleri {'islem_yasagi': 10, 'tedbir': 17, 'suc_duyurusu': 29, 'idari_para_cezasi': 9, 'izin_iptali': 1, 'ilke_karari': 7, 'halka_arz_onayi': 4}; gecen kodlar BIGEN, PASEU, PEKGY, SKYLP, TERA
+- Bulten 2026/85 (2026-11-25): karar turleri {'islem_yasagi': 7, 'tedbir': 12, 'suc_duyurusu': 17, 'idari_para_cezasi': 3, 'tasfiye': 1, 'ilke_karari': 9, 'halka_arz_onayi': 1}; gecen kodlar KUYAS, SMRVA, SVGYO
+- Son bulten 2026/87: karar turleri {'islem_yasagi': 8, 'tedbir': 17, 'suc_duyurusu': 31, 'idari_para_cezasi': 1, 'halka_arz_onayi': 1}; gecen kodlar ESEN, GESAN, IZFAS, TATEN, TEHOL
+  - Karar turune gore kodlar: suc_duyurusu: ESEN, GESAN, IZFAS, TATEN, TEHOL; islem_yasagi+tedbir: IZFAS; izin_iptali: ESEN, GESAN, IZFAS, TATEN, TEHOL
 
 ## takasbank (son 7 gun)
 
@@ -119,12 +122,13 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 - ANELE: 11-26: 1, 11-27: 2, 11-30: 1
 - DSTKF: 11-26: 1, 11-27: 2, 11-30: 1
-- IEYHO: 11-27: 2, 11-30: 2
+- IEYHO: 11-27: 2, 11-30: 2, 12-01: 1
 - KTLEV: 11-24: 1, 11-27: 3, 11-30: 2
 - ODINE: 11-24: 2, 11-25: 2, 11-27: 1, 11-30: 1
-- OZATD: 11-27: 2, 11-30: 1
-- SELEC: 11-25: 2, 11-27: 1, 11-30: 1
+- OZATD: 11-27: 2, 11-30: 1, 12-01: 3
+- SELEC: 11-25: 2, 11-27: 1, 11-30: 1, 12-01: 1
 - TEHOL: 11-24: 1, 11-27: 5
+- TUKAS: 12-01: 1
 
 ## Takvim (bugun-1 .. +14 gun)
 
@@ -137,15 +141,17 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 2026-12-02 16:15 ABD ADP istihdam (Kasim) (TEYITSIZ)
 - 2026-12-03 10:00 TUIK TUFE ve Yi-UFE (Kasim) (TEYITSIZ)
 - 2026-12-03 10:00 TUIK TUFE (tahmini tarih) (TEYITSIZ)
+- 2026-12-03 14:30 TCMB haftalik para ve banka istatistikleri + uluslararasi rezervler (48. hafta) (teyitli)
 - 2026-12-03 16:30 ABD haftalik issizlik basvurulari (kurala gore)
 - 2026-12-03 18:00 ABD ISM Hizmet PMI (Kasim) (TEYITSIZ)
+- 2026-12-04 14:30 TCMB Reel Efektif Doviz Kuru (Kasim) (teyitli)
 - 2026-12-04 16:30 ABD Kasim istihdam raporu (Employment Situation) (teyitli)
 - 2026-12-07 saat ? HMB ihaleleri: 14 ay kuponsuz (ilk ihrac, itfa 09.02.2028) ve 4 yil sabit kuponlu (yeniden ihrac, itfa 16.04.2031); valor 09.12 (teyitli)
 - 2026-12-08 16:30 ABD dis ticaret (Ekim, BEA) (teyitli)
 - 2026-12-08 saat ? HMB ihaleleri: 4 yil TLREF'e endeksli (itfa 11.09.2030) ve 8 yil sabit kuponlu (itfa 27.09.2034); valor 09.12 (teyitli)
 - 2026-12-09 21:00 Fed FOMC faiz karari (teyitli)
 - 2026-12-09 22:00 Fed FOMC karari (toplanti 8-9.12; basin toplantisi 22:30) (teyitli)
-- 2026-12-10 14:00 TCMB PPK faiz karari (teyitli)
+- 2026-12-10 14:00 TCMB PPK faiz karari (TEYITSIZ)
 - 2026-12-10 16:30 ABD TUFE (Kasim) (teyitli)
 - 2026-12-10 16:30 ABD haftalik issizlik basvurulari (kurala gore)
 
@@ -159,5 +165,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - takvim: 2026-12-03 TUIK TUFE ve Yi-UFE (Kasim) - birincil kaynakla teyit edilmedi
 - takvim: 2026-12-03 TUIK TUFE (tahmini tarih) - birincil kaynakla teyit edilmedi
 - takvim: 2026-12-03 ABD ISM Hizmet PMI (Kasim) - birincil kaynakla teyit edilmedi
+- takvim: 2026-12-10 TCMB PPK faiz karari - birincil kaynakla teyit edilmedi
 
 Gozlem amaclidir, tavsiye degildir.
