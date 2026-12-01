@@ -12,6 +12,11 @@ on:
   schedule:
     - cron: "0 7 * * 1-5"
   workflow_dispatch: {}
+  # 01.12: TCMB gosterge kuru 15:30'da ilan edilir; 10:00 cekimi onu kacirir.
+  # Makro Akim Reel (Cloudflare 16:16 TR) bitince ikinci cekim yapilir -> EVDS'te ertesi gun tarihli kayit (bugunku ilan).
+  workflow_run:
+    workflows: ["Makro Akim Reel"]
+    types: [completed]
 permissions:
   contents: write
 jobs:
@@ -19,6 +24,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
