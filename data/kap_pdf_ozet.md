@@ -1,11 +1,18 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-01 12:57 TR · durum OK · seçilen 16 · yeni 2 · hata 0
+Üretim: 2026-12-01 18:57 TR · durum OK · seçilen 23 · yeni 7 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 01.12.2026 18:30:01 | GWIND | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704834) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 01.12.2026 18:15:15 | ARCLK | [Finansal Duran Varlık Satışı](https://www.kap.org.tr/tr/Bildirim/1704817) | tur=birlesme_bolunme · 21 Nisan 2026 tarihli özel durum açıklamamızda, Şirketimizin sahibi olduğu Arçelik Hitachi Home Appliances B.V.'nin (" Arçelik Hitachi") sermayesinin %60'ını temsil eden payların, Arçelik Hitachi'n | OK |
+| 01.12.2026 17:32:06 | KRDMA,KRDMB,KRDMD,CATES | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704681) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 01.12.2026 16:47:52 |  | [Hak Kullanımı](https://www.kap.org.tr/tr/Bildirim/1704603) | - Hak Kullanımı | OK |
+| 01.12.2026 16:23:20 | AKFYE | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704568) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 01.12.2026 14:52:19 | HALKB,THL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704467) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 01.12.2026 14:44:02 | VESTL | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1704462) | derecelendirme_notu=B (tr) · JCR-Eurasia Rating Vestel Elektronik Sanayi ve Ticaret AŞ'nin konsolide yapısını değerlendirerek Uzun Vadeli Ulusal Notu'nu "B (tr)" ve söz konusu nota ilişkin görünümü ise " Negatif" olarak  | OK |
 | 01.12.2026 09:07:57 | TVB,VAKBN | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704048) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 30.11.2026 23:18:30 | VESTL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704027) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 30.11.2026 19:52:18 | TCELL | [İhale Süreci / Sonucu](https://www.kap.org.tr/tr/Bildirim/1704001) | 30 Kasım 2026 (bugün) tarihli özel durum açıklamamıza ilişkin olarak bağlı ortaklıklarımızdan Lifecell Dijital Servisler ve Çözümler A.Ş. ("Lifecell")'nin katılmış olduğu "TFF Süper Lig ve TFF 1. Lig Müsabakaları Yayın H | OK |
@@ -59,10 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 24.11.2026 19:52:27 | TCELL | [Finansal Duran Varlık Satışı](https://www.kap.org.tr/tr/Bildirim/1702112) | Şirketimiz, yatırım stratejileri çerçevesinde varlık portföyünü düzenli olarak gözden geçirmektedir. Bu kapsamda, Şirketimizin 24 Kasım 2026 tarihli Yönetim Kurulu kararı çerçevesinde; Şirketimiz bağlı ortaklıklarından T | OK |
 | 24.11.2026 18:20:19 | KCAER | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1702049) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 24.11.2026 17:58:14 | ISMEN,IYM | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1702033) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
-| 24.11.2026 17:00:06 | ELITE,GLYHO,OFSYM,SDTTR | [Hak Kullanımı](https://www.kap.org.tr/tr/Bildirim/1701978) | - Hak Kullanımı | OK |
-| 24.11.2026 15:28:06 | GLYHO | [Kar Payı Dağıtım İşlemlerine İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1701875) | tur=kar_payi · Şirketimizin 14.05.2026 tarihli 2025 Yılı Olağan Genel Kurul toplantısında; Şirketimizin 31.12.2025 tarihinde sona eren mali yıla ilişkin, Sermaye Piyasası Kurulu ("SPK") düzenlemeleri uyarınca Türkiye Fin | OK |
-| 24.11.2026 15:12:20 | FROTO | [Kar Payı Dağıtım İşlemlerine İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1701842) | brut_kar_payi_tl=3,0700, tur=kar_payi · Şirketimizin, 24 Kasım 2026 Salı günü saat 13:00'da, "Akpınar Mahallesi, Hasan Basri Caddesi No:2, Sancaktepe / İstanbul adresindeki Şirket Merkezi'nde yapılan Olağanüstü Genel Kur | OK |
-| 24.11.2026 11:35:40 | ALGYO,DURDO,ENERY,HEDEF,IEYHO,INTET,OZYSR,PSGYO | [Endekslerde Kullanılan Fiili Dolaşımdaki Pay Oranı](https://www.kap.org.tr/tr/Bildirim/1701746) | - Endekslerde Kullanılan Fiili Dolaşımdaki [kişi] (%) [kişi] 43 25/11/2026 [kişi] 28 25/11/2026 ENERYA ENERJI 17 25/11/2026 HEDEF HOLDING 16 25/11/2026 ISIKLAR ENERJI YAPI HOL. 29 25/11/2026 INTETRA TEKNOLOJI 20 25/11/20 | OK |
-| 24.11.2026 09:59:54 | TTKOM | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1701674) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
-| 24.11.2026 09:10:01 | BURCE,DHS,EYGYO,LYDHO,MANAS,MCARD,PETKM | [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1701637) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
-| 24.11.2026 09:06:06 | ASELS | [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1701632) | brut_kar_payi_tl=0,4276315, baz_fiyat_tl=325,072, tur=kar_payi · ASELS.E Pay Başına Brüt Temettü: 0,4276315 TL Teorik Fiyat: 325,072 TL (Teorik fiyat, fiyat adımına yuvarlanmamıştır.) BISTECH Pay Piyasası Alım Satım Sist | OK |
