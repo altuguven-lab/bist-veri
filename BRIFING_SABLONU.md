@@ -1,4 +1,4 @@
-# Brifing şablonu (18.11.2026; 19.11, 20.11, 26.11 ve 30.11 güncellemeleri)
+# Brifing şablonu (18.11.2026; 19.11, 20.11, 26.11, 30.11 ve 01.12 güncellemeleri)
 
 **Neden:**
 - **18.11:** Açılmamış kaynaklar için "yeni duyuru görmedim" yazıldı.
@@ -15,7 +15,7 @@ Bu şablon iki şeyi önler: kontrol edilmemiş bir şeyin "yok" diye yazılmas�
 |---|---|---|
 | ✅ | Birincil kaynak açıldı: kurumun kendi sayfası, KAP, PDF, tcmb.gov.tr ya da depodaki veri dosyası | Bağlantı ya da dosya adı ve kaynağın kendi tarihi/saati |
 | ◐ | İkincil kaynak (haber sitesi) | Sitenin adı. Birincil teyit bekleniyor. |
-| ⛔ | Erişim kuralı gereği açılamıyor (robots.txt, site izni, oturum gerekiyor) | Neden yazılır. İkincil kaynak aranır, bulunursa ◐ ile verilir. Bulunamazsa "panelden bakılmalı" yazılır. |
+| ⛔ | Erişim kuralı gereği açılamıyor (robots.txt sayfayı **yasaklıyor**, site izni, oturum gerekiyor) | Neden yazılır. İkincil kaynak aranır, bulunursa ◐ ile verilir. Bulunamazsa "panelden bakılmalı" yazılır. **01.12:** "robots.txt okunamadı" (ROBOTS_UNREACHABLE, zaman aşımı) yasak değildir, ✖'dir; "Kalıcı kapsam dışı"na yazılmaz. |
 | ✖ | Açılmaya **çalışıldı** ama açılamadı (zaman aşımı, hata, bayat sayfa) | **Neden zorunludur** ("açılamadı: zaman aşımı"). "Açmadım" bir ✖ gerekçesi değildir. |
 | 🕒 | Henüz yayımlanmadı ya da depodaki okumanın saati gelmedi | "Henüz yayımlanmadı, beklenen saat ..." (saat `takvim.json`'dan; depo okumaları için `cloudflare/cloudflare_kopru.js` ZAMANLI tablosundan). Bu bir boşluk sayılmaz, "Teyit edilemeyenler"e yazılmaz. |
 
@@ -26,7 +26,8 @@ Bu şablon iki şeyi önler: kontrol edilmemiş bir şeyin "yok" diye yazılmas�
   - SPK bülteni PDF → `data/kurum_taramasi.json` → `son_bulten_ozet` (karar_turleri, karar_kodlari, bist100_gecen).
   - TCMB basın duyurusu metinleri → `data/tcmb_duyuru.json` (`metin` alanı, 30.11'den beri).
   - TCMB gösterge kuru → `data/tcmb_evds_veri.json` → `doviz_kayitlar` (USD/EUR alış ve satış ayrı). Hangi seri verildiği yazılır ("TCMB gösterge, USD satış"). EVDS'te bugün 15:30'da ilan edilen kur ertesi günün tarihiyle kayıtlıdır; 16:20 sonrası ikinci çekim bu kaydı getirir.
-  - Politika faizi → TCMB faiz tabloları (1 Hafta Repo, Gecelik, GLP). PPK karar listesi sayfası güncel değildir (30.11'de son kayıt 23.07 görünüyordu).
+  - Politika faizi → `data/tcmb_ppk.json` (PPK basın duyurularından, TCMB'nin PPK RSS akışıyla güncel; son karar ve gecelik oranlar ✅ depo). Teyit için TCMB faiz tabloları (1 Hafta Repo, Gecelik, GLP). PPK karar **liste sayfası** güncel değildir (30.11'de son kayıt 23.07 görünüyordu); o sayfa kullanılmaz.
+  - TÜİK veri yayımlama takvimi → `data/tuik_takvim.json` (01.12; Actions, TÜİK'in kendi sayfaları). `durum: OK` ise olaylar ✅ birincil (depo) verilir; `durum: KESIF` ise henüz ayrıştırılamadı ve madde "Teyitsiz"de kalır. e-Devlet takvim sayfası oturum istediği için kullanılmaz.
 - **Resmi sayfa erişimi (01.12):**
   (1) Her resmi sayfa için ÖNCE WebSearch yap (mode: standard). Sorguya kurumu ve sayfayı yaz (öneriler aşağıda). Sonuçta çıkan resmi adresi AYNEN aç. web-fetch ajanı kullanıyorsan adresin bu oturumdaki WebSearch sonucundan geldiğini yaz. Alt sayfalara (duyuru metni, bülten PDF'i) yalnız açılan sayfanın içindeki bağlantılarla in.
   (2) Arama hedef sayfayı vermezse aşağıdaki başvuru adresini WebFetch ile dene. O da açılmazsa ✖ yaz: "izin kuralı (PROVENANCE_REQUIRED); arama ve başvuru adresi denendi".
@@ -57,8 +58,8 @@ Bu şablon iki şeyi önler: kontrol edilmemiş bir şeyin "yok" diye yazılmas�
 
 ## Hazırlık dosyası (30.11)
 
-Brifing yazılmadan önce klonda `python3 brifing_on_kontrol.py --cikti /tmp/hazirlik` çalıştırılır (ağ erişimi gerekmez, depoya yazmaz). Çıktı `brifing_hazirlik.json` / `.md`:
-- `resmi_maddeler`: TCMB duyuruları (numara, oranlar, tutarlar, yürürlük ifadeleri; `data/tcmb_duyuru.json`), politika faizi (`data/tcmb_ppk.json` esas), TCMB gösterge kuru, SPK bülteni, KAP PDF özetleri ve hak kullanımı adayları, BIST resmi kapanış, endeks uyarıları, bugünün takvimi.
+Brifing yazılmadan önce klonda `python3 brifing_on_kontrol.py --cikti /tmp/hazirlik` **mutlaka** çalıştırılır (ağ erişimi gerekmez, depoya yazmaz). Brifing (c) bölümünde "hazırlık dosyası: X açık madde, Y çelişki" diye tek satır yazılır; çalıştırılamazsa nedeni yazılır. `celiskiler` içindeki `cozuldu` maddeler "çözüldü: <karar>" diye bir kez verilir, "Teyitsiz"e girmez (01.12: Brent −%7,69 yüzdesi `degisim_guvenilir: false` iken tek başına yazılmıştı). Çıktı `brifing_hazirlik.json` / `.md`:
+- `resmi_maddeler`: TCMB duyuruları (numara, oranlar, tutarlar, yürürlük ifadeleri; `data/tcmb_duyuru.json`), politika faizi (`data/tcmb_ppk.json` esas), TCMB gösterge kuru, TÜİK takvimi (`data/tuik_takvim.json`), BIST resmi endeks uyarıları, SPK bülteni, KAP PDF özetleri ve hak kullanımı adayları, BIST resmi kapanış, endeks uyarıları, bugünün takvimi.
 - `celiskiler`: her biri için iki değer, karar ve durum (`cozuldu` / `acik`).
 - `acik_maddeler`: "Teyitsiz" listesinin başlangıcıdır. Brifing kendi bulduğu gerçek açıkları buna ekler.
 - `tazelik`: dosya yaşları (iş günü ve tatil hesabıyla).
