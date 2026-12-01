@@ -30,6 +30,8 @@ TR = dt.timezone(dt.timedelta(hours=3))
 CIKTI = "data/tuik_takvim.json"
 HAM = "data/tuik_ham"
 ADAYLAR = [
+    # 01.12 yoklamasi: veriportali.tuik.gov.tr 200, data.tuik.gov.tr zaman asimi (30.11'de tersi). Ikisi de denenir.
+    "https://veriportali.tuik.gov.tr/",
     "https://data.tuik.gov.tr/",
     "https://www.tuik.gov.tr/",
     "https://data.tuik.gov.tr/Takvim",
