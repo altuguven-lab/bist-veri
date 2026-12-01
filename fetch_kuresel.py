@@ -86,6 +86,13 @@ def canli_hesap(kod):
             {"seans_tarihi": str(son_tarih)}
     ek = {"seans_tarihi": str(bugun), "bar_sayisi": len(bugunku),
           "son_bar_utc": satirlar[-1][0].tz_convert("UTC").strftime("%H:%M") if satirlar[-1][0].tzinfo else None}
+    # 01.12 (aksam denetimi 30.11): Asya'daki gibi onceki seansin tarihi de yazilir; ayrica onceki seansin SON 5dk
+    # barina gore degisim (yaklasik onceki kapanis) bilgi olarak eklenir. degisim_yuzde (acilisa gore) degismedi.
+    oncekiler = [(ix, c) for ix, c in satirlar if _bar_tarihi(ix, kod) < bugun]
+    if oncekiler:
+        ix_o, c_o = oncekiler[-1]
+        ek["onceki_seans_tarihi"] = str(_bar_tarihi(ix_o, kod))
+        ek["onceki_seans_son_bara_gore_yuzde"] = round((bugunku[-1] / c_o - 1) * 100, 2)
     return round((bugunku[-1] / bugunku[0] - 1) * 100, 2), None, ek
 
 
