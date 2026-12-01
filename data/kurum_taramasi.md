@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-01 22:43
+# Kurum taramasi - 2026-12-02 00:43
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -8,9 +8,9 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 |---|---|---|---|
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-01 | 3 |
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-11-27 | 2 |
-| [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-01 | 2 |
+| [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-01 | 1 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-01 | 4 |
-| KAP arsivi | **OK** | 2026-12-01 | 86 kurum bildirimi |
+| KAP arsivi | **OK** | 2026-12-01 | 78 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -36,7 +36,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 ## tspb (son 7 gun)
 
 - 2026-12-01 [Gösterge Güz 2026 Sayısı Yayımlandı Birliğimiz tarafından hazırlanan Gösterge dergisinin Güz 2026 sayısına buradan ulaşabilirsiniz. 1 Aralık 2026 Devamı](https://tspb.org.tr/bilgi/gosterge-guz-2026-sayisi-yayimlandi/)
-- 2026-11-24 [Pamir Karagöz, TSPB Yönetim Kurulu Başkanlığına Yeniden Seçildi Türkiye Sermaye Piyasaları Birliği (TSPB) 26. Olağan Genel Kurul toplantısı, üyelerin geniş katılımı ile İstanbul’da gerçekleştirildi. Yeni yönetim kurulunu](https://tspb.org.tr/bilgi/pamir-karagoz-tspb-yonetim-kurulu-baskanligina-yeniden-secildi/)
 
 ## bist (son 7 gun)
 
@@ -126,17 +125,15 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - ANELE: 11-26: 1, 11-27: 2, 11-30: 1, 12-01: 1
 - DSTKF: 11-26: 1, 11-27: 2, 11-30: 1, 12-01: 1
 - IEYHO: 11-27: 2, 11-30: 2, 12-01: 4
-- KTLEV: 11-24: 1, 11-27: 3, 11-30: 2, 12-01: 1
-- ODINE: 11-24: 2, 11-25: 2, 11-27: 1, 11-30: 1, 12-01: 1
+- KTLEV: 11-27: 3, 11-30: 2, 12-01: 1
+- ODINE: 11-25: 2, 11-27: 1, 11-30: 1, 12-01: 1
 - OZATD: 11-27: 2, 11-30: 1, 12-01: 8
 - SELEC: 11-25: 2, 11-27: 1, 11-30: 1, 12-01: 3
-- TEHOL: 11-24: 1, 11-27: 5, 12-01: 6
+- TEHOL: 11-27: 5, 12-01: 6
 - TUKAS: 12-01: 1
 
 ## Takvim (bugun-1 .. +14 gun)
 
-- 2026-11-30 10:00 TUIK Dis Ticaret Istatistikleri (Ekim) ve Isgucu Istatistikleri (Ekim) (TEYITSIZ)
-- 2026-11-30 saat ? MSCI Kasim 2026 endeks incelemesi degisiklikleri kapanista yururluk (SAHOL ve ASTOR MSCI Turkey'den Small Cap'e; Small Cap'ten 18 hisse cikiyor) (teyitli)
 - 2026-12-01 10:00 TUIK 3. ceyrek GSYH (TEYITSIZ)
 - 2026-12-01 10:00 ISO Turkiye Imalat PMI (Kasim) (TEYITSIZ)
 - 2026-12-01 18:00 ABD ISM Imalat PMI (Kasim) (TEYITSIZ)
@@ -160,7 +157,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Kontrol edilemeyenler
 
-- takvim: 2026-11-30 TUIK Dis Ticaret Istatistikleri (Ekim) ve Isgucu Istatistikleri (Ekim) - birincil kaynakla teyit edilmedi
 - takvim: 2026-12-01 TUIK 3. ceyrek GSYH - birincil kaynakla teyit edilmedi
 - takvim: 2026-12-01 ISO Turkiye Imalat PMI (Kasim) - birincil kaynakla teyit edilmedi
 - takvim: 2026-12-01 ABD ISM Imalat PMI (Kasim) - birincil kaynakla teyit edilmedi
