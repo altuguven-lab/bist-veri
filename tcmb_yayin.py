@@ -438,6 +438,10 @@ def main():
     except Exception as e:
         durum["Duyuru metinleri"] = {"durum": "HATA", "hata": str(e)[:200]}
         print("UYARI: duyuru metinleri:", e, file=sys.stderr)
+    # 01.12 (paket63): "Baskanin Konusmalari" basliklarinda kisi adi geciyor; depo herkese acik, kisi adi saklanmaz.
+    # Maskeleme duyuru metinleri indirildikten SONRA yapilir (sayfa ayristirma basligi esas aliyor).
+    for y in yayin:
+        y["baslik"] = UNVAN_AD.sub("[kişi]", y.get("baslik") or "")
     tek, gor = [], set()
     for o in sorted(takvim, key=lambda o: (o["tarih"], o["saat"] or "", o["ad"])):
         if (o["tarih"], o["saat"], o["ad"]) not in gor:
