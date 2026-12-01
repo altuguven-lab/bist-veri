@@ -9,7 +9,7 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 | Basin Duyurulari | OK | 20 |
 | PPK Kararlari | OK | 21 |
 | Baskanin Konusmalari | OK | 30 |
-| Veri Yayimlama Takvimi | OK | 21 |
+| Veri Yayimlama Takvimi | OK | 20 |
 | Duyuru metinleri | OK | 41 |
 
 ## Son 7 gün yayımlananlar
@@ -23,9 +23,6 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 - 2026-11-26 14:30 [Veriler] [Haftalık Para ve Banka İstatistikleri](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/parasal+ve+finansal+istatistikler/haftalik+para+ve+banka+istatistikleri)
 - 2026-11-26 00:00 [Basin Duyurulari] [Makroihtiyati Çerçeveye İlişkin Basın Duyurusu (2026-52)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/basin/2026/duy2026-52)
 - 2026-11-24 14:30 [Veriler] [Finansal Kesim Dışındaki Firmaların Döviz Varlık ve Yükümlülükleri (Eylül 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/parasal+ve+finansal+istatistikler/finansal+kesim+disindaki+firmalarin+doviz+varlik+ve+yukumlulukleri)
-- 2026-11-23 10:00 [Veriler] [Sektörel Enflasyon Beklentileri (Kasım 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/egilim+anketleri/sektorel+enflasyon+beklentileri)
-- 2026-11-23 10:00 [Veriler] [Hanehalkı Beklenti Anketi (Kasım 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/egilim+anketleri/hanehalki+beklenti+anketi)
-- 2026-11-23 10:00 [Veriler] [Finansal Hizmetler İstatistikleri ve Finansal Hizmetler Güven Endeksi (Kasım 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/egilim+anketleri/finansal+hizmetler+istatistikleri+ve+finansal+hizmetler+guven+endeksi)
 
 ## Basın duyuruları ve PPK: birincil metinden alanlar (data/tcmb_duyuru.json, data/tcmb_ppk.json)
 
@@ -35,7 +32,6 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 
 ## Önümüzdeki 14 gün (Veri Yayımlama Takvimi)
 
-- 2026-11-30 14:30 Aylık Para ve Banka İstatistikleri (Ekim 2026) (RİP)
 - 2026-12-02 14:30 Bankalarca Mevduatlara Fiilen Uygulanan Azami Faiz Oranları (Stok Veri %) (Aylık) (Ekim 2026) (RİP)
 - 2026-12-02 14:30 Bankalarca İşletme Kredilerine Fiilen Uygulanan Azami Faiz Oranları (Aylık) (Ekim 2026) (RİP)
 - 2026-12-02 14:30 Finansman Şirketleri Kredi Faiz Oranları (Aylık Stok, Ağırlıklı Ortalama) (Ekim 2026) (RİP)
