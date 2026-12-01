@@ -36,6 +36,7 @@ ATAMA_ASGARI_GUN = 15          # ceyrek sonundan 15 gun icinde gelen bildirim o 
 MAX_GUN = int(os.environ.get("MAX_GUN", "450"))
 BEKLE = float(os.environ.get("BEKLE_SN", "2.0"))   # 0.8 sn KAP'ta HTTP 429 uretti
 ARDISIK_HATA_DUR = 3
+HAFTASONU_GUN = int(os.environ.get("HAFTASONU_GUN", "180"))
 TR = timedelta(hours=3)
 
 
@@ -145,11 +146,20 @@ def main():
     konu = Counter(d.get("konu_sayaci", {}))
     gun_sayi = dict(d.get("gun_bildirim_sayisi", {}))
     ev = evren()
+    # 01.12 (teyitsiz azaltma): sirketler son tarihe yakin hafta sonu da rapor yayimliyor (EKGYO 2026Q3: Cumartesi
+    # 07.11 01:00). Yalniz son HAFTASONU_GUN gunun hafta sonlari sorgulanir (en yeniler basa). Daha eski hafta
+    # sonlari kuyruga alinmaz: aksi halde ~760 gunluk ek kuyruk "tamamlandi"yi birkac calisma false yapar ve H4b
+    # (h4b_kap_tarihli.py) bu surede VERI_YETERSIZ doner. Eski hafta sonu raporlari bilinen bir kapsam bosluğudur.
     plan, g = [], SORGU_BAS
+    haftasonu_yakin = []
     while g < bugun:
-        if g.weekday() < 5 and g.isoformat() not in islenen:
-            plan.append(g)
+        if g.isoformat() not in islenen:
+            if g.weekday() < 5:
+                plan.append(g)
+            elif (bugun - g).days <= HAFTASONU_GUN:
+                haftasonu_yakin.append(g)
         g += timedelta(days=1)
+    plan = sorted(haftasonu_yakin, reverse=True) + plan
     yapilan, hata, ardisik = 0, [], 0
 
     def kaydet(son=False):

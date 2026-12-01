@@ -36,6 +36,12 @@ KAP_YOL = "data/kap_finansal_rapor_tarihleri.json"
 CEYREK = {"03": "Q1", "06": "Q2", "09": "Q3", "12": "Q4"}
 PORTFOY_YOL = "data/portfoy.json"
 CIKTI = "data/denetim/bilanco_uyari.json"
+# 01.12 (teyitsiz azaltma): gunluk KAP arsivi (hafta sonlari dahil). kap_finansal_rapor_tarihleri.json hafta sonlarini
+# sorgulamadigi icin EKGYO'nun Cumartesi 07.11 01:00'de yayimladigi 2026Q3 raporu "son tarih gecti, aciklama yok"
+# diye yanlis isaretlenmisti. Ayrica SPK'nin "Finansal Rapor Ek Sure Taleplerine Iliskin SPK Degerlendirmesi"
+# bildirimlerinde gecen kodlar ek sure almis sayilir ve "eksik" listesine yazilmaz.
+KAP_GUNLUK = "data/arsiv/kap"
+EK_SURE_KONU = "Finansal Rapor Ek Süre"
 
 ONCE_GUN = 2   # kac gun onceden uyar
 SONRA_GUN = 1  # kac gun sonrasina kadar "dun acikladi" say
@@ -91,6 +97,67 @@ def kap_doldur(semboller):
         kayit[alan[:-9] + "_kaynak"] = "KAP_ARSIV"
         doldurulan.append({"sembol": s, "donem": alan[:-9], "tarih": z, "onceki": eski, "kap_bildirim": idx})
     return doldurulan, celiski
+
+
+def _arsiv_gunleri(bas, bit):
+    """Gunluk KAP arsivindeki bildirimler (bas..bit dahil). Okunamayan gun atlanir."""
+    import gzip
+    import os
+    out, g = [], bas
+    while g <= bit:
+        yol = f"{KAP_GUNLUK}/{g:%Y/%m/%d}.json.gz"
+        if os.path.exists(yol):
+            try:
+                out += json.load(gzip.open(yol)).get("bildirimler", [])
+            except Exception as e:
+                print(f"UYARI: {yol} okunamadi -> {e}", file=sys.stderr)
+        g += datetime.timedelta(days=1)
+    return out
+
+
+def _kodlar(b):
+    ham = ",".join(x for x in (b.get("stockCodes"), b.get("relatedStocks")) if x)
+    return {k.strip().upper() for k in ham.split(",") if k.strip()}
+
+
+def _yerel_tarih(b):
+    try:
+        return datetime.datetime.strptime(b.get("publishDate", ""), "%d.%m.%Y %H:%M:%S").date()
+    except ValueError:
+        return None
+
+
+def gunluk_arsiv_kontrol(eksik, donemler, bugun):
+    """Son tarihi gecmis ve aciklamasi bulunamayan (sembol, donem) icin gunluk KAP arsivine bakar.
+    Donem sonundan bugune kadar sirketin kendi "Finansal Rapor" bildirimi varsa -> bulunan.
+    SPK ek sure degerlendirmesinde kodu geciyorsa -> ek_sure. Ikisi de yoksa eksik kalir.
+    Tarih ataması kap_finansal_tarih_topla ile ayni ilkeye dayanir: donem sonundan ATAMA_ASGARI_GUN (15) gun
+    sonra gelen ilk Finansal Rapor o donemin raporudur."""
+    if not eksik:
+        return [], [], []
+    bas = min(_tarih(donemler[x["donem"]].get("donem_sonu")) or (_tarih(x["son_tarih"]) - datetime.timedelta(days=75))
+              for x in eksik)
+    bildirimler = _arsiv_gunleri(bas, bugun)
+    kalan, bulunan, ek_sure = [], [], []
+    for x in eksik:
+        d = donemler[x["donem"]]
+        ds = _tarih(d.get("donem_sonu")) or (_tarih(x["son_tarih"]) - datetime.timedelta(days=75))
+        rapor = sorted((_yerel_tarih(b), b.get("disclosureIndex")) for b in bildirimler
+                       if (b.get("subject") or "").strip() == "Finansal Rapor" and x["sembol"] in _kodlar(b)
+                       and _yerel_tarih(b) and _yerel_tarih(b) >= ds + datetime.timedelta(days=15))
+        if rapor:
+            bulunan.append({**x, "tarih": str(rapor[0][0]), "kap_bildirim": rapor[0][1],
+                            "not": "gunluk KAP arsivinde bulundu (kap_finansal_rapor_tarihleri.json'da eksikti)"})
+            continue
+        ek = sorted((_yerel_tarih(b), b.get("disclosureIndex")) for b in bildirimler
+                    if EK_SURE_KONU in (b.get("subject") or "") and x["sembol"] in _kodlar(b)
+                    and _yerel_tarih(b) and _yerel_tarih(b) >= ds)
+        if ek:
+            ek_sure.append({**x, "ek_sure_bildirim_tarihi": str(ek[-1][0]), "kap_bildirim": ek[-1][1],
+                            "not": "SPK ek sure degerlendirmesinde kodu geciyor; yeni son tarih bildirim metnindedir"})
+            continue
+        kalan.append(x)
+    return kalan, bulunan, ek_sure
 
 
 def evren():
@@ -210,6 +277,7 @@ def main():
                 if not kayit.get(f"{ad}_aciklama"):
                     eksik_donem.append({"sembol": s, "donem": ad, "son_tarih": str(st),
                                         "not": "KAP arsivinde bildirim yok - KAP'ta elle kontrol edilmeli"})
+    eksik_donem, arsivde_bulunan, ek_sure_verilen = gunluk_arsiv_kontrol(eksik_donem, takvim["donemler"], bugun)
 
     # Donem son tarihleri (evren geneli uyari)
     donem_uyari = []
@@ -233,6 +301,8 @@ def main():
                        if not any(c.get("konu", "").startswith(f"{x['sembol']} {x['donem']} aciklama") for x in kap_doldurulan)]
                       + kap_celiski,
         "son_tarihi_gecmis_eksik": eksik_donem,
+        "gunluk_arsivde_bulunan": arsivde_bulunan,
+        "ek_sure_verilen": ek_sure_verilen,
         "kap_doldurulan": kap_doldurulan,
         "kosu_sirasinda_eklenen": {"semboller": eklenen_sembol, "donemler": eklenen_donem,
                                    "not": "takvim dosyasina islenmesi gerekir (Baskan commit eder)"},
