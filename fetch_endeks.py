@@ -100,6 +100,12 @@ def gun_sonu_kontrol(ad, v, eski):
     t0 = onceki_gunler[-1]
     son_bar = gs[t0]
     v["onceki_gun_son_bar"] = {"tarih": t0, "deger": son_bar}
+    # 01.12 (paket63): Pipedream'in son okumasi 18:34 TR (NY 10:34). ABD nakit piyasasinda islem goren gostergelerde
+    # (EEM, TUR, VIX, ABD 10Y, dolar endeksi) "son okunan bar" gun ortasidir, kapanis degildir; 27.11 EEM uyarisi
+    # boyle yanlis cikti. Kontrol yalniz gun sonu degeri anlamli olanlarda yapilir: vadeliler (=F, ~23 saat islem),
+    # Borsa Istanbul endeksleri (.IS, 18:10 kapanis) ve kurlar (=X).
+    if not v["kod"].endswith(("=F", ".IS", "=X")):
+        return v
     esik = SAPMA_ESIGI["vadeli"] if v["kod"].endswith("=F") else SAPMA_ESIGI["diger"]
     sapma = v["onceki_kapanis"] / son_bar - 1
     if abs(sapma) > esik:
