@@ -1,6 +1,6 @@
 # H5 Bilanco Listesiyle Alarm Filtresi
 
-Uretim 2026-11-30T17:11 UTC | on kayit `456851922bf2943e` | deneme no 30 | ARA RAPOR (kesin hukum 09.01.2027 sonrasi, 31.12.2026 dahil alarmlarla)
+Uretim 2026-12-01T07:41 UTC | on kayit `456851922bf2943e` | deneme no 31 | ARA RAPOR (kesin hukum 09.01.2027 sonrasi, 31.12.2026 dahil alarmlarla)
 
 Salt olcum, tavsiye degildir. Kurallar ON_KAYIT_H5.md'de.
 
@@ -8,14 +8,14 @@ Salt olcum, tavsiye degildir. Kurallar ON_KAYIT_H5.md'de.
 
 | Grup | Olay | Gun | Net T+3 (t) | Isabet % | Net T+5 (t) | Sektore gore T+3 |
 |---|---|---|---|---|---|---|
-| IYI | 517 | 60 | -0.154 (-0.77) | 49.1 | -0.233 (-1.05) | 0.085 |
-| ORTA | 580 | 57 | -0.431 (-1.68) | 43.8 | -0.218 (-0.81) | -0.239 |
-| KOTU | 238 | 48 | 0.165 (0.51) | 44.5 | 0.559 (1.23) | -0.464 |
-| LISTE_YOK | 26 | 21 | -0.734 (-1.07) | 50.0 | 0.702 (0.97) | 0.137 |
-| TUMU | 1361 | 61 | -0.227 (-1.41) | 46.1 | -0.074 (-0.4) | -0.128 |
+| IYI | 523 | 60 | -0.169 (-0.87) | 48.9 | -0.227 (-1.02) | 0.087 |
+| ORTA | 600 | 57 | -0.459 (-1.87) | 43.3 | -0.202 (-0.76) | -0.265 |
+| KOTU | 240 | 48 | 0.126 (0.38) | 44.6 | 0.558 (1.24) | -0.461 |
+| LISTE_YOK | 27 | 21 | -0.755 (-1.15) | 44.4 | 0.624 (0.83) | 0.107 |
+| TUMU | 1390 | 61 | -0.255 (-1.6) | 45.7 | -0.066 (-0.36) | -0.139 |
 
-- IYI - KOTU fark T+3: {'fark': -0.319, 't': -0.85} | T+5: {'fark': -0.792, 't': -1.57}
-- Olay araligi: ['2026-07-24', '2026-11-30']
+- IYI - KOTU fark T+3: {'fark': -0.295, 't': -0.77} | T+5: {'fark': -0.785, 't': -1.57}
+- Olay araligi: ['2026-07-24', '2026-12-01']
 - Gecerli listeler: [{'ceyrek': '2025/12', 'baslangic': '2026-03-23', 'bitis_haric': '2026-06-01', 'sirket': 94}, {'ceyrek': '2026/03', 'baslangic': '2026-06-01', 'bitis_haric': '2026-09-08', 'sirket': 94}, {'ceyrek': '2026/06', 'baslangic': '2026-09-08', 'bitis_haric': '2026-11-30', 'sirket': 93}, {'ceyrek': '2026/09', 'baslangic': '2026-11-30', 'bitis_haric': None, 'sirket': 89}]
 
 ## Ture gore net T+3 (IYI / KOTU)
@@ -23,11 +23,11 @@ Salt olcum, tavsiye degildir. Kurallar ON_KAYIT_H5.md'de.
 - EKLEME_ADAYI: IYI 2 olay ort 2.706 | KOTU 1 olay ort None
 - P2_ADAY: IYI 29 olay ort -1.283 | KOTU 7 olay ort 1.254
 - P2_DIP_DONUS: IYI 11 olay ort 5.059 | KOTU 4 olay ort 0.19
-- P3_HACIM_BEKLE: IYI 44 olay ort 0.083 | KOTU 27 olay ort -0.749
-- P3_RADAR: IYI 61 olay ort -0.678 | KOTU 15 olay ort 0.747
+- P3_HACIM_BEKLE: IYI 46 olay ort -0.026 | KOTU 28 olay ort -0.997
+- P3_RADAR: IYI 64 olay ort -0.595 | KOTU 14 olay ort 1.002
 - P3_SKOR_AL: IYI 119 olay ort -0.59 | KOTU 48 olay ort -0.05
-- P4_HAZIRLIK: IYI 106 olay ort -0.087 | KOTU 68 olay ort 0.407
-- SEKTOR_ROTASYONU: IYI 135 olay ort 0.13 | KOTU 66 olay ort 0.171
+- P4_HAZIRLIK: IYI 109 olay ort -0.157 | KOTU 69 olay ort 0.302
+- SEKTOR_ROTASYONU: IYI 133 olay ort 0.136 | KOTU 67 olay ort 0.211
 - TASIMA: IYI 10 olay ort -0.364 | KOTU 2 olay ort 1.038
 
 ## Aya gore net T+3 (IYI / KOTU)
@@ -36,4 +36,5 @@ Salt olcum, tavsiye degildir. Kurallar ON_KAYIT_H5.md'de.
 - 2026-08: IYI 133 / -0.223 | KOTU 39 / -0.635
 - 2026-09: IYI 63 / -0.383 | KOTU 24 / 1.752
 - 2026-10: IYI 33 / 0.35 | KOTU 20 / 0.376
-- 2026-11: IYI 282 / -0.114 | KOTU 155 / 0.093
+- 2026-11: IYI 288 / -0.143 | KOTU 157 / 0.035
+- 2026-12: IYI 0 / None | KOTU 0 / None
