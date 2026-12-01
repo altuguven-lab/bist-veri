@@ -8,7 +8,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 30 |
-| haber | OK | 35 |
+| haber | OK | 30 |
 | kurum_yayin_sayfalari | OK | 47 |
 | kuresel_gorunum | OK | 13 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
@@ -19,6 +19,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 | Tarih | Sembol | Kurum (kademe) | Hedef TL | Tavsiye | Revizyon | Kaynak |
 |---|---|---|---|---|---|---|
+| 2026-12-01 | AEFES | Gedik Yatırım (B) | 21.63 | Endekse Paralel Getiri | ASAGI (27.2 → -20.5%) | ✅ (toplayıcı) |
 | 2026-11-30 | HALKB | Yapı Kredi Yatırım (A) | 47.0 | TUT | AYNI | ✅ (toplayıcı) |
 | 2026-11-30 | GARAN | Yapı Kredi Yatırım (A) | 165.0 | TUT | AYNI | ✅ (toplayıcı) |
 | 2026-11-30 | AKBNK | Yapı Kredi Yatırım (A) | 88.0 | AL | AYNI | ✅ (toplayıcı) |
@@ -73,6 +74,8 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-01 [Pay Geri Alımları 01/12/2026](https://arastirma.isyatirim.com.tr/2026/12/01/pay-geri-alimlari-01-12-2026/) (diger)
+- 2026-12-01 [Günlük Yabancı Oranları 01/12/2026](https://arastirma.isyatirim.com.tr/2026/12/01/gunluk-yabanci-oranlari-01-12-2026/) (diger)
 - 2026-11-30 [İş Varant | İtfalar 30.11.2026](https://arastirma.isyatirim.com.tr/2026/11/30/is-varant-itfalar-30-11-2026/) (diger)
 - 2026-11-30 [İş Varant Raporu: İş Varant 30/11/2026](https://arastirma.isyatirim.com.tr/2026/11/30/is-varant-raporu-is-varant-30-11-2026/) (diger)
 - 2026-11-30 [Market Update – Huang’ın Senato İfadesi Öncesi Nvidia’da Son Durum](https://arastirma.isyatirim.com.tr/2026/11/30/market-update-huangin-senato-ifadesi-oncesi-nvidiada-son-durum/) (diger)
