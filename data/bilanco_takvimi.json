@@ -1,7 +1,7 @@
 {
   "_sema_surumu": 3,
-  "_amac": "30 sembollu evrenin bilanco aciklama takvimi. Brifingin haber akisindan BAGIMSIZ, deterministik girdisi.",
-  "_evren_teyidi": "18.08.2026 — data/bist_quotes.json ile BIREBIR eslesme dogrulandi (30/30, fark yok).",
+  "_amac": "32 sembollu evrenin bilanco aciklama takvimi. Brifingin haber akisindan BAGIMSIZ, deterministik girdisi.",
+  "_evren_teyidi": "18.08.2026 — data/bist_quotes.json ile BIREBIR eslesme dogrulandi (30/30, fark yok). | 01.12.2026: TCELL ve TRALT eklendi, 32 sembol (config/universe.yml ile esles).",
   "_kaynak_kalitesi_tanimlari": {
     "SIRKET_KAP": "Sirketin KENDI KAP bildirimi. En guclu kaynak.",
     "ACIKLANDI_TEYITLI": "Aciklamanin YAPILDIGI haber kaynaklarinda dogrulandi.",
@@ -307,6 +307,26 @@
       "2026Q3_aciklama": "2026-11-05",
       "kaynak": "BILINMIYOR",
       "2026Q3_kaynak": "DERLEME_BEKLENTI"
+    },
+    "TCELL": {
+      "sirket": "Turkcell Iletisim Hizmetleri",
+      "sektor": "Iletisim",
+      "2026Q2_aciklama": "2026-08-13",
+      "2026Q3_aciklama": "2026-11-09",
+      "kaynak": "SIRKET_KAP",
+      "2026Q2_kap_bildirim": 1649492,
+      "2026Q3_kap_bildirim": 1695603,
+      "not": "01.12.2026 (paket64b): evrene 11.11'de eklendi; takvim dosyasina kalici eklendi. Tarihler KAP arsivindeki finansal rapor bildiriminden (bildirim no alanda)."
+    },
+    "TRALT": {
+      "sirket": "Turk Altin Isletmeleri",
+      "sektor": "Madencilik",
+      "2026Q2_aciklama": "2026-08-10",
+      "2026Q3_aciklama": "2026-11-09",
+      "kaynak": "SIRKET_KAP",
+      "2026Q2_kap_bildirim": 1647398,
+      "2026Q3_kap_bildirim": 1695985,
+      "not": "01.12.2026 (paket64b): evrene 11.11'de eklendi; takvim dosyasina kalici eklendi. Tarihler KAP arsivindeki finansal rapor bildiriminden (bildirim no alanda). Eski kod KOZAL (config/universe.yml)."
     }
   },
   "_onceki_dosya": "Bu dosya, depoda 04.08.2026'da olusturulmus onceki takvimin (sema: 'bilancolar' dizisi, 25 kayit, evrenimizden 14'u) YERINI ALIR. Onceki dosyadaki 13 tarih bu dosyadakilerle BIREBIR AYNI cikti - bagimsiz iki derleme ayni sonucu verdi, tarihler bu yuzden daha guvenilir. Sirket/sektor etiketleri oradan tasindi. Onceki dosyadaki 'bizim_pozisyon' alani TASINMADI: sabit pozisyon listesi bayatliyor (ASTOR orada hala acik isaretliydi, oysa 11.08'de kapandi). Betik bunu her kosuda portfoy.json'dan CANLI turetir.",
