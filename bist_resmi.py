@@ -97,6 +97,13 @@ def json_ayristir(govde):
                  "haftalik_yuzde": x.get("weeklyPercentage"), "aylik_yuzde": x.get("monthlyPercentage"),
                  "yilbasindan_yuzde": x.get("sinceJanuaryPercentage"), "yillik_yuzde": x.get("yearlyPercentage"),
                  "hacim_tl": x.get("tradingValue")}
+        # 01.12 (aksam denetimi 30.11): 30.11'de XU030 todayPercentage -0,0001 geldi (deger 27.11 kapanisiyla
+        # neredeyse ayni). Kaynak boyle veriyor; ayristirma dogru. Denetim/brifing fark etsin diye isaretlenir.
+        try:
+            if x.get("todayPercentage") is not None and abs(float(x["todayPercentage"])) < 0.001 and (x.get("tradingValue") or 0) > 0:
+                kayit["uyari"] = "degisim_yaklasik_sifir: kaynak onceki kapanisi tekrar veriyor olabilir; Yahoo/ertesi gun ile karsilastir"
+        except (TypeError, ValueError):
+            pass
         tum[ad] = kayit
         kisa = HEDEF.get(ad)
         if kisa and kisa not in sonuc:
