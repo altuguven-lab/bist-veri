@@ -124,6 +124,7 @@ def main():
         tazelik("KAP PDF ozetleri", "data/kap_pdf_ozet.json", lambda d: d["uretim_utc"], 26),
         tazelik("Arastirma akisi", "data/arastirma_akisi.json", lambda d: d["uretim_utc"], 26),
         tazelik("Kurum kumesi", "data/kurum_kumesi.json", lambda d: d["uretim_utc"], 26),
+        tazelik("TUIK takvimi", "data/tuik_takvim.json", lambda d: d["uretim_utc"], 26),
         tazelik("Endeks/kur (Yahoo)", "data/endeks_intraday.json", lambda d: d["guncelleme_zamani_utc"], 18),
         tazelik("BIST resmi", "data/bist_resmi.json", lambda d: d["uretim_utc"], 26),
         tazelik("TL tahvil", "data/piyasa_gunluk.json", lambda d: d["son_guncelleme_utc"], 26),
@@ -234,6 +235,16 @@ def main():
                            "XU100_degisim": x100.get("degisim_yuzde"), "durum": br.get("durum"), "teyit": "✅ borsaistanbul.com (depo)"}
     if br.get("durum") not in ("OK", None):
         erisilemeyen.append({"kaynak": "borsaistanbul.com (bist_resmi)", "neden": br.get("hata") or br.get("durum")})
+    # 01.12 (paket63): bist_resmi endeks kayitlarindaki uyarilar (ör. XU030 degisim_yaklasik_sifir) brifinge tasinir
+    for ad, e in (br.get("endeksler") or {}).items():
+        if isinstance(e, dict) and e.get("uyari"):
+            resmi.setdefault("bist_resmi_uyarilari", []).append({"endeks": ad, "son": e.get("son"),
+                                                                 "degisim_yuzde": e.get("degisim_yuzde"), "uyari": e["uyari"]})
+            yy = g.get(ad) or {}
+            celiski.append({"konu": f"{ad} {br.get('veri_tarihi')} resmi degisim", "a": f"borsaistanbul.com %{e.get('degisim_yuzde')}",
+                            "b": f"Yahoo %{yy.get('degisim_yuzde')} (son {yy.get('son')})" if yy else "Yahoo yok",
+                            "karar": "Kaynak onceki kapanisi tekrar vermis olabilir; resmi degisim yazilmaz, ertesi gunun resmi kaydiyla kontrol edilir.",
+                            "durum": "acik"})
     y = g.get("XU100") or {}
     if x100.get("son") and y.get("onceki_kapanis") and y.get("onceki_kapanis_tarihi") == br.get("veri_tarihi"):
         fark = (y["onceki_kapanis"] / x100["son"] - 1) * 100
@@ -291,17 +302,45 @@ def main():
     for o in tk.get("olaylar") or []:
         if o.get("tarih") == bg:
             takvim_bugun.append({"saat": o.get("saat_tr"), "olay": o.get("olay"), "kaynak": f"takvim.json ({o.get('teyit')})", "link": o.get("kaynak")})
+    # 01.12 (paket63): TUIK takvimi (Actions, tuik_takvim.py). takvim.json'daki "bekliyor/kismi" TUIK maddesi ayni gun
+    # TUIK takviminde varsa teyitli sayilir.
+    tu = oku("data/tuik_takvim.json") or {}
+    resmi["tuik_takvim"] = {"durum": tu.get("durum"), "uretim_utc": tu.get("uretim_utc"),
+                            "yakin_olaylar": [o for o in tu.get("olaylar") or [] if o["tarih"] <= (BUGUN_TR + dt.timedelta(days=7)).isoformat()]}
+    tuik_bugun = [o for o in tu.get("olaylar") or [] if o.get("tarih") == bg]
+    for o in tuik_bugun:
+        takvim_bugun.append({"saat": o.get("saat"), "olay": o.get("ad"), "kaynak": "TÜİK takvimi ✅ (depo)", "link": o.get("kaynak")})
+
+    def tuik_teyitli(olay):
+        sozler = [w for w in re.findall(r"[A-Za-zÇĞİÖŞÜçğıöşü]{4,}", olay or "") if w.lower() not in ("tuik", "istatistikleri", "ekim", "kasim", "kasım")]
+        return any(sum(w.lower() in (x.get("ad") or "").lower() for w in sozler) >= 1 for x in tuik_bugun)
+    for o in takvim_bugun:
+        if ("bekliyor" in o["kaynak"] or "kismi" in o["kaynak"]) and re.search(r"TU[İI]K", o.get("olay") or "", re.I) and tuik_teyitli(o["olay"]):
+            o["kaynak"] += " → TÜİK takviminde var ✅"
+            o["teyit_tuik"] = True
+    if tu and tu.get("durum") != "OK":
+        erisilemeyen.append({"kaynak": "TÜİK takvimi (Actions)", "neden": f"durum {tu.get('durum')} (ayristirici kesif asamasinda)"})
     resmi["takvim_bugun"] = sorted(takvim_bugun, key=lambda x: x.get("saat") or "99")
     for k, v in (ty.get("kaynak_durumu") or {}).items():
         if (v or {}).get("durum") not in ("OK", None):
             erisilemeyen.append({"kaynak": f"tcmb_yayin/{k}", "neden": (v or {}).get("hata") or (v or {}).get("durum")})
 
+    # 01.12 (paket63): kurum_taramasi'nin takvim maddeleri: gecmis tarihliler ve TUIK takviminde gorulenler acik sayilmaz
+    def takvim_maddesi_kapandi(e):
+        if e["kaynak"] != "kurum_taramasi/kontrol_edilemeyen":
+            return False
+        t = re.search(r"(\d{4}-\d{2}-\d{2})", str(e["neden"]))
+        if t and t.group(1) < bg:
+            return True
+        return bool(t and t.group(1) == bg and re.search(r"TU[İI]K", str(e["neden"]), re.I) and tuik_teyitli(str(e["neden"])))
+    resmi["kapanan_takvim_maddeleri"] = [e["neden"] for e in erisilemeyen if takvim_maddesi_kapandi(e)]
+    erisilemeyen = [e for e in erisilemeyen if not takvim_maddesi_kapandi(e)]
     acik = [f"{c['konu']}: {c['a']} ↔ {c['b']}" for c in celiski if c["durum"] == "acik"]
     acik += [f"{e['kaynak']}: {e['neden']}" for e in erisilemeyen]
     acik += [f"Bayat dosya: {t['ad']} (son uretim {t['uretim_tr']})" if t.get("uretim_tr") else f"Dosya yok/okunamadi: {t['ad']} ({t['dosya']})"
              for t in taze if t["durum"] in ("BAYAT", "YOK", "ZAMAN_ALANI_YOK")]
     acik += [f"Takvim teyitsiz: {o['olay']} ({o['kaynak']})" for o in resmi["takvim_bugun"]
-             if ("bekliyor" in o["kaynak"] or "kismi" in o["kaynak"]) and not any((o["olay"] or "")[:30] in x for x in acik)]
+             if ("bekliyor" in o["kaynak"] or "kismi" in o["kaynak"]) and not o.get("teyit_tuik") and not any((o["olay"] or "")[:30] in x for x in acik)]
 
     out = {"uretim_utc": SIMDI.isoformat(), "uretim_tr": SIMDI.astimezone(TR).strftime("%Y-%m-%d %H:%M"), "bugun": bg,
            "is_gunu": is_gunu(BUGUN_TR), "tazelik": taze, "resmi_maddeler": resmi, "celiskiler": celiski,
