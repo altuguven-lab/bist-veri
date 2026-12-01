@@ -1,4 +1,4 @@
-# Brifing şablonu (18.11.2026; 19.11, 20.11, 26.11, 30.11 ve 01.12 güncellemeleri)
+# Brifing şablonu (18.11.2026; 19.11, 20.11, 26.11, 30.11, 01.12 ve 01.12-paket64 güncellemeleri)
 
 **Neden:**
 - **18.11:** Açılmamış kaynaklar için "yeni duyuru görmedim" yazıldı.
@@ -127,6 +127,19 @@ Depoda birincil kaydı olan resmi madde ✅ ile verilir ("kurumun kendi sayfası
 - **Takvim önceliği:** TCMB veri saatlerinde `data/tcmb_yayin.json` (TCMB Veri Yayımlama Takvimi) önce gelir. `takvim.json`'daki saatsiz ya da "bekliyor" kaydı TCMB takvimiyle çelişirse TCMB takvimi esas alınır. Çelişki "Teyit edilemeyenler"de belirtilir.
 - **Bayatlık:** Bir dosya beklenen saatte güncellenmemişse (ör. `kuresel_gosterge.json` sabah 08:20 çalışmasından gelmemişse) veri yine verilir. Yanına "bayat: son güncelleme <saat>" yazılır, bugünün verisi gibi sunulmaz.
 - **Kaynak farkı:** Aynı veri için iki kaynak farklıysa (XU100: borsaistanbul.com ↔ Yahoo; USDTRY: TCMB ↔ Yahoo) ikisi saatleriyle yan yana yazılır ve hangisinin esas olduğu belirtilir: kapanışta borsaistanbul.com, kurda TCMB. Model sessizce birini seçmez.
+
+## Brifing denetimi kuralları (01.12, paket64: 18.11–01.12 brifinglerinin gözden geçirilmesinden)
+
+1. **◐ değerler (CDS vb.):** Önce brifing arşivinde o göstergenin son tarihli değeri aranır. Web araması günde bir kez yapılır (sabah). Öğle ve akşam yalnız yeni tarihli bir değer bulunursa günceller. Yeni değer eskisinden daha eski tarihliyse yazılmaz. Değer her zaman tarihiyle verilir: "◐ 2xx bp (<kaynak>, <tarih>)". Bulunamazsa son arşiv değeri "son bilinen, <tarih>" notuyla yazılır.
+2. **Alarm sayıları:** Yalnız hazırlık dosyasındaki `alarm_sayimi` bölümünden alınır (aylık arşiv + latest, eventId tekil). `tv_alerts_latest.json`'daki `sinyal_gecmisi` yaklaşık 200 kayıtlık bir penceredir ve gün toplamı için kullanılmaz. `GUNLUK_OZET` alarm sayısına katılmaz; ayrı yazılır.
+3. **`karar` alanı:** Webhook'taki `karar`, giriş motorunun o anki durumudur ve çıkış alarmlarında da (IC_STOP, ACIL_CIK, TASIMA) gönderilir. "Çıkış alarmında karar AL/PAS GEÇ" çelişki değildir; Teyitsiz'e yazılmaz.
+4. **Hedef/fiyat:** Hazırlık dosyasındaki `hedef_fiyat_tuhaf` listesindeki kayıtlar (hedef/kapanış > 2,2 ya da < 0,6) hedef fiyat olarak yazılmaz. "İkincil kaynaklı" altına "oran tuhaf, kaynağa bakılmalı" notuyla tek satır girer.
+5. **Anket göstergeleri:** Tüketici güveni, kapasite kullanımı, sektörel güven, PMI gibi göstergeler yalnız yayımlandıkları gün (TCMB/TÜİK takvimi) yazılır. Diğer günlerde statik liste olarak tekrarlanmaz.
+6. **"Bugün izlenecekler":** Yalnız dışarıdan gelecek olaylar yazılır (veri yayınları, PPK, KAP, bilanço, ihale, yurt dışı veriler). Sistemin kendi iş akışı saatleri (tcmb_yayin, kurum taraması, karne, öğle/akşam brifingi) bu listeye yazılmaz.
+7. **Kurul K numaraları:** K numaraları kurul tutanağındaki numaradır ve sabittir. Brifing yeni K numarası vermez, numaraları yeniden sıralamaz. Kurulda olmayan bir konu "kurula öneri" diye numarasız yazılır.
+8. **Kontrol saatleri:** Sabahın Teyitsiz listesindeki her kontrol saatli madde, öğle brifinginde ✅/✖/"hâlâ açık (yeni saat)" olarak kapatılır. Öğlenin açık bıraktıkları akşamda kapatılır. Akşam hâlâ açık kalanlar ertesi sabaha "dünden devreden" başlığıyla taşınır.
+9. **Bilanço:** Bilanço bölümü `data/denetim/bilanco_uyari.json`'dan (hazırlık dosyasında `bilanco`) yazılır. `son_tarihi_gecmis_eksik` maddeleri Teyitsiz'e "yasal son tarih geçti, KAP'ta açıklama yok" diye girer. `kosu_sirasinda_eklenen` doluysa takvim dosyasına işlenmesi gerektiği bir satırla belirtilir.
+10. **SPK bülteni:** Son 7 günde birden çok bülten varsa her biri hazırlık dosyasındaki `spk_bulten_ozetleri`'nden ayrı satırla verilir. Rapor metni aktarılmaz; yalnız karar türleri ve BIST100'den geçen kodlar yazılır.
 
 ## Haftalık bakım (Cuma)
 
