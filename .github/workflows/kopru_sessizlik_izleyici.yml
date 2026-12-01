@@ -68,25 +68,5 @@ jobs:
           echo "::warning::kapsama kaydi push edilemedi"
 
       - name: Son "TV sinyal:" commit'ini bul ve yasini olc
-        run: |
-          ESIK_SAAT=48
-
-          SON_COMMIT_TARIH=$(git log --all --grep="^TV sinyal:" -1 --format="%ct" || echo "")
-
-          if [ -z "$SON_COMMIT_TARIH" ]; then
-            echo "::error::Repo'da HIC 'TV sinyal:' commit'i bulunamadi - kopru hic calismamis olabilir."
-            exit 1
-          fi
-
-          SIMDI=$(date +%s)
-          FARK_SAAT=$(( (SIMDI - SON_COMMIT_TARIH) / 3600 ))
-          SON_COMMIT_OKUNAKLI=$(date -d "@$SON_COMMIT_TARIH" -u +"%Y-%m-%d %H:%M UTC")
-
-          echo "Son TV sinyal commit'i: $SON_COMMIT_OKUNAKLI ($FARK_SAAT saat once)"
-
-          if [ "$FARK_SAAT" -gt "$ESIK_SAAT" ]; then
-            echo "::error::KOPRU SESSIZ GORUNUYOR - son sinyal commit'i $FARK_SAAT saat once ($SON_COMMIT_OKUNAKLI), esik $ESIK_SAAT saat. TradingView alarmlarini (ozellikle webhook checkbox'larini) kontrol et."
-            exit 1
-          else
-            echo "Kopru normal calisiyor - son sinyal $FARK_SAAT saat once."
-          fi
+        # 01.12: yas ISLEM GUNU SAATI ile olculur (hafta sonu/tatil sayilmaz); Pazartesi sabahi yanlis alarm vermez.
+        run: python3 kopru_sessizlik_kontrol.py 48
