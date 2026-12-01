@@ -110,6 +110,66 @@ def tr_tarih(s):
     return f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}" if m else s
 
 
+def alarm_sayimi():
+    """01.12 (paket64): alarm sayimi tv_alerts_latest.json'un ~200 kayitlik penceresinden DEGIL, aylik arsivden
+    (data/arsiv/tv_alerts_YYYY_MM.json) + latest birlesimiyle, eventId ile tekillestirilerek yapilir.
+    Gun = TR takvim gunu. 'karar' alani giris motorunun o anki durumudur; cikis alarmlarinda da gonderilir (celiski degil)."""
+    kay = {}
+    aylar = {BUGUN_TR.strftime("%Y_%m"), (BUGUN_TR.replace(day=1) - dt.timedelta(days=1)).strftime("%Y_%m")}
+    kaynaklar = []
+    for ay in sorted(aylar):
+        d = oku(f"data/arsiv/tv_alerts_{ay}.json")
+        if d:
+            kaynaklar.append(f"arsiv {ay} (son birlestirme {d.get('son_birlestirme_utc')})")
+            for r in d.get("sinyaller") or []:
+                kay[r.get("eventId") or json.dumps(r, sort_keys=True)] = r
+    lt = oku("data/tv_alerts_latest.json") or {}
+    for r in lt.get("sinyal_gecmisi") or []:
+        kay[r.get("eventId") or json.dumps(r, sort_keys=True)] = r
+    kaynaklar.append(f"latest (son guncelleme {lt.get('son_guncelleme_utc')})")
+    onceki = BUGUN_TR - dt.timedelta(days=1)
+    while not is_gunu(onceki):
+        onceki -= dt.timedelta(days=1)
+    gunler = {onceki.isoformat(): "onceki_is_gunu", BUGUN_TR.isoformat(): "bugun"}
+    out = {v: {"tarih": k, "toplam": 0, "sinyal": {}, "sinyal_karar": {}} for k, v in gunler.items()}
+    son = None
+    for r in kay.values():
+        z = zaman(r.get("zaman_utc"))
+        if not z:
+            continue
+        son = max(son, z) if son else z
+        g = z.astimezone(TR).date().isoformat()
+        if g in gunler:
+            o = out[gunler[g]]
+            if r.get("sinyal") == "GUNLUK_OZET":
+                o["gunluk_ozet"] = o.get("gunluk_ozet", 0) + 1
+                continue
+            o["toplam"] += 1
+            sg, kr = r.get("sinyal") or "?", r.get("karar") or "?"
+            o["sinyal"][sg] = o["sinyal"].get(sg, 0) + 1
+            o["sinyal_karar"][f"{sg} / {kr}"] = o["sinyal_karar"].get(f"{sg} / {kr}", 0) + 1
+    out["son_alarm_tr"] = son.astimezone(TR).strftime("%Y-%m-%d %H:%M") if son else None
+    out["tekil_kayit"] = len(kay)
+    out["kaynaklar"] = kaynaklar
+    out["not"] = "Sayim aylik arsiv + latest, eventId tekil. 'karar' giris motorunun durumudur; cikis alarmlarinda celiski sayilmaz."
+    return out
+
+
+def son_kapanislar():
+    """En yeni gunluk arsiv dosyasi (data/arsiv/gunluk/YYYY/MM/DD.json.gz) -> {sembol: kapanis}, tarih."""
+    import glob, gzip
+    for yol in sorted(glob.glob("data/arsiv/gunluk/*/*/*.json.gz"), reverse=True)[:3]:
+        try:
+            d = json.load(gzip.open(yol, "rt", encoding="utf-8"))
+            v = d.get("veri") or {}
+            if v:
+                p = yol.split("/")
+                return {s: x[3] for s, x in v.items() if isinstance(x, list) and len(x) > 3 and x[3]}, f"{p[-3]}-{p[-2]}-{p[-1][:2]}"
+        except Exception:
+            continue
+    return {}, None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--cikti", default="data")
@@ -293,6 +353,42 @@ def main():
                             "karar": "Tarihler farkliysa revizyon (sonuncusu esas); ayni gunse kaynak farki - kurumun raporuna bakilir.",
                             "durum": "cozuldu" if len({t for _, t in sirali}) == len(sirali) else "acik"})
 
+    # --- 01.12 (paket64): hedef/fiyat orani tuhaf kayitlar (birim, bolunme ya da sembol eslestirme hatasi adayi) ---
+    kapanis, kap_tarih = son_kapanislar()
+    tuhaf = []
+    for r in ak.get("kayitlar_7gun") or []:
+        for s in r.get("semboller") or []:
+            f = kapanis.get(s)
+            if r.get("hedef_tl") and f:
+                oran = r["hedef_tl"] / f
+                if oran > 2.2 or oran < 0.6:
+                    tuhaf.append({"sembol": s, "kurum": r.get("kurum"), "tarih": r.get("tarih"), "hedef_tl": r["hedef_tl"],
+                                  "kapanis": round(f, 2), "kapanis_tarihi": kap_tarih, "oran": round(oran, 2), "link": r.get("link")})
+    resmi["hedef_fiyat_tuhaf"] = {"esik": "hedef/kapanis > 2,2 ya da < 0,6", "kapanis_kaynagi": f"gunluk arsiv {kap_tarih}",
+                                  "kayitlar": tuhaf,
+                                  "kural": "Bu kayitlar brifingde hedef olarak yazilmaz; 'olasi birim/bolunme/eslestirme hatasi, kaynaga bakilmali' notuyla Ikincil kaynakli listesine girer."}
+
+    # --- 01.12 (paket64): alarm sayimi (aylik arsiv) ---
+    resmi["alarm_sayimi"] = alarm_sayimi()
+
+    # --- 01.12 (paket64): SPK bultenleri (son 7 gun, her biri ayri ozet) ---
+    for k in kt.get("kaynaklar") or []:
+        if k.get("kaynak") == "spk_bulten" and k.get("bulten_ozetleri"):
+            resmi["spk_bulten_ozetleri"] = [{"bulten_no": no, "durum": (o or {}).get("durum"), "karar_turleri": (o or {}).get("karar_turleri"),
+                                             "bist100_gecen": (o or {}).get("bist100_gecen"), "metin_yetersiz": (o or {}).get("metin_yetersiz")}
+                                            for no, o in sorted(k["bulten_ozetleri"].items(), reverse=True)]
+
+    # --- 01.12 (paket64): bilanco uyarisi (bilanco_takvimi.py ciktisi) ---
+    bu = oku("data/denetim/bilanco_uyari.json")
+    if bu:
+        resmi["bilanco"] = {"zaman_utc": bu.get("zaman_utc"), "kapsama": bu.get("kapsama"),
+                            "bekleyen": bu.get("bekleyen"), "son_tarihi_gecmis_eksik": bu.get("son_tarihi_gecmis_eksik"),
+                            "risk_bayragi": bu.get("risk_bayragi"), "kosu_sirasinda_eklenen": bu.get("kosu_sirasinda_eklenen"),
+                            "teyit": "✅ depo (bilanco_takvimi.py; tarihler KAP arsivinden dolduruldu)"}
+        for x in bu.get("son_tarihi_gecmis_eksik") or []:
+            erisilemeyen.append({"kaynak": f"bilanco {x.get('sembol')} {x.get('donem')}",
+                                 "neden": f"yasal son tarih {x.get('son_tarih')} gecti, KAP arsivinde aciklama yok"})
+
     # --- Bugunun takvimi ---
     ty = oku("data/tcmb_yayin.json") or {}
     tk = oku("data/takvim.json") or {}
@@ -364,7 +460,23 @@ def main():
     L += ["", "## Politika faizi", "",
           f"- PPK son karar: {pf['ppk_son_karar']}" if pf["ppk_son_karar"] else "- PPK karar metni depoda yok",
           f"- EVDS (aylık BIS serisi): {pf['evds_aylik']}", "",
-          "## İleri tarihli teyitsiz takvim maddeleri (haftalık bakım; bugünün açığı değil)", ""] + \
+          "## Alarm sayımı (aylık arşiv, eventId tekil)", ""]
+    al = resmi["alarm_sayimi"]
+    for anah in ("onceki_is_gunu", "bugun"):
+        o = al[anah]
+        L.append(f"- {o['tarih']} ({anah}): {o['toplam']} alarm (GUNLUK_OZET hariç: {o.get('gunluk_ozet', 0)}) · " + (", ".join(f"{k} {v}" for k, v in sorted(o["sinyal"].items())) or "-"))
+    L += [f"- Son alarm: {al['son_alarm_tr']} TR · tekil kayıt {al['tekil_kayit']}", f"- Not: {al['not']}", "",
+          "## Hedef/fiyat oranı tuhaf kayıtlar (hedef olarak yazılmaz)", ""] + \
+        ([f"- {t['sembol']} {t['kurum']} {t['tarih']}: hedef {t['hedef_tl']} / kapanış {t['kapanis']} = {t['oran']}" for t in resmi["hedef_fiyat_tuhaf"]["kayitlar"]] or ["- (yok)"])
+    if resmi.get("spk_bulten_ozetleri"):
+        L += ["", "## SPK bültenleri (son 7 gün)", ""] + [f"- {b['bulten_no']}: {b['durum']} · karar türleri {b['karar_turleri']} · BIST100 geçen {b['bist100_gecen']}"
+                                                         for b in resmi["spk_bulten_ozetleri"]]
+    if resmi.get("bilanco"):
+        bb = resmi["bilanco"]
+        L += ["", "## Bilanço (bilanco_uyari.json)", "", f"- Kapsama: {bb['kapsama']}",
+              f"- Son tarihi geçmiş, açıklama yok: {[(x.get('sembol'), x.get('donem')) for x in bb['son_tarihi_gecmis_eksik'] or []]}",
+              f"- Bekleyen: {len(bb['bekleyen'] or [])} kayıt"]
+    L += ["", "## İleri tarihli teyitsiz takvim maddeleri (haftalık bakım; bugünün açığı değil)", ""] + \
         ([f"- {m}" for m in resmi.get("ileri_tarihli_teyitsiz_takvim") or []] or ["- (yok)"]) + ["", "## Çelişki kuralları", ""] + [f"- {k}" for k in CELISKI_KURALLARI] + \
         ["", "Gözlem amaçlıdır, tavsiye değildir."]
     open(os.path.join(a.cikti, "brifing_hazirlik.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
