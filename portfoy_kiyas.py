@@ -1,0 +1,386 @@
+"""
+PORTFOY KIYASI: XU030 + risk kurali <-> alarm sistemi - SALT OLCUM, TAVSIYE DEGILDIR. Emir uretmez.
+Kurallar: ON_KAYIT_PORTFOY_KIYAS.md (bu betikten ONCE main'e commit edilmis olmali; commit tarihi Asama B baslangici).
+Girdi : yfinance (XU030 + config/universe.yml), data/alarm_karne_olaylar.csv, data/tcmb_ppk.json
+Cikti : data/portfoy_kiyas/sonuc.json, sonuc.md, nav.csv, islemler.csv, deneme_kaydi.json
+"""
+import datetime
+import json
+import os
+import subprocess
+
+import numpy as np
+import pandas as pd
+
+ON_KAYIT = "ON_KAYIT_PORTFOY_KIYAS.md"
+CIKTI = "data/portfoy_kiyas"
+ALARM_CSV = "data/alarm_karne_olaylar.csv"
+ASAMA_A_BAS = "2026-07-08"
+HEDEF_PENCERE = ("2021-01-01", "2026-07-07")
+LAMBDA = 0.94
+DENGE_ESIK = 0.10
+YON_MALIYET = 0.00125            # tek yon %0,125 (gidis-donus %0,25)
+GIRIS = {"P1_KALITELI_AL", "P1_AL", "P2_ERKEN_AL", "P2_DIP_DONUS", "P2_DESTEK_DONUS", "P2_ADAY", "P3_SKOR_AL"}
+CIKIS = {"IC_STOP", "ACIL_CIK", "STOP_KIRILDI", "POZ_AZALT"}
+AL_KARAR = {"AL", "ADAY AL", "ERKEN AL"}
+MAKS_POZ, MAKS_SEKTOR, BANKA_HOLDING = 5, 2, 0.40
+ZAMAN_STOPU = 10
+MIN_GUN_HUKUM = 120
+T_ESIK = 1.65
+# 02.12 (paket66): plasebo portfoy. Ayni gun, ayni sayida ve ayni turde giris; sembol evrenden rastgele.
+PLASEBO_SIM = 1000
+PLASEBO_TOHUM = 20261202
+PLASEBO_P = 0.05
+
+
+def kayit_tarihi():
+    """Ön kayıtta "**Durum:** ONAYLANDI" satırının ilk eklendiği commit'in tarihi (bağlayıcı dönemin başlangıcı).
+    Bulunamazsa None -> ileri dönem hesaplanmaz. fetch-depth: 0 gerekir."""
+    try:
+        c = subprocess.run(["git", "log", "-S", "**Durum:** ONAYLANDI", "--reverse", "--format=%cs", "--", ON_KAYIT],
+                           capture_output=True, text=True, timeout=20).stdout.split()
+        return c[0] if c else None
+    except Exception:
+        return None
+
+
+def boyut(sinyal):
+    return 0.05 if sinyal.startswith("P2_") else 0.10
+
+
+def faiz_serisi(takvim, kararlar):
+    """Her islem gunu icin yillik politika faizi (%): karar, karar tarihinden SONRAKI gun yururluge girer."""
+    s = pd.Series(np.nan, index=takvim)
+    for t, k in sorted(kararlar.items()):
+        if k.get("politika_faizi") is not None:
+            s[s.index > pd.Timestamp(t)] = float(k["politika_faizi"])
+    return s.ffill().bfill()
+
+
+def gun_faiz(takvim, faiz):
+    """i gunu kapanisindan i+1'e nakdin getirisi (takvim gunu / 365)."""
+    gunler = pd.Series(takvim[1:] - takvim[:-1], index=takvim[:-1]).dt.days.reindex(takvim).fillna(1)
+    return faiz / 100 * gunler / 365
+
+
+def ewma_vol(kapanis):
+    r = kapanis.pct_change().fillna(0.0).values
+    var, out = r[1:21].var() if len(r) > 21 else 1e-4, np.empty(len(r))
+    for i, x in enumerate(r):
+        var = LAMBDA * var + (1 - LAMBDA) * x * x
+        out[i] = np.sqrt(var * 252)
+    return pd.Series(out, index=kapanis.index)
+
+
+def p0(xu, bas, son):
+    c = xu["Close"].iloc[bas:son + 1]
+    nav = c / c.iloc[0]
+    nav.iloc[:] = nav.values * (1 - YON_MALIYET)
+    return nav
+
+
+def p1(xu, bas, son, gf, hedef):
+    c = xu["Close"]
+    sig = ewma_vol(c)
+    nav, w, deger = [], 0.0, 1.0
+    for i in range(bas, son + 1):
+        if i > bas:
+            r = c.iat[i] / c.iat[i - 1] - 1
+            deger *= 1 + w * r + (1 - w) * gf.iat[i - 1]
+        hedef_w = min(1.0, hedef / sig.iat[i]) if sig.iat[i] > 0 else 1.0
+        if i == bas or abs(hedef_w - w) > DENGE_ESIK:
+            deger *= 1 - YON_MALIYET * abs(hedef_w - w)
+            w = hedef_w
+        nav.append(deger)
+    return pd.Series(nav, index=c.index[bas:son + 1])
+
+
+def p2(alarm, C, O, takvim, gf, bas, son, sektor, sadece_al=False):
+    """Gunluk simulasyon. alarm: sembol, sinyal, taban_gun, zaman_utc, karar sutunlu DataFrame."""
+    a = alarm[alarm["sembol"].isin(C.columns)].copy()
+    if sadece_al:
+        a = a[~a["sinyal"].isin(GIRIS) | a["karar"].fillna("").isin(AL_KARAR)]
+    a = a.sort_values("zaman_utc", kind="stable")
+    gune = {}
+    for sembol, sinyal, g in zip(a["sembol"], a["sinyal"], a["taban_gun"]):
+        gune.setdefault(g, []).append((sembol, sinyal))
+    nakit, poz, bekleyen_giris, bekleyen_cikis = 1.0, {}, [], set()
+    nav, islem = [], []
+
+    def kapat(s, fiyat, i, neden):
+        nonlocal nakit
+        p = poz.pop(s)
+        nakit += p["adet"] * fiyat * (1 - YON_MALIYET)
+        islem.append({"sembol": s, "sinyal": p["sinyal"], "giris": str(takvim[p["i"]].date()), "cikis": str(takvim[i].date()),
+                      "neden": neden, "getiri_pct": round((fiyat * (1 - YON_MALIYET) / (p["fiyat"] * (1 + YON_MALIYET)) - 1) * 100, 3)})
+
+    for i in range(bas, son + 1):
+        # 1) acilis: cikislar, sonra girisler
+        for s in sorted(bekleyen_cikis):
+            if s in poz and np.isfinite(O[s].iat[i]):
+                kapat(s, O[s].iat[i], i, "cikis_alarmi")
+        bekleyen_cikis = set()
+        deger_acilis = nakit + sum(p["adet"] * (O[s].iat[i] if np.isfinite(O[s].iat[i]) else C[s].iat[i - 1])
+                                   for s, p in poz.items())
+        for s, sinyal in bekleyen_giris:
+            fiyat = O[s].iat[i]
+            if s in poz or not np.isfinite(fiyat) or fiyat <= 0 or len(poz) >= MAKS_POZ:
+                continue
+            sek = sektor.get(s, "_" + s)
+            if sum(sektor.get(x, "_" + x) == sek for x in poz) >= MAKS_SEKTOR:
+                continue
+            tutar = boyut(sinyal) * deger_acilis
+            if sek in ("Banka", "Holding"):
+                bh = sum(p["adet"] * O[x].iat[i] for x, p in poz.items() if sektor.get(x) in ("Banka", "Holding")
+                         and np.isfinite(O[x].iat[i]))
+                if (bh + tutar) / deger_acilis > BANKA_HOLDING + 1e-9:
+                    continue
+            if tutar * (1 + YON_MALIYET) > nakit:
+                continue
+            nakit -= tutar * (1 + YON_MALIYET)
+            poz[s] = {"adet": tutar / fiyat, "fiyat": fiyat, "i": i, "sinyal": sinyal}
+        bekleyen_giris = []
+        # 2) kapanis: zaman stopu
+        for s in [s for s, p in poz.items() if i - p["i"] + 1 >= ZAMAN_STOPU and np.isfinite(C[s].iat[i])]:
+            kapat(s, C[s].iat[i], i, "zaman_stopu")
+        # 3) degerleme ve nakit faizi
+        deger = nakit + sum(p["adet"] * (C[s].iat[i] if np.isfinite(C[s].iat[i]) else p["fiyat"]) for s, p in poz.items())
+        nav.append(deger)
+        nakit *= 1 + gf.iat[i]
+        # 4) bugunun alarmlari -> yarinin acilisi
+        for sembol, sinyal in gune.get(str(takvim[i].date()), ()):
+            if sinyal in CIKIS and sembol in poz:
+                bekleyen_cikis.add(sembol)
+            elif sinyal in GIRIS and sembol not in poz and all(sembol != s for s, _ in bekleyen_giris):
+                bekleyen_giris.append((sembol, sinyal))
+    return pd.Series(nav, index=takvim[bas:son + 1]), pd.DataFrame(islem)
+
+
+def plasebo_alarm(alarm, evren, rng, sadece_al=False):
+    """02.12 (paket66): giris alarmlarinin sembolu evrenden duzgun dagilimli rastgele secilir; gun, saat, tur
+    (dolayisiyla boyut) ve karar ayni kalir. Cikis alarmlari gercek sembolleriyle aynen kalir (rastgele portfoyde
+    o hisse varsa uygulanir). Boylece plasebo, alarm portfoyuyle ayni yatirim oranini, ayni boyut/sinir/cikis
+    kurallarini ve ayni nakit getirisini tasir; fark yalniz hisse secimidir."""
+    a = alarm[alarm["sembol"].isin(evren)].copy()
+    if sadece_al:
+        a = a[~a["sinyal"].isin(GIRIS) | a["karar"].fillna("").isin(AL_KARAR)]
+    m = a["sinyal"].isin(GIRIS).values
+    if m.any():
+        a.loc[m, "sembol"] = rng.choice(np.asarray(evren), size=int(m.sum()))
+    return a
+
+
+def plasebo(alarm, C, O, takvim, gf, bas, son, sektor, gercek_nav, sadece_al=False, n=PLASEBO_SIM, tohum=PLASEBO_TOHUM):
+    """Plasebo dagilimi: n simulasyonun toplam getirisi (%). p = plasebo toplam getirisi >= gercek olanlarin orani."""
+    rng = np.random.default_rng(tohum)
+    evren = list(C.columns)
+    top = []
+    for _ in range(n):
+        nav, _ = p2(plasebo_alarm(alarm, evren, rng, sadece_al), C, O, takvim, gf, bas, son, sektor, False)
+        top.append((nav.iat[-1] / nav.iat[0] - 1) * 100)
+    top = np.array(top)
+    g = (gercek_nav.iat[-1] / gercek_nav.iat[0] - 1) * 100
+    return {"n": n, "tohum": tohum, "gercek_toplam_pct": round(float(g), 3),
+            "plasebo_medyan_pct": round(float(np.median(top)), 3),
+            "plasebo_p5_pct": round(float(np.percentile(top, 5)), 3), "plasebo_p95_pct": round(float(np.percentile(top, 95)), 3),
+            "p": round(float((top >= g).mean()), 4)}
+
+
+def p3(secimler, C, O, takvim, gf, bas, son):
+    """02.12 (paket66): P3 faktor portfoyu. secimler: [{"fiyat_tarihi", "secilen", "agirlik_hisse_basi"}] (faktor_portfoy.py
+    kaydi; her biri o gun bilinen veriyle). Kayit gununden sonraki ilk islem gunu ACILISINDA hedef agirliklara dengelenir
+    (yalniz degisen kisim icin maliyet). Kalan nakit politika faizi kazanir."""
+    hedefler = {}
+    for k in secimler:
+        j = int(takvim.searchsorted(pd.Timestamp(k["fiyat_tarihi"]), side="right"))
+        if j < len(takvim):
+            hedefler[j] = {s: float(k["agirlik_hisse_basi"]) for s in k["secilen"]}
+    nakit, adet, nav, devir = 1.0, {}, [], 0.0
+    for i in range(bas, son + 1):
+        if i in hedefler:
+            fiy = {s: O[s].iat[i] if s in O and np.isfinite(O[s].iat[i]) else (C[s].iat[i - 1] if s in C else np.nan)
+                   for s in set(adet) | set(hedefler[i])}
+            deger = nakit + sum(a * fiy[s] for s, a in adet.items() if np.isfinite(fiy[s]))
+            for s in set(adet) | set(hedefler[i]):
+                if not np.isfinite(fiy[s]) or fiy[s] <= 0:
+                    continue
+                hedef_tutar = hedefler[i].get(s, 0.0) * deger
+                fark = hedef_tutar - adet.get(s, 0.0) * fiy[s]
+                nakit -= fark + abs(fark) * YON_MALIYET
+                devir += abs(fark) / deger
+                adet[s] = hedef_tutar / fiy[s]
+            adet = {s: a for s, a in adet.items() if a > 0}
+        deger = nakit + sum(a * (C[s].iat[i] if np.isfinite(C[s].iat[i]) else 0.0) for s, a in adet.items())
+        nav.append(deger)
+        nakit *= 1 + gf.iat[i]
+    return pd.Series(nav, index=takvim[bas:son + 1]), round(devir, 3)
+
+
+def p3_plasebo_secim(secimler, evren, sektor, rng):
+    """Her kayit icin ayni sayida hisse evrenden rastgele; ayni sektor (en fazla 2) ve Banka+Holding (en fazla 4) siniri."""
+    out = []
+    for k in secimler:
+        n, sec, say, bh = len(k["secilen"]), [], {}, 0
+        for s in rng.permutation(evren):
+            if len(sec) >= n:
+                break
+            sk = sektor.get(s, "_" + s)
+            if say.get(sk, 0) >= 2 or (sk in ("Banka", "Holding") and bh >= 4):
+                continue
+            sec.append(s); say[sk] = say.get(sk, 0) + 1; bh += sk in ("Banka", "Holding")
+        out.append({**k, "secilen": sec})
+    return out
+
+
+def p3_plasebo(secimler, C, O, takvim, gf, bas, son, sektor, gercek_nav, n=PLASEBO_SIM, tohum=PLASEBO_TOHUM):
+    rng = np.random.default_rng(tohum + 3)
+    evren = [s for s in C.columns if s != "XU030"]
+    top = []
+    for _ in range(n):
+        nav, _ = p3(p3_plasebo_secim(secimler, evren, sektor, rng), C, O, takvim, gf, bas, son)
+        top.append((nav.iat[-1] / nav.iat[0] - 1) * 100)
+    top = np.array(top)
+    g = (gercek_nav.iat[-1] / gercek_nav.iat[0] - 1) * 100
+    return {"n": n, "tohum": tohum + 3, "gercek_toplam_pct": round(float(g), 3),
+            "plasebo_medyan_pct": round(float(np.median(top)), 3),
+            "plasebo_p5_pct": round(float(np.percentile(top, 5)), 3), "plasebo_p95_pct": round(float(np.percentile(top, 95)), 3),
+            "p": round(float((top >= g).mean()), 4)}
+
+
+def olcu(nav, kat=None, islem=None):
+    r = nav.pct_change().dropna()
+    if len(r) < 5:
+        return {"gun": len(r)}
+    dd = (nav / nav.cummax() - 1).min()
+    q = r.quantile(0.05)
+    out = {"gun": len(r), "toplam_pct": round((nav.iat[-1] / nav.iat[0] - 1) * 100, 2),
+           "yillik_pct": round(((nav.iat[-1] / nav.iat[0]) ** (252 / len(r)) - 1) * 100, 2),
+           "yillik_vol_pct": round(r.std() * np.sqrt(252) * 100, 2), "maks_dusus_pct": round(dd * 100, 2),
+           "cvar5_pct": round(r[r <= q].mean() * 100, 3),
+           "getiri_vol": round(r.mean() / r.std() * np.sqrt(252), 2) if r.std() > 0 else None,
+           "aylik_pct": {str(k)[:7]: round(v * 100, 2) for k, v in (nav.resample("ME").last().pct_change().dropna()).items()}}
+    if islem is not None and len(islem):
+        out.update({"islem": len(islem), "isabet_pct": round((islem["getiri_pct"] > 0).mean() * 100, 1),
+                    "ort_islem_pct": round(islem["getiri_pct"].mean(), 3)})
+    return out
+
+
+def nw_t(x, lag=10):
+    from h_testleri import newey_west
+    return newey_west(list(x), lag)
+
+
+def hukum(p2nav, p1nav, pl=None, islem_sayisi=None):
+    if len(p2nav) - 1 < MIN_GUN_HUKUM:
+        return {"hukum": "BEKLIYOR", "gun": len(p2nav) - 1, "gerekli": MIN_GUN_HUKUM}
+    a, b = olcu(p2nav), olcu(p1nav)
+    fark = (p2nav.pct_change() - p1nav.pct_change()).dropna() * 100
+    t = nw_t(fark.values) or {}
+    k1 = a["toplam_pct"] > b["toplam_pct"]
+    k2 = a["maks_dusus_pct"] >= b["maks_dusus_pct"] * 1.25
+    k3 = (t.get("ort") or 0) > 0 and (t.get("t") or 0) > T_ESIK
+    k4 = bool(pl) and pl.get("p") is not None and pl["p"] < PLASEBO_P      # 02.12 (paket66): alarm secimi rastgeleden iyi mi
+    not_ = "VERI YETERSIZ: 30'dan az islem" if islem_sayisi is not None and islem_sayisi < 30 else None
+    return {"not": not_, "islem": islem_sayisi, "hukum": "KATKI_VAR" if (k1 and k2 and k3 and k4) else "KATKI_YOK",
+            "kosullar": {"getiri": k1, "dusus": k2, "t": k3, "plasebo": k4}, "gunluk_fark": t, "plasebo": pl}
+
+
+def calistir(xu, C, O, alarm, kararlar, sektor, bas_tarih, son_tarih=None, plasebo_n=PLASEBO_SIM, secimler=None):
+    takvim = xu.index
+    C, O = C.reindex(takvim), O.reindex(takvim)
+    gf = gun_faiz(takvim, faiz_serisi(takvim, kararlar))
+    sig = ewma_vol(xu["Close"])
+    pen = sig[(sig.index >= HEDEF_PENCERE[0]) & (sig.index <= HEDEF_PENCERE[1])]
+    hedef = float(pen.median()) if len(pen) else float(sig.median())
+    bas = int(takvim.searchsorted(pd.Timestamp(bas_tarih)))
+    son = len(takvim) - 1 if son_tarih is None else int(takvim.searchsorted(pd.Timestamp(son_tarih), side="right")) - 1
+    if bas >= son:
+        return None
+    navs = {"P0": p0(xu, bas, son), "P1": p1(xu, bas, son, gf, hedef)}
+    islemler = {}
+    pl = {}
+    for ad, sadece in (("P2a", False), ("P2b", True)):
+        navs[ad], islemler[ad] = p2(alarm, C, O, takvim, gf, bas, son, sektor, sadece)
+        if plasebo_n:
+            pl[ad] = plasebo(alarm, C, O, takvim, gf, bas, son, sektor, navs[ad], sadece, n=plasebo_n)
+    # 02.12 (paket66): P3 faktor portfoyu - yalniz donem icinde secim kaydi varsa (gecmis donemde kayit yok)
+    sec = [k for k in (secimler or []) if bas_tarih <= k["fiyat_tarihi"] and (son_tarih is None or k["fiyat_tarihi"] <= son_tarih)]
+    if sec:
+        navs["P3"], devir = p3(sec, C, O, takvim, gf, bas, son)
+        islemler["P3"] = pd.DataFrame({"dengeleme": [k["fiyat_tarihi"] for k in sec]})
+        if plasebo_n:
+            pl["P3"] = p3_plasebo(sec, C, O, takvim, gf, bas, son, sektor, navs["P3"], n=plasebo_n)
+    return {"hedef_vol": round(hedef, 4), "navs": navs, "islemler": islemler, "plasebo": pl,
+            "olcu": {k: olcu(v, islem=islemler.get(k)) for k, v in navs.items()}}
+
+
+def main():
+    from alarm_karne import SEKTOR
+    from h_testleri import _cek, evren_oku, panel_kur, sha256
+    os.makedirs(CIKTI, exist_ok=True)
+    sha = sha256(ON_KAYIT)
+    if not sha:
+        raise SystemExit(f"{ON_KAYIT} yok")
+    xu = _cek("XU030", False)
+    semboller, fallback = evren_oku()
+    C, O, _, hata = panel_kur(semboller, fallback, adj=False)
+    alarm = pd.read_csv(ALARM_CSV, dtype=str)
+    kararlar = json.load(open("data/tcmb_ppk.json", encoding="utf-8"))["kararlar"]
+    sektor = dict(SEKTOR)
+    kt = kayit_tarihi()
+    secimler = (json.load(open("data/faktor_portfoy/secim_gecmisi.json", encoding="utf-8")).get("kayitlar")
+                if os.path.exists("data/faktor_portfoy/secim_gecmisi.json") else [])
+    sonuc = {"uretim_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(), "on_kayit_sha256": sha,
+             "git_sha": os.environ.get("GITHUB_SHA"), "kayit_tarihi": kt, "fiyat_hatasi": hata}
+    A = calistir(xu, C, O, alarm, kararlar, sektor, ASAMA_A_BAS, kt)
+    sonuc["asama_A"] = {"bas": ASAMA_A_BAS, "son": kt, "hedef_vol": A and A["hedef_vol"], "olcu": A and A["olcu"],
+                        "plasebo": A and A["plasebo"],
+                        "not": "Betimleyici; hukum verilmez (alarm karnesi bu donemi gordu)."}
+    B = None
+    if kt:
+        B = calistir(xu, C, O, alarm, kararlar, sektor, (pd.Timestamp(kt) + pd.Timedelta(days=1)).date().isoformat(),
+                     secimler=secimler)
+    if B:
+        sonuc["asama_B"] = {"olcu": B["olcu"], "plasebo": B["plasebo"],
+                            "hukum": {k: hukum(B["navs"][k], B["navs"]["P1"], B["plasebo"].get(k), None if k == "P3" else len(B["islemler"][k])) for k in ("P2a", "P2b", "P3") if k in B["navs"]}}
+        pd.DataFrame(B["navs"]).to_csv(f"{CIKTI}/nav.csv")
+        pd.concat([v.assign(portfoy=k) for k, v in B["islemler"].items() if len(v)] or [pd.DataFrame()]).to_csv(
+            f"{CIKTI}/islemler.csv", index=False)
+    else:
+        sonuc["asama_B"] = {"hukum": "BASLAMADI", "not": "kayit tarihi yok ya da ileri donemde islem gunu yok"}
+        if A:
+            pd.DataFrame(A["navs"]).to_csv(f"{CIKTI}/nav.csv")
+    json.dump(sonuc, open(f"{CIKTI}/sonuc.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=str)
+    kyol = f"{CIKTI}/deneme_kaydi.json"
+    kayit = json.load(open(kyol, encoding="utf-8")) if os.path.exists(kyol) else {"denemeler": []}
+    kayit["denemeler"].append({"zaman_utc": sonuc["uretim_utc"], "on_kayit_sha256": sha, "git_sha": sonuc["git_sha"],
+                               "asama_B": {k: v.get("hukum") for k, v in (sonuc["asama_B"].get("hukum") or {}).items()}
+                               if isinstance(sonuc["asama_B"].get("hukum"), dict) else sonuc["asama_B"].get("hukum")})
+    json.dump(kayit, open(kyol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    L = ["# Portfoy kiyasi: XU030 + risk kurali <-> alarm sistemi", "",
+         f"Uretim {sonuc['uretim_utc'][:16]} UTC | on kayit `{sha[:16]}` | kayit tarihi {kt}", "",
+         "Salt olcum, tavsiye degildir, emir uretmez. Kurallar ON_KAYIT_PORTFOY_KIYAS.md'de.", ""]
+    for ad, X in (("Asama A (gecmis, betimleyici)", A), ("Asama B (ileri, baglayici)", B)):
+        L += [f"## {ad}", ""]
+        if not X:
+            L += ["- (yok)", ""]
+            continue
+        L += ["| Portfoy | Gun | Toplam % | Yillik % | Vol % | Maks dusus % | CVaR5 % | Getiri/vol | Islem | Isabet % |",
+              "|---|---|---|---|---|---|---|---|---|---|"]
+        for k, o in X["olcu"].items():
+            L.append(f"| {k} | {o.get('gun')} | {o.get('toplam_pct')} | {o.get('yillik_pct')} | {o.get('yillik_vol_pct')} | "
+                     f"{o.get('maks_dusus_pct')} | {o.get('cvar5_pct')} | {o.get('getiri_vol')} | {o.get('islem', '-')} | {o.get('isabet_pct', '-')} |")
+        L.append("")
+        for k, v in (X.get("plasebo") or {}).items():
+            L.append(f"- Plasebo {k}: gercek %{v['gercek_toplam_pct']} | plasebo medyan %{v['plasebo_medyan_pct']} "
+                     f"(%5-%95: {v['plasebo_p5_pct']} / {v['plasebo_p95_pct']}) | p={v['p']} (n={v['n']})")
+        L.append("")
+    if B:
+        L += ["## Hukum (Asama B)", ""] + [f"- {k}: **{v['hukum']}** {json.dumps({x: y for x, y in v.items() if x != 'hukum'}, ensure_ascii=False)}"
+                                          for k, v in sonuc["asama_B"]["hukum"].items()]
+    open(f"{CIKTI}/sonuc.md", "w", encoding="utf-8").write("\n".join(L) + "\n")
+    print("\n".join(L))
+
+
+if __name__ == "__main__":
+    main()
