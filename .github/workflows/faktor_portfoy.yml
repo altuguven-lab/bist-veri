@@ -1,0 +1,46 @@
+# FAKTOR PORTFOYU (P3) - SALT OLCUM / MODEL PORTFOY, emir uretmez, TAVSIYE DEGILDIR. (02.12.2026, paket66)
+# Kurallar ON_KAYIT_PORTFOY_KIYAS.md "P3" bolumunde. Yalniz on kayit ONAYLANDI ise calisir.
+# Her gun 16:47 UTC (19:47 TR), ayin 1-7. gunleri: secim_gecmisi.json'a ayda TEK kayit eklenir (fiyat tarihi yeni aya
+# gectigi ilk calisma); diger gunler yalniz secim.json/md guncellenir (bilgi). Gecmis kayitlar degistirilmez.
+name: Faktor Portfoyu
+on:
+  schedule:
+    - cron: "47 16 1-7 * *"   # gun ve haftanin gunu birlikte verilirse cron VEYA ile birlestirir; hafta sonu kosusu zararsiz
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: h-testleri
+  cancel-in-progress: false
+jobs:
+  secim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: On kayit onayli mi
+        id: onay
+        run: |
+          if grep -q '^\*\*Durum:\*\* ONAYLANDI' ON_KAYIT_PORTFOY_KIYAS.md; then echo "ok=1" >> "$GITHUB_OUTPUT"; else echo "ON_KAYIT_PORTFOY_KIYAS.md onayli degil (TASLAK); calismiyor."; fi
+      - if: steps.onay.outputs.ok == '1'
+        run: pip install yfinance==0.2.66 pandas numpy PyYAML==6.0.2
+      - name: Calistir
+        if: steps.onay.outputs.ok == '1'
+        run: python faktor_portfoy.py
+      - name: Commit
+        if: always() && steps.onay.outputs.ok == '1'
+        run: |
+          git config user.name "h-test-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/faktor_portfoy
+          git diff --staged --quiet && exit 0
+          git commit -m "Faktor portfoyu $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
+          for i in 1 2 3 4 5; do
+            if git push; then exit 0; fi
+            sleep $(( (RANDOM % 8) + 3 ))
+            git pull --rebase origin main
+          done
+          exit 1
