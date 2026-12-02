@@ -1,0 +1,196 @@
+#!/usr/bin/env python3
+"""FAKTOR PORTFOYU (P3) - 02.12.2026, paket66. SALT OLCUM / MODEL PORTFOY. Emir uretmez, tavsiye degildir.
+
+Kurallar ON_KAYIT_PORTFOY_KIYAS.md "P3" bolumundedir; bu dosyadaki sabitler oradaki tabloyla aynidir.
+Ayda bir (ayin ilk is gunu) calisir: o gunun depo verisiyle (temel_carpan, makro_akim_reel, fiyat) secim yapar ve
+data/faktor_portfoy/secim_gecmisi.json'a EKLER (sonradan degistirilmez). portfoy_kiyas.py P3'u bu kayittan simule eder;
+boylece P3 her ay yalniz o gun bilinen veriyle kurulmus olur (ileriye bakis yok).
+
+1) Hisse orani (makro kural):
+   prim = evren medyan kazanc getirisi (1/F/K, TL, son 12 ay) - ex-ante reel faiz (makro_akim_reel.json)
+   taban = sinirla(0,60 + 0,08 x prim; 0,20; 1,00)
+   oynaklik carpani = min(1; hedef / sigma)   sigma: XU030 EWMA (lambda 0,94) yillik; hedef: 2023-12-04..2026-07-07 medyani
+   hisse orani = taban x oynaklik carpani. Kalan nakit (politika faizi).
+2) Hisse secimi (evren config/universe.yml):
+   Kalite  K = ort( yuzdelik(ROE USD), (kalite_kar_usd + kalite_ozkaynak_usd)/2 )
+   Deger   D = ort( yuzdelik(1 / normalize F/K USD), yuzdelik(1 / (PD/DD / ROE)) )   (biri yoksa digeri)
+   Momentum M = yuzdelik( 12-1 ay getirisi: t-252 -> t-21 islem gunu )
+   Skor = ort(K, D, M). Uc grubun ucu de tanimli olmali.
+   En yuksek skordan baslayarak 10 hisse; ayni sektorde en fazla 2; Banka + Holding en fazla 4 hisse (%40).
+   Hisse kismi esit agirlik. Son bilancosu yasal son tarihi gecmis ve aciklanmamis hisse secilmez.
+"""
+import datetime as dt
+import json
+import os
+import sys
+
+import numpy as np
+import pandas as pd
+
+CIKTI = "data/faktor_portfoy"
+N_HISSE = 10
+MAKS_SEKTOR = 2
+MAKS_BANKA_HOLDING = 4
+PRIM_TABAN, PRIM_EGIM, ORAN_MIN, ORAN_MAKS = 0.60, 0.08, 0.20, 1.00
+LAMBDA = 0.94
+HEDEF_PENCERE = ("2023-12-04", "2026-07-07")
+MOM_UZUN, MOM_KISA = 252, 21
+
+
+def oku(yol):
+    try:
+        return json.load(open(yol, encoding="utf-8"))
+    except Exception:
+        return None
+
+
+def evren():
+    return [l.strip()[2:].split("#")[0].strip() for l in open("config/universe.yml", encoding="utf-8")
+            if l.strip().startswith("- ")]
+
+
+def temel():
+    """temel_carpan.json (30) + temel_carpan_bist100.json'dan eksikler (TCELL, TRALT)."""
+    a = (oku("data/temel_carpan.json") or {}).get("semboller") or {}
+    b = (oku("data/temel_carpan_bist100.json") or {}).get("semboller") or {}
+    out = dict(b)
+    out.update(a)
+    return out, (oku("data/temel_carpan.json") or {}).get("olusturma_utc")
+
+
+def yuzdelik(s, yuksek_iyi=True):
+    s = pd.Series(s, dtype=float)
+    r = s.rank(pct=True, ascending=yuksek_iyi)
+    return r.where(s.notna())
+
+
+def ewma_vol(c):
+    r = c.pct_change().fillna(0.0).values
+    var = r[1:21].var() if len(r) > 21 else 1e-4
+    out = np.empty(len(r))
+    for i, x in enumerate(r):
+        var = LAMBDA * var + (1 - LAMBDA) * x * x
+        out[i] = np.sqrt(var * 252)
+    return pd.Series(out, index=c.index)
+
+
+def hisse_orani(T, ev, xu):
+    mk = oku("data/makro_akim_reel.json") or {}
+    rf = (mk.get("ozet") or {}).get("reel_faiz") or {}
+    reel = rf.get("ex_ante_reel_faiz_pct")      # TCMB ort. fonlama maliyeti ve 12 ay TUFE beklentisinden (EVDS)
+    kg = [((T.get(s) or {}).get("ek_olculer") or {}).get("kazanc_getirisi") for s in ev]
+    kg = [x for x in kg if x is not None]
+    med = float(np.median(kg)) if kg else None
+    prim = (med - reel) if (med is not None and reel is not None) else None
+    taban = min(ORAN_MAKS, max(ORAN_MIN, PRIM_TABAN + PRIM_EGIM * prim)) if prim is not None else 0.5
+    sig = ewma_vol(xu.dropna())
+    pen = sig[(sig.index >= HEDEF_PENCERE[0]) & (sig.index <= HEDEF_PENCERE[1])]
+    hedef, son = float(pen.median()), float(sig.iat[-1])
+    vc = min(1.0, hedef / son) if son > 0 else 1.0
+    return {"medyan_kazanc_getirisi": med, "kazanc_getirisi_n": len(kg), "ex_ante_reel_faiz": reel,
+            "prim": None if prim is None else round(prim, 2), "taban": round(taban, 3),
+            "xu030_sigma": round(son, 4), "hedef_sigma": round(hedef, 4), "oynaklik_carpani": round(vc, 3),
+            "hisse_orani": round(taban * vc, 3), "sigma_tarihi": str(sig.index[-1].date())}
+
+
+def secim(T, ev, P, sektor, haric=()):
+    son = P.index[-1]
+    rows = {}
+    for s in ev:
+        t = T.get(s) or {}
+        e = t.get("ek_olculer") or {}
+        c = P[s].dropna() if s in P else pd.Series(dtype=float)
+        mom = None
+        if len(c) > MOM_UZUN:
+            mom = (c.iat[-1 - MOM_KISA] / c.iat[-1 - MOM_UZUN] - 1) * 100
+        rows[s] = {"roe_usd": e.get("roe_usd"),
+                   "kalite_bayrak": (int(bool(t.get("kalite_kar_usd"))) + int(bool(t.get("kalite_ozkaynak_usd")))) / 2 if t else None,
+                   "norm_fk_usd": e.get("norm_fk_usd"), "pddd_roe": e.get("pddd_roe"),
+                   "kazanc_getirisi": e.get("kazanc_getirisi"), "temettu_verimi": e.get("temettu_verimi"),
+                   "mom_12_1_pct": None if mom is None else round(mom, 2), "son_bilanco": t.get("son_bilanco"),
+                   "fiyat": None if not len(c) else float(c.iat[-1]), "sektor": sektor.get(s, "_" + s)}
+    df = pd.DataFrame(rows).T
+    for k in ("roe_usd", "norm_fk_usd", "pddd_roe", "mom_12_1_pct", "kalite_bayrak"):
+        df[k] = pd.to_numeric(df[k], errors="coerce")
+    df["K"] = pd.concat([yuzdelik(df["roe_usd"]), df["kalite_bayrak"]], axis=1).mean(axis=1, skipna=False)
+    df.loc[df["roe_usd"].isna(), "K"] = np.nan
+    inv_fk = 1 / df["norm_fk_usd"].where(df["norm_fk_usd"] > 0)
+    inv_pr = 1 / df["pddd_roe"].where(df["pddd_roe"] > 0)
+    df["D"] = pd.concat([yuzdelik(inv_fk), yuzdelik(inv_pr)], axis=1).mean(axis=1)   # biri yoksa digeri
+    df["M"] = yuzdelik(df["mom_12_1_pct"])
+    df["skor"] = df[["K", "D", "M"]].mean(axis=1, skipna=False)
+    df = df.sort_values("skor", ascending=False)
+    secilen, sek_say, bh = [], {}, 0
+    for s, r in df.iterrows():
+        if len(secilen) >= N_HISSE:
+            break
+        if not np.isfinite(r["skor"]) or s in haric:
+            continue
+        if sek_say.get(r["sektor"], 0) >= MAKS_SEKTOR:
+            continue
+        if r["sektor"] in ("Banka", "Holding") and bh >= MAKS_BANKA_HOLDING:
+            continue
+        secilen.append(s)
+        sek_say[r["sektor"]] = sek_say.get(r["sektor"], 0) + 1
+        bh += r["sektor"] in ("Banka", "Holding")
+    return df, secilen, str(son.date())
+
+
+def fiyat_paneli(semboller):
+    try:
+        from h_testleri import evren_oku, panel_kur, _cek
+        sem, fb = evren_oku()
+        C, _, _, _ = panel_kur(sem, fb, adj=False)
+        xu = _cek("XU030", False)["Close"]
+        C = C.copy(); C["XU030"] = xu
+        if len(C.dropna(how="all")) > MOM_UZUN:
+            return C, "yfinance"
+    except Exception:
+        pass
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import fiyat_yerel
+    return fiyat_yerel.panel(semboller + ["XU030"]), "depo arsivi (60 dk + gunluk)"
+
+
+def main():
+    from alarm_karne import SEKTOR
+    ev = evren()
+    T, t_uretim = temel()
+    P, kaynak = fiyat_paneli(ev)
+    bu = oku("data/denetim/bilanco_uyari.json") or {}
+    haric = {x.get("sembol") for x in bu.get("son_tarihi_gecmis_eksik") or []}
+    # bilanco_uyari yanlis alarm olabilir: temel veride son bilanco donemi o ceyregi iceriyorsa haric tutulmaz
+    haric = {s for s in haric if s and (T.get(s) or {}).get("son_bilanco") not in ("2026/09",)}
+    oran = hisse_orani(T, ev, P["XU030"])
+    df, sec, fiyat_tarihi = secim(T, ev, P, dict(SEKTOR), haric)
+    simdi = dt.datetime.now(dt.timezone.utc)
+    kayit = {"uretim_utc": simdi.isoformat(), "fiyat_tarihi": fiyat_tarihi, "fiyat_kaynagi": kaynak,
+             "temel_uretim_utc": t_uretim, "hisse_orani": oran, "secilen": sec, "haric": sorted(haric),
+             "agirlik_hisse_basi": round(oran["hisse_orani"] / max(1, len(sec)), 4),
+             "tablo": json.loads(df.round(4).replace({np.nan: None}).to_json(orient="index", force_ascii=False))}
+    os.makedirs(CIKTI, exist_ok=True)
+    json.dump(kayit, open(f"{CIKTI}/secim.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    gyol = f"{CIKTI}/secim_gecmisi.json"
+    g = oku(gyol) or {"not": "Her kayit o gun bilinen veriyle yapilan P3 secimidir; sonradan degistirilmez.", "kayitlar": []}
+    ay = fiyat_tarihi[:7]
+    if not any(k["fiyat_tarihi"][:7] == ay for k in g["kayitlar"]):   # ayda bir kayit
+        g["kayitlar"].append({k: kayit[k] for k in ("uretim_utc", "fiyat_tarihi", "secilen", "agirlik_hisse_basi")}
+                             | {"hisse_orani": oran["hisse_orani"], "prim": oran["prim"]})
+        json.dump(g, open(gyol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    L = [f"# Faktor portfoyu (P3) - {fiyat_tarihi}", "", "Model portfoy, salt olcum. Tavsiye degildir; emir uretmez.", "",
+         f"- Hisse orani: **%{oran['hisse_orani'] * 100:.1f}** (taban %{oran['taban'] * 100:.0f} x oynaklik carpani {oran['oynaklik_carpani']})",
+         f"- Prim: medyan kazanc getirisi %{oran['medyan_kazanc_getirisi']} - ex-ante reel faiz {oran['ex_ante_reel_faiz']} = {oran['prim']} puan",
+         f"- XU030 oynakligi %{oran['xu030_sigma'] * 100:.1f} (hedef %{oran['hedef_sigma'] * 100:.1f})",
+         f"- Fiyat kaynagi: {kaynak}; temel veri {t_uretim}", "",
+         "| # | Hisse | Sektor | Skor | Kalite | Deger | Momentum | ROE USD | Norm F/K USD | PD/DD/ROE | 12-1 ay % | Secildi |",
+         "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+    for i, (s, r) in enumerate(df.iterrows(), 1):
+        f = lambda x, n=2: "-" if x is None or (isinstance(x, float) and not np.isfinite(x)) else round(float(x), n)
+        L.append(f"| {i} | {s} | {r['sektor']} | {f(r['skor'])} | {f(r['K'])} | {f(r['D'])} | {f(r['M'])} | {f(r['roe_usd'], 1)} | "
+                 f"{f(r['norm_fk_usd'], 1)} | {f(r['pddd_roe'], 1)} | {f(r['mom_12_1_pct'], 1)} | {'✓' if s in sec else ''} |")
+    open(f"{CIKTI}/secim.md", "w", encoding="utf-8").write("\n".join(L) + "\n")
+    print("\n".join(L))
+
+
+if __name__ == "__main__":
+    main()
