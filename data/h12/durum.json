@@ -1,25 +1,25 @@
 {
- "uretim_utc": "2026-12-01T11:54:35.264854+00:00",
+ "uretim_utc": "2026-12-02T18:16:26.348120+00:00",
  "on_kayit_sha256": "350ebacca31eca527ab6a4835b0f92440ad420f1aa85f64c64fbce649ff92c74",
- "git_sha": "8d042bc8e5f56c1bd09239b6ac4cc438a0dd44e1",
+ "git_sha": "873674a3a417d12b4a276b1cf115e82f9e527acc",
  "hukum": "ARA_RAPOR",
  "baslangic": "2026-11-05T00:00:00Z",
  "ilerleme": {
-  "ana_T3_hesaplanan": 73,
+  "ana_T3_hesaplanan": 91,
   "hedef": 100,
   "bitis_tarihi": "2027-04-30"
  },
  "ana_relvol_ge1": {
-  "n": 73,
-  "ort": -0.87,
+  "n": 91,
+  "ort": -0.842,
   "t": -3.65,
-  "gun": 14
+  "gun": 16
  },
  "karsilastirma_relvol_lt1": {
-  "n": 164,
-  "ort": -0.388,
-  "t": -2.15,
-  "gun": 15
+  "n": 181,
+  "ort": -0.396,
+  "t": -2.33,
+  "gun": 17
  },
  "plasebo_63g": {
   "n": 0,
@@ -28,21 +28,31 @@
  },
  "ek": {
   "sektore_gore_T3": {
-   "n": 66,
-   "ort": -0.399,
-   "t": -1.23,
-   "gun": 14
+   "n": 81,
+   "ort": -0.33,
+   "t": -1.16,
+   "gun": 16
   },
   "net_T5": {
-   "n": 48,
-   "ort": -0.93,
-   "t": -2.32,
-   "gun": 12
+   "n": 62,
+   "ort": -0.671,
+   "t": -1.91,
+   "gun": 14
   },
   "aylik_ort": {
-   "2026-11": -0.87
+   "2026-11": -0.842
   },
   "en_buyuk_5": [
+   {
+    "sembol": "TRMET",
+    "gun": "2026-11-26",
+    "net_T3": 6.79
+   },
+   {
+    "sembol": "EKGYO",
+    "gun": "2026-11-26",
+    "net_T3": -6.53
+   },
    {
     "sembol": "THYAO",
     "gun": "2026-11-17",
@@ -57,16 +67,6 @@
     "sembol": "HALKB",
     "gun": "2026-11-11",
     "net_T3": -6.16
-   },
-   {
-    "sembol": "YKBNK",
-    "gun": "2026-11-23",
-    "net_T3": -5.91
-   },
-   {
-    "sembol": "HALKB",
-    "gun": "2026-11-12",
-    "net_T3": -5.66
    }
   ]
  },
