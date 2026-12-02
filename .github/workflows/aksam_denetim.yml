@@ -1,0 +1,59 @@
+# AKSAM DENETIMI (01.12.2026, paket65)
+# Konum: .github/workflows/aksam_denetim.yml
+# 19:47'deki model tabanli "Aksam denetimi" gorevinin mekanik kontrolleri. Sonuc sabah brifinginde okunur.
+# YALNIZ OKUR; tek yazdigi data/denetim/aksam_denetim.{json,md} ve data/denetim/aksam/brifing_hazirlik.{json,md}.
+name: Aksam Denetimi
+
+on:
+  # Cloudflare zamanli tetigi 16:56 UTC = 19:56 TR (cloudflare_kopru.js ZAMANLI). Schedule yedektir:
+  # GitHub schedule gecikirse betik denetlenecek gunu kendisi secer (19:30 TR oncesi kosarsa onceki islem gunu).
+  repository_dispatch:
+    types: [aksam_denetim_tetikle]
+  schedule:
+    - cron: "56 16 * * 1-5"
+    - cron: "30 4 * * 2-6"    # 07:30 TR yedegi: aksam kosusu hic olmadiysa onceki islem gununu denetler
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: aksam-denetim
+  cancel-in-progress: false
+
+jobs:
+  denetim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # kopru commit sayimi icin tam gecmis
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Hazirlik (aksam)
+        run: python brifing_on_kontrol.py --cikti data/denetim/aksam || echo "::warning::hazirlik uretilemedi"
+
+      - name: Denetim
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python aksam_denetim.py
+
+      - name: Sonucu commit'le
+        run: |
+          git config user.name "denetim-bot"
+          git config user.email "actions@users.noreply.github.com"
+          for f in data/denetim/aksam_denetim.json data/denetim/aksam_denetim.md data/denetim/aksam/brifing_hazirlik.json data/denetim/aksam/brifing_hazirlik.md; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
+          git diff --staged --quiet && exit 0
+          git commit -m "Aksam denetimi $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && exit 0
+            sleep $(( (RANDOM % 8) + 3 ))
+          done
+          echo "5 denemeden sonra push basarisiz"; exit 1
