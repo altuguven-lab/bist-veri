@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-12-02T07:20:16.217334+00:00",
+ "uretim_utc": "2026-12-02T09:51:38.283646+00:00",
  "kaynak_durumu": {
   "is_yatirim_rss": {
    "durum": "OK",
@@ -7,23 +7,101 @@
   },
   "hedeffiyat": {
    "durum": "OK",
-   "adet": 30
+   "adet": 33
   },
   "haber": {
    "durum": "OK",
-   "adet": 32
+   "adet": 30
   },
   "kurum_yayin_sayfalari": {
    "durum": "OK",
-   "adet": 47
+   "adet": 46
   },
   "kuresel_gorunum": {
    "durum": "OK",
-   "adet": 16
+   "adet": 15
   }
  },
- "yeni_kayit": 12,
+ "yeni_kayit": 8,
  "kayitlar_7gun": [
+  {
+   "kaynak": "hedeffiyat.com.tr",
+   "teyit": "toplayici",
+   "kurum": "Gedik Yatırım",
+   "kademe": "B",
+   "grup": "yerli",
+   "tarih": "2026-12-02",
+   "tip": "hedef_fiyat",
+   "baslik": "Gedik Yatırım, DOAS - Doğuş Otomotiv için hedef fiyatını 257,9 TL, tavsiyesini Endeks Üstü Getiri olarak korudu",
+   "semboller": [
+    "DOAS"
+   ],
+   "hedef_tl": 257.9,
+   "tavsiye": "Endeks Üstü Getiri",
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kurumun_belirttigi_yon": "AYNI",
+   "potansiyel": "%121.75",
+   "link": "https://hedeffiyat.com.tr/hedef-fiyat/do%C4%9Fu%C5%9F-otomotiv-servis-ve-ticaret-a%C5%9F-hedef-fiyat-2026-12108",
+   "anahtar": "6c4c6a8861c995f8",
+   "ilk_gorulme": "2026-12-02T09:51+00:00",
+   "takip_setinde": false,
+   "revizyon": {
+    "yon": "YENI_KAYIT",
+    "onceki_hedef": null
+   }
+  },
+  {
+   "kaynak": "hedeffiyat.com.tr",
+   "teyit": "toplayici",
+   "kurum": "Gedik Yatırım",
+   "kademe": "B",
+   "grup": "yerli",
+   "tarih": "2026-12-02",
+   "tip": "hedef_fiyat",
+   "baslik": "Gedik Yatırım, TOASO - Tofaş için hedef fiyatını 496,7 TL, tavsiyesini Endekse Paralel Getiri olarak korudu",
+   "semboller": [
+    "TOASO"
+   ],
+   "hedef_tl": 496.7,
+   "tavsiye": "Endekse Paralel Getiri",
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kurumun_belirttigi_yon": "AYNI",
+   "potansiyel": "%96.91",
+   "link": "https://hedeffiyat.com.tr/hedef-fiyat/tofa%C5%9F-t%C3%BCrk-otomobil-fabrikasi-a%C5%9F-hedef-fiyat-2026-11534",
+   "anahtar": "8cb051141ecf756e",
+   "ilk_gorulme": "2026-12-02T09:51+00:00",
+   "takip_setinde": true,
+   "revizyon": {
+    "yon": "YENI_KAYIT",
+    "onceki_hedef": null
+   }
+  },
+  {
+   "kaynak": "hedeffiyat.com.tr",
+   "teyit": "toplayici",
+   "kurum": "Gedik Yatırım",
+   "kademe": "B",
+   "grup": "yerli",
+   "tarih": "2026-12-02",
+   "tip": "hedef_fiyat",
+   "baslik": "Gedik Yatırım, FROTO - Ford Otomotiv için hedef fiyatını 166,4 TL, tavsiyesini Endeks Üstü Getiri olarak korudu",
+   "semboller": [
+    "FROTO"
+   ],
+   "hedef_tl": 166.4,
+   "tavsiye": "Endeks Üstü Getiri",
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kurumun_belirttigi_yon": "AYNI",
+   "potansiyel": "%137.88",
+   "link": "https://hedeffiyat.com.tr/hedef-fiyat/ford-otomotiv-sanayi-a%C5%9F-hedef-fiyat-2026-11533",
+   "anahtar": "1ce2e4b1b56dd98b",
+   "ilk_gorulme": "2026-12-02T09:51+00:00",
+   "takip_setinde": true,
+   "revizyon": {
+    "yon": "YENI_KAYIT",
+    "onceki_hedef": null
+   }
+  },
   {
    "kaynak": "İş Yatırım RSS",
    "teyit": "birincil",
@@ -286,6 +364,65 @@
    "sorgu": "outlook 2027 UBS OR \"Morgan Stanley\" OR \"Goldman Sachs\" OR \"JPMorgan\" OR BlackRock",
    "anahtar": "16245d8d974d7c7e",
    "ilk_gorulme": "2026-12-02T05:21+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "Google News",
+   "teyit": "ikincil",
+   "kurum": "Goldman Sachs",
+   "kademe": null,
+   "grup": "yabanci",
+   "tarih": "2026-12-01",
+   "tip": "diger",
+   "baslik": "Cevdet Yılmaz, Goldman Sachs Heyetiyle Türkiye Ekonomisini Görüştü: Büyüme, Enflasyon ve Rezervler Masada! - Gazete Kritik",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOREg5ZndZbXpfR2xOX29rb0laZU13RW5jMl9RVkMzaEFGR2NOWWlpRXNENXBTT3N1aWs0OVVyTW1YR2l6S3RqS28tV2xPZnpuOFRqQVFWSER2ZWhxTWpybTdDVzA0bkh4WUZ4ZTdPUTZ6ZHZ2NWxjSkNaOGp3bXdRT0NVajM4MFlTbTBJS2xNRmw1RWh3bk1CQnNEa2RmOTZkdVJIcVFjUTkyT2lDWnJDLThNc1dzdU4zTmZ0aUxxRmpma0hiSXVGaDhkaW9uTTYtVUFST1VBX0x1bEtNTVhj?oc=5",
+   "sorgu": "\"Goldman Sachs\" Türkiye",
+   "anahtar": "04f6c91990eeb4c4",
+   "ilk_gorulme": "2026-12-02T09:51+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "Google News",
+   "teyit": "ikincil",
+   "kurum": "Bank of America",
+   "kademe": null,
+   "grup": "yabanci",
+   "tarih": "2026-12-01",
+   "tip": "diger",
+   "baslik": "Astor Enerji (ASTOR) hisselerinde Bank of America ve HSBC üzerinden yüklü alım - Rota Borsa",
+   "semboller": [
+    "ASTOR"
+   ],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ2ZSQlhRbW9xM2J0V3R5S2M5V3NLeVBXZGhlR1E2UUppel95UFhFcHQ5aEpUdVcyWlo2XzZHQU9sWWtDOUVKRjV2aGk3YnBHMnotTjBQSFR0S2lXRG1GLXJVZWNmblpKelJDVUtkVERtMTN4OGthRE95U25rOU5HWlphRFkxUm5UeGNIczgtRzhTbTVhUk92VGZVVmZZcy1I?oc=5",
+   "sorgu": "\"HSBC\" Türkiye hedef fiyat",
+   "anahtar": "7a2df7719486f3d5",
+   "ilk_gorulme": "2026-12-02T09:51+00:00",
+   "takip_setinde": true,
+   "revizyon": null
+  },
+  {
+   "kaynak": "Google News",
+   "teyit": "ikincil",
+   "kurum": "QNB Yatırım",
+   "kademe": "B",
+   "grup": "yerli",
+   "tarih": "2026-12-01",
+   "tip": "diger",
+   "baslik": "QNB Türkiye İyilik Kermesi 5. Kez Düzenlendi - Banka Dünyası",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Wck1tTjlSd3Y4MV9YWWl0bUZEOFh3T2VMYWVvMGpwOVhkUm9hRGpnaGl4TTNJR0dYZUdMaWhCY2Q0Zmszc192V19BeGlEZU5RZmZ3YjZGN0MyTHlXTHdfVzA5NTAzQ2U3?oc=5",
+   "sorgu": "\"Deutsche Bank\" Türkiye",
+   "anahtar": "2b78832f05d023a2",
+   "ilk_gorulme": "2026-12-02T09:51+00:00",
    "takip_setinde": false,
    "revizyon": null
   },
@@ -4907,6 +5044,42 @@
    "sorgu": "2027 görünüm raporu yatırım bankası",
    "anahtar": "683f688299c271da",
    "ilk_gorulme": "2026-11-25T09:51+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "ING THINK - son yayınlar",
+   "teyit": "birincil",
+   "kurum": "ING",
+   "kademe": null,
+   "grup": "yabanci",
+   "tarih": null,
+   "tip": "kurum_yayini",
+   "baslik": "Published 07:40 FX Daily: Yen is back in intervention territory Front-end USD yields continue to weigh on low yielders",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "link": "https://think.ing.com/articles/fx-daily-yen-is-back-in-intervention-territory/",
+   "anahtar": "48084412742c9576",
+   "ilk_gorulme": "2026-12-02T09:51+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "ING THINK - son yayınlar",
+   "teyit": "birincil",
+   "kurum": "ING",
+   "kademe": null,
+   "grup": "yabanci",
+   "tarih": null,
+   "tip": "kurum_yayini",
+   "baslik": "Commodities daily Today, 01:49 The Commodities Feed: Oil market rallies amid Persian Gulf attacks Despite renewed attacks, the trend remains downward for oil prices through 2027",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "link": "https://think.ing.com/articles/the-commodities-feed-oil-market-rallies-following-persian-gulf-attacks021226/",
+   "anahtar": "675e4cff57bdb7f2",
+   "ilk_gorulme": "2026-12-02T09:51+00:00",
    "takip_setinde": false,
    "revizyon": null
   },
