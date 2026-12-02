@@ -118,3 +118,14 @@ def test_p3_plasebo_sinirlari_korur():
         sek = [SEKTOR[s] for s in r]
         assert len(r) == 5 and max(sek.count(x) for x in set(sek)) <= 2
         assert sum(x in ("Banka", "Holding") for x in sek) <= 4
+
+
+def test_p3_fiyatsiz_gun_son_fiyatla_degerlenir():
+    # 02.12 (paket70): hissede fiyat olmayan gun (tatil) portfoy 0 degerlenmemeli
+    C, O = _fiyat()
+    C.loc[TAKVIM[8]:TAKVIM[9], "DDD"] = np.nan
+    O.loc[TAKVIM[8]:TAKVIM[9], "DDD"] = np.nan
+    gf = pd.Series(0.0, index=TAKVIM)
+    sec = [{"fiyat_tarihi": str(TAKVIM[2].date()), "secilen": ["DDD"], "agirlik_hisse_basi": 0.5}]
+    nav, _ = pk.p3(sec, C, O, TAKVIM, gf, 0, 15)
+    assert nav.pct_change().abs().max() < 0.01
