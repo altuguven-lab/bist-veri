@@ -1,8 +1,8 @@
 {
   "asya": {
-    "guncelleme_zamani_utc": "2026-12-01T05:21:24.681913+00:00",
+    "guncelleme_zamani_utc": "2026-12-02T03:31:00.240543+00:00",
     "seans_tarihleri": [
-      "2026-12-01"
+      "2026-12-02"
     ],
     "uyari": null,
     "endeksler": [
@@ -10,37 +10,37 @@
         "isim": "Nikkei 225",
         "kod": "^N225",
         "bolge": "Japonya",
-        "seans_tarihi": "2026-12-01",
-        "onceki_seans_tarihi": "2026-11-30",
-        "degisim_yuzde": 0.62
+        "seans_tarihi": "2026-12-02",
+        "onceki_seans_tarihi": "2026-12-01",
+        "degisim_yuzde": 1.66
       },
       {
         "isim": "Kospi",
         "kod": "^KS11",
         "bolge": "G.Kore",
-        "seans_tarihi": "2026-12-01",
-        "onceki_seans_tarihi": "2026-11-30",
-        "degisim_yuzde": 2.15
+        "seans_tarihi": "2026-12-02",
+        "onceki_seans_tarihi": "2026-12-01",
+        "degisim_yuzde": 0.94
       },
       {
         "isim": "Sanghay Bilesik",
         "kod": "000001.SS",
         "bolge": "Cin",
-        "seans_tarihi": "2026-12-01",
-        "onceki_seans_tarihi": "2026-11-30",
-        "degisim_yuzde": -0.8
+        "seans_tarihi": "2026-12-02",
+        "onceki_seans_tarihi": "2026-12-01",
+        "degisim_yuzde": -0.02
       },
       {
         "isim": "Hang Seng",
         "kod": "^HSI",
         "bolge": "H.Kong",
-        "seans_tarihi": "2026-12-01",
-        "onceki_seans_tarihi": "2026-11-30",
-        "degisim_yuzde": -0.85
+        "seans_tarihi": "2026-12-02",
+        "onceki_seans_tarihi": "2026-12-01",
+        "degisim_yuzde": -1.4
       }
     ],
     "ozet_yon": "NOTR",
-    "ozet_ortalama_yuzde": 0.28
+    "ozet_ortalama_yuzde": 0.29
   },
   "avrupa": {
     "guncelleme_zamani_utc": "2026-12-01T09:21:28.499230+00:00",
@@ -84,7 +84,8 @@
       }
     ],
     "ozet_yon": "NOTR",
-    "ozet_ortalama_yuzde": -0.13
+    "ozet_ortalama_yuzde": -0.13,
+    "onceki_gun": true
   },
   "amerika": {
     "guncelleme_zamani_utc": "2026-12-01T14:51:31.312171+00:00",
@@ -128,6 +129,7 @@
       }
     ],
     "ozet_yon": "NOTR",
-    "ozet_ortalama_yuzde": 0.3
+    "ozet_ortalama_yuzde": 0.3,
+    "onceki_gun": true
   }
 }
