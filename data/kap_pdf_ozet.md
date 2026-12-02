@@ -1,11 +1,15 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-01 18:57 TR · durum OK · seçilen 23 · yeni 7 · hata 0
+Üretim: 2026-12-02 05:00 TR · durum OK · seçilen 27 · yeni 4 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 01.12.2026 21:08:36 | KORDS | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704891) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
+| 01.12.2026 19:31:14 | ZOREN | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1704884) | Uluslararası derecelendirme kuruluşu Fitch Ratings tarafından yapılan son değerlendirme sonucunda, Zorlu Enerji Elektrik Üretim A.Ş.'nin IDR notu kupon ödemesinin ertelenmesine yönelik Eurobond sahipleriyle yürütülen muv | OK |
+| 01.12.2026 19:04:54 | KCHOL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704870) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
+| 01.12.2026 18:52:30 | KCHOL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704852) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 01.12.2026 18:30:01 | GWIND | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704834) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 01.12.2026 18:15:15 | ARCLK | [Finansal Duran Varlık Satışı](https://www.kap.org.tr/tr/Bildirim/1704817) | tur=birlesme_bolunme · 21 Nisan 2026 tarihli özel durum açıklamamızda, Şirketimizin sahibi olduğu Arçelik Hitachi Home Appliances B.V.'nin (" Arçelik Hitachi") sermayesinin %60'ını temsil eden payların, Arçelik Hitachi'n | OK |
 | 01.12.2026 17:32:06 | KRDMA,KRDMB,KRDMD,CATES | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704681) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
@@ -62,7 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 25.11.2026 13:44:01 | EKGYO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1702327) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 25.11.2026 11:48:16 | KATMR | [Yeni İş İlişkisi](https://www.kap.org.tr/tr/Bildirim/1702280) | Şirketimiz yurt dışı kaynaklı $ 24.399.000 (YirmiDörtMilyonÜçYüzDoksanDokuzBinDolar) tutarında Toplumsal Olaylara Müdahale Aracı (TOMA) siparişi almıştır. Teslimatlar 2027 yılı içerisinde tamamlanacaktır. İşbu açıklama b | OK |
 | 25.11.2026 09:00:41 | ELITE,GLYHO,OFSYM,SDTTR | [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1702151) | ELITE.E Pay Başına Brüt Temettü: 0,1 TL Teorik Fiyat: 16,43 TL (Teorik fiyat, fiyat adımına yuvarlanmamıştır.) GLYHO.E Pay Başına Brüt Temettü: 0,1025641 TL Teorik Fiyat: 14,697 TL (Teorik fiyat, fiyat adımına yuvarlanma | OK |
-| 25.11.2026 08:58:42 | EKT,GSIPD,KTLEV,LIDFA,MANAS,MARTI,MERCN,PCILT,PKZ,RODRG,SAHOL | [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1702149) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
-| 24.11.2026 19:52:27 | TCELL | [Finansal Duran Varlık Satışı](https://www.kap.org.tr/tr/Bildirim/1702112) | Şirketimiz, yatırım stratejileri çerçevesinde varlık portföyünü düzenli olarak gözden geçirmektedir. Bu kapsamda, Şirketimizin 24 Kasım 2026 tarihli Yönetim Kurulu kararı çerçevesinde; Şirketimiz bağlı ortaklıklarından T | OK |
-| 24.11.2026 18:20:19 | KCAER | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1702049) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 24.11.2026 17:58:14 | ISMEN,IYM | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1702033) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
