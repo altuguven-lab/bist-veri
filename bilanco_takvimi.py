@@ -202,12 +202,28 @@ def main():
                                   "acik_pozisyon": sembol in acik})
 
     # 23.11 (paket56): son tarihi gecmis donemde ne takvimde ne KAP arsivinde aciklama tarihi olmayanlar
-    eksik_donem = []
+    eksik_donem, temelde_var = [], []
+    # 02.12 (paket67): KAP tarih arsivi bazi bildirimleri kaciriyor (EKGYO 2026/09). Temel veri (temel_carpan*.json
+    # son_bilanco, Is Yatirim mali tablolari) o donemi iceriyorsa bilanco aciklanmistir: alarm yerine bilgi notu.
+    temel_son = {}
+    for yol in ("data/temel_carpan_bist100.json", "data/temel_carpan.json"):
+        try:
+            for s_, v_ in (json.load(open(yol, encoding="utf-8")).get("semboller") or {}).items():
+                if v_.get("son_bilanco"):
+                    temel_son[s_] = v_["son_bilanco"]
+        except Exception:
+            pass
+    ay_q = {"Q1": "03", "Q2": "06", "Q3": "09", "Q4": "12"}
     for ad, d in takvim["donemler"].items():
         st = _tarih(d.get("son_tarih_konsolide"))
         if st and st < bugun:
             for s, kayit in semboller.items():
                 if not kayit.get(f"{ad}_aciklama"):
+                    donem_kodu = f"{ad[:4]}/{ay_q.get(ad[4:], '')}"
+                    if temel_son.get(s, "") >= donem_kodu:
+                        temelde_var.append({"sembol": s, "donem": ad, "temel_son_bilanco": temel_son[s],
+                                            "not": "Bilanco temel veride var; KAP tarih arsivinde bildirim kaydi yok (tarih bilinmiyor)."})
+                        continue
                     eksik_donem.append({"sembol": s, "donem": ad, "son_tarih": str(st),
                                         "not": "KAP arsivinde bildirim yok - KAP'ta elle kontrol edilmeli"})
 
@@ -233,6 +249,7 @@ def main():
                        if not any(c.get("konu", "").startswith(f"{x['sembol']} {x['donem']} aciklama") for x in kap_doldurulan)]
                       + kap_celiski,
         "son_tarihi_gecmis_eksik": eksik_donem,
+        "temel_veride_var_kap_tarihi_yok": temelde_var,
         "kap_doldurulan": kap_doldurulan,
         "kosu_sirasinda_eklenen": {"semboller": eklenen_sembol, "donemler": eklenen_donem,
                                    "not": "takvim dosyasina islenmesi gerekir (Baskan commit eder)"},
