@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-02 16:15
+# Kurum taramasi - 2026-12-02 18:43
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -10,7 +10,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-11-27 | 2 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-01 | 1 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-01 | 4 |
-| KAP arsivi | **OK** | 2026-12-02 | 80 kurum bildirimi |
+| KAP arsivi | **OK** | 2026-12-02 | 81 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -122,10 +122,10 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
-- ANELE: 11-26: 1, 11-27: 2, 11-30: 1, 12-01: 1, 12-02: 1
+- ANELE: 11-26: 1, 11-27: 2, 11-30: 1, 12-01: 1, 12-02: 2
 - DSTKF: 11-26: 1, 11-27: 2, 11-30: 1, 12-01: 1, 12-02: 2
 - IEYHO: 11-27: 2, 11-30: 2, 12-01: 4, 12-02: 1
-- KTLEV: 11-27: 3, 11-30: 2, 12-01: 1
+- KTLEV: 11-27: 3, 11-30: 2, 12-01: 1, 12-02: 1
 - ODINE: 11-25: 2, 11-27: 1, 11-30: 1, 12-01: 1
 - OZATD: 11-27: 2, 11-30: 1, 12-01: 8, 12-02: 5
 - SELEC: 11-25: 2, 11-27: 1, 11-30: 1, 12-01: 3
