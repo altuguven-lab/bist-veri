@@ -184,21 +184,21 @@
     "BIMAS": 0.655
    },
    "performans": {
-    "bitis": "2026-11-27",
-    "evren_ort": 1.941,
+    "bitis": "2026-11-30",
+    "evren_ort": 0.742,
     "G1": {
-     "brut": 2.287,
-     "net_ew": 0.096,
+     "brut": 1.183,
+     "net_ew": 0.191,
      "devir": 1.0
     },
     "G2": {
-     "brut": 4.683,
-     "net_ew": 2.492,
+     "brut": 3.119,
+     "net_ew": 2.127,
      "devir": 1.0
     },
     "G3": {
-     "brut": 4.242,
-     "net_ew": 2.301,
+     "brut": 2.906,
+     "net_ew": 2.164,
      "devir": 1.0
     }
    }
@@ -386,14 +386,32 @@
     "KCHOL": 0.651,
     "TRGYO": 0.649
    },
-   "performans": null
+   "performans": {
+    "bitis": "2026-11-30",
+    "evren_ort": -1.168,
+    "G1": {
+     "brut": -0.791,
+     "net_ew": 0.351,
+     "devir": 0.11
+    },
+    "G2": {
+     "brut": -1.416,
+     "net_ew": -0.248,
+     "devir": 0.0
+    },
+    "G3": {
+     "brut": -1.286,
+     "net_ew": -0.118,
+     "devir": 0.0
+    }
+   }
   }
  },
  "hukum": {
   "durum": "BEKLIYOR",
-  "tamamlanan_ay": 1
+  "tamamlanan_ay": 2
  },
- "guncelleme_utc": "2026-12-01T06:11:46.575847+00:00",
+ "guncelleme_utc": "2026-12-02T03:34:04.396814+00:00",
  "on_kayit_sha256": "ed65c4bb4fc6c1d43cb496f8325add5bf7a0b5dedbcc5999ef1f97d1ef136923",
  "fiyat_hatalari": {}
 }
