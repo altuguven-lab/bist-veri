@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-02 18:43
+# Kurum taramasi - 2026-12-02 22:43
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -9,8 +9,8 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-01 | 3 |
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-11-27 | 2 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-01 | 1 |
-| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-01 | 4 |
-| KAP arsivi | **OK** | 2026-12-02 | 81 kurum bildirimi |
+| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-02 | 5 |
+| KAP arsivi | **OK** | 2026-12-02 | 87 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -39,6 +39,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## bist (son 7 gun)
 
+- 2026-12-02 [02 Aralık 2026 BIST Geri Alım Endeksi Dönemsel Değişiklikleri](https://www.borsaistanbul.com/duyuru/15652/bist-geri-alim-endeksi-donemsel-degisiklikleri)
 - 2026-12-01 [01 Aralık 2026 Vadeli İşlem ve Opsiyon Piyasası’nda İşlem İptallerinde Zarar Kriteri, Piyasa Yapıcılık Programında Pay Vadeli İşlem Sözleşmeleri Grup Dağılımı ve Endeks ile Döviz Opsiyon Sözleşmelerinde Minimum Fiyat Adı](https://www.borsaistanbul.com/duyuru/15649/vadeli-islem-ve-opsiyon-piyasasinda-islem-iptallerinde-zarar-kriteri-piyasa-yapicilik-programinda-pay-vadeli-islem-sozlesmeleri-grup-dagilimi-ve-endeks-ile-doviz-opsiyon-sozlesmelerinde)
 - 2026-12-01 [01 Aralık 2026 2027 Yılı Teknoloji Hizmetleri ve Piyasa Erişim Ücretlerine İlişkin Duyuru](https://www.borsaistanbul.com/duyuru/15648/2027-yili-teknoloji-hizmetleri-ve-piyasa-erisim-ucretlerine-iliskin-duyuru)
 - 2026-11-30 [30 Kasım 2026 Pay Piyasasında Pay Bazında Yukarı Yönlü Devre Kesicinin Uygulanmaya Başlaması Hk.](https://www.borsaistanbul.com/duyuru/15647/pay-piyasasinda-pay-bazinda-yukari-yonlu-devre-kesicinin-uygulanmaya-baslamasi-hk)
@@ -122,12 +123,12 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
-- ANELE: 11-26: 1, 11-27: 2, 11-30: 1, 12-01: 1, 12-02: 2
+- ANELE: 11-26: 1, 11-27: 2, 11-30: 1, 12-01: 1, 12-02: 5
 - DSTKF: 11-26: 1, 11-27: 2, 11-30: 1, 12-01: 1, 12-02: 2
 - IEYHO: 11-27: 2, 11-30: 2, 12-01: 4, 12-02: 1
 - KTLEV: 11-27: 3, 11-30: 2, 12-01: 1, 12-02: 1
 - ODINE: 11-25: 2, 11-27: 1, 11-30: 1, 12-01: 1
-- OZATD: 11-27: 2, 11-30: 1, 12-01: 8, 12-02: 5
+- OZATD: 11-27: 2, 11-30: 1, 12-01: 8, 12-02: 6
 - SELEC: 11-25: 2, 11-27: 1, 11-30: 1, 12-01: 3
 - TEHOL: 11-27: 5, 12-01: 6, 12-02: 1
 - TUKAS: 12-01: 1

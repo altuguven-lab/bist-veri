@@ -6,187 +6,97 @@
 <head>
     <meta charset="utf-8">
     <!-- SEO için Title ve description yer değiştirildi -->
-    <meta name="title" content="Takasbank" />
-    <meta name="description" content="
+    <meta name="title" content="BISTECH Risk Parametreleri" />
+    <meta name="description" content="Borsa İstanbul Vadeli İşlem ve Opsiyon Piyasası (VİOP) BISTECH Risk Parametreleri 
+
+Takasbank tarafından, Borsa İstanbul Vadeli İşlem ve Opsiyon Piyasası (VİOP)'nda gerçekleştirilen işlemler için uygulanmakta olan portföy bazında teminatlandırma yöntemi kapsamında portföy bazlı risk yönetimi algoritmasını baz alan BISTECH Marjin Yöntemi kullanılmaktadır. BISTECH Marjin Yöntemi, aynı dayanak varlığa bağlı sözleşmeleri gruplandırarak analiz eder. Takasbank, risk analizini BISTECH Marjin Yöntemini kullanarak portföylerin risk yönetimini aşağıdaki adımlarla yapar.
+
+VIOP’ta işlem gören sözleşmelere ait aşağıdaki BISTECH Marjin Yöntemi parametreleri hesaplanmıştır:
+
+ 
+
+1. Fiyat Değişim Aralığı (Price Scan Range-PSR)
+
+2. Volatilite Değişim Aralığı (Volatility Scan Range-VSR)
+
+3. Ürün Grupları Arası Yayılma Pozisyonu İndirimi (Inter- Commodity Spread Credit)
+
+4. Vadeler Arası Yayılma Pozisyonu Riski (Intra-Commodity Spread Charge)
+
+5. Kısa Pozisyonlu Opsiyon Minimum Teminatı (Short Option Minimum)
+
+ 
+
+Yapılan istatistiki değerlendirmeler sonucunda BISTECH Marjin Yöntemi teminatlandırma yöntemine ilişkin detaylı parametrelere ve parametre tablosuna aşağıdaki bağlantı kısayolları dahilinde erişilebilmektedir .
 
 
+	SPAN Parametre Dosyaları
+	BISTECH Risk Parametre Dosyaları
+	BISTECH Risk Parametre Tablosu 
 
-İstanbul Takas ve Saklama Bankası A.Ş. (Takasbank) ana sözleşmesi uyarınca Bankanın temel amacı, ilgili mevzuat çerçevesinde takas ve saklama hizmetleri vermek, finansal hizmetleri ve her türlü iktisadi faaliyeti gerçekleştirmek suretiyle ülkemiz piyasalarının rekabet gücünü artırmaktır. Banka bu amacına ulaşmak üzere, sermaye piyasası mevzuatının ve Bankacılık Kanunu’nun kendisine izin verdiği ve imkân tanıdığı tüm faaliyetlerde bulunabilir. Takasbank temel olarak, sahip olduğu ‘merkezi takas’ ve ‘bankacılık’ lisansları ile Türk sermaye piyasalarında, üyelerine, takas, merkezi karşı taraf ve bankacılık hizmetleri sunmaktadır.
-
-Takasbank, Borsa İstanbul bünyesinde mevcut piyasalarda gerçekleşen; pay, borçlanma araçları, yurt dışı sermaye piyasası araçları, türev araçlar ve kıymetli madenler ile ilgili işlemlerin nakit ve menkul kıymet takasını sonuçlandırmak üzere yetkilendirilmiş merkezi takas kuruluşudur. Borsa İstanbul üyelerinin alım satım işlemlerinden doğan menkul kıymet teslim etme ve teslim alma taahhütleri ile alım satıma konu olan menkul kıymet karşılığındaki ödeme taahhütleri Takasbank aracılığıyla hesaben sonuçlandırılmaktadır.
-
-Güvenilir, hızlı ve düşük maliyetli nakit transferi hizmeti sağlayarak para ve sermaye piyasaları arasında köprü görevi üstlenen Takasbank, sermaye piyasası ve Borsa İstanbul mevzuatı çerçevesinde Borsa İstanbul bünyesinde faaliyet gösteren piyasalar için tam otomasyon ortamında organize piyasalar ile on-line bağlantılı olarak takas hizmetleri sunmaktadır.
-
-Takasbank, yıllar içerisinde, bankacılık ürün yelpazesini nakit ve gayri-nakit kredi imkanlarını içeren ve takasın sonlandırılmasını desteklemeyi amaçlayan enstrümanlarla genişletmiştir. Sunduğu nakit kredi imkanlarının yanı sıra, işlettiği Takasbank Para Piyasası (TPP), Türkiye Elektronik Fon Alım Satım Platformu (TEFAS) ve Ödünç Pay Piyasası (ÖPP) gibi nakdi ve gayri nakdi kredi imkanları ile desteklenen bankacılık faaliyetleriyle Türk sermaye piyasalarının takas işlemlerini; riskleri en aza indirgeyerek, ilgili para ve sermaye piyasasına likidite sağlayarak ve takasın hatasız ve zamanında sonlandırılmasını amaçlayarak gerçekleştirmektedir.
-
-Böylelikle, sadece nakit ve menkul kıymet transfer işlemlerinde etkinlik sağlamakla kalmamakta, aynı zamanda takas yükümlülüklerinin valör tarihinde güvenli ve zamanında ödenmesini de sağlamaktadır.
-
-Takasbank ayrıca, Ticaret Bakanlığının onayıyla pamuk, buğday, arpa, fasulye, mercimek, mısır, yulaf, zeytin ve çeltiğe dayalı elektronik ürün senetlerinin (ELÜS) işlem göreceği spot bir platform için ürün senedi tanımlaması, ISIN kodu üretilmesi ve ELÜS’lerin şartlı virman sistemi üzerinden takas işlemlerinin gerçekleştirilmesi hizmetlerini vermektedir.
-
-Enerji piyasasındaki liberalleşme çerçevesinde faaliyete geçirilen Elektrik Piyasası’nda teminat mekanizmasının işletilmesi ve ödemelerin zamanında ve doğru bir şekilde gerçekleştirilerek, piyasadaki nakit akışının sürekli bir şekilde sağlanması amacına yönelik olarak piyasa işletmecisi ile piyasa katılımcıları tarafından kullanılacak olan merkezi uzlaştırma bankası olarak Takasbank görevlendirilmiştir. Bu çerçevede, 01/12/2011 tarihinden itibaren Elektrik Piyasası nakit takas ve teminat yönetimi hizmeti Bankamız tarafından verilmektedir.
-
-Türkiye’nin Milli Enerji ve Maden Politikası doğrultusunda ülkemizin bölgesel enerji ticaret merkezi olma hedefi ile faaliyete geçen ve Doğalgaz Piyasalarında referans fiyat oluşumu ile iletim sistemindeki günlük dengesizlik miktarlarının azalmasını amaçlayan Enerji Piyasaları İşletme A.Ş. bünyesindeki Organize Toptan Doğal Gaz Satış Piyasası’na Bankamız 01/09/2018 tarihinden itibaren Merkezi Uzlaştırma Kuruluşu olarak nakit takas ve teminat yönetimi hizmetini vermektedir.
-
-Takasbank'ın varoluş amaçlarından biri de etkin bir merkezi teminat ve risk yönetim sistemi geliştirerek, piyasalardaki karşı taraf kredi riskinin ve sistemik riskin yönetimine, sermaye piyasalarının risk yönetim altyapısının güçlendirilmesine ve piyasada aracılık maliyetlerinin azaltılmasına katkı sağlamaktır. Takasbank, 30/12/2012 tarihinde yürürlüğe giren 6362 sayılı yeni Sermaye Piyasası Kanunu ile sağlanan hukuki zemini kullanarak 02/09/2013 tarihinden itibaren kendi nezdinde işlettiği Ödünç Pay Piyasası’nda (ÖPP), Borsa İstanbul A.Ş. nezdinde işletilen piyasalar olan Vadeli İşlem ve Opsiyon Piyasası’nda (VİOP) 03/03/2014 tarihinden itibaren,  Para Piyasası’nda (BİAŞ PP) 14/10/2016 tarihinden itibaren, Pay Piyasası’nda (BİAŞ Pay) 19/06/2017 tarihinden itibaren, Borçlanma Araçları Piyasası’nda (BİAŞ BAP) 02/07/2018 tarihinden itibaren ve SWAP Piyasasında 01/10/2018, Tezgah Üstü Türev Araçlar Piyasası'nda da 19/12/2019 tarihinden itibaren “Merkezi Karşı Taraf” sıfatıyla her alıcıya karşı “satıcı” her satıcıya karşı da “alıcı” rolünü üstlenmekte ve piyasalarda eşleşen talep/teklif veya alım/satım emirleri ile ilgili takas yükümlülüklerinin yerine getirilmesini taahhüt etmektedir.
-
-Takasbank, 23 Mart 2016 tarihinde SPK tarafından CPMI-IOSCO Finansal Piyasa Altyapılarına İlişkin Temel Prensiplere uyum sağlayan nitelikli MKT kuruluşu (Qalified CCP) olarak tanınmıştır. Akabinde de Takasbank Ağustos 2016 tarihinde AB düzenleyici otoritesi olan ESMA'ya üçüncü ülke MKT kuruluşu (third country CCP) olarak tanınmak için başvuruda bulunmuştur.
-
-Piyasa katılımcılarına sınır ötesi hizmetler de sunan Takasbank, sahip olduğu uluslararası takas kurumu kimliği ile Türkiye’yi global organizasyonlarda da temsil etmektedir. Banka'nın uluslararası piyasalarda tercih edilen bir kurum olma vizyonu doğrultusunda, teknolojik alt yapının geliştirilmesi amacı ile birçok projede çalışmalar sürdürülmektedir.
-
-İstanbul Finans Merkezi (İFM) Stratejisi ve Eylem Planı'nın 17 No.lu “uluslararası ödeme sistemleri ve takas sistemleri ile entegrasyon” eyleminde Takasbank, TCMB ile birlikte ''sorumlu kuruluş'' olarak belirlenmiş olup; uluslararası takas sistemleriyle entegrasyon kapsamında yurt dışındaki yerleşiklere yurt içi ve uluslararası piyasalarda, yurt içindeki yerleşiklere ise uluslararası piyasalarda verilecek hizmetlerin geliştirilmesi çalışmalarını yürütmektedir. Bu kapsamda; Euroclear’a ilave olarak diğer yerel ve uluslararası takas ve saklama kuruluşlarıyla bağlantı kurulması, yurt dışında yerleşiklere gerek yurt içinde gerekse diğer uluslararası piyasalarda takas ve saklama hizmeti verilmesi amacıyla işlem sonrası altyapı kuruluşlarıyla ilişkilerin geliştirilmesi, hesap altyapısının oluşturulması ve Takasbank altyapısında otomasyon sağlanması amaçlanmaktadır.
-
-Takasbank mevcut yurt dışı saklama ağı ile dünya çapında 65’in üzerinde piyasada işlem gören yabancı kıymetlere erişim sağlamaktadır.  Bu hizmet kapsamında Takasbank, yurt dışında uluslararası takas saklama kuruluşları (Euroclear ve Clearstream) ya da global saklama kuruluşları (Citibank) nezdindeki hesapları aracılığı ile söz konusu sermaye piyasası araçlarının saklanmasını sağlamaktadır.
-
-Takasbank uluslararası takas ve saklama işlemlerinde etkinliğini artırmak için Borsa İstanbul’un yürüttüğü yurt dışında yerleşik borsaların işlem platformları ile Borsa İstanbul arasında bağlantı kurulması projesi çerçevesinde, ilgili ülke takas ve saklama kuruluşları ile karşılıklı olarak, işlem sonrası hizmetler için gerekli hesap altyapılarını oluşturmaktadır.
-
-Ulusal numaralandırma kuruluşu olarak 1995 yılından bu yana ANNA​’nın üyesi olan Takasbank, ülkemizde hisse senetleri, devlet tahvili, yatırım/borsa/emeklilik fonları, özel borçlanma araçları, her nevi sertifikalara, vadeli işlem ve opsiyon sözleşmeleri, endeksler, emtialar, elektronik ürün senetleri (ELÜS) ve diğer menkul kıymet ve finansal enstrümanlar için ISIN kodu (ISO 6166) tahsis etmektedir. Numaralandırma hizmeti kapsamında, fiziki dokümanların ortadan kaldırılması, teknolojik altyapının entegrasyonun sağlanması ve raporlama sürecinin hızlandırılması amacıyla 2022 yılında Takasbank ISIN Portalı devreye alınmıştır.
-
-SPK’nın gözetim ve denetim fonksiyonunu destekleyen ve güçlendiren bir hizmet olarak Bankamız; Kolektif Yatırım Kuruluşları ve Bireysel Emeklilik Fonlarının varlıklarına ilişkin değerleme, kontrol, mutabakat ve SPK’ya raporlama hizmeti de sunmaktadır.
-
-24/07/2014 tarihinde Sermaye Piyasası Kurulu tarafından portföy saklayıcı kurum olarak yetkilendirilen Bankamızca; menkul kıymet yatırım fonları, menkul kıymet yatırım ortaklıkları, borsa yatırım fonları, gayrimenkul yatırım fonları ve girişim sermayesi yatırım fonlarına portföy saklama hizmeti verilmektedir.
-
-Bankamız ayrıca, 5746 Sayılı Kanun kapsamında Türkiye Cumhuriyeti Bilim Sanayi ve Teknoloji Bakanlığı’nın onayı ile 21 Nisan 2017 tarihinde yerinde AR-GE Merkezi olmuştur. 
-
-9 Haziran 2018 Tarih ve 30446 Sayılı Resmî Gazete’de yayımlanan “Çek Takas Faaliyetleri Hakkında Yönetmelik (Yönetmelik)” ile Takasbank, 2 Temmuz 2018 tarihinden itibaren geçerli olmak üzere çek takası faaliyetlerinin yürütüleceği Kuruluş olarak kabul edilmiştir. Takasbank Çek Takas Sistemi ile Takas ve İade Dağıtım İşlemleri, Mutabakat ve Garanti Mekanizması Katkı Payı İşlemleri tek bir merkezden yürütülmeye başlanmıştır.
-
-16 Temmuz 2018 tarihi itibarıyla, altının ekonomideki mobilitesinin artırılması, yastık altındaki altının ekonomiye kazandırılması ve altını bir tasarruf aracı olmaktan çıkartıp bir ödeme aracı olarak kullanılmasına imkân tanıyan “KİŞİDEN KİŞİYE” Altın Transfer Sistemi, sistem üyesi bankalara ve müşterilerine hizmet vermeye başlamıştır. Sistem sayesinde, altınlar EFT hızında transfer imkanına kavuşmuş, İstanbul Uluslararası Finans Merkezi Projesi’nin en önemli bileşenlerinden biri olan Altın Transfer Sistemi, Ülkemizde İslami Finansın gelişmesinde ve Ülkemizin “global ölçekte bir altın merkezi olma” hedefinde kilometre taşı olmuştur.
-
-30 Aralık 2019 tarihinde, Blokzincir Tabanlı Transfer Platformu ''BiGA-Dijital Altın'' ile uygulamaya alınmıştır. Dijital varlıkların blokzincir teknolojisi kullanılarak transfer edilmesine imkân sağlayan bir platform oluşturulmuştur. Platform üzerinde işlem görecek olan varlık, karşılığı Borsa İstanbul kasalarında veya Borsa İstanbul ile İstanbul Takas ve Saklama Bankası A.Ş.’nin birlikte uygun gördüğü saklamacıya ait saklama kasalarında fiziksel olarak saklanan her bir gram altının karşılığı olarak üretilen ve “BiGA” olarak isimlendirilen dijital değerdir. Kaydi altınların dijitalize edilerek BiGA’ya dönüştürülmesi ve BiGA’dan kaydi altına çevrilmesi işlemleri mümkün kılınmıştır. Bu sayede uçtan uca fiziki varlık ile dijitalize edilmiş varlık arasında bütün bir yapı kurulmuştur. Geliştirilen blokzincir altyapısıyla, dijital varlıkların transferi, mutabakatı, raporlanması sağlanmıştır. Bu altyapıyla, diğer değerli varlıkların da dijitalleştirilerek transferine izin veren, modüler bir yapıda tasarlanmış, dijital varlık için ihraç, itfa ve transfer olmak üzere 3 ana kabiliyet sunulmaktadır.
-
-Takasbank, Sermaye Piyasası Kurulu’nun 03/10/2019 tarihli ‘Paya Dayalı Kitle Fonlaması Tebliği’ ve Borçlanmaya Dayalı Kitle Fonlaması hükümlerini de dâhil ettiği 27/10/2021 tarihli ‘Kitle Fonlaması Tebliği’ ile kitle fonlama platformları aracılığıyla toplanan fonun, girişim şirketine aktarılana veya yatırımcılara iade edilene kadar bloke edileceği “emanet yetkilisi” olarak kitle fonlama platformlarına ve Bankalararası Kart Merkezi (BKM)’nin; hâlihazırda işlettiği Yurtiçi Takas ve Hesaplaşma (YTH) Sistemi için, kurdukları teminat yönetimi mekanizması kapsamında 30/01/2020 tarihi itibarıyla teminat saklama hizmeti vermeye başlamıştır.
-
-Bankamız, 2015 yılında Tapu ve Kadastro Genel Müdürlüğü ile entegre olarak işlettiği gayrimenkulün mülkiyet hakkı ile satış bedelinin eş anlı el değiştirmesini sağlayan Tapu Takas Sistemi’ni devreye almıştır. Sistemin e-Devlet entegrasyonu, T.C. Hazine ve Maliye Bakanlığı, T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, Türkiye Cumhuriyeti Dijital Dönüşüm Ofisi, Tapu ve Kadastro Genel Müdürlüğü ve Türksat A.Ş. katkılarıyla 2022 yılının Aralık ayında tamamlanmıştır. Tapu Takas Sistemi ile edinilen bilgi ve deneyim, taşıt alım satımında sıkça yaşanan dolandırıcılık ve hırsızlık olaylarını önlemek amacıyla T.C. Ticaret Bakanlığı ile Türkiye Noterler Birliği arasında yürütülen ortak çalışmaların ürünü olan Güvenli Ödeme Sistemi’ndeki ilk emanet kuruluşu olarak Takasbank Taşıt Takas Sistemi’nin hayata geçmesine katkı sağlamış ve Taşıt Takas Sistemi 3 Şubat 2020 tarihi itibarıyla halkımızın hizmetine sunulmuştur. 2023 yılında Taşıt Takas Sistemi’nin e-Devlet entegrasyonunun tamamlanması ile birlikte hizmet sunulan kanal sayısı artırılmış olup daha geniş kitlelere erişim imkânı sunulmuştur.
-
-Takasbank, EPİAŞ bünyesinde 1 Haziran 2021 tarihinde işletilmeye başlayan Vadeli Elektrik Piyasası (VEP) ile EPİAŞ Yenilenebilir Enerji Kaynak Garanti (YEK-G) Piyasası’nda ve 1 Ekim 2021 tarihinde işletilmeye başlayan Vadeli Doğal Gaz Piyasası (VGP)’nda gerçekleşen işlemlere Merkezi Uzlaştırma Kuruluşu olarak hizmet vermektedir.
-
-Bankamız, Bireysel Emeklilik Sistemi’nde yer alan emeklilik yatırım fonları katılma belgelerinin, Platform’a üye diğer emeklilik şirketlerinin katılımcılarına satılmasına, geri alınmasına ve bu işlemlerin takasının ve saklamasının Takasbank sistemi üzerinden gerçekleştirilmesine imkân sağlayan elektronik bir platform olan Bireysel Emeklilik Fon Alım Satım Platformu'nu 2021 yılında hizmete sunmuştur.
-
-01/09/2021 tarihi itibarıyla, 4734 sayılı Kamu İhale Kanunu kapsamındaki ihalelere sunulmak üzere düzenlenen geçici elektronik teminat mektuplarının idareler adına; kabulü, saklanması, tazmin edilmesi (gelir kaydedilmesi), iadesi, vade uzatımı ve raporlama süreçlerini kapsayan “Kamu Teminat Yönetimi Hizmeti” Takasbank tarafından verilmeye başlanmış olup 03/01/2022 tarihi itibarıyla geçici elektronik kefalet senetleri de sürece dahil edilmiştir. 22/01/2024 tarihi itibarıyla ise 4735 sayılı Kamu İhale Sözleşmeleri Kanunu kapsamında düzenlenen kesin elektronik teminat mektupları/kefalet senetlerine ilişkin süreçler de hizmet kapsamına dahil edilmiş olup T.C. Hazine ve Maliye Bakanlığı Muhasebat Genel Müdürlüğü ile kurulan entegrasyon ile merkezi yönetim kapsamındaki idarelere ait kesin teminatlar Muhasebat Genel Müdürlüğü'ne iletilmeye başlanmıştır.
-
-Takasbank, sözü edilen projeler ve yürütülen kapsamlı çalışmalar ile hem İFM Projesi'ne aktif olarak destek vermekte hem de yurt içi ve yurt dışı piyasalardaki konumunu güçlendirerek uluslararası takas ve saklama kuruluşları arasında örnek alınan bir kurum olma hedefine ulaşmayı amaçlamaktadır. 
 " />
     <meta name="image" content="https://www.takasbank.com.tr" />
 
-    <meta property="og:description" content="Takasbank" />
-    <meta property="og:title" content="
+    <meta property="og:description" content="BISTECH Risk Parametreleri" />
+    <meta property="og:title" content="Borsa İstanbul Vadeli İşlem ve Opsiyon Piyasası (VİOP) BISTECH Risk Parametreleri 
+
+Takasbank tarafından, Borsa İstanbul Vadeli İşlem ve Opsiyon Piyasası (VİOP)'nda gerçekleştirilen işlemler için uygulanmakta olan portföy bazında teminatlandırma yöntemi kapsamında portföy bazlı risk yönetimi algoritmasını baz alan BISTECH Marjin Yöntemi kullanılmaktadır. BISTECH Marjin Yöntemi, aynı dayanak varlığa bağlı sözleşmeleri gruplandırarak analiz eder. Takasbank, risk analizini BISTECH Marjin Yöntemini kullanarak portföylerin risk yönetimini aşağıdaki adımlarla yapar.
+
+VIOP’ta işlem gören sözleşmelere ait aşağıdaki BISTECH Marjin Yöntemi parametreleri hesaplanmıştır:
+
+ 
+
+1. Fiyat Değişim Aralığı (Price Scan Range-PSR)
+
+2. Volatilite Değişim Aralığı (Volatility Scan Range-VSR)
+
+3. Ürün Grupları Arası Yayılma Pozisyonu İndirimi (Inter- Commodity Spread Credit)
+
+4. Vadeler Arası Yayılma Pozisyonu Riski (Intra-Commodity Spread Charge)
+
+5. Kısa Pozisyonlu Opsiyon Minimum Teminatı (Short Option Minimum)
+
+ 
+
+Yapılan istatistiki değerlendirmeler sonucunda BISTECH Marjin Yöntemi teminatlandırma yöntemine ilişkin detaylı parametrelere ve parametre tablosuna aşağıdaki bağlantı kısayolları dahilinde erişilebilmektedir .
 
 
+	SPAN Parametre Dosyaları
+	BISTECH Risk Parametre Dosyaları
+	BISTECH Risk Parametre Tablosu 
 
-İstanbul Takas ve Saklama Bankası A.Ş. (Takasbank) ana sözleşmesi uyarınca Bankanın temel amacı, ilgili mevzuat çerçevesinde takas ve saklama hizmetleri vermek, finansal hizmetleri ve her türlü iktisadi faaliyeti gerçekleştirmek suretiyle ülkemiz piyasalarının rekabet gücünü artırmaktır. Banka bu amacına ulaşmak üzere, sermaye piyasası mevzuatının ve Bankacılık Kanunu’nun kendisine izin verdiği ve imkân tanıdığı tüm faaliyetlerde bulunabilir. Takasbank temel olarak, sahip olduğu ‘merkezi takas’ ve ‘bankacılık’ lisansları ile Türk sermaye piyasalarında, üyelerine, takas, merkezi karşı taraf ve bankacılık hizmetleri sunmaktadır.
-
-Takasbank, Borsa İstanbul bünyesinde mevcut piyasalarda gerçekleşen; pay, borçlanma araçları, yurt dışı sermaye piyasası araçları, türev araçlar ve kıymetli madenler ile ilgili işlemlerin nakit ve menkul kıymet takasını sonuçlandırmak üzere yetkilendirilmiş merkezi takas kuruluşudur. Borsa İstanbul üyelerinin alım satım işlemlerinden doğan menkul kıymet teslim etme ve teslim alma taahhütleri ile alım satıma konu olan menkul kıymet karşılığındaki ödeme taahhütleri Takasbank aracılığıyla hesaben sonuçlandırılmaktadır.
-
-Güvenilir, hızlı ve düşük maliyetli nakit transferi hizmeti sağlayarak para ve sermaye piyasaları arasında köprü görevi üstlenen Takasbank, sermaye piyasası ve Borsa İstanbul mevzuatı çerçevesinde Borsa İstanbul bünyesinde faaliyet gösteren piyasalar için tam otomasyon ortamında organize piyasalar ile on-line bağlantılı olarak takas hizmetleri sunmaktadır.
-
-Takasbank, yıllar içerisinde, bankacılık ürün yelpazesini nakit ve gayri-nakit kredi imkanlarını içeren ve takasın sonlandırılmasını desteklemeyi amaçlayan enstrümanlarla genişletmiştir. Sunduğu nakit kredi imkanlarının yanı sıra, işlettiği Takasbank Para Piyasası (TPP), Türkiye Elektronik Fon Alım Satım Platformu (TEFAS) ve Ödünç Pay Piyasası (ÖPP) gibi nakdi ve gayri nakdi kredi imkanları ile desteklenen bankacılık faaliyetleriyle Türk sermaye piyasalarının takas işlemlerini; riskleri en aza indirgeyerek, ilgili para ve sermaye piyasasına likidite sağlayarak ve takasın hatasız ve zamanında sonlandırılmasını amaçlayarak gerçekleştirmektedir.
-
-Böylelikle, sadece nakit ve menkul kıymet transfer işlemlerinde etkinlik sağlamakla kalmamakta, aynı zamanda takas yükümlülüklerinin valör tarihinde güvenli ve zamanında ödenmesini de sağlamaktadır.
-
-Takasbank ayrıca, Ticaret Bakanlığının onayıyla pamuk, buğday, arpa, fasulye, mercimek, mısır, yulaf, zeytin ve çeltiğe dayalı elektronik ürün senetlerinin (ELÜS) işlem göreceği spot bir platform için ürün senedi tanımlaması, ISIN kodu üretilmesi ve ELÜS’lerin şartlı virman sistemi üzerinden takas işlemlerinin gerçekleştirilmesi hizmetlerini vermektedir.
-
-Enerji piyasasındaki liberalleşme çerçevesinde faaliyete geçirilen Elektrik Piyasası’nda teminat mekanizmasının işletilmesi ve ödemelerin zamanında ve doğru bir şekilde gerçekleştirilerek, piyasadaki nakit akışının sürekli bir şekilde sağlanması amacına yönelik olarak piyasa işletmecisi ile piyasa katılımcıları tarafından kullanılacak olan merkezi uzlaştırma bankası olarak Takasbank görevlendirilmiştir. Bu çerçevede, 01/12/2011 tarihinden itibaren Elektrik Piyasası nakit takas ve teminat yönetimi hizmeti Bankamız tarafından verilmektedir.
-
-Türkiye’nin Milli Enerji ve Maden Politikası doğrultusunda ülkemizin bölgesel enerji ticaret merkezi olma hedefi ile faaliyete geçen ve Doğalgaz Piyasalarında referans fiyat oluşumu ile iletim sistemindeki günlük dengesizlik miktarlarının azalmasını amaçlayan Enerji Piyasaları İşletme A.Ş. bünyesindeki Organize Toptan Doğal Gaz Satış Piyasası’na Bankamız 01/09/2018 tarihinden itibaren Merkezi Uzlaştırma Kuruluşu olarak nakit takas ve teminat yönetimi hizmetini vermektedir.
-
-Takasbank'ın varoluş amaçlarından biri de etkin bir merkezi teminat ve risk yönetim sistemi geliştirerek, piyasalardaki karşı taraf kredi riskinin ve sistemik riskin yönetimine, sermaye piyasalarının risk yönetim altyapısının güçlendirilmesine ve piyasada aracılık maliyetlerinin azaltılmasına katkı sağlamaktır. Takasbank, 30/12/2012 tarihinde yürürlüğe giren 6362 sayılı yeni Sermaye Piyasası Kanunu ile sağlanan hukuki zemini kullanarak 02/09/2013 tarihinden itibaren kendi nezdinde işlettiği Ödünç Pay Piyasası’nda (ÖPP), Borsa İstanbul A.Ş. nezdinde işletilen piyasalar olan Vadeli İşlem ve Opsiyon Piyasası’nda (VİOP) 03/03/2014 tarihinden itibaren,  Para Piyasası’nda (BİAŞ PP) 14/10/2016 tarihinden itibaren, Pay Piyasası’nda (BİAŞ Pay) 19/06/2017 tarihinden itibaren, Borçlanma Araçları Piyasası’nda (BİAŞ BAP) 02/07/2018 tarihinden itibaren ve SWAP Piyasasında 01/10/2018, Tezgah Üstü Türev Araçlar Piyasası'nda da 19/12/2019 tarihinden itibaren “Merkezi Karşı Taraf” sıfatıyla her alıcıya karşı “satıcı” her satıcıya karşı da “alıcı” rolünü üstlenmekte ve piyasalarda eşleşen talep/teklif veya alım/satım emirleri ile ilgili takas yükümlülüklerinin yerine getirilmesini taahhüt etmektedir.
-
-Takasbank, 23 Mart 2016 tarihinde SPK tarafından CPMI-IOSCO Finansal Piyasa Altyapılarına İlişkin Temel Prensiplere uyum sağlayan nitelikli MKT kuruluşu (Qalified CCP) olarak tanınmıştır. Akabinde de Takasbank Ağustos 2016 tarihinde AB düzenleyici otoritesi olan ESMA'ya üçüncü ülke MKT kuruluşu (third country CCP) olarak tanınmak için başvuruda bulunmuştur.
-
-Piyasa katılımcılarına sınır ötesi hizmetler de sunan Takasbank, sahip olduğu uluslararası takas kurumu kimliği ile Türkiye’yi global organizasyonlarda da temsil etmektedir. Banka'nın uluslararası piyasalarda tercih edilen bir kurum olma vizyonu doğrultusunda, teknolojik alt yapının geliştirilmesi amacı ile birçok projede çalışmalar sürdürülmektedir.
-
-İstanbul Finans Merkezi (İFM) Stratejisi ve Eylem Planı'nın 17 No.lu “uluslararası ödeme sistemleri ve takas sistemleri ile entegrasyon” eyleminde Takasbank, TCMB ile birlikte ''sorumlu kuruluş'' olarak belirlenmiş olup; uluslararası takas sistemleriyle entegrasyon kapsamında yurt dışındaki yerleşiklere yurt içi ve uluslararası piyasalarda, yurt içindeki yerleşiklere ise uluslararası piyasalarda verilecek hizmetlerin geliştirilmesi çalışmalarını yürütmektedir. Bu kapsamda; Euroclear’a ilave olarak diğer yerel ve uluslararası takas ve saklama kuruluşlarıyla bağlantı kurulması, yurt dışında yerleşiklere gerek yurt içinde gerekse diğer uluslararası piyasalarda takas ve saklama hizmeti verilmesi amacıyla işlem sonrası altyapı kuruluşlarıyla ilişkilerin geliştirilmesi, hesap altyapısının oluşturulması ve Takasbank altyapısında otomasyon sağlanması amaçlanmaktadır.
-
-Takasbank mevcut yurt dışı saklama ağı ile dünya çapında 65’in üzerinde piyasada işlem gören yabancı kıymetlere erişim sağlamaktadır.  Bu hizmet kapsamında Takasbank, yurt dışında uluslararası takas saklama kuruluşları (Euroclear ve Clearstream) ya da global saklama kuruluşları (Citibank) nezdindeki hesapları aracılığı ile söz konusu sermaye piyasası araçlarının saklanmasını sağlamaktadır.
-
-Takasbank uluslararası takas ve saklama işlemlerinde etkinliğini artırmak için Borsa İstanbul’un yürüttüğü yurt dışında yerleşik borsaların işlem platformları ile Borsa İstanbul arasında bağlantı kurulması projesi çerçevesinde, ilgili ülke takas ve saklama kuruluşları ile karşılıklı olarak, işlem sonrası hizmetler için gerekli hesap altyapılarını oluşturmaktadır.
-
-Ulusal numaralandırma kuruluşu olarak 1995 yılından bu yana ANNA​’nın üyesi olan Takasbank, ülkemizde hisse senetleri, devlet tahvili, yatırım/borsa/emeklilik fonları, özel borçlanma araçları, her nevi sertifikalara, vadeli işlem ve opsiyon sözleşmeleri, endeksler, emtialar, elektronik ürün senetleri (ELÜS) ve diğer menkul kıymet ve finansal enstrümanlar için ISIN kodu (ISO 6166) tahsis etmektedir. Numaralandırma hizmeti kapsamında, fiziki dokümanların ortadan kaldırılması, teknolojik altyapının entegrasyonun sağlanması ve raporlama sürecinin hızlandırılması amacıyla 2022 yılında Takasbank ISIN Portalı devreye alınmıştır.
-
-SPK’nın gözetim ve denetim fonksiyonunu destekleyen ve güçlendiren bir hizmet olarak Bankamız; Kolektif Yatırım Kuruluşları ve Bireysel Emeklilik Fonlarının varlıklarına ilişkin değerleme, kontrol, mutabakat ve SPK’ya raporlama hizmeti de sunmaktadır.
-
-24/07/2014 tarihinde Sermaye Piyasası Kurulu tarafından portföy saklayıcı kurum olarak yetkilendirilen Bankamızca; menkul kıymet yatırım fonları, menkul kıymet yatırım ortaklıkları, borsa yatırım fonları, gayrimenkul yatırım fonları ve girişim sermayesi yatırım fonlarına portföy saklama hizmeti verilmektedir.
-
-Bankamız ayrıca, 5746 Sayılı Kanun kapsamında Türkiye Cumhuriyeti Bilim Sanayi ve Teknoloji Bakanlığı’nın onayı ile 21 Nisan 2017 tarihinde yerinde AR-GE Merkezi olmuştur. 
-
-9 Haziran 2018 Tarih ve 30446 Sayılı Resmî Gazete’de yayımlanan “Çek Takas Faaliyetleri Hakkında Yönetmelik (Yönetmelik)” ile Takasbank, 2 Temmuz 2018 tarihinden itibaren geçerli olmak üzere çek takası faaliyetlerinin yürütüleceği Kuruluş olarak kabul edilmiştir. Takasbank Çek Takas Sistemi ile Takas ve İade Dağıtım İşlemleri, Mutabakat ve Garanti Mekanizması Katkı Payı İşlemleri tek bir merkezden yürütülmeye başlanmıştır.
-
-16 Temmuz 2018 tarihi itibarıyla, altının ekonomideki mobilitesinin artırılması, yastık altındaki altının ekonomiye kazandırılması ve altını bir tasarruf aracı olmaktan çıkartıp bir ödeme aracı olarak kullanılmasına imkân tanıyan “KİŞİDEN KİŞİYE” Altın Transfer Sistemi, sistem üyesi bankalara ve müşterilerine hizmet vermeye başlamıştır. Sistem sayesinde, altınlar EFT hızında transfer imkanına kavuşmuş, İstanbul Uluslararası Finans Merkezi Projesi’nin en önemli bileşenlerinden biri olan Altın Transfer Sistemi, Ülkemizde İslami Finansın gelişmesinde ve Ülkemizin “global ölçekte bir altın merkezi olma” hedefinde kilometre taşı olmuştur.
-
-30 Aralık 2019 tarihinde, Blokzincir Tabanlı Transfer Platformu ''BiGA-Dijital Altın'' ile uygulamaya alınmıştır. Dijital varlıkların blokzincir teknolojisi kullanılarak transfer edilmesine imkân sağlayan bir platform oluşturulmuştur. Platform üzerinde işlem görecek olan varlık, karşılığı Borsa İstanbul kasalarında veya Borsa İstanbul ile İstanbul Takas ve Saklama Bankası A.Ş.’nin birlikte uygun gördüğü saklamacıya ait saklama kasalarında fiziksel olarak saklanan her bir gram altının karşılığı olarak üretilen ve “BiGA” olarak isimlendirilen dijital değerdir. Kaydi altınların dijitalize edilerek BiGA’ya dönüştürülmesi ve BiGA’dan kaydi altına çevrilmesi işlemleri mümkün kılınmıştır. Bu sayede uçtan uca fiziki varlık ile dijitalize edilmiş varlık arasında bütün bir yapı kurulmuştur. Geliştirilen blokzincir altyapısıyla, dijital varlıkların transferi, mutabakatı, raporlanması sağlanmıştır. Bu altyapıyla, diğer değerli varlıkların da dijitalleştirilerek transferine izin veren, modüler bir yapıda tasarlanmış, dijital varlık için ihraç, itfa ve transfer olmak üzere 3 ana kabiliyet sunulmaktadır.
-
-Takasbank, Sermaye Piyasası Kurulu’nun 03/10/2019 tarihli ‘Paya Dayalı Kitle Fonlaması Tebliği’ ve Borçlanmaya Dayalı Kitle Fonlaması hükümlerini de dâhil ettiği 27/10/2021 tarihli ‘Kitle Fonlaması Tebliği’ ile kitle fonlama platformları aracılığıyla toplanan fonun, girişim şirketine aktarılana veya yatırımcılara iade edilene kadar bloke edileceği “emanet yetkilisi” olarak kitle fonlama platformlarına ve Bankalararası Kart Merkezi (BKM)’nin; hâlihazırda işlettiği Yurtiçi Takas ve Hesaplaşma (YTH) Sistemi için, kurdukları teminat yönetimi mekanizması kapsamında 30/01/2020 tarihi itibarıyla teminat saklama hizmeti vermeye başlamıştır.
-
-Bankamız, 2015 yılında Tapu ve Kadastro Genel Müdürlüğü ile entegre olarak işlettiği gayrimenkulün mülkiyet hakkı ile satış bedelinin eş anlı el değiştirmesini sağlayan Tapu Takas Sistemi’ni devreye almıştır. Sistemin e-Devlet entegrasyonu, T.C. Hazine ve Maliye Bakanlığı, T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, Türkiye Cumhuriyeti Dijital Dönüşüm Ofisi, Tapu ve Kadastro Genel Müdürlüğü ve Türksat A.Ş. katkılarıyla 2022 yılının Aralık ayında tamamlanmıştır. Tapu Takas Sistemi ile edinilen bilgi ve deneyim, taşıt alım satımında sıkça yaşanan dolandırıcılık ve hırsızlık olaylarını önlemek amacıyla T.C. Ticaret Bakanlığı ile Türkiye Noterler Birliği arasında yürütülen ortak çalışmaların ürünü olan Güvenli Ödeme Sistemi’ndeki ilk emanet kuruluşu olarak Takasbank Taşıt Takas Sistemi’nin hayata geçmesine katkı sağlamış ve Taşıt Takas Sistemi 3 Şubat 2020 tarihi itibarıyla halkımızın hizmetine sunulmuştur. 2023 yılında Taşıt Takas Sistemi’nin e-Devlet entegrasyonunun tamamlanması ile birlikte hizmet sunulan kanal sayısı artırılmış olup daha geniş kitlelere erişim imkânı sunulmuştur.
-
-Takasbank, EPİAŞ bünyesinde 1 Haziran 2021 tarihinde işletilmeye başlayan Vadeli Elektrik Piyasası (VEP) ile EPİAŞ Yenilenebilir Enerji Kaynak Garanti (YEK-G) Piyasası’nda ve 1 Ekim 2021 tarihinde işletilmeye başlayan Vadeli Doğal Gaz Piyasası (VGP)’nda gerçekleşen işlemlere Merkezi Uzlaştırma Kuruluşu olarak hizmet vermektedir.
-
-Bankamız, Bireysel Emeklilik Sistemi’nde yer alan emeklilik yatırım fonları katılma belgelerinin, Platform’a üye diğer emeklilik şirketlerinin katılımcılarına satılmasına, geri alınmasına ve bu işlemlerin takasının ve saklamasının Takasbank sistemi üzerinden gerçekleştirilmesine imkân sağlayan elektronik bir platform olan Bireysel Emeklilik Fon Alım Satım Platformu'nu 2021 yılında hizmete sunmuştur.
-
-01/09/2021 tarihi itibarıyla, 4734 sayılı Kamu İhale Kanunu kapsamındaki ihalelere sunulmak üzere düzenlenen geçici elektronik teminat mektuplarının idareler adına; kabulü, saklanması, tazmin edilmesi (gelir kaydedilmesi), iadesi, vade uzatımı ve raporlama süreçlerini kapsayan “Kamu Teminat Yönetimi Hizmeti” Takasbank tarafından verilmeye başlanmış olup 03/01/2022 tarihi itibarıyla geçici elektronik kefalet senetleri de sürece dahil edilmiştir. 22/01/2024 tarihi itibarıyla ise 4735 sayılı Kamu İhale Sözleşmeleri Kanunu kapsamında düzenlenen kesin elektronik teminat mektupları/kefalet senetlerine ilişkin süreçler de hizmet kapsamına dahil edilmiş olup T.C. Hazine ve Maliye Bakanlığı Muhasebat Genel Müdürlüğü ile kurulan entegrasyon ile merkezi yönetim kapsamındaki idarelere ait kesin teminatlar Muhasebat Genel Müdürlüğü'ne iletilmeye başlanmıştır.
-
-Takasbank, sözü edilen projeler ve yürütülen kapsamlı çalışmalar ile hem İFM Projesi'ne aktif olarak destek vermekte hem de yurt içi ve yurt dışı piyasalardaki konumunu güçlendirerek uluslararası takas ve saklama kuruluşları arasında örnek alınan bir kurum olma hedefine ulaşmayı amaçlamaktadır. 
 " />
     <meta property="og:image" content="https://www.takasbank.com.tr" />
 
-    <meta property="twitter:title" content="
+    <meta property="twitter:title" content="Borsa İstanbul Vadeli İşlem ve Opsiyon Piyasası (VİOP) BISTECH Risk Parametreleri 
+
+Takasbank tarafından, Borsa İstanbul Vadeli İşlem ve Opsiyon Piyasası (VİOP)'nda gerçekleştirilen işlemler için uygulanmakta olan portföy bazında teminatlandırma yöntemi kapsamında portföy bazlı risk yönetimi algoritmasını baz alan BISTECH Marjin Yöntemi kullanılmaktadır. BISTECH Marjin Yöntemi, aynı dayanak varlığa bağlı sözleşmeleri gruplandırarak analiz eder. Takasbank, risk analizini BISTECH Marjin Yöntemini kullanarak portföylerin risk yönetimini aşağıdaki adımlarla yapar.
+
+VIOP’ta işlem gören sözleşmelere ait aşağıdaki BISTECH Marjin Yöntemi parametreleri hesaplanmıştır:
+
+ 
+
+1. Fiyat Değişim Aralığı (Price Scan Range-PSR)
+
+2. Volatilite Değişim Aralığı (Volatility Scan Range-VSR)
+
+3. Ürün Grupları Arası Yayılma Pozisyonu İndirimi (Inter- Commodity Spread Credit)
+
+4. Vadeler Arası Yayılma Pozisyonu Riski (Intra-Commodity Spread Charge)
+
+5. Kısa Pozisyonlu Opsiyon Minimum Teminatı (Short Option Minimum)
+
+ 
+
+Yapılan istatistiki değerlendirmeler sonucunda BISTECH Marjin Yöntemi teminatlandırma yöntemine ilişkin detaylı parametrelere ve parametre tablosuna aşağıdaki bağlantı kısayolları dahilinde erişilebilmektedir .
 
 
+	SPAN Parametre Dosyaları
+	BISTECH Risk Parametre Dosyaları
+	BISTECH Risk Parametre Tablosu 
 
-İstanbul Takas ve Saklama Bankası A.Ş. (Takasbank) ana sözleşmesi uyarınca Bankanın temel amacı, ilgili mevzuat çerçevesinde takas ve saklama hizmetleri vermek, finansal hizmetleri ve her türlü iktisadi faaliyeti gerçekleştirmek suretiyle ülkemiz piyasalarının rekabet gücünü artırmaktır. Banka bu amacına ulaşmak üzere, sermaye piyasası mevzuatının ve Bankacılık Kanunu’nun kendisine izin verdiği ve imkân tanıdığı tüm faaliyetlerde bulunabilir. Takasbank temel olarak, sahip olduğu ‘merkezi takas’ ve ‘bankacılık’ lisansları ile Türk sermaye piyasalarında, üyelerine, takas, merkezi karşı taraf ve bankacılık hizmetleri sunmaktadır.
-
-Takasbank, Borsa İstanbul bünyesinde mevcut piyasalarda gerçekleşen; pay, borçlanma araçları, yurt dışı sermaye piyasası araçları, türev araçlar ve kıymetli madenler ile ilgili işlemlerin nakit ve menkul kıymet takasını sonuçlandırmak üzere yetkilendirilmiş merkezi takas kuruluşudur. Borsa İstanbul üyelerinin alım satım işlemlerinden doğan menkul kıymet teslim etme ve teslim alma taahhütleri ile alım satıma konu olan menkul kıymet karşılığındaki ödeme taahhütleri Takasbank aracılığıyla hesaben sonuçlandırılmaktadır.
-
-Güvenilir, hızlı ve düşük maliyetli nakit transferi hizmeti sağlayarak para ve sermaye piyasaları arasında köprü görevi üstlenen Takasbank, sermaye piyasası ve Borsa İstanbul mevzuatı çerçevesinde Borsa İstanbul bünyesinde faaliyet gösteren piyasalar için tam otomasyon ortamında organize piyasalar ile on-line bağlantılı olarak takas hizmetleri sunmaktadır.
-
-Takasbank, yıllar içerisinde, bankacılık ürün yelpazesini nakit ve gayri-nakit kredi imkanlarını içeren ve takasın sonlandırılmasını desteklemeyi amaçlayan enstrümanlarla genişletmiştir. Sunduğu nakit kredi imkanlarının yanı sıra, işlettiği Takasbank Para Piyasası (TPP), Türkiye Elektronik Fon Alım Satım Platformu (TEFAS) ve Ödünç Pay Piyasası (ÖPP) gibi nakdi ve gayri nakdi kredi imkanları ile desteklenen bankacılık faaliyetleriyle Türk sermaye piyasalarının takas işlemlerini; riskleri en aza indirgeyerek, ilgili para ve sermaye piyasasına likidite sağlayarak ve takasın hatasız ve zamanında sonlandırılmasını amaçlayarak gerçekleştirmektedir.
-
-Böylelikle, sadece nakit ve menkul kıymet transfer işlemlerinde etkinlik sağlamakla kalmamakta, aynı zamanda takas yükümlülüklerinin valör tarihinde güvenli ve zamanında ödenmesini de sağlamaktadır.
-
-Takasbank ayrıca, Ticaret Bakanlığının onayıyla pamuk, buğday, arpa, fasulye, mercimek, mısır, yulaf, zeytin ve çeltiğe dayalı elektronik ürün senetlerinin (ELÜS) işlem göreceği spot bir platform için ürün senedi tanımlaması, ISIN kodu üretilmesi ve ELÜS’lerin şartlı virman sistemi üzerinden takas işlemlerinin gerçekleştirilmesi hizmetlerini vermektedir.
-
-Enerji piyasasındaki liberalleşme çerçevesinde faaliyete geçirilen Elektrik Piyasası’nda teminat mekanizmasının işletilmesi ve ödemelerin zamanında ve doğru bir şekilde gerçekleştirilerek, piyasadaki nakit akışının sürekli bir şekilde sağlanması amacına yönelik olarak piyasa işletmecisi ile piyasa katılımcıları tarafından kullanılacak olan merkezi uzlaştırma bankası olarak Takasbank görevlendirilmiştir. Bu çerçevede, 01/12/2011 tarihinden itibaren Elektrik Piyasası nakit takas ve teminat yönetimi hizmeti Bankamız tarafından verilmektedir.
-
-Türkiye’nin Milli Enerji ve Maden Politikası doğrultusunda ülkemizin bölgesel enerji ticaret merkezi olma hedefi ile faaliyete geçen ve Doğalgaz Piyasalarında referans fiyat oluşumu ile iletim sistemindeki günlük dengesizlik miktarlarının azalmasını amaçlayan Enerji Piyasaları İşletme A.Ş. bünyesindeki Organize Toptan Doğal Gaz Satış Piyasası’na Bankamız 01/09/2018 tarihinden itibaren Merkezi Uzlaştırma Kuruluşu olarak nakit takas ve teminat yönetimi hizmetini vermektedir.
-
-Takasbank'ın varoluş amaçlarından biri de etkin bir merkezi teminat ve risk yönetim sistemi geliştirerek, piyasalardaki karşı taraf kredi riskinin ve sistemik riskin yönetimine, sermaye piyasalarının risk yönetim altyapısının güçlendirilmesine ve piyasada aracılık maliyetlerinin azaltılmasına katkı sağlamaktır. Takasbank, 30/12/2012 tarihinde yürürlüğe giren 6362 sayılı yeni Sermaye Piyasası Kanunu ile sağlanan hukuki zemini kullanarak 02/09/2013 tarihinden itibaren kendi nezdinde işlettiği Ödünç Pay Piyasası’nda (ÖPP), Borsa İstanbul A.Ş. nezdinde işletilen piyasalar olan Vadeli İşlem ve Opsiyon Piyasası’nda (VİOP) 03/03/2014 tarihinden itibaren,  Para Piyasası’nda (BİAŞ PP) 14/10/2016 tarihinden itibaren, Pay Piyasası’nda (BİAŞ Pay) 19/06/2017 tarihinden itibaren, Borçlanma Araçları Piyasası’nda (BİAŞ BAP) 02/07/2018 tarihinden itibaren ve SWAP Piyasasında 01/10/2018, Tezgah Üstü Türev Araçlar Piyasası'nda da 19/12/2019 tarihinden itibaren “Merkezi Karşı Taraf” sıfatıyla her alıcıya karşı “satıcı” her satıcıya karşı da “alıcı” rolünü üstlenmekte ve piyasalarda eşleşen talep/teklif veya alım/satım emirleri ile ilgili takas yükümlülüklerinin yerine getirilmesini taahhüt etmektedir.
-
-Takasbank, 23 Mart 2016 tarihinde SPK tarafından CPMI-IOSCO Finansal Piyasa Altyapılarına İlişkin Temel Prensiplere uyum sağlayan nitelikli MKT kuruluşu (Qalified CCP) olarak tanınmıştır. Akabinde de Takasbank Ağustos 2016 tarihinde AB düzenleyici otoritesi olan ESMA'ya üçüncü ülke MKT kuruluşu (third country CCP) olarak tanınmak için başvuruda bulunmuştur.
-
-Piyasa katılımcılarına sınır ötesi hizmetler de sunan Takasbank, sahip olduğu uluslararası takas kurumu kimliği ile Türkiye’yi global organizasyonlarda da temsil etmektedir. Banka'nın uluslararası piyasalarda tercih edilen bir kurum olma vizyonu doğrultusunda, teknolojik alt yapının geliştirilmesi amacı ile birçok projede çalışmalar sürdürülmektedir.
-
-İstanbul Finans Merkezi (İFM) Stratejisi ve Eylem Planı'nın 17 No.lu “uluslararası ödeme sistemleri ve takas sistemleri ile entegrasyon” eyleminde Takasbank, TCMB ile birlikte ''sorumlu kuruluş'' olarak belirlenmiş olup; uluslararası takas sistemleriyle entegrasyon kapsamında yurt dışındaki yerleşiklere yurt içi ve uluslararası piyasalarda, yurt içindeki yerleşiklere ise uluslararası piyasalarda verilecek hizmetlerin geliştirilmesi çalışmalarını yürütmektedir. Bu kapsamda; Euroclear’a ilave olarak diğer yerel ve uluslararası takas ve saklama kuruluşlarıyla bağlantı kurulması, yurt dışında yerleşiklere gerek yurt içinde gerekse diğer uluslararası piyasalarda takas ve saklama hizmeti verilmesi amacıyla işlem sonrası altyapı kuruluşlarıyla ilişkilerin geliştirilmesi, hesap altyapısının oluşturulması ve Takasbank altyapısında otomasyon sağlanması amaçlanmaktadır.
-
-Takasbank mevcut yurt dışı saklama ağı ile dünya çapında 65’in üzerinde piyasada işlem gören yabancı kıymetlere erişim sağlamaktadır.  Bu hizmet kapsamında Takasbank, yurt dışında uluslararası takas saklama kuruluşları (Euroclear ve Clearstream) ya da global saklama kuruluşları (Citibank) nezdindeki hesapları aracılığı ile söz konusu sermaye piyasası araçlarının saklanmasını sağlamaktadır.
-
-Takasbank uluslararası takas ve saklama işlemlerinde etkinliğini artırmak için Borsa İstanbul’un yürüttüğü yurt dışında yerleşik borsaların işlem platformları ile Borsa İstanbul arasında bağlantı kurulması projesi çerçevesinde, ilgili ülke takas ve saklama kuruluşları ile karşılıklı olarak, işlem sonrası hizmetler için gerekli hesap altyapılarını oluşturmaktadır.
-
-Ulusal numaralandırma kuruluşu olarak 1995 yılından bu yana ANNA​’nın üyesi olan Takasbank, ülkemizde hisse senetleri, devlet tahvili, yatırım/borsa/emeklilik fonları, özel borçlanma araçları, her nevi sertifikalara, vadeli işlem ve opsiyon sözleşmeleri, endeksler, emtialar, elektronik ürün senetleri (ELÜS) ve diğer menkul kıymet ve finansal enstrümanlar için ISIN kodu (ISO 6166) tahsis etmektedir. Numaralandırma hizmeti kapsamında, fiziki dokümanların ortadan kaldırılması, teknolojik altyapının entegrasyonun sağlanması ve raporlama sürecinin hızlandırılması amacıyla 2022 yılında Takasbank ISIN Portalı devreye alınmıştır.
-
-SPK’nın gözetim ve denetim fonksiyonunu destekleyen ve güçlendiren bir hizmet olarak Bankamız; Kolektif Yatırım Kuruluşları ve Bireysel Emeklilik Fonlarının varlıklarına ilişkin değerleme, kontrol, mutabakat ve SPK’ya raporlama hizmeti de sunmaktadır.
-
-24/07/2014 tarihinde Sermaye Piyasası Kurulu tarafından portföy saklayıcı kurum olarak yetkilendirilen Bankamızca; menkul kıymet yatırım fonları, menkul kıymet yatırım ortaklıkları, borsa yatırım fonları, gayrimenkul yatırım fonları ve girişim sermayesi yatırım fonlarına portföy saklama hizmeti verilmektedir.
-
-Bankamız ayrıca, 5746 Sayılı Kanun kapsamında Türkiye Cumhuriyeti Bilim Sanayi ve Teknoloji Bakanlığı’nın onayı ile 21 Nisan 2017 tarihinde yerinde AR-GE Merkezi olmuştur. 
-
-9 Haziran 2018 Tarih ve 30446 Sayılı Resmî Gazete’de yayımlanan “Çek Takas Faaliyetleri Hakkında Yönetmelik (Yönetmelik)” ile Takasbank, 2 Temmuz 2018 tarihinden itibaren geçerli olmak üzere çek takası faaliyetlerinin yürütüleceği Kuruluş olarak kabul edilmiştir. Takasbank Çek Takas Sistemi ile Takas ve İade Dağıtım İşlemleri, Mutabakat ve Garanti Mekanizması Katkı Payı İşlemleri tek bir merkezden yürütülmeye başlanmıştır.
-
-16 Temmuz 2018 tarihi itibarıyla, altının ekonomideki mobilitesinin artırılması, yastık altındaki altının ekonomiye kazandırılması ve altını bir tasarruf aracı olmaktan çıkartıp bir ödeme aracı olarak kullanılmasına imkân tanıyan “KİŞİDEN KİŞİYE” Altın Transfer Sistemi, sistem üyesi bankalara ve müşterilerine hizmet vermeye başlamıştır. Sistem sayesinde, altınlar EFT hızında transfer imkanına kavuşmuş, İstanbul Uluslararası Finans Merkezi Projesi’nin en önemli bileşenlerinden biri olan Altın Transfer Sistemi, Ülkemizde İslami Finansın gelişmesinde ve Ülkemizin “global ölçekte bir altın merkezi olma” hedefinde kilometre taşı olmuştur.
-
-30 Aralık 2019 tarihinde, Blokzincir Tabanlı Transfer Platformu ''BiGA-Dijital Altın'' ile uygulamaya alınmıştır. Dijital varlıkların blokzincir teknolojisi kullanılarak transfer edilmesine imkân sağlayan bir platform oluşturulmuştur. Platform üzerinde işlem görecek olan varlık, karşılığı Borsa İstanbul kasalarında veya Borsa İstanbul ile İstanbul Takas ve Saklama Bankası A.Ş.’nin birlikte uygun gördüğü saklamacıya ait saklama kasalarında fiziksel olarak saklanan her bir gram altının karşılığı olarak üretilen ve “BiGA” olarak isimlendirilen dijital değerdir. Kaydi altınların dijitalize edilerek BiGA’ya dönüştürülmesi ve BiGA’dan kaydi altına çevrilmesi işlemleri mümkün kılınmıştır. Bu sayede uçtan uca fiziki varlık ile dijitalize edilmiş varlık arasında bütün bir yapı kurulmuştur. Geliştirilen blokzincir altyapısıyla, dijital varlıkların transferi, mutabakatı, raporlanması sağlanmıştır. Bu altyapıyla, diğer değerli varlıkların da dijitalleştirilerek transferine izin veren, modüler bir yapıda tasarlanmış, dijital varlık için ihraç, itfa ve transfer olmak üzere 3 ana kabiliyet sunulmaktadır.
-
-Takasbank, Sermaye Piyasası Kurulu’nun 03/10/2019 tarihli ‘Paya Dayalı Kitle Fonlaması Tebliği’ ve Borçlanmaya Dayalı Kitle Fonlaması hükümlerini de dâhil ettiği 27/10/2021 tarihli ‘Kitle Fonlaması Tebliği’ ile kitle fonlama platformları aracılığıyla toplanan fonun, girişim şirketine aktarılana veya yatırımcılara iade edilene kadar bloke edileceği “emanet yetkilisi” olarak kitle fonlama platformlarına ve Bankalararası Kart Merkezi (BKM)’nin; hâlihazırda işlettiği Yurtiçi Takas ve Hesaplaşma (YTH) Sistemi için, kurdukları teminat yönetimi mekanizması kapsamında 30/01/2020 tarihi itibarıyla teminat saklama hizmeti vermeye başlamıştır.
-
-Bankamız, 2015 yılında Tapu ve Kadastro Genel Müdürlüğü ile entegre olarak işlettiği gayrimenkulün mülkiyet hakkı ile satış bedelinin eş anlı el değiştirmesini sağlayan Tapu Takas Sistemi’ni devreye almıştır. Sistemin e-Devlet entegrasyonu, T.C. Hazine ve Maliye Bakanlığı, T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, Türkiye Cumhuriyeti Dijital Dönüşüm Ofisi, Tapu ve Kadastro Genel Müdürlüğü ve Türksat A.Ş. katkılarıyla 2022 yılının Aralık ayında tamamlanmıştır. Tapu Takas Sistemi ile edinilen bilgi ve deneyim, taşıt alım satımında sıkça yaşanan dolandırıcılık ve hırsızlık olaylarını önlemek amacıyla T.C. Ticaret Bakanlığı ile Türkiye Noterler Birliği arasında yürütülen ortak çalışmaların ürünü olan Güvenli Ödeme Sistemi’ndeki ilk emanet kuruluşu olarak Takasbank Taşıt Takas Sistemi’nin hayata geçmesine katkı sağlamış ve Taşıt Takas Sistemi 3 Şubat 2020 tarihi itibarıyla halkımızın hizmetine sunulmuştur. 2023 yılında Taşıt Takas Sistemi’nin e-Devlet entegrasyonunun tamamlanması ile birlikte hizmet sunulan kanal sayısı artırılmış olup daha geniş kitlelere erişim imkânı sunulmuştur.
-
-Takasbank, EPİAŞ bünyesinde 1 Haziran 2021 tarihinde işletilmeye başlayan Vadeli Elektrik Piyasası (VEP) ile EPİAŞ Yenilenebilir Enerji Kaynak Garanti (YEK-G) Piyasası’nda ve 1 Ekim 2021 tarihinde işletilmeye başlayan Vadeli Doğal Gaz Piyasası (VGP)’nda gerçekleşen işlemlere Merkezi Uzlaştırma Kuruluşu olarak hizmet vermektedir.
-
-Bankamız, Bireysel Emeklilik Sistemi’nde yer alan emeklilik yatırım fonları katılma belgelerinin, Platform’a üye diğer emeklilik şirketlerinin katılımcılarına satılmasına, geri alınmasına ve bu işlemlerin takasının ve saklamasının Takasbank sistemi üzerinden gerçekleştirilmesine imkân sağlayan elektronik bir platform olan Bireysel Emeklilik Fon Alım Satım Platformu'nu 2021 yılında hizmete sunmuştur.
-
-01/09/2021 tarihi itibarıyla, 4734 sayılı Kamu İhale Kanunu kapsamındaki ihalelere sunulmak üzere düzenlenen geçici elektronik teminat mektuplarının idareler adına; kabulü, saklanması, tazmin edilmesi (gelir kaydedilmesi), iadesi, vade uzatımı ve raporlama süreçlerini kapsayan “Kamu Teminat Yönetimi Hizmeti” Takasbank tarafından verilmeye başlanmış olup 03/01/2022 tarihi itibarıyla geçici elektronik kefalet senetleri de sürece dahil edilmiştir. 22/01/2024 tarihi itibarıyla ise 4735 sayılı Kamu İhale Sözleşmeleri Kanunu kapsamında düzenlenen kesin elektronik teminat mektupları/kefalet senetlerine ilişkin süreçler de hizmet kapsamına dahil edilmiş olup T.C. Hazine ve Maliye Bakanlığı Muhasebat Genel Müdürlüğü ile kurulan entegrasyon ile merkezi yönetim kapsamındaki idarelere ait kesin teminatlar Muhasebat Genel Müdürlüğü'ne iletilmeye başlanmıştır.
-
-Takasbank, sözü edilen projeler ve yürütülen kapsamlı çalışmalar ile hem İFM Projesi'ne aktif olarak destek vermekte hem de yurt içi ve yurt dışı piyasalardaki konumunu güçlendirerek uluslararası takas ve saklama kuruluşları arasında örnek alınan bir kurum olma hedefine ulaşmayı amaçlamaktadır. 
 " />
-    <meta property="twitter:description" content="Takasbank" />
+    <meta property="twitter:description" content="BISTECH Risk Parametreleri" />
     <meta property="twitter:image" content="https://www.takasbank.com.tr" />
 
     <title>Takas İstanbul | Duyurular</title>
@@ -1641,7 +1551,7 @@ Takasbank, sözü edilen projeler ve yürütülen kapsamlı çalışmalar ile he
     </div>
         <form class="form-sm lm-md-b4 lm-xs-b5" role="form" data-toggle="validator" method="POST" data-focus="false">
             <input id="posturl" name="posturl" type="hidden" value="Takasbank_Plugins_Announcement.UI.FilterAnnouncements.Announcements_446" />
-            <input name="__RequestVerificationToken" type="hidden" value="b_SQegrio6DaqiMsYow7wxXDlQXeU4oHQaSJW1HGfTm3RbKK1FZwUB2oNux8D3GuLP2MY3MKHKtHAo9v_yQblG4-rs_4nvmzMcUKsNwQgrE1" />
+            <input name="__RequestVerificationToken" type="hidden" value="LeyLhzVoWQ3DeASnRIUl0ou21GKScnxhwx8KcTQmiP-VMaWGB2PsJEG2GN31Mo1412CA9YChBLif3ZE3jOVCmRitr-3s7RvlziumAHit78w1" />
 
             <div class="row">
                     <div class="col-md-5">
@@ -2373,27 +2283,28 @@ Takasbank, sözü edilen projeler ve yürütülen kapsamlı çalışmalar ile he
 
 <script type="text/javascript">
 (function(){
-window.Nsf=!!window.Nsf;try{(function(){(function I_(){var J=!1;function L(J){for(var L=0;J--;)L+=Z(document.documentElement,null);return L}function Z(J,L){var S="vi";L=L||new s;return j_(J,function(J){J.setAttribute("data-"+S,L.o1());return Z(J,L)},null)}function s(){this.jo=1;this.oL=0;this.lI=this.jo;this.IJ=null;this.o1=function(){this.IJ=this.oL+this.lI;if(!isFinite(this.IJ))return this.reset(),this.o1();this.oL=this.lI;this.lI=this.IJ;this.IJ=null;return this.lI};this.reset=function(){this.jo++;this.oL=0;this.lI=this.jo}}var S=!1;
-function __(J,L){var Z=document.createElement(J);L=L||document.body;L.appendChild(Z);Z&&Z.style&&(Z.style.display="none")}function i_(L,Z){Z=Z||L;var s="|";function __(J){J=J.split(s);var L=[];for(var Z=0;Z<J.length;++Z){var S="",i_=J[Z].split(",");for(var j_=0;j_<i_.length;++j_)S+=i_[j_][j_];L.push(S)}return L}var i_=0,j_="datalist,details,embed,figure,hrimg,strong,article,formaddress|audio,blockquote,area,source,input|canvas,form,link,tbase,option,details,article";j_.split(s);j_=__(j_);j_=new RegExp(j_.join(s),
-"g");while(j_.exec(L))j_=new RegExp((""+new Date)[8],"g"),J&&(S=!0),++i_;return Z(i_&&1)}function j_(J,L,Z){(Z=Z||S)&&__("div",J);J=J.children;var s=0;for(var i_ in J){Z=J[i_];try{Z instanceof HTMLElement&&(L(Z),++s)}catch(j_){}}return s}i_(I_,L)})();var J_=46;try{var L_,O_,s_=I(781)?0:1,ii=I(15)?1:0,ji=I(563)?0:1;for(var Ji=(I(433),0);Ji<O_;++Ji)s_+=I(92)?2:1,ii+=I(54)?2:1,ji+=I(581)?1:3;L_=s_+ii+ji;window.JI===L_&&(window.JI=++L_)}catch(Zi){window.JI=L_}var si=!0;
-function l(_,J){_+=J;return _.toString(36)}function Si(_){var J=25;!_||document[O(J,143,130,140,130,123,130,133,130,141,146,108,141,122,141,126)]&&document[O(J,143,130,140,130,123,130,133,130,141,146,108,141,122,141,126)]!==z(J,143,130,140,130,123,133,126)||(si=!1);return si}function iI(){}Si(window[iI[z(J_,156,143,155,147)]]===iI);Si(typeof ie9rgb4!==l(1242178186153,J_));
-Si(RegExp("\x3c")[l(1372159,J_)](function(){return"\x3c"})&!RegExp(l(42843,J_))[l(1372159,J_)](function(){return"'x3'+'d';"}));
-var II=window[O(J_,143,162,162,143,145,150,115,164,147,156,162)]||RegExp(z(J_,155,157,144,151,170,143,156,146,160,157,151,146),l(-28,J_))[l(1372159,J_)](window["\x6e\x61vi\x67a\x74\x6f\x72"]["\x75\x73e\x72A\x67\x65\x6et"]),LI=+new Date+(I(992)?544534:6E5),oI,OI,sI,SI=window[O(J_,161,147,162,130,151,155,147,157,163,162)],Ij=II?I(512)?16378:3E4:I(677)?3052:6E3;
-document[O(J_,143,146,146,115,164,147,156,162,122,151,161,162,147,156,147,160)]&&document[O(J_,143,146,146,115,164,147,156,162,122,151,161,162,147,156,147,160)](z(J_,164,151,161,151,144,151,154,151,162,167,145,150,143,156,149,147),function(_){var J=55;document[O(J,173,160,170,160,153,160,163,160,171,176,138,171,152,171,156)]&&(document[O(J,173,160,170,160,153,160,163,160,171,176,138,171,152,171,156)]===l(1058781928,J)&&_[O(J,160,170,139,169,172,170,171,156,155)]?sI=!0:document[z(J,173,160,170,160,
-153,160,163,160,171,176,138,171,152,171,156)]===l(68616527611,J)&&(oI=+new Date,sI=!1,Jj()))});function Jj(){if(!document[O(31,144,148,132,145,152,114,132,139,132,130,147,142,145)])return!0;var _=+new Date;if(_>LI&&(I(181)?6E5:786732)>_-oI)return Si(!1);var J=Si(OI&&!sI&&oI+Ij<_);oI=_;OI||(OI=!0,SI(function(){OI=!1},I(358)?0:1));return J}Jj();var lj=[I(709)?21288150:17795081,I(373)?2147483647:27611931586,I(495)?1948174087:1558153217];
-function z(_){var J=arguments.length,L=[],Z=1;while(Z<J)L[Z-1]=arguments[Z++]-_;return String.fromCharCode.apply(String,L)}function Lj(_){var J=78;_=typeof _===z(J,193,194,192,183,188,181)?_:_[O(J,194,189,161,194,192,183,188,181)](I(897)?41:36);var L=window[_];if(!L||!L[O(J,194,189,161,194,192,183,188,181)])return;var Z=""+L;window[_]=function(_,J){OI=!1;return L(_,J)};window[_][z(J,194,189,161,194,192,183,188,181)]=function(){return Z}}for(var oj=(I(923),0);oj<lj[O(J_,154,147,156,149,162,150)];++oj)Lj(lj[oj]);
-Si(!1!==window[z(J_,124,161,148)]);window.oi=window.oi||{};window.oi.So="086caa619c194000d6978298d2047dea131ed854689b46dfa14296dc933ca1f91d86f3221011404bb1ace353a4c8770283da5ed2941f12ff324f8d7dbb7151e52f9077808ddf9448";function O(_){var J=arguments.length,L=[];for(var Z=1;Z<J;++Z)L.push(arguments[Z]-_);return String.fromCharCode.apply(String,L)}function Oj(_){var J=+new Date,L;!document[z(83,196,200,184,197,204,166,184,191,184,182,199,194,197,148,191,191)]||J>LI&&(I(71)?6E5:611419)>J-oI?L=Si(!1):(L=Si(OI&&!sI&&oI+Ij<J),oI=J,OI||(OI=!0,SI(function(){OI=!1},I(177)?1:0)));return!(arguments[_]^L)}function I(_){return 342>_}
-(function zj(J){return J?0:zj(J)*zj(J)})(!0);})();}catch(x){}finally{ie9rgb4=void(0);};function ie9rgb4(a,b){return a>>b>>0};
+window.Tugc=!!window.Tugc;try{(function(){(function(){var s=-1,s={II:++s,ZS:"false"[s],I:++s,iL:"false"[s],SI:++s,oLI:"[object Object]"[s],zO:(s[s]+"")[s],Io:++s,OO:"true"[s],LI:++s,Ij:++s,sS:"[object Object]"[s],S:++s,Zj:++s,slj:++s,Zlj:++s};try{s._L=(s._L=s+"")[s.Ij]+(s._l=s._L[s.I])+(s.zS=(s.Sl+"")[s.I])+(!s+"")[s.Io]+(s.il=s._L[s.S])+(s.Sl="true"[s.I])+(s.sO="true"[s.SI])+s._L[s.Ij]+s.il+s._l+s.Sl,s.zS=s.Sl+"true"[s.Io]+s.il+s.sO+s.Sl+s.zS,s.Sl=s.II[s._L][s._L],s.Sl(s.Sl(s.zS+'"\\'+s.I+s.Ij+s.I+s.ZS+"\\"+s.LI+s.II+"("+s.il+"\\"+s.I+s.Zj+
+s.I+"\\"+s.I+s.S+s.II+s.OO+s._l+s.ZS+"\\"+s.LI+s.II+"\\"+s.I+s.S+s.Zj+"\\"+s.I+s.Ij+s.I+"\\"+s.I+s.Ij+s.S+s.zO+s._l+"\\"+s.I+s.S+s.Zj+"['\\"+s.I+s.S+s.II+s.iL+"\\"+s.I+s.Zj+s.I+"false"[s.SI]+s._l+s.iL+s.zO+"']\\"+s.LI+s.II+"===\\"+s.LI+s.II+"'\\"+s.I+s.S+s.Io+s.il+"\\"+s.I+s.S+s.SI+"\\"+s.I+s.Ij+s.I+"\\"+s.I+s.Ij+s.S+"\\"+s.I+s.LI+s.Zj+"')\\"+s.LI+s.II+"{\\"+s.I+s.SI+"\\"+s.I+s.I+"\\"+s.I+s.S+s.S+s.iL+"\\"+s.I+s.S+s.SI+"\\"+s.LI+s.II+s.OO+s.zO+"\\"+s.I+s.S+s.S+s.sS+"\\"+s.I+s.Zj+s.I+s.sO+"\\"+s.I+
+s.Ij+s.SI+"\\"+s.I+s.Ij+s.Io+"\\"+s.I+s.S+s.II+"\\"+s.LI+s.II+"=\\"+s.LI+s.II+"\\"+s.I+s.S+s.Zj+"\\"+s.I+s.Ij+s.I+"\\"+s.I+s.Ij+s.S+s.zO+s._l+"\\"+s.I+s.S+s.Zj+"['\\"+s.I+s.S+s.II+s.iL+"\\"+s.I+s.Zj+s.I+"false"[s.SI]+s._l+s.iL+s.zO+"'].\\"+s.I+s.S+s.SI+s.OO+"\\"+s.I+s.S+s.II+"false"[s.SI]+s.iL+s.sS+s.OO+"(/.{"+s.I+","+s.LI+"}/\\"+s.I+s.LI+s.Zj+",\\"+s.LI+s.II+s.ZS+s.sO+"\\"+s.I+s.Ij+s.S+s.sS+s.il+"\\"+s.I+s.Ij+s.I+s._l+"\\"+s.I+s.Ij+s.S+"\\"+s.LI+s.II+"(\\"+s.I+s.Zj+s.II+")\\"+s.LI+s.II+"{\\"+s.I+
+s.SI+"\\"+s.I+s.I+"\\"+s.I+s.I+"\\"+s.I+s.I+"\\"+s.I+s.S+s.SI+s.OO+s.il+s.sO+"\\"+s.I+s.S+s.SI+"\\"+s.I+s.Ij+s.S+"\\"+s.LI+s.II+"(\\"+s.I+s.Zj+s.II+"\\"+s.LI+s.II+"+\\"+s.LI+s.II+"\\"+s.I+s.Zj+s.II+").\\"+s.I+s.S+s.Io+s.sO+s.oLI+"\\"+s.I+s.S+s.Io+s.il+"\\"+s.I+s.S+s.SI+"("+s.SI+",\\"+s.LI+s.II+s.LI+")\\"+s.I+s.SI+"\\"+s.I+s.I+"\\"+s.I+s.I+"});\\"+s.I+s.SI+"}\\"+s.I+s.SI+'"')())()}catch(_){s%=5}})();var _s=41;
+try{var is,js,Ls=S(180)?0:1,Os=S(62)?1:0,sS=S(158)?0:1,iS=S(731)?0:1,IS=S(268)?0:1;for(var LS=(S(215),0);LS<js;++LS)Ls+=(S(806),2),Os+=S(276)?1:2,sS+=S(212)?1:2,iS+=(S(852),2),IS+=S(991)?1:3;is=Ls+Os+sS+iS+IS;window.ZO===is&&(window.ZO=++is)}catch(OS){window.ZO=is}var zS=!0;function I(s,_){s+=_;return s.toString(36)}
+function s_(s){var _=46;!s||document[l(_,164,151,161,151,144,151,154,151,162,167,129,162,143,162,147)]&&document[L(_,164,151,161,151,144,151,154,151,162,167,129,162,143,162,147)]!==I(68616527620,_)||(zS=!1);return zS}function l(s){var _=arguments.length,J=[],O=1;while(O<_)J[O-1]=arguments[O++]-s;return String.fromCharCode.apply(String,J)}function S_(){}s_(window[S_[I(1086813,_s)]]===S_);s_(typeof ie9rgb4!==I(1242178186158,_s));
+s_(RegExp("\x3c")[I(1372164,_s)](function(){return"\x3c"})&!RegExp(I(42848,_s))[I(1372164,_s)](function(){return"'x3'+'d';"}));
+var i_=window[l(_s,138,157,157,138,140,145,110,159,142,151,157)]||RegExp(l(_s,150,152,139,146,165,138,151,141,155,152,146,141),I(-23,_s))[I(1372164,_s)](window["\x6e\x61vi\x67a\x74\x6f\x72"]["\x75\x73e\x72A\x67\x65\x6et"]),j_=+new Date+(S(816)?849773:6E5),J_,o_,O_,si=window[L(_s,156,142,157,125,146,150,142,152,158,157)],_i=i_?S(317)?22245:3E4:S(959)?4907:6E3;
+document[L(_s,138,141,141,110,159,142,151,157,117,146,156,157,142,151,142,155)]&&document[L(_s,138,141,141,110,159,142,151,157,117,146,156,157,142,151,142,155)](l(_s,159,146,156,146,139,146,149,146,157,162,140,145,138,151,144,142),function(s){var _=28;document[L(_,146,133,143,133,126,133,136,133,144,149,111,144,125,144,129)]&&(document[l(_,146,133,143,133,126,133,136,133,144,149,111,144,125,144,129)]===I(1058781955,_)&&s[l(_,133,143,112,142,145,143,144,129,128)]?O_=!0:document[L(_,146,133,143,133,
+126,133,136,133,144,149,111,144,125,144,129)]===I(68616527638,_)&&(J_=+new Date,O_=!1,ii()))});function L(s){var _=arguments.length,J=[];for(var O=1;O<_;++O)J.push(arguments[O]-s);return String.fromCharCode.apply(String,J)}function ii(){if(!document[L(71,184,188,172,185,192,154,172,179,172,170,187,182,185)])return!0;var s=+new Date;if(s>j_&&(S(115)?349279:6E5)>s-J_)return s_(!1);var _=s_(o_&&!O_&&J_+_i<s);J_=s;o_||(o_=!0,si(function(){o_=!1},S(170)?0:1));return _}ii();
+var Ii=[S(944)?15985857:17795081,S(554)?2147483647:27611931586,S(434)?1365744550:1558153217];function ji(s){var _=51;s=typeof s===I(1743045625,_)?s:s[l(_,167,162,134,167,165,156,161,154)](S(357)?33:36);var J=window[s];if(!J||!J[l(_,167,162,134,167,165,156,161,154)])return;var O=""+J;window[s]=function(s,_){o_=!1;return J(s,_)};window[s][l(_,167,162,134,167,165,156,161,154)]=function(){return O}}for(var Ji=(S(135),0);Ji<Ii[l(_s,149,142,151,144,157,145)];++Ji)ji(Ii[Ji]);
+s_(!1!==window[l(_s,125,158,144,140)]);window.so=window.so||{};window.so.o_="08eb3baba81940005f588b914a86f272863984219c999cd00ad1477366e9ac8a4df423351d0bfb9f9fa42486da05131eebdc49f12c666afcb35d828c690825479fcc7f59d0592488";function li(s){var _=+new Date,J;!document[L(15,128,132,116,129,136,98,116,123,116,114,131,126,129,80,123,123)]||_>j_&&(S(690)?511419:6E5)>_-J_?J=s_(!1):(J=s_(o_&&!O_&&J_+_i<_),J_=_,o_||(o_=!0,si(function(){o_=!1},S(711)?0:1)));return!(arguments[s]^J)}function S(s){return 101>s}(function(s){s||setTimeout(function(){var s=setTimeout(function(){},250);for(var J=0;J<=s;++J)clearTimeout(J)},500)})(!0);})();}catch(x){}finally{ie9rgb4=void(0);};function ie9rgb4(a,b){return a>>b>>0};
 
 })();
 
 </script>
 </APM_DO_NOT_TOUCH>
 
-<script type="text/javascript" src="/TSPD/08ce165641ab2000fa265d734e42ea8a38037d61569241a44f69d97f6757eb85308af100c3f6ab30?type=9"></script>
+<script type="text/javascript" src="/TSPD/08ce165641ab20003f6798f5990455da252a5238c858c6890c2c2dcc29c0eab4025cecca6c80abe0?type=9"></script>
 
 </html>
-<script id="f5_cspm">(function(){var f5_cspm={f5_p:'NALJEGJPFONBCIICFAEFJMJPCKKLFPLBONMCIDLBKPCDEAALMKBMKAAHOGOHAFMGMPEBOCBNAAEENKHOADPAOEHEAAGHDPIBBCHHOAEJAMIKPAAMEOOFANGIDIBLPKOI',setCharAt:function(str,index,chr){if(index>str.length-1)return str;return str.substr(0,index)+chr+str.substr(index+1);},get_byte:function(str,i){var s=(i/16)|0;i=(i&15);s=s*32;return((str.charCodeAt(i+16+s)-65)<<4)|(str.charCodeAt(i+s)-65);},set_byte:function(str,i,b){var s=(i/16)|0;i=(i&15);s=s*32;str=f5_cspm.setCharAt(str,(i+16+s),String.fromCharCode((b>>4)+65));str=f5_cspm.setCharAt(str,(i+s),String.fromCharCode((b&15)+65));return str;},set_latency:function(str,latency){latency=latency&0xffff;str=f5_cspm.set_byte(str,40,(latency>>8));str=f5_cspm.set_byte(str,41,(latency&0xff));str=f5_cspm.set_byte(str,35,2);return str;},wait_perf_data:function(){try{var wp=window.performance.timing;if(wp.loadEventEnd>0){var res=wp.loadEventEnd-wp.navigationStart;if(res<60001){var cookie_val=f5_cspm.set_latency(f5_cspm.f5_p,res);window.document.cookie='xid0149471280aaaaaaaaaaaaaaaa_cspm_='+encodeURIComponent(cookie_val)+';path=/;'+'';}
+<script id="f5_cspm">(function(){var f5_cspm={f5_p:'FGPAJJNHCMABPLCOMBENLOALFAPEGHOMOFILIABDLIKAPJGBHENOMLBNDPMHODFABDABFONPAAPOHMJNDGEAHIDPAAOJEEDNKOBLHCNEEKDMBKCFMBAHGLOPDNIHHLDJ',setCharAt:function(str,index,chr){if(index>str.length-1)return str;return str.substr(0,index)+chr+str.substr(index+1);},get_byte:function(str,i){var s=(i/16)|0;i=(i&15);s=s*32;return((str.charCodeAt(i+16+s)-65)<<4)|(str.charCodeAt(i+s)-65);},set_byte:function(str,i,b){var s=(i/16)|0;i=(i&15);s=s*32;str=f5_cspm.setCharAt(str,(i+16+s),String.fromCharCode((b>>4)+65));str=f5_cspm.setCharAt(str,(i+s),String.fromCharCode((b&15)+65));return str;},set_latency:function(str,latency){latency=latency&0xffff;str=f5_cspm.set_byte(str,40,(latency>>8));str=f5_cspm.set_byte(str,41,(latency&0xff));str=f5_cspm.set_byte(str,35,2);return str;},wait_perf_data:function(){try{var wp=window.performance.timing;if(wp.loadEventEnd>0){var res=wp.loadEventEnd-wp.navigationStart;if(res<60001){var cookie_val=f5_cspm.set_latency(f5_cspm.f5_p,res);window.document.cookie='xid0149471280aaaaaaaaaaaaaaaa_cspm_='+encodeURIComponent(cookie_val)+';path=/;'+'';}
 return;}}
 catch(err){return;}
 setTimeout(f5_cspm.wait_perf_data,100);return;},go:function(){var chunk=window.document.cookie.split(/\s*;\s*/);for(var i=0;i<chunk.length;++i){var pair=chunk[i].split(/\s*=\s*/);if(pair[0]=='yid'&&pair[1]=='1234')
