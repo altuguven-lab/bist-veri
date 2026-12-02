@@ -10,7 +10,7 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 | PPK Kararlari | OK | 21 |
 | Baskanin Konusmalari | OK | 30 |
 | Veri Yayimlama Takvimi | OK | 20 |
-| Duyuru metinleri | OK | 41 |
+| Duyuru metinleri | OK | 40 |
 
 ## Son 7 gün yayımlananlar
 
@@ -22,7 +22,6 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 - 2026-11-26 14:30 [Veriler] [Menkul Kıymet İstatistikleri](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/parasal+ve+finansal+istatistikler/menkul+kiymet+istatistikleri)
 - 2026-11-26 14:30 [Veriler] [Haftalık Para ve Banka İstatistikleri](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/parasal+ve+finansal+istatistikler/haftalik+para+ve+banka+istatistikleri)
 - 2026-11-26 00:00 [Basin Duyurulari] [Makroihtiyati Çerçeveye İlişkin Basın Duyurusu (2026-52)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/basin/2026/duy2026-52)
-- 2026-11-24 14:30 [Veriler] [Finansal Kesim Dışındaki Firmaların Döviz Varlık ve Yükümlülükleri (Eylül 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/parasal+ve+finansal+istatistikler/finansal+kesim+disindaki+firmalarin+doviz+varlik+ve+yukumlulukleri)
 
 ## Basın duyuruları ve PPK: birincil metinden alanlar (data/tcmb_duyuru.json, data/tcmb_ppk.json)
 
