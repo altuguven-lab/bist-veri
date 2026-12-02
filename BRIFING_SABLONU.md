@@ -137,9 +137,13 @@ Depoda birincil kaydı olan resmi madde ✅ ile verilir ("kurumun kendi sayfası
 5. **Anket göstergeleri:** Tüketici güveni, kapasite kullanımı, sektörel güven, PMI gibi göstergeler yalnız yayımlandıkları gün (TCMB/TÜİK takvimi) yazılır. Diğer günlerde statik liste olarak tekrarlanmaz.
 6. **"Bugün izlenecekler":** Yalnız dışarıdan gelecek olaylar yazılır (veri yayınları, PPK, KAP, bilanço, ihale, yurt dışı veriler). Sistemin kendi iş akışı saatleri (tcmb_yayin, kurum taraması, karne, öğle/akşam brifingi) bu listeye yazılmaz.
 7. **Kurul K numaraları:** K numaraları kurul tutanağındaki numaradır ve sabittir. Brifing yeni K numarası vermez, numaraları yeniden sıralamaz. Kurulda olmayan bir konu "kurula öneri" diye numarasız yazılır.
-8. **Kontrol saatleri:** Sabahın Teyitsiz listesindeki her kontrol saatli madde, öğle brifinginde ✅/✖/"hâlâ açık (yeni saat)" olarak kapatılır. Öğlenin açık bıraktıkları akşamda kapatılır. Akşam hâlâ açık kalanlar ertesi sabaha "dünden devreden" başlığıyla taşınır.
+8. **Kontrol saatleri (01.12 paket65 ile değişti):** Sabahın Teyitsiz listesindeki her kontrol saatli madde ertesi sabah "Dünden devreden" alt başlığında ✅/✖/"hâlâ açık" olarak kapatılır (öğle brifingi çalışıyorsa önce orada). Aynı madde 3 iş günü açık kalırsa haftalık kurula taşınır ve günlük brifingden çıkar.
 9. **Bilanço:** Bilanço bölümü `data/denetim/bilanco_uyari.json`'dan (hazırlık dosyasında `bilanco`) yazılır. `son_tarihi_gecmis_eksik` maddeleri Teyitsiz'e "yasal son tarih geçti, KAP'ta açıklama yok" diye girer. `kosu_sirasinda_eklenen` doluysa takvim dosyasına işlenmesi gerektiği bir satırla belirtilir.
 10. **SPK bülteni:** Son 7 günde birden çok bülten varsa her biri hazırlık dosyasındaki `spk_bulten_ozetleri`'nden ayrı satırla verilir. Rapor metni aktarılmaz; yalnız karar türleri ve BIST100'den geçen kodlar yazılır.
+11. **Tek brifing düzeni (01.12, paket65):** Akşam denetimi ve bilanço görevi sabah brifingine birleşti.
+    - Sabah brifingi bölüm (c)'nin başında `data/denetim/aksam_denetim.md` okunur (betik; 19:56 TR, yedeği 07:30 TR). `denetlenen_gun` önceki işlem günü değilse "bayat" yazılır ve aynı kontroller GitHub API ile brifingde yapılır.
+    - Denetimden yalnız sorunlar yazılır: EKSİK/HATA slotları, başarısız adımlar, kapsama eksikleri, bayat dosyalar, açık çelişkiler. "Sorun yok" tek satırdır.
+    - Bilanço: `data/denetim/bilanco_uyari.json` `aciklayan` alanında dün akşam ya da bu sabah açıklayan takip seti şirketi varsa ayrı bir "(b3) Bilanço" bölümü yazılır (gerçekleşen, beklenti, kurum hedef revizyonları). Yoksa tek satır: "Bilanço açıklaması yok; sıradaki: <tarih – hisseler>".
 
 ## Haftalık bakım (Cuma)
 
