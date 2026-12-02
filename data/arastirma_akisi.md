@@ -7,10 +7,13 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | Kaynak | Durum | Adet |
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
-| hedeffiyat | OK | 33 |
-| haber | OK | 30 |
-| kurum_yayin_sayfalari | OK | 46 |
-| kuresel_gorunum | OK | 15 |
+| hedeffiyat | ERISILEMEDI | Page.goto: Timeout 90000ms exceeded.
+Call log:
+  - navigating to "https://hedeffiyat.com.tr/", waiting until "networkidle"
+ |
+| haber | OK | 25 |
+| kurum_yayin_sayfalari | BOS | 0 |
+| kuresel_gorunum | OK | 11 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -111,6 +114,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
+- 2026-12-02 **Fitch**: [Fitch’ten Türkiye için 2027 öngörüsü: Zorlu tercihlerle karşı karşıya kalınacak - Ekonomim](https://news.google.com/rss/articles/CBMizAFBVV95cUxPRDRQTkZnaHVfZmFTOFpaemRaOEppelc1R01vR0VYV0M4Q0xQUnA4ZXVaa1kxZnVBSDQzUnlpVlVSSHZjRGtIUzdfRkN3R0VfeDF3UXJwNndfS3ludXh0c3pNNkFCTVhLRnMydEk4djJiLUw1U0Nkcm5QQXhlN01KV1dUZzA5NFU4cXRFTWFrem9ldWRYcldUX3RCajRBTnRxTF8tRFd4ZWw3UWpNT0REWEJXYWNqYXlOUVc3blRUZ2RDMV9PY09KWFVwTGU?oc=5)
 - 2026-12-02 **Citi**: [Citi'den Türkiye İçin Büyüme Uyarısı: 2026 Tahmini %2.5 - Finans Hattı](https://news.google.com/rss/articles/CBMijAFBVV95cUxNXzF2MjFXRmNJTTI2MGhMTXNxQUNURkt4OGlpTHY0WVZpY0tCUVV3RVFFelAweGxIemN4ZV9BVlpBeG9Rdm1qeEpuQVpJUlVjdWIybU05ZFpkeENNSVY4X0RKOHJUMnZpRzF2SVBNLThoeEZ3U3lrZnlWRzgyTFE0bmRqRHdpS280eTdlSQ?oc=5)
 - 2026-12-02 **Citi**: [Citi'den Türkiye Ekonomisine İlişkin Büyüme Tahmini: 2027'de Ilımlı Toparlanma Bekleniyor - Paranın Yönü](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVWw3WGk1OHgzWV92VDFHdlh6enFhaVdia2pNeHJWNHQ3SnJ3RzMxXzVLalBWUlNqYjBHNG1MX0dlZkRKX1FIM3JEOG1BSVFDZ3dfb05UR0NBNlNNX19HaTJ0QXZqVktuR1pTelgtdlFvdHZQV29ZNEthNGRfZG5QZW5QaWpYSUc4dy1icTJjUjk2b1lJOHZac3NNWHh2WTVPRUYxX29EZXc1UGkzdjNvdUZPM1JfRjdxeFJkSFN6TXRCOElEVTBERw?oc=5)
 - 2026-12-02 **Citi**: [Citi'den Türkiye ekonomisi için 2027 uyarısı - Borsamatik](https://news.google.com/rss/articles/CBMijwFBVV95cUxOSTVYT1dZRE84Y1ViS1NSMnNYblJSWFdUNGNPZ1liOUh3Q2U3c0VjSmxLdWdaNlZSTDNoaHhjSXcwa0pjY2c0SU4xZ1hjZDc4TmNoRWo5R19SblNLSFBEMmhvQjE5Qno0TGVlU0NtU0pSckNoNnUtRlpoWVd2eGstWGx4VTYtYldJalM5OE8zWQ?oc=5)
@@ -135,7 +139,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-11-29 **Bank of America**: [BIST 100 kayıpla kapandı: BofA'nın hisse işlemleri - Hey Haber](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSkFtWW5HejN6SG5PZzZsOXBERDlwQUQxT0RCbDk1YkZTcEYza0g0N1I4RkJPbmNDem5weEJKUmJmdXpCT3JyX2hxRUc2ckJfS1lVQ0dMU1dPaC04QjBoWlZfYlpfR21lTXJoODlWcVQ0MnVsZ1JHajIzdkc5RFNPN2hWLXZzbkVJVUJzeTJCS3hLZw?oc=5)
 - 2026-11-29 **HSBC**: [ASTOR Hissesinde HSBC Alımı: 986 Milyon TL'lik Hareket - Finans Hattı](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUVdLc3dHZmxOVzlJT1pZRm00QnRXZkpTQ25Ob1FUN0VYVWx0akVOZ244dFV1QTRjbHlSTDUyRVg4MDA5eHhLemtCT2FlZ3U3aUgtNnFVZ3FjT0QyZGdLY1dObi1BYnVPdGRfRmhiTjAtNDFXQ05OOFB6M2NCc3NfaUJLSGpORmVCQU84M0NR?oc=5)
 - 2026-11-29 **HSBC**: [Astor Enerji (ASTOR) hisselerinde HSBC üzerinden yüklü alım - Rota Borsa](https://news.google.com/rss/articles/CBMiigFBVV95cUxOTXNSTGhOXzVQOTNZd18yVlVpQW1xSGk5enI2QlVlMGlmQlg1Tzl2eVlybk1uT2xSMEV1LUZVSnMtbDVOYktSc3FwOWNxRmwtSkVVdmM2eGgwNWdIY0RUVjVxSHFUcTNCaFNaU2l0T2QzOUVFX2xKWVdEc2VyNlBFS3VxQXF1N211elE?oc=5)
-- 2026-11-29 **Deutsche Bank**: [Deutsche Bank'ın En Fazla Aldığı 9 BIST Hissesi - Finans Hattı](https://news.google.com/rss/articles/CBMijwFBVV95cUxNc2c0cDZQYWVONW5WR3NFbmJ1eVFQd2FMUkFvU3plTG5uWVh3M3JOYWludnhQbGQtNHFZaks3MkZHVS1qaFh2TGhiUkNvM2tCUlpNT2I1MVN4NVVVdExZOXhhTUlzRFN6bUZ1OFZmdno0Z3hsanhlaGl5cVhtbXNYaHhwbFZkYlp4ZzlMSFdDUQ?oc=5)
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
@@ -157,11 +160,11 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-01 **Morgan Stanley**: [Watch Equity Markets Strategy: Morgan Stanley Says Europe to Be 'Great Diversifier' in 2027 - Bloomberg](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWGluUkUxdmpTSzZMZjAzcUR2bGZSUXFlUEI2Y3hXWDBHa2d3TjlUZVNvMThlNkVmU0NPNnpTZVBUWjVFczJOVDFXWFZaSk9scmtTMnFzbmxSZGNZTTBWX3ZZOXlDR05FWVdMcm5kMWV2aW5Od2dHYWFmSjM4NTZxMDdXemd0SlpsdGFOVHdlMVY3SlN3TnRFbzZtelU5eVJ5WUpXS3FFV28tQUJK?oc=5)
 - 2026-12-01 **HSBC**: [HSBC Private Bank sees volatile markets but positive outlook for 2027 - China Labour Bulletin](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeDg1NmhXdVVMTDAzTFhWN2hoRzVrUGdRQlpFQ1VnNlp2S19hV19uMUpYdHA1QnZSd3VLbkYzR0JzV1d6elBvY2x4bGxmcGhreWRBdTV1VWJMMjVuM3RvSVBoVGdNd3owSjVaMjNOMjdqTEwwa1FiQ0h5c2F0NnZBQUJMWTdMdi1fNFlKM0tJTXlRSnNGS09qYU9zX1NsX1E?oc=5)
 - 2026-12-01 **BlackRock**: [Watch Markets: BlackRock Going Overweight US Equities in 2027 Outlook - Bloomberg.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxNXzBBMXRDM1NyM3NRSlNaUWVzSWJOaGZ0NEY1UktDVDJyQU5xa2pGbnJBYjNfUndRdXRXeTc2bnluVkl2Zzh4OXdZVGdlaUcxQ2hsNEJ2MDA5aEtqa3N0YW1CSHBTcm1EMFZ0cG9DZk9aSVg5ZGtaSmUyWWI2aWVoS21CUUtrWEk3WVEzcHRuWHROXy1Za2dKSTdBTXVMTzVVLVRtQmlsSUlaZGY1aEE?oc=5)
+- 2026-11-30 **Invesco**: [Invesco Mortgage Capital Stock Price Forecast. Should You Buy IVR? - StockInvest.us](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5id2dELUcyZHNoMDdRakNqTW5HMEd0QUNGWHBiYjFtcHp0ZDNkLVJPSTYwbjZpRWYyLThlMWM1emhJYmllZmZR?oc=5)
 - 2026-11-30 **UBS**: [Rio Tinto gets UBS upgrade despite 17% cut to 2027 EPS forecast - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZXR0MDBJRUZkNnNnSXR6aG9aRkREeUtjLTdfTlQ2djBYS09LZmdadnRQUTd5VHc1bHlQcmxJa01nNGw4SnBRcS1pdmJCdmlEb2ZYaGpCa0Fua1ZBcVU3Z1N0ZC1DVzNnWEtQQW9yNi1sMHZKQTFhVnRKWlhtT0toTA?oc=5)
 - 2026-11-30 **BlackRock**: [BlackRock's head of digital assets discusses 2027 outlook for crypto - CNBC](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMHVCYTkxNVRzdG5PSjVzNFlYSWdLZk42MThTeDRQbkIzeTZoMVpaMmNONmRvX3FyRXR4eDZNZVF2Sk9qXzZjWWRaSEF0N2J3Q3FjSFp3UndYT3o1Z1dCSjZKNGVtMWtyckQ2RnN3Vi1uczczYTFMZEhpbXh0NVgzWlM3Q0xBXzFZNDJnMTBKUEl4UHVtUzlkSDJOWlNubmd6cF9WNGVUOWYzaWtwWVF3?oc=5)
 - 2026-11-27 **JPMorgan**: [Adidas, Puma stocks fall as JPMorgan downgrades both on 2027 outlook - TradingView](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZV9KN0h6N19CVW5obWRYb2MydWZCWHdCYjg5YU0wYThSNUxoNEN3TnRTRmFvSG9jRjV1NldFRV9sWmlXeWRONjMyZDdqRmdzRGJrbXotMVRuSVRteGc0c3hpVHVCcWpObGhhc0Q1SHNhOXpIemJSc1RrdjdTMmItTlVKdkRwTUlHdi1YRXUzMDZzZGxlRm12UWtieXg1b3Nad0tUSjVxTklJdDNac0RobExmQk92RkhzTVEyaF9jbUVKZw?oc=5)
 - 2026-11-27 **ING**: [Swedish Krona: Can the Riksbank tightening outlook support the recovery? – ING - www.tmgm.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxNLVd0ZE9nWFJDdS1PRi1QU1duTWRKREVFRWw1LTBqU1hxSVhocE95R0lLbW9oaV8xWVZseEY5dFdEaF9YYS0yb0oySVRsUFZCczdNMmp6MGdYSFg5ZlhraFRoTmJWZjZKN1lyd1FVWGRReDI3NjFmcFVzTXdoU0JmSjBZSmZaRG9YMjRGUWUtenRkdTdBX0VZN3V1aGlVSWZUbkc2SHhnU25KbXdWVHlrMzlabG05eHNhMUZUSVdFYkxXRk84bko5NjlISlU?oc=5)
-- 2026-11-27 **Invesco**: [Invesco Mortgage Capital Stock Price Forecast. Should You Buy IVR? - StockInvest.us](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5id2dELUcyZHNoMDdRakNqTW5HMEd0QUNGWHBiYjFtcHp0ZDNkLVJPSTYwbjZpRWYyLThlMWM1emhJYmllZmZR?oc=5)
 - 2026-11-27 **JPMorgan**: [JPMorgan faiz indirimi tahminini değiştirdi: Mart 2027’yi işaret etti - TR724](https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWV4WEdMcWlPUG4yYXIyeElMQkFrYmNKUXpUY1U3RjBTU3RLX2FCa0tPbEpEUV9TaXBNUDU1UFRQdk5XUm1FdzdHWV9FUXY5cnNJVjUyR0U0LU1WbjZoaVp2UEh5OEtZa2lCN3gzX05MeGpCelJJQUxzSFlhVkhMX3dCT0J3TzRLZ3ViMDhxSWJsY1pC?oc=5)
 - 2026-11-25 **DWS**: [Diamond Estates Wines & Spirits (TSXV:DWS) Stock Forecast & Analyst Predictions - Simply Wall St](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOU8wZ1BoR1V5MXJKc0pNRWdmU0lRXzF2MktzRFVwc0VBQXlIVmxpeTJyODF3eUliUmxOR2ZOOWVFOU5uV012emVXUGxjQkRQYkh4QnVTOVhaa1lUN2ZXa0dfNW16eFU1ZDBXaXN4MjByckVmdnZHcTltT1VuczEtVWlFT1FtVW9xWk1SSUtSSTlUeVNYT1dKUHNMdEhGOTJKdjg5UGs2VHRyQQ?oc=5)
 - 2026-11-25 **JPMorgan**: [J.P. Morgan's 2027 Outlook: A Year of Moderation — The AI Boom Meets the Reality of Higher Rates - The Dark Side Of The Boom](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTl9sS01HdnZ0ak5SOHJOWC1fZkdXX0VZLWFjVmt3TlBmc1BOX3lrWkpHTjRaRmJybzliak95aTBxVEtWNTlHRTZvSVRNelZJUk00R3Q1eGtNamM0SGo4cGdZdEdGY19pWjNLTVBkcWduRHlJUi1xbTdLcVB1U2JVSDhQNA?oc=5)
