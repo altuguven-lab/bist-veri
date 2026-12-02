@@ -1,125 +1,104 @@
-# Model portföy (P3 kuralları) — 02.12.2026 (paket67 güncellemesi: yuvarlak adet, kontroller)
+# Model portföy (P3 kuralları) — 02.12.2026, sürüm 3 (momentum çıkarıldı)
 
-Bu belge `faktor_portfoy.py` kurallarının 01.12.2026 kapanış verisiyle çıktısıdır. Kurallar ileri dönemde henüz test edilmedi.
-Yatırım tavsiyesi değildir; Claude yatırım danışmanı değildir. Karar ve emir Altuğ'undur. Fiyatlar 01.12 kapanışı (depo arşivi);
-emir öncesi güncel fiyat TradeMaster panelinden alınmalıdır.
+`faktor_portfoy.py` kurallarının çıktısıdır. Kurallar ileri dönemde henüz test edilmedi. Yatırım tavsiyesi değildir; Claude yatırım
+danışmanı değildir. Karar ve emir Altuğ'undur. Emir öncesi güncel fiyat TradeMaster panelinden alınır.
 
-## 1. Hisse oranı (makro kural)
+**Sürüm 3 değişikliği:** Seçim skoru yalnız kalite ve değerdir. Momentum, H8 (30.10) testinde kendi verimizde KENAR_YOK aldığı için
+çıkarıldı (Altuğ kararı, 02.12). Önceki sürümle 7 hisse ortak; ASELS, ENJSA ve SAHOL çıktı; FROTO, TTKOM ve ALARK girdi.
+
+## 1. Hisse oranı (makro kural) — değişmedi
 
 | Girdi | Değer | Kaynak |
 |---|---|---|
 | Evren medyan kazanç getirisi (1/F/K, TL, son 12 ay) | %12,5 (29 hisse) | `temel_carpan.json` (30.11) |
-| Ex-ante reel faiz | 14,82 puan (fonlama maliyeti %38,86, 12 ay TÜFE beklentisi %24,04) | `makro_akim_reel.json` (TCMB EVDS, 01.12 / 2026-11) |
+| Ex-ante reel faiz | 14,82 puan | `makro_akim_reel.json` (TCMB EVDS) |
 | Prim | −2,32 puan | hesap |
 | Taban oran | 0,60 + 0,08 × (−2,32) = %41,4 | kural |
-| XU030 oynaklığı (EWMA, yıllık) | %27,1; hedef %25,1 → çarpan 0,926 | fiyat arşivi |
+| XU030 oynaklığı | %27,1; hedef %25,1 → çarpan 0,926 | fiyat arşivi |
 | **Hisse oranı** | **%38,4** | kural |
 
-Okuma: Hisselerin kâr getirisi reel faizin altında; kural bu yüzden hisse payını yarının altında tutuyor. Faiz indirimi beklentisi
-(12 ay sonrası politika faizi beklentisi %28,9) bu primi yükseltirse sonraki aylarda oran kendiliğinden artar.
+## 2. Seçim (kalite + değer; sektörde en fazla 2, banka + holding en fazla 4)
 
-## 2. Seçim (kalite + değer + momentum; sektörde en fazla 2, banka+holding en fazla 4)
+| Hisse | Sektör | Skor | Kalite | Değer | ROE USD % | Norm. F/K USD | Analist ort. hedefe potansiyel |
+|---|---|---|---|---|---|---|---|
+| VAKBN | Banka | 0,88 | 0,95 | 0,80 | 24,7 | 4,3 | %34,6 |
+| AKBNK | Banka | 0,87 | 0,94 | 0,80 | 21,4 | 3,3 | %50,5 |
+| TUPRS | Sanayi | 0,84 | 1,00 | 0,68 | 30,1 | 7,7 | %9,4 |
+| THYAO | Ulaştırma | 0,80 | 0,59 | 1,00 | 15,5 | 1,7 | %43,1 |
+| TOASO | Otomotiv | 0,79 | 0,98 | 0,59 | 29,3 | 5,4 | %60,5 |
+| FROTO | Otomotiv | 0,68 | 0,62 | 0,73 | 18,9 | 2,5 | %85,0 |
+| KCHOL | Holding | 0,64 | 0,72 | 0,56 | 8,8 | 5,4 | %66,8 |
+| BIMAS | Perakende | 0,59 | 0,91 | 0,28 | 19,1 | 11,6 | %44,6 |
+| TTKOM | İletişim | 0,59 | 0,53 | 0,66 | 10,6 | 4,7 | %70,7 |
+| ALARK | Holding | 0,59 | 0,67 | 0,51 | 6,4 | 5,9 | (Yahoo'da konsensüs yok) |
 
-| Hisse | Sektör | Skor | Kalite | Değer | Momentum | ROE USD % | Norm. F/K USD | 12-1 ay % |
-|---|---|---|---|---|---|---|---|---|
-| TUPRS | Sanayi | 0,88 | 1,00 | 0,68 | 0,97 | 30,1 | 7,7 | 74,6 |
-| VAKBN | Banka | 0,84 | 0,95 | 0,80 | 0,75 | 24,7 | 4,3 | 4,4 |
-| AKBNK | Banka | 0,78 | 0,94 | 0,80 | 0,59 | 21,4 | 3,3 | −0,7 |
-| KCHOL | Holding | 0,69 | 0,72 | 0,56 | 0,78 | 8,8 | 5,4 | 15,2 |
-| BIMAS | Perakende | 0,69 | 0,91 | 0,28 | 0,88 | 19,1 | 11,6 | 30,9 |
-| ASELS | Sanayi | 0,68 | 0,92 | 0,13 | 1,00 | 19,9 | 44,7 | 85,8 |
-| TOASO | Otomotiv | 0,67 | 0,98 | 0,59 | 0,44 | 29,3 | 5,4 | −4,1 |
-| THYAO | Ulaştırma | 0,67 | 0,59 | 1,00 | 0,41 | 15,5 | 1,7 | −4,7 |
-| ENJSA | Enerji | 0,64 | 0,77 | 0,24 | 0,91 | 10,1 | 41,0 | 37,8 |
-| SAHOL | Holding | 0,60 | 0,69 | 0,42 | 0,69 | 6,7 | 21,3 | 1,3 |
+- Banka sınırı (en fazla 2) yüzünden GARAN (0,86), ISCTR (0,73), YKBNK (0,71) ve HALKB (0,63) dışarıda kaldı.
+- Analist potansiyeli medyanı (Yahoo ortalama hedefi, 01.12): seçilenler %50,5; önceki sürümde %43,8. Skora girmez, bilgi içindir.
+- Değer verisi olmadığı için seçilemeyenler: TCELL, TRALT, OTKAR, PETKM.
 
-Sınır yüzünden dışarıda kalanlar: YKBNK (0,71), GARAN (0,69), HALKB (0,69) — banka sınırı; ISCTR, ALARK. Değer verisi olmadığı için
-seçilemeyenler: TCELL, TRALT, OTKAR, PETKM.
+## 3. 5.000.000 TL için dağılım (02.12 15:45 fiyatları, yuvarlak adet)
 
-## 3. 5.000.000 TL için dağılım (02.12 15:15 fiyatları, yuvarlak adet)
-
-Fiyat: `data/bist_quotes.json` (Yahoo 15 dk bar, 02.12 15:15, birkaç dakika gecikmeli). Adetler hedef tutarın (≈192.000 TL)
-en yakın yuvarlak katına yuvarlandı (adım: 50, 100, 250 ya da 500; adım × fiyat hedefin %10'unu geçmeyecek şekilde).
+Fiyat: `data/bist_quotes.json` (Yahoo 15 dk bar, 02.12 15:45, birkaç dakika gecikmeli). Adet, hedef tutarın (≈192.000 TL) en yakın
+yuvarlak katı (adım × fiyat hedefin %10'unu geçmeyecek en büyük adım: 50, 100, 250 ya da 500).
 
 | Hisse | Fiyat (TL) | Adet | Tutar (TL) | Ağırlık |
 |---|---|---|---|---|
-| TUPRS | 352,50 | 550 | 193.875 | %3,88 |
-| VAKBN | 30,40 | 6.500 | 197.600 | %3,95 |
-| AKBNK | 59,90 | 3.250 | 194.675 | %3,89 |
-| KCHOL | 191,90 | 1.000 | 191.900 | %3,84 |
-| BIMAS | 372,00 | 500 | 186.000 | %3,72 |
-| ASELS | 336,00 | 550 | 184.800 | %3,70 |
-| TOASO | 248,60 | 750 | 186.450 | %3,73 |
-| THYAO | 317,75 | 600 | 190.650 | %3,81 |
-| ENJSA | 108,70 | 1.800 | 195.660 | %3,91 |
-| SAHOL | 77,60 | 2.500 | 194.000 | %3,88 |
-| **Hisse toplamı** | | | **1.915.610** | **%38,3** |
-| **Nakit (politika faizine yakın getirili araç)** | | | **3.084.390** | **%61,7** |
+| VAKBN | 30,76 | 6.000 | 184.560 | %3,69 |
+| AKBNK | 60,75 | 3.250 | 197.438 | %3,95 |
+| TUPRS | 351,75 | 550 | 193.463 | %3,87 |
+| THYAO | 318,25 | 600 | 190.950 | %3,82 |
+| TOASO | 247,90 | 750 | 185.925 | %3,72 |
+| FROTO | 69,65 | 2.750 | 191.538 | %3,83 |
+| KCHOL | 192,60 | 1.000 | 192.600 | %3,85 |
+| BIMAS | 372,25 | 500 | 186.125 | %3,72 |
+| TTKOM | 46,42 | 4.250 | 197.285 | %3,95 |
+| ALARK | 109,60 | 1.800 | 197.280 | %3,95 |
+| **Hisse toplamı** | | | **1.917.163** | **%38,3** |
+| **Nakit (politika faizine yakın getirili araç)** | | | **3.082.838** | **%61,7** |
 
-Banka + holding: 4 hisse, portföyün %15,6'sı (sınır %40). Alım maliyeti yaklaşık %0,125 (≈2.400 TL).
-Likidite: en düşük işlem hacimli hisse ENJSA (son 10 gün ortalaması ≈332 mn TL/gün); emir büyüklükleri hacmin binde birinin altında.
-Emir öncesi fiyat TradeMaster panelinden alınır; fiyat değiştiyse adet aynı kalır (yuvarlak adet kuralı), tutar küçük sapar.
+- Banka + holding: 4 hisse, portföyün %15,4'ü (sınır %40).
+- **Koç grubu yoğunlaşması:** KCHOL, TOASO ve FROTO aynı grup; toplam %11,4 (hisse kısmının %30'u), aralarındaki korelasyon 0,59–0,67.
+  Kurallar bunu engellemiyor (sektör sınırı grup bazlı değil); bilinçli kabul edilmeli.
+- Likidite: en düşük işlem hacimli ALARK (son 10 gün ortalaması ≈263 mn TL/gün); emirler hacmin binde birinin altında.
+- Alım maliyeti yaklaşık %0,125 (≈2.400 TL).
 
 ## 4. Risk görünümü (betimleyici, son 252 işlem günü)
 
-- 10 hisselik eşit ağırlıklı sepetin yıllık oynaklığı %26,4 (XU030 %26,6); ortalama ikili korelasyon 0,41.
-- Toplam portföyün tahmini yıllık oynaklığı yaklaşık %10 (hisse payı %38,4).
-- Sepetin son bir yılda en kötü günü −%5,7, en kötü 20 günü −%11,4, en büyük düşüşü −%17,5. Portföy düzeyinde bunların yaklaşık %38'i.
-- **Uyarı:** Sepetin son bir yıllık getirisi (+%28,9, XU030 +%17,0) bir performans göstergesi DEĞİLDİR: momentum skoru tam bu dönemin
-  getirisiyle seçildiği için geriye dönük sonuç kendiliğinden iyi görünür.
+- 10 hisselik eşit ağırlıklı sepetin yıllık oynaklığı %26,5 (XU030 %26,6); ortalama ikili korelasyon 0,45.
+- Toplam portföyün tahmini yıllık oynaklığı yaklaşık %10.
+- Sepetin son bir yılda en kötü günü −%5,9, en kötü 20 günü −%13,3, en büyük düşüşü −%21,9; portföy düzeyinde bunların yaklaşık %38'i.
+- Sepetin son bir yıllık getirisi +%13,7 (XU030 +%17,0). Momentum çıktığı için geriye dönük görünüm artık yukarı yönlü taraflı değil;
+  yine de geçmiş getiri ileri dönem için gösterge değildir.
 
 ## 5. Okumalar (depo, 26.11–02.12)
 
-- **Bilanço:** Seçilen 10 hissenin hepsinde son bilanço 2026/09 (3. çeyrek açıklanmış). EKGYO "açıklanmadı" uyarısı yanlış alarmdı:
-  bilanço temel veride (2026/09) var, KAP tarih arşivi bildirimi kaçırmış; paket67 ile düzeltildi (EKGYO seçilmedi).
-- **Kurum hedefleri (son 7 gün, `arastirma_akisi.json`):** TUPRS (Deniz 494, Tacirler 481, Gedik 501, Garanti BBVA 403,6 yukarı);
-  AKBNK (İş 93, YKY 88, Phillip 93,95); VAKBN (İş 45, Phillip 48,7); THYAO (Garanti BBVA 536 yukarı); BIMAS (Garanti BBVA 596,1
-  yukarı); ENJSA (Gedik 204,92 yukarı); TOASO (Gedik 496,7). Tek rapor sinyal değildir; skora girmez.
-- **KAP:** ASELS brüt temettü 0,4276 TL (24.11, geçti). VAKBN'de SPK onaylı izahname bildirimleri (borçlanma aracı olduğu
-  görünüyor; kontrol edilmeli). KCHOL, SAHOL özel durum açıklamaları. Bedelsiz/sermaye artırımı görülmedi.
-- **Makro (EVDS):** Yabancılar son 4 haftada net hisse alıcısı (+499 mn USD), son haftada −48 mn USD; DİBS'te son 4 haftada
-  −1.079 mn USD çıkış. Yabancı hisse stoku 13 haftada 43,1 mlr → 31,7 mlr USD (fiyat ve kur etkisi dahil).
+- **Bilanço:** 10 hissenin hepsinde son bilanço 2026/09.
+- **Kurum hedefleri (son 7 gün):** AKBNK (İş 93, YKY 88, Phillip 93,95); VAKBN (İş 45, Phillip 48,7); TUPRS (Deniz 494, Tacirler 481,
+  Gedik 501, Garanti BBVA 403,6 yukarı); THYAO (Garanti BBVA 536 yukarı); BIMAS (Garanti BBVA 596,1 yukarı); TOASO (Gedik 496,7).
+  Tek rapor sinyal değildir; skora girmez.
+- **KAP:** VAKBN'de SPK onaylı izahname bildirimleri (borçlanma aracı olduğu görünüyor; kontrol edilmeli); KCHOL özel durum açıklamaları.
+  Seçilen hisselerde önümüzdeki günlere ait hak kullanımı görülmedi.
+- **Makro (EVDS):** Yabancılar son 4 haftada net hisse alıcısı (+499 mn USD); DİBS'te 4 haftada −1.079 mn USD çıkış.
 
 ## 6. İşletme kuralları
 
-- **Dengeleme:** Ayda bir (ayın ilk işlem günü kapanış verisiyle). Hisse oranı ve seçim yeniden hesaplanır; yalnız değişen kısım işlem görür.
-- **Arada çıkış yok:** Gün içi stop yerine portföy düzeyinde fren: toplam portföy zirveden %8 düşerse hisse kısmı yarıya indirilir ve
-  bir sonraki dengelemeye kadar öyle kalır (bu kural ön kayıt dışı, uygulama tercihi).
-- **Kıyas:** Her ay nakit (politika faizi) ve XU030 ile. Gerçek işlemler TradeMaster ekstresinden ölçülür.
+- **Dengeleme:** Ayda bir (ayın ilk işlem günü kapanış verisiyle); yalnız değişen kısım işlem görür.
+- **Emir:** Limit emir; açılışın ilk dakikalarından ve fiyat kovalamaktan kaçınılır; istenirse alım 2–3 güne yayılır.
+- **Düşüş freni (ön kayıt dışı uygulama kuralı):** Toplam portföy zirveden %8 düşerse hisse kısmı yarıya indirilir, bir sonraki dengelemeye kadar öyle kalır.
+- **Kıyas:** Her ay nakit (politika faizi) ve XU030. Gerçek işlemler TradeMaster ekstresinden ölçülür.
 
 ## 7. Bilinmesi gerekenler
 
-- Kurallar ileri dönemde test edilmedi; ilk resmi hüküm ön kayıt onayından en az 120 işlem günü sonra.
-- Parametreler bugünkü veriyi görerek yazıldı (prim −2,3 biliniyordu).
-- 32 hisselik evren küçük; banka ve holdingler arası korelasyon yüksek.
-- Kazanç getirisi TMS 29 sonrası TL kârla hesaplanıyor; döngüsel hisselerde (TUPRS) yüksek kâr zirve kârı olabilir.
+- Kurallar ileri dönemde test edilmedi; ilk resmi hüküm ön kayıt onayından en az 120 işlem günü sonra. Kalite ve değer bizim verimizde hiç test edilmedi.
+- Parametreler ve momentumun çıkarılması bugünkü veriyi görerek kararlaştırıldı.
+- 32 hisselik evren küçük; banka ve holding korelasyonu ve Koç grubu yoğunlaşması yüksek.
+- Kazanç getirisi TMS 29 sonrası TL kârla hesaplanıyor; TUPRS gibi döngüsel hisselerde yüksek kâr zirve kârı olabilir.
 - Temettü getirisi hesaba katılmadı.
 
-## 8. Kontroller (02.12, paket67)
+## 8. Sıradaki adımlar
 
-| Kontrol | Sonuç |
-|---|---|
-| paket66 dosyaları depoda | 19/19 aynı (model raporu kök klasöre yüklenmiş; paket67 `raporlar/` altına koyar) |
-| Testler (main) | 26/26 geçiyor |
-| Ön kayıtlar | İkisi de TASLAK; iş akışları çalışmıyor (beklenen) |
-| Fiyat arşivi tutarlılığı | 60 dk arşiv ile günlük arşiv çakışan günlerde kuruşluk farkla aynı; 3 yılda %25'ten büyük sıçrama (bölünme izi) yok |
-| Momentum hesabı | TUPRS 193,0 (27.11.2025) → 337,0 (02.11.2026) = +%74,6; ASELS +%85,8; THYAO −%4,7: elle doğrulandı |
-| Temel veri | 30.11 üretimi; 10 hissenin hepsinde son bilanço 2026/09. THYAO normalize F/K 1,7 düşük ama yıllık seriyle (1,7–4,1) tutarlı |
-| Hisse oranı girdileri | Medyan kazanç getirisi %12,5 (29 hisse; zarar edenler hesaba girmez, medyanı biraz yukarı çeker); reel faiz 14,82 (EVDS) |
-| Bilanço uyarısı | EKGYO yanlış alarmı bulundu ve düzeltildi (paket67) |
-| Politika faizi sabiti | paket66 ile tcmb_ppk.json'dan okunuyor (%36) |
-
-## 9. Eksikler ve ihtiyaçlar
-
-1. **Ön kayıt onayı ve zamanlama:** P3 kaydı ayın 1–7'sinde (ya da elle tetiklemeyle) yazılır. Aralık kaydının olması için
-   `ON_KAYIT_PORTFOY_KIYAS.md` en geç 07.12'de ONAYLANDI yapılmalı ya da onaydan sonra "Faktor Portfoyu" iş akışı elle çalıştırılmalı.
-   Aksi halde ölçüm Ocak'ta başlar ve gerçek portföyle model arasında bir ay boşluk kalır.
-2. **Gerçek işlem kaydı:** `data/portfoy.json` 26.08'den beri güncel değil. Gerçek getiri ölçümü için TradeMaster aylık ekstresi
-   gerekiyor (bir örnek; hesap bilgileri karartılabilir). Ekstre betiği örnek gelince yazılır.
-3. **Düşüş freni (%8):** Ön kayıt dışında, uygulama kuralı. Takibi için sabah brifingine "model portföy ve fren durumu" satırı eklenebilir.
-4. **Temettü:** Getiri hesaplarında temettü yok; seçilen hisselerin temettüleri (ör. TUPRS) gerçek getiriyi modelden biraz yukarı taşır.
-5. **TCELL ve TRALT:** Değer verisi (normalize F/K, PD/DD÷ROE) yok; bu iki hisse veri gelene kadar seçilemez.
-6. **Fiyat kaynağı:** Bu ortamda Yahoo erişimi yok; yerel hesap depo arşivinden yapıldı. Actions'ta betik yfinance kullanır
-   (bedelsiz düzeltmeli); iki kaynak arasında küçük fark olabilir.
+1. `ON_KAYIT_PORTFOY_KIYAS.md` en geç 07.12'de ONAYLANDI (yoksa onaydan sonra "Faktor Portfoyu" iş akışı elle çalıştırılır).
+2. TradeMaster aylık ekstresi örneği (hesap bilgileri karartılabilir) → gerçek getiri betiği.
+3. Analist revizyon genişliği (veri Aralık sonunda hazır) ayrı bir soru olarak, araştırma çerçevesindeki yuva boşalınca.
 
 Gözlem amaçlıdır, tavsiye değildir.
