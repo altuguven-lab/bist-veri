@@ -1,11 +1,13 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-02 09:03 TR · durum OK · seçilen 27 · yeni 0 · hata 0
+Üretim: 2026-12-02 12:57 TR · durum OK · seçilen 29 · yeni 2 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 02.12.2026 09:35:12 | ISATR,ISBTR,ISCTR,ISKUR,TIB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704937) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 02.12.2026 09:03:09 | AKSEN,GSIPD,IHAAS,PKART,SAHOL,TRALT | [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1704916) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 01.12.2026 21:08:36 | KORDS | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704891) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 01.12.2026 19:31:14 | ZOREN | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1704884) | Uluslararası derecelendirme kuruluşu Fitch Ratings tarafından yapılan son değerlendirme sonucunda, Zorlu Enerji Elektrik Üretim A.Ş.'nin IDR notu kupon ödemesinin ertelenmesine yönelik Eurobond sahipleriyle yürütülen muv | OK |
 | 01.12.2026 19:04:54 | KCHOL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704870) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
@@ -64,5 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 25.11.2026 15:30:52 | AHGAZ | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1702433) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 25.11.2026 15:30:26 | ENERY | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1702432) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 25.11.2026 13:44:01 | EKGYO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1702327) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 25.11.2026 11:48:16 | KATMR | [Yeni İş İlişkisi](https://www.kap.org.tr/tr/Bildirim/1702280) | Şirketimiz yurt dışı kaynaklı $ 24.399.000 (YirmiDörtMilyonÜçYüzDoksanDokuzBinDolar) tutarında Toplumsal Olaylara Müdahale Aracı (TOMA) siparişi almıştır. Teslimatlar 2027 yılı içerisinde tamamlanacaktır. İşbu açıklama b | OK |
-| 25.11.2026 09:00:41 | ELITE,GLYHO,OFSYM,SDTTR | [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1702151) | ELITE.E Pay Başına Brüt Temettü: 0,1 TL Teorik Fiyat: 16,43 TL (Teorik fiyat, fiyat adımına yuvarlanmamıştır.) GLYHO.E Pay Başına Brüt Temettü: 0,1025641 TL Teorik Fiyat: 14,697 TL (Teorik fiyat, fiyat adımına yuvarlanma | OK |
