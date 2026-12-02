@@ -309,6 +309,7 @@ export const ZAMANLI = {
   "16:40": ["alarm_karne_tetikle"],                                         // 19:40 TR
   "16:42": ["aciga_satis_tetikle"],                                         // 19:42 TR
   "16:50": ["kopru_sessizlik_tetikle"],                                     // 19:50 TR
+  "16:56": ["aksam_denetim_tetikle"],                                       // 19:56 TR (01.12 paket65: aksam denetimi betigi)
   "17:10": ["h5_filtre_tetikle"],                                           // 20:10 TR
   "17:30": ["konsensus_tetikle"],                                           // 20:30 TR
 };
