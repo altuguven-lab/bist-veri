@@ -14,8 +14,9 @@ boylece P3 her ay yalniz o gun bilinen veriyle kurulmus olur (ileriye bakis yok)
 2) Hisse secimi (evren config/universe.yml):
    Kalite  K = ort( yuzdelik(ROE USD), (kalite_kar_usd + kalite_ozkaynak_usd)/2 )
    Deger   D = ort( yuzdelik(1 / normalize F/K USD), yuzdelik(1 / (PD/DD / ROE)) )   (biri yoksa digeri)
-   Momentum M = yuzdelik( 12-1 ay getirisi: t-252 -> t-21 islem gunu )
-   Skor = ort(K, D, M). Uc grubun ucu de tanimli olmali.
+   Skor = ort(K, D). Iki grup da tanimli olmali.
+   02.12 (paket68): momentum CIKARILDI. H8 (30.10) 6-1 ay momentumu kendi verimizde KENAR_YOK buldu; 12-1 ay ayni fikrin
+   parametre degisikligidir (ARASTIRMA_CERCEVESI kural 6 ruhu). 12-1 ay getirisi tabloda yalniz BILGI olarak raporlanir.
    En yuksek skordan baslayarak 10 hisse; ayni sektorde en fazla 2; Banka + Holding en fazla 4 hisse (%40).
    Hisse kismi esit agirlik. Son bilancosu yasal son tarihi gecmis ve aciklanmamis hisse secilmez.
 """
@@ -117,8 +118,7 @@ def secim(T, ev, P, sektor, haric=()):
     inv_fk = 1 / df["norm_fk_usd"].where(df["norm_fk_usd"] > 0)
     inv_pr = 1 / df["pddd_roe"].where(df["pddd_roe"] > 0)
     df["D"] = pd.concat([yuzdelik(inv_fk), yuzdelik(inv_pr)], axis=1).mean(axis=1)   # biri yoksa digeri
-    df["M"] = yuzdelik(df["mom_12_1_pct"])
-    df["skor"] = df[["K", "D", "M"]].mean(axis=1, skipna=False)
+    df["skor"] = df[["K", "D"]].mean(axis=1, skipna=False)   # 02.12 (paket68): momentum skora girmez
     df = df.sort_values("skor", ascending=False)
     secilen, sek_say, bh = [], {}, 0
     for s, r in df.iterrows():
@@ -182,11 +182,11 @@ def main():
          f"- Prim: medyan kazanc getirisi %{oran['medyan_kazanc_getirisi']} - ex-ante reel faiz {oran['ex_ante_reel_faiz']} = {oran['prim']} puan",
          f"- XU030 oynakligi %{oran['xu030_sigma'] * 100:.1f} (hedef %{oran['hedef_sigma'] * 100:.1f})",
          f"- Fiyat kaynagi: {kaynak}; temel veri {t_uretim}", "",
-         "| # | Hisse | Sektor | Skor | Kalite | Deger | Momentum | ROE USD | Norm F/K USD | PD/DD/ROE | 12-1 ay % | Secildi |",
-         "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+         "| # | Hisse | Sektor | Skor | Kalite | Deger | ROE USD | Norm F/K USD | PD/DD/ROE | 12-1 ay % (bilgi) | Secildi |",
+         "|---|---|---|---|---|---|---|---|---|---|---|"]
     for i, (s, r) in enumerate(df.iterrows(), 1):
         f = lambda x, n=2: "-" if x is None or (isinstance(x, float) and not np.isfinite(x)) else round(float(x), n)
-        L.append(f"| {i} | {s} | {r['sektor']} | {f(r['skor'])} | {f(r['K'])} | {f(r['D'])} | {f(r['M'])} | {f(r['roe_usd'], 1)} | "
+        L.append(f"| {i} | {s} | {r['sektor']} | {f(r['skor'])} | {f(r['K'])} | {f(r['D'])} | {f(r['roe_usd'], 1)} | "
                  f"{f(r['norm_fk_usd'], 1)} | {f(r['pddd_roe'], 1)} | {f(r['mom_12_1_pct'], 1)} | {'✓' if s in sec else ''} |")
     open(f"{CIKTI}/secim.md", "w", encoding="utf-8").write("\n".join(L) + "\n")
     print("\n".join(L))
