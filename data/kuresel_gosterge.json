@@ -85,33 +85,47 @@
     "ozet_ortalama_yuzde": 0.13
   },
   "amerika": {
-    "guncelleme_zamani_utc": "2026-12-02T11:57:44.387842+00:00",
-    "seans_tarihleri": [],
+    "guncelleme_zamani_utc": "2026-12-02T14:51:21.849024+00:00",
+    "seans_tarihleri": [
+      "2026-12-02"
+    ],
     "uyari": null,
     "endeksler": [
       {
         "isim": "S&P 500",
         "kod": "^GSPC",
         "bolge": "ABD",
-        "seans_tarihi": "2026-12-01",
-        "hata": "bugun bar yok/yetersiz (0); son seans 01.12 - seans acilmamis olabilir"
+        "seans_tarihi": "2026-12-02",
+        "bar_sayisi": 5,
+        "son_bar_utc": "14:50",
+        "onceki_seans_tarihi": "2026-12-01",
+        "onceki_seans_son_bara_gore_yuzde": 0.16,
+        "degisim_yuzde": 0.29
       },
       {
         "isim": "Dow Jones",
         "kod": "^DJI",
         "bolge": "ABD",
-        "seans_tarihi": "2026-12-01",
-        "hata": "bugun bar yok/yetersiz (0); son seans 01.12 - seans acilmamis olabilir"
+        "seans_tarihi": "2026-12-02",
+        "bar_sayisi": 5,
+        "son_bar_utc": "14:50",
+        "onceki_seans_tarihi": "2026-12-01",
+        "onceki_seans_son_bara_gore_yuzde": 0.72,
+        "degisim_yuzde": 0.34
       },
       {
         "isim": "Nasdaq",
         "kod": "^IXIC",
         "bolge": "ABD",
-        "seans_tarihi": "2026-12-01",
-        "hata": "bugun bar yok/yetersiz (0); son seans 01.12 - seans acilmamis olabilir"
+        "seans_tarihi": "2026-12-02",
+        "bar_sayisi": 5,
+        "son_bar_utc": "14:50",
+        "onceki_seans_tarihi": "2026-12-01",
+        "onceki_seans_son_bara_gore_yuzde": -0.28,
+        "degisim_yuzde": 0.27
       }
     ],
-    "ozet_yon": null,
-    "ozet_ortalama_yuzde": null
+    "ozet_yon": "NOTR",
+    "ozet_ortalama_yuzde": 0.3
   }
 }
