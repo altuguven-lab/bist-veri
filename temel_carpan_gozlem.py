@@ -34,7 +34,16 @@ YEDEK = {"TRMET": "KOZAA", "TRALT": "KOZAL"}
 GECIKME = {3: 60, 6: 70, 9: 60, 12: 70}
 DIP_YUZDELIK = 20.0
 MIN_GUN = 250
-POLITIKA_FAIZI = 37.0   # % (TCMB politika faizi, PPK 22.10.2026 sonrasi elle guncellenir); kazanc getirisi farki icin
+def _politika_faizi(varsayilan=36.0):
+    """02.12 (paket66): elle yazilan deger yerine data/tcmb_ppk.json son_karar (tcmb_yayin.py, birincil TCMB metni)."""
+    try:
+        sk = json.load(open("data/tcmb_ppk.json", encoding="utf-8")).get("son_karar") or {}
+        return float(sk["politika_faizi"]) if sk.get("politika_faizi") is not None else varsayilan
+    except Exception:
+        return varsayilan
+
+
+POLITIKA_FAIZI = _politika_faizi()   # % kazanc getirisi farki icin (eski: elle 37.0; 23.10'dan beri %36)
 CIKTI = "data/temel"
 BAS = date(2021, 1, 1)
 TMS29_BAS = date(2024, 4, 1)   # FY2023 enflasyon duzeltmeli bilanco sonrasi: ikinci (kararli) pencere
