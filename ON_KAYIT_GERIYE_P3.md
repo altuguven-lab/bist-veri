@@ -2,7 +2,7 @@
 
 **Kayıt tarihi:** 02.12.2026 (taslak; Altuğ onayıyla `main`'e commit edildiği an geçerli olur).
 **Uygulayan betik:** `geriye_p3.py`
-**Durum:** TASLAK. Onay için bu satır `**Durum:** ONAYLANDI` yapılıp `main`'e commit edilir. İş akışı yalnız onaylıysa ve elle (workflow_dispatch) çalışır. Betik her çalışmada bu dosyanın SHA-256 parmak izini sonuca yazar.
+**Durum:** ONAYLANDI. Onay için bu satır `**Durum:** ONAYLANDI` yapılıp `main`'e commit edilir. İş akışı yalnız onaylıysa ve elle (workflow_dispatch) çalışır. Betik her çalışmada bu dosyanın SHA-256 parmak izini sonuca yazar.
 
 Bu belge salt ölçüm tasarımıdır. Yatırım tavsiyesi değildir. Pine koduna dokunmaz. Emir üretmez.
 
