@@ -1,11 +1,13 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-02 12:57 TR · durum OK · seçilen 29 · yeni 2 · hata 0
+Üretim: 2026-12-02 18:57 TR · durum OK · seçilen 31 · yeni 2 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 02.12.2026 17:29:36 | TTKOM | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1705538) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 02.12.2026 16:47:07 |  | [Hak Kullanımı](https://www.kap.org.tr/tr/Bildirim/1705409) | - Hak Kullanımı | OK |
 | 02.12.2026 09:35:12 | ISATR,ISBTR,ISCTR,ISKUR,TIB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704937) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 02.12.2026 09:03:09 | AKSEN,GSIPD,IHAAS,PKART,SAHOL,TRALT | [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1704916) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 01.12.2026 21:08:36 | KORDS | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704891) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
@@ -64,5 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 25.11.2026 17:08:23 | BTCIM | [SPK İşlem Yasağı Nedeniyle Pay Duyurusu](https://www.kap.org.tr/tr/Bildirim/1702557) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 25.11.2026 16:49:38 | FROTO | [Hak Kullanımı](https://www.kap.org.tr/tr/Bildirim/1702526) | - Hak Kullanımı | OK |
 | 25.11.2026 15:30:52 | AHGAZ | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1702433) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 25.11.2026 15:30:26 | ENERY | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1702432) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 25.11.2026 13:44:01 | EKGYO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1702327) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
