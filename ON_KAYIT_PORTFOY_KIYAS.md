@@ -31,16 +31,17 @@ Alarm kullanmaz. Ayda bir, o gün depoda bilinen veriyle kurulur (`faktor_portfo
 | Hisse oranı | prim = evren medyan kazanç getirisi (1/F/K, TL, son 12 ay; `temel_carpan.json`) − ex-ante reel faiz (`makro_akim_reel.json`). taban = sınırla(0,60 + 0,08 × prim; 0,20; 1,00). Oynaklık çarpanı = min(1; hedef/σ̂), σ̂ XU030 EWMA (λ 0,94), hedef 04.12.2023–07.07.2026 medyanı. Hisse oranı = taban × çarpan. Kalan nakit politika faizi kazanır. |
 | Kalite (K) | ort(yüzdelik(ROE USD), (kalite_kar_usd + kalite_ozkaynak_usd)/2) |
 | Değer (D) | ort(yüzdelik(1/normalize F/K USD), yüzdelik(1/(PD/DD ÷ ROE))); biri yoksa diğeri |
-| Momentum (M) | yüzdelik(12-1 ay getirisi: t−252 → t−21 işlem günü) |
-| Skor | ort(K, D, M); üçü de tanımlı olmalı |
+| Skor | ort(K, D); ikisi de tanımlı olmalı. (02.12: momentum çıkarıldı — aşağıdaki nota bakın; 12-1 ay getirisi yalnız bilgi olarak raporlanır.) |
 | Seçim | En yüksek skordan 10 hisse; aynı sektörde en fazla 2; Banka + Holding en fazla 4. Yasal son tarihi geçmiş ve açıklanmamış bilançosu olan hisse seçilmez. |
 | Ağırlık | Hisse kısmı eşit ağırlık (hisse oranı / 10). |
 | Dengeleme | Ayın ilk işlem günü kapanış verisiyle kayıt; ertesi işlem günü açılışında hedef ağırlıklara geçilir; maliyet yalnız değişen kısım için. |
 | Plasebo | Her kayıtta aynı sayıda hisse evrenden rastgele (aynı sektör ve Banka+Holding sınırlarıyla), aynı hisse oranı; 1.000 simülasyon. |
 
-**Ekonomik gerekçe:** Kalite (yüksek ve istikrarlı kârlılık), değer (düşük çarpan) ve orta vadeli momentum, gelişmiş ve gelişen piyasalarda uzun dönemde belgelenmiş getiri kaynaklarıdır (risk primi ve yatırımcı davranışı açıklamaları). Hisse oranı kuralı, hisse kâr getirisinin reel faize göre primi düşükken hisse riskini azaltır; Türkiye'de getiriyi büyük ölçüde makro ve faiz belirlediği için seçimden önce bu karar gelir. Bu kenarın BIST'in 32 büyük hissesinde ve bugünkü rejimde var olup olmadığı bilinmiyor; test bunun için.
+**Momentum neden yok (02.12):** H8 keşif bataryasında (30.10) 6-1 ay momentumu kendi verimizde KENAR_YOK aldı (aylık +0,62 puan, t 1,03; örneklem dışı t 1,27). 12-1 ay aynı fikrin parametre değişikliğidir; araştırma çerçevesinin kural 6 ruhuna uygun olarak skora alınmadı. Kalite ve değer bizim verimizde test edilmedi; bu ön kayıt onları ilk kez ileri dönemde sınar.
 
-**Bilinen zayıflıklar:** Parametreler (0,60, 0,08, 10 hisse) 02.12 verisini gördükten sonra yazıldı; o günkü prim (−2,3 puan) biliniyordu. Hüküm yalnız ileri dönemle verildiği için bu bir uydurma değildir, ama ilk ayın hisse oranı bu bilgiyle seçilmiş sayılır. TCELL ve TRALT'ta değer verisi (normalize F/K, PD/DD÷ROE) yok; veri gelene kadar seçilemezler. Temel veri 30 sembollük dosyadan, eksikler 100 sembollük dosyadan alınır.
+**Ekonomik gerekçe:** Kalite (yüksek ve istikrarlı kârlılık) ve değer (düşük çarpan), gelişmiş ve gelişen piyasalarda uzun dönemde belgelenmiş getiri kaynaklarıdır (risk primi ve yatırımcı davranışı açıklamaları). Hisse oranı kuralı, hisse kâr getirisinin reel faize göre primi düşükken hisse riskini azaltır; Türkiye'de getiriyi büyük ölçüde makro ve faiz belirlediği için seçimden önce bu karar gelir. Bu kenarın BIST'in 32 büyük hissesinde ve bugünkü rejimde var olup olmadığı bilinmiyor; test bunun için.
+
+**Bilinen zayıflıklar:** Parametreler (0,60, 0,08, 10 hisse) ve momentumun çıkarılması 02.12 verisini gördükten sonra kararlaştırıldı; o günkü prim (−2,3 puan) biliniyordu. Hüküm yalnız ileri dönemle verildiği için bu bir uydurma değildir, ama ilk ayın hisse oranı bu bilgiyle seçilmiş sayılır. TCELL ve TRALT'ta değer verisi (normalize F/K, PD/DD÷ROE) yok; veri gelene kadar seçilemezler. Temel veri 30 sembollük dosyadan, eksikler 100 sembollük dosyadan alınır.
 
 ### P2 kuralları (`RISK_KURALLARI.md`'den sadeleştirilmiş)
 
