@@ -8,9 +8,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 30 |
-| haber | OK | 25 |
+| haber | OK | 32 |
 | kurum_yayin_sayfalari | OK | 47 |
-| kuresel_gorunum | OK | 15 |
+| kuresel_gorunum | OK | 16 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -58,6 +58,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 | Tarih | Sembol | Kurum (kademe) | Hedef TL | Tavsiye | Revizyon | Kaynak |
 |---|---|---|---|---|---|---|
+| 2026-12-02 | CIMSA | Yapı Kredi Yatırım (A) | 41.5 | AL | YENI_KAYIT | ✅ (toplayıcı) |
 | 2026-12-01 | ARCLK | Gedik Yatırım (B) | 135.9 | Endekse Paralel Getiri | AYNI | ✅ (toplayıcı) |
 | 2026-12-01 | ARCLK | Şeker Yatırım (-) | 111.0 | AL | AYNI | ✅ (toplayıcı) |
 | 2026-12-01 | ALBRK | İş Yatırım (A) | 11.74 | AL | AYNI | ✅ (toplayıcı) |
@@ -86,6 +87,12 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-02 [ELÜS Günlük Bülteni 02/12/2026](https://arastirma.isyatirim.com.tr/2026/12/02/elus-gunluk-bulteni-02-12-2026/) (diger)
+- 2026-12-02 [Piyasalarda Bugün 02/12/2026](https://arastirma.isyatirim.com.tr/2026/12/02/piyasalarda-bugun-02-12-2026/) (diger)
+- 2026-12-02 [Pay Geri Alımları 02/12/2026](https://arastirma.isyatirim.com.tr/2026/12/02/pay-geri-alimlari-02-12-2026/) (diger)
+- 2026-12-02 [Teknik Bülten 02/12/2026](https://arastirma.isyatirim.com.tr/2026/12/02/teknik-bulten-02-12-2026/) (diger)
+- 2026-12-02 [Günlük Yabancı Oranları 02/12/2026](https://arastirma.isyatirim.com.tr/2026/12/02/gunluk-yabanci-oranlari-02-12-2026/) (diger)
+- 2026-12-02 [Günlük Açığa Satış Bilgileri 02/12/2026](https://arastirma.isyatirim.com.tr/2026/12/02/gunluk-aciga-satis-bilgileri-02-12-2026/) (diger)
 - 2026-12-01 [Uluslararası Piyasalar Kapanış Raporu – 01.12.2026](https://arastirma.isyatirim.com.tr/2026/12/02/uluslararasi-piyasalar-kapanis-raporu-01-12-2026-2/) (diger)
 - 2026-12-01 [İş Varant Raporu: İş Varant 01/12/2026](https://arastirma.isyatirim.com.tr/2026/12/01/is-varant-raporu-is-varant-01-12-2026/) (diger)
 - 2026-12-01 [CXMT Corporation (688825 CH) Hisse Araştırma ve Tavsiye Raporu](https://arastirma.isyatirim.com.tr/2026/12/01/cxmt-corporation-688825-ch-hisse-arastirma-ve-tavsiye-raporu/) (diger)
@@ -101,6 +108,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
+- 2026-12-02 **Citi**: [Citi'den Türkiye İçin Büyüme Uyarısı: 2026 Tahmini %2.5 - Finans Hattı](https://news.google.com/rss/articles/CBMijAFBVV95cUxNXzF2MjFXRmNJTTI2MGhMTXNxQUNURkt4OGlpTHY0WVZpY0tCUVV3RVFFelAweGxIemN4ZV9BVlpBeG9Rdm1qeEpuQVpJUlVjdWIybU05ZFpkeENNSVY4X0RKOHJUMnZpRzF2SVBNLThoeEZ3U3lrZnlWRzgyTFE0bmRqRHdpS280eTdlSQ?oc=5)
+- 2026-12-02 **Citi**: [Citi'den Türkiye Ekonomisine İlişkin Büyüme Tahmini: 2027'de Ilımlı Toparlanma Bekleniyor - Paranın Yönü](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVWw3WGk1OHgzWV92VDFHdlh6enFhaVdia2pNeHJWNHQ3SnJ3RzMxXzVLalBWUlNqYjBHNG1MX0dlZkRKX1FIM3JEOG1BSVFDZ3dfb05UR0NBNlNNX19HaTJ0QXZqVktuR1pTelgtdlFvdHZQV29ZNEthNGRfZG5QZW5QaWpYSUc4dy1icTJjUjk2b1lJOHZac3NNWHh2WTVPRUYxX29EZXc1UGkzdjNvdUZPM1JfRjdxeFJkSFN6TXRCOElEVTBERw?oc=5)
+- 2026-12-02 **Citi**: [Citi'den Türkiye ekonomisi için 2027 uyarısı - Borsamatik](https://news.google.com/rss/articles/CBMijwFBVV95cUxOSTVYT1dZRE84Y1ViS1NSMnNYblJSWFdUNGNPZ1liOUh3Q2U3c0VjSmxLdWdaNlZSTDNoaHhjSXcwa0pjY2c0SU4xZ1hjZDc4TmNoRWo5R19SblNLSFBEMmhvQjE5Qno0TGVlU0NtU0pSckNoNnUtRlpoWVd2eGstWGx4VTYtYldJalM5OE8zWQ?oc=5)
 - 2026-12-01 **Goldman Sachs**: [Türkiye Cumhurbaşkanı Yardımcısı Yılmaz, Goldman Sachs heyetini kabul etti - Kıbrıs Gazetesi](https://news.google.com/rss/articles/CBMimAFBVV95cUxOd1pDVTh1eU4zckNta1Jad2R5cmlRZ2ZFLXlIem5WQkxNdzlqS05nTWVhWWdqRDJnREhUcGRYLUFENXViZTM2WnNaZlE0LWN5MnBfTWl3dEpNMWlJOHYwVW5JSThzbzhlWGVTZ3pMWVFNYTIzVlNIZWZjSHI1TDNoVUI4MVUyTzk5c01obTd3MkRzM2dBcFVweg?oc=5)
 - 2026-12-01 **Goldman Sachs**: [Cevdet Yılmaz, Goldman Sachs heyetiyle Türkiye ekonomisinin görünümünü görüştü - 12punto](https://news.google.com/rss/articles/CBMitgFBVV95cUxQTjlfZUhiTVM2cUpHdE1WS2JRT0xvdUd4Y3BobXdua25IaHY1bTNjREJUc1RRbERrMjFMQUk5dVJIZlpqakJ1ckp5RUhROGZTZHBNYkd3YlNvYm9aaGYzVEhxRmY1QS1YZ1lfb1luZEVCUkFCcl82dHdFNTNQSThCX0VjN1diRVVJQWp6UjNOcmFNMzlTVDA2cU1KeE9TWkhFX0lDek1PaWV3SjRXLVNPalJSN1FtUQ?oc=5)
 - 2026-12-01 **Goldman Sachs**: [Cumhurbaşkanı Yardımcısı Cevdet Yılmaz kabul ettiği Goldman Sachs heyetiyle Türkiye ekonomisini görüştü - TGRT Haber](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNEt3R2xHa0xNQTVJMGlaSmFfbm1zelo4Ni14WGxCX2ZnVkpxd01sbHZ0eWNfaGVEQjQxQjJVSHkwbVlOQXJTcWd5OUwtTFM1S0lsTmlWQnkwY3A1Z09IUUJfNTJPYlhpQzhaVXBCMjNDQ0dHb2dhODNNT0Y3WnJqZE5GNGFJTmU0UVRUMFdlakNLbEpuV2tRZC1GWUpFbmRKZlVfcE05S2VMNTFnNVRaSVUwRVhiWFVvbnVOM3lTckhlX1k?oc=5)
@@ -112,6 +122,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-01 **Goldman Sachs**: [Türkiye, Goldman Sachs ile makroekonomik görünümü görüştü - Traders Union](https://news.google.com/rss/articles/CBMipAFBVV95cUxPT3JGeTdVMTE4NnFna2gxMjZXc0R2YmtIV1AxOUlmOFlYRzdnUWhYN0ZqZXFNWGw2c3lSal9pekJJSVJQSUJfUnBMTkxMRk45UGZnbjdoOGk0YWxtOWRVSDlST0RsOTZnaDQ1VGk3NVNXdmpJYjQ2OGZ3ak1zeGtSV2NyX3NlTzZtdC1YSEpmSVhXNTdjdlhTYlgwYXVMUUlnTF9waQ?oc=5)
 - 2026-12-01 **Fitch**: [Zorlu Enerji’ye (ZOREN) Fitch’ten not değişikliği: Önce temerrüt, sonra CC - Paratic Haber](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYTk4QU1qSFlDck1vUWdQbjZQbUVlOEV4VnFDM1hpcW80bmpBcDhCZ2NRd2dMOXRVLXVnRmhiczVySFd2Nmxra1UyTVFZcEdybHJXRnlqMG12ZVFyVHQ1cmp2NXdEVllTbG5ad19sOHNZRTZtbDVjSGp3YU1nTHNmVHpxZGZBUnV4RzJjRkJLQ3JwN0k?oc=5)
 - 2026-12-01 **Fitch**: [Fitch'in dolar/TL ve enflasyon tahminleri - Foreks.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxOR2UtbmRoLUs4OEZEUWdtVzNnb1RtLUhUWmUtTDNVdUFRQm5uWXZOcWNWWHF1dDJQTVdXYW05TWtLT25TR3phQUpZZkRuQk5pZWQwaXdfYXY0bXFpeWZ6MWEySVpnOUpNdVh2UU5wZVg5SW9YaWNxU2RXcWZvdDJTeDJSb1o1U1FuZ09oY0prSktxaEN2LXFXamxXQXZNZjUxZ1NoWkt2eVI2NmNmRnk1ZTh6VlNfNjBKVldHcmsybw?oc=5)
+- 2026-11-30 **Bank of America**: [BofA'nın borsada milyonluk hamlesi: En çok sattığı 5 hisse belli oldu - Afyon Ana Haber](https://news.google.com/rss/articles/CBMitgFBVV95cUxQd3hVWjd4eDFPV1JySmdWazhWZEJ5Vlc3ZW5fSDB0MHRPWlZiZ0R3N0IydU9HbE5yWkI4UlcwMXcxYXhGOElvX1RHbGE5c0tvUVBoT1dCWnlGV085ZUktRTIyN2xZaWNuTDdTa0Y0bGVPSF9mUlp6YXBtdnVsWXlOWTVWYjJmMl8yRFJDaVlPV3BXMTBWQXEtMGRhZGVDX3FfdndJUVdMRjlvcjFKQXh6VkVqY2lsQQ?oc=5)
 - 2026-11-30 **Bank of America**: [BofA’nın Türk Altın’daki (TRALT) payı yüzde 3’ü aştı - Paratic Haber](https://news.google.com/rss/articles/CBMid0FVX3lxTE1NTzhXWS1uZWZrOHZaZXJYT2hvOXoyV2VQM0JOVU9Tc0V2bjVDcUpNSVpGMDhWTkRNamNYSWp1ekQtRDBFcTEtcWcySHJpZE9Ma21hbVB0VDRwYXRIMlJmWDlzSG1TUnZKbGhUS1JwellVRG1UUXZF?oc=5)
 - 2026-11-30 **Bank of America**: [Bank of America (BofA) Türk Altın İşletmeleri’nde (TRALT) kritik sınırı aştı - Rota Borsa](https://news.google.com/rss/articles/CBMimgFBVV95cUxQRVZjaFg3M05veS1yclJObEFtWVJEU3Z4NTA4UDV4TzlwNTg4bi1RaGJIQVgtcXY0Nzg4ZVVjQ1B5a1lzUWlQMklMVXhUckxxelpRYjFFa0xtZG1ZSGV4TXZkOEtLdGJ3RE1VQXg0MmEzOUhsZUQtNm5JaFp0U2FfVmlQTzdyVzdLOWN4VlJOaVJYT1lxZ0xNYjl3?oc=5)
 - 2026-11-30 **Bank of America**: [TRALT Hisse Analizi: BofA'dan Büyük Alım Ve Yeni Seviye - Finans Hattı](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTmRJR3lxTDUzV1RNbUg4SzhRWktxVjhWdE52NHhVUHdtWEdIMzJtRlpjOFdBeERDVzJPYm9rLW5FbEZkSG1FdHp4cXYtQ3Z6amVoS1JfODAwMUFjajFXZng5RVFEaG5zcGZRT0ZubW5UMG51cHFNNlBWRGdpN3NYN1VrMkNubDg1SGI3TklB?oc=5)
@@ -122,10 +133,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-11-29 **Deutsche Bank**: [Deutsche Bank'ın En Fazla Aldığı 9 BIST Hissesi - Finans Hattı](https://news.google.com/rss/articles/CBMijwFBVV95cUxNc2c0cDZQYWVONW5WR3NFbmJ1eVFQd2FMUkFvU3plTG5uWVh3M3JOYWludnhQbGQtNHFZaks3MkZHVS1qaFh2TGhiUkNvM2tCUlpNT2I1MVN4NVVVdExZOXhhTUlzRFN6bUZ1OFZmdno0Z3hsanhlaGl5cVhtbXNYaHhwbFZkYlp4ZzlMSFdDUQ?oc=5)
 - 2026-11-27 **JPMorgan**: [JPMorgan TCMB faiz tahminini değiştirdi - Borsamatik](https://news.google.com/rss/articles/CBMiigFBVV95cUxPT3FmeE13c1dfWmRudFNobEVkd2lOTzBGYnNUcUNTbzZjelR0U3N1YUlwWll5Y2kxVW5iTWNrM3BDbS1XX2ozRWhXckp4MmkwN3hxZmZlaDhmUHRpYmZfZ2wyb1pMT1dPNkVQOW1HcWJjX1FOZlZpemdZMDlJT1BXYXhYOVB3N0g3dkE?oc=5)
 - 2026-11-27 **JPMorgan**: [JPMorgan'dan Türkiye için faiz tahmini: Aralık ve ocak aylarında indirim beklenmiyor! - ABC Haber](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZXNTN0tRZ1dOLVg1M3Nic1pNUXlsQXJGUE9nVXpaMVh6cVRfaHRJa3ZmN0FXQ1pzUVpGNXh6N2hNT0V5THZaRnZPV00wQ1ZFVkhWRUJNQzZGYWtKWEpIdEhnRXl5ckdHTFBMdFFmb3NEN1RMbWFUazQwVlFTdWlmY2xDdTN6YXJZSDJFOGZkSFdGZDd1cWRjR25ZXzlCTFBnaWh0bHVvSjlIRWRseW5XcmotTUExVUs3OTJrR181VVg?oc=5)
-- 2026-11-27 **JPMorgan**: [JPMorgan Türkiye’nin para politikası tahminlerini güncelledi - Kent Gazetesi](https://news.google.com/rss/articles/CBMikwFBVV95cUxNcGI4Z3JnZm5CN0RXTmVxQ3Vtd0k1M2tHLXNOYkxtNWdYQ0NrenFLQ3pJaFdFRTFPbFlTZE02UzIxSi1DaEtOeHRzLTRvb0ZrOWhHcnQtbGplR2d4YWk5VE1nOURyUGktVHRFYzFxU3NaaElOWllMSkVJQUgydDFnaXdEemlJeTI3UUlHS2pDdXMwTFk?oc=5)
-- 2026-11-27 **JPMorgan**: [JPMorgan TCMB faiz tahminini değiştirdi: İndirimler erteleniyor - Borsa Gundem](https://news.google.com/rss/articles/CBMimAFBVV95cUxQX2xfTXF4TzR3c1VNeU1hc3l2bXdFZS1OM1NjYzIwdXhidFJBdkVONWlNa2JuSGZpYVVKdGZvVE9SQkZQZmVSeFYtbklZSGtXeDJSMWVrSmxmSUlYQnBZMnBSYjhuOHBKV2s1N2ZDRW5IRXJ0QnN1ejZQUWxPdGJfc0xzMnZMd0I1dl9zSlFhaWhkbXljcE5zdA?oc=5)
-- 2026-11-27 **JPMorgan**: [JPMorgan TCMB tahminlerini değiştirdi - Bloomberght](https://news.google.com/rss/articles/CBMifkFVX3lxTFA5Q0xvdmxIaERDLWN0WWI0ZkZwRkZuenc2bEx3SUtZR256LXRKb0Q3U3p0NXpEd2daZ0pOaFZJYmNmS3J4bHlOaFZ1QnFaamFQY2JvLUpRb3NncW9yelhsb0d4Yzc0UDNPeVVZaHJteHk1XzAzZEN5MTlOWXBXUQ?oc=5)
-- 2026-11-27 **JPMorgan**: [JPMorgan Türkiye için faiz tahminini değiştirdi - Doviz.com](https://news.google.com/rss/articles/CBMingFBVV95cUxObE1ycU1GU3dBZ0tpak5QeWpEUTBPYmU4YjlNSmt4Zl92LWFTQkQ2Q0dqeEdhYXNlU1M0VGcwaGtTdlktdFZvQXZJQ2lpSmRudzFZUi1lUlAxYVYxcW5Qdi0wV2VWSkpHc1lMamNXVl96RHF1UWVTdUpoNFAwV3A3Y01tRGxmMFJFNGt5bG1EQUdQRDd5WUdQNW9zaFZhd9IBowFBVV95cUxQZy1QR3RIdkw2VHBMY24yMDRSNGNGU2pnVnVhbXRzdmtEUjlBV19oT0JwZlpidkpoNTR6aEMtTlR4dW9pM3ZGMGZsTjJITklDUm16c0padlZNbWkzNW9IUTRzV1R4ck5OdWVza0hRd1dlVHFCQy1lT1pySFByRU42LV9rVDNyOHNuM1NxeXVpSlNmbnIxaUlrbjkwZnJ4T0VJMkI0?oc=5)
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
