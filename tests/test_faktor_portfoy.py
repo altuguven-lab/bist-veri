@@ -43,3 +43,14 @@ def test_hisse_orani_formulu(monkeypatch):
     assert abs(o["prim"] - (12.0 - 14.5)) < 1e-9
     assert abs(o["taban"] - (0.60 + 0.08 * -2.5)) < 1e-9
     assert 0.2 <= o["hisse_orani"] <= 1.0
+
+
+def test_momentum_skora_girmez():
+    # 02.12 (paket68): fiyat serisi degisse de (momentum degisir) secim ve skor ayni kalmali
+    ev, sek, T, P = _veri()
+    df1, sec1, _ = fp.secim(T, ev, P, sek)
+    P2 = P.copy()
+    P2[ev[0]] = np.linspace(200, 50, len(P2))      # ilk hissenin 12-1 ay getirisi cok negatif
+    df2, sec2, _ = fp.secim(T, ev, P2, sek)
+    assert sec1 == sec2 and np.allclose(df1["skor"].sort_index(), df2["skor"].sort_index())
+    assert "M" not in df1.columns
