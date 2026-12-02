@@ -234,6 +234,9 @@ def kos(evren_adi, semboller, sektor, C, O, xu, usd, gf, takvim, kapt, plasebo_n
         taban = min(fp.ORAN_MAKS, max(fp.ORAN_MIN, fp.PRIM_TABAN + fp.PRIM_EGIM * prim)) if prim is not None else 0.5
         sg = float(sig.loc[:g].iat[-1])
         oran = taban * min(1.0, hedef_sig / sg)
+        if len(T) < fp.N_HISSE:            # 02.12 (paket70): yeterli nokta-zaman veri yoksa o ay secim yapilmaz (kayda gecer)
+            kayit.append({"tarih": str(d), "atlandi": f"temel kapsama {len(T)} < {fp.N_HISSE}"})
+            continue
         Pg = C[[s for s in T]].loc[:g]
         _, sec, _ = fp.secim(T, list(T), Pg, sektor)
         secimler.append({"fiyat_tarihi": str(d), "secilen": sec, "agirlik_hisse_basi": oran / max(1, len(sec))})
@@ -332,7 +335,7 @@ def main():
     sonuc = {"uretim_utc": dt.datetime.now(dt.timezone.utc).isoformat(), "on_kayit_sha256": sha,
              "git_sha": os.environ.get("GITHUB_SHA"), "kap_tarihli_donem": len(kapt), "evrenler": {}}
     sem32, fb = evren_oku()
-    sem100 = sorted({f[5:-5] for f in os.listdir("data/temel") if f.startswith("ham_") and f.endswith(".json")})
+    sem100 = sorted({f[4:-5] for f in os.listdir("data/temel") if f.startswith("ham_") and f.endswith(".json")})   # 02.12 (paket70): "ham_" 4 karakter
     for ad, sem in (("E32", sem32), ("E100", sem100)):
         try:
             C, O, _, hata = panel_kur(sem, fb if ad == "E32" else {}, adj=False)
