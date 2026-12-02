@@ -1,9 +1,10 @@
 # Kurum kumesi dedektoru
 
-Uretim 2026-12-02T09:43 UTC, son 14 gun. Salt isaretleme; tavsiye degildir.
+Uretim 2026-12-02T11:43 UTC, son 14 gun. Salt isaretleme; tavsiye degildir.
 
 | Tarih | Kurum | Konu | Hisse | BIST100 | Neden | Ornek hisseler |
 |---|---|---|---|---|---|---|
+| 2026-12-02 | TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. | Pay Alım Satım Bildirimi | 20 | 1 | NADIR (son 1 yilda gunlerin %0.8'inde) | KRDMD, KRM, TJY, TML, TYJ, VEB, VEH, VEI |
 | 2026-12-02 | KATILIM EMEKLİLİK VE HAYAT A.Ş | Pay Alım Satım Bildirimi | 8 | 0 | NADIR (son 1 yilda gunlerin %0.8'inde) | KEA, KEH, KEI, KEZ, KLT, KSH, MERCN, SMART |
 | 2026-12-01 | KAMUYU AYDINLATMA PLATFORMU | Sermaye Piyasası Kurulu Tedbir Kararı | 7 | 0 | KRITIK_KONU; NADIR (son 1 yilda gunlerin %1.1'inde) | ESEN, GESAN, IZFAS, SKP, TATEN, TEHOL, TLR |
 | 2026-11-30 | MERKEZİ KAYIT KURULUŞU A.Ş. | SPK İşlem Yasağı Nedeniyle Pay Duyurusu | 53 | 17 | KRITIK_KONU | AKBNK, AKFIS, AKSA, AKSEN, AKYHO, ALKLC, BIGEN, BIOEN |
