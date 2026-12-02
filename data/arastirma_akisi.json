@@ -1,29 +1,220 @@
 {
- "uretim_utc": "2026-12-02T13:18:11.518276+00:00",
+ "uretim_utc": "2026-12-02T15:51:51.866068+00:00",
  "kaynak_durumu": {
   "is_yatirim_rss": {
    "durum": "OK",
    "adet": 10
   },
   "hedeffiyat": {
-   "durum": "ERISILEMEDI",
-   "hata": "Page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://hedeffiyat.com.tr/\", waiting until \"networkidle\"\n"
+   "durum": "OK",
+   "adet": 33
   },
   "haber": {
    "durum": "OK",
-   "adet": 25
+   "adet": 27
   },
   "kurum_yayin_sayfalari": {
-   "durum": "BOS",
-   "adet": 0
+   "durum": "OK",
+   "adet": 46
   },
   "kuresel_gorunum": {
    "durum": "OK",
-   "adet": 11
+   "adet": 14
   }
  },
- "yeni_kayit": 4,
+ "yeni_kayit": 11,
  "kayitlar_7gun": [
+  {
+   "kaynak": "İş Yatırım RSS",
+   "teyit": "birincil",
+   "kurum": "İş Yatırım",
+   "kademe": "A",
+   "grup": "yerli",
+   "tarih": "2026-12-02",
+   "tip": "diger",
+   "baslik": "İş Varant Raporu: İş Varant 02/12/2026",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kategoriler": [
+    "Yurtiçi Piyasalar",
+    "İş Varant Raporu",
+    "varantgunluk",
+    "varant bulten",
+    "varant",
+    "is varant"
+   ],
+   "link": "https://arastirma.isyatirim.com.tr/2026/12/02/is-varant-raporu-is-varant-02-12-2026/",
+   "anahtar": "7a2664fb920b4abd",
+   "ilk_gorulme": "2026-12-02T15:51+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "İş Yatırım RSS",
+   "teyit": "birincil",
+   "kurum": "İş Yatırım",
+   "kademe": "A",
+   "grup": "yerli",
+   "tarih": "2026-12-02",
+   "tip": "diger",
+   "baslik": "MAVI.IS: 3Ç26 Kar Tahmini",
+   "semboller": [
+    "MAVI"
+   ],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kategoriler": [
+    "Genel",
+    "Şirket Raporları",
+    "Yurtiçi Piyasalar",
+    "Son Haberler",
+    "tahmin",
+    "Giyim"
+   ],
+   "link": "https://arastirma.isyatirim.com.tr/2026/12/02/mavi-is-3c26-kar-tahmini/",
+   "anahtar": "2e9a82aa029f6c78",
+   "ilk_gorulme": "2026-12-02T15:51+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "hedeffiyat.com.tr",
+   "teyit": "toplayici",
+   "kurum": "Deniz Yatırım",
+   "kademe": "B",
+   "grup": "yerli",
+   "tarih": "2026-12-02",
+   "tip": "hedef_fiyat",
+   "baslik": "Deniz Yatırım, KORDS - Kordsa için hedef fiyatını 4,81 TL'den 3,8 TL'ye düşürdü, tavsiyesini TUT olarak korudu",
+   "semboller": [
+    "KORDS"
+   ],
+   "hedef_tl": 3.8,
+   "tavsiye": "TUT",
+   "kurumun_belirttigi_onceki_hedef": 4.81,
+   "kurumun_belirttigi_yon": "ASAGI",
+   "potansiyel": "%62.39",
+   "link": "https://hedeffiyat.com.tr/hedef-fiyat/kordsa-teknik-tekstil-a%C5%9F-hedef-fiyat-2026-12244",
+   "anahtar": "2cdd04093862e2c0",
+   "ilk_gorulme": "2026-12-02T15:51+00:00",
+   "takip_setinde": false,
+   "revizyon": {
+    "yon": "YENI_KAYIT",
+    "onceki_hedef": null
+   }
+  },
+  {
+   "kaynak": "hedeffiyat.com.tr",
+   "teyit": "toplayici",
+   "kurum": "Vakıf Yatırım",
+   "kademe": "B",
+   "grup": "yerli",
+   "tarih": "2026-12-02",
+   "tip": "hedef_fiyat",
+   "baslik": "Vakıf Yatırım, TOASO - Tofaş için 406 TL hedef fiyatını korudu, tavsiyesini Endeks Üstü Getiri'den AL'a revize etti",
+   "semboller": [
+    "TOASO"
+   ],
+   "hedef_tl": 406.0,
+   "tavsiye": "Endeks Üstü Getiri",
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kurumun_belirttigi_yon": "AYNI",
+   "potansiyel": "%63.71",
+   "link": "https://hedeffiyat.com.tr/hedef-fiyat/tofa%C5%9F-t%C3%BCrk-otomobil-fabrikasi-a%C5%9F-hedef-fiyat-2026-12243",
+   "anahtar": "76e83640a8071944",
+   "ilk_gorulme": "2026-12-02T15:51+00:00",
+   "takip_setinde": true,
+   "revizyon": {
+    "yon": "YENI_KAYIT",
+    "onceki_hedef": null
+   }
+  },
+  {
+   "kaynak": "hedeffiyat.com.tr",
+   "teyit": "toplayici",
+   "kurum": "Vakıf Yatırım",
+   "kademe": "B",
+   "grup": "yerli",
+   "tarih": "2026-12-02",
+   "tip": "hedef_fiyat",
+   "baslik": "Vakıf Yatırım, FROTO - Ford Otomotiv için 124 TL hedef fiyatını korudu, tavsiyesini Endeks Üstü Getiri'den AL'a revize etti",
+   "semboller": [
+    "FROTO"
+   ],
+   "hedef_tl": 124.0,
+   "tavsiye": "Endeks Üstü Getiri",
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kurumun_belirttigi_yon": "AYNI",
+   "potansiyel": "%80.10",
+   "link": "https://hedeffiyat.com.tr/hedef-fiyat/ford-otomotiv-sanayi-a%C5%9F-hedef-fiyat-2026-12242",
+   "anahtar": "e1217c33cef51a06",
+   "ilk_gorulme": "2026-12-02T15:51+00:00",
+   "takip_setinde": true,
+   "revizyon": {
+    "yon": "YENI_KAYIT",
+    "onceki_hedef": null
+   }
+  },
+  {
+   "kaynak": "Google News",
+   "teyit": "ikincil",
+   "kurum": "Fitch",
+   "kademe": null,
+   "grup": "kredi_notu",
+   "tarih": "2026-12-02",
+   "tip": "diger",
+   "baslik": "Türkiye ekonomisi için 2027 alarmı: Fitch'ten peş peşe risk uyarıları geldi - Notbir",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVjFRVEVRblRwT2pTeG44SnNpSGR3eVh1ZVJXZ041Zi1PeDlBcFJmUzFCN2ZXVVA3eFhaOVM3alZKNTRjdHVzLTRyMzZ0UDlUY3ZBdHJpblAwX0ZBdDV2OExkTFN4VmM1RHBtbDFOMGlYa3lRaUJuemJaMW5Hc2ctVURXVTlPSUg0dEZ1V1k4NWJQSHB5eS04VnZ3YzI1NWxnX3djUDA5TQ?oc=5",
+   "sorgu": "Türkiye kredi notu Moody's OR Fitch OR S&P",
+   "anahtar": "fc974205f1f167bf",
+   "ilk_gorulme": "2026-12-02T15:51+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "Google News",
+   "teyit": "ikincil",
+   "kurum": "Fitch",
+   "kademe": null,
+   "grup": "kredi_notu",
+   "tarih": "2026-12-02",
+   "tip": "diger",
+   "baslik": "Fitch’ten Türkiye için 2027 öngörüsü - www.borsagundem.com.tr",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYc3RGWVhyVmF3TDlLWXNZTWhsbjhMTkFsLWltUTVLckgzWUNuLUNPUll2M1pWYnZZcm9LUE83Y1lLcjJ1dm9iS1plUFRXQnU5N2NSRE5tV3VqdE9tdUQ3N3lybXo4czFCQXZNOG5pZ3FwVC1G?oc=5",
+   "sorgu": "Türkiye kredi notu Moody's OR Fitch OR S&P",
+   "anahtar": "4c818a7a598c6add",
+   "ilk_gorulme": "2026-12-02T15:51+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "Google News",
+   "teyit": "ikincil",
+   "kurum": "BlackRock",
+   "kademe": null,
+   "grup": "yabanci",
+   "tarih": "2026-12-02",
+   "tip": "kuresel_gorunum",
+   "baslik": "BlackRock 2027 Outlook Warns State Grid Rules and Cost Fights Govern AI Data Center Pace - CASRAI",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV1NtLWMxQjFrTEdIMkRHQy1Zd2VIYmxQVXhFMzBXSElfZEhMNkZBWV9fU0xVSTVwdkc3a1ZkSjNpNnNXUEtOdlpjdW5OY3BiLTZlRURZVDFKNGR3alpIeGVWajh4dGZtLWQyeE83WkZSQWZRNUdTeXpERjVlLWhaQWtwMXNYZ2c?oc=5",
+   "sorgu": "outlook 2027 UBS OR \"Morgan Stanley\" OR \"Goldman Sachs\" OR \"JPMorgan\" OR BlackRock",
+   "anahtar": "268de618be07337f",
+   "ilk_gorulme": "2026-12-02T15:51+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
   {
    "kaynak": "Google News",
    "teyit": "ikincil",
@@ -5082,6 +5273,60 @@
    "sorgu": "2027 görünüm raporu yatırım bankası",
    "anahtar": "683f688299c271da",
    "ilk_gorulme": "2026-11-25T09:51+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "ING THINK - son yayınlar",
+   "teyit": "birincil",
+   "kurum": "ING",
+   "kademe": null,
+   "grup": "yabanci",
+   "tarih": null,
+   "tip": "kurum_yayini",
+   "baslik": "Today, 07:40 FX Daily: Yen is back in intervention territory Front-end USD yields continue to weigh on low yielders",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "link": "https://think.ing.com/articles/fx-daily-yen-is-back-in-intervention-territory/",
+   "anahtar": "a0cdae6624f83990",
+   "ilk_gorulme": "2026-12-02T15:51+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "ING THINK - son yayınlar",
+   "teyit": "birincil",
+   "kurum": "ING",
+   "kademe": null,
+   "grup": "yabanci",
+   "tarih": null,
+   "tip": "kurum_yayini",
+   "baslik": "Poland 30 November Investment supports growth in Poland as cheaper fuel drags inflation lower There are disinflationary signs from the Polish economy",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "link": "https://think.ing.com/articles/poland-investment-props-up-growth-as-cheaper-fuel-drags-inflation-lower/",
+   "anahtar": "504e06445ea439e8",
+   "ilk_gorulme": "2026-12-02T15:51+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "ING THINK - son yayınlar",
+   "teyit": "birincil",
+   "kurum": "ING",
+   "kademe": null,
+   "grup": "yabanci",
+   "tarih": null,
+   "tip": "kurum_yayini",
+   "baslik": "Spain 30 November Spain’s election changes the politics, but not the economic outlook Spain’s election may reshape politics, while leaving the near-term economic outlook largely unchanged",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "link": "https://think.ing.com/articles/spains-election-results-change-the-politics-more-than-the-economic-outlook/",
+   "anahtar": "ddbf97b2ab202a3d",
+   "ilk_gorulme": "2026-12-02T15:51+00:00",
    "takip_setinde": false,
    "revizyon": null
   },
