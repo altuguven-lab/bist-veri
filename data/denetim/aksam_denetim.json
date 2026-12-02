@@ -1,0 +1,712 @@
+{
+ "uretim_utc": "2026-12-02T17:04:41.356443+00:00",
+ "uretim_tr": "2026-12-02 20:04",
+ "denetlenen_gun": "2026-12-02",
+ "not": "Yalniz okur. Salt veri, tavsiye degildir.",
+ "calisma_sayisi": 133,
+ "cf_slotlari": [
+  {
+   "slot_utc": "05:00",
+   "slot_tr": "08:00",
+   "tur": "kap_bildirim_tetikle",
+   "workflow": [
+    "KAP Bildirim Guncelle"
+   ],
+   "baslangic_tr": "08:01",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46814005767"
+  },
+  {
+   "slot_utc": "05:20",
+   "slot_tr": "08:20",
+   "tur": "kuresel_asya",
+   "workflow": [
+    "Kuresel Gosterge"
+   ],
+   "baslangic_tr": "08:21",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46816458389"
+  },
+  {
+   "slot_utc": "05:20",
+   "slot_tr": "08:20",
+   "tur": "arastirma_tetikle",
+   "workflow": [
+    "Arastirma Akisi"
+   ],
+   "baslangic_tr": "08:21",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46816458240"
+  },
+  {
+   "slot_utc": "05:20",
+   "slot_tr": "08:20",
+   "tur": "tcmb_yayin_tetikle",
+   "workflow": [
+    "TCMB Yayin Takibi"
+   ],
+   "baslangic_tr": "08:21",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46816457990"
+  },
+  {
+   "slot_utc": "05:30",
+   "slot_tr": "08:30",
+   "tur": "bilanco_tetikle",
+   "workflow": [
+    "Bilanco Takvimi"
+   ],
+   "baslangic_tr": "08:31",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46817676727"
+  },
+  {
+   "slot_utc": "06:00",
+   "slot_tr": "09:00",
+   "tur": "sabah_veri_tetikle",
+   "workflow": [
+    "Sabah Veri Paketi"
+   ],
+   "baslangic_tr": "09:01",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46821371973"
+  },
+  {
+   "slot_utc": "06:02",
+   "slot_tr": "09:02",
+   "tur": "kap_pdf_tetikle",
+   "workflow": [
+    "KAP PDF Ozet"
+   ],
+   "baslangic_tr": "09:03",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46821624265"
+  },
+  {
+   "slot_utc": "06:04",
+   "slot_tr": "09:04",
+   "tur": "risk_saglik_tetikle",
+   "workflow": [
+    "Risk ve Saglik Paketi"
+   ],
+   "baslangic_tr": "09:05",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46821870838"
+  },
+  {
+   "slot_utc": "06:10",
+   "slot_tr": "09:10",
+   "tur": "h6_golge_tetikle",
+   "workflow": [
+    "H6 Golge Izleme"
+   ],
+   "baslangic_tr": "09:11",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46822645624"
+  },
+  {
+   "slot_utc": "06:16",
+   "slot_tr": "09:16",
+   "tur": "aciga_satis_tetikle",
+   "workflow": [
+    "Açığa Satış Topla"
+   ],
+   "baslangic_tr": "09:17",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46823430891"
+  },
+  {
+   "slot_utc": "06:20",
+   "slot_tr": "09:20",
+   "tur": "gunluk_gozlem_tetikle",
+   "workflow": [
+    "Gunluk Gozlem Cetveli"
+   ],
+   "baslangic_tr": "09:21",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46823938135"
+  },
+  {
+   "slot_utc": "06:20",
+   "slot_tr": "09:20",
+   "tur": "kopru_sessizlik_tetikle",
+   "workflow": [
+    "Kopru Sessizlik Izleyici"
+   ],
+   "baslangic_tr": "09:21",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46823938976"
+  },
+  {
+   "slot_utc": "06:24",
+   "slot_tr": "09:24",
+   "tur": "viop_hisse_tetikle",
+   "workflow": [
+    "VIOP Hisse Vadeli Özet"
+   ],
+   "baslangic_tr": "09:25",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46824455779"
+  },
+  {
+   "slot_utc": "07:00",
+   "slot_tr": "10:00",
+   "tur": "tcmb_evds_tetikle",
+   "workflow": [
+    "TCMB EVDS Veri"
+   ],
+   "baslangic_tr": "10:01",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46829206808"
+  },
+  {
+   "slot_utc": "07:20",
+   "slot_tr": "10:20",
+   "tur": "tcmb_yayin_tetikle",
+   "workflow": [
+    "TCMB Yayin Takibi"
+   ],
+   "baslangic_tr": "10:21",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46831917647"
+  },
+  {
+   "slot_utc": "07:20",
+   "slot_tr": "10:20",
+   "tur": "yabanci_oran_tetikle",
+   "workflow": [
+    "Yabanci Oran Arsiv"
+   ],
+   "baslangic_tr": "10:21",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46831919144"
+  },
+  {
+   "slot_utc": "09:20",
+   "slot_tr": "12:20",
+   "tur": "kuresel_avrupa",
+   "workflow": [
+    "Kuresel Gosterge"
+   ],
+   "baslangic_tr": "12:21",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46850094966"
+  },
+  {
+   "slot_utc": "09:50",
+   "slot_tr": "12:50",
+   "tur": "arastirma_tetikle",
+   "workflow": [
+    "Arastirma Akisi"
+   ],
+   "baslangic_tr": "12:51",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46855155250"
+  },
+  {
+   "slot_utc": "09:56",
+   "slot_tr": "12:56",
+   "tur": "kap_pdf_tetikle",
+   "workflow": [
+    "KAP PDF Ozet"
+   ],
+   "baslangic_tr": "12:57",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46856164090"
+  },
+  {
+   "slot_utc": "10:18",
+   "slot_tr": "13:18",
+   "tur": "tv_arsiv_tetikle",
+   "workflow": [
+    "TV Arsiv Birlestir"
+   ],
+   "baslangic_tr": "13:19",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46859899624"
+  },
+  {
+   "slot_utc": "11:36",
+   "slot_tr": "14:36",
+   "tur": "risk_saglik_tetikle",
+   "workflow": [
+    "Risk ve Saglik Paketi"
+   ],
+   "baslangic_tr": "14:37",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46872964968"
+  },
+  {
+   "slot_utc": "11:50",
+   "slot_tr": "14:50",
+   "tur": "tcmb_yayin_tetikle",
+   "workflow": [
+    "TCMB Yayin Takibi"
+   ],
+   "baslangic_tr": "14:51",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46875254011"
+  },
+  {
+   "slot_utc": "13:16",
+   "slot_tr": "16:16",
+   "tur": "makro_tetikle",
+   "workflow": [
+    "Makro Akim Reel"
+   ],
+   "baslangic_tr": "16:17",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46889832970"
+  },
+  {
+   "slot_utc": "14:20",
+   "slot_tr": "17:20",
+   "tur": "tcmb_yayin_tetikle",
+   "workflow": [
+    "TCMB Yayin Takibi"
+   ],
+   "baslangic_tr": "17:21",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46901564007"
+  },
+  {
+   "slot_utc": "14:50",
+   "slot_tr": "17:50",
+   "tur": "kuresel_amerika",
+   "workflow": [
+    "Kuresel Gosterge"
+   ],
+   "baslangic_tr": "17:51",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46907426689"
+  },
+  {
+   "slot_utc": "15:20",
+   "slot_tr": "18:20",
+   "tur": "bist_resmi_tetikle",
+   "workflow": [
+    "BIST Resmi Veri"
+   ],
+   "baslangic_tr": "18:21",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46913493046"
+  },
+  {
+   "slot_utc": "15:20",
+   "slot_tr": "18:20",
+   "tur": "seans_kapanisi_tetikle",
+   "workflow": [
+    "Seans Kapanisi Paketi"
+   ],
+   "baslangic_tr": "18:21",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46913510172"
+  },
+  {
+   "slot_utc": "15:26",
+   "slot_tr": "18:26",
+   "tur": "dusuk_teyit_tetikle",
+   "workflow": [
+    "Dusuk Teyit x Yuksek Hareket Gozlem"
+   ],
+   "baslangic_tr": "18:27",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46914715114"
+  },
+  {
+   "slot_utc": "15:30",
+   "slot_tr": "18:30",
+   "tur": "kopru_sessizlik_tetikle",
+   "workflow": [
+    "Kopru Sessizlik Izleyici"
+   ],
+   "baslangic_tr": "18:31",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46915538588"
+  },
+  {
+   "slot_utc": "15:44",
+   "slot_tr": "18:44",
+   "tur": "risk_saglik_tetikle",
+   "workflow": [
+    "Risk ve Saglik Paketi"
+   ],
+   "baslangic_tr": "18:45",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46918388640"
+  },
+  {
+   "slot_utc": "15:50",
+   "slot_tr": "18:50",
+   "tur": "arastirma_tetikle",
+   "workflow": [
+    "Arastirma Akisi"
+   ],
+   "baslangic_tr": "18:51",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46919616972"
+  },
+  {
+   "slot_utc": "15:56",
+   "slot_tr": "18:56",
+   "tur": "kap_pdf_tetikle",
+   "workflow": [
+    "KAP PDF Ozet"
+   ],
+   "baslangic_tr": "18:57",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46920842212"
+  },
+  {
+   "slot_utc": "16:18",
+   "slot_tr": "19:18",
+   "tur": "tv_arsiv_tetikle",
+   "workflow": [
+    "TV Arsiv Birlestir"
+   ],
+   "baslangic_tr": "19:22",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46924916023"
+  },
+  {
+   "slot_utc": "16:20",
+   "slot_tr": "19:20",
+   "tur": "veri_arsivi_tetikle",
+   "workflow": [
+    "Veri Arsivi Gunluk"
+   ],
+   "durum": "EKSIK"
+  },
+  {
+   "slot_utc": "16:30",
+   "slot_tr": "19:30",
+   "tur": "bist_resmi_tetikle",
+   "workflow": [
+    "BIST Resmi Veri"
+   ],
+   "durum": "EKSIK"
+  },
+  {
+   "slot_utc": "16:30",
+   "slot_tr": "19:30",
+   "tur": "ip8_arsiv_tetikle",
+   "workflow": [
+    "IP8 gunluk sinyal arsivi"
+   ],
+   "durum": "EKSIK"
+  },
+  {
+   "slot_utc": "16:32",
+   "slot_tr": "19:32",
+   "tur": "sqz_tetikle",
+   "workflow": [
+    "SQZ Skoru (VIOP Sikisma Radari)"
+   ],
+   "durum": "EKSIK"
+  },
+  {
+   "slot_utc": "16:34",
+   "slot_tr": "19:34",
+   "tur": "viop_hisse_tetikle",
+   "workflow": [
+    "VIOP Hisse Vadeli Özet"
+   ],
+   "durum": "EKSIK"
+  },
+  {
+   "slot_utc": "16:40",
+   "slot_tr": "19:40",
+   "tur": "alarm_karne_tetikle",
+   "workflow": [
+    "Alarm Karnesi"
+   ],
+   "durum": "EKSIK"
+  },
+  {
+   "slot_utc": "16:42",
+   "slot_tr": "19:42",
+   "tur": "aciga_satis_tetikle",
+   "workflow": [
+    "Açığa Satış Topla"
+   ],
+   "durum": "EKSIK"
+  },
+  {
+   "slot_utc": "16:50",
+   "slot_tr": "19:50",
+   "tur": "kopru_sessizlik_tetikle",
+   "workflow": [
+    "Kopru Sessizlik Izleyici"
+   ],
+   "durum": "EKSIK"
+  },
+  {
+   "slot_utc": "16:56",
+   "slot_tr": "19:56",
+   "tur": "aksam_denetim_tetikle",
+   "workflow": [
+    "Aksam Denetimi"
+   ],
+   "durum": "EKSIK"
+  },
+  {
+   "slot_utc": "17:10",
+   "slot_tr": "20:10",
+   "tur": "h5_filtre_tetikle",
+   "workflow": [
+    "H5 Alarm Filtresi"
+   ],
+   "durum": "BEKLIYOR"
+  },
+  {
+   "slot_utc": "17:30",
+   "slot_tr": "20:30",
+   "tur": "konsensus_tetikle",
+   "workflow": [
+    "Konsensus Topla"
+   ],
+   "durum": "BEKLIYOR"
+  }
+ ],
+ "cf_ozet": {
+  "BEKLIYOR": 2,
+  "EKSIK": 9,
+  "OK": 33
+ },
+ "basarisiz": [
+  {
+   "workflow": "TCMB Yayin Takibi",
+   "event": "schedule",
+   "saat_tr": "12:27",
+   "adim": "topla / Topla",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/46851134562"
+  }
+ ],
+ "schedule_ve_workflow_run": {
+  "Alarm Karnesi (schedule)": 1,
+  "Arastirma Akisi (schedule)": 3,
+  "Açığa Satış Topla (schedule)": 2,
+  "BIST Resmi Veri (schedule)": 1,
+  "BIST Veri Guncelleme (schedule)": 1,
+  "Bilanco Takvimi (schedule)": 1,
+  "Dusuk Teyit x Yuksek Hareket Gozlem (schedule)": 1,
+  "Gunluk Gozlem Cetveli (schedule)": 1,
+  "H4 Golge Izleme (schedule)": 1,
+  "H5 Alarm Filtresi (schedule)": 1,
+  "H6 Golge Izleme (schedule)": 1,
+  "Haber Akisi Guncelle (schedule)": 1,
+  "IP8 gunluk sinyal arsivi (schedule)": 1,
+  "KAP Bildirim Guncelle (schedule)": 1,
+  "KAP PDF Ozet (schedule)": 1,
+  "Konsensus Topla (schedule)": 1,
+  "Kopru Sessizlik Izleyici (schedule)": 3,
+  "Kuresel Gosterge (schedule)": 3,
+  "Kurum Taramasi (schedule)": 2,
+  "Makro Akim Reel (schedule)": 1,
+  "Makro Guncel Durum (workflow_run)": 4,
+  "Risk ve Saglik Paketi (schedule)": 1,
+  "SQZ Skoru (VIOP Sikisma Radari) (schedule)": 1,
+  "Sabah Veri Paketi (schedule)": 1,
+  "Seans Kapanisi Paketi (schedule)": 1,
+  "TCMB EVDS Veri (schedule)": 1,
+  "TCMB EVDS Veri (workflow_run)": 2,
+  "TCMB Yayin Takibi (schedule)": 3,
+  "TV Arsiv Birlestir (schedule)": 1,
+  "VIOP Hisse Vadeli Özet (schedule)": 2,
+  "Veri Arsivi Gunluk (schedule)": 1,
+  "Veri Arsivi Haber (schedule)": 2,
+  "Yabanci Oran Arsiv (schedule)": 1
+ },
+ "kopru_commitleri": {
+  "pipedream_tv_sinyal": 132,
+  "cloudflare_tv_sinyal": 0,
+  "cloudflare_kayit": 0,
+  "piyasa_gunluk_cf": 1,
+  "toplam_commit": 305
+ },
+ "gunluk_ozet_kapsama": {
+  "durum": "TAM",
+  "beklenen": 32,
+  "gelen": 32,
+  "eksik": [],
+  "ana_surum": "v163.2",
+  "denetim_tr": "02.12 18:31"
+ },
+ "alarm_sayimi": {
+  "tarih": "2026-12-02",
+  "toplam": 124,
+  "sinyal": {
+   "P3_SKOR_AL": 7,
+   "P4_HAZIRLIK": 31,
+   "P3_HACIM_BEKLE": 32,
+   "P2_ADAY": 3,
+   "TASIMA": 3,
+   "P3_RADAR": 14,
+   "IC_STOP": 9,
+   "SEKTOR_ROTASYONU": 24,
+   "P2_DIP_DONUS": 1
+  },
+  "sinyal_karar": {
+   "P3_SKOR_AL / ADAY AL": 7,
+   "P4_HAZIRLIK / PAS GEC": 22,
+   "P3_HACIM_BEKLE / PAS GEC": 17,
+   "P2_ADAY / ADAY AL": 3,
+   "P4_HAZIRLIK / IZLE": 9,
+   "TASIMA / ERKEN AL": 1,
+   "P3_HACIM_BEKLE / IZLE": 8,
+   "P3_RADAR / ADAY AL": 11,
+   "TASIMA / AL": 2,
+   "P3_RADAR / IZLE": 3,
+   "IC_STOP / PAS GEC": 7,
+   "IC_STOP / IZLE": 1,
+   "P3_HACIM_BEKLE / ERKEN AL": 1,
+   "SEKTOR_ROTASYONU / PAS GEC": 18,
+   "SEKTOR_ROTASYONU / ERKEN AL": 1,
+   "P3_HACIM_BEKLE / ADAY AL": 6,
+   "SEKTOR_ROTASYONU / AL": 1,
+   "SEKTOR_ROTASYONU / ADAY AL": 3,
+   "SEKTOR_ROTASYONU / IZLE": 1,
+   "IC_STOP / TEYITLI AL": 1,
+   "P2_DIP_DONUS / PAS GEC": 1
+  },
+  "gunluk_ozet": 32
+ },
+ "portfoy": {
+  "son_guncelleme_utc": "2026-08-26T06:50:00.787081+00:00",
+  "yas_gun": 98,
+  "uyari": "7 gunden eski"
+ },
+ "hazirlik": {
+  "bayat_ya_da_yok": [],
+  "acik_celiskiler": [],
+  "erisilemeyen": [
+   {
+    "kaynak": "kurum_taramasi/kontrol_edilemeyen",
+    "neden": "takvim: 2026-12-02 ABD ADP istihdam (Kasim) - birincil kaynakla teyit edilmedi"
+   },
+   {
+    "kaynak": "kurum_taramasi/kontrol_edilemeyen",
+    "neden": "takvim: 2026-12-03 TUIK TUFE ve Yi-UFE (Kasim) - birincil kaynakla teyit edilmedi"
+   },
+   {
+    "kaynak": "kurum_taramasi/kontrol_edilemeyen",
+    "neden": "takvim: 2026-12-03 TUIK TUFE (tahmini tarih) - birincil kaynakla teyit edilmedi"
+   },
+   {
+    "kaynak": "kurum_taramasi/kontrol_edilemeyen",
+    "neden": "takvim: 2026-12-03 ABD ISM Hizmet PMI (Kasim) - birincil kaynakla teyit edilmedi"
+   },
+   {
+    "kaynak": "bilanco EKGYO 2026Q3",
+    "neden": "yasal son tarih 2026-11-09 gecti, KAP arsivinde aciklama yok"
+   },
+   {
+    "kaynak": "TÜİK takvimi (Actions)",
+    "neden": "durum KESIF (ayristirici kesif asamasinda)"
+   }
+  ],
+  "hedef_fiyat_tuhaf": [
+   {
+    "sembol": "DOAS",
+    "kurum": "Gedik Yatırım",
+    "tarih": "2026-12-02",
+    "hedef_tl": 257.9,
+    "kapanis": 115.6,
+    "kapanis_tarihi": "2026-12-02",
+    "oran": 2.23,
+    "link": "https://hedeffiyat.com.tr/hedef-fiyat/do%C4%9Fu%C5%9F-otomotiv-servis-ve-ticaret-a%C5%9F-hedef-fiyat-2026-12108"
+   },
+   {
+    "sembol": "FROTO",
+    "kurum": "Gedik Yatırım",
+    "tarih": "2026-12-02",
+    "hedef_tl": 166.4,
+    "kapanis": 68.85,
+    "kapanis_tarihi": "2026-12-02",
+    "oran": 2.42,
+    "link": "https://hedeffiyat.com.tr/hedef-fiyat/ford-otomotiv-sanayi-a%C5%9F-hedef-fiyat-2026-11533"
+   },
+   {
+    "sembol": "SOKM",
+    "kurum": "Garanti BBVA Yatırım",
+    "tarih": "2026-11-30",
+    "hedef_tl": 90.0,
+    "kapanis": 36.66,
+    "kapanis_tarihi": "2026-12-02",
+    "oran": 2.45,
+    "link": "https://hedeffiyat.com.tr/hedef-fiyat/sok-marketler-ticaret-hedef-fiyat-2026-12221"
+   },
+   {
+    "sembol": "LMKDC",
+    "kurum": "Garanti BBVA Yatırım",
+    "tarih": "2026-11-30",
+    "hedef_tl": 56.0,
+    "kapanis": 20.86,
+    "kapanis_tarihi": "2026-12-02",
+    "oran": 2.68,
+    "link": "https://hedeffiyat.com.tr/hedef-fiyat/limak-dogu-anadolu-cimento-hedef-fiyat-2026-12217"
+   },
+   {
+    "sembol": "EKGYO",
+    "kurum": "Garanti BBVA Yatırım",
+    "tarih": "2026-11-30",
+    "hedef_tl": 42.0,
+    "kapanis": 15.86,
+    "kapanis_tarihi": "2026-12-02",
+    "oran": 2.65,
+    "link": "https://hedeffiyat.com.tr/hedef-fiyat/emlak-konut-gyo-hedef-fiyat-2026-12205"
+   },
+   {
+    "sembol": "RGYAS",
+    "kurum": "Garanti BBVA Yatırım",
+    "tarih": "2026-11-30",
+    "hedef_tl": 398.0,
+    "kapanis": 155.6,
+    "kapanis_tarihi": "2026-12-02",
+    "oran": 2.56,
+    "link": "https://hedeffiyat.com.tr/hedef-fiyat/r%C3%B6nesans-gayrimenkul-yatirim-a%C5%9F-hedef-fiyat-2026-12203"
+   }
+  ],
+  "bilanco_son_tarihi_gecmis": [
+   {
+    "sembol": "EKGYO",
+    "donem": "2026Q3",
+    "son_tarih": "2026-11-09",
+    "not": "KAP arsivinde bildirim yok - KAP'ta elle kontrol edilmeli"
+   }
+  ]
+ }
+}
