@@ -144,7 +144,10 @@ def p2(alarm, C, O, takvim, gf, bas, son, sektor, sadece_al=False):
         for s in [s for s, p in poz.items() if i - p["i"] + 1 >= ZAMAN_STOPU and np.isfinite(C[s].iat[i])]:
             kapat(s, C[s].iat[i], i, "zaman_stopu")
         # 3) degerleme ve nakit faizi
-        deger = nakit + sum(p["adet"] * (C[s].iat[i] if np.isfinite(C[s].iat[i]) else p["fiyat"]) for s, p in poz.items())
+        for s, p in poz.items():                 # 02.12 (paket70): fiyatsiz gunde giris fiyati yerine son bilinen kapanis
+            if np.isfinite(C[s].iat[i]):
+                p["son"] = C[s].iat[i]
+        deger = nakit + sum(p["adet"] * p.get("son", p["fiyat"]) for s, p in poz.items())
         nav.append(deger)
         nakit *= 1 + gf.iat[i]
         # 4) bugunun alarmlari -> yarinin acilisi
@@ -196,9 +199,15 @@ def p3(secimler, C, O, takvim, gf, bas, son):
         if j < len(takvim):
             hedefler[j] = {s: float(k["agirlik_hisse_basi"]) for s in k["secilen"]}
     nakit, adet, nav, devir = 1.0, {}, [], 0.0
+    son_fiyat = {}     # 02.12 (paket70): fiyati olmayan gun (tatil/kesinti, ör. 09-12.04.2024, 08-14.02.2023) son bilinen kapanisla degerlenir
+    for s_ in {s for k in secimler for s in k["secilen"]}:
+        if s_ in C:
+            onceki = C[s_].iloc[:bas + 1].dropna()
+            if len(onceki):
+                son_fiyat[s_] = float(onceki.iat[-1])
     for i in range(bas, son + 1):
         if i in hedefler:
-            fiy = {s: O[s].iat[i] if s in O and np.isfinite(O[s].iat[i]) else (C[s].iat[i - 1] if s in C else np.nan)
+            fiy = {s: O[s].iat[i] if s in O and np.isfinite(O[s].iat[i]) else son_fiyat.get(s, np.nan)
                    for s in set(adet) | set(hedefler[i])}
             deger = nakit + sum(a * fiy[s] for s, a in adet.items() if np.isfinite(fiy[s]))
             for s in set(adet) | set(hedefler[i]):
@@ -210,7 +219,10 @@ def p3(secimler, C, O, takvim, gf, bas, son):
                 devir += abs(fark) / deger
                 adet[s] = hedef_tutar / fiy[s]
             adet = {s: a for s, a in adet.items() if a > 0}
-        deger = nakit + sum(a * (C[s].iat[i] if np.isfinite(C[s].iat[i]) else 0.0) for s, a in adet.items())
+        for s in adet:
+            if np.isfinite(C[s].iat[i]):
+                son_fiyat[s] = float(C[s].iat[i])
+        deger = nakit + sum(a * son_fiyat.get(s, 0.0) for s, a in adet.items())
         nav.append(deger)
         nakit *= 1 + gf.iat[i]
     return pd.Series(nav, index=takvim[bas:son + 1]), round(devir, 3)
