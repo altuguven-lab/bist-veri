@@ -1,0 +1,77 @@
+# ASAMALI GERIYE TEST - SALT OLCUM, KESIF, TAVSIYE DEGILDIR. (03.12.2026, paket77)
+# Kurallar ON_KAYIT_ASAMALI.md'de. Yalniz on kayit ONAYLANDI ise ve ELLE calisir. Asamalar sirayla (1, 2, 3) calistirilir.
+name: Geriye Asamali
+on:
+  workflow_dispatch:
+    inputs:
+      asama:
+        description: "Asama (1: tam sistem + XU030 + oran + maliyet + duzeltme | 2: literatur faktorleri | 3: bagimsiz donem 2016-2021)"
+        default: "1"
+        type: choice
+        options: ["1", "2", "3"]
+      plasebo_n:
+        description: "Plasebo simulasyon sayisi (on kayit: 1000)"
+        default: "1000"
+permissions:
+  contents: write
+concurrency:
+  group: h-testleri
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0            # asama 1E: data/temel gecmis surumleri (duzeltme kontrolu)
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: On kayit onayli mi
+        id: onay
+        run: |
+          if grep -q '^\*\*Durum:\*\* ONAYLANDI' ON_KAYIT_ASAMALI.md; then echo "ok=1" >> "$GITHUB_OUTPUT"; else echo "ON_KAYIT_ASAMALI.md onayli degil (TASLAK); calismiyor."; fi
+      - if: steps.onay.outputs.ok == '1'
+        run: pip install yfinance==0.2.66 pandas numpy PyYAML==6.0.2
+      - name: Nokta-zaman uyelerin mali tablolari (data/temel_genis; commit EDILMEZ)
+        if: steps.onay.outputs.ok == '1'
+        env:
+          ASAMA: ${{ github.event.inputs.asama }}
+        run: |
+          python - <<'PY'
+          import json, os
+          bas = "2016-01-01" if os.environ["ASAMA"] == "3" else "2021-01-01"
+          u = json.load(open("data/endeks_uyelik/donemsel.json", encoding="utf-8"))["uyelik"]
+          tum = {s for k, v in u.items() if ((not k.startswith("ONCESI") and k >= bas) or (bas < "2017" and k.startswith("ONCESI"))) for e in ("XU100", "XU030") for s in v.get(e, [])}
+          tum |= {l.split("#")[0].strip().upper() for l in open("config/bist100_uyeler.txt", encoding="utf-8") if l.split("#")[0].strip()}
+          open("/tmp/semboller.txt", "w").write("\n".join(sorted(tum)) + "\n")
+          print(len(tum), "sembol")
+          PY
+          if [ "$ASAMA" = "3" ]; then YIL=2012; else YIL=2020; fi
+          EVREN=LISTE SEMBOL_DOSYA=/tmp/semboller.txt KESIF=0 BASLANGIC_YIL=$YIL TUM_KALEM=1 TEMEL_CIKTI=data/temel_genis \
+            python temel_veri_topla.py | tail -3 || true
+          ls data/temel_genis | wc -l
+      - name: Calistir
+        if: steps.onay.outputs.ok == '1'
+        env:
+          TCMB_EVDS_API_KEY: ${{ secrets.TCMB_EVDS_API_KEY }}
+          PLASEBO_N: ${{ github.event.inputs.plasebo_n }}
+          ASAMA: ${{ github.event.inputs.asama }}
+          TEMEL_DIZIN: data/temel_genis
+        run: python geriye_asamali.py
+      - name: Commit (yalniz sonuc)
+        if: always() && steps.onay.outputs.ok == '1'
+        run: |
+          git config user.name "h-test-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/geriye_asamali
+          git diff --staged --quiet && exit 0
+          git commit -m "Geriye asamali asama ${{ github.event.inputs.asama }} $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
+          git stash -u || true
+          for i in 1 2 3 4 5; do
+            if git push; then exit 0; fi
+            sleep $(( (RANDOM % 8) + 3 ))
+            git pull --rebase origin main
+          done
+          exit 1
