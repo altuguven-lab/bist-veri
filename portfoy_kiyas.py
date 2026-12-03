@@ -33,13 +33,28 @@ PLASEBO_TOHUM = 20261202
 PLASEBO_P = 0.05
 
 
+def onay_satiri_var(metin):
+    """03.12 (paket72): yalniz satir BASINDA "**Durum:** ONAYLANDI" varsa onaylidir (TASLAK satirindaki
+    `**Durum:** ONAYLANDI` aciklamasi sayilmaz; is akisindaki grep '^\\*\\*Durum:\\*\\* ONAYLANDI' ile ayni kural)."""
+    return any(l.startswith("**Durum:** ONAYLANDI") for l in metin.splitlines())
+
+
 def kayit_tarihi():
-    """Ön kayıtta "**Durum:** ONAYLANDI" satırının ilk eklendiği commit'in tarihi (bağlayıcı dönemin başlangıcı).
-    Bulunamazsa None -> ileri dönem hesaplanmaz. fetch-depth: 0 gerekir."""
+    """On kayitta satir basinda "**Durum:** ONAYLANDI" bulunan ILK commit'in tarihi (baglayici donemin baslangici).
+    03.12 (paket72) duzeltmesi: eski surum `git log -S` kullaniyordu; TASLAK satiri da bu metni (ters tirnak icinde)
+    icerdigi icin dosyanin olusturuldugu commit'i buluyordu (02.12) ve onay yokken bile tarih donuyordu.
+    Bulunamazsa None -> ileri donem hesaplanmaz. fetch-depth: 0 gerekir."""
     try:
-        c = subprocess.run(["git", "log", "-S", "**Durum:** ONAYLANDI", "--reverse", "--format=%cs", "--", ON_KAYIT],
-                           capture_output=True, text=True, timeout=20).stdout.split()
-        return c[0] if c else None
+        satirlar = subprocess.run(["git", "log", "--reverse", "--format=%H %cs", "--", ON_KAYIT],
+                                  capture_output=True, text=True, timeout=30).stdout.split("\n")
+        for satir in satirlar:
+            if not satir.strip():
+                continue
+            h, tarih = satir.split()
+            icerik = subprocess.run(["git", "show", f"{h}:{ON_KAYIT}"], capture_output=True, text=True, timeout=20).stdout
+            if onay_satiri_var(icerik):
+                return tarih
+        return None
     except Exception:
         return None
 
@@ -318,7 +333,9 @@ def calistir(xu, C, O, alarm, kararlar, sektor, bas_tarih, son_tarih=None, plase
         if plasebo_n:
             pl[ad] = plasebo(alarm, C, O, takvim, gf, bas, son, sektor, navs[ad], sadece, n=plasebo_n)
     # 02.12 (paket66): P3 faktor portfoyu - yalniz donem icinde secim kaydi varsa (gecmis donemde kayit yok)
-    sec = [k for k in (secimler or []) if bas_tarih <= k["fiyat_tarihi"] and (son_tarih is None or k["fiyat_tarihi"] <= son_tarih)]
+    # 03.12 (paket72): kayit gunu (bas'tan onceki islem gunu) kapanisindaki secim de donem icindedir: ertesi acilista (bas) dengelenir.
+    ilk_kayit = str(takvim[max(bas - 1, 0)].date())
+    sec = [k for k in (secimler or []) if ilk_kayit <= k["fiyat_tarihi"] and (son_tarih is None or k["fiyat_tarihi"] <= son_tarih)]
     if sec:
         navs["P3"], devir = p3(sec, C, O, takvim, gf, bas, son)
         islemler["P3"] = pd.DataFrame({"dengeleme": [k["fiyat_tarihi"] for k in sec]})
@@ -327,7 +344,7 @@ def calistir(xu, C, O, alarm, kararlar, sektor, bas_tarih, son_tarih=None, plase
     # 03.12 (paket71): IKINCIL olcum P3_E100 (BIST 100 evreni; ayri secim kaydi, ayri fiyat paneli)
     if ek and ek.get("secimler"):
         C1, O1 = ek["C"].reindex(takvim), ek["O"].reindex(takvim)
-        sec1 = [k for k in ek["secimler"] if bas_tarih <= k["fiyat_tarihi"] and (son_tarih is None or k["fiyat_tarihi"] <= son_tarih)]
+        sec1 = [k for k in ek["secimler"] if ilk_kayit <= k["fiyat_tarihi"] and (son_tarih is None or k["fiyat_tarihi"] <= son_tarih)]
         if sec1:
             navs["P3_E100"], _ = p3(sec1, C1, O1, takvim, gf, bas, son)
             islemler["P3_E100"] = pd.DataFrame({"dengeleme": [k["fiyat_tarihi"] for k in sec1]})
