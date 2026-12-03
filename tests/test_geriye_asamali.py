@@ -130,3 +130,23 @@ def test_endeks_oranli_sabit_oran_nakit():
     gf = pd.Series(0.0, index=gun)
     nav0 = g.endeks_oranli(xu, gun, gf, 0, 59, {str(gun[0].date()): 0.0})
     assert abs(nav0.iat[-1] - 1.0) < 1e-12
+
+
+def test_evds_parcali_1000_siniri(monkeypatch):
+    """EVDS tek istekte son ~1000 gozlemi verir; parcali cekim butun araligi kapsamali (paket77b)."""
+    import makro_akim_reel
+
+    def sahte_cek(seri, bas, bit, anahtar):
+        gunler = pd.bdate_range(bas, bit)[-1000:]
+        return [{"tarih": x.strftime("%d-%m-%Y"), "deger": 10.0} for x in gunler]
+    monkeypatch.setattr(makro_akim_reel, "cek", sahte_cek)
+    tek = sahte_cek("X", dt.date(2020, 9, 1), dt.date(2026, 12, 1), "k")
+    assert tek[0]["tarih"].endswith("2023")          # sorunun kendisi: bas tarihi kayboluyor
+    p = g.evds_parcali("X", dt.date(2020, 9, 1), dt.date(2026, 12, 1), "k")
+    assert p[0]["tarih"] == "01-09-2020" and p[-1]["tarih"] == "01-12-2026"
+    assert len(p) == len(pd.bdate_range("2020-09-01", "2026-12-01"))
+    monkeypatch.setenv("TCMB_EVDS_API_KEY", "k")
+    f = g.fonlama_aylik()
+    assert (2020, 9) in f and (2026, 12) in f
+    a = ga.evds_aylik("X", dt.date(2015, 6, 1))
+    assert (2015, 6) in a
