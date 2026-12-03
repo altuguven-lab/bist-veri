@@ -1,8 +1,8 @@
-# ÖN KAYIT: Portföy kıyası — XU030 + risk kuralı ↔ alarm sistemi (TASLAK)
+# ÖN KAYIT: Portföy kıyası — XU030 + risk kuralı ↔ alarm sistemi (ONAYLANDI)
 
-**Kayıt tarihi:** 01.12.2026 (taslak; Altuğ onayıyla `main`'e commit edildiği an bağlayıcı olur).
+**Kayıt tarihi:** Bu satırın ONAYLANDI olarak `main`'e commit edildiği commit'in tarihi (Altuğ onayı, 03.12.2026). Taslak 01.12.2026'da yazıldı.
 **Uygulayan betik:** `portfoy_kiyas.py`
-**Durum:** TASLAK. Onay için bu satır `**Durum:** ONAYLANDI` yapılıp `main`'e commit edilir; o commit'in tarihi **kayıt tarihidir** ve ileri dönem onun ertesi günü başlar. İş akışı Durum ONAYLANDI değilse çalışmaz. Betik her çalışmada bu dosyanın SHA-256 parmak izini sonuca yazar ve `data/portfoy_kiyas/deneme_kaydi.json`'a ekler. Commit tarihinden sonra yapılan her değişiklik ön kayıt değişikliğidir.
+**Durum:** ONAYLANDI. Onay için bu satır `**Durum:** ONAYLANDI` yapılıp `main`'e commit edilir; o commit'in tarihi **kayıt tarihidir** ve ileri dönem onun ertesi günü başlar. İş akışı Durum ONAYLANDI değilse çalışmaz. Betik her çalışmada bu dosyanın SHA-256 parmak izini sonuca yazar ve `data/portfoy_kiyas/deneme_kaydi.json`'a ekler. Commit tarihinden sonra yapılan her değişiklik ön kayıt değişikliğidir.
 
 Bu belge salt ölçüm tasarımıdır. Yatırım tavsiyesi değildir. Pine koduna dokunmaz. Hiçbir portföy gerçek emir üretmez.
 
