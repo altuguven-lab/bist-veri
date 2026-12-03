@@ -50,3 +50,13 @@ def test_etki_yoksa_kenar_yok():
     t = h.testler(G)
     assert t["H10D"]["hukum"] in ("KENAR_YOK", "VERI_YETERSIZ", "ZAYIF")
     assert abs(G["h10e"].mean()) < 1.0
+
+
+def test_asama2_asama1_acmazsa_baslatilmaz():
+    # 03.12 (paket73): Asama 1 Asama 2'yi acmadiysa hukum BASLATILMADI (rakamlar yalniz bilgi)
+    import pandas as pd
+    tarih = pd.Series([f"2027-0{1 + i // 28}-{1 + i % 28:02d}" for i in range(70)])
+    G = pd.DataFrame({"tarih": tarih, "h10e": [1.0 + (i % 3) * 0.1 for i in range(70)], "h10d": 0.0})
+    a = h.asama2(G, "2026-12-03", acik=False)
+    assert a["hukum"] == "BASLATILMADI" and a["bilgi_hukum"] in ("GECTI", "KENAR_YOK", "BEKLIYOR")
+    assert h.asama2(G, "2026-12-03", acik=True)["hukum"] == "GECTI"
