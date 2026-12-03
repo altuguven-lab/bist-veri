@@ -78,6 +78,18 @@ Kapsama ve köprü, kurum taraması 18:40, kapanış ve kur, sabahki teyitsizler
 7. **Şeytanın Avukatı** kapanış itirazları.
 8. **Karar kaydı ve aksiyonlar.**
 
+### 3.4a Aylık P8 kurul seçimi (03.12.2026; `ON_KAYIT_TEST_PORTFOYLERI.md`, P8)
+
+Haftalık kurul, **ayın son Cumartesisi** (ve o ayın dosyası henüz yoksa **ayın ilk Cumartesisi**) bir sonraki (ya da içinde bulunulan) ayın P8 seçimini yapar. Bu bir ölçümdür; yatırım tavsiyesi değildir, emir üretmez.
+
+- **Evren:** Yalnız `data/test_portfoyleri/uygun_evren.json` içindeki hisseler (BIST 100, kurumsal uygunluk filtresinden geçenler; sektörler dosyada).
+- **Seçim:** 10 hisse. Aynı sektörde en fazla 2; Banka + Holding en fazla 4. Model listelerini (P3, P5, P6, P7, H6 gölge) **kopyalama**; kurul kendi değerlendirmesiyle seçer. Model listelerine bakmak serbesttir ama gerekçe bağımsız olmalıdır.
+- **Dayanak (her hisse için yazılı):** sektör haberleri ve sektör verileri (ör. ODMD satışları, havayolu trafik verileri, emtia ve enerji fiyatları), son bilanço ve rehberlik, KAP bildirimleri, aracı kurum raporları ve hedef revizyonları, makro ve jeopolitik etki (faiz, kur, petrol, savaş). Her gerekçede en az bir tarihli kaynak; hafızadan rakam yazılmaz.
+- **Her hisse için alanlar:** `sembol`, `sektor`, `tez` (1–2 cümle), `katalizor` (önümüzdeki 1–3 ay), `risk` (1 cümle), `kaynaklar` (bağlantılar).
+- **Dosya:** `data/test_portfoyleri/kurul/<YYYY-MM>.json` biçiminde: `{"ay": "YYYY-MM", "olusturma_utc": "...", "kurul_tarihi": "YYYY-MM-DD", "secilen": [ {...}, ... ]}`. Dosyayı SendUserFile ile gönder; Altuğ commit eder. Ayın 7'sine kadar depoya girmezse o ay P8 nakittir.
+- **Değişmezlik:** Gönderilen seçim ay içinde değiştirilmez. Ay ortasında bir hisse için olumsuz gelişme olursa tutanağa yazılır, seçim değişmez (ölçümün kuralı).
+- Tutanakta ayrı bir "P8 seçimi" bölümü olur: 10 satırlık tablo (sembol, sektör, tez, katalizör, risk) ve dosyanın gönderildiği bilgisi.
+
 ### 3.5 Aylık gözden geçirme (ayın son işlem günü + ilk Pazartesi)
 - **BIST100 tarama** (K1, K2, K3, H10c) yeni H6 sıralamasıyla; önceki anlık görüntünün ileriye dönük sonucu.
 - **Senaryo kartı:** en az üç senaryo (örnek iskelet: Orta Doğu'da tırmanma ve petrol şoku; küresel faiz/tahvil arzı şoku; dezenflasyon ve TCMB indirimi). Her senaryo için gözlenebilir tetikleyiciler (Brent, ABD 10Y, VIX, CDS, USDTRY, yabancı akımı), olasılık **verilmez**; sektör etkisi `data/makro_hassasiyet_haritasi.json`'dan.
