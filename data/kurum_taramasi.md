@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-03 08:32
+# Kurum taramasi - 2026-12-03 10:43
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -10,7 +10,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-11-27 | 2 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-01 | 1 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-02 | 5 |
-| KAP arsivi | **OK** | 2026-12-02 | 73 kurum bildirimi |
+| KAP arsivi | **OK** | 2026-12-03 | 76 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -112,16 +112,16 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 27.11.2026 19:10:20 SÜMER FAKTORİNG A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703441) eslesen: kayyım
 - 27.11.2026 18:23:17 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1703408) eslesen: TEHOL, OZATD
 - 27.11.2026 18:13:18 BİRİKİM VARLIK YÖNETİM A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703384) eslesen: kayyım
+- 03.12.2026 09:22:10 MERKEZİ KAYIT KURULUŞU A.Ş. - [SPK İşlem Yasağı Nedeniyle Pay Duyurusu](https://www.kap.org.tr/tr/Bildirim/1705757) eslesen: KTLEV, GUNDG, TEHOL, TRHOL, PEKGY, SELEC
+- 03.12.2026 09:08:54 ODİNE SOLUTİONS TEKNOLOJİ TİCARET V - [Şirket Genel Bilgi Formu](https://www.kap.org.tr/tr/Bildirim/1705751) eslesen: ODINE
+- 03.12.2026 08:50:09 ODİNE SOLUTİONS TEKNOLOJİ TİCARET V - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1705738) eslesen: ODINE
 - 02.12.2026 19:12:07 KATILIMEVİM TASARRUF FİNANSMAN A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1705665) eslesen: KTLEV
 - 02.12.2026 18:49:59 BORSA İSTANBUL A.Ş. - [BIST Pay Endeksleri](https://www.kap.org.tr/tr/Bildirim/1705654) eslesen: SELEC
-- 02.12.2026 18:21:43 TUKAŞ GIDA SANAYİ VE TİCARET A.Ş. - [Payların Geri Alınmasına İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1705614) eslesen: TUKAS
-- 02.12.2026 17:01:05 ANEL ELEKTRİK PROJE TAAHHÜT VE TİCA - [Şirket Genel Bilgi Formu](https://www.kap.org.tr/tr/Bildirim/1705425) eslesen: ANELE
-- 01.12.2026 18:24:52 TUKAŞ GIDA SANAYİ VE TİCARET A.Ş. - [Payların Geri Alınmasına İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1704832) eslesen: TUKAS
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
 - ANELE: 11-26: 1, 11-27: 2, 11-30: 1, 12-01: 1, 12-02: 5
-- DSTKF: 11-26: 1, 11-27: 2, 11-30: 1, 12-01: 1, 12-02: 2
+- DSTKF: 11-26: 1, 11-27: 2, 11-30: 1, 12-01: 1, 12-02: 2, 12-03: 1
 - IEYHO: 11-27: 2, 11-30: 2, 12-01: 4, 12-02: 1
 - KTLEV: 11-27: 3, 11-30: 2, 12-01: 1, 12-02: 1
 - ODINE: 11-27: 1, 11-30: 1, 12-01: 1
