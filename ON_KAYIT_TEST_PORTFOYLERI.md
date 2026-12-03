@@ -1,8 +1,8 @@
-# ÖN KAYIT: Test portföyleri P5–P8 — bilanço ivmesi, bileşik, kurum görüşü, kurul seçimi (TASLAK)
+# ÖN KAYIT: Test portföyleri P5–P8 — bilanço ivmesi, bileşik, kurum görüşü, kurul seçimi (ONAYLANDI)
 
-**Kayıt tarihi:** Bu satırın ONAYLANDI olarak `main`'e commit edildiği commit'in tarihi. Taslak 03.12.2026.
+**Kayıt tarihi:** Bu satırın ONAYLANDI olarak `main`'e commit edildiği commit'in tarihi (Altuğ onayı, 03.12.2026). Taslak 03.12.2026.
 **Uygulayan betikler:** `test_portfoyleri.py` (aylık seçim; `faktor_portfoy.py` içinden), `portfoy_kiyas.py` (ölçüm ve hüküm), `geriye_test.py` (P5/P6 geriye dönük keşif).
-**Durum:** TASLAK. Onay için bu satır `**Durum:** ONAYLANDI` yapılıp `main`'e commit edilir. Seçim kayıtları ve geriye dönük test yalnız onaylıysa çalışır.
+**Durum:** ONAYLANDI. Onay için bu satır `**Durum:** ONAYLANDI` yapılıp `main`'e commit edilir. Seçim kayıtları ve geriye dönük test yalnız onaylıysa çalışır.
 
 Bu belge salt ölçüm tasarımıdır. Yatırım tavsiyesi değildir. Pine koduna dokunmaz. Hiçbir portföy gerçek emir üretmez.
 
