@@ -1,16 +1,16 @@
-# Akşam denetimi — 2026-12-03 (üretim 2026-12-03 19:57 TR)
+# Akşam denetimi — 2026-12-03 (üretim 2026-12-03 21:32 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
-## (a) Cloudflare zamanlı tetikleri: {'BEKLIYOR': 2, 'CALISIYOR': 1, 'OK': 41}
+## (a) Cloudflare zamanlı tetikleri: {'OK': 44}
 
-- 19:56 aksam_denetim_tetikle → Aksam Denetimi: **CALISIYOR** (in_progress, 19:57) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/47156682716)
+- Sorun yok.
 
 ## (b) Başarısız çalışmalar (0)
 
 - (yok)
 
-Bilgi: schedule / workflow_run çalışmaları: Arastirma Akisi (schedule) 2, Açığa Satış Topla (schedule) 1, BIST Veri Guncelleme (schedule) 1, Bilanco Takvimi (schedule) 1, Gunluk Gozlem Cetveli (schedule) 1, H6 Golge Izleme (schedule) 1, Haber Akisi Guncelle (schedule) 1, KAP Bildirim Guncelle (schedule) 1, KAP PDF Ozet (schedule) 1, Kopru Sessizlik Izleyici (schedule) 1, Kuresel Gosterge (schedule) 3, Kurum Taramasi (schedule) 1, Makro Akim Reel (schedule) 1, Makro Guncel Durum (workflow_run) 4, Risk ve Saglik Paketi (schedule) 1, Sabah Veri Paketi (schedule) 1, TCMB EVDS Veri (schedule) 1, TCMB EVDS Veri (workflow_run) 2, TCMB Yayin Takibi (schedule) 3, TV Arsiv Birlestir (schedule) 1, VIOP Hisse Vadeli Özet (schedule) 1, Veri Arsivi Haber (schedule) 1, Yabanci Oran Arsiv (schedule) 1
+Bilgi: schedule / workflow_run çalışmaları: Aksam Denetimi (schedule) 1, Alarm Karnesi (schedule) 1, Arastirma Akisi (schedule) 3, Açığa Satış Topla (schedule) 2, BIST Resmi Veri (schedule) 1, BIST Veri Guncelleme (schedule) 1, Bilanco Takvimi (schedule) 1, Dusuk Teyit x Yuksek Hareket Gozlem (schedule) 1, Faktor Portfoyu (schedule) 1, Gunluk Gozlem Cetveli (schedule) 1, H6 Golge Izleme (schedule) 1, Haber Akisi Guncelle (schedule) 1, IP8 gunluk sinyal arsivi (schedule) 1, KAP Bildirim Guncelle (schedule) 1, KAP PDF Ozet (schedule) 1, Kopru Sessizlik Izleyici (schedule) 3, Kuresel Gosterge (schedule) 3, Kurum Taramasi (schedule) 2, Makro Akim Reel (schedule) 1, Makro Guncel Durum (workflow_run) 4, Risk Raporu (schedule) 1, Risk ve Saglik Paketi (schedule) 1, SQZ Skoru (VIOP Sikisma Radari) (schedule) 1, Sabah Veri Paketi (schedule) 1, Seans Kapanisi Paketi (schedule) 1, TCMB EVDS Veri (schedule) 1, TCMB EVDS Veri (workflow_run) 2, TCMB Yayin Takibi (schedule) 3, TV Arsiv Birlestir (schedule) 1, VIOP Hisse Vadeli Özet (schedule) 2, Veri Arsivi Gunluk (schedule) 1, Veri Arsivi Haber (schedule) 1, Yabanci Oran Arsiv (schedule) 1
 
 ## (c) Köprü ve alarmlar
 
