@@ -1,0 +1,63 @@
+# SAGLAMLIK CALISMASI P5/P6 - SALT OLCUM, KESIF, TAVSIYE DEGILDIR. (03.12.2026, paket76)
+# Kurallar ON_KAYIT_SAGLAMLIK.md'de. Yalniz on kayit ONAYLANDI ise ve ELLE calisir.
+name: Geriye Saglamlik
+on:
+  workflow_dispatch:
+    inputs:
+      plasebo_n:
+        description: "Plasebo simulasyon sayisi (on kayit: 1000)"
+        default: "1000"
+permissions:
+  contents: write
+concurrency:
+  group: h-testleri
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: On kayit onayli mi
+        id: onay
+        run: |
+          if grep -q '^\*\*Durum:\*\* ONAYLANDI' ON_KAYIT_SAGLAMLIK.md; then echo "ok=1" >> "$GITHUB_OUTPUT"; else echo "ON_KAYIT_SAGLAMLIK.md onayli degil (TASLAK); calismiyor."; fi
+      - if: steps.onay.outputs.ok == '1'
+        run: pip install yfinance==0.2.66 pandas numpy PyYAML==6.0.2
+      - name: Gecmis BIST 100 uyelerinin mali tablolari (commit edilmez)
+        if: steps.onay.outputs.ok == '1'
+        run: |
+          python - <<'PY'
+          import json, os
+          u = json.load(open("data/endeks_uyelik/donemsel.json", encoding="utf-8"))["uyelik"]
+          tum = {s for k, v in u.items() if k >= "2021-01-01" and not k.startswith("ONCESI") for s in v.get("XU100", [])}
+          var = {f[4:-5] for f in os.listdir("data/temel") if f.startswith("ham_")}
+          eksik = sorted(tum - var)
+          open("/tmp/eksik_semboller.txt", "w").write("\n".join(eksik) + "\n")
+          print(len(eksik), "eksik sembol")
+          PY
+          EVREN=LISTE SEMBOL_DOSYA=/tmp/eksik_semboller.txt KESIF=0 python temel_veri_topla.py | tail -3 || true
+      - name: Calistir
+        if: steps.onay.outputs.ok == '1'
+        env:
+          TCMB_EVDS_API_KEY: ${{ secrets.TCMB_EVDS_API_KEY }}
+          PLASEBO_N: ${{ github.event.inputs.plasebo_n }}
+        run: python geriye_saglamlik.py
+      - name: Commit (yalniz sonuc)
+        if: always() && steps.onay.outputs.ok == '1'
+        run: |
+          git config user.name "h-test-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/geriye_saglamlik
+          git diff --staged --quiet && exit 0
+          git commit -m "Geriye saglamlik $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
+          git stash -u || true
+          for i in 1 2 3 4 5; do
+            if git push; then exit 0; fi
+            sleep $(( (RANDOM % 8) + 3 ))
+            git pull --rebase origin main
+          done
+          exit 1
