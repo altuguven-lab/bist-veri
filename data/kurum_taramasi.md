@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-03 22:43
+# Kurum taramasi - 2026-12-04 00:44
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -6,19 +6,21 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 | Kaynak | Durum | En son kayit | Son 7 gun |
 |---|---|---|---|
-| [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-01 | 2 |
+| [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-03 | 3 |
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-11-27 | 2 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-03 | 2 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-02 | 5 |
-| KAP arsivi | **OK** | 2026-12-03 | 81 kurum bildirimi |
+| KAP arsivi | **OK** | 2026-12-03 | 71 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
+- 2026-12-03 [Bülten No : 2026/88 Yayımlanma : 03 Aralık 2026 Perşembe](https://spk.gov.tr/data/6b11d6298f95db283010139d/2026-88.pdf)
 - 2026-12-01 [Bülten No : 2026/87 Yayımlanma : 01 Aralık 2026 Salı](https://spk.gov.tr/data/6b0e65438f95db11440f11cc/2026-87-.pdf)
 - 2026-11-27 [Bülten No : 2026/86 Yayımlanma : 27 Kasım 2026 Cuma](https://spk.gov.tr/data/6b09e5fe8f95db29b4c8c2c9/2026-86.pdf)
+- Bulten 2026/87 (2026-12-01): karar turleri {'islem_yasagi': 8, 'tedbir': 17, 'suc_duyurusu': 31, 'idari_para_cezasi': 1, 'halka_arz_onayi': 1}; gecen kodlar ESEN, GESAN, IZFAS, TATEN, TEHOL
 - Bulten 2026/86 (2026-11-27): karar turleri {'islem_yasagi': 10, 'tedbir': 17, 'suc_duyurusu': 29, 'idari_para_cezasi': 9, 'izin_iptali': 1, 'ilke_karari': 7, 'halka_arz_onayi': 4}; gecen kodlar BIGEN, PASEU, PEKGY, SKYLP, TERA
-- Son bulten 2026/87: karar turleri {'islem_yasagi': 8, 'tedbir': 17, 'suc_duyurusu': 31, 'idari_para_cezasi': 1, 'halka_arz_onayi': 1}; gecen kodlar ESEN, GESAN, IZFAS, TATEN, TEHOL
-  - Karar turune gore kodlar: suc_duyurusu: ESEN, GESAN, IZFAS, TATEN, TEHOL; islem_yasagi+tedbir: IZFAS; izin_iptali: ESEN, GESAN, IZFAS, TATEN, TEHOL
+- Son bulten 2026/88: karar turleri {'islem_yasagi': 4, 'tedbir': 4, 'suc_duyurusu': 1, 'idari_para_cezasi': 1, 'tasfiye': 1, 'ilke_karari': 2, 'halka_arz_onayi': 3}; gecen kodlar EPLAS, HKTM
+  - Karar turune gore kodlar: islem_yasagi+tedbir: EPLAS, HKTM
 
 ## takasbank (son 7 gun)
 
@@ -94,7 +96,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 27.11.2026 18:13:18 BİRİKİM VARLIK YÖNETİM A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703384) KAYYIM ATANMASI HAKKINDA
 - 27.11.2026 09:37:14 HUN YENİLENEBİLİR ENERJİ ÜRETİM A.Ş - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703139) Yönetim Kurulu Başkanımız Hakkındaki Malvarlığı Tedbirlerinin Kaldırılması
 - 27.11.2026 09:34:13 KORAY GAYRİMENKUL YATIRIM ORTAKLIĞI - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703138) Yönetim Kurulu Başkanımız Hakkındaki Malvarlığı Tedbirlerinin Kaldırılması
-- 26.11.2026 16:48:40 GOLDEN GLOBAL YATIRIM BANKASI A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1702988) Tasfiye Bildirimi
 
 ## Izleme listesi eslesmeleri
 
@@ -121,8 +122,8 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
-- ANELE: 11-26: 1, 11-27: 2, 11-30: 1, 12-01: 1, 12-02: 5, 12-03: 1
-- DSTKF: 11-26: 1, 11-27: 2, 11-30: 1, 12-01: 1, 12-02: 2, 12-03: 1
+- ANELE: 11-27: 2, 11-30: 1, 12-01: 1, 12-02: 5, 12-03: 1
+- DSTKF: 11-27: 2, 11-30: 1, 12-01: 1, 12-02: 2, 12-03: 1
 - IEYHO: 11-27: 2, 11-30: 2, 12-01: 4, 12-02: 1, 12-03: 2
 - KTLEV: 11-27: 3, 11-30: 2, 12-01: 1, 12-02: 1, 12-03: 1
 - ODINE: 11-27: 1, 11-30: 1, 12-01: 1, 12-03: 1
@@ -133,7 +134,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Takvim (bugun-1 .. +14 gun)
 
-- 2026-12-02 16:15 ABD ADP istihdam (Kasim) (TEYITSIZ)
 - 2026-12-03 10:00 TUIK TUFE ve Yi-UFE (Kasim) (TEYITSIZ)
 - 2026-12-03 10:00 TUIK TUFE (tahmini tarih) (TEYITSIZ)
 - 2026-12-03 14:30 TCMB haftalik para ve banka istatistikleri + uluslararasi rezervler (48. hafta) (teyitli)
@@ -155,7 +155,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Kontrol edilemeyenler
 
-- takvim: 2026-12-02 ABD ADP istihdam (Kasim) - birincil kaynakla teyit edilmedi
 - takvim: 2026-12-03 TUIK TUFE ve Yi-UFE (Kasim) - birincil kaynakla teyit edilmedi
 - takvim: 2026-12-03 TUIK TUFE (tahmini tarih) - birincil kaynakla teyit edilmedi
 - takvim: 2026-12-03 ABD ISM Hizmet PMI (Kasim) - birincil kaynakla teyit edilmedi
