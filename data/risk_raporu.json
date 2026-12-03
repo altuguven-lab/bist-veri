@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-11-20T06:29:08.933651+00:00",
+ "uretim_utc": "2026-12-03T18:22:11.892748+00:00",
  "kutuphane": "quantstats-lumi 1.1.6",
  "not": "TL nominal, aylik. Risksiz faiz 0. Geriye donuk test: hayatta kalma yanliligi, nokta-zaman verisi degil. Salt olcum, tavsiye degildir.",
  "h6_backtest": {
@@ -103,19 +103,25 @@
  },
  "golge": {
   "G1": {
-   "ay": 0,
+   "ay": 1,
    "durum": "BEKLIYOR (olcu icin en az 6 tamamlanmis ay; ilki 30.11.2026)",
-   "aylik_net_evrene_gore_pct": []
+   "aylik_net_evrene_gore_pct": [
+    0.351
+   ]
   },
   "G2": {
-   "ay": 0,
+   "ay": 1,
    "durum": "BEKLIYOR (olcu icin en az 6 tamamlanmis ay; ilki 30.11.2026)",
-   "aylik_net_evrene_gore_pct": []
+   "aylik_net_evrene_gore_pct": [
+    -0.248
+   ]
   },
   "G3": {
-   "ay": 0,
+   "ay": 1,
    "durum": "BEKLIYOR (olcu icin en az 6 tamamlanmis ay; ilki 30.11.2026)",
-   "aylik_net_evrene_gore_pct": []
+   "aylik_net_evrene_gore_pct": [
+    -0.118
+   ]
   }
  }
 }
