@@ -111,8 +111,9 @@ def ivme_pit(sembol, d, kapt):
     """H6 F5: S = (YTD_p - YTD_{p-1y}) / OZ_{p-1y}, d gununde bilinen son donem p (KAP tarihi; yoksa donem sonu + gecikme)."""
     from h4_bilanco_surprizi import GECIKME
     from temel_carpan_gozlem import seri
+    import geriye_p3 as _g          # 03.12 (paket77): ham_yol (TEMEL_DIZIN) ve EK_GECIKME_GUN; canlida ikisi de etkisiz
     try:
-        ham = json.load(open(f"data/temel/ham_{sembol}.json", encoding="utf-8"))
+        ham = json.load(open(_g.ham_yol(sembol), encoding="utf-8"))
     except Exception:
         return None, None
     kar, oz = seri(ham, "TRY", "3Z"), seri(ham, "TRY", "2O")
@@ -121,6 +122,7 @@ def ivme_pit(sembol, d, kapt):
         k = kapt.get((sembol, f"{y}/{p:02d}"))
         bil = dt.date.fromisoformat(k) if k else \
             (pd.Timestamp(year=y, month=p, day=1) + pd.offsets.MonthEnd(0) + pd.Timedelta(days=GECIKME[p])).date()
+        bil = bil + dt.timedelta(days=_g.EK_GECIKME_GUN)
         if bil <= d:
             best = (y, p)
     if not best:
