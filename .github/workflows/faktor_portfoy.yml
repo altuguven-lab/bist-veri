@@ -36,6 +36,7 @@ jobs:
           git config user.name "h-test-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/faktor_portfoy
+          if [ -d data/test_portfoyleri ]; then git add data/test_portfoyleri; fi
           git diff --staged --quiet && exit 0
           git commit -m "Faktor portfoyu $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
           for i in 1 2 3 4 5; do
