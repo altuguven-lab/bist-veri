@@ -1,8 +1,8 @@
-# ÖN KAYIT: H10d–H10e — H10c'nin zamanlama mı, hisse özelliği mi olduğu (TASLAK)
+# ÖN KAYIT: H10d–H10e — H10c'nin zamanlama mı, hisse özelliği mi olduğu (ONAYLANDI)
 
-**Kayıt tarihi:** 01.12.2026 (taslak; Altuğ onayıyla commit edildiği an bağlayıcı olur).
+**Kayıt tarihi:** Bu satırın ONAYLANDI olarak `main`'e commit edildiği commit'in tarihi (Altuğ onayı, 03.12.2026). Taslak 01.12.2026'da yazıldı.
 **Uygulayan betik:** `h10d_eslestirilmis.py`
-**Durum:** TASLAK. Onay için bu satır `**Durum:** ONAYLANDI` yapılıp `main`'e commit edilir; o commit'in tarihi **kayıt tarihidir** ve ileri dönem onun ertesi günü başlar. İş akışı Durum ONAYLANDI değilse çalışmaz. Betik ancak bu dosya `main` dalına commit edildikten sonra çalıştırılır. Betik her çalışmada bu dosyanın SHA-256 parmak izini sonuca yazar ve `data/h10d/deneme_kaydi.json`'a ekler.
+**Durum:** ONAYLANDI. Onay için bu satır `**Durum:** ONAYLANDI` yapılıp `main`'e commit edilir; o commit'in tarihi **kayıt tarihidir** ve ileri dönem onun ertesi günü başlar. İş akışı Durum ONAYLANDI değilse çalışmaz. Betik ancak bu dosya `main` dalına commit edildikten sonra çalıştırılır. Betik her çalışmada bu dosyanın SHA-256 parmak izini sonuca yazar ve `data/h10d/deneme_kaydi.json`'a ekler.
 
 Bu belge salt ölçüm tasarımıdır. Yatırım tavsiyesi değildir. Pine koduna dokunmaz.
 
