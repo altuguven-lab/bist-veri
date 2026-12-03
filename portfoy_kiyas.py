@@ -271,7 +271,9 @@ def olcu(nav, kat=None, islem=None):
            "cvar5_pct": round(r[r <= q].mean() * 100, 3),
            "getiri_vol": round(r.mean() / r.std() * np.sqrt(252), 2) if r.std() > 0 else None,
            "aylik_pct": {str(k)[:7]: round(v * 100, 2) for k, v in (nav.resample("ME").last().pct_change().dropna()).items()}}
-    if islem is not None and len(islem):
+    if islem is not None and len(islem) and "getiri_pct" not in islem:   # 03.12 (paket71): P3 kayitlari dengeleme listesidir
+        out["dengeleme"] = len(islem)
+    elif islem is not None and len(islem):
         out.update({"islem": len(islem), "isabet_pct": round((islem["getiri_pct"] > 0).mean() * 100, 1),
                     "ort_islem_pct": round(islem["getiri_pct"].mean(), 3)})
     return out
@@ -297,7 +299,7 @@ def hukum(p2nav, p1nav, pl=None, islem_sayisi=None):
             "kosullar": {"getiri": k1, "dusus": k2, "t": k3, "plasebo": k4}, "gunluk_fark": t, "plasebo": pl}
 
 
-def calistir(xu, C, O, alarm, kararlar, sektor, bas_tarih, son_tarih=None, plasebo_n=PLASEBO_SIM, secimler=None):
+def calistir(xu, C, O, alarm, kararlar, sektor, bas_tarih, son_tarih=None, plasebo_n=PLASEBO_SIM, secimler=None, ek=None):
     takvim = xu.index
     C, O = C.reindex(takvim), O.reindex(takvim)
     gf = gun_faiz(takvim, faiz_serisi(takvim, kararlar))
@@ -322,6 +324,15 @@ def calistir(xu, C, O, alarm, kararlar, sektor, bas_tarih, son_tarih=None, plase
         islemler["P3"] = pd.DataFrame({"dengeleme": [k["fiyat_tarihi"] for k in sec]})
         if plasebo_n:
             pl["P3"] = p3_plasebo(sec, C, O, takvim, gf, bas, son, sektor, navs["P3"], n=plasebo_n)
+    # 03.12 (paket71): IKINCIL olcum P3_E100 (BIST 100 evreni; ayri secim kaydi, ayri fiyat paneli)
+    if ek and ek.get("secimler"):
+        C1, O1 = ek["C"].reindex(takvim), ek["O"].reindex(takvim)
+        sec1 = [k for k in ek["secimler"] if bas_tarih <= k["fiyat_tarihi"] and (son_tarih is None or k["fiyat_tarihi"] <= son_tarih)]
+        if sec1:
+            navs["P3_E100"], _ = p3(sec1, C1, O1, takvim, gf, bas, son)
+            islemler["P3_E100"] = pd.DataFrame({"dengeleme": [k["fiyat_tarihi"] for k in sec1]})
+            if plasebo_n:
+                pl["P3_E100"] = p3_plasebo(sec1, C1, O1, takvim, gf, bas, son, ek["sektor"], navs["P3_E100"], n=plasebo_n)
     return {"hedef_vol": round(hedef, 4), "navs": navs, "islemler": islemler, "plasebo": pl,
             "olcu": {k: olcu(v, islem=islemler.get(k)) for k, v in navs.items()}}
 
@@ -349,12 +360,22 @@ def main():
                         "plasebo": A and A["plasebo"],
                         "not": "Betimleyici; hukum verilmez (alarm karnesi bu donemi gordu)."}
     B = None
+    ek = None
+    yol100 = "data/faktor_portfoy/secim_gecmisi_e100.json"
+    if kt and os.path.exists(yol100):      # 03.12 (paket71): ikincil olcum BIST 100
+        from geriye_p3 import BANKALAR
+        sem100 = [l.strip().split()[0] for l in open("config/bist100_uyeler.txt", encoding="utf-8")
+                  if l.strip() and not l.lstrip().startswith("#")]
+        C1, O1, _, h1 = panel_kur(sem100, {}, adj=False)
+        ek = {"C": C1, "O": O1, "secimler": json.load(open(yol100, encoding="utf-8")).get("kayitlar") or [],
+              "sektor": {x: sektor.get(x, "Banka" if x in BANKALAR else "_" + x) for x in sem100}}
+        sonuc["fiyat_hatasi_e100"] = h1
     if kt:
         B = calistir(xu, C, O, alarm, kararlar, sektor, (pd.Timestamp(kt) + pd.Timedelta(days=1)).date().isoformat(),
-                     secimler=secimler)
+                     secimler=secimler, ek=ek)
     if B:
         sonuc["asama_B"] = {"olcu": B["olcu"], "plasebo": B["plasebo"],
-                            "hukum": {k: hukum(B["navs"][k], B["navs"]["P1"], B["plasebo"].get(k), None if k == "P3" else len(B["islemler"][k])) for k in ("P2a", "P2b", "P3") if k in B["navs"]}}
+                            "hukum": {k: hukum(B["navs"][k], B["navs"]["P1"], B["plasebo"].get(k), None if k.startswith("P3") else len(B["islemler"][k])) for k in ("P2a", "P2b", "P3", "P3_E100") if k in B["navs"]}}
         pd.DataFrame(B["navs"]).to_csv(f"{CIKTI}/nav.csv")
         pd.concat([v.assign(portfoy=k) for k, v in B["islemler"].items() if len(v)] or [pd.DataFrame()]).to_csv(
             f"{CIKTI}/islemler.csv", index=False)
