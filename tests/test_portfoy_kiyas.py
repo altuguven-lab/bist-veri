@@ -153,3 +153,22 @@ def test_calistir_p3_ana_olcum_olcu_hatasiz(monkeypatch):
     X = pk.calistir(xu, C, O, _alarm([]), {"2026-06-01": {"politika_faizi": 36.0}}, SEKTOR, str(TAKVIM[1].date()),
                     plasebo_n=10, secimler=sec)
     assert X["olcu"]["P3"]["dengeleme"] == 1
+
+
+def test_onay_satiri_yalniz_satir_basinda():
+    # 03.12 (paket72): TASLAK satirindaki `**Durum:** ONAYLANDI` aciklamasi onay sayilmamali
+    taslak = "# Baslik\n**Durum:** TASLAK. Onay icin bu satir `**Durum:** ONAYLANDI` yapilir.\n"
+    onayli = "# Baslik\n**Durum:** ONAYLANDI. Onay icin bu satir `**Durum:** ONAYLANDI` yapilir.\n"
+    assert not pk.onay_satiri_var(taslak) and pk.onay_satiri_var(onayli)
+
+
+def test_kayit_gunu_secimi_ilk_acilista_dengelenir(monkeypatch):
+    # 03.12 (paket72): onay gunu (kayit tarihi) kapanisindaki P3 secimi ileri donemin ilk acilisinda uygulanir
+    C, O = _fiyat({"DDD": (8, 0.10)})
+    xu = pd.DataFrame({"Open": 100.0, "Close": 100.0}, index=TAKVIM)
+    monkeypatch.setattr(pk, "HEDEF_PENCERE", (str(TAKVIM[0].date()), str(TAKVIM[-1].date())))
+    kt = TAKVIM[4]
+    sec = [{"fiyat_tarihi": str(kt.date()), "secilen": ["DDD"], "agirlik_hisse_basi": 0.2}]
+    X = pk.calistir(xu, C, O, _alarm([]), {"2026-06-01": {"politika_faizi": 36.0}}, SEKTOR,
+                    str((kt + pd.Timedelta(days=1)).date()), plasebo_n=0, secimler=sec)
+    assert "P3" in X["navs"] and X["navs"]["P3"].iat[-1] > 1.015
