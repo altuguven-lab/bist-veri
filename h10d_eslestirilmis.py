@@ -161,7 +161,9 @@ def testler(G):
     return out
 
 
-def asama2(G, bas):
+def asama2(G, bas, acik=True):
+    """03.12 (paket73): on kayit "Asama 2 yalniz Asama 1'de H10d VE H10e en az ZAYIF ise baslar". acik=False iken
+    hukum BASLATILMADI'dir; rakamlar yalniz bilgi olarak raporlanir (eski surum her durumda GECTI/KENAR_YOK yazabiliyordu)."""
     if not bas:
         return {"durum": "KAYIT_TARIHI_YOK", "not": "ON_KAYIT git gecmisinde bulunamadi (fetch-depth 0 gerekir)"}
     x = G[G["tarih"] > bas]
@@ -173,6 +175,10 @@ def asama2(G, bas):
         h = "GECTI"
     else:
         h = "KENAR_YOK"
+    if not acik:
+        return {"baslangic": bas, "gun": e["n"], "gerekli_gun": MIN_GUN_ILERI, "H10e": e, "H10f": f,
+                "hukum": "BASLATILMADI", "bilgi_hukum": h,
+                "not": "Asama 1'de H10d ve H10e ikisi birden en az ZAYIF degil; on kayit geregi Asama 2 baslatilmadi."}
     return {"baslangic": bas, "gun": e["n"], "gerekli_gun": MIN_GUN_ILERI, "H10e": e, "H10f": f, "hukum": h}
 
 
@@ -200,11 +206,11 @@ def main():
     zfark = float(S["eslesme_z_fark"].mean()) if "eslesme_z_fark" in S else None
     if zfark is not None and zfark > ZAYIF_ESLESME:
         ana["H10E"]["not"] = "eslestirme zayif"
-    ileri = asama2(G, kayit_tarihi())
     yorum = ("HISSE_OZELLIGI: H10c kenari zamanlamadan gelmiyor; 'rapor gunu al' kurali gecerli sayilmaz"
              if all(ana[k]["hukum"] in ("KENAR_YOK", "TERS") for k in ("H10D", "H10E"))
              else "ASAMA2_ACIK" if all(ana[k]["hukum"] in ("GECTI", "ZAYIF") for k in ("H10D", "H10E"))
              else "KARISIK: Asama 2 baslatilmaz (iki testin ikisi de en az ZAYIF olmali)")
+    ileri = asama2(G, kayit_tarihi(), acik=(yorum == "ASAMA2_ACIK"))
     out = {"uretim_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(), "on_kayit_sha256": sha,
            "git_sha": os.environ.get("GITHUB_SHA"), "gun_sayisi": len(G), "asama1": ana, "asama1_yorum": yorum,
            "asama2": ileri, "pozitif_kontrol": pozitif,
