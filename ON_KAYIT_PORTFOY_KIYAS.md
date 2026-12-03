@@ -43,6 +43,16 @@ Alarm kullanmaz. Ayda bir, o gün depoda bilinen veriyle kurulur (`faktor_portfo
 
 **Bilinen zayıflıklar:** Parametreler (0,60, 0,08, 10 hisse) ve momentumun çıkarılması 02.12 verisini gördükten sonra kararlaştırıldı; o günkü prim (−2,3 puan) biliniyordu. Hüküm yalnız ileri dönemle verildiği için bu bir uydurma değildir, ama ilk ayın hisse oranı bu bilgiyle seçilmiş sayılır. TCELL ve TRALT'ta değer verisi (normalize F/K, PD/DD÷ROE) yok; veri gelene kadar seçilemezler. Temel veri 30 sembollük dosyadan, eksikler 100 sembollük dosyadan alınır.
 
+### P3_E100 — BIST 100 evreninde faktör portföyü (03.12 eki, İKİNCİL ÖLÇÜM)
+
+- **Statü:** İkincil. Tek başına bağlayıcı değildir; P3 (32 hisse) ana ölçümdür. P3 KALDI iken P3_E100 GEÇTİ çıkarsa sonuç "ikincil, tek başına bağlayıcı değil" diye yazılır.
+- **Evren:** `config/bist100_uyeler.txt` (dönemlik BIST 100 üyeleri). Liste dönem değişince güncellenir; her ayın seçimi o gün dosyadaki listeyle yapılır.
+- **Temel ölçüler:** 100 hisse için aynı yöntemle, mali tablolardan o gün hesaplanır (`geriye_p3.olcu_pit`: ROE USD, kalite bayrakları, normalize F/K USD, PD/DD ÷ ROE, kazanç getirisi). Kullanılabilirlik tarihi KAP açıklaması; yoksa dönem sonu + 60/70 gün.
+- **Hisse oranı ve seçim:** P3 ile aynı formül ve sınırlar; prim bu evrenin medyan kazanç getirisiyle hesaplanır. Sektör eşlemesi olmayan hisselerde yalnız banka sınırı uygulanır.
+- **Kayıt ve simülasyon:** `data/faktor_portfoy/secim_gecmisi_e100.json` (ayda bir, sonradan değişmez). Plasebo aynı evrenden rastgele seçer.
+- **Neden eklendi:** Geriye dönük testte (02.12, keşif) seçim etkisi 100 hissede 32 hisseden güçlü çıktı (plasebo p < 0,001'e karşı 0,079). Evreni bu sonuca bakarak değiştirmek uydurma olacağı için ana ölçüm 32 hissede kaldı; 100 hisse ayrıca izlenir.
+- **Bilinen zayıflık:** Küçük hisselerde likidite düşük (ör. CLEBI, GWIND, GRSEL: son 10 gün ortalaması günde 19–49 milyon TL); gerçek uygulamada kayma simülasyondan büyük olabilir.
+
 ### P2 kuralları (`RISK_KURALLARI.md`'den sadeleştirilmiş)
 
 - **Giriş:** Alarmın taban gününden sonraki ilk işlem günü açılışı (ileriye bakış yok). Aynı hisse zaten portföydeyse yeni alarm yok sayılır.
@@ -69,7 +79,7 @@ Toplam getiri, yıllıklaştırılmış getiri, yıllık oynaklık, maksimum dü
 
 ## Hüküm (Aşama B, ≥ 120 işlem günü)
 
-P2a, P2b ve P3 ayrı ayrı P1 ile ve kendi plasebosuyla kıyaslanır. **KATKI_VAR** için dördü birden gerekir:
+P2a, P2b, P3 ve P3_E100 (ikincil) ayrı ayrı P1 ile ve kendi plasebosuyla kıyaslanır. **KATKI_VAR** için dördü birden gerekir:
 
 1. P2'nin toplam getirisi > P1'in toplam getirisi.
 2. P2'nin maksimum düşüşü ≤ P1'in maksimum düşüşü × 1,25.
