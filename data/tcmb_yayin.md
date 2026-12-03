@@ -32,13 +32,6 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 
 ## Önümüzdeki 14 gün (Veri Yayımlama Takvimi)
 
-- 2026-12-02 14:30 Bankalarca Mevduatlara Fiilen Uygulanan Azami Faiz Oranları (Stok Veri %) (Aylık) (Ekim 2026) (RİP)
-- 2026-12-02 14:30 Bankalarca İşletme Kredilerine Fiilen Uygulanan Azami Faiz Oranları (Aylık) (Ekim 2026) (RİP)
-- 2026-12-02 14:30 Finansman Şirketleri Kredi Faiz Oranları (Aylık Stok, Ağırlıklı Ortalama) (Ekim 2026) (RİP)
-- 2026-12-02 14:30 Kamu Bankalarınca Mevduatlara Fiilen Uygulanan Azami Faiz Oranları (Stok Veri %) (Aylık) (Ekim 2026) (RİP)
-- 2026-12-02 14:30 Kredi Faiz Oranları (Aylık Stok, Ağırlıklı Ortalama) (Ekim 2026) (RİP)
-- 2026-12-02 14:30 Kredi Kâr Oranları (Aylık Stok, Ağırlıklı Ortalama) (Ekim 2026) (RİP)
-- 2026-12-02 14:30 Mevduat Faiz Oranları (Aylık Stok, Ağırlıklı Ortalama) (Ekim 2026) (RİP)
 - 2026-12-03 14:30 Banka ve Kredi Kartı Sektörel Harcama İstatistikleri (48. Hafta 2026) (RİP)
 - 2026-12-03 14:30 Haftalık Para ve Banka İstatistikleri (48. Hafta 2026) (RİP)
 - 2026-12-03 14:30 Menkul Kıymet İstatistikleri (48. Hafta 2026) (RİP)
@@ -51,6 +44,13 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 - 2026-12-03 17:00 Mevduat Faiz Oranları (Haftalık Akım, Ağırlıklı Ortalama) (48. Hafta 2026) (RİP)
 - 2026-12-04 14:30 Reel Efektif Döviz Kuru (Kasım 2026) (RİP)
 - 2026-12-10 14:30 Banka ve Kredi Kartı Sektörel Harcama İstatistikleri (49. Hafta 2026) (RİP)
+- 2026-12-10 14:30 Haftalık Para ve Banka İstatistikleri (49. Hafta 2026) (RİP)
+- 2026-12-10 14:30 Menkul Kıymet İstatistikleri (49. Hafta 2026) (RİP)
+- 2026-12-10 14:30 Uluslararası Rezervler ve Döviz Likiditesi (Aylık) (Kasım 2026) (RİP)
 - 2026-12-10 14:30 Uluslararası Rezervler ve Döviz Likiditesi (Haftalık) (49. Hafta 2026) (RİP)
+- 2026-12-10 15:30 Zorunlu Karşılığa Tabi Katılım Fonları (48. Hafta 2026) (RİP)
+- 2026-12-10 15:30 Zorunlu Karşılığa Tabi Mevduatlar (48. Hafta 2026) (RİP)
+- 2026-12-10 17:00 Katılma  Hesabı  Kâr Oranları  (Haftalık Akım, Ağırlıklı Ortalama) (49. Hafta 2026) (RİP)
+- 2026-12-10 17:00 Kredi Kâr Oranları (Haftalık Akım, Ağırlıklı Ortalama) (49. Hafta 2026) (RİP)
 
 Gözlem amaçlıdır, tavsiye değildir.
