@@ -1,11 +1,14 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-03 09:56 TR · durum OK · seçilen 25 · yeni 0 · hata 0
+Üretim: 2026-12-03 12:57 TR · durum OK · seçilen 28 · yeni 3 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 03.12.2026 10:43:50 | TCKRC | [İhale Süreci / Sonucu](https://www.kap.org.tr/tr/Bildirim/1705836) | tur=birlesme_bolunme · 18.11.2026 tarihinde gerçekleştirilen Karayolları 5. Bölge Müdürlüğü'nün açtığı 2026/1978066 ihale kayıt numaralı " Karayolları 5 Bölge Müdürlüğü Sorumluluğundaki Yollarda Orta Refüjü Fiziki Ayırıc | OK |
+| 03.12.2026 09:22:10 | AKBNK,AKSEN,ARSAN,ASELS,AYGAZ,BETAE,BIGEN,CEMAS,CWENE,DEVA,DUNYH,EREGL,FONET,GUNDG,HEDEF,HEKTS,ISCTR,ISFIN,KARCL,KTLEV,MARMR,NETGL,OYAKC,PEKGY,PGSUS,POLHO,PRKME,SAHOL,SASA,SELEC,SKYLP,SKYMD,SMRVA,TEHOL,TERA,THYAO,TKNSA,TOASO,TRHOL,TSKB,TUPRS,VAKBN,VAKFN,VESTL,YEOTK | [SPK İşlem Yasağı Nedeniyle Pay Duyurusu](https://www.kap.org.tr/tr/Bildirim/1705757) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
+| 03.12.2026 09:01:49 | A1YEN,BIH,GOLTS,GRNYO,ICUGS,KRSTL,PGH,PHN,SAHOL,SKYLP | [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1705745) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 02.12.2026 20:40:29 | OYAKC | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1705723) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 02.12.2026 20:40:14 | OYAKC | [Kar Payı Dağıtım İşlemlerine İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1705722) | tur=bedelsiz_sermaye_artirimi · Kar Payı Dağıtım İşlemlerine İlişkin Bildirim Şirketimizin 2 Aralık 2026 tarihinde yapılan Olağanüstü Genel Kurul Toplantısı'nda Şirketimiz sermayesini temsil eden hisse senedi sahiplerine | OK |
 | 02.12.2026 20:31:57 | ZRGYO,EKGYO | [Maddi Duran Varlık Alımı](https://www.kap.org.tr/tr/Bildirim/1705721) | Şirketimizin gayrimenkul portföyünü gelişim potansiyeli yüksek bölgelerde çeşitlendirme ve büyük ölçekli karma kullanımlı proje geliştirme stratejisi doğrultusunda; Şirketimiz Yönetim Kurulunun kararı ile İstanbul ili, B | OK |
@@ -63,6 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 26.11.2026 08:30:14 | YKB,YKBNK,GPO,KCP,YKR,YKYAT | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1702823) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 25.11.2026 23:28:07 | TTKOM | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1702817) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 25.11.2026 21:03:10 | BRSAN | [Yeni İş İlişkisi](https://www.kap.org.tr/tr/Bildirim/1702809) | Amerika Birleşik Devletleri'nde (ABD) bulunan bağlı ortaklığımız Borusan Berg Pipe, ABD'de yürütülen ticari görüşmeler sonucunda yaklaşık 127 milyon ABD doları tutarında yeni satış siparişleri almıştır. Söz konusu yeni s | OK |
-| 25.11.2026 20:14:29 | TTRAK | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1702782) | derecelendirme_notu=AA (tr) · Kredi derecelendirme kuruluşu JCR Eurasia Rating (JCR-ER), şirketimizin Uzun Vadeli Ulusal Kurum Kredi Rating Notunu "AA (tr)", Kısa Vadeli Ulusal Kurum Kredi Rating Notunu " J1+ (tr)", görü | OK |
-| 25.11.2026 20:07:21 | EKGYO,HLVKS | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1702780) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 25.11.2026 19:01:11 | ZOREN | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1702723) | Uluslararası derecelendirme kuruluşu Moody's tarafından yapılan son değerlendirme sonucunda, [kişi] notu ‘sadece 3 iş günü için' " Caa3-PD"den "Caa3-PD/LD"ye revize edilmiştir. 3 iş günü sonrasında "Caa3-PD'' olarak koru | OK |
