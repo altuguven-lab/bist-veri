@@ -136,10 +136,62 @@ def secim(T, ev, P, sektor, haric=()):
     return df, secilen, str(son.date())
 
 
+def evren100():
+    """config/bist100_uyeler.txt (donemlik BIST 100 uyeleri)."""
+    try:
+        return [l.strip().split()[0] for l in open("config/bist100_uyeler.txt", encoding="utf-8")
+                if l.strip() and not l.lstrip().startswith("#")]
+    except Exception:
+        return []
+
+
+def usdtry_son():
+    try:
+        import yfinance as yf
+        u = yf.download("USDTRY=X", period="10d", progress=False, auto_adjust=False)["Close"]
+        u = u.iloc[:, 0] if hasattr(u, "columns") else u
+        if len(u.dropna()):
+            return float(u.dropna().iat[-1]), "yfinance"
+    except Exception:
+        pass
+    g = ((oku("data/endeks_intraday.json") or {}).get("gostergeler") or {}).get("USDTRY") or {}
+    return (float(g["son"]), "endeks_intraday.json") if g.get("son") else (None, None)
+
+
+def e100_calistir(P, haric=()):
+    """03.12 (paket71): IKINCIL olcum P3-E100. Evren: BIST 100 uyeleri. Temel olculer 100 hisse icin AYNI yontemle,
+    geriye_p3.olcu_pit ile mali tablolardan o gun hesaplanir (temel_carpan_bist100.json'da normalize F/K yok; karisik
+    kaynak kullanilmaz). Hisse orani formulu ve secim kurallari P3 ile ayni; sektor eslemesi olmayan hisselerde yalniz
+    banka siniri uygulanir."""
+    from alarm_karne import SEKTOR
+    from geriye_p3 import BANKALAR, kap_tarihleri, olcu_pit, temel_listeler
+    ev = evren100()
+    son = P.index[-1]
+    kur, kur_kaynak = usdtry_son()
+    kapt = kap_tarihleri()
+    T = {}
+    for s_ in ev:
+        b = temel_listeler(s_, kapt)
+        c = P[s_].dropna() if s_ in P else pd.Series(dtype=float)
+        if b and len(c) and kur:
+            m = olcu_pit(b, son.date(), float(c.iat[-1]), kur)
+            if m:
+                T[s_] = m
+    sektor = {s_: SEKTOR.get(s_, "Banka" if s_ in BANKALAR else "_" + s_) for s_ in ev}
+    oran = hisse_orani(T, list(T), P["XU030"])
+    df, sec, ft = secim(T, list(T), P, sektor, haric)
+    return {"evren": "BIST100", "uye": len(ev), "temel_kapsama": len(T), "usdtry": kur, "usdtry_kaynak": kur_kaynak,
+            "hisse_orani": oran, "secilen": sec, "fiyat_tarihi": ft,
+            "agirlik_hisse_basi": round(oran["hisse_orani"] / max(1, len(sec)), 4),
+            "tablo": json.loads(df.round(4).replace({np.nan: None}).to_json(orient="index", force_ascii=False))}
+
+
 def fiyat_paneli(semboller):
     try:
         from h_testleri import evren_oku, panel_kur, _cek
         sem, fb = evren_oku()
+        ek = [x for x in semboller if x not in sem]          # 03.12 (paket71): BIST 100 ikincil olcum icin
+        sem = sem + ek
         C, _, _, _ = panel_kur(sem, fb, adj=False)
         xu = _cek("XU030", False)["Close"]
         C = C.copy(); C["XU030"] = xu
@@ -156,7 +208,7 @@ def main():
     from alarm_karne import SEKTOR
     ev = evren()
     T, t_uretim = temel()
-    P, kaynak = fiyat_paneli(ev)
+    P, kaynak = fiyat_paneli(ev + [x for x in evren100() if x not in ev])
     bu = oku("data/denetim/bilanco_uyari.json") or {}
     haric = {x.get("sembol") for x in bu.get("son_tarihi_gecmis_eksik") or []}
     # bilanco_uyari yanlis alarm olabilir: temel veride son bilanco donemi o ceyregi iceriyorsa haric tutulmaz
@@ -188,6 +240,23 @@ def main():
         f = lambda x, n=2: "-" if x is None or (isinstance(x, float) and not np.isfinite(x)) else round(float(x), n)
         L.append(f"| {i} | {s} | {r['sektor']} | {f(r['skor'])} | {f(r['K'])} | {f(r['D'])} | {f(r['roe_usd'], 1)} | "
                  f"{f(r['norm_fk_usd'], 1)} | {f(r['pddd_roe'], 1)} | {f(r['mom_12_1_pct'], 1)} | {'✓' if s in sec else ''} |")
+    # 03.12 (paket71): IKINCIL olcum - BIST 100 evreni (ayri kayit; P3 ana olcumunu etkilemez)
+    try:
+        e = e100_calistir(P, haric)
+        e["uretim_utc"] = simdi.isoformat()
+        json.dump(e, open(f"{CIKTI}/secim_e100.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        g2yol = f"{CIKTI}/secim_gecmisi_e100.json"
+        g2 = oku(g2yol) or {"not": "IKINCIL olcum (BIST 100). Her kayit o gun bilinen veriyle; sonradan degistirilmez.", "kayitlar": []}
+        if not any(k["fiyat_tarihi"][:7] == e["fiyat_tarihi"][:7] for k in g2["kayitlar"]):
+            g2["kayitlar"].append({k: e[k] for k in ("uretim_utc", "fiyat_tarihi", "secilen", "agirlik_hisse_basi")}
+                                  | {"hisse_orani": e["hisse_orani"]["hisse_orani"], "prim": e["hisse_orani"]["prim"]})
+            json.dump(g2, open(g2yol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        o2 = e["hisse_orani"]
+        L += ["", f"## Ikincil olcum: BIST 100 ({e['temel_kapsama']}/{e['uye']} hisse temel verili)", "",
+              f"- Hisse orani: **%{o2['hisse_orani'] * 100:.1f}** (prim {o2['prim']} puan; medyan kazanc getirisi %{o2['medyan_kazanc_getirisi']})",
+              f"- Secilen: {', '.join(e['secilen'])}", f"- USDTRY {e['usdtry']} ({e['usdtry_kaynak']})"]
+    except Exception as ex:
+        L += ["", f"## Ikincil olcum: BIST 100 - HATA: {type(ex).__name__}: {ex}"]
     open(f"{CIKTI}/secim.md", "w", encoding="utf-8").write("\n".join(L) + "\n")
     print("\n".join(L))
 
