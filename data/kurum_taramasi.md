@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-03 16:43
+# Kurum taramasi - 2026-12-03 18:43
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -10,7 +10,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-11-27 | 2 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-03 | 2 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-02 | 5 |
-| KAP arsivi | **OK** | 2026-12-03 | 77 kurum bildirimi |
+| KAP arsivi | **OK** | 2026-12-03 | 78 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -113,11 +113,11 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 27.11.2026 19:10:20 SÜMER FAKTORİNG A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703441) eslesen: kayyım
 - 27.11.2026 18:23:17 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1703408) eslesen: TEHOL, OZATD
 - 27.11.2026 18:13:18 BİRİKİM VARLIK YÖNETİM A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703384) eslesen: kayyım
+- 03.12.2026 16:39:57 SAHA KURUMSAL YÖNETİM VE KREDİ DERE - [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1706131) eslesen: Fair Finansman
+- 03.12.2026 16:35:25 MERKEZİ KAYIT KURULUŞU A.Ş. - [Borsada İşlem Gören Tipe Dönüşüm Duyurusu](https://www.kap.org.tr/tr/Bildirim/1706128) eslesen: GUNDG
 - 03.12.2026 09:22:10 MERKEZİ KAYIT KURULUŞU A.Ş. - [SPK İşlem Yasağı Nedeniyle Pay Duyurusu](https://www.kap.org.tr/tr/Bildirim/1705757) eslesen: KTLEV, GUNDG, TEHOL, TRHOL, PEKGY, SELEC
 - 03.12.2026 09:08:54 ODİNE SOLUTİONS TEKNOLOJİ TİCARET V - [Şirket Genel Bilgi Formu](https://www.kap.org.tr/tr/Bildirim/1705751) eslesen: ODINE
 - 03.12.2026 08:50:09 ODİNE SOLUTİONS TEKNOLOJİ TİCARET V - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1705738) eslesen: ODINE
-- 02.12.2026 19:12:07 KATILIMEVİM TASARRUF FİNANSMAN A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1705665) eslesen: KTLEV
-- 02.12.2026 18:49:59 BORSA İSTANBUL A.Ş. - [BIST Pay Endeksleri](https://www.kap.org.tr/tr/Bildirim/1705654) eslesen: SELEC
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
@@ -126,7 +126,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - IEYHO: 11-27: 2, 11-30: 2, 12-01: 4, 12-02: 1, 12-03: 1
 - KTLEV: 11-27: 3, 11-30: 2, 12-01: 1, 12-02: 1, 12-03: 1
 - ODINE: 11-27: 1, 11-30: 1, 12-01: 1, 12-03: 1
-- OZATD: 11-27: 2, 11-30: 1, 12-01: 8, 12-02: 6, 12-03: 2
+- OZATD: 11-27: 2, 11-30: 1, 12-01: 8, 12-02: 6, 12-03: 3
 - SELEC: 11-27: 1, 11-30: 1, 12-01: 3, 12-03: 1
 - TEHOL: 11-27: 5, 12-01: 6, 12-02: 1, 12-03: 2
 - TUKAS: 12-01: 1
