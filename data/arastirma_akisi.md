@@ -8,9 +8,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 30 |
-| haber | OK | 31 |
+| haber | OK | 27 |
 | kurum_yayin_sayfalari | OK | 46 |
-| kuresel_gorunum | OK | 16 |
+| kuresel_gorunum | OK | 13 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -92,6 +92,8 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-03 [Günlük Yabancı Oranları 03/12/2026](https://arastirma.isyatirim.com.tr/2026/12/03/gunluk-yabanci-oranlari-03-12-2026/) (diger)
+- 2026-12-03 [Teknik Bülten 03/12/2026](https://arastirma.isyatirim.com.tr/2026/12/03/teknik-bulten-03-12-2026/) (diger)
 - 2026-12-03 [Günlük Açığa Satış Bilgileri 03/12/2026](https://arastirma.isyatirim.com.tr/2026/12/03/gunluk-aciga-satis-bilgileri-03-12-2026/) (diger)
 - 2026-12-02 [Uluslararası Piyasalar Kapanış Raporu – 02.12.2026](https://arastirma.isyatirim.com.tr/2026/12/03/uluslararasi-piyasalar-kapanis-raporu-02-12-2026/) (diger)
 - 2026-12-02 [İş Varant Raporu: İş Varant 02/12/2026](https://arastirma.isyatirim.com.tr/2026/12/02/is-varant-raporu-is-varant-02-12-2026/) (diger)
@@ -146,6 +148,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Küresel kurum görünümleri ve yayınları (son 14 gün; haber ◐, kurum sayfası ✅)
 
+- 2026-12-03 **BlackRock**: [BlackRock's 2027 Outlook: AI Investment Shifts Toward Applications, Bonds Regain Role as Income Engine - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1QbUVhQXhrampGUmw0QWZhTldwMHZ4ZHlxbHlvbFVpNTl2aXJqbVN4X2FldzEwakIwLVA1YktFRnNrcXlZby1sSGVESFlwdXlmMmg4MUxrWl9RSUx2ZjVEZGRQakNqR1pKMWFuYnFXUFdMNDc4SVE?oc=5)
 - 2026-12-02 **Amundi**: [Amundi's 2027 Outlook: Five Forces—Policy, Capital, Technology, Energy and Pricing Power—Intertwine, Urging Investors to Break Free From Traditional Stock-Bond Framework - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE9UYlZnNzhrLS1FODFMblN1YUQ1VUQ2MmtkcHFtdG5INWFWcGlyOGJyYTZ6ZWdqR3NTcklXSFBfT3JSQkZlTWZaaXRvcHZuVkdIY2dBbXotNEY3Z2F4UHdZYjJxVlMwQlZTQmRPb3FmUUVDT0k0Znc?oc=5)
 - 2026-12-02 **BlackRock**: [BlackRock 2027 Outlook Warns State Grid Rules and Cost Fights Govern AI Data Center Pace - CASRAI](https://news.google.com/rss/articles/CBMihwFBVV95cUxPV1NtLWMxQjFrTEdIMkRHQy1Zd2VIYmxQVXhFMzBXSElfZEhMNkZBWV9fU0xVSTVwdkc3a1ZkSjNpNnNXUEtOdlpjdW5OY3BiLTZlRURZVDFKNGR3alpIeGVWajh4dGZtLWQyeE83WkZSQWZRNUdTeXpERjVlLWhaQWtwMXNYZ2c?oc=5)
 - 2026-12-02 **BlackRock**: [BlackRock’s 2027 Outlook: Gold and Bitcoin Failed to Diversify Risk During Asset Selloffs - TradingView](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNV2dCc3c2RWc0ZWI2dWViaTNJdGs1UERXWkFrQnoxMngwMEZmZ1BpMnJsN3Y5X1FkZmo0OHBDWUNzZEhudlZ3YWZBdS0zQW54ODlaUnp3TmJXUDJ6N2ppYnE4Q0FFbzBoOUUyOGJJQnFVN1BKOFd1cWZpSjM5bG81VVpYdTZEVkJ5X1RqVmVBN2tHOVhmblVpbWMzTDRiMDNYbktWWDlnNEFZbzNrMm9tWWlfY25IVk9Dc1MxYl9jSTNFRXA3N0hVMTFPNm5CVlBPbUhTc08yTnFrak9wZEhGM2JxVXBJUQ?oc=5)
@@ -165,7 +168,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-03 **ING**: [Commodities daily Yesterday, 01:49 The Commodities Feed: Oil market rallies amid Persian Gulf attacks Despite renewed attacks, the trend remains downward for oil prices through 2027](https://think.ing.com/articles/the-commodities-feed-oil-market-rallies-following-persian-gulf-attacks021226/)
 - 2026-12-03 **ING**: [Rates Spark 30 November Rates Spark: Can core CPI stabilise? Eurozone core inflation is expected to come in at 2.6% but an upside surprise will not be appreciated by euro rates](https://think.ing.com/articles/rates-spark-can-core-cpi-stabilise/)
 - 2026-12-02 **ING**: [Today, 07:40 FX Daily: Yen is back in intervention territory Front-end USD yields continue to weigh on low yielders](https://think.ing.com/articles/fx-daily-yen-is-back-in-intervention-territory/)
-- 2026-12-02 **ING**: [Poland 30 November Investment supports growth in Poland as cheaper fuel drags inflation lower There are disinflationary signs from the Polish economy](https://think.ing.com/articles/poland-investment-props-up-growth-as-cheaper-fuel-drags-inflation-lower/)
 
 ## Yabancı aracı kurum takas haberleri (son 7 gün, ◐; araştırma değil, işlem akışı)
 
