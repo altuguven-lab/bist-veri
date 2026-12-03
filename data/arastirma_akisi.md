@@ -8,9 +8,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 33 |
-| haber | OK | 16 |
+| haber | OK | 19 |
 | kurum_yayin_sayfalari | OK | 46 |
-| kuresel_gorunum | OK | 12 |
+| kuresel_gorunum | OK | 14 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -97,6 +97,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-03 [İş Varant Raporu: İş Varant 03/12/2026](https://arastirma.isyatirim.com.tr/2026/12/03/is-varant-raporu-is-varant-03-12-2026/) (diger)
 - 2026-12-03 [FX Teknik Analiz Raporu 03/12/2026](https://arastirma.isyatirim.com.tr/2026/12/03/fx-teknik-analiz-raporu-03-12-2026/) (diger)
 - 2026-12-03 [ELÜS Günlük Bülteni 03/12/2026](https://arastirma.isyatirim.com.tr/2026/12/03/elus-gunluk-bulteni-03-12-2026/) (diger)
 - 2026-12-03 [Piyasalarda Bugün 03/12/2026](https://arastirma.isyatirim.com.tr/2026/12/03/piyasalarda-bugun-03-12-2026/) (diger)
@@ -116,6 +117,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
+- 2026-12-03 **Goldman Sachs**: [Goldman Sachs SAHOL Hisselerinde %5 Eşiğini Aştı! - Finans Hattı](https://news.google.com/rss/articles/CBMiigFBVV95cUxPajU4aTZtX0EyUmdlUVJaMlJlZjlqakM1RF9WeGhfNkVlREtoMndUQzZhaUVqWG9lTklyR1FVX3JXVTU4Z0tNbXdyaEc4TEliZ0lPTmZIYzlUb0NPMnREN29HSTlhSHhFLWpTdWpTcHVNcW9IMGhrVVJ5NUxxRjhWOUE1STlqamhaNWc?oc=5)
 - 2026-12-02 **Fitch**: [Fitch Raporu Yayımlandı: Türkiye ve Doğu Avrupa Ekonomilerini Neler Bekliyor? - Para Analiz](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTVNqNTVXdml1c1FPa0VPSjd6YURhLW4zaWowV0FkVU42LXQ3bXNGc3pZY0Vadm5scXdMWFNsMlNycFJ6OERKWkl5bXhpMjVkQ2htN1J0TkQtdnFBUm91MGdJT0I4SEV1UFU3TklYdG9qMXJ5WHRHenJqckxQNzY5N2dKdEp5RnEzVXNyaXowSDljY0pmUDhObXRqOElybUJpclJjdEZzeVZUcGNmcGwtMQ?oc=5)
 - 2026-12-02 **Fitch**: [Fitch’ten Türkiye için 2027 öngörüsü - Borsa Gundem](https://news.google.com/rss/articles/CBMidEFVX3lxTFBYc3RGWVhyVmF3TDlLWXNZTWhsbjhMTkFsLWltUTVLckgzWUNuLUNPUll2M1pWYnZZcm9LUE83Y1lLcjJ1dm9iS1plUFRXQnU5N2NSRE5tV3VqdE9tdUQ3N3lybXo4czFCQXZNOG5pZ3FwVC1G?oc=5)
 - 2026-12-02 **Fitch**: [Fitch’ten Türkiye için 2027 uyarısı: Ekonomi yönetimini zorlu tercihler bekliyor - Velev](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUnBEaWhsVDJpeDNkR0RqQy15RUFjbGxsdlZfN3FZVTBSZENIRWJqS0VBU3lwbWJMYlRmUy1TQlg2T1RUT1NSNS02Sms5T1dfT0VQQUZONU5qWHVVcUdhWHRlbmdmX2k2Rm5CdVN6cGdUYUMwTDZPZEpqQV9sWktueHV4MkRYYTFjZXRXV0JsNEpET3dhSWN0YVVVVENGbVV1TE1JVkd5QzJobWM?oc=5)
@@ -140,10 +142,10 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-11-30 **Bank of America**: [BofA'nın borsada milyonluk hamlesi: En çok sattığı 5 hisse belli oldu - Afyon Ana Haber](https://news.google.com/rss/articles/CBMitgFBVV95cUxQd3hVWjd4eDFPV1JySmdWazhWZEJ5Vlc3ZW5fSDB0MHRPWlZiZ0R3N0IydU9HbE5yWkI4UlcwMXcxYXhGOElvX1RHbGE5c0tvUVBoT1dCWnlGV085ZUktRTIyN2xZaWNuTDdTa0Y0bGVPSF9mUlp6YXBtdnVsWXlOWTVWYjJmMl8yRFJDaVlPV3BXMTBWQXEtMGRhZGVDX3FfdndJUVdMRjlvcjFKQXh6VkVqY2lsQQ?oc=5)
 - 2026-11-30 **Bank of America**: [BofA’nın Türk Altın’daki (TRALT) payı yüzde 3’ü aştı - Paratic Haber](https://news.google.com/rss/articles/CBMid0FVX3lxTE1NTzhXWS1uZWZrOHZaZXJYT2hvOXoyV2VQM0JOVU9Tc0V2bjVDcUpNSVpGMDhWTkRNamNYSWp1ekQtRDBFcTEtcWcySHJpZE9Ma21hbVB0VDRwYXRIMlJmWDlzSG1TUnZKbGhUS1JwellVRG1UUXZF?oc=5)
 - 2026-11-30 **Bank of America**: [Bank of America (BofA) Türk Altın İşletmeleri’nde (TRALT) kritik sınırı aştı - Rota Borsa](https://news.google.com/rss/articles/CBMimgFBVV95cUxQRVZjaFg3M05veS1yclJObEFtWVJEU3Z4NTA4UDV4TzlwNTg4bi1RaGJIQVgtcXY0Nzg4ZVVjQ1B5a1lzUWlQMklMVXhUckxxelpRYjFFa0xtZG1ZSGV4TXZkOEtLdGJ3RE1VQXg0MmEzOUhsZUQtNm5JaFp0U2FfVmlQTzdyVzdLOWN4VlJOaVJYT1lxZ0xNYjl3?oc=5)
-- 2026-11-30 **Bank of America**: [TRALT Hisse Analizi: BofA'dan Büyük Alım Ve Yeni Seviye - Finans Hattı](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTmRJR3lxTDUzV1RNbUg4SzhRWktxVjhWdE52NHhVUHdtWEdIMzJtRlpjOFdBeERDVzJPYm9rLW5FbEZkSG1FdHp4cXYtQ3Z6amVoS1JfODAwMUFjajFXZng5RVFEaG5zcGZRT0ZubW5UMG51cHFNNlBWRGdpN3NYN1VrMkNubDg1SGI3TklB?oc=5)
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
+- 2026-12-03 **ING**: [Quick take Turkey Today, 08:49 Turkey's November CPI sends encouraging signals Read this Quick take](https://think.ing.com/snaps/turkish-cpi-delivered-encouraging-signals-in-november/)
 - 2026-12-03 **ING**: [Quick take Turkey Published 08:49 Turkey's November CPI sends encouraging signals Read this Quick take](https://think.ing.com/snaps/turkish-cpi-delivered-encouraging-signals-in-november/)
 - 2026-12-03 **ING**: [Quick take Turkey 1 December Don’t read too much into Turkey's surprise GDP growth Turkey’s economy grew by 3.0% in 3Q, exceeding expectations, but momentum is slowing](https://think.ing.com/snaps/dont-read-too-much-into-turkeys-surprise-gdp-growth/)
 - 2026-12-03 **ING**: [Quick take Turkey 22 October Turkish central bank resumes rate cuts and signals more to come](https://think.ing.com/snaps/the-turkish-central-bank-resumed-rate-cuts-signaled-more-to-come/)
@@ -153,12 +155,13 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-01 **ING**: [Quick take Turkey Today, 09:12 Don’t read too much into Turkey's surprise GDP growth Read this Quick take](https://think.ing.com/snaps/dont-read-too-much-into-turkeys-surprise-gdp-growth/)
 - 2026-12-01 **ING**: [Quick take Turkey Published 09:12 Don’t read too much into Turkey's surprise GDP growth Read this Quick take](https://think.ing.com/snaps/dont-read-too-much-into-turkeys-surprise-gdp-growth/)
 - 2026-12-01 **ING**: [Turkey 13 November Turkey’s annual current account deficit narrows sharply Domestic demand and lower net gold imports drove Turkey's large surplus in September](https://think.ing.com/articles/turkeys-annual-c-a-deficit-narrowed-sharply/)
-- 2026-12-01 **ING**: [Quick take Turkey 11 September Turkey's current account deficit maintains its widening trend](https://think.ing.com/snaps/turkish-current-account-deficit-maintains-widening-trend/)
 
 ## Küresel kurum görünümleri ve yayınları (son 14 gün; haber ◐, kurum sayfası ✅)
 
+- 2026-12-03 **Invesco**: [Invesco Releases 2027 Investment Outlook "Beyond Concentration," Expects Continued Economic Expansion and Greater Differentiation - TradingView](https://news.google.com/rss/articles/CBMilgJBVV95cUxORTJpWFVNWTJvazJ3MlY2a3dobWhDTUVPUkQ0Z3U5RkpjMXR1ZFZRci1zb21jWTZyT0FrUlQ1Mk10ZzcyWVZZXzJubVNyamJjUDEtSHlNV0g2SGVWQ2w1UEJVSnNvbXE1OUFtOTJYS0hXV196QkFBVVJsSVN2blhGbGd3YU44cXlJMjhWVFhMU1drYWNfNWZHQkJFWWxtVjU3M21zNVJxWWJ5SUwwMTMtUHh6MGhiTG5ZLU1qd3ZEWTRjdUJoRnBvYmhMaXpqUUVraEZnaHByODZzWG9VR0ZwNC1TY0ZBMjdoY2x2anowSTBmeGJFZ0dVWTRUSFVCMHI1TW5uTG5BR1ZCRzNWcXRZcEVYaURwZw?oc=5)
 - 2026-12-03 **Goldman Sachs**: [Watch Goldman Sachs' McClure Optimistic for 2027 M&A Outlook - Bloomberg.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxON0dFZXA0dmM4RjFlRnRhcms5d3BNMlhEZC1WbHpFYjZ2ZXl1bXA1MGRyaU1abjc1QVpmM01FOUh6Z1g5V2lrLWIxNEZVek1oUndCZm1ZdFJmbUduTGhzRkVZLUFWQkNMc0t4T2plS285R1gyNUdpWlQ4SjV5M0c0S1Q3aHEzcmoyN3lDYkxQenVQOThnV2hmVkJma19Jb04yTTk5NGJSNEhjTkRn?oc=5)
 - 2026-12-03 **BlackRock**: [BlackRock's 2027 Outlook: AI Investment Shifts Toward Applications, Bonds Regain Role as Income Engine - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1QbUVhQXhrampGUmw0QWZhTldwMHZ4ZHlxbHlvbFVpNTl2aXJqbVN4X2FldzEwakIwLVA1YktFRnNrcXlZby1sSGVESFlwdXlmMmg4MUxrWl9RSUx2ZjVEZGRQakNqR1pKMWFuYnFXUFdMNDc4SVE?oc=5)
+- 2026-12-02 **HSBC**: [NIO stock rating downgraded by HSBC on weaker volume, margin outlook - Investing.com UK](https://news.google.com/rss/articles/CBMixwFBVV95cUxNLWNwQXRrXzdseTBzX0c4RThzS0x2MjFWNHBPV013N19PVlg3M3oyLU9ibFJIdnFRMWdlcHdqUDIteVg1ZjVnQ2xOM2dGdnRhenM0bnRRRDFjNjdGeUhDRTJlUDFQVkxlWE1rLVZsV24wT0swbG5nVUVaaDBsdFgxWXhQeEVZa3c4S3MzM0xvSE94eWFZbHB6RVhZSW41dXB5UzdyS2FQbFBtSmFlemNndmR6bExoMlpHUzZlVU1lc2NSdGN4MkpB?oc=5)
 - 2026-12-02 **Amundi**: [Amundi's 2027 Outlook: Five Forces—Policy, Capital, Technology, Energy and Pricing Power—Intertwine, Urging Investors to Break Free From Traditional Stock-Bond Framework - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE9UYlZnNzhrLS1FODFMblN1YUQ1VUQ2MmtkcHFtdG5INWFWcGlyOGJyYTZ6ZWdqR3NTcklXSFBfT3JSQkZlTWZaaXRvcHZuVkdIY2dBbXotNEY3Z2F4UHdZYjJxVlMwQlZTQmRPb3FmUUVDT0k0Znc?oc=5)
 - 2026-12-02 **BlackRock**: [BlackRock 2027 Outlook Warns State Grid Rules and Cost Fights Govern AI Data Center Pace - CASRAI](https://news.google.com/rss/articles/CBMihwFBVV95cUxPV1NtLWMxQjFrTEdIMkRHQy1Zd2VIYmxQVXhFMzBXSElfZEhMNkZBWV9fU0xVSTVwdkc3a1ZkSjNpNnNXUEtOdlpjdW5OY3BiLTZlRURZVDFKNGR3alpIeGVWajh4dGZtLWQyeE83WkZSQWZRNUdTeXpERjVlLWhaQWtwMXNYZ2c?oc=5)
 - 2026-12-02 **BlackRock**: [BlackRock’s 2027 Outlook: Gold and Bitcoin Failed to Diversify Risk During Asset Selloffs - TradingView](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNV2dCc3c2RWc0ZWI2dWViaTNJdGs1UERXWkFrQnoxMngwMEZmZ1BpMnJsN3Y5X1FkZmo0OHBDWUNzZEhudlZ3YWZBdS0zQW54ODlaUnp3TmJXUDJ6N2ppYnE4Q0FFbzBoOUUyOGJJQnFVN1BKOFd1cWZpSjM5bG81VVpYdTZEVkJ5X1RqVmVBN2tHOVhmblVpbWMzTDRiMDNYbktWWDlnNEFZbzNrMm9tWWlfY25IVk9Dc1MxYl9jSTNFRXA3N0hVMTFPNm5CVlBPbUhTc08yTnFrak9wZEhGM2JxVXBJUQ?oc=5)
@@ -172,11 +175,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-11-27 **JPMorgan**: [Adidas, Puma stocks fall as JPMorgan downgrades both on 2027 outlook - TradingView](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZV9KN0h6N19CVW5obWRYb2MydWZCWHdCYjg5YU0wYThSNUxoNEN3TnRTRmFvSG9jRjV1NldFRV9sWmlXeWRONjMyZDdqRmdzRGJrbXotMVRuSVRteGc0c3hpVHVCcWpObGhhc0Q1SHNhOXpIemJSc1RrdjdTMmItTlVKdkRwTUlHdi1YRXUzMDZzZGxlRm12UWtieXg1b3Nad0tUSjVxTklJdDNac0RobExmQk92RkhzTVEyaF9jbUVKZw?oc=5)
 - 2026-11-27 **ING**: [Swedish Krona: Can the Riksbank tightening outlook support the recovery? – ING - www.tmgm.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxNLVd0ZE9nWFJDdS1PRi1QU1duTWRKREVFRWw1LTBqU1hxSVhocE95R0lLbW9oaV8xWVZseEY5dFdEaF9YYS0yb0oySVRsUFZCczdNMmp6MGdYSFg5ZlhraFRoTmJWZjZKN1lyd1FVWGRReDI3NjFmcFVzTXdoU0JmSjBZSmZaRG9YMjRGUWUtenRkdTdBX0VZN3V1aGlVSWZUbkc2SHhnU25KbXdWVHlrMzlabG05eHNhMUZUSVdFYkxXRk84bko5NjlISlU?oc=5)
 - 2026-11-27 **JPMorgan**: [JPMorgan faiz indirimi tahminini değiştirdi: Mart 2027’yi işaret etti - TR724](https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWV4WEdMcWlPUG4yYXIyeElMQkFrYmNKUXpUY1U3RjBTU3RLX2FCa0tPbEpEUV9TaXBNUDU1UFRQdk5XUm1FdzdHWV9FUXY5cnNJVjUyR0U0LU1WbjZoaVp2UEh5OEtZa2lCN3gzX05MeGpCelJJQUxzSFlhVkhMX3dCT0J3TzRLZ3ViMDhxSWJsY1pC?oc=5)
-- 2026-12-03 **ING**: [Hungary 1 December Hungary’s growth slowdown is less worrying than it looks Hungarian GDP growth is expected to speed up in the last quarter of the year](https://think.ing.com/articles/hungarys-growth-slowdown-is-less-worrying-than-it-looks/)
-- 2026-12-03 **ING**: [FX Published 07:34 FX Daily: French pain eases, euro pain doesn’t French bond risk premium has shrunk as centre-right candidate David Lisnard has risen in the polls. It hasn't been enough to lift EUR/](https://think.ing.com/articles/fx-daily-french-pain-eases-euro-pain-doesnt/)
-- 2026-12-03 **ING**: [Rates Spark Published 07:14 Rates Spark: Real rates lift global yields as French spreads tighten France’s 10-year spread over Germany has fallen below 130bp but the rally could be short-lived](https://think.ing.com/articles/rates-spark-real-rates-lift-global-yields-as-french-spreads-tighten/)
-- 2026-12-03 **ING**: [Commodities daily 30 November The Commodities Feed: OPEC+ delays production quota decision Oil flows from the Persian Gulf have held up well despite ongoing attacks on vessels](https://think.ing.com/articles/the-commodities-feed-opec-pushes-back-production-quota-decision301126/)
-- 2026-12-03 **ING**: [30 November FX Daily: Jobs data to keep dollar supported this week Despite a better risk-seeking environment, the dollar looks set to stay strong this week](https://think.ing.com/articles/fx-daily-jobs-data-to-keep-dollar-supported-this-week/)
+- 2026-12-03 **ING**: [AI Published 13:30 The year of AI: smarter, bigger, riskier – and about to break the locks of… 2026 brought AI breakthroughs, soaring valuations and new risks. Will the boom survive 2027?](https://think.ing.com/articles/the-year-of-ai-smarter-bigger-riskier-and-about-to-break-the-locks-of-the-internet/)
+- 2026-12-03 **ING**: [FX Today, 07:34 FX Daily: French pain eases, euro pain doesn’t French bond risk premium has shrunk as centre-right candidate David Lisnard has risen in the polls. It hasn't been enough to lift EUR/USD](https://think.ing.com/articles/fx-daily-french-pain-eases-euro-pain-doesnt/)
+- 2026-12-03 **ING**: [Rates Spark Today, 07:14 Rates Spark: Real rates lift global yields as French spreads tighten France’s 10-year spread over Germany has fallen below 130bp but the rally could be short-lived](https://think.ing.com/articles/rates-spark-real-rates-lift-global-yields-as-french-spreads-tighten/)
 
 ## Yabancı aracı kurum takas haberleri (son 7 gün, ◐; araştırma değil, işlem akışı)
 
