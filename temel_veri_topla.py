@@ -27,6 +27,11 @@ _EVREN = os.environ.get("EVREN", "")
 if _EVREN == "BIST100":
     SEMBOLLER = [l.split("#")[0].strip().upper().replace(".IS", "") for l in open("config/bist100_uyeler.txt", encoding="utf-8") if l.split("#")[0].strip()]
     BANKALAR = BANKALAR | {"TSKB", "ALBRK"}
+# 03.12 EKI (paket76): EVREN=LISTE + SEMBOL_DOSYA=<yol> ile verilen semboller (gecmis BIST 100 uyeleri; saglamlik calismasi).
+# Bu modda ozet dosyasi toplama_ozeti_liste.json'a yazilir; canli toplama_ozeti.json degismez.
+if _EVREN == "LISTE":
+    SEMBOLLER = [l.split("#")[0].strip().upper() for l in open(os.environ["SEMBOL_DOSYA"], encoding="utf-8") if l.split("#")[0].strip()]
+    BANKALAR = BANKALAR | {"TSKB", "ALBRK", "SKBNK", "QNBTR", "ICBCT", "KLNMA"}
 URL = "https://www.isyatirim.com.tr/_layouts/15/IsYatirim.Website/Common/Data.aspx/MaliTablo"
 UA = "Mozilla/5.0 (bist-veri temel_veri_topla)"
 BASLANGIC_YIL = 2020   # TTM icin bir onceki yil sonu gerekir; carpanlar 2021'den itibaren uretilir
@@ -111,7 +116,8 @@ def main():
             ozet[s] = {b: {"grup": ham[b]["grup"], "kalemler": list(ham[b]["kalemler"])} for b in ham}
     kayit = {"olusturma_utc": datetime.now(timezone.utc).isoformat(), "mod": "KESIF" if KESIF else "TAM",
              "ceyrek_sayisi": len(ceyrekler()), "hatalar": hata_log[:60], "ozet": ozet}
-    json.dump(kayit, open(f"{CIKTI}/kesif.json" if KESIF else f"{CIKTI}/toplama_ozeti.json", "w", encoding="utf-8"),
+    ozet_ad = "kesif.json" if KESIF else ("toplama_ozeti_liste.json" if _EVREN == "LISTE" else "toplama_ozeti.json")
+    json.dump(kayit, open(f"{CIKTI}/{ozet_ad}", "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
     print(json.dumps({s: {b: (v if not KESIF else v["kalem_sayisi"]) for b, v in d.items()} for s, d in ozet.items()}, ensure_ascii=False))
     print("hata sayisi:", len(hata_log))
