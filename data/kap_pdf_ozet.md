@@ -1,11 +1,20 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-02 18:57 TR · durum OK · seçilen 31 · yeni 2 · hata 0
+Üretim: 2026-12-03 09:03 TR · durum OK · seçilen 25 · yeni 9 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 02.12.2026 20:40:29 | OYAKC | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1705723) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 02.12.2026 20:40:14 | OYAKC | [Kar Payı Dağıtım İşlemlerine İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1705722) | tur=bedelsiz_sermaye_artirimi · Kar Payı Dağıtım İşlemlerine İlişkin Bildirim Şirketimizin 2 Aralık 2026 tarihinde yapılan Olağanüstü Genel Kurul Toplantısı'nda Şirketimiz sermayesini temsil eden hisse senedi sahiplerine | OK |
+| 02.12.2026 20:31:57 | ZRGYO,EKGYO | [Maddi Duran Varlık Alımı](https://www.kap.org.tr/tr/Bildirim/1705721) | Şirketimizin gayrimenkul portföyünü gelişim potansiyeli yüksek bölgelerde çeşitlendirme ve büyük ölçekli karma kullanımlı proje geliştirme stratejisi doğrultusunda; Şirketimiz Yönetim Kurulunun kararı ile İstanbul ili, B | OK |
+| 02.12.2026 20:24:58 | VKGYO,EKGYO | [Maddi Duran Varlık Alımı](https://www.kap.org.tr/tr/Bildirim/1705719) | Şirketimiz Yönetim Kurulu Kararı doğrultusunda, İstanbul ili, Başakşehir ilçesi, Mahmutbey Mahallesi, 2501 ada 17, 18, 21, 22 ve 23 parseller ile 2505 ada 6 parselde kayıtlı, toplam 195.736,34 m² yüzölçümlü, Emlak Konut  | OK |
+| 02.12.2026 20:20:52 | HLGYO,EKGYO | [Maddi Duran Varlık Alımı](https://www.kap.org.tr/tr/Bildirim/1705718) | Şirketimiz Yönetim Kurulu Kararı doğrultusunda, İstanbul ili, Başakşehir ilçesi, Mahmutbey Mahallesi, 2501 ada 17, 18, 21, 22 ve 23 parseller ile 2505 ada 6 parselde kayıtlı, toplam 195.736,34 m² yüzölçümlü, Emlak Konut  | OK |
+| 02.12.2026 20:20:10 | EKGYO,HLGYO,VKGYO,ZRGYO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1705709) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 02.12.2026 19:12:07 | KTLEV,EKGYO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1705665) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 02.12.2026 18:49:45 | DOAS,DGGYO | [Ortaklık Aleyhine Dava Açılması veya Davaya İlişki](https://www.kap.org.tr/tr/Bildirim/1705652) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
+| 02.12.2026 18:44:08 | YKB,YKBNK,GPO,KCP,YKR,YKYAT | [Finansal Duran Varlık Satışı](https://www.kap.org.tr/tr/Bildirim/1705648) |  | OK |
 | 02.12.2026 17:29:36 | TTKOM | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1705538) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 02.12.2026 16:47:07 |  | [Hak Kullanımı](https://www.kap.org.tr/tr/Bildirim/1705409) | - Hak Kullanımı | OK |
 | 02.12.2026 09:35:12 | ISATR,ISBTR,ISCTR,ISKUR,TIB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704937) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
@@ -57,12 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 25.11.2026 20:14:29 | TTRAK | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1702782) | derecelendirme_notu=AA (tr) · Kredi derecelendirme kuruluşu JCR Eurasia Rating (JCR-ER), şirketimizin Uzun Vadeli Ulusal Kurum Kredi Rating Notunu "AA (tr)", Kısa Vadeli Ulusal Kurum Kredi Rating Notunu " J1+ (tr)", görü | OK |
 | 25.11.2026 20:07:21 | EKGYO,HLVKS | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1702780) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 25.11.2026 19:01:11 | ZOREN | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1702723) | Uluslararası derecelendirme kuruluşu Moody's tarafından yapılan son değerlendirme sonucunda, [kişi] notu ‘sadece 3 iş günü için' " Caa3-PD"den "Caa3-PD/LD"ye revize edilmiştir. 3 iş günü sonrasında "Caa3-PD'' olarak koru | OK |
-| 25.11.2026 18:51:53 | KCAER | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1702715) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 25.11.2026 18:35:16 | ANHYT | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1702706) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
-| 25.11.2026 18:18:20 | ARCLK | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1702677) | Hollanda'da yerleşik ve paylarının tamamına sahip olduğumuz bağlı ortaklığımız Beko B.V.'nin finansman ihtiyacının karşılanması amacıyla gerçekleştirilecek sermaye artırımı kapsamında, Şirketimiz tarafından 273.078.736,3 | OK |
-| 25.11.2026 18:16:37 | JCRAV,ASTOR | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1702673) | [kişi] Avrasya Derecelendirme Anonim Şirketi tarafından değerlendirilmiştir. Ayrıntılı bilgilere ekteki PDF dosyasından ulaşabilirsiniz. Kredi Derecelendirmesi | OK |
-| 25.11.2026 18:15:12 | JCRAV,TTRAK | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1702670) | Türk Traktör [kişi] Avrasya Derecelendirme Anonim Şirketi tarafından değerlendirilmiştir. Ayrıntılı bilgilere ekteki PDF dosyasından ulaşabilirsiniz. Kredi Derecelendirmesi | OK |
-| 25.11.2026 18:14:30 | EGGUB | [Ortaklık Aleyhine Dava Açılması veya Davaya İlişki](https://www.kap.org.tr/tr/Bildirim/1702668) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
-| 25.11.2026 17:08:23 | BTCIM | [SPK İşlem Yasağı Nedeniyle Pay Duyurusu](https://www.kap.org.tr/tr/Bildirim/1702557) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
-| 25.11.2026 16:49:38 | FROTO | [Hak Kullanımı](https://www.kap.org.tr/tr/Bildirim/1702526) | - Hak Kullanımı | OK |
-| 25.11.2026 15:30:52 | AHGAZ | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1702433) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
