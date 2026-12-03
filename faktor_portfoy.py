@@ -257,6 +257,16 @@ def main():
               f"- Secilen: {', '.join(e['secilen'])}", f"- USDTRY {e['usdtry']} ({e['usdtry_kaynak']})"]
     except Exception as ex:
         L += ["", f"## Ikincil olcum: BIST 100 - HATA: {type(ex).__name__}: {ex}"]
+    # 03.12 (paket74): test portfoyleri P5-P8 (ayni hisse orani; yalniz ON_KAYIT_TEST_PORTFOYLERI.md onayliysa kayit yazar)
+    try:
+        import test_portfoyleri
+        kur, _ = usdtry_son()
+        tp = test_portfoyleri.calistir(P, oran["hisse_orani"], fiyat_tarihi, kur, simdi)
+        L += ["", "## Test portfoyleri (ayrinti data/test_portfoyleri/secim.md)", ""] + \
+             [f"- {k}: {', '.join(v or []) or '(secim yok)'}" for k, v in tp["secimler"].items()] + \
+             [f"- Yazilan kayit: {tp.get('kayit_yazilan')}"]
+    except Exception as ex:
+        L += ["", f"## Test portfoyleri - HATA: {type(ex).__name__}: {ex}"]
     open(f"{CIKTI}/secim.md", "w", encoding="utf-8").write("\n".join(L) + "\n")
     print("\n".join(L))
 
