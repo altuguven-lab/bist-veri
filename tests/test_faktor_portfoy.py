@@ -54,3 +54,15 @@ def test_momentum_skora_girmez():
     df2, sec2, _ = fp.secim(T, ev, P2, sek)
     assert sec1 == sec2 and np.allclose(df1["skor"].sort_index(), df2["skor"].sort_index())
     assert "M" not in df1.columns
+
+
+def test_evren100_listesi():
+    # 03.12 (paket71): BIST 100 uyeleri config/bist100_uyeler.txt'den (yorum satirlari haric)
+    kok = os.path.join(os.path.dirname(__file__), "..")
+    eski = os.getcwd()
+    os.chdir(kok)
+    try:
+        ev = fp.evren100()
+    finally:
+        os.chdir(eski)
+    assert len(ev) == 100 and all(not x.startswith("#") for x in ev)
