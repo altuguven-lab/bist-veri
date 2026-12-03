@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""ASAMALI GERIYE TEST (03.12.2026, paket77). SALT OLCUM, KESIF, TAVSIYE DEGILDIR. Kurallar ON_KAYIT_ASAMALI.md'de.
+"""ASAMALI GERIYE TEST (03.12.2026, paket77; 77b: EVDS 1000 gozlem siniri duzeltmesi). SALT OLCUM, KESIF, TAVSIYE DEGILDIR. Kurallar ON_KAYIT_ASAMALI.md'de.
 Hicbir portfoy kuralini (P3, P5-P8) DEGISTIRMEZ; yalniz gercek para kararina bilgi verir.
 
 ASAMA=1  Tam sistem, nokta-zaman evren (2021-06 -> son ay)
@@ -214,9 +214,8 @@ def evds_aylik(kod, bas):
     anahtar = os.environ.get("TCMB_EVDS_API_KEY")
     if not anahtar:
         return None
-    from makro_akim_reel import cek
     out = {}
-    for x in cek(kod, bas, dt.date.today(), anahtar):
+    for x in g.evds_parcali(kod, bas, dt.date.today(), anahtar):
         p = x["tarih"].split("-")
         try:
             if len(p) == 2:
@@ -233,9 +232,8 @@ def evds_gunluk_kararlar(bas, bit):
     anahtar = os.environ.get("TCMB_EVDS_API_KEY")
     if not anahtar:
         return {}
-    from makro_akim_reel import cek
     k = {}
-    for x in cek("TP.APIFON4", bas, bit, anahtar):
+    for x in g.evds_parcali("TP.APIFON4", bas, bit, anahtar):
         try:
             gg, aa, yy = x["tarih"].split("-")
             k[f"{yy}-{aa}-{gg}"] = {"politika_faizi": float(x["deger"])}
@@ -602,7 +600,8 @@ def md(s):
     a = s["asama"]
     L = [f"# Asamali geriye test - Asama {a} ({s['uretim_utc'][:16]} UTC)", "",
          f"On kayit `{(s.get('on_kayit_sha256') or '')[:16]}`. Kesif, baglayici degil; portfoy kurallarini degistirmez. "
-         f"{s.get('bas')} -> {s.get('son')}. Reel faiz: {s.get('reel_kaynak')}. Fiyat hatasi: {s.get('fiyat_hatasi')}.", ""]
+         f"{s.get('bas')} -> {s.get('son')}. Reel faiz: {s.get('reel_kaynak')}. Fiyat hatasi: {s.get('fiyat_hatasi')}. "
+         f"Primi hesaplanamayan ay: {len(s.get('prim_eksik_ay') or [])} {(s.get('prim_eksik_ay') or [])[:3]}.", ""]
     y = s.get("yorum") or {}
     L += [f"## Yorum: {json.dumps(y, ensure_ascii=False, default=str)}", ""]
     if s.get("olcu"):
@@ -650,7 +649,8 @@ def main():
     s, navs, aylar = {1: asama1, 2: asama2, 3: asama3}[asama](cx, n_pl)
     s.update({"asama": asama, "uretim_utc": dt.datetime.now(dt.timezone.utc).isoformat(), "on_kayit_sha256": sha,
               "git_sha": os.environ.get("GITHUB_SHA"), "reel_kaynak": cx["reel_kaynak"], "fiyat_hatasi": cx["fiyat_hatasi"],
-              "evren_tum": len(cx["tum"]), "deneme_sayisi": DENEME_SAYISI})
+              "evren_tum": len(cx["tum"]), "deneme_sayisi": DENEME_SAYISI,
+              "prim_eksik_ay": [r["ds"] for r in aylar if r.get("prim") is None]})
     if navs:
         n0 = next(iter(navs.values()))
         s["bas"], s["son"] = str(n0.index[0].date()), str(n0.index[-1].date())
