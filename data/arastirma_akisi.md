@@ -8,9 +8,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 33 |
-| haber | OK | 22 |
+| haber | OK | 16 |
 | kurum_yayin_sayfalari | OK | 46 |
-| kuresel_gorunum | OK | 14 |
+| kuresel_gorunum | OK | 12 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -166,17 +166,17 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-01 **Morgan Stanley**: [Watch Equity Markets Strategy: Morgan Stanley Says Europe to Be 'Great Diversifier' in 2027 - Bloomberg](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWGluUkUxdmpTSzZMZjAzcUR2bGZSUXFlUEI2Y3hXWDBHa2d3TjlUZVNvMThlNkVmU0NPNnpTZVBUWjVFczJOVDFXWFZaSk9scmtTMnFzbmxSZGNZTTBWX3ZZOXlDR05FWVdMcm5kMWV2aW5Od2dHYWFmSjM4NTZxMDdXemd0SlpsdGFOVHdlMVY3SlN3TnRFbzZtelU5eVJ5WUpXS3FFV28tQUJK?oc=5)
 - 2026-12-01 **HSBC**: [HSBC Private Bank sees volatile markets but positive outlook for 2027 - China Labour Bulletin](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeDg1NmhXdVVMTDAzTFhWN2hoRzVrUGdRQlpFQ1VnNlp2S19hV19uMUpYdHA1QnZSd3VLbkYzR0JzV1d6elBvY2x4bGxmcGhreWRBdTV1VWJMMjVuM3RvSVBoVGdNd3owSjVaMjNOMjdqTEwwa1FiQ0h5c2F0NnZBQUJMWTdMdi1fNFlKM0tJTXlRSnNGS09qYU9zX1NsX1E?oc=5)
 - 2026-12-01 **BlackRock**: [Watch Markets: BlackRock Going Overweight US Equities in 2027 Outlook - Bloomberg.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxNXzBBMXRDM1NyM3NRSlNaUWVzSWJOaGZ0NEY1UktDVDJyQU5xa2pGbnJBYjNfUndRdXRXeTc2bnluVkl2Zzh4OXdZVGdlaUcxQ2hsNEJ2MDA5aEtqa3N0YW1CSHBTcm1EMFZ0cG9DZk9aSVg5ZGtaSmUyWWI2aWVoS21CUUtrWEk3WVEzcHRuWHROXy1Za2dKSTdBTXVMTzVVLVRtQmlsSUlaZGY1aEE?oc=5)
+- 2026-11-30 **UBS**: [Rio Tinto gets UBS upgrade despite 17% cut to 2027 EPS forecast - Proactive financial news](https://news.google.com/rss/articles/CBMizgFBVV95cUxQMWJIQzJCU0hzQVdnLVJXLUY5SEpXcHNnYTJYMWlNR21WTU4yZHBQUHl2cHZHajR1cWZBejE3bzFQWFY1OHBMSWl2YTUtS0U2elliUi1keG0yQmVPZU45Q0l1dGczbUNNRzFqMTRrRTBCdGxEZTEzbVpyLXVON3gzZmlrMll0cnZLX3BST0RQWnpJVFdoVEdBZEVDWHlBV1Jrd1FhZG1aNGRNOFlCN0g0em1iWDBOWGhjTDZkaFRBNC15WEU4c1pEejhLTDhTZw?oc=5)
 - 2026-11-30 **Invesco**: [Invesco Mortgage Capital Stock Price Forecast. Should You Buy IVR? - StockInvest.us](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5id2dELUcyZHNoMDdRakNqTW5HMEd0QUNGWHBiYjFtcHp0ZDNkLVJPSTYwbjZpRWYyLThlMWM1emhJYmllZmZR?oc=5)
-- 2026-11-30 **UBS**: [Rio Tinto gets UBS upgrade despite 17% cut to 2027 EPS forecast - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZXR0MDBJRUZkNnNnSXR6aG9aRkREeUtjLTdfTlQ2djBYS09LZmdadnRQUTd5VHc1bHlQcmxJa01nNGw4SnBRcS1pdmJCdmlEb2ZYaGpCa0Fua1ZBcVU3Z1N0ZC1DVzNnWEtQQW9yNi1sMHZKQTFhVnRKWlhtT0toTA?oc=5)
 - 2026-11-30 **BlackRock**: [BlackRock's head of digital assets discusses 2027 outlook for crypto - CNBC](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMHVCYTkxNVRzdG5PSjVzNFlYSWdLZk42MThTeDRQbkIzeTZoMVpaMmNONmRvX3FyRXR4eDZNZVF2Sk9qXzZjWWRaSEF0N2J3Q3FjSFp3UndYT3o1Z1dCSjZKNGVtMWtyckQ2RnN3Vi1uczczYTFMZEhpbXh0NVgzWlM3Q0xBXzFZNDJnMTBKUEl4UHVtUzlkSDJOWlNubmd6cF9WNGVUOWYzaWtwWVF3?oc=5)
 - 2026-11-27 **JPMorgan**: [Adidas, Puma stocks fall as JPMorgan downgrades both on 2027 outlook - TradingView](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZV9KN0h6N19CVW5obWRYb2MydWZCWHdCYjg5YU0wYThSNUxoNEN3TnRTRmFvSG9jRjV1NldFRV9sWmlXeWRONjMyZDdqRmdzRGJrbXotMVRuSVRteGc0c3hpVHVCcWpObGhhc0Q1SHNhOXpIemJSc1RrdjdTMmItTlVKdkRwTUlHdi1YRXUzMDZzZGxlRm12UWtieXg1b3Nad0tUSjVxTklJdDNac0RobExmQk92RkhzTVEyaF9jbUVKZw?oc=5)
 - 2026-11-27 **ING**: [Swedish Krona: Can the Riksbank tightening outlook support the recovery? – ING - www.tmgm.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxNLVd0ZE9nWFJDdS1PRi1QU1duTWRKREVFRWw1LTBqU1hxSVhocE95R0lLbW9oaV8xWVZseEY5dFdEaF9YYS0yb0oySVRsUFZCczdNMmp6MGdYSFg5ZlhraFRoTmJWZjZKN1lyd1FVWGRReDI3NjFmcFVzTXdoU0JmSjBZSmZaRG9YMjRGUWUtenRkdTdBX0VZN3V1aGlVSWZUbkc2SHhnU25KbXdWVHlrMzlabG05eHNhMUZUSVdFYkxXRk84bko5NjlISlU?oc=5)
 - 2026-11-27 **JPMorgan**: [JPMorgan faiz indirimi tahminini değiştirdi: Mart 2027’yi işaret etti - TR724](https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWV4WEdMcWlPUG4yYXIyeElMQkFrYmNKUXpUY1U3RjBTU3RLX2FCa0tPbEpEUV9TaXBNUDU1UFRQdk5XUm1FdzdHWV9FUXY5cnNJVjUyR0U0LU1WbjZoaVp2UEh5OEtZa2lCN3gzX05MeGpCelJJQUxzSFlhVkhMX3dCT0J3TzRLZ3ViMDhxSWJsY1pC?oc=5)
+- 2026-12-03 **ING**: [Hungary 1 December Hungary’s growth slowdown is less worrying than it looks Hungarian GDP growth is expected to speed up in the last quarter of the year](https://think.ing.com/articles/hungarys-growth-slowdown-is-less-worrying-than-it-looks/)
 - 2026-12-03 **ING**: [FX Published 07:34 FX Daily: French pain eases, euro pain doesn’t French bond risk premium has shrunk as centre-right candidate David Lisnard has risen in the polls. It hasn't been enough to lift EUR/](https://think.ing.com/articles/fx-daily-french-pain-eases-euro-pain-doesnt/)
 - 2026-12-03 **ING**: [Rates Spark Published 07:14 Rates Spark: Real rates lift global yields as French spreads tighten France’s 10-year spread over Germany has fallen below 130bp but the rally could be short-lived](https://think.ing.com/articles/rates-spark-real-rates-lift-global-yields-as-french-spreads-tighten/)
 - 2026-12-03 **ING**: [Commodities daily 30 November The Commodities Feed: OPEC+ delays production quota decision Oil flows from the Persian Gulf have held up well despite ongoing attacks on vessels](https://think.ing.com/articles/the-commodities-feed-opec-pushes-back-production-quota-decision301126/)
 - 2026-12-03 **ING**: [30 November FX Daily: Jobs data to keep dollar supported this week Despite a better risk-seeking environment, the dollar looks set to stay strong this week](https://think.ing.com/articles/fx-daily-jobs-data-to-keep-dollar-supported-this-week/)
-- 2026-12-03 **ING**: [France Yesterday, 16:49 France’s presidential race gets a new pro-market contender David Lisnard has emerged as a rising contender in France’s 2027 presidential campaign with an economically liberal a](https://think.ing.com/articles/frances-presidential-race-gets-a-new-pro-market-contender/)
 
 ## Yabancı aracı kurum takas haberleri (son 7 gün, ◐; araştırma değil, işlem akışı)
 
