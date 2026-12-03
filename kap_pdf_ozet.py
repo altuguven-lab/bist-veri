@@ -159,26 +159,76 @@ def aciklama_bolumu(yazi):
     return parca.strip()
 
 
-def alanlar(yazi):
+_TARIH = r"(\d{1,2}[./]\d{1,2}[./]\d{4}|\d{1,2}\s+(?:Ocak|Şubat|Mart|Nisan|Mayıs|Haziran|Temmuz|Ağustos|Eylül|Ekim|Kasım|Aralık)\s+\d{4})"
+_TUTAR = r"(\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?)\s*(?:(milyon|milyar)\s+)?(TL|TRY|USD|ABD Doları|EUR|Avro|Euro)\b"
+
+
+def tur_belirle(konu, yazi):
+    """03.12 (paket66) duzeltmesi: tur once bildirim KONUSUNDAN belirlenir. Eski surum yalniz metne bakiyordu:
+    - OYAKC "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim" ekindeki kar dagitim tablosunda "bedelsiz" satiri
+      oldugu icin nakit kar payi "bedelsiz_sermaye_artirimi" etiketlendi;
+    - TCKRC ihale metnindeki "Bölünmemiş" (yol) ve ARCLK pay satisi "birlesme_bolunme" etiketlendi.
+    Metne yalniz konu bir sey soylemiyorsa bakilir; o zaman da tam ifade aranir (kelime parcasi degil)."""
+    k = konu or ""
+    if re.search(r"Kar Payı|Kâr Payı|Temettü", k, re.I):
+        return "kar_payi"
+    if re.search(r"Bedelsiz", k, re.I):
+        return "bedelsiz_sermaye_artirimi"
+    if re.search(r"Bedelli|Sermaye Artırım", k, re.I):
+        return "bedelli_sermaye_artirimi" if not re.search(r"bedelsiz sermaye artırımı", yazi, re.I) else "bedelsiz_sermaye_artirimi"
+    if re.search(r"Birleşme|Bölünme", k, re.I):
+        return "birlesme_bolunme"
+    if re.search(r"Finansal Duran Varlık|Maddi Duran Varlık|Pay Satış|Pay Satın Alma", k, re.I):
+        return "varlik_alim_satim"
+    if re.search(r"İhale", k, re.I):
+        return "ihale"
+    if re.search(r"Kredi Derecelendirme", k, re.I):
+        return "derecelendirme"
+    if re.search(r"bedelsiz sermaye artırımı|bedelsiz pay", yazi, re.I):
+        return "bedelsiz_sermaye_artirimi"
+    if re.search(r"bedelli sermaye artırımı", yazi, re.I):
+        return "bedelli_sermaye_artirimi"
+    if re.search(r"\b(?:kar|kâr) payı dağıtım|\btemettü\b", yazi, re.I):
+        return "kar_payi"
+    if re.search(r"\b(?:birleşme|bölünme)\s+(?:işlemi|yoluyla|sözleşmesi)", yazi, re.I):
+        return "birlesme_bolunme"
+    return None
+
+
+def metindeki_tutarlar(yazi, azami=5):
+    """Metindeki para tutarlari (ilk birkac), cevreleyen kisa baglamla. Koda baglanmaz; yalniz okuma kolayligi."""
+    t = re.sub(r"\s+", " ", yazi or "")
+    sonuc = []
+    for m in re.finditer(_TUTAR, t):
+        sayi = m.group(1)
+        if len(sayi.replace(".", "").replace(",", "")) < 4 and not m.group(2):
+            continue                                         # 0,50 TL gibi hisse basi tutarlar alanlarda ayrica tutulur
+        sonuc.append({"tutar": sayi + (f" {m.group(2)}" if m.group(2) else ""), "para": m.group(3),
+                      "baglam": t[max(0, m.start() - 80): m.end() + 20].strip()})
+        if len(sonuc) >= azami:
+            break
+    return sonuc
+
+
+def alanlar(yazi, konu=None):
     """Hak kullanimi, kar payi, derecelendirme gibi yapilandirilmis alanlar (yalniz bulunanlar)."""
     a = {}
     for ad, desen in (("bedelsiz_oran_yuzde", r"bedelsiz[^%]{0,80}%\s*([\d.,]+)|%\s*([\d.,]+)[^.]{0,40}bedelsiz"),
                       ("bedelli_oran_yuzde", r"bedelli[^%]{0,80}%\s*([\d.,]+)|%\s*([\d.,]+)[^.]{0,40}bedelli"),
-                      ("brut_kar_payi_tl", r"brüt[^0-9]{0,40}([\d.,]+)\s*TL"),
+                      # "brüt ... 0,50 TL" ya da (03.12) "hisse başına 0,50 TL brüt" sirasi
+                      ("brut_kar_payi_tl", r"brüt[^0-9]{0,40}([\d.,]+)\s*TL|(?:pay|hisse)\s+başına\s+([\d.,]+)\s*TL\s+brüt"),
                       ("baz_fiyat_tl", r"(?:düzeltilmiş|teorik)\s+(?:baz\s+)?fiyat[^0-9]{0,40}([\d.,]+)"),
                       ("hak_kullanim_tarihi", r"hak kullanım(?:ı)?\s+(?:başlangıç\s+)?tarihi[^0-9]{0,20}(\d{2}[./]\d{2}[./]\d{4})"),
+                      # 03.12: kar payi odeme tarihi ("Ödeme Tarihi: 10.12.2026", "... 10 Aralık 2026 tarihinde ödenmesine")
+                      ("odeme_tarihi", r"(?:kar payı |kâr payı |nakit )?ödeme tarihi[^0-9]{0,30}" + _TARIH +
+                       r"|" + _TARIH + r"\s+tarihinde[^.]{0,80}?(?:ödenmesine|ödenecek|dağıtılmasına|dağıtılacak)"),
                       ("derecelendirme_notu", r"\b((?:AAA|AA|A|BBB|BB|B|CCC)[+-]?\s*\((?:tr|TR|Trk|tur|TUR)\))")):
         m = re.search(desen, yazi, re.I)
         if m:
             a[ad] = next(g for g in m.groups() if g)
-    if re.search(r"bedelsiz", yazi, re.I):
-        a["tur"] = "bedelsiz_sermaye_artirimi"
-    elif re.search(r"bedelli", yazi, re.I):
-        a["tur"] = "bedelli_sermaye_artirimi"
-    elif re.search(r"kar payı|kâr payı|temettü", yazi, re.I):
-        a["tur"] = "kar_payi"
-    elif re.search(r"bölünme|birleşme", yazi, re.I):
-        a["tur"] = "birlesme_bolunme"
+    t = tur_belirle(konu, yazi)
+    if t:
+        a["tur"] = t
     return a
 
 
@@ -202,12 +252,22 @@ def ozetle(b, tur, ham):
         r["not"] = "Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi."
         return r
     ac = aciklama_bolumu(yazi)
+    # 03.12 (paket66): YKBNK 1705648'de aciklama bolumu bos cikti ("ozet": ""). Bolum 40 karakterden kisaysa
+    # belgenin tamami kullanilir.
+    if len(ac) < 40:
+        ac = yazi.strip()
+        r["ozet_kaynagi"] = "belge_tamami"
     # Coklu kodlu bildirimde (ör. 4 sirketli Hak Kullanimi) bulunan oran/tutar hangi koda ait bilinemez -> alan yok
     if len(kod) == 1:
-        r["alanlar"] = alanlar(ac)
+        r["alanlar"] = alanlar(ac, konu)
     else:
         r["alanlar_not"] = "Birden fazla kod: oran/tutar alanlari koda baglanamadigi icin cikarilmadi; ozet metne bakin."
+        t = tur_belirle(konu, ac)
+        if t:
+            r["alanlar"] = {"tur": t}
     if re.search(METIN_GUVENLI, tam, re.I):
+        # 03.12: varlik satisi / ihale gibi bildirimlerde metindeki tutarlar baglamiyla (koda baglanmadan)
+        r["metindeki_tutarlar"] = [dict(x, baglam=maskele(x["baglam"])) for x in metindeki_tutarlar(ac)]
         m = maskele(ac)
         r["ozet"] = m[:OZET_KARAKTER] + ("…" if len(m) > OZET_KARAKTER else "")
     else:

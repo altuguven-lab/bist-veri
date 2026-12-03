@@ -76,3 +76,13 @@ Not: Cloudflare'de gün numaraları 1 = Pazar'dan başlar; `1-5` Pazar–Perşem
 - Depoya yazma artık 2 dakikada bir yapılır; bir sinyal depoda en geç yaklaşık 3 dakika sonra görünür. Telefondaki TradingView bildirimi bundan etkilenmez.
 - Webhook adresindeki `?k=` anahtarı, adresi bilmeyen birinin sahte sinyal yazmasını engeller (raporun 2.3 maddesi).
 - IP-8 ve V195 kayıtları şimdilik Pipedream'de kalıyor; günde iki alarm olduğu için kayıp riski yok. Mart 2027'den önce aynı köprüye taşınacak.
+
+## 9. Yayındaki Worker ile depodaki kodun eşitliği (03.12)
+
+01.12 ve 02.12 akşamı 19:42 TR (16:42 UTC) açığa satış tetiği GitHub'a hiç ulaşmadı. Aynı akşamlarda 19:40 ve 19:50 slotları çalıştı; 30.11'de 19:42 de çalışmıştı. 01.12'de 19:56 akşam denetimi slotu da gelmedi, 02.12'de geldi. Depodaki `cloudflare/cloudflare_kopru.js` dosyasında `"16:42": ["aciga_satis_tetikle"]` satırı yerinde ve testlerden geçiyor (`test_resmi_okuyucular.py`: yinelenen anahtar yok, her olay türünün bir iş akışı var). En olası neden: Cloudflare'de yayında olan Worker kodu depodaki dosyadan farklı (panelden yapılan bir düzenleme ya da eski bir sürüm).
+
+Kontrol ve düzeltme:
+1. Cloudflare panelinde Workers → `bist-kopru` → **Edit code**: `ZAMANLI` tablosunda `"16:42"` satırı var mı bakın.
+2. Yoksa ya da tablo depodakinden farklıysa depodaki `cloudflare/cloudflare_kopru.js` içeriğini olduğu gibi yapıştırıp **Deploy** edin.
+3. **Logs** (ya da `wrangler tail`) ile 16:42 UTC'de `zamanli tetik aciga_satis_tetikle:204` satırını görün. 204 dışındaki durum kodu GitHub tarafındaki bir hatadır.
+4. Bundan sonra Worker'da değişiklik yalnız depodaki dosyadan yapılır; panelden yapılan değişiklik aynı gün depoya da işlenir.

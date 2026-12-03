@@ -160,6 +160,72 @@ def json_olaylari(veri, bugun, kaynak):
     return olay
 
 
+# 03.12 (paket66): TUIK takvim sayfalari JavaScript uygulamasi (veriportali /Takvim ve takvim.tuik.gov.tr duz HTML'de
+# yalniz "JavaScript Gerekli" donuyor; data/tuik_ham kaydi). Duz okumada olay cikmazsa bu sayfalar Playwright ile
+# acilir; uygulamanin cektigi JSON yanitlari ve gorunen metin mevcut ayristiricilardan gecirilir.
+# Yalniz kesifte gorulmus adresler: data.tuik.gov.tr/Takvim (-> veriportali /Takvim), ana sayfadaki "VERI YAYIMLAMA
+# TAKVIMI" baglantisi ve o sayfanin kaynagindaki takvim.tuik.gov.tr/tr/ ("saved from url" notu).
+JS_ADAYLAR = [
+    "https://data.tuik.gov.tr/Takvim",
+    "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
+    "https://takvim.tuik.gov.tr/tr/",
+]
+
+
+def js_takvim(bugun, kesif):
+    """Playwright ile JS takvim sayfalari. Bulunan olaylari dondurur; her denemeyi kesif listesine yazar."""
+    try:
+        from playwright.sync_api import sync_playwright
+    except Exception as e:
+        kesif.append({"url": "playwright", "durum": "HATA", "hata": f"playwright yok: {str(e)[:100]}"})
+        return []
+    olay = []
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        for url in JS_ADAYLAR:
+            k = {"url": url, "yontem": "playwright"}
+            if not izinli(url):
+                k["durum"] = "ROBOTS_YASAK_YA_DA_OKUNAMADI"
+                kesif.append(k)
+                continue
+            ag = []
+            s = b.new_page(locale="tr-TR", user_agent=UA)
+
+            def yanit(r, ag=ag):
+                try:
+                    if "json" in (r.headers.get("content-type") or "") and len(ag) < 30:
+                        ag.append({"url": r.url, "durum": r.status, "govde": r.text()[:300000]})
+                except Exception:
+                    pass
+            s.on("response", yanit)
+            try:
+                s.goto(url, wait_until="networkidle", timeout=90000)
+                s.wait_for_timeout(3000)
+                metin = s.evaluate("() => document.body.innerText") or ""
+                k.update({"durum": "ACILDI", "son_url": s.url, "metin_karakter": len(metin), "json_yanit": len(ag),
+                          "json_adresleri": [a["url"][:200] for a in ag][:15]})
+                ad = guvenli_ad(s.url) + "_js"
+                open(os.path.join(HAM, ad + ".txt"), "w", encoding="utf-8").write(metin[:300000])
+                json.dump([{x: v for x, v in a.items() if x != "govde"} | {"ornek": a["govde"][:4000]} for a in ag],
+                          open(os.path.join(HAM, ad + "_ag.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+                once = len(olay)
+                for a in ag:
+                    try:
+                        olay += json_olaylari(json.loads(a["govde"]), bugun, a["url"])
+                    except Exception:
+                        pass
+                olay += satir_olaylari(metin, bugun, s.url)
+                k["olay"] = len(olay) - once
+            except Exception as e:
+                k.update({"durum": "HATA", "hata": str(e)[:160]})
+            finally:
+                s.close()
+            kesif.append(k)
+            time.sleep(1)
+        b.close()
+    return olay
+
+
 def guvenli_ad(url):
     return re.sub(r"[^A-Za-z0-9]+", "_", url)[:80].strip("_") or "sayfa"
 
@@ -210,6 +276,11 @@ def main():
         time.sleep(1)
 
     sinir = (bugun + dt.timedelta(days=21)).isoformat()
+    if not [o for o in olaylar if bugun.isoformat() <= o["tarih"] <= sinir]:
+        try:
+            olaylar += js_takvim(bugun, kesif)
+        except Exception as e:
+            kesif.append({"url": "playwright", "durum": "HATA", "hata": str(e)[:160]})
     tekil = {}
     for o in olaylar:
         if bugun.isoformat() <= o["tarih"] <= sinir:
