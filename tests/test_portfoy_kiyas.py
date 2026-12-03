@@ -129,3 +129,27 @@ def test_p3_fiyatsiz_gun_son_fiyatla_degerlenir():
     sec = [{"fiyat_tarihi": str(TAKVIM[2].date()), "secilen": ["DDD"], "agirlik_hisse_basi": 0.5}]
     nav, _ = pk.p3(sec, C, O, TAKVIM, gf, 0, 15)
     assert nav.pct_change().abs().max() < 0.01
+
+
+def test_calistir_ikincil_e100(monkeypatch):
+    # 03.12 (paket71): ek (BIST 100) secim kaydi varsa P3_E100 ayri nav ve plasebo olarak raporlanir
+    C, O = _fiyat({"DDD": (6, 0.10)})
+    xu = pd.DataFrame({"Open": 100.0, "Close": 100.0}, index=TAKVIM)
+    monkeypatch.setattr(pk, "HEDEF_PENCERE", (str(TAKVIM[0].date()), str(TAKVIM[-1].date())))
+    kararlar = {"2026-06-01": {"politika_faizi": 36.0}}
+    ek = {"C": C, "O": O, "sektor": SEKTOR,
+          "secimler": [{"fiyat_tarihi": str(TAKVIM[3].date()), "secilen": ["DDD", "EEE"], "agirlik_hisse_basi": 0.2}]}
+    X = pk.calistir(xu, C, O, _alarm([]), kararlar, SEKTOR, str(TAKVIM[1].date()), plasebo_n=20, ek=ek)
+    assert "P3_E100" in X["navs"] and "P3_E100" in X["plasebo"] and "P3" not in X["navs"]
+    assert X["plasebo"]["P3_E100"]["n"] == 20
+
+
+def test_calistir_p3_ana_olcum_olcu_hatasiz(monkeypatch):
+    # 03.12 (paket71): P3 islem listesi "dengeleme" kolonludur; olcu() getiri_pct aramamali (paket66'daki hata)
+    C, O = _fiyat({"DDD": (6, 0.10)})
+    xu = pd.DataFrame({"Open": 100.0, "Close": 100.0}, index=TAKVIM)
+    monkeypatch.setattr(pk, "HEDEF_PENCERE", (str(TAKVIM[0].date()), str(TAKVIM[-1].date())))
+    sec = [{"fiyat_tarihi": str(TAKVIM[3].date()), "secilen": ["DDD"], "agirlik_hisse_basi": 0.2}]
+    X = pk.calistir(xu, C, O, _alarm([]), {"2026-06-01": {"politika_faizi": 36.0}}, SEKTOR, str(TAKVIM[1].date()),
+                    plasebo_n=10, secimler=sec)
+    assert X["olcu"]["P3"]["dengeleme"] == 1
