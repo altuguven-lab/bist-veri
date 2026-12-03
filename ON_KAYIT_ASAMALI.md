@@ -2,7 +2,7 @@
 
 **Kayıt tarihi:** Bu satırın ONAYLANDI olarak `main`'e commit edildiği commit'in tarihi. Taslak 03.12.2026.
 **Uygulayan betik:** `geriye_asamali.py` (iş akışı: "Geriye Asamali", yalnız elle, `asama` girdisi 1 / 2 / 3)
-**Durum:** TASLAK. Onay için bu satır `**Durum:** ONAYLANDI` yapılıp `main`'e commit edilir. İş akışı yalnız onaylıysa çalışır.
+**Durum:** ONAYLANDI. Onay için bu satır `**Durum:** ONAYLANDI` yapılıp `main`'e commit edilir. İş akışı yalnız onaylıysa çalışır.
 
 Bu belge salt ölçüm tasarımıdır. Yatırım tavsiyesi değildir. **Hiçbir portföy kuralını (P3, P5–P8) değiştirmez**; ileri dönem kayıtları aynen sürer. Sonuçlar yalnız gerçek para kararına bilgi verir.
 
