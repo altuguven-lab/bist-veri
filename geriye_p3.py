@@ -44,10 +44,22 @@ def kap_tarihleri():
     return out
 
 
+EK_GECIKME_GUN = 0                 # 03.12 (paket77): kullanilabilirlik tarihine eklenen gun (duzeltme/gecikme duyarliligi); canli 0
+
+
+def ham_yol(sembol):
+    """03.12 (paket77): TEMEL_DIZIN ortam degiskeni (orn. data/temel_genis, commit edilmeyen uzun gecmisli veri) varsa once
+    oradan, yoksa data/temel'den. Canli calismada TEMEL_DIZIN tanimsizdir -> davranis degismez."""
+    for d in (os.environ.get("TEMEL_DIZIN"), "data/temel"):
+        if d and os.path.exists(f"{d}/ham_{sembol}.json"):
+            return f"{d}/ham_{sembol}.json"
+    return f"data/temel/ham_{sembol}.json"
+
+
 def temel_listeler(sembol, kapt):
     """[(tarih, donem, ttm, oz)] TL ve USD; kullanilabilirlik tarihi KAP aciklamasi (varsa), yoksa donem sonu + GECIKME."""
     try:
-        ham = json.load(open(f"data/temel/ham_{sembol}.json", encoding="utf-8"))
+        ham = json.load(open(ham_yol(sembol), encoding="utf-8"))
     except Exception:
         return None
     tl, us = ttm_ve_ozkaynak(ham, "TRY"), ttm_ve_ozkaynak(ham, "USD")
@@ -57,6 +69,8 @@ def temel_listeler(sembol, kapt):
             if k:
                 x["tarih"] = dt.date.fromisoformat(k)
                 x["kaynak"] = "KAP"
+            if EK_GECIKME_GUN:
+                x["tarih"] = x["tarih"] + dt.timedelta(days=EK_GECIKME_GUN)
         L.sort(key=lambda x: x["donem"])
     sermaye = seri(ham, "TRY", "2OA")
     if not sermaye:
@@ -119,15 +133,16 @@ def ay_degeri(s, d):
     return s[anahtarlar[-1]] if anahtarlar else None
 
 
-def fonlama_aylik():
+def fonlama_aylik(bas=dt.date(2020, 9, 1)):
     """Canli kuralla ayni reel faiz tanimi icin TCMB agirlikli ortalama fonlama maliyeti (TP.APIFON4), ay sonu degeri.
-    EVDS anahtari (TCMB_EVDS_API_KEY) yoksa ya da cekilemezse None -> aylik politika faizi (BIS) yedegi kullanilir."""
+    EVDS anahtari (TCMB_EVDS_API_KEY) yoksa ya da cekilemezse None -> aylik politika faizi (BIS) yedegi kullanilir.
+    03.12 (paket77): bas parametresi (bagimsiz donem 2016-2021 icin); varsayilan degismedi."""
     anahtar = os.environ.get("TCMB_EVDS_API_KEY")
     if not anahtar:
         return None
     try:
         from makro_akim_reel import cek
-        g = cek("TP.APIFON4", dt.date(2020, 9, 1), dt.date.today(), anahtar)
+        g = cek("TP.APIFON4", bas, dt.date.today(), anahtar)
     except Exception as e:
         print(f"UYARI: fonlama maliyeti cekilemedi ({type(e).__name__}); BIS politika faizi kullanilacak", file=sys.stderr)
         return None
