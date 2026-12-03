@@ -30,13 +30,28 @@ ZAYIF_ESLESME = 0.5
 TAVAN = 9.5
 
 
+def onay_satiri_var(metin):
+    """03.12 (paket72): yalniz satir BASINDA "**Durum:** ONAYLANDI" varsa onaylidir (TASLAK satirindaki
+    `**Durum:** ONAYLANDI` aciklamasi sayilmaz; is akisindaki grep '^\\*\\*Durum:\\*\\* ONAYLANDI' ile ayni kural)."""
+    return any(l.startswith("**Durum:** ONAYLANDI") for l in metin.splitlines())
+
+
 def kayit_tarihi():
-    """Ön kayıtta "**Durum:** ONAYLANDI" satırının ilk eklendiği commit'in tarihi (bağlayıcı dönemin başlangıcı).
-    Bulunamazsa None -> ileri dönem hesaplanmaz. fetch-depth: 0 gerekir."""
+    """On kayitta satir basinda "**Durum:** ONAYLANDI" bulunan ILK commit'in tarihi (baglayici donemin baslangici).
+    03.12 (paket72) duzeltmesi: eski surum `git log -S` kullaniyordu; TASLAK satiri da bu metni (ters tirnak icinde)
+    icerdigi icin dosyanin olusturuldugu commit'i buluyordu (02.12) ve onay yokken bile tarih donuyordu.
+    Bulunamazsa None -> ileri donem hesaplanmaz. fetch-depth: 0 gerekir."""
     try:
-        c = subprocess.run(["git", "log", "-S", "**Durum:** ONAYLANDI", "--reverse", "--format=%cs", "--", ON_KAYIT],
-                           capture_output=True, text=True, timeout=20).stdout.split()
-        return c[0] if c else None
+        satirlar = subprocess.run(["git", "log", "--reverse", "--format=%H %cs", "--", ON_KAYIT],
+                                  capture_output=True, text=True, timeout=30).stdout.split("\n")
+        for satir in satirlar:
+            if not satir.strip():
+                continue
+            h, tarih = satir.split()
+            icerik = subprocess.run(["git", "show", f"{h}:{ON_KAYIT}"], capture_output=True, text=True, timeout=20).stdout
+            if onay_satiri_var(icerik):
+                return tarih
+        return None
     except Exception:
         return None
 
