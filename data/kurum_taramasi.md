@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-03 14:43
+# Kurum taramasi - 2026-12-03 16:43
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -8,9 +8,9 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 |---|---|---|---|
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-01 | 2 |
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-11-27 | 2 |
-| [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-01 | 1 |
+| [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-03 | 2 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-02 | 5 |
-| KAP arsivi | **OK** | 2026-12-03 | 76 kurum bildirimi |
+| KAP arsivi | **OK** | 2026-12-03 | 77 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -33,6 +33,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## tspb (son 7 gun)
 
+- 2026-12-03 [2026/09 Dönemine Ait Aracı Kurum ve Portföy Yönetim Şirketleri Verileri Yayımlandı. Birliğimiz tarafından derlenen aracı kurumların ve portföy yönetim şirketlerinin 2026 yılı üçüncü çeyreğine ait finansal tabloları ve fa](https://tspb.org.tr/bilgi/2026-09-donemine-ait-araci-kurum-ve-portfoy-yonetim-sirketleri-verileri-yayimlandi/)
 - 2026-12-01 [Gösterge Güz 2026 Sayısı Yayımlandı Birliğimiz tarafından hazırlanan Gösterge dergisinin Güz 2026 sayısına buradan ulaşabilirsiniz. 1 Aralık 2026 Devamı](https://tspb.org.tr/bilgi/gosterge-guz-2026-sayisi-yayimlandi/)
 
 ## bist (son 7 gun)
