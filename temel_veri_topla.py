@@ -37,6 +37,11 @@ UA = "Mozilla/5.0 (bist-veri temel_veri_topla)"
 BASLANGIC_YIL = 2020   # TTM icin bir onceki yil sonu gerekir; carpanlar 2021'den itibaren uretilir
 KESIF = os.environ.get("KESIF", "1") == "1"
 CIKTI = "data/temel"
+# 03.12 EKI (paket77, asamali geriye test): BASLANGIC_YIL, TEMEL_CIKTI (orn. data/temel_genis; commit edilmez) ve TUM_KALEM=1
+# (butun kalemler; toplam varlik icin) ortam degiskenleri. Tanimsizken canli davranis DEGISMEZ.
+BASLANGIC_YIL = int(os.environ.get("BASLANGIC_YIL", BASLANGIC_YIL))
+CIKTI = os.environ.get("TEMEL_CIKTI", CIKTI)
+TUM_KALEM = os.environ.get("TUM_KALEM", "0") == "1"
 
 def ceyrekler():
     t = datetime.now(timezone.utc) + timedelta(hours=3)
@@ -110,8 +115,9 @@ def main():
                                               for k, v in list(ham[b]["kalemler"].items())]}
                        for b in ham}
         else:
-            for b in ham:   # repoyu hafif tut: yalniz hesapta kullanilan 3 kalem
-                ham[b]["kalemler"] = {k: v for k, v in ham[b]["kalemler"].items() if k in KALEMLER}
+            for b in ham:   # repoyu hafif tut: yalniz hesapta kullanilan 3 kalem (TUM_KALEM=1 ise hepsi; commit edilmeyen dizin)
+                if not TUM_KALEM:
+                    ham[b]["kalemler"] = {k: v for k, v in ham[b]["kalemler"].items() if k in KALEMLER}
             json.dump(ham, open(f"{CIKTI}/ham_{s}.json", "w", encoding="utf-8"), ensure_ascii=False)
             ozet[s] = {b: {"grup": ham[b]["grup"], "kalemler": list(ham[b]["kalemler"])} for b in ham}
     kayit = {"olusturma_utc": datetime.now(timezone.utc).isoformat(), "mod": "KESIF" if KESIF else "TAM",
