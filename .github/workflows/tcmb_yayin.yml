@@ -19,7 +19,7 @@ concurrency:
 jobs:
   topla:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30   # 03.12 (paket66): TUIK bulten + TCMB faiz tablolari adimlari eklendi
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -35,12 +35,24 @@ jobs:
         continue-on-error: true
         timeout-minutes: 6
         run: python3 tuik_takvim.py
+      # 03.12 (paket66): TUIK haber bultenleri (ana sayfa listesi + Playwright ile bulten metni) ve TCMB faiz
+      # tablolari (1 Hafta Repo, Gecelik, GLP). Brifing ortami bu sayfalari acamiyor; ikisi de hataya dayanikli.
+      - name: TUIK bultenleri
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 8
+        run: python3 tuik_bulten.py
+      - name: TCMB faiz tablolari
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 6
+        run: python3 tcmb_faiz_tablolari.py
       - name: Commit
         if: always()
         run: |
           git config user.name "tcmb-yayin-bot"
           git config user.email "actions@users.noreply.github.com"
-          for f in data/tcmb_yayin.json data/tcmb_yayin.md data/tcmb_yayin_ham data/tcmb_duyuru.json data/tcmb_ppk.json data/tuik_takvim.json data/tuik_ham; do if [ -e "$f" ]; then git add "$f"; fi; done
+          for f in data/tcmb_yayin.json data/tcmb_yayin.md data/tcmb_yayin_ham data/tcmb_duyuru.json data/tcmb_ppk.json data/tuik_takvim.json data/tuik_ham data/tuik_bulten.json data/tuik_bulten.md data/tcmb_faiz_tablolari.json data/tcmb_faiz_ham; do if [ -e "$f" ]; then git add "$f"; fi; done
           git diff --staged --quiet && exit 0
           git commit -m "TCMB yayin $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
           for i in 1 2 3 4 5; do

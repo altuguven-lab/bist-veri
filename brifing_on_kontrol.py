@@ -185,6 +185,8 @@ def main():
         tazelik("Arastirma akisi", "data/arastirma_akisi.json", lambda d: d["uretim_utc"], 26),
         tazelik("Kurum kumesi", "data/kurum_kumesi.json", lambda d: d["uretim_utc"], 26),
         tazelik("TUIK takvimi", "data/tuik_takvim.json", lambda d: d["uretim_utc"], 26),
+        tazelik("TUIK bultenleri", "data/tuik_bulten.json", lambda d: d["uretim_utc"], 26),
+        tazelik("TCMB faiz tablolari", "data/tcmb_faiz_tablolari.json", lambda d: d["uretim_utc"], 26),
         tazelik("Endeks/kur (Yahoo)", "data/endeks_intraday.json", lambda d: d["guncelleme_zamani_utc"], 18),
         tazelik("BIST resmi", "data/bist_resmi.json", lambda d: d["uretim_utc"], 26),
         tazelik("TL tahvil", "data/piyasa_gunluk.json", lambda d: d["son_guncelleme_utc"], 26),
@@ -239,6 +241,32 @@ def main():
         celiski.append({"konu": "Politika faizi", "a": f"EVDS {ev_son['donem']}: %{ev_son['deger']:g}" if ev_son else "EVDS yok",
                         "b": "PPK karar metni depoda yok", "karar": "PPK metni tcmb_yayin.py ile gelene kadar EVDS 'aylik seri' notuyla verilir.",
                         "durum": "acik"})
+    # 03.12 (paket66): TCMB faiz tablolari (Actions, tcmb_faiz_tablolari.py). Brifing ortami bu sayfalari acamiyor.
+    ft = oku("data/tcmb_faiz_tablolari.json")
+    if ft:
+        sf = ft.get("sayfalar") or {}
+        resmi["politika_faizi"]["faiz_tablolari"] = {
+            "uretim_tr": ft.get("uretim_tr"), "durum": ft.get("durum"),
+            "son": {ad_: (v_.get("ozet") or {}).get("son") for ad_, v_ in sf.items()},
+            "ppk_karsilastirma": ft.get("ppk_karsilastirma"),
+            "teyit": "✅ tcmb.gov.tr faiz tablolari (depo, Actions okumasi)"}
+        pk = ft.get("ppk_karsilastirma") or {}
+        if pk.get("durum") == "FARK_VAR":
+            celiski.append({"konu": "Politika faizi (tablo)", "a": f"TCMB faiz tablolari: {pk.get('farklar')}",
+                            "b": f"PPK {pk.get('ppk_tarih')} ({pk.get('ppk_duyuru_no')})",
+                            "karar": "Iki deger yan yana verilir; tablo sayfasi elle kontrol edilmeli.", "durum": "acik"})
+        for sayfa_adi, sk_ in sf.items():
+            if sk_.get("durum") != "OK":
+                erisilemeyen.append({"kaynak": f"TCMB faiz tablosu {sayfa_adi} (Actions)", "neden": sk_.get("hata") or sk_.get("durum")})
+
+    # 03.12 (paket66): TUIK bultenleri (Actions, tuik_bulten.py). Bugunun bulteni icerikle okunduysa ✅ depo.
+    tb = oku("data/tuik_bulten.json")
+    if tb:
+        resmi["tuik_bulten"] = {"uretim_tr": tb.get("uretim_tr"), "liste_durum": tb.get("liste_durum"),
+                                "icerik_durum": tb.get("icerik_durum"), "notlar": tb.get("notlar"),
+                                "bultenler": [{k: b.get(k) for k in ("baslik", "donem", "url", "icerik_durum", "degerler")}
+                                              for b in (tb.get("bultenler") or [])[:8]],
+                                "teyit": "✅ TUIK (depo, Actions okumasi); icerik_durum OK degilse degerler ◐ haberden"}
 
     # --- TCMB gosterge kuru ---
     dk = [x for x in evds.get("doviz_kayitlar") or [] if x.get("USD_satis")]
@@ -280,7 +308,8 @@ def main():
                 continue
             metin = json.dumps(v, ensure_ascii=False).lower()
             if any(s in metin for s in ("hak kullan", "temettü", "kar payı", "kâr payı", "bedelsiz", "sermaye artırımı")):
-                hk.append({"zaman": v.get("zaman"), "kodlar": v.get("kodlar"), "konu": v.get("konu"), "id": v.get("id"), "url": v.get("url")})
+                hk.append({"zaman": v.get("zaman"), "kodlar": v.get("kodlar"), "konu": v.get("konu"), "id": v.get("id"), "url": v.get("url"),
+                           "alanlar": v.get("alanlar")})   # 03.12: tur, brut_kar_payi_tl, odeme_tarihi
             if v.get("durum") not in ("OK", None):
                 erisilemeyen.append({"kaynak": f"KAP {v.get('id')}", "neden": v.get("durum")})
         resmi["kap_pdf"] = {"uretim_tr": kp.get("uretim_tr"), "durum": kp.get("durum"), "secilen": kp.get("secilen"),
@@ -459,8 +488,20 @@ def main():
     pf = resmi["politika_faizi"]
     L += ["", "## Politika faizi", "",
           f"- PPK son karar: {pf['ppk_son_karar']}" if pf["ppk_son_karar"] else "- PPK karar metni depoda yok",
-          f"- EVDS (aylık BIS serisi): {pf['evds_aylik']}", "",
-          "## Alarm sayımı (aylık arşiv, eventId tekil)", ""]
+          f"- EVDS (aylık BIS serisi): {pf['evds_aylik']}"]
+    if pf.get("faiz_tablolari"):
+        fz = pf["faiz_tablolari"]
+        L += [f"- TCMB faiz tabloları ({fz['uretim_tr']}, {fz['durum']}): " +
+              "; ".join(f"{ad_} {s_['tarih']} alma {s_.get('borc_alma')} / verme {s_.get('borc_verme')}" for ad_, s_ in fz["son"].items() if s_) +
+              f" · PPK ile: {(fz.get('ppk_karsilastirma') or {}).get('durum')}"]
+    if resmi.get("tuik_bulten"):
+        tbm = resmi["tuik_bulten"]
+        L += ["", f"## TÜİK bültenleri ({tbm['uretim_tr']}; liste {tbm['liste_durum']}, içerik {tbm['icerik_durum']})", ""]
+        for b in tbm["bultenler"]:
+            d = b.get("degerler") or {}
+            L.append(f"- [{b['baslik']} {b.get('donem') or ''}]({b['url']}) · {b.get('icerik_durum')}"
+                     + (f" · aylık %{d.get('aylik_yuzde')}, yıllık %{d.get('yillik_yuzde')}" if d.get("aylik_yuzde") is not None else ""))
+    L += ["", "## Alarm sayımı (aylık arşiv, eventId tekil)", ""]
     al = resmi["alarm_sayimi"]
     for anah in ("onceki_is_gunu", "bugun"):
         o = al[anah]
