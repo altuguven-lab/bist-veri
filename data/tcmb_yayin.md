@@ -14,14 +14,14 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 
 ## Son 7 gün yayımlananlar
 
+- 2026-12-03 14:30 [Veriler] [Menkul Kıymet İstatistikleri](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/parasal+ve+finansal+istatistikler/menkul+kiymet+istatistikleri)
+- 2026-12-03 14:30 [Veriler] [Haftalık Para ve Banka İstatistikleri](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/parasal+ve+finansal+istatistikler/haftalik+para+ve+banka+istatistikleri)
 - 2026-12-02 14:30 [Veriler] [Aylık Stok Faiz ve Kâr Payı İstatistikleri](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/faiz+istatistikleri/stok)
 - 2026-11-30 14:30 [Veriler] [Aylık Para ve Banka İstatistikleri ve Parasal Gelişmeler (Ekim 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/parasal+ve+finansal+istatistikler/aylik+para+ve+banka+istatistikleri)
 - 2026-11-29 00:00 [Baskanin Konusmalari] [[kişi] “Türkiye’de Makroekonomik Görünüm ve Para Politikası” Başlıklı Sunumu (Londra)](http://www.tcmb.gov.tr/wps/wcm/connect/f20e52ae-b147-4fa0-a69e-18e449281a03/SunumB29_11_2026.pdf?MOD=AJPERES)
 - 2026-11-27 10:30 [Yayinlar] [Finansal İstikrar Raporu (Sayı:43, Kasım 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/yayinlar/raporlar/finansal+istikrar+raporu/2026/sayi+43)
 - 2026-11-26 18:27 [Basin Duyurulari] [Türk Lirası Likidite Yönetimine İlişkin Basın Duyurusu (2026-51)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/basin/2026/duy2026-51)
 - 2026-11-26 17:00 [Veriler] [Haftalık Akım Faiz ve Kâr Payı İstatistikleri](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/faiz+istatistikleri/haftalik)
-- 2026-11-26 14:30 [Veriler] [Menkul Kıymet İstatistikleri](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/parasal+ve+finansal+istatistikler/menkul+kiymet+istatistikleri)
-- 2026-11-26 14:30 [Veriler] [Haftalık Para ve Banka İstatistikleri](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/parasal+ve+finansal+istatistikler/haftalik+para+ve+banka+istatistikleri)
 - 2026-11-26 00:00 [Basin Duyurulari] [Makroihtiyati Çerçeveye İlişkin Basın Duyurusu (2026-52)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/basin/2026/duy2026-52)
 
 ## Basın duyuruları ve PPK: birincil metinden alanlar (data/tcmb_duyuru.json, data/tcmb_ppk.json)

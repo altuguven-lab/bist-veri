@@ -1,6 +1,6 @@
 # TÜİK haber bültenleri
 
-Üretim: 2026-12-03 16:55 TR · liste: OK · içerik: OK
+Üretim: 2026-12-03 17:24 TR · liste: OK · içerik: OK
 
 Kaynak: www.tuik.gov.tr ana sayfa bülten listesi ve veriportali.tuik.gov.tr bülten sayfaları (birincil). Salt veri, tavsiye değildir.
 
@@ -11,6 +11,6 @@ Kaynak: www.tuik.gov.tr ana sayfa bülten listesi ve veriportali.tuik.gov.tr bü
 | [Kültür Ekonomisi](https://veriportali.tuik.gov.tr/tr/press/58004) | 2025 |  |  |  |  | ATLANDI |
 | [Dönemsel Gayrisafi Yurt İçi Hasıla](https://veriportali.tuik.gov.tr/tr/press/58214) | III. Çeyrek: Temmuz-Eylül 2026 |  |  |  |  | METIN_ALINDI |
 | [İşgücü İstatistikleri](https://veriportali.tuik.gov.tr/tr/press/57989) | Ekim 2026 |  |  |  |  | METIN_ALINDI |
-| [Dış Ticaret İstatistikleri](https://veriportali.tuik.gov.tr/tr/press/58241) | Ekim 2026 |  |  |  |  | SIRADA |
+| [Dış Ticaret İstatistikleri](https://veriportali.tuik.gov.tr/tr/press/58241) | Ekim 2026 |  |  |  |  | METIN_ALINDI |
 
 Gözlem amaçlıdır, tavsiye değildir.
