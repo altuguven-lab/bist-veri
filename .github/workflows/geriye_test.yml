@@ -1,0 +1,49 @@
+# GERIYE DONUK TEST: P5 / P6 - SALT OLCUM, KESIF, TAVSIYE DEGILDIR. (03.12.2026, paket74)
+# Kurallar ON_KAYIT_TEST_PORTFOYLERI.md'de. Yalniz on kayit ONAYLANDI ise ve ELLE calisir.
+name: Geriye Test P5 P6
+on:
+  workflow_dispatch:
+    inputs:
+      plasebo_n:
+        description: "Plasebo simulasyon sayisi (on kayit: 1000)"
+        default: "1000"
+permissions:
+  contents: write
+concurrency:
+  group: h-testleri
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: On kayit onayli mi
+        id: onay
+        run: |
+          if grep -q '^\*\*Durum:\*\* ONAYLANDI' ON_KAYIT_TEST_PORTFOYLERI.md; then echo "ok=1" >> "$GITHUB_OUTPUT"; else echo "ON_KAYIT_TEST_PORTFOYLERI.md onayli degil (TASLAK); calismiyor."; fi
+      - if: steps.onay.outputs.ok == '1'
+        run: pip install yfinance==0.2.66 pandas numpy PyYAML==6.0.2
+      - name: Calistir
+        if: steps.onay.outputs.ok == '1'
+        env:
+          TCMB_EVDS_API_KEY: ${{ secrets.TCMB_EVDS_API_KEY }}
+          PLASEBO_N: ${{ github.event.inputs.plasebo_n }}
+        run: python geriye_test.py
+      - name: Commit
+        if: always() && steps.onay.outputs.ok == '1'
+        run: |
+          git config user.name "h-test-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/geriye_test
+          git diff --staged --quiet && exit 0
+          git commit -m "Geriye test P5 P6 $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
+          for i in 1 2 3 4 5; do
+            if git push; then exit 0; fi
+            sleep $(( (RANDOM % 8) + 3 ))
+            git pull --rebase origin main
+          done
+          exit 1
