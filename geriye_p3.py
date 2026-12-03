@@ -133,6 +133,20 @@ def ay_degeri(s, d):
     return s[anahtarlar[-1]] if anahtarlar else None
 
 
+def evds_parcali(seri, bas, bit, anahtar, gun=300):
+    """03.12 (paket77b) HATA DUZELTMESI: EVDS tek istekte en fazla ~1000 gozlem donduruyor ve bu durumda en SON gozlemleri veriyor.
+    2020-09'dan bugune gunluk TP.APIFON4 (~1550 gozlem) bu yuzden 2023-02'den basliyordu; 2021-06..2023-01 arasinda reel faiz
+    bulunamadi ve hisse orani kurali o 20 ayda prim yerine sabit 0,5 tabanla calisti (paket69 geriye_p3, paket74 geriye_test,
+    paket77 asama 1-3). Cozum: araligi en fazla `gun` gunluk parcalar hâlinde cekmek."""
+    from makro_akim_reel import cek
+    out, b = [], bas
+    while b <= bit:
+        e = min(bit, b + dt.timedelta(days=gun))
+        out += cek(seri, b, e, anahtar)
+        b = e + dt.timedelta(days=1)
+    return out
+
+
 def fonlama_aylik(bas=dt.date(2020, 9, 1)):
     """Canli kuralla ayni reel faiz tanimi icin TCMB agirlikli ortalama fonlama maliyeti (TP.APIFON4), ay sonu degeri.
     EVDS anahtari (TCMB_EVDS_API_KEY) yoksa ya da cekilemezse None -> aylik politika faizi (BIS) yedegi kullanilir.
@@ -141,8 +155,7 @@ def fonlama_aylik(bas=dt.date(2020, 9, 1)):
     if not anahtar:
         return None
     try:
-        from makro_akim_reel import cek
-        g = cek("TP.APIFON4", bas, dt.date.today(), anahtar)
+        g = evds_parcali("TP.APIFON4", bas, dt.date.today(), anahtar)
     except Exception as e:
         print(f"UYARI: fonlama maliyeti cekilemedi ({type(e).__name__}); BIS politika faizi kullanilacak", file=sys.stderr)
         return None
