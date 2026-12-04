@@ -1,4 +1,4 @@
-# Golge Kalibrasyon (2026-12-03)
+# Golge Kalibrasyon (2026-12-04)
 SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 
 ## Katman B - IP-2 vekili (EMA dizilim gecisi + hacim + rejim)
@@ -18,15 +18,15 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - ALARK | 2026-08-18 | 107.0 -> T+3 106.3 | MISS
 
 ## Katman A - gercek skor bandi (bir bar gecikmeli, gunde tek ornek)
-- Gecerli kayit: 1774
+- Gecerli kayit: 1806
 | Esik | Kayit>=E | T+3 sonuclu | Pozitif | Isabet% |
 |---|---|---|---|---|
-| 15 | 1230 | 1154 | 525 | 45.5 |
-| 20 | 979 | 922 | 413 | 44.8 |
-| 25 | 713 | 670 | 302 | 45.1 |
-| 30 | 495 | 464 | 208 | 44.8 |
-| 35 | 360 | 339 | 146 | 43.1 |
-| 40 | 269 | 256 | 107 | 41.8 |
+| 15 | 1246 | 1182 | 527 | 44.6 |
+| 20 | 993 | 947 | 415 | 43.8 |
+| 25 | 722 | 690 | 304 | 44.1 |
+| 30 | 502 | 481 | 210 | 43.7 |
+| 35 | 366 | 352 | 148 | 42.0 |
+| 40 | 273 | 265 | 108 | 40.8 |
 
 ### Skor-getiri dokumu
 - TUPRS | 2026-07-16 | skor 97.2 | T+3 +8.12%
@@ -90,7 +90,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - ENJSA | 2026-08-19 | skor 74.3 | T+3 -0.36%
 - HALKB | 2026-09-02 | skor 74.2 | T+3 +11.03%
 - TUPRS | 2026-08-28 | skor 74.0 | T+3 -0.95%
-- ALARK | 2026-12-01 | skor 73.6 | T+3 beklemede
+- ALARK | 2026-12-01 | skor 73.6 | T+3 +0.37%
 - EKGYO | 2026-08-24 | skor 73.4 | T+3 -0.97%
 - ALARK | 2026-11-04 | skor 72.0 | T+3 -1.30%
 - KCHOL | 2026-09-21 | skor 71.2 | T+3 -2.83%
@@ -107,13 +107,14 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - TUPRS | 2026-08-17 | skor 68.3 | T+3 +7.19%
 - ASELS | 2026-08-20 | skor 68.2 | T+3 +0.37%
 - HALKB | 2026-08-26 | skor 68.2 | T+3 +10.65%
+- ENJSA | 2026-12-04 | skor 67.4 | T+3 beklemede
 - THYAO | 2026-08-04 | skor 67.3 | T+3 -5.41%
 - MGROS | 2026-11-09 | skor 67.3 | T+3 -1.04%
 - TAVHL | 2026-11-30 | skor 66.9 | T+3 +2.27%
 - VAKBN | 2026-08-13 | skor 66.7 | T+3 -1.87%
 - ENJSA | 2026-11-03 | skor 66.5 | T+3 +7.11%
 - ALARK | 2026-08-18 | skor 66.3 | T+3 -0.65%
-- TAVHL | 2026-12-01 | skor 66.1 | T+3 beklemede
+- TAVHL | 2026-12-01 | skor 66.1 | T+3 -3.27%
 - ALARK | 2026-08-10 | skor 65.3 | T+3 -4.21%
 - SISE | 2026-08-13 | skor 65.3 | T+3 -8.45%
 - TOASO | 2026-11-13 | skor 64.6 | T+3 -0.53%
@@ -130,7 +131,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - THYAO | 2026-08-28 | skor 60.5 | T+3 -5.20%
 - GARAN | 2026-08-03 | skor 60.4 | T+3 -0.08%
 - THYAO | 2026-11-02 | skor 60.3 | T+3 +13.79%
-- TUPRS | 2026-12-01 | skor 60.3 | T+3 beklemede
+- TUPRS | 2026-12-01 | skor 60.3 | T+3 -3.46%
 - ASELS | 2026-10-27 | skor 59.7 | T+3 +0.44%
 - PGSUS | 2026-11-03 | skor 59.4 | T+3 +11.32%
 - TAVHL | 2026-11-09 | skor 58.7 | T+3 -0.91%
@@ -148,13 +149,14 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - KCHOL | 2026-08-03 | skor 56.6 | T+3 -0.41%
 - TTKOM | 2026-08-10 | skor 56.5 | T+3 -1.87%
 - ASTOR | 2026-11-27 | skor 56.5 | T+3 +0.99%
-- FROTO | 2026-12-01 | skor 56.5 | T+3 beklemede
+- FROTO | 2026-12-01 | skor 56.5 | T+3 -5.11%
 - TTKOM | 2026-08-12 | skor 56.1 | T+3 -6.03%
 - AKBNK | 2026-12-02 | skor 55.9 | T+3 beklemede
 - EREGL | 2026-08-20 | skor 55.9 | T+3 +0.37%
 - FROTO | 2026-10-26 | skor 55.4 | T+3 -3.68%
 - THYAO | 2026-11-03 | skor 55.4 | T+3 +12.92%
-- ASTOR | 2026-12-01 | skor 54.3 | T+3 beklemede
+- ASELS | 2026-12-04 | skor 54.7 | T+3 beklemede
+- ASTOR | 2026-12-01 | skor 54.3 | T+3 -0.06%
 - AKBNK | 2026-08-05 | skor 54.1 | T+3 -1.11%
 - OTKAR | 2026-08-28 | skor 54.0 | T+3 -4.60%
 - KCHOL | 2026-11-12 | skor 53.6 | T+3 -2.98%
@@ -190,7 +192,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - HALKB | 2026-08-12 | skor 49.2 | T+3 -2.03%
 - ENJSA | 2026-12-02 | skor 49.1 | T+3 beklemede
 - MGROS | 2026-08-05 | skor 49.1 | T+3 +4.28%
-- ASELS | 2026-12-01 | skor 49.1 | T+3 beklemede
+- ASELS | 2026-12-01 | skor 49.1 | T+3 -0.52%
 - PETKM | 2026-09-23 | skor 48.6 | T+3 -12.17%
 - TRMET | 2026-08-24 | skor 48.3 | T+3 -1.56%
 - GARAN | 2026-11-12 | skor 48.0 | T+3 -2.56%
@@ -199,15 +201,16 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - GARAN | 2026-07-28 | skor 47.7 | T+3 -3.14%
 - ASTOR | 2026-08-13 | skor 47.6 | T+3 -7.24%
 - HALKB | 2026-10-26 | skor 47.6 | T+3 -7.78%
-- SISE | 2026-12-01 | skor 47.5 | T+3 beklemede
+- SISE | 2026-12-01 | skor 47.5 | T+3 -3.76%
 - EREGL | 2026-07-20 | skor 47.4 | T+3 +1.38%
 - VAKBN | 2026-11-19 | skor 47.3 | T+3 -2.88%
 - YKBNK | 2026-07-31 | skor 47.1 | T+3 +4.64%
 - GARAN | 2026-09-21 | skor 47.1 | T+3 -2.78%
 - EKGYO | 2026-08-18 | skor 46.6 | T+3 +4.01%
+- TRALT | 2026-12-04 | skor 46.4 | T+3 beklemede
 - MGROS | 2026-07-20 | skor 46.3 | T+3 -2.93%
 - TRMET | 2026-08-20 | skor 46.2 | T+3 +4.83%
-- ULKER | 2026-12-01 | skor 46.2 | T+3 beklemede
+- ULKER | 2026-12-01 | skor 46.2 | T+3 -4.69%
 - VAKBN | 2026-08-17 | skor 46.1 | T+3 -2.47%
 - VAKBN | 2026-09-21 | skor 45.9 | T+3 -1.69%
 - ALARK | 2026-11-12 | skor 45.6 | T+3 -0.84%
@@ -242,6 +245,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - PGSUS | 2026-11-02 | skor 43.4 | T+3 +14.48%
 - TOASO | 2026-11-23 | skor 43.4 | T+3 -2.78%
 - YKBNK | 2026-09-23 | skor 43.3 | T+3 -3.69%
+- BIMAS | 2026-12-04 | skor 43.1 | T+3 beklemede
 - ENKAI | 2026-11-02 | skor 43.0 | T+3 +1.31%
 - VAKBN | 2026-11-16 | skor 43.0 | T+3 +0.48%
 - ULKER | 2026-08-17 | skor 42.9 | T+3 +1.87%
@@ -267,7 +271,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - GARAN | 2026-08-25 | skor 41.8 | T+3 +0.90%
 - TOASO | 2026-09-21 | skor 41.8 | T+3 -3.62%
 - ULKER | 2026-11-02 | skor 41.8 | T+3 +4.13%
-- PETKM | 2026-12-01 | skor 41.7 | T+3 beklemede
+- PETKM | 2026-12-01 | skor 41.7 | T+3 -5.68%
 - AKBNK | 2026-10-26 | skor 41.6 | T+3 -6.31%
 - ENJSA | 2026-11-04 | skor 41.5 | T+3 +1.69%
 - ENKAI | 2026-09-21 | skor 41.4 | T+3 +0.12%
@@ -299,7 +303,8 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - SAHOL | 2026-10-26 | skor 40.1 | T+3 -7.31%
 - ASELS | 2026-11-13 | skor 40.1 | T+3 -0.51%
 - EREGL | 2026-08-25 | skor 39.9 | T+3 +2.41%
-- SAHOL | 2026-12-01 | skor 39.9 | T+3 beklemede
+- SAHOL | 2026-12-01 | skor 39.9 | T+3 -1.99%
+- TOASO | 2026-12-04 | skor 39.8 | T+3 beklemede
 - ISCTR | 2026-08-27 | skor 39.8 | T+3 +0.00%
 - AKBNK | 2026-11-05 | skor 39.8 | T+3 +5.21%
 - SAHOL | 2026-10-23 | skor 39.7 | T+3 -4.31%
@@ -312,7 +317,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - EREGL | 2026-11-27 | skor 39.4 | T+3 -0.98%
 - KCHOL | 2026-08-17 | skor 39.3 | T+3 +6.03%
 - SISE | 2026-10-26 | skor 39.3 | T+3 -6.86%
-- ENJSA | 2026-12-01 | skor 39.3 | T+3 beklemede
+- ENJSA | 2026-12-01 | skor 39.3 | T+3 +1.38%
 - SAHOL | 2026-12-02 | skor 39.1 | T+3 beklemede
 - ENKAI | 2026-11-11 | skor 39.1 | T+3 +2.10%
 - GARAN | 2026-08-13 | skor 39.0 | T+3 -0.23%
@@ -320,12 +325,13 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - EKGYO | 2026-08-13 | skor 38.9 | T+3 +1.63%
 - ISCTR | 2026-11-04 | skor 38.9 | T+3 +6.45%
 - VAKBN | 2026-09-01 | skor 38.8 | T+3 +3.26%
+- TRMET | 2026-12-04 | skor 38.6 | T+3 beklemede
 - ASTOR | 2026-08-14 | skor 38.6 | T+3 -3.14%
 - TTKOM | 2026-11-02 | skor 38.6 | T+3 +4.36%
 - ASELS | 2026-11-11 | skor 38.6 | T+3 +2.84%
 - AKBNK | 2026-11-13 | skor 38.6 | T+3 -4.07%
 - TAVHL | 2026-11-27 | skor 38.6 | T+3 +5.30%
-- HALKB | 2026-12-01 | skor 38.6 | T+3 beklemede
+- HALKB | 2026-12-01 | skor 38.6 | T+3 -0.69%
 - YKBNK | 2026-08-05 | skor 38.5 | T+3 -0.82%
 - ALARK | 2026-11-06 | skor 38.5 | T+3 +1.57%
 - GARAN | 2026-08-24 | skor 38.4 | T+3 +1.06%
@@ -336,7 +342,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - GARAN | 2026-11-04 | skor 38.2 | T+3 +11.35%
 - SAHOL | 2026-11-23 | skor 38.2 | T+3 -3.90%
 - ASELS | 2026-09-21 | skor 38.1 | T+3 -2.71%
-- ENKAI | 2026-12-01 | skor 38.1 | T+3 beklemede
+- ENKAI | 2026-12-01 | skor 38.1 | T+3 -1.47%
 - HALKB | 2026-08-19 | skor 38.0 | T+3 +0.58%
 - OTKAR | 2026-11-17 | skor 38.0 | T+3 -1.71%
 - GARAN | 2026-08-28 | skor 37.9 | T+3 -1.35%
@@ -390,7 +396,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - PETKM | 2026-08-13 | skor 35.0 | T+3 +5.37%
 - TTKOM | 2026-11-09 | skor 35.0 | T+3 +2.62%
 - BIMAS | 2026-09-22 | skor 34.9 | T+3 -1.28%
-- TRMET | 2026-12-01 | skor 34.9 | T+3 beklemede
+- TRMET | 2026-12-01 | skor 34.9 | T+3 -0.19%
 - GARAN | 2026-07-16 | skor 34.8 | T+3 -3.50%
 - KCHOL | 2026-07-24 | skor 34.8 | T+3 -2.02%
 - PGSUS | 2026-11-20 | skor 34.8 | T+3 -3.58%
@@ -422,7 +428,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - AKBNK | 2026-08-14 | skor 33.7 | T+3 +2.18%
 - ISCTR | 2026-11-05 | skor 33.7 | T+3 +4.67%
 - GARAN | 2026-08-17 | skor 33.6 | T+3 +0.23%
-- AEFES | 2026-12-01 | skor 33.6 | T+3 beklemede
+- AEFES | 2026-12-01 | skor 33.6 | T+3 -2.19%
 - KCHOL | 2026-08-11 | skor 33.5 | T+3 +3.65%
 - AKBNK | 2026-08-25 | skor 33.5 | T+3 +1.67%
 - OTKAR | 2026-08-18 | skor 33.4 | T+3 -1.40%
@@ -486,7 +492,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - ENKAI | 2026-08-19 | skor 31.1 | T+3 -0.18%
 - ENKAI | 2026-08-31 | skor 31.1 | T+3 -0.57%
 - MGROS | 2026-11-12 | skor 31.1 | T+3 -1.84%
-- OTKAR | 2026-12-01 | skor 31.1 | T+3 beklemede
+- OTKAR | 2026-12-01 | skor 31.1 | T+3 -2.66%
 - SAHOL | 2026-08-14 | skor 31.0 | T+3 +1.06%
 - ASTOR | 2026-08-20 | skor 31.0 | T+3 +3.59%
 - GARAN | 2026-09-22 | skor 31.0 | T+3 -3.06%
@@ -509,6 +515,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - TUPRS | 2026-08-07 | skor 30.5 | T+3 +8.58%
 - ALARK | 2026-11-13 | skor 30.5 | T+3 -6.14%
 - ASTOR | 2026-11-24 | skor 30.5 | T+3 +7.48%
+- ENKAI | 2026-12-04 | skor 30.4 | T+3 beklemede
 - ALARK | 2026-08-14 | skor 30.4 | T+3 +9.38%
 - HALKB | 2026-11-09 | skor 30.4 | T+3 +0.61%
 - PGSUS | 2026-11-16 | skor 30.4 | T+3 -0.57%
@@ -523,7 +530,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - EKGYO | 2026-09-21 | skor 30.0 | T+3 +1.98%
 - TTKOM | 2026-11-10 | skor 30.0 | T+3 +1.86%
 - BIMAS | 2026-11-17 | skor 30.0 | T+3 -4.83%
-- AKBNK | 2026-12-01 | skor 30.0 | T+3 beklemede
+- AKBNK | 2026-12-01 | skor 30.0 | T+3 -2.77%
 - TOASO | 2026-08-25 | skor 29.9 | T+3 -1.09%
 - FROTO | 2026-08-11 | skor 29.8 | T+3 +0.32%
 - OTKAR | 2026-08-20 | skor 29.8 | T+3 +4.40%
@@ -543,7 +550,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - ASTOR | 2026-09-22 | skor 29.5 | T+3 +1.14%
 - THYAO | 2026-11-17 | skor 29.5 | T+3 +2.09%
 - TTKOM | 2026-11-23 | skor 29.5 | T+3 -5.41%
-- TOASO | 2026-12-01 | skor 29.5 | T+3 beklemede
+- TOASO | 2026-12-01 | skor 29.5 | T+3 -2.58%
 - GARAN | 2026-09-01 | skor 29.4 | T+3 -1.13%
 - EKGYO | 2026-09-23 | skor 29.4 | T+3 -4.92%
 - THYAO | 2026-10-23 | skor 29.4 | T+3 -2.13%
@@ -626,7 +633,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - TAVHL | 2026-08-28 | skor 27.4 | T+3 -7.77%
 - ALARK | 2026-08-28 | skor 27.4 | T+3 +0.18%
 - AEFES | 2026-11-09 | skor 27.4 | T+3 -2.07%
-- ISCTR | 2026-12-01 | skor 27.4 | T+3 beklemede
+- ISCTR | 2026-12-01 | skor 27.4 | T+3 -2.27%
 - TAVHL | 2026-08-12 | skor 27.3 | T+3 +0.18%
 - TAVHL | 2026-08-14 | skor 27.3 | T+3 +1.90%
 - ASELS | 2026-08-28 | skor 27.3 | T+3 -5.75%
@@ -691,6 +698,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - VAKBN | 2026-11-11 | skor 26.1 | T+3 +1.28%
 - TCELL | 2026-11-16 | skor 26.1 | T+3 -3.07%
 - VAKBN | 2026-11-17 | skor 26.1 | T+3 -0.12%
+- TUPRS | 2026-12-04 | skor 26.0 | T+3 beklemede
 - OTKAR | 2026-08-13 | skor 26.0 | T+3 +0.08%
 - AEFES | 2026-08-19 | skor 26.0 | T+3 -2.42%
 - HALKB | 2026-08-31 | skor 25.9 | T+3 +17.21%
@@ -717,12 +725,13 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - TCELL | 2026-11-25 | skor 25.6 | T+3 +2.13%
 - TTKOM | 2026-11-25 | skor 25.6 | T+3 +3.81%
 - THYAO | 2026-11-27 | skor 25.6 | T+3 +1.04%
+- THYAO | 2026-12-04 | skor 25.5 | T+3 beklemede
 - ENKAI | 2026-08-20 | skor 25.5 | T+3 +1.33%
 - BIMAS | 2026-10-23 | skor 25.5 | T+3 -2.21%
 - THYAO | 2026-11-11 | skor 25.5 | T+3 +2.78%
 - ASELS | 2026-11-25 | skor 25.5 | T+3 +5.34%
 - EKGYO | 2026-11-25 | skor 25.5 | T+3 -1.29%
-- EREGL | 2026-12-01 | skor 25.5 | T+3 beklemede
+- EREGL | 2026-12-01 | skor 25.5 | T+3 -1.18%
 - ALARK | 2026-08-13 | skor 25.4 | T+3 +4.39%
 - ULKER | 2026-10-30 | skor 25.4 | T+3 +8.34%
 - PGSUS | 2026-11-04 | skor 25.4 | T+3 +8.84%
@@ -754,7 +763,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - AEFES | 2026-10-26 | skor 24.8 | T+3 -2.40%
 - HALKB | 2026-10-27 | skor 24.8 | T+3 -6.37%
 - FROTO | 2026-11-25 | skor 24.8 | T+3 +2.17%
-- KCHOL | 2026-12-01 | skor 24.8 | T+3 beklemede
+- KCHOL | 2026-12-01 | skor 24.8 | T+3 -2.23%
 - TRMET | 2026-08-14 | skor 24.7 | T+3 +3.55%
 - ASELS | 2026-08-21 | skor 24.7 | T+3 -1.24%
 - FROTO | 2026-08-21 | skor 24.7 | T+3 -0.81%
@@ -800,6 +809,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - PGSUS | 2026-08-28 | skor 24.2 | T+3 -1.19%
 - TTKOM | 2026-11-04 | skor 24.2 | T+3 +0.74%
 - ENJSA | 2026-11-23 | skor 24.2 | T+3 -3.55%
+- ASTOR | 2026-12-04 | skor 24.1 | T+3 beklemede
 - TUPRS | 2026-12-02 | skor 24.1 | T+3 beklemede
 - THYAO | 2026-08-05 | skor 24.1 | T+3 -3.50%
 - OTKAR | 2026-08-26 | skor 24.1 | T+3 -5.15%
@@ -813,6 +823,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - EKGYO | 2026-11-13 | skor 24.0 | T+3 -3.72%
 - KCHOL | 2026-11-19 | skor 24.0 | T+3 -2.89%
 - ENKAI | 2026-11-27 | skor 24.0 | T+3 +4.49%
+- FROTO | 2026-12-04 | skor 23.9 | T+3 beklemede
 - BIMAS | 2026-08-24 | skor 23.9 | T+3 +0.36%
 - PGSUS | 2026-09-22 | skor 23.9 | T+3 -3.04%
 - MGROS | 2026-10-23 | skor 23.9 | T+3 -0.98%
@@ -822,7 +833,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - THYAO | 2026-08-26 | skor 23.8 | T+3 -2.03%
 - TAVHL | 2026-11-17 | skor 23.8 | T+3 -5.95%
 - KCHOL | 2026-11-27 | skor 23.8 | T+3 +0.84%
-- THYAO | 2026-12-01 | skor 23.8 | T+3 beklemede
+- THYAO | 2026-12-01 | skor 23.8 | T+3 -0.63%
 - AEFES | 2026-10-30 | skor 23.7 | T+3 +8.17%
 - TTKOM | 2026-11-05 | skor 23.7 | T+3 +2.37%
 - ASELS | 2026-11-19 | skor 23.7 | T+3 -4.30%
@@ -840,7 +851,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - TOASO | 2026-11-10 | skor 23.5 | T+3 +0.91%
 - TTKOM | 2026-11-16 | skor 23.5 | T+3 -4.69%
 - FROTO | 2026-11-20 | skor 23.5 | T+3 -4.70%
-- VAKBN | 2026-12-01 | skor 23.5 | T+3 beklemede
+- VAKBN | 2026-12-01 | skor 23.5 | T+3 -0.73%
 - ALARK | 2026-12-03 | skor 23.4 | T+3 beklemede
 - TUPRS | 2026-07-27 | skor 23.4 | T+3 -1.45%
 - ULKER | 2026-09-21 | skor 23.4 | T+3 +0.34%
@@ -913,7 +924,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - FROTO | 2026-08-31 | skor 21.9 | T+3 -1.69%
 - TOASO | 2026-10-23 | skor 21.9 | T+3 +3.32%
 - YKBNK | 2026-11-13 | skor 21.9 | T+3 -3.34%
-- MGROS | 2026-12-01 | skor 21.9 | T+3 beklemede
+- MGROS | 2026-12-01 | skor 21.9 | T+3 -3.47%
 - THYAO | 2026-07-14 | skor 21.8 | T+3 +0.61%
 - PGSUS | 2026-08-12 | skor 21.8 | T+3 -0.46%
 - YKBNK | 2026-09-25 | skor 21.8 | T+3 -4.86%
@@ -925,6 +936,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - TRMET | 2026-09-18 | skor 21.7 | T+3 +9.43%
 - SAHOL | 2026-09-28 | skor 21.7 | T+3 -0.92%
 - ALARK | 2026-11-26 | skor 21.7 | T+3 +6.34%
+- ULKER | 2026-12-04 | skor 21.6 | T+3 beklemede
 - BIMAS | 2026-07-16 | skor 21.6 | T+3 -0.82%
 - EREGL | 2026-07-24 | skor 21.6 | T+3 -0.28%
 - ALARK | 2026-08-24 | skor 21.6 | T+3 +5.38%
@@ -956,6 +968,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - TOASO | 2026-11-04 | skor 21.1 | T+3 +8.67%
 - THYAO | 2026-08-19 | skor 21.0 | T+3 -0.25%
 - ENKAI | 2026-11-13 | skor 21.0 | T+3 -4.08%
+- KCHOL | 2026-12-04 | skor 20.9 | T+3 beklemede
 - PGSUS | 2026-12-03 | skor 20.9 | T+3 beklemede
 - TRALT | 2026-07-16 | skor 20.9 | T+3 -3.43%
 - YKBNK | 2026-07-24 | skor 20.9 | T+3 -4.56%
@@ -976,6 +989,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - TRMET | 2026-10-27 | skor 20.7 | T+3 -3.51%
 - TRALT | 2026-11-04 | skor 20.7 | T+3 +9.53%
 - OTKAR | 2026-11-23 | skor 20.7 | T+3 -2.82%
+- EREGL | 2026-12-04 | skor 20.6 | T+3 beklemede
 - EKGYO | 2026-08-11 | skor 20.6 | T+3 +1.95%
 - OTKAR | 2026-08-25 | skor 20.6 | T+3 -0.23%
 - TUPRS | 2026-09-22 | skor 20.6 | T+3 +2.27%
@@ -997,7 +1011,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - ALARK | 2026-09-28 | skor 20.3 | T+3 -2.02%
 - ASTOR | 2026-11-04 | skor 20.3 | T+3 -6.40%
 - MGROS | 2026-08-18 | skor 20.2 | T+3 +0.88%
-- TTKOM | 2026-12-01 | skor 20.2 | T+3 beklemede
+- TTKOM | 2026-12-01 | skor 20.2 | T+3 -5.88%
 - GARAN | 2026-07-29 | skor 20.1 | T+3 +1.27%
 - SAHOL | 2026-08-07 | skor 20.1 | T+3 +0.23%
 - SISE | 2026-08-19 | skor 20.1 | T+3 +2.32%
@@ -1067,6 +1081,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - TRALT | 2026-11-03 | skor 18.5 | T+3 +11.59%
 - KCHOL | 2026-11-17 | skor 18.5 | T+3 -7.33%
 - SISE | 2026-11-23 | skor 18.5 | T+3 -1.76%
+- SAHOL | 2026-12-04 | skor 18.4 | T+3 beklemede
 - TTKOM | 2026-09-24 | skor 18.4 | T+3 -3.21%
 - SAHOL | 2026-09-24 | skor 18.4 | T+3 -1.59%
 - TRALT | 2026-07-17 | skor 18.3 | T+3 -0.82%
@@ -1114,7 +1129,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - ISCTR | 2026-08-11 | skor 17.8 | T+3 +4.24%
 - YKBNK | 2026-08-17 | skor 17.8 | T+3 -0.34%
 - AEFES | 2026-11-20 | skor 17.8 | T+3 -8.85%
-- TCELL | 2026-12-01 | skor 17.8 | T+3 beklemede
+- TCELL | 2026-12-01 | skor 17.8 | T+3 -4.86%
 - MGROS | 2026-08-14 | skor 17.7 | T+3 +3.24%
 - ENKAI | 2026-08-18 | skor 17.7 | T+3 +2.78%
 - GARAN | 2026-08-21 | skor 17.7 | T+3 +2.62%
@@ -1181,7 +1196,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - ENKAI | 2026-08-24 | skor 16.2 | T+3 +5.42%
 - ENKAI | 2026-09-22 | skor 16.2 | T+3 -0.35%
 - TAVHL | 2026-10-27 | skor 16.2 | T+3 -1.04%
-- YKBNK | 2026-12-01 | skor 16.2 | T+3 beklemede
+- YKBNK | 2026-12-01 | skor 16.2 | T+3 -3.48%
 - SAHOL | 2026-08-13 | skor 16.1 | T+3 +0.17%
 - TRALT | 2026-10-23 | skor 16.1 | T+3 +0.17%
 - TOASO | 2026-12-03 | skor 16.0 | T+3 beklemede
@@ -1239,12 +1254,13 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - ENJSA | 2026-09-21 | skor 15.3 | T+3 -2.84%
 - HALKB | 2026-11-05 | skor 15.3 | T+3 +9.08%
 - MGROS | 2026-11-11 | skor 15.3 | T+3 -1.63%
-- GARAN | 2026-12-01 | skor 15.3 | T+3 beklemede
+- GARAN | 2026-12-01 | skor 15.3 | T+3 -0.92%
 - PGSUS | 2026-12-02 | skor 15.2 | T+3 beklemede
 - YKBNK | 2026-07-17 | skor 15.2 | T+3 -0.24%
 - EKGYO | 2026-09-24 | skor 15.2 | T+3 -4.14%
 - BIMAS | 2026-11-05 | skor 15.2 | T+3 +3.25%
 - ASELS | 2026-11-10 | skor 15.2 | T+3 +2.52%
+- EKGYO | 2026-12-04 | skor 15.1 | T+3 beklemede
 - AKBNK | 2026-12-03 | skor 15.1 | T+3 beklemede
 - AKBNK | 2026-07-28 | skor 15.1 | T+3 -3.65%
 - THYAO | 2026-07-29 | skor 15.1 | T+3 +1.20%
@@ -1271,7 +1287,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - ALARK | 2026-11-02 | skor 14.8 | T+3 +6.91%
 - BIMAS | 2026-11-16 | skor 14.8 | T+3 -2.66%
 - PGSUS | 2026-11-30 | skor 14.8 | T+3 +0.07%
-- EKGYO | 2026-12-01 | skor 14.8 | T+3 beklemede
+- EKGYO | 2026-12-01 | skor 14.8 | T+3 -5.42%
 - GARAN | 2026-12-03 | skor 14.7 | T+3 beklemede
 - SISE | 2026-12-03 | skor 14.7 | T+3 beklemede
 - ISCTR | 2026-09-30 | skor 14.7 | T+3 +5.49%
@@ -1298,6 +1314,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - ENKAI | 2026-11-25 | skor 14.5 | T+3 +3.84%
 - SISE | 2026-11-27 | skor 14.5 | T+3 +0.31%
 - OTKAR | 2026-11-30 | skor 14.5 | T+3 -3.24%
+- OTKAR | 2026-12-04 | skor 14.4 | T+3 beklemede
 - AKBNK | 2026-07-17 | skor 14.4 | T+3 +0.08%
 - THYAO | 2026-08-14 | skor 14.4 | T+3 -1.31%
 - VAKBN | 2026-09-25 | skor 14.4 | T+3 -4.56%
@@ -1305,6 +1322,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - TAVHL | 2026-11-19 | skor 14.4 | T+3 -1.20%
 - EKGYO | 2026-11-26 | skor 14.4 | T+3 -2.58%
 - ASTOR | 2026-11-30 | skor 14.4 | T+3 +2.97%
+- HALKB | 2026-12-04 | skor 14.3 | T+3 beklemede
 - HALKB | 2026-09-25 | skor 14.3 | T+3 -1.78%
 - AKBNK | 2026-09-28 | skor 14.3 | T+3 -3.64%
 - EKGYO | 2026-09-30 | skor 14.3 | T+3 +7.97%
@@ -1400,7 +1418,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - EREGL | 2026-08-27 | skor 13.4 | T+3 -2.12%
 - ULKER | 2026-11-26 | skor 13.3 | T+3 +3.34%
 - ENKAI | 2026-11-30 | skor 13.3 | T+3 +1.98%
-- TRALT | 2026-12-01 | skor 13.3 | T+3 beklemede
+- TRALT | 2026-12-01 | skor 13.3 | T+3 +0.62%
 - TOASO | 2026-08-18 | skor 13.2 | T+3 +5.93%
 - TOASO | 2026-08-28 | skor 13.2 | T+3 -4.23%
 - EREGL | 2026-09-24 | skor 13.2 | T+3 -3.11%
@@ -1419,7 +1437,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - EREGL | 2026-11-12 | skor 13.0 | T+3 -0.62%
 - TUPRS | 2026-11-18 | skor 13.0 | T+3 -6.29%
 - THYAO | 2026-11-23 | skor 13.0 | T+3 -3.50%
-- PGSUS | 2026-12-01 | skor 13.0 | T+3 beklemede
+- PGSUS | 2026-12-01 | skor 13.0 | T+3 -0.86%
 - TRMET | 2026-10-23 | skor 12.9 | T+3 +1.36%
 - OTKAR | 2026-11-05 | skor 12.9 | T+3 +0.33%
 - AEFES | 2026-11-12 | skor 12.9 | T+3 -1.99%
@@ -1430,6 +1448,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - ULKER | 2026-09-02 | skor 12.8 | T+3 +2.95%
 - GARAN | 2026-11-20 | skor 12.8 | T+3 -4.37%
 - ASELS | 2026-11-26 | skor 12.8 | T+3 +7.14%
+- ALARK | 2026-12-04 | skor 12.7 | T+3 beklemede
 - TRALT | 2026-07-24 | skor 12.7 | T+3 -10.06%
 - ASELS | 2026-07-28 | skor 12.7 | T+3 -4.40%
 - BIMAS | 2026-07-29 | skor 12.7 | T+3 -1.94%
@@ -1455,6 +1474,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - BIMAS | 2026-09-02 | skor 12.5 | T+3 +2.89%
 - BIMAS | 2026-09-24 | skor 12.5 | T+3 -0.24%
 - VAKBN | 2026-10-23 | skor 12.5 | T+3 +1.86%
+- PETKM | 2026-12-04 | skor 12.4 | T+3 beklemede
 - MGROS | 2026-07-31 | skor 12.4 | T+3 +0.88%
 - FROTO | 2026-08-14 | skor 12.4 | T+3 +0.32%
 - TOASO | 2026-09-24 | skor 12.4 | T+3 -0.89%
@@ -1474,6 +1494,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - OTKAR | 2026-11-03 | skor 12.2 | T+3 +1.83%
 - TOASO | 2026-11-03 | skor 12.2 | T+3 +11.21%
 - EREGL | 2026-11-26 | skor 12.2 | T+3 +3.45%
+- AEFES | 2026-12-04 | skor 12.1 | T+3 beklemede
 - ASELS | 2026-07-16 | skor 12.1 | T+3 +2.13%
 - THYAO | 2026-08-11 | skor 12.1 | T+3 +1.41%
 - VAKBN | 2026-08-20 | skor 12.1 | T+3 +4.86%
@@ -1517,10 +1538,11 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - TRALT | 2026-11-12 | skor 12.0 | T+3 +0.42%
 - ALARK | 2026-11-23 | skor 12.0 | T+3 +0.99%
 - OTKAR | 2026-11-26 | skor 12.0 | T+3 +2.82%
-- BIMAS | 2026-12-01 | skor 12.0 | T+3 beklemede
+- BIMAS | 2026-12-01 | skor 12.0 | T+3 +0.40%
 - EREGL | 2026-07-29 | skor 11.9 | T+3 -5.70%
 - OTKAR | 2026-08-11 | skor 11.9 | T+3 +7.04%
 - TRMET | 2026-09-01 | skor 11.9 | T+3 +1.93%
+- MGROS | 2026-12-04 | skor 11.8 | T+3 beklemede
 - ALARK | 2026-09-01 | skor 11.8 | T+3 +3.80%
 - TOASO | 2026-09-25 | skor 11.8 | T+3 -9.66%
 - ENKAI | 2026-10-30 | skor 11.8 | T+3 +6.00%
@@ -1528,6 +1550,8 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - TAVHL | 2026-09-28 | skor 11.7 | T+3 -2.15%
 - FROTO | 2026-10-22 | skor 11.7 | T+3 +5.03%
 - ENKAI | 2026-11-26 | skor 11.7 | T+3 +6.66%
+- GARAN | 2026-12-04 | skor 11.6 | T+3 beklemede
+- PGSUS | 2026-12-04 | skor 11.6 | T+3 beklemede
 - ULKER | 2026-09-24 | skor 11.6 | T+3 -2.11%
 - ENKAI | 2026-08-10 | skor 11.5 | T+3 -0.41%
 - THYAO | 2026-08-24 | skor 11.5 | T+3 +2.25%
@@ -1539,6 +1563,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - ULKER | 2026-09-28 | skor 11.4 | T+3 +0.70%
 - TOASO | 2026-10-27 | skor 11.4 | T+3 -4.41%
 - THYAO | 2026-10-30 | skor 11.4 | T+3 +20.23%
+- TAVHL | 2026-12-04 | skor 11.3 | T+3 beklemede
 - ASTOR | 2026-07-17 | skor 11.3 | T+3 +4.71%
 - SISE | 2026-08-26 | skor 11.3 | T+3 -1.54%
 - TRALT | 2026-09-24 | skor 11.3 | T+3 -6.24%
@@ -1564,6 +1589,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - EREGL | 2026-11-17 | skor 11.1 | T+3 -5.02%
 - TRALT | 2026-11-26 | skor 11.1 | T+3 +8.06%
 - AEFES | 2026-11-30 | skor 11.1 | T+3 +1.34%
+- YKBNK | 2026-12-04 | skor 11.0 | T+3 beklemede
 - TUPRS | 2026-08-26 | skor 11.0 | T+3 +5.33%
 - ASELS | 2026-09-01 | skor 11.0 | T+3 +0.98%
 - ENKAI | 2026-10-27 | skor 11.0 | T+3 +3.89%
@@ -1575,6 +1601,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - FROTO | 2026-11-16 | skor 11.0 | T+3 -1.78%
 - TUPRS | 2026-11-26 | skor 11.0 | T+3 +7.27%
 - SISE | 2026-11-26 | skor 11.0 | T+3 +3.77%
+- AKBNK | 2026-12-04 | skor 10.9 | T+3 beklemede
 - TUPRS | 2026-07-30 | skor 10.9 | T+3 +0.78%
 - ASELS | 2026-07-30 | skor 10.9 | T+3 +3.48%
 - EREGL | 2026-08-10 | skor 10.9 | T+3 +3.69%
@@ -1617,6 +1644,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - OTKAR | 2026-11-20 | skor 10.6 | T+3 -4.73%
 - TCELL | 2026-11-26 | skor 10.6 | T+3 +3.47%
 - TTKOM | 2026-11-26 | skor 10.6 | T+3 +4.92%
+- SISE | 2026-12-04 | skor 10.5 | T+3 beklemede
 - AKBNK | 2026-08-11 | skor 10.5 | T+3 +4.01%
 - FROTO | 2026-08-24 | skor 10.5 | T+3 -2.06%
 - THYAO | 2026-09-02 | skor 10.5 | T+3 +1.80%
@@ -1642,6 +1670,8 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - ULKER | 2026-11-24 | skor 10.3 | T+3 +0.94%
 - SISE | 2026-11-24 | skor 10.3 | T+3 +2.18%
 - TTKOM | 2026-11-24 | skor 10.3 | T+3 -0.91%
+- TTKOM | 2026-12-04 | skor 10.2 | T+3 beklemede
+- VAKBN | 2026-12-04 | skor 10.2 | T+3 beklemede
 - AEFES | 2026-12-03 | skor 10.2 | T+3 beklemede
 - TCELL | 2026-12-03 | skor 10.2 | T+3 beklemede
 - TUPRS | 2026-09-01 | skor 10.2 | T+3 -3.54%
@@ -1659,6 +1689,8 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 - ASTOR | 2026-11-20 | skor 10.2 | T+3 +4.67%
 - THYAO | 2026-11-26 | skor 10.2 | T+3 +3.07%
 - BIMAS | 2026-11-26 | skor 10.2 | T+3 +3.19%
+- TCELL | 2026-12-04 | skor 10.1 | T+3 beklemede
+- ISCTR | 2026-12-04 | skor 10.1 | T+3 beklemede
 - ULKER | 2026-12-03 | skor 10.1 | T+3 beklemede
 - MGROS | 2026-12-03 | skor 10.1 | T+3 beklemede
 - BIMAS | 2026-08-10 | skor 10.1 | T+3 -2.02%
@@ -1911,23 +1943,23 @@ Kosul: en az iki ARDISIK haftada isabet >= %50 (herhangi bir esikte).
 | 2026-W48 | 30 | 23 | 43.5 |
 | 2026-W48 | 35 | 12 | 33.3 |
 | 2026-W48 | 40 | 5 | 40.0 |
-| 2026-W49 | 15 | 24 | 41.7 |
-| 2026-W49 | 20 | 19 | 42.1 |
-| 2026-W49 | 25 | 13 | 46.2 |
-| 2026-W49 | 30 | 8 | 37.5 |
-| 2026-W49 | 35 | 5 | 40.0 |
-| 2026-W49 | 40 | 3 | 66.7 |
+| 2026-W49 | 15 | 52 | 23.1 |
+| 2026-W49 | 20 | 44 | 22.7 |
+| 2026-W49 | 25 | 33 | 24.2 |
+| 2026-W49 | 30 | 25 | 20.0 |
+| 2026-W49 | 35 | 18 | 22.2 |
+| 2026-W49 | 40 | 12 | 25.0 |
 
 ## Katman A - Sektor Baglamli Kirilim (kurul hipotezi: 04.08)
 Hipotez: sektoru o gun negatifken isabet dusuyor mu? Yalniz Bankacilik+Sinai kapsiyor (calisan iki endeks).
 | Sektor durumu | Esik | Kayit>=E, sonuclu | Isabet% |
 |---|---|---|---|
-| POZITIF | 15 | 264 | 43.2 |
-| POZITIF | 20 | 223 | 44.4 |
-| POZITIF | 25 | 177 | 43.5 |
-| POZITIF | 30 | 143 | 44.1 |
-| POZITIF | 35 | 120 | 41.7 |
-| POZITIF | 40 | 94 | 40.4 |
+| POZITIF | 15 | 279 | 40.9 |
+| POZITIF | 20 | 236 | 41.9 |
+| POZITIF | 25 | 189 | 40.7 |
+| POZITIF | 30 | 152 | 41.4 |
+| POZITIF | 35 | 127 | 39.4 |
+| POZITIF | 40 | 100 | 38.0 |
 | NEGATIF | 15 | 253 | 49.0 |
 | NEGATIF | 20 | 196 | 45.4 |
 | NEGATIF | 25 | 132 | 43.9 |
