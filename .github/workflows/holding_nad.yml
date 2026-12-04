@@ -5,6 +5,10 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+# 04.12 (paket78): ayni dosyalara yazan workflow'larla ortak grup (wf_denetim.py)
+concurrency:
+  group: temel-veri
+  cancel-in-progress: false
 jobs:
   nad:
     runs-on: ubuntu-latest
