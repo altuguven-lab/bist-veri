@@ -33,7 +33,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A data/
+          git add -A data/aciga_satis_gunluk.json data/aciga_satis_squeeze.json data/aciga_satis_inbox   # 04.12 (paket78): yalniz kendi ciktilari
           [ -f aciga_satis_squeeze.md ] && git add aciga_satis_squeeze.md || true
           git diff --cached --quiet && { echo "değişiklik yok"; exit 0; }
           git commit -m "Açığa satış verisi + squeeze taraması [skip ci]"
