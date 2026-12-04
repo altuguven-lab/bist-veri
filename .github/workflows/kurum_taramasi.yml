@@ -33,12 +33,14 @@ jobs:
       - name: Tara
         run: |
           if [ "${{ inputs.zorla }}" = "evet" ]; then python kurum_taramasi.py --zorla; else python kurum_taramasi.py; fi
+          python spk_suzgec.py || echo "UYARI: spk_suzgec calismadi"   # 04.12 (paket81)
       - name: Commit
         if: always()
         run: |
           git config user.name "kurum-taramasi-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/kurum_taramasi.json data/kurum_taramasi.md || true
+          git add data/spk_tedbir/suzgec.json data/spk_tedbir/suzgec.md 2>/dev/null || true
           git add data/kurum_taramasi_ham 2>/dev/null || true
           git diff --staged --quiet && exit 0
           git commit -m "Kurum taramasi $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
