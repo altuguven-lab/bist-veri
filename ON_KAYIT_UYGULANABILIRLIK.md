@@ -2,7 +2,7 @@
 
 **Kayıt tarihi:** Bu satırın ONAYLANDI olarak `main`'e commit edildiği commit'in tarihi. Taslak 04.12.2026.
 **Uygulayan betik:** `uygulanabilirlik.py` (iş akışı: "Uygulanabilirlik", yalnız elle)
-**Durum:** ONAYLANDI. Onay için bu satır `**ONAYLANDI:** ONAYLANDI` yapılıp `main`'e commit edilir.
+**Durum:** ONAYLANDI.
 
 Salt ölçüm, keşif. Tavsiye değildir. **Hiçbir portföy kuralını değiştirmez**. Yeni seçim kuralı denemesi değildir; mevcut seçimlerin (`data/geriye_asamali/asama{1,3}/secimler.json`) işlenebilirliğini ölçer. Bu yüzden deneme defterinde 0 deneme olarak kayıtlıdır.
 
