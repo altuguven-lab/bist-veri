@@ -29,3 +29,5 @@ jobs:
         run: python -m compileall -q -x '(^|/)\.' .
       - name: Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata)
         run: python wf_denetim.py
+      - name: Arastirma defteri (her ON_KAYIT bir aileye bagli mi; paket79)
+        run: python arastirma_defteri.py --kontrol
