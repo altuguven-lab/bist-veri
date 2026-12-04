@@ -32,7 +32,7 @@ jobs:
         run: |
           git config user.name "bist-veri-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/backtest/
+          git add data/backtest/olay_penceresi_sonuc.json data/backtest/ip2_iskelet_sonuc.json   # 04.12 (paket78): yalniz kendi ciktilari
           git diff --staged --quiet || git commit -m "IP-1/IP-2 backtest sonuclari $(date -u +%Y-%m-%dT%H:%M:%SZ)"
           # 03.08 DUZELTME (tum git-yazan workflow'lara uygulandi): "fetch
           # first" carpismasi - ayni saatlerde baska bir workflow push etmisse
