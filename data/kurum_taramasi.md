@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-04 12:43
+# Kurum taramasi - 2026-12-04 14:43
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -10,7 +10,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-11-27 | 2 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-03 | 2 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-02 | 5 |
-| KAP arsivi | **OK** | 2026-12-04 | 75 kurum bildirimi |
+| KAP arsivi | **OK** | 2026-12-04 | 77 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -114,19 +114,19 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 27.11.2026 19:10:20 SÜMER FAKTORİNG A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703441) eslesen: kayyım
 - 27.11.2026 18:23:17 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1703408) eslesen: TEHOL, OZATD
 - 27.11.2026 18:13:18 BİRİKİM VARLIK YÖNETİM A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703384) eslesen: kayyım
+- 04.12.2026 11:38:28 İSTANBUL TAKAS VE SAKLAMA BANKASI A - [Temerrüt İşlemi](https://www.kap.org.tr/tr/Bildirim/1706569) eslesen: OZATD
 - 03.12.2026 18:18:12 TUKAŞ GIDA SANAYİ VE TİCARET A.Ş. - [Payların Geri Alınmasına İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1706270) eslesen: TUKAS
 - 03.12.2026 18:12:05 TÜRKİYE EMLAK KATILIM BANKASI A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1706260) eslesen: KTLEV
 - 03.12.2026 17:59:45 MERKEZİ KAYIT KURULUŞU A.Ş. - [SPK İşlem Yasağı Nedeniyle Pay Duyurusu](https://www.kap.org.tr/tr/Bildirim/1706241) eslesen: TEHOL, TRHOL, IEYHO, ODINE
 - 03.12.2026 16:39:57 SAHA KURUMSAL YÖNETİM VE KREDİ DERE - [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1706131) eslesen: Fair Finansman
-- 03.12.2026 16:35:25 MERKEZİ KAYIT KURULUŞU A.Ş. - [Borsada İşlem Gören Tipe Dönüşüm Duyurusu](https://www.kap.org.tr/tr/Bildirim/1706128) eslesen: GUNDG
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
 - ANELE: 11-27: 2, 11-30: 1, 12-01: 1, 12-02: 5, 12-03: 1
-- DSTKF: 11-27: 2, 11-30: 1, 12-01: 1, 12-02: 2, 12-03: 1, 12-04: 1
-- IEYHO: 11-27: 2, 11-30: 2, 12-01: 4, 12-02: 1, 12-03: 2
+- DSTKF: 11-27: 2, 11-30: 1, 12-01: 1, 12-02: 2, 12-03: 1, 12-04: 2
+- IEYHO: 11-27: 2, 11-30: 2, 12-01: 4, 12-02: 1, 12-03: 2, 12-04: 1
 - KTLEV: 11-27: 3, 11-30: 2, 12-01: 1, 12-02: 1, 12-03: 1
-- ODINE: 11-27: 1, 11-30: 1, 12-01: 1, 12-03: 1
+- ODINE: 11-27: 1, 11-30: 1, 12-01: 1, 12-03: 1, 12-04: 1
 - OZATD: 11-27: 2, 11-30: 1, 12-01: 8, 12-02: 6, 12-03: 4
 - SELEC: 11-27: 1, 11-30: 1, 12-01: 3, 12-03: 1
 - TEHOL: 11-27: 5, 12-01: 6, 12-02: 1, 12-03: 2, 12-04: 1
