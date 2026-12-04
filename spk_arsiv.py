@@ -63,6 +63,8 @@ def yil_bultenleri(yil, sayfa_azami=6):
             break
         kay = kt.baglanti_kayitlari(html, url, lambda u, t: re.search(r"\d{4}\s*/\s*\d+", t) or u.lower().endswith(".pdf"),
                                     bugun=dt.date.today(), baslik_tarihi_once=True)
+        if not any(k["url"].lower().endswith(".pdf") for k in kay):
+            kay = eski_tablo_kayitlari(html, url)     # 2016-2021 sayfalari: bos metinli PDF simgesi + tablo hucreleri
         yeni = 0
         for k in kay:
             no = bulten_no(k)
@@ -73,6 +75,27 @@ def yil_bultenleri(yil, sayfa_azami=6):
         if not yeni:
             break
     return sorted(tek.values(), key=lambda x: int(x["bulten_no"].split("/")[1]))
+
+
+PDF_RE = re.compile(r'href="([^"]*?(\d{4})-(\d+)-?\.pdf)"', re.I)
+TARIH_RE = re.compile(r"(\d{2})\.(\d{2})\.(\d{4})")
+
+
+def eski_tablo_kayitlari(html, taban_url):
+    """04.12 (paket81b): 2016-2021 yil sayfalarinda baglanti metni bos (yalniz PDF simgesi); bulten no 'Sayi' hucresinde,
+    tarih 'Tarih' hucresinde. Her PDF baglantisi icin no URL'den (YYYY-N.pdf), tarih baglantidan ONCEKI son gg.aa.yyyy'den."""
+    from urllib.parse import urljoin
+    out, onceki = [], 0
+    for m in PDF_RE.finditer(html):
+        parca = html[onceki:m.start()]
+        tarihler = TARIH_RE.findall(parca[-1500:])
+        tarih = None
+        if tarihler:
+            g_, a_, y_ = tarihler[-1]
+            tarih = f"{y_}-{a_}-{g_}"
+        out.append({"baslik": f"{m.group(2)}/{int(m.group(3))}", "url": urljoin(taban_url, m.group(1)), "tarih": tarih})
+        onceki = m.end()
+    return out
 
 
 def yaptirim_tablosu(arsiv):
