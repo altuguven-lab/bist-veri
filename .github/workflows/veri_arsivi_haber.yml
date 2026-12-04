@@ -12,7 +12,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: veri-arsivi-haber
+  group: veri-arsivi   # 04.12 (paket78): veri_arsivi_gunluk/geri ile ayni data/arsiv'e yaziyor (onceden: veri-arsivi-haber)
   cancel-in-progress: false
 jobs:
   arsiv:
@@ -43,6 +43,6 @@ jobs:
           for i in 1 2 3 4 5; do
             if git push; then exit 0; fi
             sleep $(( (RANDOM % 8) + 3 ))
-            git pull --rebase -X theirs origin main
+            git pull --rebase origin main
           done
           exit 1
