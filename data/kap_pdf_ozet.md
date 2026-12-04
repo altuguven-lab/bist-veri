@@ -1,11 +1,14 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-04 17:40 TR · durum OK · seçilen 23 · yeni 0 · hata 0
+Üretim: 2026-12-04 18:57 TR · durum OK · seçilen 26 · yeni 3 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 04.12.2026 18:15:04 | JCRAV,TKFEN | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1706948) | tur=derecelendirme · Tekfen Holding A.Ş. JCR Avrasya Derecelendirme Anonim Şirketi tarafından değerlendirilmiştir. Ayrıntılı bilgilere ekteki PDF dosyasından ulaşabilirsiniz. Kredi Derecelendirmesi | OK |
+| 04.12.2026 17:54:48 | KONTR,SMRFA | [Merkezi Kayıt Kuruluşu A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1706928) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
+| 04.12.2026 17:00:44 | OYAKC,SUMAS | [Hak Kullanımı](https://www.kap.org.tr/tr/Bildirim/1706849) | BORSA İSTANBUL A.Ş. [kişi] KAP'ta yayınlanma tarihi ve saati: 04.12.2026 16:59:38 https://www.kap.org.tr/tr/Bildirim/1706849 Yapılan Açıklama Düzeltme mi ? [kişi], SUMAS 07.12.2026 tarihinden itibaren hak kullanımı işlem | OK |
 | 04.12.2026 11:23:23 | TCKRC | [Yeni İş İlişkisi](https://www.kap.org.tr/tr/Bildirim/1706558) | Şirketimiz ile Bulgaristan'da mukim bir firma arasında, yol güvenlik sistemlerinin teslimine ilişkin KDV hariç toplam 28.770.000 EUR bedelli sözleşme imzalanmıştır. Söz konusu sözleşme, daha önce değerlendirme sürecinin  | OK |
 | 03.12.2026 18:41:13 | TTKOM | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1706295) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 03.12.2026 18:37:19 | VESTL | [Finansal Duran Varlık Satışı](https://www.kap.org.tr/tr/Bildirim/1706294) | tur=varlik_alim_satim · 03.11.2026 tarihinde yapılan açıklamamızda Türkiye'nin Otomobili Girişim Grubu Sanayi ve Ticaret A.Ş. ("Togg")'un sermayesinin %23'ünü temsil eden ve Şirketimizin sahibi olduğu 1.665.550.520 adet  | OK |
@@ -63,6 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 27.11.2026 18:16:29 | JCRAV,SOKM | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1703391) | [kişi] Avrasya Derecelendirme Anonim Şirketi tarafından değerlendirilmiştir. Ayrıntılı bilgilere ekteki PDF dosyasından ulaşabilirsiniz. Kredi Derecelendirmesi | OK |
 | 27.11.2026 18:16:12 | KCAER | [Finansal Duran Varlık Edinimi](https://www.kap.org.tr/tr/Bildirim/1703389) | Şirketimizin 17.06.2026 tarihli özel durum açıklamasında sivil havacılık, otomotiv yan sanayi, dijital ve robotik teknolojiler, yapay zekâ ve diğer ileri teknolojiler alanlarında faaliyet göstermek üzere bir şirket kurul | OK |
 | 27.11.2026 16:10:38 | AKSEN | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703336) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 27.11.2026 15:31:36 | FENER | [Kar Payı Dağıtım İşlemlerine İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1703315) | tur=bedelsiz_sermaye_artirimi · Yönetim Kurulumuz'un 20.08.2026 tarih ve 329 sayılı kararı ile; Şirketin, 01.06.2025 – 31.05.2026 tarihli özel hesap dönemini kapsayan 2025 faaliyet yılının; Sermaye Piyasası Kurulu mevzua | OK |
-| 26.11.2026 18:58:00 | BTCIM | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703085) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
-| 26.11.2026 17:56:13 | TCKRC | [Yeni İş İlişkisi](https://www.kap.org.tr/tr/Bildirim/1703038) | tur=bedelli_sermaye_artirimi · Şirketimiz Bulgaristan'da oluşturduğu konsorsiyum ile bugün (26.11.2026) KDV hariç toplam 32.125.000 EUR bedelli yol güvenliği sözleşmesi imzalamıştır. Sözleşme, Bulgaristan'ın Kuzeybatı ve | OK |
