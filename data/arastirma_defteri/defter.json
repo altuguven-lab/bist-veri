@@ -1,0 +1,316 @@
+{
+ "toplam_deneme": 129,
+ "bekleyen_ileri_donem": 17,
+ "aileler": [
+  {
+   "id": "H10",
+   "on_kayit": "ON_KAYIT_H10.md",
+   "kaynak": "data/h10/deneme_kaydi.json",
+   "deneme": 3,
+   "bekleyen": 0,
+   "hukum": {
+    "H10a": "KENAR_YOK",
+    "H10b": "KENAR_YOK",
+    "H10c": "GECTI"
+   },
+   "calisma": 1
+  },
+  {
+   "id": "H11",
+   "on_kayit": "ON_KAYIT_H11.md",
+   "kaynak": "data/h11/deneme_kaydi.json",
+   "deneme": 1,
+   "bekleyen": 0,
+   "hukum": "ZAYIF",
+   "calisma": 1
+  },
+  {
+   "id": "H4",
+   "on_kayit": "ON_KAYIT_H4.md",
+   "kaynak": "data/h4/deneme_kaydi.json",
+   "deneme": 1,
+   "bekleyen": 0,
+   "hukum": "ZAYIF",
+   "calisma": 1
+  },
+  {
+   "id": "H4B",
+   "on_kayit": "ON_KAYIT_H4B.md",
+   "kaynak": "data/h4b/deneme_kaydi.json",
+   "deneme": 2,
+   "bekleyen": 0,
+   "hukum": "ELENDI",
+   "calisma": 2,
+   "not": "H4 ile ayni sinyal, ikinci deneme (iki calisma)"
+  },
+  {
+   "id": "H5",
+   "on_kayit": "ON_KAYIT_H5.md",
+   "kaynak": "data/h5/deneme_kaydi.json",
+   "deneme": 0,
+   "bekleyen": 1,
+   "hukum": "ARA_RAPOR",
+   "calisma": 35,
+   "not": "ileri donem; ara raporlar hukum degil"
+  },
+  {
+   "id": "H6",
+   "on_kayit": "ON_KAYIT_H6.md",
+   "kaynak": "data/h6/deneme_kaydi.json",
+   "deneme": 6,
+   "bekleyen": 0,
+   "hukum": "ZAYIF",
+   "calisma": 1,
+   "not": "5 tek faktor (momentum, dusuk oynaklik, deger, kalite, bilanco surprizi) + bilesik"
+  },
+  {
+   "id": "H7",
+   "on_kayit": "ON_KAYIT_H7.md",
+   "kaynak": "data/h7/deneme_kaydi.json",
+   "deneme": 4,
+   "bekleyen": 0,
+   "hukum": "ELENDI",
+   "calisma": 1,
+   "not": "kur, faiz, VIX, trend sinyalleri + bilesik bayrak"
+  },
+  {
+   "id": "H8",
+   "on_kayit": "ON_KAYIT_H8.md",
+   "kaynak": "data/h8/deneme_kaydi.json",
+   "deneme": 15,
+   "bekleyen": 0,
+   "hukum": {
+    "X1_temettu_verimi": "KENAR_YOK",
+    "X2_1ay_donus": "KENAR_YOK",
+    "X3_52h_zirve": "KENAR_YOK",
+    "X4_momentum_6_1": "KENAR_YOK",
+    "X5_kucuk_buyukluk": "KENAR_YOK",
+    "X6_likidite_primi": "KENAR_YOK",
+    "X7_dusuk_beta": "KENAR_YOK",
+    "X8_sektor_momentum": "KENAR_YOK",
+    "E1_bedelsiz_oncesi": "KENAR_YOK",
+    "E2_bedelsiz_sonrasi": "KENAR_YOK",
+    "E3_temettu_oncesi": "KENAR_YOK",
+    "T1_ay_donumu": "KENAR_YOK",
+    "T2_tatil_oncesi": "KENAR_YOK",
+    "T4_pazartesi": "KENAR_YOK",
+    "T3_kasim_nisan": "KENAR_YOK"
+   },
+   "calisma": 1
+  },
+  {
+   "id": "H9",
+   "on_kayit": "ON_KAYIT_H9.md",
+   "kaynak": "data/h9/deneme_kaydi.json",
+   "deneme": 3,
+   "bekleyen": 0,
+   "hukum": {
+    "H9a": "KENAR_YOK",
+    "H9b": "KENAR_YOK",
+    "H9c": "KENAR_YOK"
+   },
+   "calisma": 1
+  },
+  {
+   "id": "H1_H3",
+   "on_kayit": "ON_KAYIT_H1_H3.md",
+   "kaynak": "data/h_testleri/deneme_kaydi.json",
+   "deneme": 3,
+   "bekleyen": 0,
+   "hukum": {
+    "H1": "ELENDI",
+    "H2": "ZAYIF",
+    "H3": "ELENDI"
+   },
+   "calisma": 1
+  },
+  {
+   "id": "RISK",
+   "on_kayit": "ON_KAYIT_RISK.md",
+   "kaynak": "data/risk/deneme_kaydi.json",
+   "deneme": 14,
+   "bekleyen": 0,
+   "hukum": {
+    "R1": "GECTI",
+    "R2": "KENAR_YOK",
+    "R3": "KENAR_YOK",
+    "R4_F1": "KENAR_YOK",
+    "R4_F2": "KENAR_YOK",
+    "R4_F3": "KENAR_YOK",
+    "R4_F4": "KENAR_YOK"
+   },
+   "calisma": 1,
+   "not": "R1, R2, R3 (8 stop varyanti), R4 (4 filtre)"
+  },
+  {
+   "id": "R3B",
+   "on_kayit": "ON_KAYIT_R3B.md",
+   "kaynak": "data/risk_r3b/deneme_kaydi.json",
+   "deneme": 8,
+   "bekleyen": 0,
+   "hukum": "GECTI",
+   "calisma": 1,
+   "not": "R3'un 8 varyanti fazla getiriyle yeniden olculdu"
+  },
+  {
+   "id": "R3C",
+   "on_kayit": "ON_KAYIT_R3C.md",
+   "kaynak": "data/risk_r3c/deneme_kaydi.json",
+   "deneme": 1,
+   "bekleyen": 0,
+   "hukum": "STOP_PAHALI",
+   "calisma": 1
+  },
+  {
+   "id": "ONCEKI_KESIF",
+   "on_kayit": null,
+   "kaynak": "data/backtest/*.json",
+   "deneme": 42,
+   "bekleyen": 0,
+   "hukum": null,
+   "calisma": 42,
+   "not": "on kayitsiz eski kesif backtest'leri; dosya basina 1 sayildi (alt sinir, izgaralar dahil degil)"
+  },
+  {
+   "id": "H6_CAPRAZ",
+   "on_kayit": "ON_KAYIT_H6_CAPRAZ.md",
+   "kaynak": "config/arastirma_aileleri.yaml",
+   "deneme": 0,
+   "bekleyen": 0,
+   "hukum": null,
+   "calisma": 0,
+   "not": "yeni test degil; H6/F5'in bagimsiz kutuphaneyle tekrari"
+  },
+  {
+   "id": "H4_GOLGE",
+   "on_kayit": "ON_KAYIT_H4_GOLGE.md",
+   "kaynak": "config/arastirma_aileleri.yaml",
+   "deneme": 0,
+   "bekleyen": 1,
+   "hukum": null,
+   "calisma": 0,
+   "not": "H4 ileri donem golge"
+  },
+  {
+   "id": "H6_GOLGE",
+   "on_kayit": "ON_KAYIT_H6_GOLGE.md",
+   "kaynak": "config/arastirma_aileleri.yaml",
+   "deneme": 0,
+   "bekleyen": 1,
+   "hukum": null,
+   "calisma": 0,
+   "not": "H6 ileri donem golge"
+  },
+  {
+   "id": "H12",
+   "on_kayit": "ON_KAYIT_H12.md",
+   "kaynak": "config/arastirma_aileleri.yaml",
+   "deneme": 0,
+   "bekleyen": 1,
+   "hukum": null,
+   "calisma": 0
+  },
+  {
+   "id": "H14",
+   "on_kayit": "ON_KAYIT_H14.md",
+   "kaynak": "config/arastirma_aileleri.yaml",
+   "deneme": 0,
+   "bekleyen": 1,
+   "hukum": null,
+   "calisma": 0
+  },
+  {
+   "id": "H16",
+   "on_kayit": "ON_KAYIT_H16.md",
+   "kaynak": "config/arastirma_aileleri.yaml",
+   "deneme": 0,
+   "bekleyen": 1,
+   "hukum": null,
+   "calisma": 0
+  },
+  {
+   "id": "H17",
+   "on_kayit": "ON_KAYIT_H17.md",
+   "kaynak": "config/arastirma_aileleri.yaml",
+   "deneme": 0,
+   "bekleyen": 1,
+   "hukum": null,
+   "calisma": 0
+  },
+  {
+   "id": "H10D",
+   "on_kayit": "ON_KAYIT_H10D.md",
+   "kaynak": "config/arastirma_aileleri.yaml",
+   "deneme": 0,
+   "bekleyen": 2,
+   "hukum": null,
+   "calisma": 0,
+   "not": "H10d ve H10e ileri donem"
+  },
+  {
+   "id": "PORTFOY_KIYAS",
+   "on_kayit": "ON_KAYIT_PORTFOY_KIYAS.md",
+   "kaynak": "config/arastirma_aileleri.yaml",
+   "deneme": 0,
+   "bekleyen": 4,
+   "hukum": null,
+   "calisma": 0,
+   "not": "P1, P2, P2b, P3 ileri donem"
+  },
+  {
+   "id": "P3_TASARIM",
+   "on_kayit": "ON_KAYIT_PORTFOY_KIYAS.md",
+   "kaynak": "config/arastirma_aileleri.yaml",
+   "deneme": 3,
+   "bekleyen": 0,
+   "hukum": null,
+   "calisma": 0,
+   "donem": "2021-2026 (02.12 verisi gorulerek)",
+   "not": "P3 skoru momentumlu ve momentumsuz (2); hisse orani sabitleri (0,60 / 0,08) veri gorulerek secildi (1)"
+  },
+  {
+   "id": "GERIYE_P3",
+   "on_kayit": "ON_KAYIT_GERIYE_P3.md",
+   "kaynak": "config/arastirma_aileleri.yaml",
+   "deneme": 3,
+   "bekleyen": 0,
+   "hukum": null,
+   "calisma": 0,
+   "donem": "2021-06..2026-11",
+   "not": "P3 E32, P3 E100, oran kurali XU030 (sabit liste; hayatta kalma yanlisi)"
+  },
+  {
+   "id": "TEST_PORTFOYLERI",
+   "on_kayit": "ON_KAYIT_TEST_PORTFOYLERI.md",
+   "kaynak": "config/arastirma_aileleri.yaml",
+   "deneme": 2,
+   "bekleyen": 4,
+   "hukum": null,
+   "calisma": 0,
+   "donem": "2021-06..2026-11",
+   "not": "geriye P5, P6; ileri P5-P8"
+  },
+  {
+   "id": "SAGLAMLIK",
+   "on_kayit": "ON_KAYIT_SAGLAMLIK.md",
+   "kaynak": "config/arastirma_aileleri.yaml",
+   "deneme": 8,
+   "bekleyen": 0,
+   "hukum": null,
+   "calisma": 0,
+   "donem": "2021-06..2026-11",
+   "not": "P6 nokta-zaman, lik50, lik25, temettu, N5, N15, ceyreklik; P5 nokta-zaman"
+  },
+  {
+   "id": "ASAMALI",
+   "on_kayit": "ON_KAYIT_ASAMALI.md",
+   "kaynak": "config/arastirma_aileleri.yaml",
+   "deneme": 10,
+   "bekleyen": 0,
+   "hukum": null,
+   "calisma": 0,
+   "donem": "2016-06..2026-11",
+   "not": "P3_E30, P3_E100, oran sabit/oynaklik/prim, F1-F3, P6_lik25, gecikme91; asama 3 yeni deneme degil (ayni kurallar)"
+  }
+ ]
+}
