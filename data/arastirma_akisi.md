@@ -7,10 +7,10 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | Kaynak | Durum | Adet |
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
-| hedeffiyat | OK | 35 |
-| haber | OK | 39 |
+| hedeffiyat | OK | 30 |
+| haber | OK | 35 |
 | kurum_yayin_sayfalari | OK | 47 |
-| kuresel_gorunum | OK | 14 |
+| kuresel_gorunum | OK | 12 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -101,6 +101,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-04 [Uluslararası Piyasalar Kapanış Raporu – 04.12.2026](https://arastirma.isyatirim.com.tr/2026/12/05/uluslararasi-piyasalar-kapanis-raporu-04-12-2026/) (diger)
 - 2026-12-04 [İş Varant Raporu: İş Varant 04/12/2026](https://arastirma.isyatirim.com.tr/2026/12/04/is-varant-raporu-is-varant-04-12-2026/) (diger)
 - 2026-12-04 [Eurotahvil Piyasasında Neler Oluyor 04/12/2026](https://arastirma.isyatirim.com.tr/2026/12/04/eurotahvil-piyasasinda-neler-oluyor-04-12-2026-2/) (diger)
 - 2026-12-04 [FX Teknik Analiz Raporu 4/12/2026](https://arastirma.isyatirim.com.tr/2026/12/04/fx-teknik-analiz-raporu-4-12-2026/) (diger)
@@ -122,6 +123,8 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
+- 2026-12-04 **Bank of America**: [Bank of America’dan Türk lirasına kritik destek - Nirvana Haber](https://news.google.com/rss/articles/CBMihAFBVV95cUxPS0JNRkN0S1FTeEp5X2tDQzF2TTVYZUZ5UEk0bnZUVEVkRXRvOHZuczZuSjVqM0pjb2RjcEoyNHpGRlVIa3VrU1hRZmxmeDlGeWktSkE3VGJWdkdfSmszbzZJN29BSi1MbENzVk9yeVpSRFFwTFNRYTluZDBFVzZzcG9sRE0?oc=5)
+- 2026-12-04 **Bank of America**: [BofA'nın TL stratejisi belli oldu: Üç aylık öngörüsünü açıkladı - Ekonomim](https://news.google.com/rss/articles/CBMirAFBVV95cUxNb05MWUF3eTlsaFFleWxSSGJpcmlSSDVnck05VGJyTUlOVnNhZDNRODRlaFdXNFZ0aW54YlRIcVkweWUzT1k5N290UjZsTmw5VHRxS0JEUFFfY3FHMlJiSV8wcFZVUkUyTExETWI5bXZYTE0xMWE1aHNUeU43bmFPZWxEbERXNTZ4RXg2SjFLMTRSejJtdXJuOU5kN3FWb0pHUnVybWNZa2tjZHR0?oc=5)
 - 2026-12-04 **Bank of America**: [Bank of America’dan TL’ye kritik destek - Gazete Oksijen](https://news.google.com/rss/articles/CBMihAFBVV95cUxNNWx0OExIbXpwLURVdHRGOGwxcnFFZm4yeWRLRmRMSUJRVDZ6NlVNbXdINVJINjdzN3JZZF9scG5pb3BXSDVpM0xROS1lZXZNd0V3dzI0akRqeU4zd1BYRTdHVGhYWU5tWjBYTXNKcmVHOHBIVjVZb1MtUjRtdm95eVR4cW0?oc=5)
 - 2026-12-04 **Bank of America**: [BofA'dan dolar/TL için düşüş beklentisi: Hedef 53,50 - Borsa Gundem](https://news.google.com/rss/articles/CBMihgFBVV95cUxOUEp0Yl9WTTY2VjRMS05DanVqUFlpUmk2b1Y4TFZDN1p3blY2S1JvTzl6T21TNnpRWTRQTzVBRFBjeThjR2VfY3MzV19GcGRBUC1Pc0xEb1lrQjZfTDBKZm1md09KdjhPUGI3SG8zVTRMODZndm1lbFZXWkM4S3E1S0FwaE1Qdw?oc=5)
 - 2026-12-04 **HSBC**: [HSBC'den TCELL Ve TTKOM İçin Hedef Fiyat Güncellemesi - Finans Hattı](https://news.google.com/rss/articles/CBMigwFBVV95cUxPOG41Qk54MXFHaV9TR00yY2NVMFpjR0ZPWkNyZUV5VzNibnVsMEkyQTk4cjZJejBKM2UtLUpScEZKSlF0ZUh1Q1RKR1RjcVdkZGM2N201Q1gyQzdmX0lpX1JMTVo4WGM5bmlZd2FIajFXbXptR1k1aENUUlJPcElrcmcwRQ?oc=5)
@@ -145,8 +148,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-04 **Morgan Stanley**: [Morgan Stanley TCMB faiz indirim beklentisini öteledi - Bloomberght](https://news.google.com/rss/articles/CBMikwFBVV95cUxQeHphaWM0dnFaZ0RrQ1BNbF9hVDgyY1B0WlNKaHNYY1JJRG1Ua2ZDVDBaZmNkc0xIb0lBWlJvTHgtS2ZsRFpma3VjTEc5azZVeEtIYzl1NjNNM0w4UWhTS2tDUkFRTVk5a1NoMkdvNmlGTzJLRmVJUHRWTzRsUHdCRzRNWHQ1Q3VWNF9TVDRyb3NQWjQ?oc=5)
 - 2026-12-04 **Morgan Stanley**: [Morgan Stanley: TCMB Faiz İndirim Beklentisi Mart Ayına Ötelendi - Finans Hattı](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVFJyRjYxV2cwN3FqcC1ZOVE0UWdxRDM2c25hNUR2TndDSDl1YVlNRE83QzN3MDFWbjVZTEZNMlN6YXJiMllTbmFwbS1iSmpyM0pnSnJ4STdkbUtKa0xRdWdIQzFkNnkwaFdjcVc4OHc3ZE83WHlMaVJZdVVjSjU2RU15eWt2TFBreFhrZmI5OUpWQ2c?oc=5)
 - 2026-12-04 **Morgan Stanley**: [Morgan Stanley, TCMB’den martta faiz indirimi bekliyor - Borsa Gundem](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY2MyODRmS0ZiUGhpR21yNEhkb2s2ajlCNGlBaEFhRXYxdUVOaW1iRGJtNlVoeVdKNmxBQmY3aVZmZnBZNDJhYjNHRlZFU3ZpMmdIRWZEX0ZvODFzUWdaRVpRbjhSZmRLYXFkOVRidFFXM1lLLThPYjFHS01yT05TX1BUc2hJZjJOeVRn?oc=5)
-- 2026-12-04 **Morgan Stanley**: [Morgan Stanley'den TCMB için yeni faiz tahmini: İndirim beklentisi mart ayına kaydı - Dünya Gazetesi](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbjFqR2ZYMU1xUUVuTDg3WjF5YWczaXdlNTBaRm82NW9OOTJUQWF4Qm51U0NnUlhZTllXeWxwYTFOZThrbmZ0LUNXUXRmbjd5a1E3UUtSMTBNWFZFaGlCVUFwdzA2eG5tblJxWHM3SDlRUFN3TVNHb0M3RDlJMzc0eUphZnNDZFlwT25ELWZKRklRMkJiU1JVMGx0ejRWQUxvUDhFMUkxbGxPajAzU1lNQVYwUEtlR1pvSWYwamJtRU5wNHM?oc=5)
-- 2026-12-04 **Morgan Stanley**: [Morgan Stanley TCMB'nin faiz indirimi takvimini değiştirdi - YatırımX](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMUI5N2M0dWpMaFEzckZiSWhvbUxOeWdROE5kUEZrWUxDTkt0YzByWDVHUUNzNjg1Z2N0Tl96RWE1bWZGTE1OMTJwUXE0RnNnSG9VLVJvZlpjMk82WkRKbHJiNlFMaVgxNUJyQjdSZkxmenoyMTQ2eTl6T0NrbVpVaWJ6ZWg5SkNJbHpJeDlKU2wyNnRCNVAtQWVvUzEzM2No?oc=5)
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
