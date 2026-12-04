@@ -38,6 +38,6 @@ jobs:
           for i in 1 2 3 4 5; do
             if git push; then exit 0; fi
             sleep $(( (RANDOM % 8) + 3 ))
-            git pull --rebase -X theirs origin main || git rebase --abort
+            git pull --rebase origin main || git rebase --abort
           done
           exit 1
