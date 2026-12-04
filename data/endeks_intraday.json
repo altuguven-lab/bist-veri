@@ -1,140 +1,206 @@
 {
-  "guncelleme_zamani_utc": "2026-12-04T07:04:40.943406Z",
+  "guncelleme_zamani_utc": "2026-12-04T07:34:39.279894Z",
   "kaynak": "Yahoo Finance (yfinance) - birkac dakika gecikmeli, ANLIK DEGIL. Resmi kapanis icin borsaistanbul.com/TCMB esastir.",
   "eksik": [],
   "gostergeler": {
     "XU100": {
       "kod": "XU100.IS",
-      "son": 10888.2002,
+      "son": 10878.8398,
       "onceki_kapanis": 10888.2002,
       "onceki_kapanis_kaynak": "gunluk_seri",
       "onceki_kapanis_tarihi": "2026-12-03",
-      "uyari": "onceki kapanis 10888.2002 (gunluk_seri) ile 2026-12-02 son okunan bari 11107.5996 %-1.98 ayrisiyor: kapanis/son bar farki; degisim_yuzde guvenilir degil, son bara gore %-1.98",
-      "degisim_yuzde": 0.0,
-      "gun_yuksek": 11198.2998,
-      "gun_dusuk": 10888.2002,
-      "bar_zamani": "2026-12-03 00:00:00+03:00",
-      "kaynak_tip": "gunluk-yedek",
-      "seri": [],
+      "uyari": null,
+      "degisim_yuzde": -0.09,
+      "gun_yuksek": 10899.9697,
+      "gun_dusuk": 10828.25,
+      "bar_zamani": "2026-12-04 10:15:00+03:00",
+      "kaynak_tip": "15m",
+      "seri": [
+        {
+          "t": "2026-12-04 09:45:00+03:00",
+          "k": 10840.9199
+        },
+        {
+          "t": "2026-12-04 10:00:00+03:00",
+          "k": 10877.04
+        },
+        {
+          "t": "2026-12-04 10:15:00+03:00",
+          "k": 10878.8398
+        }
+      ],
       "gun_sonlari": {
         "2026-11-30": 10944.9004,
         "2026-12-01": 11140.5996,
         "2026-12-02": 11107.5996,
-        "2026-12-03": 10888.2002
+        "2026-12-03": 10888.2002,
+        "2026-12-04": 10878.8398
       },
-      "degisim_guvenilir": false,
+      "degisim_guvenilir": true,
       "onceki_gun_son_bar": {
-        "tarih": "2026-12-02",
-        "deger": 11107.5996
-      },
-      "degisim_son_bara_gore_yuzde": -1.98
+        "tarih": "2026-12-03",
+        "deger": 10888.2002
+      }
     },
     "XU030": {
       "kod": "XU030.IS",
-      "son": 13665.2002,
+      "son": 13662.6904,
       "onceki_kapanis": 13665.2002,
       "onceki_kapanis_kaynak": "gunluk_seri",
       "onceki_kapanis_tarihi": "2026-12-03",
-      "uyari": "onceki kapanis 13665.2002 (gunluk_seri) ile 2026-12-02 son okunan bari 13960.5 %-2.12 ayrisiyor: kapanis/son bar farki; degisim_yuzde guvenilir degil, son bara gore %-2.12",
-      "degisim_yuzde": 0.0,
-      "gun_yuksek": 14073.7002,
-      "gun_dusuk": 13665.2002,
-      "bar_zamani": "2026-12-03 00:00:00+03:00",
-      "kaynak_tip": "gunluk-yedek",
-      "seri": [],
+      "uyari": null,
+      "degisim_yuzde": -0.02,
+      "gun_yuksek": 13690.3799,
+      "gun_dusuk": 13589.0996,
+      "bar_zamani": "2026-12-04 10:15:00+03:00",
+      "kaynak_tip": "15m",
+      "seri": [
+        {
+          "t": "2026-12-04 09:45:00+03:00",
+          "k": 13599.3398
+        },
+        {
+          "t": "2026-12-04 10:00:00+03:00",
+          "k": 13660.0898
+        },
+        {
+          "t": "2026-12-04 10:15:00+03:00",
+          "k": 13662.6904
+        }
+      ],
       "gun_sonlari": {
         "2026-11-30": 13763.7998,
         "2026-12-01": 13983.9004,
         "2026-12-02": 13960.5,
-        "2026-12-03": 13665.2002
+        "2026-12-03": 13665.2002,
+        "2026-12-04": 13662.6904
       },
-      "degisim_guvenilir": false,
+      "degisim_guvenilir": true,
       "onceki_gun_son_bar": {
-        "tarih": "2026-12-02",
-        "deger": 13960.5
-      },
-      "degisim_son_bara_gore_yuzde": -2.12
+        "tarih": "2026-12-03",
+        "deger": 13665.2002
+      }
     },
     "XBANK": {
       "kod": "XBANK.IS",
-      "son": 14660.7002,
+      "son": 14653.0,
       "onceki_kapanis": 14660.7002,
       "onceki_kapanis_kaynak": "gunluk_seri",
       "onceki_kapanis_tarihi": "2026-12-03",
-      "uyari": "onceki kapanis 14660.7002 (gunluk_seri) ile 2026-12-02 son okunan bari 14900.2002 %-1.61 ayrisiyor: kapanis/son bar farki; degisim_yuzde guvenilir degil, son bara gore %-1.61",
-      "degisim_yuzde": 0.0,
-      "gun_yuksek": 15025.0,
-      "gun_dusuk": 14537.7002,
-      "bar_zamani": "2026-12-03 00:00:00+03:00",
-      "kaynak_tip": "gunluk-yedek",
-      "seri": [],
+      "uyari": null,
+      "degisim_yuzde": -0.05,
+      "gun_yuksek": 14670.0801,
+      "gun_dusuk": 14549.8203,
+      "bar_zamani": "2026-12-04 10:15:00+03:00",
+      "kaynak_tip": "15m",
+      "seri": [
+        {
+          "t": "2026-12-04 09:45:00+03:00",
+          "k": 14591.04
+        },
+        {
+          "t": "2026-12-04 10:00:00+03:00",
+          "k": 14656.3799
+        },
+        {
+          "t": "2026-12-04 10:15:00+03:00",
+          "k": 14653.0
+        }
+      ],
       "gun_sonlari": {
         "2026-11-30": 14644.0996,
         "2026-12-01": 14723.4004,
         "2026-12-02": 14900.2002,
-        "2026-12-03": 14660.7002
+        "2026-12-03": 14660.7002,
+        "2026-12-04": 14653.0
       },
-      "degisim_guvenilir": false,
+      "degisim_guvenilir": true,
       "onceki_gun_son_bar": {
-        "tarih": "2026-12-02",
-        "deger": 14900.2002
-      },
-      "degisim_son_bara_gore_yuzde": -1.61
+        "tarih": "2026-12-03",
+        "deger": 14660.7002
+      }
     },
     "XHOLD": {
       "kod": "XHOLD.IS",
-      "son": 8810.9102,
-      "onceki_kapanis": 8961.2803,
+      "son": 8797.75,
+      "onceki_kapanis": 8810.9102,
       "onceki_kapanis_kaynak": "depo_gunluk_arsiv",
-      "onceki_kapanis_tarihi": "2026-12-02",
-      "uyari": "onceki kapanis 2026-12-02: aradaki is gunu eksik olabilir (bayat)",
-      "degisim_yuzde": -1.68,
-      "gun_yuksek": 9021.5801,
-      "gun_dusuk": 8803.8301,
-      "bar_zamani": "2026-12-03 00:00:00+03:00",
-      "kaynak_tip": "gunluk-yedek",
-      "seri": [],
+      "onceki_kapanis_tarihi": "2026-12-03",
+      "uyari": null,
+      "degisim_yuzde": -0.15,
+      "gun_yuksek": 8820.0,
+      "gun_dusuk": 8773.9297,
+      "bar_zamani": "2026-12-04 10:15:00+03:00",
+      "kaynak_tip": "15m",
+      "seri": [
+        {
+          "t": "2026-12-04 09:45:00+03:00",
+          "k": 8782.4404
+        },
+        {
+          "t": "2026-12-04 10:00:00+03:00",
+          "k": 8788.4297
+        },
+        {
+          "t": "2026-12-04 10:15:00+03:00",
+          "k": 8797.75
+        }
+      ],
       "gun_sonlari": {
         "2026-11-30": 8746.0195,
         "2026-12-01": 8977.4805,
         "2026-12-02": 8961.2803,
-        "2026-12-03": 8810.9102
+        "2026-12-03": 8810.9102,
+        "2026-12-04": 8797.75
       },
       "degisim_guvenilir": true,
       "onceki_gun_son_bar": {
-        "tarih": "2026-12-02",
-        "deger": 8961.2803
+        "tarih": "2026-12-03",
+        "deger": 8810.9102
       }
     },
     "XUSIN": {
       "kod": "XUSIN.IS",
-      "son": 13028.0996,
+      "son": 12985.1201,
       "onceki_kapanis": 13028.0996,
       "onceki_kapanis_kaynak": "gunluk_seri",
       "onceki_kapanis_tarihi": "2026-12-03",
-      "uyari": "onceki kapanis 13028.0996 (gunluk_seri) ile 2026-12-02 son okunan bari 13418.5 %-2.91 ayrisiyor: kapanis/son bar farki; degisim_yuzde guvenilir degil, son bara gore %-2.91",
-      "degisim_yuzde": 0.0,
-      "gun_yuksek": 13607.9004,
-      "gun_dusuk": 13028.0996,
-      "bar_zamani": "2026-12-03 00:00:00+03:00",
-      "kaynak_tip": "gunluk-yedek",
-      "seri": [],
+      "uyari": null,
+      "degisim_yuzde": -0.33,
+      "gun_yuksek": 13031.7197,
+      "gun_dusuk": 12941.7695,
+      "bar_zamani": "2026-12-04 10:15:00+03:00",
+      "kaynak_tip": "15m",
+      "seri": [
+        {
+          "t": "2026-12-04 09:45:00+03:00",
+          "k": 12963.0195
+        },
+        {
+          "t": "2026-12-04 10:00:00+03:00",
+          "k": 12987.6104
+        },
+        {
+          "t": "2026-12-04 10:15:00+03:00",
+          "k": 12985.1201
+        }
+      ],
       "gun_sonlari": {
         "2026-11-30": 13172.2998,
         "2026-12-01": 13493.5,
         "2026-12-02": 13418.5,
-        "2026-12-03": 13028.0996
+        "2026-12-03": 13028.0996,
+        "2026-12-04": 12985.1201
       },
-      "degisim_guvenilir": false,
+      "degisim_guvenilir": true,
       "onceki_gun_son_bar": {
-        "tarih": "2026-12-02",
-        "deger": 13418.5
-      },
-      "degisim_son_bara_gore_yuzde": -2.91
+        "tarih": "2026-12-03",
+        "deger": 13028.0996
+      }
     },
     "USDTRY": {
       "kod": "USDTRY=X",
-      "son": 50.9935,
+      "son": 50.9913,
       "onceki_kapanis": 50.8845,
       "onceki_kapanis_kaynak": "gunluk_seri",
       "onceki_kapanis_tarihi": "2026-12-03",
@@ -142,7 +208,7 @@
       "degisim_yuzde": 0.21,
       "gun_yuksek": 50.9991,
       "gun_dusuk": 50.8075,
-      "bar_zamani": "2026-12-04 07:00:00+00:00",
+      "bar_zamani": "2026-12-04 07:30:00+00:00",
       "kaynak_tip": "15m",
       "seri": [
         {
@@ -259,7 +325,15 @@
         },
         {
           "t": "2026-12-04 07:00:00+00:00",
-          "k": 50.9935
+          "k": 50.9931
+        },
+        {
+          "t": "2026-12-04 07:15:00+00:00",
+          "k": 50.993
+        },
+        {
+          "t": "2026-12-04 07:30:00+00:00",
+          "k": 50.9913
         }
       ],
       "gun_sonlari": {
@@ -267,7 +341,7 @@
         "2026-12-01": 50.8323,
         "2026-12-02": 50.8577,
         "2026-12-03": 50.8835,
-        "2026-12-04": 50.9935
+        "2026-12-04": 50.9913
       },
       "degisim_guvenilir": true,
       "onceki_gun_son_bar": {
@@ -277,15 +351,15 @@
     },
     "EURTRY": {
       "kod": "EURTRY=X",
-      "son": 55.1246,
+      "son": 55.1318,
       "onceki_kapanis": 55.3247,
       "onceki_kapanis_kaynak": "gunluk_seri",
       "onceki_kapanis_tarihi": "2026-12-03",
       "uyari": null,
-      "degisim_yuzde": -0.36,
+      "degisim_yuzde": -0.35,
       "gun_yuksek": 55.2065,
-      "gun_dusuk": 54.9315,
-      "bar_zamani": "2026-12-04 07:00:00+00:00",
+      "gun_dusuk": 54.9031,
+      "bar_zamani": "2026-12-04 07:30:00+00:00",
       "kaynak_tip": "15m",
       "seri": [
         {
@@ -402,7 +476,15 @@
         },
         {
           "t": "2026-12-04 07:00:00+00:00",
+          "k": 55.1342
+        },
+        {
+          "t": "2026-12-04 07:15:00+00:00",
           "k": 55.1246
+        },
+        {
+          "t": "2026-12-04 07:30:00+00:00",
+          "k": 55.1318
         }
       ],
       "gun_sonlari": {
@@ -410,7 +492,7 @@
         "2026-12-01": 55.3068,
         "2026-12-02": 55.2343,
         "2026-12-03": 55.1919,
-        "2026-12-04": 55.1246
+        "2026-12-04": 55.1318
       },
       "degisim_guvenilir": true,
       "onceki_gun_son_bar": {
@@ -420,15 +502,15 @@
     },
     "BRENT": {
       "kod": "BZ=F",
-      "son": 89.78,
+      "son": 89.43,
       "onceki_kapanis": 92.94,
       "onceki_kapanis_kaynak": "gunluk_seri",
       "onceki_kapanis_tarihi": "2026-12-03",
-      "uyari": "onceki kapanis 92.94 (gunluk_seri) ile 2026-12-03 son okunan bari 90.64 %2.54 ayrisiyor: vade gecisi olasi (farkli kontrat); degisim_yuzde guvenilir degil, son bara gore %-0.95",
-      "degisim_yuzde": -3.4,
+      "uyari": "onceki kapanis 92.94 (gunluk_seri) ile 2026-12-03 son okunan bari 90.64 %2.54 ayrisiyor: vade gecisi olasi (farkli kontrat); degisim_yuzde guvenilir degil, son bara gore %-1.33",
+      "degisim_yuzde": -3.78,
       "gun_yuksek": 90.01,
       "gun_dusuk": 89.18,
-      "bar_zamani": "2026-12-04 01:45:00-05:00",
+      "bar_zamani": "2026-12-04 02:15:00-05:00",
       "kaynak_tip": "15m",
       "seri": [
         {
@@ -461,7 +543,15 @@
         },
         {
           "t": "2026-12-04 01:45:00-05:00",
-          "k": 89.78
+          "k": 89.74
+        },
+        {
+          "t": "2026-12-04 02:00:00-05:00",
+          "k": 89.83
+        },
+        {
+          "t": "2026-12-04 02:15:00-05:00",
+          "k": 89.43
         }
       ],
       "gun_sonlari": {
@@ -469,26 +559,26 @@
         "2026-12-01": 92.49,
         "2026-12-02": 93.29,
         "2026-12-03": 90.64,
-        "2026-12-04": 89.78
+        "2026-12-04": 89.43
       },
       "degisim_guvenilir": false,
       "onceki_gun_son_bar": {
         "tarih": "2026-12-03",
         "deger": 90.64
       },
-      "degisim_son_bara_gore_yuzde": -0.95
+      "degisim_son_bara_gore_yuzde": -1.33
     },
     "SP500_VADELI": {
       "kod": "ES=F",
-      "son": 7334.5,
+      "son": 7335.5,
       "onceki_kapanis": 7415.5,
       "onceki_kapanis_kaynak": "gunluk_seri",
       "onceki_kapanis_tarihi": "2026-12-03",
       "uyari": null,
-      "degisim_yuzde": -1.09,
-      "gun_yuksek": 7343.25,
+      "degisim_yuzde": -1.08,
+      "gun_yuksek": 7343.75,
       "gun_dusuk": 7316.75,
-      "bar_zamani": "2026-12-04 01:45:00-05:00",
+      "bar_zamani": "2026-12-04 02:15:00-05:00",
       "kaynak_tip": "15m",
       "seri": [
         {
@@ -501,7 +591,7 @@
         },
         {
           "t": "2026-12-04 00:30:00-05:00",
-          "k": 7325.5
+          "k": 7325.25
         },
         {
           "t": "2026-12-04 00:45:00-05:00",
@@ -521,7 +611,15 @@
         },
         {
           "t": "2026-12-04 01:45:00-05:00",
-          "k": 7334.5
+          "k": 7336.75
+        },
+        {
+          "t": "2026-12-04 02:00:00-05:00",
+          "k": 7338.5
+        },
+        {
+          "t": "2026-12-04 02:15:00-05:00",
+          "k": 7335.5
         }
       ],
       "gun_sonlari": {
@@ -529,7 +627,7 @@
         "2026-12-01": 7392.25,
         "2026-12-02": 7400.25,
         "2026-12-03": 7377.75,
-        "2026-12-04": 7334.5
+        "2026-12-04": 7335.5
       },
       "degisim_guvenilir": true,
       "onceki_gun_son_bar": {
@@ -539,15 +637,15 @@
     },
     "NASDAQ_VADELI": {
       "kod": "NQ=F",
-      "son": 27043.5,
+      "son": 27011.0,
       "onceki_kapanis": 27656.5,
       "onceki_kapanis_kaynak": "gunluk_seri",
       "onceki_kapanis_tarihi": "2026-12-03",
       "uyari": null,
-      "degisim_yuzde": -2.22,
+      "degisim_yuzde": -2.33,
       "gun_yuksek": 27106.5,
       "gun_dusuk": 26931.25,
-      "bar_zamani": "2026-12-04 01:45:00-05:00",
+      "bar_zamani": "2026-12-04 02:15:00-05:00",
       "kaynak_tip": "15m",
       "seri": [
         {
@@ -556,7 +654,7 @@
         },
         {
           "t": "2026-12-04 00:15:00-05:00",
-          "k": 27046.0
+          "k": 27045.75
         },
         {
           "t": "2026-12-04 00:30:00-05:00",
@@ -580,7 +678,15 @@
         },
         {
           "t": "2026-12-04 01:45:00-05:00",
-          "k": 27043.5
+          "k": 27058.75
+        },
+        {
+          "t": "2026-12-04 02:00:00-05:00",
+          "k": 27049.25
+        },
+        {
+          "t": "2026-12-04 02:15:00-05:00",
+          "k": 27011.0
         }
       ],
       "gun_sonlari": {
@@ -588,7 +694,7 @@
         "2026-12-01": 27352.0,
         "2026-12-02": 27275.5,
         "2026-12-03": 27462.25,
-        "2026-12-04": 27043.5
+        "2026-12-04": 27011.0
       },
       "degisim_guvenilir": true,
       "onceki_gun_son_bar": {
@@ -733,15 +839,15 @@
     },
     "DOLAR_ENDEKSI": {
       "kod": "DX-Y.NYB",
-      "son": 105.118,
+      "son": 105.191,
       "onceki_kapanis": 105.04,
       "onceki_kapanis_kaynak": "gunluk_seri",
       "onceki_kapanis_tarihi": "2026-12-03",
       "uyari": null,
-      "degisim_yuzde": 0.07,
-      "gun_yuksek": 105.14,
+      "degisim_yuzde": 0.14,
+      "gun_yuksek": 105.197,
       "gun_dusuk": 105.063,
-      "bar_zamani": "2026-12-04 01:45:00-05:00",
+      "bar_zamani": "2026-12-04 02:15:00-05:00",
       "kaynak_tip": "15m",
       "seri": [
         {
@@ -774,7 +880,15 @@
         },
         {
           "t": "2026-12-04 01:45:00-05:00",
-          "k": 105.118
+          "k": 105.156
+        },
+        {
+          "t": "2026-12-04 02:00:00-05:00",
+          "k": 105.184
+        },
+        {
+          "t": "2026-12-04 02:15:00-05:00",
+          "k": 105.191
         }
       ],
       "gun_sonlari": {
@@ -782,7 +896,7 @@
         "2026-12-01": 104.749,
         "2026-12-02": 104.696,
         "2026-12-03": 105.014,
-        "2026-12-04": 105.118
+        "2026-12-04": 105.191
       },
       "degisim_guvenilir": true,
       "onceki_gun_son_bar": {
@@ -792,15 +906,15 @@
     },
     "ONS_ALTIN": {
       "kod": "GC=F",
-      "son": 3672.0,
+      "son": 3662.8999,
       "onceki_kapanis": 3770.8999,
       "onceki_kapanis_kaynak": "gunluk_seri",
       "onceki_kapanis_tarihi": "2026-12-03",
       "uyari": null,
-      "degisim_yuzde": -2.62,
+      "degisim_yuzde": -2.86,
       "gun_yuksek": 3699.0,
-      "gun_dusuk": 3664.1001,
-      "bar_zamani": "2026-12-04 01:45:00-05:00",
+      "gun_dusuk": 3656.0,
+      "bar_zamani": "2026-12-04 02:15:00-05:00",
       "kaynak_tip": "15m",
       "seri": [
         {
@@ -833,7 +947,15 @@
         },
         {
           "t": "2026-12-04 01:45:00-05:00",
-          "k": 3672.0
+          "k": 3669.6001
+        },
+        {
+          "t": "2026-12-04 02:00:00-05:00",
+          "k": 3663.1001
+        },
+        {
+          "t": "2026-12-04 02:15:00-05:00",
+          "k": 3662.8999
         }
       ],
       "gun_sonlari": {
@@ -841,7 +963,7 @@
         "2026-12-01": 3611.5,
         "2026-12-02": 3672.0,
         "2026-12-03": 3787.6001,
-        "2026-12-04": 3672.0
+        "2026-12-04": 3662.8999
       },
       "degisim_guvenilir": true,
       "onceki_gun_son_bar": {
