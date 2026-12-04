@@ -407,6 +407,16 @@ def main():
                                              "bist100_gecen": (o or {}).get("bist100_gecen"), "metin_yetersiz": (o or {}).get("metin_yetersiz")}
                                             for no, o in sorted(k["bulten_ozetleri"].items(), reverse=True)]
 
+    # --- 04.12 (paket81): SPK suzgeci ve duzenleme takvimi (spk_suzgec.py ciktisi) ---
+    sz = oku("data/spk_tedbir/suzgec.json")
+    if sz:
+        resmi["spk_suzgec"] = {"tarih": sz.get("tarih"), "takvim": sz.get("takvim"), "yaptirimli_90g": sorted(sz.get("yaptirimli_90g") or {}),
+                               "pay_satis_14g": sorted(sz.get("pay_satis_14g") or {}), "secim_uyarilari": sz.get("secim_uyarilari"),
+                               "teyit": "✅ depo (spk.gov.tr bultenleri, Actions okumasi); takvim maddelerinin teyidi satirinda"}
+        for t in sz.get("takvim") or []:
+            if t.get("kalan_gun", 99) <= 30 and t.get("teyit") != "birincil":
+                erisilemeyen.append({"kaynak": f"duzenleme takvimi {t.get('id')}", "neden": f"{t.get('tarih')} - birincil kaynakla teyit edilmedi"})
+
     # --- 01.12 (paket64): bilanco uyarisi (bilanco_takvimi.py ciktisi) ---
     bu = oku("data/denetim/bilanco_uyari.json")
     if bu:
@@ -512,6 +522,13 @@ def main():
     if resmi.get("spk_bulten_ozetleri"):
         L += ["", "## SPK bültenleri (son 7 gün)", ""] + [f"- {b['bulten_no']}: {b['durum']} · karar türleri {b['karar_turleri']} · BIST100 geçen {b['bist100_gecen']}"
                                                          for b in resmi["spk_bulten_ozetleri"]]
+    if resmi.get("spk_suzgec"):
+        sz = resmi["spk_suzgec"]
+        L += ["", "## Düzenleme takvimi ve SPK süzgeci (spk_suzgec.py)", ""] + \
+            [f"- {t['tarih']} ({t['kalan_gun']} gün): {t['olay']} · etki: {t['etki']} · teyit: {t['teyit']}" for t in sz["takvim"] or []] + \
+            [f"- SPK yaptırım bölümlerinde geçen (90 gün): {', '.join(sz['yaptirimli_90g']) or '-'}",
+             f"- Pay satış bilgi formu (14 gün): {', '.join(sz['pay_satis_14g']) or '-'}",
+             f"- Son seçimlerde uyarı: {sz['secim_uyarilari'] or '-'}"]
     if resmi.get("bilanco"):
         bb = resmi["bilanco"]
         L += ["", "## Bilanço (bilanco_uyari.json)", "", f"- Kapsama: {bb['kapsama']}",

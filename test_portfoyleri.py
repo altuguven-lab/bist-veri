@@ -84,9 +84,12 @@ def hacim_ortalama(semboller, gun=HACIM_GUN):
     return {s: (float(np.mean(x)) if x else None) for s, x in out.items()}
 
 
-def uygun_evren(ev, T, hacim=None, d=None):
-    """(uygun liste, {sembol: neden}). hacim None ise (geriye donuk test) hacim sarti uygulanmaz."""
-    kd = set(liste("config/kapsam_disi.txt")) | set(liste("config/fon_krizi_baglantili.txt"))
+def uygun_evren(ev, T, hacim=None, d=None, kd=None):
+    """(uygun liste, {sembol: neden}). hacim None ise (geriye donuk test) hacim sarti uygulanmaz.
+    04.12 (paket81): kd verilirse kapsam disi/fon krizi listeleri yerine o kume kullanilir (manipulasyon duyarliligi);
+    None (varsayilan) -> canli davranis degismez."""
+    if kd is None:
+        kd = set(liste("config/kapsam_disi.txt")) | set(liste("config/fon_krizi_baglantili.txt"))
     bu = oku("data/denetim/bilanco_uyari.json") or {}
     gec = {x.get("sembol") for x in bu.get("son_tarihi_gecmis_eksik") or []} if d is None else set()
     uygun, neden = [], {}

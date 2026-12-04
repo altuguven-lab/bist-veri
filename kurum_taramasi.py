@@ -363,8 +363,24 @@ BOLUM_BASLIKLARI = [("islem_yasagi", r"[İIi]şlem yasa[ğgk]|[İI]ŞLEM YASA[Ğ
                     ("kayyum_tmsf", r"kayyum|kayy[ıI]m|TMSF")]
 
 
-def spk_pdf_ozet(kayit):
-    """En son bultenin PDF'ini indirip karar turlerini ve gecen borsa kodlarini cikarir (ayrinti yerine sayim)."""
+PAY_SATIS_RE = re.compile(r"pay sat[ıi][şs] b[iİI]lg[iİI] form", re.I)
+
+
+def pay_satis_kodlari(satirli, kod_re, bilinen):
+    """04.12 (paket81): 'pay satis bilgi formu' gecen satirlardaki (ve onu izleyen 2 satirdaki) borsa kodlari."""
+    out, kalan = set(), 0
+    for s in satirli.splitlines():
+        if PAY_SATIS_RE.search(s):
+            kalan = 3
+        if kalan:
+            out |= {a or b for a, b in re.findall(kod_re, s)} & bilinen
+            kalan -= 1
+    return sorted(out)
+
+
+def spk_pdf_ozet(kayit, bilinen=None):
+    """En son bultenin PDF'ini indirip karar turlerini ve gecen borsa kodlarini cikarir (ayrinti yerine sayim).
+    04.12 (paket81): bilinen verilirse KAP arsivi yerine o kod kumesi kullanilir (gecmis bulten arsivi icin)."""
     url = kayit["url"]
     if not url.lower().endswith(".pdf"):
         return {"durum": "PDF_BAGLANTISI_YOK"}
@@ -393,7 +409,7 @@ def spk_pdf_ozet(kayit):
         turler = {ad: len(re.findall(desen, yazi, flags=re.I)) for ad, desen in KARAR_TURLERI}
         # 26.11 (paket60, bagimsiz inceleme): "(2026)", "(TMSF)", "(BIST)" kod sanilmasin: en az 4 harf ve KAP
         # arsivinde gecmis gercek bir borsa kodu olmali.
-        bilinen = bilinen_kodlar()
+        bilinen = bilinen if bilinen is not None else bilinen_kodlar()
         kod_re = r"\(([A-ZÇĞİÖŞÜ]{4,6})\)|\b([A-Z]{4,5})\.E\b"
         kodlar = sorted({a or b for a, b in re.findall(kod_re, yazi)} & bilinen)
         karar_kodlari = karar_kod_eslestir(satirli, kod_re, bilinen)
@@ -409,6 +425,7 @@ def spk_pdf_ozet(kayit):
                 "karar_kodlari": {k: sorted(v)[:40] for k, v in karar_kodlari.items()},
                 "bist100_gecen": sorted(set(kodlar) & evren_kod),
                 "gecen_kodlar": kodlar[:60],
+                "pay_satis_kodlari": pay_satis_kodlari(satirli, kod_re, bilinen),
                 "not": "Sayimlar metinde gecen ifadelerdir; karar ayrintisi icin PDF okunmalidir. "
                        "Bultende adi gecmek ilgili sirket hakkinda hukum degildir."}
     except Exception as e:

@@ -43,6 +43,12 @@ Kurallar `ARASTIRMA_CERCEVESI.md` 10–12. Rakamlar `data/pbo/sonuc.md` (2016-07
 
 - **Sektör eşleşmesi** (`data/sektor_dogrulama/sonuc.md`): 89 hisseden 22'si piyasadan arındırılmış getiride başka sektöre daha yakın. Örnekler: TRENJ → Madencilik (0,71), ECZYT → Sağlık, holdingler → ana iştiraklerinin sektörü. Bu sonuç sektör sınırının korelasyon yoğunlaşmasını tam engellemediğini gösteriyor. P5–P8 kuralları ön kayıtlı olduğu için değiştirilmez; yeni bir kuralda korelasyon kümesi sınırı adayı olarak kayda geçti.
 
+**paket81 ekleri (04.12):**
+- **Uygulanabilirlik** (`data/uygulanabilirlik/sonuc.md`): P6 **SINIRLI**. 5 mn TL'de gerçekçi işlemle 2021–26'da farkın %94'ü, 2016–21'de %63'ü korunuyor; kapasite 10 mn TL. P3 maliyet açısından sorunsuz (≥ 50 mn TL), ama 2016–21'de nakdin altında. Tavan/tabanda dolmayan emir pratikte yok. Kapasite değerleri `config/model_kayit.yaml`'a işlendi.
+- **SPK süzgeci** (`data/spk_tedbir/suzgec.md`): Gerçek para seçiminde son 90 günde SPK yaptırım bölümünde geçen kodlar, fon krizi listesi ve kapsam dışı hisseler hariç tutulur. P5–P8 kuralları değişmez.
+- **Düzenleme takvimi** brifinge girdi: 31.12 kredili işlem esnekliği bitişi ve 31.12 fon portföy sınırlarına tam uyum.
+- **Manipülasyon duyarlılığı** (`ON_KAYIT_MANIPULASYON.md`): Sonuç gelince ilgili kartlara işlenecek.
+
 **Her kart için ortak varsayımlar:**
 - **Veri:** Yahoo (bölünme düzeltmeli kapanış), İş Yatırım mali tabloları, KAP tarihleri, EVDS.
 - **Gecikme:** KAP tarihi; yoksa dönem sonu + 60/70 gün.

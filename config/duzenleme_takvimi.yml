@@ -1,0 +1,15 @@
+# DUZENLEME TAKVIMI (04.12.2026, paket81). Sabah brifinginde geri sayim olarak gosterilir (spk_suzgec.py).
+# teyit: birincil = SPK bulteni/karar metni dogrudan okundu; ikincil = haber kaynagi (birincil kaynakla teyit edilmeli).
+olaylar:
+  - id: kredili_ozkaynak_esnekligi_bitis
+    tarih: 2026-12-31
+    olay: "Kredili islemlerde ozkaynak oraninin esnek uygulanmasi seans sonunda sona erer (yeni karar yoksa)"
+    kaynak: "SPK 27.10.2026 tarih 76/1918 sayili karar (2026/78 bulteni); 13.11.2026 uzatma"
+    etki: "Uzatilmazsa Ocak basinda teminat tamamlama satislari; kaldiracli alimin yogun oldugu kucuk hisseler"
+    teyit: ikincil
+  - id: fon_portfoy_siniri_tam_uyum
+    tarih: 2026-12-31
+    olay: "Yatirim fonlarinda portfoy ve yatirim sinirlamalarina tam ve nihai uyum"
+    kaynak: "SPK Kurul Karar Organi 26.10.2026 toplantisi (kademeli uyum 31.10 ve 30.11)"
+    etki: "Fonlarin yogunlastigi hisselerde yil sonuna kadar satis baskisi olasiligi"
+    teyit: ikincil

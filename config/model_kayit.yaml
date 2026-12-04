@@ -14,7 +14,7 @@ modeller:
     ileri_hukum: null            # ON_KAYIT_PORTFOY_KIYAS hukmu (>= 120 islem gunu)
     satis_kurali: "aylik dengeleme (tanimli ayri satis kurali yok)"
     sozlesme: null               # ileri kayit uretimine sozlesme eklenince GECTI/ihlal
-    kapasite_mn_tl: null         # kapasite.py sonucu
+    kapasite_mn_tl: 50           # uygulanabilirlik (04.12): 2021-26 >= 50 mn TL; 2016-21 nakdin altinda, olcut tanimsiz
     sonraki_gozden_gecirme: 2027-03-31
   - id: P5
     durum: golge
@@ -36,7 +36,7 @@ modeller:
     ileri_hukum: null
     satis_kurali: "aylik dengeleme"
     sozlesme: null
-    kapasite_mn_tl: null
+    kapasite_mn_tl: 10           # uygulanabilirlik (04.12): SINIRLI; 2016-21'de farkin yarisi 10 mn TL'ye kadar korunuyor
     sonraki_gozden_gecirme: 2027-03-31
   - id: P7
     durum: golge
