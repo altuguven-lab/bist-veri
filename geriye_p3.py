@@ -185,6 +185,7 @@ def faiz_kararlari():
 # ------------------------------------------------------------------ simulasyon yardimcilari
 def endeks_oranli(xu, takvim, gf, bas, son, oranlar):
     """Hisse orani kuralini XU030'a uygular (secim etkisi yok): ay sonu oran, ertesi gun acilisinda."""
+    pk.faiz_kontrol(gf, bas, son)
     c, o = xu["Close"].reindex(takvim), xu["Open"].reindex(takvim)
     hedef = {}
     for d, w in oranlar.items():
@@ -205,6 +206,7 @@ def endeks_oranli(xu, takvim, gf, bas, son, oranlar):
 
 
 def nakit_nav(gf, takvim, bas, son):
+    pk.faiz_kontrol(gf, bas, son)
     return pd.Series(np.cumprod(np.r_[1.0, (1 + gf.iloc[bas:son]).values]), index=takvim[bas:son + 1])
 
 
