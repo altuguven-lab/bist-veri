@@ -1,9 +1,9 @@
 {
- "uretim_utc": "2026-12-03T18:32:04.177518+00:00",
- "uretim_tr": "2026-12-03 21:32",
+ "uretim_utc": "2026-12-04T05:25:22.535400+00:00",
+ "uretim_tr": "2026-12-04 08:25",
  "denetlenen_gun": "2026-12-03",
  "not": "Yalniz okur. Salt veri, tavsiye degildir.",
- "calisma_sayisi": 150,
+ "calisma_sayisi": 157,
  "cf_slotlari": [
   {
    "slot_utc": "05:00",
@@ -549,14 +549,16 @@
   "Dusuk Teyit x Yuksek Hareket Gozlem (schedule)": 1,
   "Faktor Portfoyu (schedule)": 1,
   "Gunluk Gozlem Cetveli (schedule)": 1,
+  "H5 Alarm Filtresi (schedule)": 1,
   "H6 Golge Izleme (schedule)": 1,
   "Haber Akisi Guncelle (schedule)": 1,
   "IP8 gunluk sinyal arsivi (schedule)": 1,
   "KAP Bildirim Guncelle (schedule)": 1,
   "KAP PDF Ozet (schedule)": 1,
+  "Konsensus Topla (schedule)": 1,
   "Kopru Sessizlik Izleyici (schedule)": 3,
   "Kuresel Gosterge (schedule)": 3,
-  "Kurum Taramasi (schedule)": 2,
+  "Kurum Taramasi (schedule)": 3,
   "Makro Akim Reel (schedule)": 1,
   "Makro Guncel Durum (workflow_run)": 4,
   "Risk Raporu (schedule)": 1,
@@ -570,7 +572,7 @@
   "TV Arsiv Birlestir (schedule)": 1,
   "VIOP Hisse Vadeli Özet (schedule)": 2,
   "Veri Arsivi Gunluk (schedule)": 1,
-  "Veri Arsivi Haber (schedule)": 1,
+  "Veri Arsivi Haber (schedule)": 2,
   "Yabanci Oran Arsiv (schedule)": 1
  },
  "kopru_commitleri": {
@@ -578,7 +580,7 @@
   "cloudflare_tv_sinyal": 0,
   "cloudflare_kayit": 0,
   "piyasa_gunluk_cf": 1,
-  "toplam_commit": 308
+  "toplam_commit": 315
  },
  "gunluk_ozet_kapsama": {
   "durum": "TAM",
@@ -631,22 +633,34 @@
   "uyari": "7 gunden eski"
  },
  "hazirlik": {
-  "bayat_ya_da_yok": [],
-  "acik_celiskiler": [],
-  "erisilemeyen": [
+  "bayat_ya_da_yok": [
    {
-    "kaynak": "kurum_taramasi/kontrol_edilemeyen",
-    "neden": "takvim: 2026-12-03 TUIK TUFE ve Yi-UFE (Kasim) - birincil kaynakla teyit edilmedi"
+    "dosya": "data/tcmb_yayin.json",
+    "ad": "TCMB yayin akisi",
+    "uretim_tr": "2026-12-03 19:42",
+    "yas_saat": 12.7,
+    "izin_saat": 8,
+    "durum": "BAYAT"
    },
    {
-    "kaynak": "kurum_taramasi/kontrol_edilemeyen",
-    "neden": "takvim: 2026-12-03 TUIK TUFE (tahmini tarih) - birincil kaynakla teyit edilmedi"
+    "dosya": "data/tcmb_duyuru.json",
+    "ad": "TCMB duyuru metinleri",
+    "uretim_tr": "2026-12-03 19:42",
+    "yas_saat": 12.7,
+    "izin_saat": 8,
+    "durum": "BAYAT"
    },
    {
-    "kaynak": "kurum_taramasi/kontrol_edilemeyen",
-    "neden": "takvim: 2026-12-03 ABD ISM Hizmet PMI (Kasim) - birincil kaynakla teyit edilmedi"
+    "dosya": "data/tcmb_ppk.json",
+    "ad": "TCMB PPK karar gecmisi",
+    "uretim_tr": "2026-12-03 19:42",
+    "yas_saat": 12.7,
+    "izin_saat": 8,
+    "durum": "BAYAT"
    }
   ],
+  "acik_celiskiler": [],
+  "erisilemeyen": [],
   "hedef_fiyat_tuhaf": [
    {
     "sembol": "DOAS",
