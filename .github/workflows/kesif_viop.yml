@@ -11,6 +11,10 @@ on:
 permissions:
   contents: write
 
+# 04.12 (paket78): ayni dosyalara yazan workflow'larla ortak grup (wf_denetim.py)
+concurrency:
+  group: kesif
+  cancel-in-progress: false
 jobs:
   kesif:
     runs-on: ubuntu-latest
