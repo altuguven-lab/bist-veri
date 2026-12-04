@@ -87,3 +87,12 @@ def test_yorum_duyarlilik():
     v = y["varyantlar"]
     assert v["d/A_LISTESIZ"]["karar"] == "DUYARLI" and v["d/B_SPK_NOKTA"]["karar"] == "DUYARLI"
     assert v["d/C_SPK_HEPSI"]["karar"] == "SONUC_DEGISMEZ" and y["genel"] == "DUYARLI"
+
+
+def test_eski_tablo_kayitlari():
+    html = ('<tr><td>03.01.2019</td><td>2019 / 1</td><td><a href="/data/61e0/2019-1.pdf"><img src="pdf.png" alt=""></a></td></tr>'
+            '<tr><td>10.01.2019</td><td>2019 / 2</td><td><a href="https://spk.gov.tr/data/61e0/2019-2.pdf"><img alt=""></a></td></tr>')
+    k = sa.eski_tablo_kayitlari(html, "https://spk.gov.tr/spk-bultenleri/gecmis-yillara-ait-bultenler/2019-yili-spk-bultenleri")
+    assert [x["baslik"] for x in k] == ["2019/1", "2019/2"]
+    assert k[0]["url"] == "https://spk.gov.tr/data/61e0/2019-1.pdf" and k[0]["tarih"] == "2019-01-03" and k[1]["tarih"] == "2019-01-10"
+    assert sa.bulten_no(k[0]) == "2019/1"
