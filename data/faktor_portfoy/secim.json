@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-12-03T18:30:16.042094+00:00",
+ "uretim_utc": "2026-12-04T23:32:51.799032+00:00",
  "fiyat_tarihi": "2026-12-03",
  "fiyat_kaynagi": "yfinance",
  "temel_uretim_utc": "2026-11-30T16:46:43.615725+00:00",
@@ -509,6 +509,55 @@
    "K": 0.4531,
    "D": null,
    "skor": null
+  }
+ },
+ "meta": {
+  "data_asof": "2026-12-04",
+  "price_provider": "yfinance",
+  "adjustment": "fiyat kaynagi: yfinance",
+  "universe_asof": "sabit 32 hisse (canli kural)",
+  "fundamental_asof": "nokta_zaman (KAP tarihi; yoksa donem sonu + yasal gecikme)",
+  "missing_rate": null,
+  "source_hash": "32f8609bc7acae1a",
+  "veri_hashleri": {
+   "mali_tablolar": {
+    "hash": "4e096249adc175f4",
+    "dosya": 101
+   },
+   "kap_tarihleri": {
+    "hash": "f4c447236ad1917c",
+    "dosya": 1
+   },
+   "endeks_uyelik": {
+    "hash": "c905fda385c1b856",
+    "dosya": 1
+   },
+   "sektor_haritasi": {
+    "hash": "3daece93c2a0a7e9",
+    "dosya": 2
+   },
+   "faiz_makro": {
+    "hash": "d8da2bb2e606289c",
+    "dosya": 2
+   },
+   "kap_haber": {
+    "hash": "326596d08d824478",
+    "dosya": 1
+   }
+  },
+  "execution_model": "kayit gununden sonraki ilk islem gunu acilisi",
+  "transaction_cost_model": "tek yon %0,125 (portfoy_kiyas.YON_MALIYET)",
+  "research_family": "PORTFOY",
+  "trial_count": {
+   "alt": 129,
+   "merkez": 175,
+   "ust": 350
+  },
+  "code_commit": "5121511ab4d8d7d8df20e8a15d8f5ad196d25906",
+  "paketler": {
+   "pandas": "3.1.2",
+   "numpy": "2.4.6",
+   "yfinance": "0.2.66"
   }
  }
 }

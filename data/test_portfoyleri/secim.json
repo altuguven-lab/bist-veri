@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-12-03T18:30:16.042094+00:00",
+ "uretim_utc": "2026-12-04T23:32:51.799032+00:00",
  "fiyat_tarihi": "2026-12-03",
  "hisse_orani": 0.376,
  "uygun_sayisi": 79,
@@ -66,9 +66,9 @@
   "ALTNY",
   "AKSA",
   "BINHO",
-  "OBAMS",
   "TRENJ",
   "AGHOL",
+  "GRSEL",
   "BRYAT",
   "AHGAZ",
   "AKFYE",
@@ -92,20 +92,20 @@
   "GLRMK": "kapsam disi / fon krizi listesi",
   "HEKTS": "kapsam disi / fon krizi listesi",
   "CWENE": "kapsam disi / fon krizi listesi",
+  "OBAMS": "hacim < 50 mn TL (47.568142078)",
   "ANSGR": "temel veri yok",
-  "GRSEL": "hacim < 50 mn TL (49.674960575)",
-  "TTRAK": "hacim < 50 mn TL (35.892703299999994)",
-  "TUREX": "hacim < 50 mn TL (26.219964838)",
-  "CLEBI": "hacim < 50 mn TL (26.6088119)",
+  "TTRAK": "hacim < 50 mn TL (36.365219999999994)",
+  "TUREX": "hacim < 50 mn TL (25.477201373999996)",
+  "CLEBI": "hacim < 50 mn TL (25.91415495)",
   "KONTR": "hacim < 50 mn TL (13.8684133)",
-  "AKCNS": "hacim < 50 mn TL (40.10357544)",
+  "AKCNS": "hacim < 50 mn TL (37.536019825)",
   "ALBRK": "temel veri yok",
   "ANHYT": "temel veri yok",
-  "ENTRA": "hacim < 50 mn TL (35.89433109649999)",
-  "GWIND": "hacim < 50 mn TL (32.590111928999995)",
-  "KORDS": "hacim < 50 mn TL (47.5934782255)",
-  "LMKDC": "hacim < 50 mn TL (36.7611985635)",
-  "SNGYO": "hacim < 50 mn TL (38.652572662)"
+  "ENTRA": "hacim < 50 mn TL (34.252025429999996)",
+  "GWIND": "hacim < 50 mn TL (30.709244614499994)",
+  "KORDS": "hacim < 50 mn TL (45.7957384045)",
+  "LMKDC": "hacim < 50 mn TL (35.76485088400001)",
+  "SNGYO": "hacim < 50 mn TL (38.2337181825)"
  },
  "konsensus": {
   "durum": "OK",
@@ -139,7 +139,7 @@
    "VAKBN",
    "KRDMD",
    "DOHOL",
-   "BIMAS"
+   "GRSEL"
   ],
   "P7": [
    "RGYAS",
@@ -170,35 +170,35 @@
    "GUBRF": 0.082,
    "DOHOL": 0.0806,
    "BIMAS": 0.076,
-   "OBAMS": 0.0735,
    "TAVHL": 0.0699,
    "ENJSA": 0.0681,
    "TRENJ": 0.0655,
    "BRSAN": 0.0644,
    "ASELS": 0.0609,
-   "SAHOL": 0.0604
+   "SAHOL": 0.0604,
+   "KCHOL": 0.0586
   },
   "P6": {
-   "TUPRS": 0.881,
-   "AYGAZ": 0.8546,
-   "TOASO": 0.8406,
-   "GLYHO": 0.8251,
-   "TCKRC": 0.8089,
-   "YEOTK": 0.8071,
-   "VAKBN": 0.7718,
-   "KRDMD": 0.7623,
-   "DOHOL": 0.7418,
-   "GUBRF": 0.6899,
-   "KCHOL": 0.6893,
-   "BIMAS": 0.685,
-   "YKBNK": 0.6825,
-   "CIMSA": 0.6746,
-   "THYAO": 0.6733,
-   "TSKB": 0.6671,
-   "TRENJ": 0.6562,
-   "ISDMR": 0.6554,
-   "AKFYE": 0.6529,
-   "HALKB": 0.6497
+   "TUPRS": 0.8768,
+   "AYGAZ": 0.8514,
+   "TOASO": 0.8367,
+   "GLYHO": 0.8297,
+   "TCKRC": 0.8045,
+   "YEOTK": 0.8029,
+   "VAKBN": 0.7743,
+   "KRDMD": 0.7565,
+   "DOHOL": 0.7376,
+   "GRSEL": 0.6937,
+   "KCHOL": 0.6911,
+   "GUBRF": 0.6866,
+   "YKBNK": 0.6826,
+   "BIMAS": 0.6796,
+   "THYAO": 0.6757,
+   "CIMSA": 0.6728,
+   "TSKB": 0.665,
+   "TRENJ": 0.6566,
+   "ISDMR": 0.6539,
+   "AKFYE": 0.6532
   },
   "P7": {
    "RGYAS": 0.7766,
@@ -223,9 +223,54 @@
    "KRDMD": 0.5213
   }
  },
- "kayit_yazilan": [
-  "P5",
-  "P6",
-  "P7"
- ]
+ "meta": {
+  "data_asof": "2026-12-04",
+  "price_provider": "yfinance",
+  "adjustment": "ham_kapanis+bedelsiz_duzeltme (h_testleri.panel_kur adj=False)",
+  "universe_asof": "BIST 100 (guncel liste) + uygunluk filtresi",
+  "fundamental_asof": "nokta_zaman (KAP tarihi; yoksa donem sonu + yasal gecikme)",
+  "missing_rate": null,
+  "source_hash": "32f8609bc7acae1a",
+  "veri_hashleri": {
+   "mali_tablolar": {
+    "hash": "4e096249adc175f4",
+    "dosya": 101
+   },
+   "kap_tarihleri": {
+    "hash": "f4c447236ad1917c",
+    "dosya": 1
+   },
+   "endeks_uyelik": {
+    "hash": "c905fda385c1b856",
+    "dosya": 1
+   },
+   "sektor_haritasi": {
+    "hash": "3daece93c2a0a7e9",
+    "dosya": 2
+   },
+   "faiz_makro": {
+    "hash": "d8da2bb2e606289c",
+    "dosya": 2
+   },
+   "kap_haber": {
+    "hash": "326596d08d824478",
+    "dosya": 1
+   }
+  },
+  "execution_model": "kayit gununden sonraki ilk islem gunu acilisi",
+  "transaction_cost_model": "tek yon %0,125 (portfoy_kiyas.YON_MALIYET)",
+  "research_family": "PORTFOY",
+  "trial_count": {
+   "alt": 129,
+   "merkez": 175,
+   "ust": 350
+  },
+  "code_commit": "5121511ab4d8d7d8df20e8a15d8f5ad196d25906",
+  "paketler": {
+   "pandas": "3.1.2",
+   "numpy": "2.4.6",
+   "yfinance": "0.2.66"
+  }
+ },
+ "kayit_yazilan": []
 }

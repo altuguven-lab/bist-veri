@@ -46,12 +46,12 @@ Model portfoy, salt olcum. Tavsiye degildir; emir uretmez.
 
 - Hisse orani: **%21.0** (prim -4.69 puan; medyan kazanc getirisi %10.27)
 - Secilen: GLYHO, AKBNK, VAKBN, AYGAZ, GRSEL, TUPRS, CLEBI, TOASO, THYAO, GWIND
-- USDTRY 50.877899169921875 (yfinance)
+- USDTRY 50.962398529052734 (yfinance)
 
 ## Test portfoyleri (ayrinti data/test_portfoyleri/secim.md)
 
 - P5: TUPRS, TCKRC, VESTL, YEOTK, TSPOR, PETKM, TOASO, KRDMD, TKFEN, DOHOL
-- P6: TUPRS, AYGAZ, TOASO, GLYHO, TCKRC, YEOTK, VAKBN, KRDMD, DOHOL, BIMAS
+- P6: TUPRS, AYGAZ, TOASO, GLYHO, TCKRC, YEOTK, VAKBN, KRDMD, DOHOL, GRSEL
 - P7: RGYAS, TSKB, TABGD, OTKAR, DOHOL, AGHOL, TCELL, EKGYO, MAVI, BIMAS
 - P8: (secim yok)
-- Yazilan kayit: ['P5', 'P6', 'P7']
+- Yazilan kayit: []
