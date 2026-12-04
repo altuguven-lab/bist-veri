@@ -249,6 +249,8 @@ def calistir(P, hisse_orani, fiyat_tarihi, kur, simdi=None):
             "secimler": secimler,
             "skorlar": {k: {s: round(float(x), 4) for s, x in v.dropna().sort_values(ascending=False).head(20).items()}
                         for k, v in skorlar.items()}}
+    import sonuc_meta as sm      # 04.12 (paket80)
+    ozet["meta"] = sm.meta_guvenli(fiyat_paneller=(P,), aile="PORTFOY", evren="BIST 100 (guncel liste) + uygunluk filtresi")
     os.makedirs(CIKTI, exist_ok=True)
     json.dump(ozet, open(f"{CIKTI}/secim.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump({"tarih": fiyat_tarihi, "uygun": uygun, "uygun_degil": neden, "sektor": {s: sektor.get(s) for s in uygun}},
@@ -264,7 +266,8 @@ def calistir(P, hisse_orani, fiyat_tarihi, kur, simdi=None):
             if any(x["fiyat_tarihi"][:7] == fiyat_tarihi[:7] for x in g["kayitlar"]):
                 continue
             g["kayitlar"].append({"uretim_utc": simdi.isoformat(), "fiyat_tarihi": fiyat_tarihi, "secilen": sec_k,
-                                  "agirlik_hisse_basi": round(hisse_orani / N_HISSE, 4), "hisse_orani": hisse_orani})
+                                  "agirlik_hisse_basi": round(hisse_orani / N_HISSE, 4), "hisse_orani": hisse_orani,
+                                  "iz": sm.kisa(ozet["meta"])})
             json.dump(g, open(yol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
             yazilan.append(k)
     ozet["kayit_yazilan"] = yazilan

@@ -82,17 +82,44 @@ def risk(aylik_getiri, aylik_nakit):
             "en_iyi_3_ay_haric_ort_fazla": round(float(ilk3.mean()), 3)}
 
 
-def yuruyen_secim(F, pencere=36, tutma=12):
-    """F: aylik fazla getiri DataFrame. Her `tutma` ayda bir, son `pencere` ayin en iyi Sharpe'li kurali."""
-    out, secimler = [], []
+def yuruyen_secim(F, pencere=36, tutma=12, gecis_maliyeti=0.0):
+    """F: aylik fazla getiri DataFrame (%). Her `tutma` ayda bir, son `pencere` ayin en iyi Sharpe'li kurali.
+    04.12 (paket80): secilen kural degisince o ayin getirisinden `gecis_maliyeti` puan dusulur (tum portfoy devri)."""
+    out, secimler, onceki = [], [], None
     for i in range(pencere, len(F), tutma):
         gec = F.iloc[i - pencere:i]
         k = max(F.columns, key=lambda c: sharpe(gec[c].values))
-        dilim = F.iloc[i:i + tutma][k]
+        dilim = F.iloc[i:i + tutma][k].copy()
+        if onceki is not None and k != onceki and len(dilim):
+            dilim.iloc[0] -= gecis_maliyeti
         out.append(dilim)
-        secimler.append({"bas": str(F.index[i]), "secilen": k})
+        secimler.append({"bas": str(F.index[i]), "secilen": k, "degisti": onceki is not None and k != onceki})
+        onceki = k
     s = pd.concat(out) if out else pd.Series(dtype=float)
     return s, secimler
+
+
+def yuruyen_kiyas(F, gecis_maliyeti=0.5):
+    """Yuruyen secimi uc kiyasla karsilastirir: esit agirlik, onceden secilmis sabit kurallar, nakit (0) ve XU030.
+    Tek yon %0,25 ile tum portfoy devri ~0,5 puan."""
+    from h_testleri import newey_west
+    ys, sec = yuruyen_secim(F, gecis_maliyeti=gecis_maliyeti)
+    if not len(ys):
+        return {}
+    idx = ys.index
+    kiyas = {"esit_agirlik": F.loc[idx].mean(axis=1)}
+    for c in ("P3_E30_sistem", "P6_sistem", "XU030"):
+        if c in F:
+            kiyas[c] = F.loc[idx, c]
+    out = {"ay": len(ys), "gecis_sayisi": sum(x["degisti"] for x in sec), "gecis_maliyeti_puan": gecis_maliyeti,
+           "yuruyen": {"ort": round(float(ys.mean()), 3), "sharpe_yillik": round(sharpe(ys.values) * math.sqrt(12), 2)},
+           "nakit": {"ort": 0.0}, "secimler": sec, "kiyas": {}}
+    for k, v in kiyas.items():
+        f = (ys - v).dropna()
+        nw = newey_west(list(f.values), 3)
+        out["kiyas"][k] = {"ort": round(float(v.mean()), 3), "sharpe_yillik": round(sharpe(v.values) * math.sqrt(12), 2),
+                           "fark_ort": round(float(f.mean()), 3), "fark_t": nw.get("t")}
+    return out
 
 
 # ------------------------------------------------------------------ veri
@@ -125,9 +152,10 @@ def main():
     import arastirma_defteri as ad
     R = birlesik_panel()
     F = R[[c for c in ADAYLAR if c in R]].sub(R["Nakit"], axis=0)
-    n_defter = ad.toplam_deneme()
+    sen = ad.senaryolar()
+    n_defter = sen["alt"]
     sonuc = {"donem": [str(R.index[0].date()), str(R.index[-1].date())], "ay": len(R), "kurallar": list(F.columns),
-             "deneme_defter": n_defter, "cscv": cscv(F.values)}
+             "deneme_defter": n_defter, "deneme_senaryolari": sen, "cscv": cscv(F.values)}
     sonuc["cscv"]["sinif"] = pbo_sinif(sonuc["cscv"]["pbo"])
     # alt donemler ayri ayri (rejim kosullu)
     for ad_, a, b in (("2016-2021", "2016-01-01", "2021-06-30"), ("2021-2026", "2021-07-01", "2026-12-31")):
@@ -138,12 +166,9 @@ def main():
     sonuc["kural"] = {}
     for c in F.columns:
         sonuc["kural"][c] = {**risk(R[c].values, R["Nakit"].values),
-                             "dsr": {str(n): (dsr(F[c].values, n) or {}).get("dsr") for n in (n_defter, 2 * n_defter, 300)}}
+                             "dsr": {f"{k}@{n}": (dsr(F[c].values, n) or {}).get("dsr") for k, n in sen.items()}}
     sonuc["kural"]["Nakit"] = risk(R["Nakit"].values, R["Nakit"].values)
-    ys, sec = yuruyen_secim(F)
-    sonuc["yuruyen_secim"] = {"secimler": sec, "ay": len(ys), "ort_fazla_aylik": round(float(ys.mean()), 3) if len(ys) else None,
-                              "sharpe_yillik": round(sharpe(ys.values) * math.sqrt(12), 2) if len(ys) else None,
-                              "esit_agirlik_ayni_donem_ort_fazla": round(float(F.loc[ys.index].mean(axis=1).mean()), 3) if len(ys) else None}
+    sonuc["yuruyen_secim"] = yuruyen_kiyas(F)
     os.makedirs(CIKTI, exist_ok=True)
     json.dump(sonuc, open(f"{CIKTI}/sonuc.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=str)
     c = sonuc["cscv"]
@@ -155,16 +180,23 @@ def main():
     for ad_ in ("2016-2021", "2021-2026"):
         x = sonuc[f"cscv_{ad_}"]
         L.append(f"- {ad_}: PBO {x['pbo']} ({x['sinif']}); Sharpe sirasi: " + ", ".join(f"{k} {v}" for k, v in sonuc[f'siralama_{ad_}'][:5]))
-    L += ["", f"| Kural | Yillik % | Vol % | Maks dusus % | En uzun su alti (ay) | ES %5 aylik % | Ort fazla aylik | En iyi 3 ay haric | DSR @{n_defter} / @{2 * n_defter} / @300 |",
+    L += ["", f"Deneme senaryolari: alt {sen['alt']}, merkez {sen['merkez']}, ust {sen['ust']}.", "",
+          "| Kural | Yillik % | Vol % | Maks dusus % | En uzun su alti (ay) | ES %5 aylik % | Ort fazla aylik | En iyi 3 ay haric | DSR alt / merkez / ust |",
           "|---|---|---|---|---|---|---|---|---|"]
     for k, v in sonuc["kural"].items():
         d = v.get("dsr") or {}
         L.append(f"| {k} | {v['yillik_pct']} | {v['vol_pct']} | {v['maks_dusus_pct']} | {v['en_uzun_su_alti_ay']} | {v['es5_aylik_pct']} | "
                  f"{v['ort_fazla_aylik']} | {v['en_iyi_3_ay_haric_ort_fazla']} | {' / '.join(str(x) for x in d.values())} |")
     y = sonuc["yuruyen_secim"]
-    L += ["", f"Yuruyen secim (36 ay pencere, 12 ay tutma): {y['ay']} ay, ort fazla aylik {y['ort_fazla_aylik']}, yillik Sharpe {y['sharpe_yillik']}; "
-          f"ayni donemde kurallarin esit agirligi {y['esit_agirlik_ayni_donem_ort_fazla']}. Secimler: " + ", ".join(f"{s['bas'][:7]} {s['secilen']}" for s in y["secimler"]),
-          "", "Gozlem amaclidir, tavsiye degildir.", ""]
+    if y:
+        L += ["", f"## Yuruyen secim (36 ay pencere, 12 ay tutma, kural degisiminde {y['gecis_maliyeti_puan']} puan maliyet)", "",
+              f"{y['ay']} ay, {y['gecis_sayisi']} gecis. Yuruyen: ort fazla aylik {y['yuruyen']['ort']}, yillik Sharpe {y['yuruyen']['sharpe_yillik']}. "
+              "Secimler: " + ", ".join(f"{s_['bas'][:7]} {s_['secilen']}" for s_ in y["secimler"]), "",
+              "| Kiyas | Ort fazla aylik | Yillik Sharpe | Yuruyen - kiyas (ort) | NW t |", "|---|---|---|---|---|"]
+        for k, v in y["kiyas"].items():
+            L.append(f"| {k} | {v['ort']} | {v['sharpe_yillik']} | {v['fark_ort']} | {v['fark_t']} |")
+        L.append("| Nakit | 0 | - | " + str(y["yuruyen"]["ort"]) + " | - |")
+    L += ["", "Gozlem amaclidir, tavsiye degildir.", ""]
     open(f"{CIKTI}/sonuc.md", "w", encoding="utf-8").write("\n".join(L))
     print("\n".join(L))
 

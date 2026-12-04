@@ -3,6 +3,8 @@
 
 Her olcum sonucu su alanlari tasir (dis degerlendirme onerisi):
   data_asof, price_provider, adjustment, universe_asof, fundamental_asof, missing_rate, source_hash, code_commit, paketler
+  04.12 (paket80) v2: veri_hashleri (mali tablolar, KAP tarihleri, endeks uyelikleri, sektor haritasi, faiz/makro, KAP/haber),
+  execution_model, transaction_cost_model, research_family, trial_count (alt/merkez/ust).
 Veri sozlesmesi: esik asilirsa SozlesmeIhlali firlatilir -> is akisi KIRMIZI olur (yalniz JSON'a uyari yazmak yetmez).
 """
 import datetime as dt
@@ -30,6 +32,36 @@ def panel_hash(*paneller):
         h.update(",".join(map(str, P.index.astype(str))).encode())
         h.update(np.nan_to_num(np.round(P.to_numpy(dtype=float), 6), nan=-1.0).tobytes())
     return h.hexdigest()[:16]
+
+
+VERI_KAYNAKLARI = {
+    "mali_tablolar": ["data/temel/ham_*.json"],
+    "kap_tarihleri": ["data/kap_finansal_rapor_tarihleri.json"],
+    "endeks_uyelik": ["data/endeks_uyelik/donemsel.json"],
+    "sektor_haritasi": ["h4_bilanco_surprizi.py", "alarm_karne.py"],
+    "faiz_makro": ["data/tcmb_ppk.json", "data/makro_akim_reel.json"],
+    "kap_haber": ["data/kap_bildirimleri.json"],
+}
+
+
+def dosya_hash(desenler, kok="."):
+    """Desenlere uyan dosyalarin (ad + icerik) ortak ozeti; dosya yoksa None."""
+    import glob
+    h, n = hashlib.sha256(), 0
+    for d in desenler:
+        for f in sorted(glob.glob(os.path.join(kok, d))):
+            try:
+                with open(f, "rb") as fh:
+                    h.update(os.path.relpath(f, kok).encode())
+                    h.update(fh.read())
+                n += 1
+            except OSError:
+                continue
+    return {"hash": h.hexdigest()[:16], "dosya": n} if n else None
+
+
+def veri_hashleri(kok="."):
+    return {ad: dosya_hash(d, kok) for ad, d in VERI_KAYNAKLARI.items()}
 
 
 def eksik_orani(P, bas=None, bit=None):
@@ -60,14 +92,39 @@ def paketler(adlar=("pandas", "numpy", "yfinance")):
     return out
 
 
+def deneme_sayisi():
+    try:
+        import arastirma_defteri
+        return arastirma_defteri.senaryolar()
+    except Exception:
+        return None
+
+
 def meta(fiyat_paneller=(), saglayici="yfinance", duzeltme="ham_kapanis+bedelsiz_duzeltme (h_testleri.panel_kur adj=False)",
-         evren="nokta_zaman", temel="nokta_zaman (KAP tarihi; yoksa donem sonu + yasal gecikme)", eksik=None, ek=None):
+         evren="nokta_zaman", temel="nokta_zaman (KAP tarihi; yoksa donem sonu + yasal gecikme)", eksik=None, ek=None,
+         aile=None, islem="kayit gununden sonraki ilk islem gunu acilisi", maliyet="tek yon %0,125 (portfoy_kiyas.YON_MALIYET)"):
     m = {"data_asof": dt.datetime.now(dt.timezone.utc).date().isoformat(), "price_provider": saglayici, "adjustment": duzeltme,
          "universe_asof": evren, "fundamental_asof": temel, "missing_rate": eksik,
-         "source_hash": panel_hash(*fiyat_paneller) if fiyat_paneller else None, "code_commit": commit(), "paketler": paketler()}
+         "source_hash": panel_hash(*fiyat_paneller) if fiyat_paneller else None, "veri_hashleri": veri_hashleri(),
+         "execution_model": islem, "transaction_cost_model": maliyet, "research_family": aile, "trial_count": deneme_sayisi(),
+         "code_commit": commit(), "paketler": paketler()}
     if ek:
         m.update(ek)
     return m
+
+
+def meta_guvenli(**kw):
+    """Canli kayitlar icin: meta hesaplanamazsa kaydi bozmaz, hatayi yazar."""
+    try:
+        return meta(**kw)
+    except Exception as e:  # pragma: no cover
+        return {"hata": f"{type(e).__name__}: {e}"[:200]}
+
+
+def kisa(m):
+    """Ileri kayit satirlarina eklenecek kisa iz."""
+    return {k: m.get(k) for k in ("code_commit", "source_hash", "data_asof")} | \
+        {"veri": {a: (v or {}).get("hash") for a, v in (m.get("veri_hashleri") or {}).items()}}
 
 
 def sozlesme(kontroller):

@@ -20,6 +20,29 @@ Kurallar `ARASTIRMA_CERCEVESI.md` 10–12. Rakamlar `data/pbo/sonuc.md` (2016-07
 | **Oran kuralı** (XU030 + nakit) | Hisse primi (kazanç getirisi − reel faiz) yüksekken hisse, düşükken nakit | Medyan kazanç getirisi, fonlama − TÜFE beklentisi; EWMA oynaklık | Ay sonu → ertesi açılış | Gölge (P3 kaydı içinde) | TEYİT_YOK (oran plasebosu p 0,70) | 33,1 / −23,1 | 0,07 | 2021–26'da çalıştı (p 0,017), 2016–21'de çalışmadı; oynaklık bileşeni zararlı | P3 ile birlikte |
 | **F1** değer (defter/piyasa) | Sıkıntı primi + aşırı tepki (Fama–French; Türkiye literatürü) | Uygun BIST 100; yüksek özkaynak / piyasa değeri; 10 hisse | Aynı | İç doğrulama sonrası aday (yuva bekliyor) | KISMİ (p 0,019; t 1,09) | 45,8 / −36,2 | 0,20 | TMS 29 düzeltmeleri; XU030'u geçmiyor | İlk boş test yuvası |
 
+**paket80 ekleri (04.12):**
+- **Durum kaynağı:** Model durumları artık `config/model_kayit.yaml` dosyasında. Kapı kontrolü `model_kapilari.py` ile CI'da yapılıyor; sonuç `data/model_kapilari/durum.md`.
+- **Deneme senaryoları:** alt 129, merkez 175, üst 350. Merkez DSR'lar:
+
+  | Model | Merkez DSR |
+  |---|---|
+  | P6 sistem | 0,38 |
+  | P5 sistem | 0,35 |
+  | F1 | 0,18 |
+  | P3 sistem | 0,10 |
+  | Oran kuralı | 0,05 |
+
+- **Anlık kapasite** (`data/kapasite/anlik.md`; hisse oranı 0,38). Kapasite şartı: bütün pozisyonlar günlük hacmin %10'u altında ve tek yön maliyet ≤ %0,25. Hisse oranı %100 olursa kapasite yaklaşık 2,6'da birine iner.
+
+  | Model | Kapasite | Sınırı belirleyen hisse |
+  |---|---|---|
+  | P3 | ≥ 100 mn TL | |
+  | P6 | 25 mn TL | GLYHO |
+  | P7 | 25 mn TL | AGHOL |
+  | P5 | 5 mn TL | TSPOR |
+
+- **Sektör eşleşmesi** (`data/sektor_dogrulama/sonuc.md`): 89 hisseden 22'si piyasadan arındırılmış getiride başka sektöre daha yakın. Örnekler: TRENJ → Madencilik (0,71), ECZYT → Sağlık, holdingler → ana iştiraklerinin sektörü. Bu sonuç sektör sınırının korelasyon yoğunlaşmasını tam engellemediğini gösteriyor. P5–P8 kuralları ön kayıtlı olduğu için değiştirilmez; yeni bir kuralda korelasyon kümesi sınırı adayı olarak kayda geçti.
+
 **Her kart için ortak varsayımlar:**
 - **Veri:** Yahoo (bölünme düzeltmeli kapanış), İş Yatırım mali tabloları, KAP tarihleri, EVDS.
 - **Gecikme:** KAP tarihi; yoksa dönem sonu + 60/70 gün.

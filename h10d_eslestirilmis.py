@@ -221,6 +221,9 @@ def main():
            "en_buyuk_5_katki": (S.dropna(subset=["h10e"]).assign(m=lambda d: d.h10e.abs()).sort_values("m", ascending=False)
                                 .head(5)[["tarih", "kod", "h10e"]].round(2).to_dict("records") if "h10e" in S else []),
            "fiyat_hatasi_sayisi": len(hata)}
+    import sonuc_meta as sm      # 04.12 (paket80)
+    out["meta"] = sm.meta_guvenli(aile="H10D", evren="yabanci payi yayin evreni", islem="olay gunu sonrasi kapanis",
+                                  maliyet="gidis-donus %0,25 (ON_KAYIT_H10D)")
     json.dump(out, open(f"{CIKTI}/sonuc.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     kyol = f"{CIKTI}/deneme_kaydi.json"
     kayit = json.load(open(kyol, encoding="utf-8")) if os.path.exists(kyol) else {"denemeler": []}

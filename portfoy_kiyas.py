@@ -392,6 +392,9 @@ def main():
                 if os.path.exists("data/faktor_portfoy/secim_gecmisi.json") else [])
     sonuc = {"uretim_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(), "on_kayit_sha256": sha,
              "git_sha": os.environ.get("GITHUB_SHA"), "kayit_tarihi": kt, "fiyat_hatasi": hata}
+    import sonuc_meta as sm      # 04.12 (paket80)
+    sonuc["meta"] = sm.meta_guvenli(fiyat_paneller=(C, xu[["Close"]]), aile="PORTFOY_KIYAS", evren="32 hisse + XU030",
+                                    eksik=sm.eksik_orani(C))
     A = calistir(xu, C, O, alarm, kararlar, sektor, ASAMA_A_BAS, kt)
     sonuc["asama_A"] = {"bas": ASAMA_A_BAS, "son": kt, "hedef_vol": A and A["hedef_vol"], "olcu": A and A["olcu"],
                         "plasebo": A and A["plasebo"],

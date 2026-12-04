@@ -8,6 +8,7 @@ Cikti: data/arastirma_defteri.json ve .md. Diger betikler DSR icin `toplam_denem
 import glob
 import json
 import os
+import re
 import sys
 
 import yaml
@@ -79,9 +80,54 @@ def aileler(kok="."):
     return out
 
 
-def toplam_deneme(kok="."):
-    """DSR icin gecmis veride degerlendirilmis toplam deneme sayisi (bekleyen ileri donem olcumleri haric)."""
-    return sum(a["deneme"] for a in aileler(kok).values())
+PARAM = re.compile(r"esik|param|pencere|periyot|period|stop|hedef|atr|rsi_|uzunluk|varyant|grid|lookback|carpan|mult|len$|seviye|tutma|ufuk|filtre", re.I)
+ISLEM_ANAHTAR = re.compile(r"tarih|date|giris|cikis|sembol", re.I)
+
+
+def izgara_say(x):
+    """Bir sonuc JSON'undaki en buyuk parametre izgarasi (varyant sayisi). Islem/olay listeleri (tarih, giris, sembol
+    anahtarli) sayilmaz. Sezgiseldir; 'merkez' senaryosu icindir."""
+    best = 0
+    if isinstance(x, list):
+        if x and all(isinstance(i, dict) for i in x):
+            k0 = list(x[0].keys())
+            if any(PARAM.search(k) for k in k0) and not any(ISLEM_ANAHTAR.search(k) for k in k0):
+                best = len(x)
+        for i in x[:50]:
+            best = max(best, izgara_say(i))
+    elif isinstance(x, dict):
+        ks = list(x.keys())
+        if len(ks) >= 3 and all(isinstance(v, dict) for v in x.values()) and \
+                sum(bool(PARAM.search(k)) or bool(re.search(r"\d", k)) for k in ks) >= 0.6 * len(ks):
+            best = len(ks)
+        for v in list(x.values())[:50]:
+            best = max(best, izgara_say(v))
+    return best
+
+
+def toplam_deneme(kok=".", senaryo="alt"):
+    """DSR icin gecmis veride degerlendirilmis deneme sayisi (bekleyen ileri donem olcumleri haric).
+    alt   : defter (eski kesif dosyasi basina 1)
+    merkez: eski kesif dosyalarinda parametre izgaralari sayilir (izgara_say)
+    ust   : merkez x 2 (kayda gecmemis denemeler icin muhafazakar pay)"""
+    A = aileler(kok)
+    alt = sum(a["deneme"] for a in A.values())
+    if senaryo == "alt":
+        return alt
+    izg = 0
+    for f in glob.glob(os.path.join(kok, "data/backtest/*.json")):
+        if os.path.basename(f) in KESIF_DISI:
+            continue
+        try:
+            izg += max(1, izgara_say(json.load(open(f, encoding="utf-8"))))
+        except Exception:
+            izg += 1
+    merkez = alt - A.get("ONCEKI_KESIF", {}).get("deneme", 0) + izg
+    return merkez if senaryo == "merkez" else 2 * merkez
+
+
+def senaryolar(kok="."):
+    return {k: toplam_deneme(kok, k) for k in ("alt", "merkez", "ust")}
 
 
 def kontrol(kok="."):
@@ -99,10 +145,12 @@ def main():
     A = aileler()
     top, bek = sum(a["deneme"] for a in A.values()), sum(a["bekleyen"] for a in A.values())
     os.makedirs(CIKTI, exist_ok=True)
-    json.dump({"toplam_deneme": top, "bekleyen_ileri_donem": bek, "aileler": list(A.values())},
+    sen = senaryolar()
+    json.dump({"toplam_deneme": top, "senaryolar": sen, "bekleyen_ileri_donem": bek, "aileler": list(A.values())},
               open(f"{CIKTI}/defter.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=str)
     L = ["# Arastirma defteri (deneme gunlugu)", "",
-         f"Gecmis veride degerlendirilen toplam deneme: **{top}**. Hukmu bekleyen ileri donem olcumu: {bek}.", "",
+         f"Gecmis veride degerlendirilen toplam deneme: **{top}** (alt sinir). Senaryolar: alt {sen['alt']}, merkez {sen['merkez']} "
+         f"(eski kesiflerdeki parametre izgaralari sayildi), ust {sen['ust']} (merkez x 2). Hukmu bekleyen ileri donem olcumu: {bek}.", "",
          "| Aile | On kayit | Deneme | Bekleyen | Son hukum | Not |", "|---|---|---|---|---|---|"]
     for a in sorted(A.values(), key=lambda x: x["id"]):
         h = json.dumps(a.get("hukum"), ensure_ascii=False) if isinstance(a.get("hukum"), dict) else (a.get("hukum") or "")

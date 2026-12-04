@@ -54,9 +54,24 @@ Sorun çalışmanın azlığı değil, sorulan sorudur: "Hangi teknik kalıp 3 g
 
 ## Sıradaki aday sorular (sırayla; açık soru kapanınca biri açılır)
 
+0. **(04.12, paket80; sıranın başına) Satış/çıkış ailesi — portföy modellerinde tez bozulması ve risk çıkışı.**
+   - **Kapsam:** Aylık dengeleme arasında pozisyondan çıkış.
+     - Tez bozulması: yeni bilanço kötüleşmesi, kâr beklentisi düşüşü, KAP risk olayı.
+     - Zaman stopu: 20/40 gün.
+     - Göreli güç kaybı: hisse/XU100.
+   - **Ölçüler (kural başına):** Erken satış oranı, kaçırılan getiri, düşüşten korunma, tekrar giriş süresi, maliyet, portföy azami düşüşüne katkı. Tavan/taban dolmama ve gerçekçi maliyetle (`uygulanabilirlik.py`) ölçülür.
+   - **Önceki bulgu:** Alarm girişlerinde sabit %5 stop gerçekçi uygulamada pahalı çıktı (R3c STOP_PAHALI). Bu yüzden ön kayıtta yalnız tez/zaman/göreli güç çıkışları yer alır; fiyat stopları ancak R3c'den farklı bir ekonomik gerekçeyle girer.
+
 1. **Makro rejim filtresi P1'i iyileştirir mi?** Gerekçe: bu evrende hareketi makro sürüklüyor. Aday göstergeler: ağırlıklı fonlama maliyeti − politika faizi farkı, TL tahvil 2 yıllık faizin 20 günlük değişimi, kurdaki sıçrama, yabancı haftalık hisse akımı. Soru, P1'in nakit/XU030 ağırlığını iyileştirip iyileştirmediğidir; hisse seçimi değil.
 2. **Analist hedef revizyon genişliği** (`data/analist_hedef/revizyon.md`; ilk 21 günlük karşılaştırma Aralık sonunda). Gerekçe: revizyonlar yavaş yayılır, birden çok kurumun aynı yöndeki revizyonu bilgi taşır.
 3. **Bilanço sonrası fiyat kayması** (H4 ZAYIF çıkmıştı). Yalnız yeni ve ekonomik gerekçeli bir tasarımla (sürpriz ölçüsü, 20 günlük ufuk) açılabilir.
+
+## Mimari kararlar (04.12, paket80)
+
+- **Tek yayıncı (publisher) mimarisi:** Şimdilik ertelendi; 30 günlük izleme var.
+  - Açılış ölçütü: 30 gün içinde bir push çakışması ya da `wf_denetim.py` kesin çakışması olursa geçiş başlar.
+  - Yeni iş akışları için kural: tek klasöre ve yalnız kendi çıktılarına yazar, ortak dosyaya yazan iş aynı concurrency grubunda olur.
+- **Sonuç meta verisi zorunlu:** Canlı ileri kayıtlarda (P3, P5–P8, portföy kıyası, H10d) ve yeni araştırmalarda zorunlu. Hükmü verilmiş eski H testleri yeniden çalıştırılmadıkça değiştirilmez.
 
 ## Sadeleştirme (02.12 durumu)
 

@@ -1,0 +1,28 @@
+paket80 (04.12.2026) - Kurumsal katman 2: uygulanabilirlik, kapasite, model kapilari, kayit butunlugu, meta v2
+
+YENI:
+  uygulanabilirlik.py + ON_KAYIT_UYGULANABILIRLIK.md (TASLAK) + .github/workflows/uygulanabilirlik.yml
+       brut / sabit / uygulanabilir (komisyon + yarim fiyat adimi + kare kok etki + tavan/taban dolmama + %10 hacim siniri)
+       x 0,1-50 mn TL; P6 ve P3, 2016-21 ve 2021-26
+  kapasite_anlik.py        son secimlerin anlik kapasitesi (depo arsivi)            -> data/kapasite/ (sonuc pakette)
+  sektor_dogrulama.py      sektor haritasinin istatistiksel dogrulamasi              -> data/sektor_dogrulama/ (sonuc pakette)
+  model_kapilari.py + config/model_kayit.yaml   dort kapi; CI'da                       -> data/model_kapilari/
+  kayit_butunluk.py        ileri donem ve deneme kayitlari yalniz eklenebilir; CI'da (fetch-depth 0)
+  tests/test_paket80.py    13 test
+DEGISEN:
+  sonuc_meta.py            v2: veri_hashleri (mali tablo, KAP tarihi, uyelik, sektor, faiz/makro, KAP haber), islem/maliyet modeli,
+                           arastirma ailesi, deneme sayisi (alt/merkez/ust)
+  arastirma_defteri.py     deneme senaryolari: alt 129 / merkez 175 / ust 350
+  pbo.py                   DSR uc senaryo; yuruyen secim: gecis maliyeti + esit agirlik / P3 / P6 / XU030 / nakit kiyasi
+  faktor_portfoy.py, test_portfoyleri.py, portfoy_kiyas.py, h10d_eslestirilmis.py   kayitlara meta (hata verirse kayit bozulmaz)
+  ARASTIRMA_CERCEVESI.md   aday soru 0: satis/cikis ailesi; mimari kararlar (publisher 30 gun izleme)
+  MODEL_KARTLARI.md        paket80 ekleri (kapasite, sektor, DSR senaryolari)
+  config/arastirma_aileleri.yaml  UYGULANABILIRLIK ailesi (0 deneme)
+  .github/workflows/temel_moduller_test.yml  + model kapilari + kayit butunlugu
+Dogrulama (uretim surumleri): 94/94 test, derleme temiz, wf_denetim kesin 0, defter bagsiz yok, kapilar hatasiz, butunluk ihlal 0.
+
+Sira:
+  1) Commit (TEK SEFERDE yuklemek daha iyi: test dosyalari yardimci dosyalardan once gelirse CI arada kirmizi olur).
+  2) ON_KAYIT_UYGULANABILIRLIK.md'yi okuyun; "**Durum:** ONAYLANDI." yapip ayri commit.
+  3) Actions > "Uygulanabilirlik" > Run workflow (30-60 dk). Baglantiyi gonderin.
+Gozlem amaclidir, tavsiye degildir.

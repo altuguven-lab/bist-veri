@@ -1,0 +1,74 @@
+#!/usr/bin/env python3
+"""KAYIT BUTUNLUGU (04.12.2026, paket80): ileri donem kayitlari ve deneme kayitlari SONRADAN DEGISTIRILEMEZ.
+
+Git gecmisindeki her ardisik surum ciftinde eski kayit listesi, yeni listenin basi olmali (yalniz ekleme). Bir kayit
+silinmis ya da degistirilmisse cikis 1. Tam gecmis gerekir (actions/checkout fetch-depth: 0).
+Kapsam: data/faktor_portfoy/secim_gecmisi*.json, data/test_portfoyleri/secim_gecmisi_*.json ('kayitlar'),
+        data/*/deneme_kaydi.json ('denemeler'), data/test_portfoyleri/kurul/*.json (ilk commit'ten sonra degismez).
+"""
+import glob
+import json
+import subprocess
+import sys
+
+KAPSAM = [("data/faktor_portfoy/secim_gecmisi*.json", "kayitlar"), ("data/test_portfoyleri/secim_gecmisi_*.json", "kayitlar"),
+          ("data/*/deneme_kaydi.json", "denemeler"), ("data/test_portfoyleri/kurul/*.json", None)]
+
+
+def git(*a):
+    return subprocess.run(["git", *a], capture_output=True, text=True, timeout=120).stdout
+
+
+def liste(metin, alan):
+    try:
+        d = json.loads(metin)
+    except Exception:
+        return None
+    if alan is None:
+        return [d]
+    L = d.get(alan) if isinstance(d, dict) else d
+    return L if isinstance(L, list) else None
+
+
+def yalniz_ekleme(eski, yeni):
+    """eski liste yeni listenin basi mi? (JSON esitligi)"""
+    if eski is None or yeni is None:
+        return True
+    if len(yeni) < len(eski):
+        return False
+    return all(json.dumps(a, sort_keys=True) == json.dumps(b, sort_keys=True) for a, b in zip(eski, yeni))
+
+
+def dosya_kontrol(yol, alan):
+    hashler = git("log", "--format=%H", "--reverse", "--follow", "--", yol).split()
+    hatalar, onceki = [], None
+    for h in hashler:
+        L = liste(git("show", f"{h}:{yol}"), alan)
+        if L is None:
+            continue
+        if alan is None and onceki is not None and onceki != L:
+            hatalar.append(f"{yol}: {h[:8]} commit'inde degistirilmis (kurul dosyasi sabit olmali)")
+        elif alan is not None and not yalniz_ekleme(onceki, L):
+            hatalar.append(f"{yol}: {h[:8]} commit'inde eski kayit silinmis/degistirilmis")
+        onceki = L
+    return len(hashler), hatalar
+
+
+def main():
+    if git("rev-parse", "--is-shallow-repository").strip() == "true":
+        print("UYARI: sig klon; tam gecmis icin fetch-depth: 0 gerekir")
+        return 1
+    toplam, hatalar = 0, []
+    for desen, alan in KAPSAM:
+        for yol in sorted(glob.glob(desen)):
+            n, h = dosya_kontrol(yol, alan)
+            toplam += n
+            hatalar += h
+    print(f"Kayit butunlugu: {toplam} surum incelendi; ihlal: {len(hatalar)}")
+    for x in hatalar:
+        print(" -", x)
+    return 1 if hatalar else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

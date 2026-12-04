@@ -246,6 +246,9 @@ def main():
              "temel_uretim_utc": t_uretim, "hisse_orani": oran, "secilen": sec, "haric": sorted(haric),
              "agirlik_hisse_basi": round(oran["hisse_orani"] / max(1, len(sec)), 4),
              "tablo": json.loads(df.round(4).replace({np.nan: None}).to_json(orient="index", force_ascii=False))}
+    import sonuc_meta as sm      # 04.12 (paket80): sonuc meta verisi (veri/kod izi); hesaplanamazsa kayit bozulmaz
+    kayit["meta"] = sm.meta_guvenli(fiyat_paneller=(P,), aile="PORTFOY", evren="sabit 32 hisse (canli kural)",
+                                    duzeltme=f"fiyat kaynagi: {kaynak}")
     os.makedirs(CIKTI, exist_ok=True)
     json.dump(kayit, open(f"{CIKTI}/secim.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     gyol = f"{CIKTI}/secim_gecmisi.json"
@@ -253,7 +256,7 @@ def main():
     ay = fiyat_tarihi[:7]
     if not any(k["fiyat_tarihi"][:7] == ay for k in g["kayitlar"]):   # ayda bir kayit
         g["kayitlar"].append({k: kayit[k] for k in ("uretim_utc", "fiyat_tarihi", "secilen", "agirlik_hisse_basi")}
-                             | {"hisse_orani": oran["hisse_orani"], "prim": oran["prim"]})
+                             | {"hisse_orani": oran["hisse_orani"], "prim": oran["prim"], "iz": sm.kisa(kayit["meta"])})
         json.dump(g, open(gyol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     L = [f"# Faktor portfoyu (P3) - {fiyat_tarihi}", "", "Model portfoy, salt olcum. Tavsiye degildir; emir uretmez.", "",
          f"- Hisse orani: **%{oran['hisse_orani'] * 100:.1f}** (taban %{oran['taban'] * 100:.0f} x oynaklik carpani {oran['oynaklik_carpani']})",

@@ -1,5 +1,10 @@
 {
  "toplam_deneme": 129,
+ "senaryolar": {
+  "alt": 129,
+  "merkez": 175,
+  "ust": 350
+ },
  "bekleyen_ileri_donem": 17,
  "aileler": [
   {
@@ -311,6 +316,17 @@
    "calisma": 0,
    "donem": "2016-06..2026-11",
    "not": "P3_E30, P3_E100, oran sabit/oynaklik/prim, F1-F3, P6_lik25, gecikme91; asama 3 yeni deneme degil (ayni kurallar)"
+  },
+  {
+   "id": "UYGULANABILIRLIK",
+   "on_kayit": "ON_KAYIT_UYGULANABILIRLIK.md",
+   "kaynak": "config/arastirma_aileleri.yaml",
+   "deneme": 0,
+   "bekleyen": 0,
+   "hukum": null,
+   "calisma": 0,
+   "donem": "2016-06..2026-11",
+   "not": "yeni secim kurali degil; mevcut P6/P3 secimlerinin islenebilirligi ve kapasitesi"
   }
  ]
 }

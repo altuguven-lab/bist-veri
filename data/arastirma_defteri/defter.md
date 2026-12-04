@@ -1,6 +1,6 @@
 # Arastirma defteri (deneme gunlugu)
 
-Gecmis veride degerlendirilen toplam deneme: **129**. Hukmu bekleyen ileri donem olcumu: 17.
+Gecmis veride degerlendirilen toplam deneme: **129** (alt sinir). Senaryolar: alt 129, merkez 175 (eski kesiflerdeki parametre izgaralari sayildi), ust 350 (merkez x 2). Hukmu bekleyen ileri donem olcumu: 17.
 
 | Aile | On kayit | Deneme | Bekleyen | Son hukum | Not |
 |---|---|---|---|---|---|
@@ -32,3 +32,4 @@ Gecmis veride degerlendirilen toplam deneme: **129**. Hukmu bekleyen ileri donem
 | RISK | ON_KAYIT_RISK.md | 14 | 0 | {"R1": "GECTI", "R2": "KENAR_YOK", "R3": "KENAR_YOK", "R4_F1": "KENAR_YOK", "R4_F2": "KENA | R1, R2, R3 (8 stop varyanti), R4 (4 filtre) |
 | SAGLAMLIK | ON_KAYIT_SAGLAMLIK.md | 8 | 0 |  | P6 nokta-zaman, lik50, lik25, temettu, N5, N15, ceyreklik; P5 nokta-zaman |
 | TEST_PORTFOYLERI | ON_KAYIT_TEST_PORTFOYLERI.md | 2 | 4 |  | geriye P5, P6; ileri P5-P8 |
+| UYGULANABILIRLIK | ON_KAYIT_UYGULANABILIRLIK.md | 0 | 0 |  | yeni secim kurali degil; mevcut P6/P3 secimlerinin islenebilirligi ve kapasitesi |

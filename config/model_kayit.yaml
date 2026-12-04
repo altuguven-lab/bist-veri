@@ -1,0 +1,84 @@
+# MODEL KAYDI (makine okunur) - 04.12.2026, paket80
+# Nicel alanlar (PBO, DSR, maks. dusus, ileri kayit gunu) BURAYA YAZILMAZ: model_kapilari.py onlari data/pbo/sonuc.json ve
+# ileri kayit dosyalarindan okur (elle girilen bayat rakam olmasin). Burada yalniz durum ve nitel alanlar tutulur.
+# Durumlar (sirali): fikir, on_kayit, kesif, ic_dogrulama, bagimsiz_dogrulama, golge, kucuk_sermaye, kademeli, emekli
+# CI: durum 'kucuk_sermaye' ya da sonrasi olan model dort kapidan gecmiyorsa KIRMIZI (model_kapilari.py).
+
+modeller:
+  - id: P3
+    durum: golge
+    aile: PORTFOY
+    hipotez: "ucuz ve kaliteli sirketler; hisse orani reel faize gore"
+    pbo_anahtari: P3_E30_sistem
+    ileri_kayit: data/faktor_portfoy/secim_gecmisi.json
+    ileri_hukum: null            # ON_KAYIT_PORTFOY_KIYAS hukmu (>= 120 islem gunu)
+    satis_kurali: "aylik dengeleme (tanimli ayri satis kurali yok)"
+    sozlesme: null               # ileri kayit uretimine sozlesme eklenince GECTI/ihlal
+    kapasite_mn_tl: null         # kapasite.py sonucu
+    sonraki_gozden_gecirme: 2027-03-31
+  - id: P5
+    durum: golge
+    aile: PORTFOY
+    hipotez: "bilanco surprizine yavas tepki (H6/F5)"
+    pbo_anahtari: P5_sistem
+    ileri_kayit: data/test_portfoyleri/secim_gecmisi_P5.json
+    ileri_hukum: null
+    satis_kurali: "aylik dengeleme"
+    sozlesme: null
+    kapasite_mn_tl: null
+    sonraki_gozden_gecirme: 2027-03-31
+  - id: P6
+    durum: golge
+    aile: PORTFOY
+    hipotez: "kalite + deger + bilanco ivmesi"
+    pbo_anahtari: P6_sistem
+    ileri_kayit: data/test_portfoyleri/secim_gecmisi_P6.json
+    ileri_hukum: null
+    satis_kurali: "aylik dengeleme"
+    sozlesme: null
+    kapasite_mn_tl: null
+    sonraki_gozden_gecirme: 2027-03-31
+  - id: P7
+    durum: golge
+    aile: PORTFOY
+    hipotez: "analist hedef/kar revizyonlari yavas yayilir"
+    pbo_anahtari: null           # gecmis veri yok
+    ileri_kayit: data/test_portfoyleri/secim_gecmisi_P7.json
+    ileri_hukum: null
+    satis_kurali: "aylik dengeleme"
+    sozlesme: null
+    kapasite_mn_tl: null
+    sonraki_gozden_gecirme: 2027-03-31
+  - id: P8
+    durum: golge
+    aile: PORTFOY
+    hipotez: "kurul nitel bilgiyi sisteme katar"
+    pbo_anahtari: null
+    ileri_kayit: data/test_portfoyleri/secim_gecmisi_P8.json
+    ileri_hukum: null
+    satis_kurali: "aylik dengeleme"
+    sozlesme: null
+    kapasite_mn_tl: null
+    sonraki_gozden_gecirme: 2027-03-31
+  - id: ORAN_KURALI
+    durum: golge
+    aile: ZAMANLAMA
+    hipotez: "hisse primi yuksekken hisse, dusukken nakit"
+    pbo_anahtari: Oran_kurali_XU030
+    ileri_kayit: data/faktor_portfoy/secim_gecmisi.json
+    ileri_hukum: null
+    satis_kurali: "aylik oran degisimi"
+    sozlesme: null
+    kapasite_mn_tl: null
+    sonraki_gozden_gecirme: 2027-03-31
+  - id: F1
+    durum: ic_dogrulama
+    aile: PORTFOY
+    hipotez: "deger primi (defter/piyasa)"
+    pbo_anahtari: F1
+    ileri_kayit: null            # ilk bos test yuvasinda on kayitla acilir
+    ileri_hukum: null
+    satis_kurali: null
+    sozlesme: null
+    kapasite_mn_tl: null
+    sonraki_gozden_gecirme: 2027-03-31
