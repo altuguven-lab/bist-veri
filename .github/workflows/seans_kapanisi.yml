@@ -17,6 +17,10 @@ on:
   workflow_dispatch: {}
 permissions:
   contents: write
+# 04.12 (paket78): ayni dosyalara yazan workflow'larla ortak grup (wf_denetim.py)
+concurrency:
+  group: kapanis-denetim
+  cancel-in-progress: false
 jobs:
   golge_kalibrasyon:
     runs-on: ubuntu-latest
