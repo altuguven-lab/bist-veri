@@ -22,7 +22,6 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 - 2026-12-02 14:30 [Veriler] [Aylık Stok Faiz ve Kâr Payı İstatistikleri](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/faiz+istatistikleri/stok)
 - 2026-11-30 14:30 [Veriler] [Aylık Para ve Banka İstatistikleri ve Parasal Gelişmeler (Ekim 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/parasal+ve+finansal+istatistikler/aylik+para+ve+banka+istatistikleri)
 - 2026-11-29 00:00 [Baskanin Konusmalari] [[kişi] “Türkiye’de Makroekonomik Görünüm ve Para Politikası” Başlıklı Sunumu (Londra)](http://www.tcmb.gov.tr/wps/wcm/connect/f20e52ae-b147-4fa0-a69e-18e449281a03/SunumB29_11_2026.pdf?MOD=AJPERES)
-- 2026-11-27 10:30 [Yayinlar] [Finansal İstikrar Raporu (Sayı:43, Kasım 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/yayinlar/raporlar/finansal+istikrar+raporu/2026/sayi+43)
 
 ## Basın duyuruları ve PPK: birincil metinden alanlar (data/tcmb_duyuru.json, data/tcmb_ppk.json)
 
@@ -30,7 +29,6 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 
 ## Önümüzdeki 14 gün (Veri Yayımlama Takvimi)
 
-- 2026-12-04 14:30 Reel Efektif Döviz Kuru (Kasım 2026) (RİP)
 - 2026-12-10 14:30 Banka ve Kredi Kartı Sektörel Harcama İstatistikleri (49. Hafta 2026) (RİP)
 - 2026-12-10 14:30 Haftalık Para ve Banka İstatistikleri (49. Hafta 2026) (RİP)
 - 2026-12-10 14:30 Menkul Kıymet İstatistikleri (49. Hafta 2026) (RİP)
@@ -50,5 +48,6 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 - 2026-12-17 14:30 Haftalık Para ve Banka İstatistikleri (50. Hafta 2026) (RİP)
 - 2026-12-17 14:30 Menkul Kıymet İstatistikleri (50. Hafta 2026) (RİP)
 - 2026-12-17 14:30 Uluslararası Rezervler ve Döviz Likiditesi (Haftalık) (50. Hafta 2026) (RİP)
+- 2026-12-17 15:30 Zorunlu Karşılığa Tabi Mevduatlar (49. Hafta 2026) (RİP)
 
 Gözlem amaçlıdır, tavsiye değildir.
