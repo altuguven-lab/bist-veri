@@ -23,6 +23,7 @@ boylece P3 her ay yalniz o gun bilinen veriyle kurulmus olur (ileriye bakis yok)
 import datetime as dt
 import json
 import os
+import re
 import sys
 
 import numpy as np
@@ -67,7 +68,7 @@ def yuzdelik(s, yuksek_iyi=True):
 
 def ewma_vol(c):
     r = c.pct_change().fillna(0.0).values
-    var = r[1:21].var() if len(r) > 21 else 1e-4
+    var = 1e-4   # 04.12 (paket78): sabit ex-ante baslangic (onceden ilk 20 gunun varyansi = gelecek bilgisi); kullanilan donemde etkisiz
     out = np.empty(len(r))
     for i, x in enumerate(r):
         var = LAMBDA * var + (1 - LAMBDA) * x * x
@@ -204,15 +205,40 @@ def fiyat_paneli(semboller):
     return fiyat_yerel.panel(semboller + ["XU030"]), "depo arsivi (60 dk + gunluk)"
 
 
+def donem_ay(donem):
+    """'2026Q3' / '2026/09' / '2026-09' -> '2026/09' (karsilastirma icin). Taninmazsa None."""
+    d = str(donem or "").strip().upper()
+    m = re.match(r"^(\d{4})\s*Q([1-4])$", d)
+    if m:
+        return f"{m.group(1)}/{int(m.group(2)) * 3:02d}"
+    m = re.match(r"^(\d{4})[/-](\d{1,2})$", d)
+    return f"{m.group(1)}/{int(m.group(2)):02d}" if m else None
+
+
+def bilanco_haric(eksikler, T):
+    """Son tarihi gecmis bilancosu KAP arsivinde gorunmeyen semboller; temel verideki son bilanco o donemi (ya da sonrasini)
+    iceriyorsa bilanco aciklanmistir, haric tutulmaz. Donem okunamazsa ihtiyaten haric tutulur."""
+    out = set()
+    for x in eksikler:
+        s = x.get("sembol")
+        if not s:
+            continue
+        hedef, son = donem_ay(x.get("donem")), donem_ay((T.get(s) or {}).get("son_bilanco"))
+        if hedef and son and son >= hedef:
+            continue
+        out.add(s)
+    return out
+
+
 def main():
     from alarm_karne import SEKTOR
     ev = evren()
     T, t_uretim = temel()
     P, kaynak = fiyat_paneli(ev + [x for x in evren100() if x not in ev])
     bu = oku("data/denetim/bilanco_uyari.json") or {}
-    haric = {x.get("sembol") for x in bu.get("son_tarihi_gecmis_eksik") or []}
     # bilanco_uyari yanlis alarm olabilir: temel veride son bilanco donemi o ceyregi iceriyorsa haric tutulmaz
-    haric = {s for s in haric if s and (T.get(s) or {}).get("son_bilanco") not in ("2026/09",)}
+    # 04.12 (paket78): sabit "2026/09" yerine uyaridaki donemle karsilastirilir (2027'de de calisir)
+    haric = bilanco_haric(bu.get("son_tarihi_gecmis_eksik") or [], T)
     oran = hisse_orani(T, ev, P["XU030"])
     df, sec, fiyat_tarihi = secim(T, ev, P, dict(SEKTOR), haric)
     simdi = dt.datetime.now(dt.timezone.utc)
