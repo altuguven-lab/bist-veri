@@ -18,6 +18,7 @@ ALARM_CSV = "data/alarm_karne_olaylar.csv"
 ASAMA_A_BAS = "2026-07-08"
 HEDEF_PENCERE = ("2021-01-01", "2026-07-07")
 LAMBDA = 0.94
+EWMA_BAS_VAR = 1e-4                  # 04.12 (paket78): gunluk varyans baslangici (yillik ~%15,9), ex-ante sabit
 DENGE_ESIK = 0.10
 YON_MALIYET = 0.00125            # tek yon %0,125 (gidis-donus %0,25)
 GIRIS = {"P1_KALITELI_AL", "P1_AL", "P2_ERKEN_AL", "P2_DIP_DONUS", "P2_DESTEK_DONUS", "P2_ADAY", "P3_SKOR_AL"}
@@ -69,7 +70,17 @@ def faiz_serisi(takvim, kararlar):
     for t, k in sorted(kararlar.items()):
         if k.get("politika_faizi") is not None:
             s[s.index > pd.Timestamp(t)] = float(k["politika_faizi"])
-    return s.ffill().bfill()
+    # 04.12 (paket78): bfill KALDIRILDI. Ilk karardan onceki gunler sonradan aciklanan oranla doldurulmaz (gelecek bilgisi);
+    # NaN kalir ve faiz_kontrol() o gunleri kullanan simulasyonu durdurur.
+    return s.ffill()
+
+
+def faiz_kontrol(gf, bas, son):
+    """04.12 (paket78): simulasyon araliginda bilinmeyen (ilk faiz kararindan onceki) gun varsa hata."""
+    d = gf.iloc[bas:son + 1]
+    if d.isna().any():
+        ilk = d[d.isna()].index[0]
+        raise ValueError(f"Nakit faizi bilinmiyor: {ilk.date()} (ilk faiz kararindan once). Baslangici ileri alin ya da karar arsivini genisletin.")
 
 
 def gun_faiz(takvim, faiz):
@@ -80,7 +91,9 @@ def gun_faiz(takvim, faiz):
 
 def ewma_vol(kapanis):
     r = kapanis.pct_change().fillna(0.0).values
-    var, out = r[1:21].var() if len(r) > 21 else 1e-4, np.empty(len(r))
+    # 04.12 (paket78): baslangic varyansi artik ilk 20 gunun (gelecekteki) getirilerinden degil, sabit ex-ante degerden (EWMA_BAS_VAR).
+    # Takvim 2015-09'da basladigi icin kullanilan donemlerde (2016-06 sonrasi) etkisi 0,94^190 ~ 1e-5 duzeyinde; sonuc degismez.
+    var, out = EWMA_BAS_VAR, np.empty(len(r))
     for i, x in enumerate(r):
         var = LAMBDA * var + (1 - LAMBDA) * x * x
         out[i] = np.sqrt(var * 252)
@@ -95,6 +108,7 @@ def p0(xu, bas, son):
 
 
 def p1(xu, bas, son, gf, hedef):
+    faiz_kontrol(gf, bas, son)
     c = xu["Close"]
     sig = ewma_vol(c)
     nav, w, deger = [], 0.0, 1.0
@@ -112,6 +126,7 @@ def p1(xu, bas, son, gf, hedef):
 
 def p2(alarm, C, O, takvim, gf, bas, son, sektor, sadece_al=False):
     """Gunluk simulasyon. alarm: sembol, sinyal, taban_gun, zaman_utc, karar sutunlu DataFrame."""
+    faiz_kontrol(gf, bas, son)
     a = alarm[alarm["sembol"].isin(C.columns)].copy()
     if sadece_al:
         a = a[~a["sinyal"].isin(GIRIS) | a["karar"].fillna("").isin(AL_KARAR)]
@@ -208,6 +223,7 @@ def p3(secimler, C, O, takvim, gf, bas, son):
     """02.12 (paket66): P3 faktor portfoyu. secimler: [{"fiyat_tarihi", "secilen", "agirlik_hisse_basi"}] (faktor_portfoy.py
     kaydi; her biri o gun bilinen veriyle). Kayit gununden sonraki ilk islem gunu ACILISINDA hedef agirliklara dengelenir
     (yalniz degisen kisim icin maliyet). Kalan nakit politika faizi kazanir."""
+    faiz_kontrol(gf, bas, son)
     hedefler = {}
     for k in secimler:
         j = int(takvim.searchsorted(pd.Timestamp(k["fiyat_tarihi"]), side="right"))
