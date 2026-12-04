@@ -31,5 +31,5 @@ jobs:
           git add -A data/endeks_kap || true
           git diff --cached --quiet && exit 0
           git commit -m "endeks KAP bildirimleri"
-          git pull --rebase -X theirs
+          git pull --rebase
           git push
