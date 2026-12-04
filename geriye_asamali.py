@@ -38,6 +38,7 @@ MIN_UYGUN = 30                         # P6/F secimi icin ay basina en az uygun 
 MIN_E30 = 10                           # hisse orani ve P3 (XU030) icin en az temel verili uye
 MIN_KAPSAMA = 60.0                     # asama 3: aylik medyan temel veri kapsamasi (% BIST 100 uyesi) alt siniri
 MAKS_ATLANAN = 0.25                    # asama 3: atlanan ay payi ust siniri
+SOZLESME_FIYAT_HATASI = 0.10          # 04.12 (paket79): evrenin %10'undan fazlasinin fiyati yoksa veri sozlesmesi ihlali
 DONEM = {1: ("2021-06-30", None), 2: ("2021-06-30", None), 3: ("2016-06-30", "2021-05-31")}
 ALT3 = (("2016-07-01", "2018-12-31", "2016-2018"), ("2019-01-01", "2021-06-30", "2019-2021"))
 VARLIK_KOD = ("1BL", "1Z")             # Is Yatirim: XI_29 toplam varliklar / UFRS (banka) aktif toplami; yoksa ada gore
@@ -601,7 +602,8 @@ def md(s):
     L = [f"# Asamali geriye test - Asama {a} ({s['uretim_utc'][:16]} UTC)", "",
          f"On kayit `{(s.get('on_kayit_sha256') or '')[:16]}`. Kesif, baglayici degil; portfoy kurallarini degistirmez. "
          f"{s.get('bas')} -> {s.get('son')}. Reel faiz: {s.get('reel_kaynak')}. Fiyat hatasi: {s.get('fiyat_hatasi')}. "
-         f"Primi hesaplanamayan ay: {len(s.get('prim_eksik_ay') or [])} {(s.get('prim_eksik_ay') or [])[:3]}.", ""]
+         f"Primi hesaplanamayan ay: {len(s.get('prim_eksik_ay') or [])} {(s.get('prim_eksik_ay') or [])[:3]}. "
+         f"Veri sozlesmesi: {s.get('sozlesme')}. Meta: {json.dumps(s.get('meta') or {}, ensure_ascii=False)}", ""]
     y = s.get("yorum") or {}
     L += [f"## Yorum: {json.dumps(y, ensure_ascii=False, default=str)}", ""]
     if s.get("olcu"):
@@ -655,6 +657,18 @@ def main():
         n0 = next(iter(navs.values()))
         s["bas"], s["son"] = str(n0.index[0].date()), str(n0.index[-1].date())
     s["yorum"] = {1: yorum1, 2: yorum2, 3: yorum3}[asama](s) if (navs or asama == 3) else None
+    # 04.12 (paket79): sonuc meta verisi ve veri sozlesmesi (sonuc_meta.py). Ihlal sonuc YAZILDIKTAN sonra firlatilir:
+    # cikti commit edilir (if: always()) ama is akisi kirmizi olur.
+    import sonuc_meta as sm
+    bas_ = s.get("bas") or DONEM[asama][0]
+    s["meta"] = sm.meta(fiyat_paneller=(cx["C"], cx["xu"][["Close"]]), eksik=sm.eksik_orani(cx["C"], bas_, s.get("son")),
+                        ek={"deneme_defter": _defter_say()})
+    try:
+        sm.sozlesme([("primi_hesaplanamayan_ay", len(s["prim_eksik_ay"]), 0, "ust"),
+                     ("fiyat_hatasi_payi", round(cx["fiyat_hatasi"] / max(1, len(cx["tum"])), 4), SOZLESME_FIYAT_HATASI, "ust")])
+        s["sozlesme"], ihlal = "GECTI", None
+    except sm.SozlesmeIhlali as e:
+        s["sozlesme"], ihlal = str(e), e
     yol = f"{CIKTI}/asama{asama}"
     os.makedirs(yol, exist_ok=True)
     json.dump(s, open(f"{yol}/sonuc.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=str)
@@ -664,6 +678,16 @@ def main():
     json.dump([{k: r.get(k) for k in sec_alan if k in r} for r in aylar], open(f"{yol}/secimler.json", "w", encoding="utf-8"), ensure_ascii=False)
     open(f"{yol}/sonuc.md", "w", encoding="utf-8").write(md(s))
     print(md(s))
+    if ihlal:
+        raise ihlal
+
+
+def _defter_say():
+    try:
+        import arastirma_defteri
+        return arastirma_defteri.toplam_deneme()
+    except Exception:
+        return None
 
 
 if __name__ == "__main__":
