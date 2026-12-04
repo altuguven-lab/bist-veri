@@ -52,6 +52,6 @@ jobs:
             if git push; then exit 0; fi
             sleep $(( (RANDOM % 8) + 3 ))
             # yalniz kendi uc dosyamiza yaziyoruz: cakismada bu calismanin surumu korunur
-            git pull --rebase -X theirs origin main
+            git pull --rebase origin main
           done
           exit 1
