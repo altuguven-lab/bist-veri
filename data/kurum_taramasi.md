@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-04 16:43
+# Kurum taramasi - 2026-12-04 18:43
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -122,12 +122,12 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
-- ANELE: 11-27: 2, 11-30: 1, 12-01: 1, 12-02: 5, 12-03: 1
-- DSTKF: 11-27: 2, 11-30: 1, 12-01: 1, 12-02: 2, 12-03: 1, 12-04: 2
-- IEYHO: 11-27: 2, 11-30: 2, 12-01: 4, 12-02: 1, 12-03: 2, 12-04: 1
-- KTLEV: 11-27: 3, 11-30: 2, 12-01: 1, 12-02: 1, 12-03: 1
+- ANELE: 11-27: 2, 11-30: 1, 12-01: 1, 12-02: 5, 12-03: 1, 12-04: 1
+- DSTKF: 11-27: 2, 11-30: 1, 12-01: 1, 12-02: 2, 12-03: 1, 12-04: 3
+- IEYHO: 11-27: 2, 11-30: 2, 12-01: 4, 12-02: 1, 12-03: 2, 12-04: 2
+- KTLEV: 11-27: 3, 11-30: 2, 12-01: 1, 12-02: 1, 12-03: 1, 12-04: 1
 - ODINE: 11-27: 1, 11-30: 1, 12-01: 1, 12-03: 1, 12-04: 1
-- OZATD: 11-27: 2, 11-30: 1, 12-01: 8, 12-02: 6, 12-03: 4
+- OZATD: 11-27: 2, 11-30: 1, 12-01: 8, 12-02: 6, 12-03: 4, 12-04: 1
 - SELEC: 11-27: 1, 11-30: 1, 12-01: 3, 12-03: 1
 - TEHOL: 11-27: 5, 12-01: 6, 12-02: 1, 12-03: 2, 12-04: 1
 - TUKAS: 12-01: 1
