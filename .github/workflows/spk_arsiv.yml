@@ -1,0 +1,46 @@
+# SPK BULTEN ARSIVI - yaptirim kararlari (04.12.2026, paket81). SALT VERI.
+# Elle (bas_yil=2016 ile tam arsiv; ilk calisma 1-2 saat) ve haftalik (yalniz bu yil, artimli).
+name: SPK Arsiv
+on:
+  workflow_dispatch:
+    inputs:
+      bas_yil:
+        description: "Baslangic yili (tam arsiv icin 2016)"
+        default: "2016"
+  schedule:
+    - cron: "23 6 * * 0"
+permissions:
+  contents: write
+concurrency:
+  group: spk-arsiv
+  cancel-in-progress: false
+jobs:
+  arsiv:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pypdf==7.1.1 pdfplumber==0.11.4 pyyaml
+      - name: Arsiv
+        env:
+          SPK_BAS_YIL: ${{ github.event.inputs.bas_yil || '0' }}
+        run: |
+          if [ "$SPK_BAS_YIL" = "0" ]; then export SPK_BAS_YIL=$(date -u +%Y); fi
+          python spk_arsiv.py
+      - name: Commit (yalniz arsiv)
+        if: always()
+        run: |
+          git config user.name "spk-arsiv-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/spk_tedbir/arsiv.json data/spk_tedbir/yaptirim.json 2>/dev/null || true
+          git diff --staged --quiet && exit 0
+          git commit -m "SPK arsiv $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
+          for i in 1 2 3 4 5; do
+            if git push; then exit 0; fi
+            sleep $(( (RANDOM % 8) + 3 ))
+            git pull --rebase origin main
+          done
+          exit 1
