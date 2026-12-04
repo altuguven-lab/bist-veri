@@ -2,7 +2,7 @@
 
 **Kayıt tarihi:** Bu satırın ONAYLANDI olarak `main`'e commit edildiği commit'in tarihi. Taslak 04.12.2026.
 **Uygulayan betik:** `manipulasyon_duyarlilik.py` (iş akışı: "Manipulasyon Duyarlilik", yalnız elle). Veri: `spk_arsiv.py` (iş akışı: "SPK Arsiv"), önce o çalıştırılır.
-**Durum:** TASLAK. Onay için bu satır `**Durum:** ONAYLANDI` yapılıp `main`'e commit edilir.
+**Durum:** ONAYLANDI.
 
 Salt ölçüm, keşif. Tavsiye değildir. **Hiçbir portföy kuralını değiştirmez**. Yeni seçim kuralı değildir; mevcut kuralların evren tanımına duyarlılığını ölçer. Bu yüzden deneme defterinde 0 deneme olarak kayıtlıdır.
 
