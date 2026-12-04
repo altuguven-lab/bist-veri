@@ -28,6 +28,23 @@ Sorun çalışmanın azlığı değil, sorulan sorudur: "Hangi teknik kalıp 3 g
 8. **Giriş alarmları "yalnız bilgi" statüsündedir.** İşlem kararı için kullanılmaları portföy kıyasının KATKI_VAR hükmüne bağlıdır.
 9. **Gerçek sonuç ölçülür (02.12 eki: elle giriş yok).** Kaynak, TradeMaster'dan aylık indirilen hesap ekstresidir (CSV ya da PDF; Altuğ indirir, otomatik aracı kurum girişi yapılmaz). Gerçekleşen işlemler ve aylık getiri bir betikle çıkarılır, nakit (politika faizi) ve P1 ile karşılaştırılır. `data/portfoy.json` ekstreden üretilir, elle doldurulmaz. Ekstre hesap numarası ve kişisel bilgi içerdiği için herkese açık depoya ham hâliyle konmaz; yalnız işlem tarihi, sembol, yön, adet, fiyat ve tutar çıkarılır.
 
+### Ek kurallar (04.12, paket79 — dış değerlendirme sonrası komite önerisi; bu dosyanın commit'iyle yürürlüğe girer)
+
+10. **Deneme defteri zorunlu.** Geçmiş veride değerlendirilen her kural ve varyant bir denemedir; `data/*/deneme_kaydi.json` ya da `config/arastirma_aileleri.yaml` ile `arastirma_defteri.py`'ye girer. Her `ON_KAYIT_*.md` bir aileye bağlı olmalıdır (CI kontrol eder). Deflated Sharpe'ta deneme sayısı defterin toplamıdır (alt sınır; 04.12'de 129); ayrıca iki katı ile duyarlılık raporlanır.
+11. **Canlı karar standardı.** Bir kural ancak şunların **hepsini** sağlarsa gerçek para için işlem adayı olur:
+    - ileri dönem hükmü GEÇTİ (kural 5);
+    - veri sözleşmesi GEÇTİ, nokta-zaman evren ve temel veri;
+    - tek yön %0,25 maliyetle nakitten iyi;
+    - kural kurulurken görülmemiş en az bir dönemde teyit;
+    - ait olduğu ailede PBO < 0,25;
+    - defter sayısıyla DSR > 0,95;
+    - stres: maliyet 2 kat, en iyi 3 ay hariç ve en kötü rejimde kabul edilebilir;
+    - Altuğ'un belirlediği azami düşüş ve pozisyon sınırlarına uyum.
+12. **Yaşam döngüsü ve yöntem.**
+    - Aşamalar: Fikir → Ön kayıt → Keşif → İç doğrulama → Bağımsız doğrulama → Gölge portföy (ileri kayıt) → Küçük sermaye → Kademeli büyütme → Emeklilik. Her modelin aşaması `MODEL_KARTLARI.md`'de tutulur. Bir aşama atlanmaz.
+    - İleri getiri pencereleri çakışan olay çalışmalarında (H tipi, ör. 20 günlük ufuk) arındırılmış (purged) bölme ve ambargo zorunludur. Aylık, çakışmasız portföy getirilerinde gerekmez; orada PBO/CSCV kullanılır.
+    - Her sonuç meta verisi (`sonuc_meta.py`: veri tarihi, sağlayıcı, düzeltme, kaynak özeti, commit) taşır.
+
 ## Açık sorular
 
 | # | Soru | Ön kayıt | Hüküm ne zaman |
