@@ -1,19 +1,20 @@
-# Akşam denetimi — 2026-12-04 (üretim 2026-12-04 19:57 TR)
+# Akşam denetimi — 2026-12-04 (üretim 2026-12-05 02:35 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
-## (a) Cloudflare zamanlı tetikleri: {'BEKLIYOR': 3, 'CALISIYOR': 1, 'OK': 42}
+## (a) Cloudflare zamanlı tetikleri: {'OK': 46}
 
-- 19:56 aksam_denetim_tetikle → Aksam Denetimi: **CALISIYOR** (in_progress, 19:57) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/47381633598)
+- Sorun yok.
 
-## (b) Başarısız çalışmalar (4)
+## (b) Başarısız çalışmalar (5)
 
+- 22:50 Risk ve Saglik Paketi (schedule): saglik / Saglik kontrolu [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/47412505256)
 - 10:56 Testler (push): test / Testler (tests/ - pytest.ini) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/47293243191)
 - 10:27 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/47289351281)
 - 10:25 Testler (push): test / Testler (tests/ - pytest.ini) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/47289113739)
 - 10:23 Testler (push): test / Testler (tests/ - pytest.ini) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/47288772400)
 
-Bilgi: schedule / workflow_run çalışmaları: Aksam Denetimi (schedule) 1, Arastirma Akisi (schedule) 1, Açığa Satış Topla (schedule) 2, BIST Veri Guncelleme (schedule) 2, Bilanco Takvimi (schedule) 1, Gunluk Gozlem Cetveli (schedule) 1, H12 P4 Hacimli (schedule) 2, H6 Golge Izleme (schedule) 1, Haber Akisi Guncelle (schedule) 2, KAP Bildirim Guncelle (schedule) 1, KAP Finansal Rapor Tarihleri (schedule) 2, KAP PDF Ozet (schedule) 1, Kopru Sessizlik Izleyici (schedule) 1, Kuresel Gosterge (schedule) 2, Kurum Taramasi (schedule) 2, Makro Guncel Durum (workflow_run) 3, Risk ve Saglik Paketi (schedule) 1, Sabah Veri Paketi (schedule) 1, TCMB EVDS Veri (schedule) 1, TCMB EVDS Veri (workflow_run) 1, TCMB Yayin Takibi (schedule) 1, TV Arsiv Birlestir (schedule) 1, VIOP Hisse Vadeli Özet (schedule) 2, Veri Arsivi Haber (schedule) 3, Yabanci Oran Arsiv (schedule) 1
+Bilgi: schedule / workflow_run çalışmaları: Aksam Denetimi (schedule) 1, Arastirma Akisi (schedule) 2, Açığa Satış Topla (schedule) 2, BIST Veri Guncelleme (schedule) 2, Bilanco Takvimi (schedule) 1, Gunluk Gozlem Cetveli (schedule) 1, H12 P4 Hacimli (schedule) 2, H6 Golge Izleme (schedule) 1, Haber Akisi Guncelle (schedule) 2, KAP Bildirim Guncelle (schedule) 1, KAP Finansal Rapor Tarihleri (schedule) 2, KAP PDF Ozet (schedule) 1, Kopru Sessizlik Izleyici (schedule) 1, Kuresel Gosterge (schedule) 2, Kurum Taramasi (schedule) 2, Makro Guncel Durum (workflow_run) 3, Risk ve Saglik Paketi (schedule) 2, Sabah Veri Paketi (schedule) 1, TCMB EVDS Veri (schedule) 1, TCMB EVDS Veri (workflow_run) 1, TCMB Yayin Takibi (schedule) 2, TV Arsiv Birlestir (schedule) 2, VIOP Hisse Vadeli Özet (schedule) 2, Veri Arsivi Haber (schedule) 4, Yabanci Oran Arsiv (schedule) 1
 
 ## (c) Köprü ve alarmlar
 
@@ -27,6 +28,7 @@ Bilgi: schedule / workflow_run çalışmaları: Aksam Denetimi (schedule) 1, Ara
 - Bayat dosya yok.
 - Erişilemeyen: duzenleme takvimi kredili_ozkaynak_esnekligi_bitis: 2026-12-31 - birincil kaynakla teyit edilmedi
 - Erişilemeyen: duzenleme takvimi fon_portfoy_siniri_tam_uyum: 2026-12-31 - birincil kaynakla teyit edilmedi
+- Erişilemeyen: TÜİK takvimi (Actions): durum KESIF (ayristirici kesif asamasinda)
 - Hedef/fiyat oranı tuhaf: DOAS Deniz Yatırım 2026-12-03 (oran 2.3)
 - Hedef/fiyat oranı tuhaf: DOAS Gedik Yatırım 2026-12-02 (oran 2.33)
 - Hedef/fiyat oranı tuhaf: FROTO Gedik Yatırım 2026-12-02 (oran 2.49)
