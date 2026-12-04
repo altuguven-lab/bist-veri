@@ -29,5 +29,5 @@ jobs:
           git add data/kaynak_kesif2 || true
           git diff --cached --quiet && exit 0
           git commit -m "kaynak kesif 2"
-          git pull --rebase -X theirs
+          git pull --rebase
           git push
