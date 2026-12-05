@@ -1,0 +1,159 @@
+{
+ "uretim_utc": "2026-12-05T16:34:30.348288+00:00",
+ "on_kayit_sha256": "353a13ceec5129a50ee21268be193e1a8a22909cb622af6c9c9429fe0d67bc71",
+ "git_sha": "7012c3d6871c94533f856d5ae51ad52894410a29",
+ "kayit_tarihi": "2026-12-03",
+ "fiyat_hatasi": {},
+ "meta": {
+  "data_asof": "2026-12-05",
+  "price_provider": "yfinance",
+  "adjustment": "ham_kapanis+bedelsiz_duzeltme (h_testleri.panel_kur adj=False)",
+  "universe_asof": "32 hisse + XU030",
+  "fundamental_asof": "nokta_zaman (KAP tarihi; yoksa donem sonu + yasal gecikme)",
+  "missing_rate": 0.0279,
+  "source_hash": "3132d1da4ce87cf0",
+  "veri_hashleri": {
+   "mali_tablolar": {
+    "hash": "4e096249adc175f4",
+    "dosya": 101
+   },
+   "kap_tarihleri": {
+    "hash": "00d06d70a1ab3dfa",
+    "dosya": 1
+   },
+   "endeks_uyelik": {
+    "hash": "c905fda385c1b856",
+    "dosya": 1
+   },
+   "sektor_haritasi": {
+    "hash": "3daece93c2a0a7e9",
+    "dosya": 2
+   },
+   "faiz_makro": {
+    "hash": "d8da2bb2e606289c",
+    "dosya": 2
+   },
+   "kap_haber": {
+    "hash": "326596d08d824478",
+    "dosya": 1
+   }
+  },
+  "execution_model": "kayit gununden sonraki ilk islem gunu acilisi",
+  "transaction_cost_model": "tek yon %0,125 (portfoy_kiyas.YON_MALIYET)",
+  "research_family": "PORTFOY_KIYAS",
+  "trial_count": {
+   "alt": 129,
+   "merkez": 175,
+   "ust": 350
+  },
+  "code_commit": "7012c3d6871c94533f856d5ae51ad52894410a29",
+  "paketler": {
+   "pandas": "3.1.2",
+   "numpy": "2.4.6",
+   "yfinance": "0.2.66"
+  }
+ },
+ "asama_A": {
+  "bas": "2026-07-08",
+  "son": "2026-12-03",
+  "hedef_vol": 0.2648,
+  "olcu": {
+   "P0": {
+    "gun": 104,
+    "toplam_pct": -17.12,
+    "yillik_pct": -36.56,
+    "yillik_vol_pct": 26.72,
+    "maks_dusus_pct": -22.52,
+    "cvar5_pct": -3.517,
+    "getiri_vol": -1.57,
+    "aylik_pct": {
+     "2026-08": 8.0,
+     "2026-09": -9.87,
+     "2026-10": -9.58,
+     "2026-11": 2.56,
+     "2026-12": -0.72
+    }
+   },
+   "P1": {
+    "gun": 104,
+    "toplam_pct": -15.65,
+    "yillik_pct": -33.79,
+    "yillik_vol_pct": 25.26,
+    "maks_dusus_pct": -21.11,
+    "cvar5_pct": -3.294,
+    "getiri_vol": -1.51,
+    "aylik_pct": {
+     "2026-08": 8.0,
+     "2026-09": -9.15,
+     "2026-10": -8.35,
+     "2026-11": 2.13,
+     "2026-12": -0.69
+    }
+   },
+   "P2a": {
+    "gun": 104,
+    "toplam_pct": 3.57,
+    "yillik_pct": 8.86,
+    "yillik_vol_pct": 9.0,
+    "maks_dusus_pct": -3.42,
+    "cvar5_pct": -1.198,
+    "getiri_vol": 0.99,
+    "aylik_pct": {
+     "2026-08": 0.52,
+     "2026-09": -1.11,
+     "2026-10": 1.28,
+     "2026-11": 2.15,
+     "2026-12": -0.49
+    },
+    "islem": 52,
+    "isabet_pct": 34.6,
+    "ort_islem_pct": -2.202
+   },
+   "P2b": {
+    "gun": 104,
+    "toplam_pct": 10.22,
+    "yillik_pct": 26.59,
+    "yillik_vol_pct": 3.49,
+    "maks_dusus_pct": -3.65,
+    "cvar5_pct": -0.663,
+    "getiri_vol": 6.77,
+    "aylik_pct": {
+     "2026-08": 3.28,
+     "2026-09": 3.12,
+     "2026-10": 3.07,
+     "2026-11": -1.47,
+     "2026-12": -0.49
+    },
+    "islem": 19,
+    "isabet_pct": 31.6,
+    "ort_islem_pct": -2.537
+   }
+  },
+  "plasebo": {
+   "P2a": {
+    "n": 1000,
+    "tohum": 20261202,
+    "gercek_toplam_pct": 3.566,
+    "plasebo_medyan_pct": 10.108,
+    "plasebo_p5_pct": 5.147,
+    "plasebo_p95_pct": 16.0,
+    "p": 0.981
+   },
+   "P2b": {
+    "n": 1000,
+    "tohum": 20261202,
+    "gercek_toplam_pct": 10.219,
+    "plasebo_medyan_pct": 10.403,
+    "plasebo_p5_pct": 8.337,
+    "plasebo_p95_pct": 12.637,
+    "p": 0.565
+   }
+  },
+  "not": "Betimleyici; hukum verilmez (alarm karnesi bu donemi gordu)."
+ },
+ "fiyat_hatasi_e100": {},
+ "asama_B": {
+  "hukum": "BASLAMADI",
+  "not": "kayit tarihi yok ya da ileri donemde islem gunu yok"
+ }
+}
