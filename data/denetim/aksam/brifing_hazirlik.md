@@ -1,4 +1,4 @@
-# Brifing hazırlık (2026-12-05 02:35 TR)
+# Brifing hazırlık (2026-12-05 16:33 TR)
 
 Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
@@ -19,24 +19,24 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 | Kaynak | Üretim (TR) | Yaş (sa) | İzin (sa) | Durum |
 |---|---|---|---|---|
-| TCMB yayin akisi | 2026-12-05 01:04 | 1.5 | 32 | GUNCEL |
-| TCMB duyuru metinleri | 2026-12-05 01:04 | 1.5 | 32 | GUNCEL |
-| TCMB PPK karar gecmisi | 2026-12-05 01:04 | 1.5 | 32 | GUNCEL |
-| TCMB EVDS (kur, politika faizi) | 2026-12-05 00:30 | 2.1 | 50 | GUNCEL |
-| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2026-12-05 01:43 | 0.9 | 50 | GUNCEL |
-| KAP PDF ozetleri | 2026-12-04 18:57 | 7.6 | 50 | GUNCEL |
-| Arastirma akisi | 2026-12-05 01:47 | 0.8 | 50 | GUNCEL |
-| Kurum kumesi | 2026-12-04 22:19 | 4.3 | 50 | GUNCEL |
-| TUIK takvimi | 2026-12-05 01:04 | 1.5 | 50 | GUNCEL |
-| TUIK bultenleri | 2026-12-05 01:07 | 1.5 | 50 | GUNCEL |
-| TCMB faiz tablolari | 2026-12-05 01:07 | 1.5 | 50 | GUNCEL |
-| Endeks/kur (Yahoo) | 2026-12-04 18:44 | 7.9 | 42 | GUNCEL |
-| BIST resmi | 2026-12-05 01:37 | 1.0 | 50 | GUNCEL |
-| TL tahvil | 2026-12-04 18:12 | 8.4 | 50 | GUNCEL |
-| Takvim (takvim.json) | 2026-12-01 12:00 | 86.6 | 192 | GUNCEL |
-| Kuresel asya | 2026-12-04 18:20 | 8.3 | 50 | GUNCEL |
-| Kuresel avrupa | 2026-12-04 19:57 | 6.6 | 50 | GUNCEL |
-| Kuresel amerika | 2026-12-05 00:36 | 2.0 | 50 | GUNCEL |
+| TCMB yayin akisi | 2026-12-05 01:04 | 15.5 | 32 | GUNCEL |
+| TCMB duyuru metinleri | 2026-12-05 01:04 | 15.5 | 32 | GUNCEL |
+| TCMB PPK karar gecmisi | 2026-12-05 01:04 | 15.5 | 32 | GUNCEL |
+| TCMB EVDS (kur, politika faizi) | 2026-12-05 00:30 | 16.0 | 50 | GUNCEL |
+| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2026-12-05 05:54 | 10.7 | 50 | GUNCEL |
+| KAP PDF ozetleri | 2026-12-04 18:57 | 21.6 | 50 | GUNCEL |
+| Arastirma akisi | 2026-12-05 01:47 | 14.8 | 50 | GUNCEL |
+| Kurum kumesi | 2026-12-05 13:59 | 2.6 | 50 | GUNCEL |
+| TUIK takvimi | 2026-12-05 01:04 | 15.5 | 50 | GUNCEL |
+| TUIK bultenleri | 2026-12-05 01:07 | 15.4 | 50 | GUNCEL |
+| TCMB faiz tablolari | 2026-12-05 01:07 | 15.4 | 50 | GUNCEL |
+| Endeks/kur (Yahoo) | 2026-12-04 18:44 | 21.8 | 42 | GUNCEL |
+| BIST resmi | 2026-12-05 01:37 | 14.9 | 50 | GUNCEL |
+| TL tahvil | 2026-12-04 18:12 | 22.3 | 50 | GUNCEL |
+| Takvim (takvim.json) | 2026-12-01 12:00 | 100.6 | 192 | GUNCEL |
+| Kuresel asya | 2026-12-04 18:20 | 22.2 | 50 | GUNCEL |
+| Kuresel avrupa | 2026-12-04 19:57 | 20.6 | 50 | GUNCEL |
+| Kuresel amerika | 2026-12-05 00:36 | 16.0 | 50 | GUNCEL |
 
 ## TCMB duyuruları (son 7 gün)
 
@@ -83,8 +83,8 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Düzenleme takvimi ve SPK süzgeci (spk_suzgec.py)
 
-- 2026-12-31 (27 gün): Kredili islemlerde ozkaynak oraninin esnek uygulanmasi seans sonunda sona erer (yeni karar yoksa) · etki: Uzatilmazsa Ocak basinda teminat tamamlama satislari; kaldiracli alimin yogun oldugu kucuk hisseler · teyit: ikincil
-- 2026-12-31 (27 gün): Yatirim fonlarinda portfoy ve yatirim sinirlamalarina tam ve nihai uyum · etki: Fonlarin yogunlastigi hisselerde yil sonuna kadar satis baskisi olasiligi · teyit: ikincil
+- 2026-12-31 (26 gün): Kredili islemlerde ozkaynak oraninin esnek uygulanmasi seans sonunda sona erer (yeni karar yoksa) · etki: Uzatilmazsa Ocak basinda teminat tamamlama satislari; kaldiracli alimin yogun oldugu kucuk hisseler · teyit: ikincil
+- 2026-12-31 (26 gün): Yatirim fonlarinda portfoy ve yatirim sinirlamalarina tam ve nihai uyum · etki: Fonlarin yogunlastigi hisselerde yil sonuna kadar satis baskisi olasiligi · teyit: ikincil
 - SPK yaptırım bölümlerinde geçen (90 gün): ALKLC, ANELE, BIGEN, BTCIM, DSTKF, EDATA, EPLAS, ESEN, EUKYO, GESAN, GRTHO, GUNDG, HKTM, IEYHO, ISVEA, IZFAS, KARCL, KTLEV, KUYAS, MANAS, ODINE, OZATD, PASEU, PEKGY, SELEC, SKYLP, SMRVA, SVGYO, TATEN, TEHOL, TERA, TMPOL, TRHOL, TUKAS, VSNMD
 - Pay satış bilgi formu (14 gün): -
 - Son seçimlerde uyarı: -

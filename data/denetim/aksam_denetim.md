@@ -1,4 +1,4 @@
-# Akşam denetimi — 2026-12-04 (üretim 2026-12-05 02:35 TR)
+# Akşam denetimi — 2026-12-04 (üretim 2026-12-05 16:33 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
@@ -21,7 +21,7 @@ Bilgi: schedule / workflow_run çalışmaları: Aksam Denetimi (schedule) 1, Ara
 - Köprü commit'leri: Pipedream TV sinyal 106, Cloudflare yedeği 1 commit / 2 kayıt (0 normal), Piyasa günlük CF 1
 - GUNLUK_OZET kapsaması: {'durum': 'TAM', 'beklenen': 32, 'gelen': 32, 'eksik': [], 'ana_surum': 'v163.2', 'denetim_tr': '04.12 18:31'}
 - Alarm sayımı (aylık arşiv, eventId tekil): 88 (GUNLUK_OZET hariç), IC_STOP 1, P3_HACIM_BEKLE 17, P3_RADAR 3, P3_SKOR_AL 1, P4_HAZIRLIK 36, SEKTOR_ROTASYONU 29, TASIMA 1
-- Portföy kaydı: son güncelleme 2026-08-26T06:50:00.787081+00:00 (100 gün) ⚠ 7 günden eski
+- Portföy kaydı: son güncelleme 2026-08-26T06:50:00.787081+00:00 (101 gün) ⚠ 7 günden eski
 
 ## (d) Veri tazeliği ve tutarlılık (brifing_on_kontrol.py, akşam)
 
