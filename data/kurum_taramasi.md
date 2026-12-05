@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-05 01:43
+# Kurum taramasi - 2026-12-05 05:54
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -10,7 +10,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-11-27 | 0 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-03 | 2 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-04 | 6 |
-| KAP arsivi | **OK** | 2026-12-04 | 65 kurum bildirimi |
+| KAP arsivi | **OK** | 2026-12-05 | 65 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
