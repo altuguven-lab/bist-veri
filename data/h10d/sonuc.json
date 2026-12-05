@@ -1,0 +1,176 @@
+{
+ "uretim_utc": "2026-12-05T16:29:02.549338+00:00",
+ "on_kayit_sha256": "010ff1eacdfd737e69b9a952208fb778ee6f1097b5b476c3004f8d067f934e46",
+ "git_sha": "64c388dcb233e4185affb186214dc0f16bdab7c3",
+ "gun_sayisi": 977,
+ "asama1": {
+  "H10D": {
+   "n": 829,
+   "ort": 0.4385,
+   "t": 0.93,
+   "is_n": 138,
+   "is_ort": 1.59,
+   "oos_n": 691,
+   "oos_ort": 0.209,
+   "yillar": {
+    "2021": 2.269,
+    "2023": 1.585,
+    "2024": -1.189,
+    "2025": 1.794,
+    "2026": 0.095
+   },
+   "hukum": "KENAR_YOK"
+  },
+  "H10E": {
+   "n": 828,
+   "ort": 0.445,
+   "t": 1.38,
+   "is_n": 138,
+   "is_ort": 0.413,
+   "oos_n": 690,
+   "oos_ort": 0.451,
+   "yillar": {
+    "2021": 1.072,
+    "2023": 0.408,
+    "2024": -0.398,
+    "2025": 1.521,
+    "2026": 0.269
+   },
+   "hukum": "KENAR_YOK"
+  },
+  "H10F": {
+   "n": 828,
+   "ort": 0.195,
+   "t": 0.61,
+   "is_n": 138,
+   "is_ort": 0.163,
+   "oos_n": 690,
+   "oos_ort": 0.201,
+   "yillar": {
+    "2021": 0.822,
+    "2023": 0.158,
+    "2024": -0.648,
+    "2025": 1.271,
+    "2026": 0.019
+   },
+   "hukum": "BILGI"
+  }
+ },
+ "asama1_yorum": "HISSE_OZELLIGI: H10c kenari zamanlamadan gelmiyor; 'rapor gunu al' kurali gecerli sayilmaz",
+ "asama2": {
+  "baslangic": "2026-12-03",
+  "gun": 0,
+  "gerekli_gun": 60,
+  "H10e": {
+   "n": 0,
+   "ort": null,
+   "t": null,
+   "is_n": 0,
+   "is_ort": null,
+   "oos_n": 0,
+   "oos_ort": null,
+   "yillar": {}
+  },
+  "H10f": {
+   "n": 0,
+   "ort": null,
+   "t": null,
+   "is_n": 0,
+   "is_ort": null,
+   "oos_n": 0,
+   "oos_ort": null,
+   "yillar": {}
+  },
+  "hukum": "BASLATILMADI",
+  "bilgi_hukum": "BEKLIYOR",
+  "not": "Asama 1'de H10d ve H10e ikisi birden en az ZAYIF degil; on kayit geregi Asama 2 baslatilmadi."
+ },
+ "pozitif_kontrol": {
+  "H10D": "GECTI",
+  "H10E": "GECTI"
+ },
+ "eslesme_ortalama_z_fark": 0.085,
+ "kapsama": {
+  "olay": 4037,
+  "h10d": 3945,
+  "h10e": 3936,
+  "tavan_suphe": 20
+ },
+ "en_buyuk_5_katki": [
+  {
+   "tarih": "2023-11-20",
+   "kod": "SAMAT",
+   "h10e": 133.16
+  },
+  {
+   "tarih": "2023-11-17",
+   "kod": "SAMAT",
+   "h10e": 125.73
+  },
+  {
+   "tarih": "2023-11-16",
+   "kod": "SAMAT",
+   "h10e": 110.78
+  },
+  {
+   "tarih": "2023-10-04",
+   "kod": "MRSHL",
+   "h10e": 95.65
+  },
+  {
+   "tarih": "2024-03-29",
+   "kod": "KSTUR",
+   "h10e": 95.26
+  }
+ ],
+ "fiyat_hatasi_sayisi": 34,
+ "meta": {
+  "data_asof": "2026-12-05",
+  "price_provider": "yfinance",
+  "adjustment": "ham_kapanis+bedelsiz_duzeltme (h_testleri.panel_kur adj=False)",
+  "universe_asof": "yabanci payi yayin evreni",
+  "fundamental_asof": "nokta_zaman (KAP tarihi; yoksa donem sonu + yasal gecikme)",
+  "missing_rate": null,
+  "source_hash": null,
+  "veri_hashleri": {
+   "mali_tablolar": {
+    "hash": "4e096249adc175f4",
+    "dosya": 101
+   },
+   "kap_tarihleri": {
+    "hash": "00d06d70a1ab3dfa",
+    "dosya": 1
+   },
+   "endeks_uyelik": {
+    "hash": "c905fda385c1b856",
+    "dosya": 1
+   },
+   "sektor_haritasi": {
+    "hash": "3daece93c2a0a7e9",
+    "dosya": 2
+   },
+   "faiz_makro": {
+    "hash": "d8da2bb2e606289c",
+    "dosya": 2
+   },
+   "kap_haber": {
+    "hash": "326596d08d824478",
+    "dosya": 1
+   }
+  },
+  "execution_model": "olay gunu sonrasi kapanis",
+  "transaction_cost_model": "gidis-donus %0,25 (ON_KAYIT_H10D)",
+  "research_family": "H10D",
+  "trial_count": {
+   "alt": 129,
+   "merkez": 175,
+   "ust": 350
+  },
+  "code_commit": "64c388dcb233e4185affb186214dc0f16bdab7c3",
+  "paketler": {
+   "pandas": "3.1.2",
+   "numpy": "2.4.6",
+   "yfinance": "0.2.66"
+  }
+ }
+}
