@@ -1,6 +1,6 @@
 # Piyasa dongusu gostergesi (BIST 100)
 
-Uretim 2026-12-05T07:51 UTC. Betimleyici; test/hukum ve tavsiye degildir.
+Uretim 2026-12-05T16:37 UTC. Betimleyici; test/hukum ve tavsiye degildir.
 
 ## Bugunku konum
 
@@ -104,9 +104,9 @@ Ozet (tamamlanmis donguler): {'dongu_sayisi': 4, 'kayip_medyan_pct': -45.6, 'kay
 | 2026-11-13 | 100 | 24.0 | 23.0 | -31.9 | 2 | 36 | 1 | 1 |
 | 2026-11-20 | 100 | 13.0 | 11.0 | -36.3 | 1 | 45 | 0 | 16 |
 | 2026-11-27 | 100 | 14.0 | 12.0 | -39.1 | 1 | 45 | 0 | 3 |
-| 2026-12-03 | 100 | 12.0 | 11.0 | -39.7 | 1 | 49 | 1 | 14 |
+| 2026-12-04 | 100 | 16.0 | 10.0 | -39.4 | 2 | 47 | 1 | 15 |
 
-Zirveye en yakin: {'ENERY': 0.0, 'AHGAZ': -5.1, 'ALARK': -8.2, 'THYAO': -8.4, 'CCOLA': -10.3} | En derin: {'FENER': -82.3, 'BTCIM': -76.3, 'CVKMD': -75.4, 'BINHO': -71.1, 'EUREN': -71.0}
+Zirveye en yakin: {'ENERY': 0.0, 'AHGAZ': -3.9, 'ALARK': -6.8, 'THYAO': -8.9, 'CCOLA': -12.0} | En derin: {'FENER': -82.0, 'BTCIM': -77.1, 'CVKMD': -75.4, 'BINHO': -74.0, 'EUREN': -71.3}
 
 Bugunku XU100 uyeleri; endeksten cikmis hisseler yok (hayatta kalma yanliligi). Ham kapanis (temettu/bolunme duzeltmesiz).
 
