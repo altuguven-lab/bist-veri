@@ -1,19 +1,19 @@
 {
-  "guncelleme_zamani_utc": "2026-12-06T03:56:27.133010+00:00",
+  "guncelleme_zamani_utc": "2026-12-06T13:21:39.583187+00:00",
   "kaynak_sayisi": 43,
-  "yeni_haber": 108,
+  "yeni_haber": 101,
   "kaynak_sagligi": {
     "KAP": 100,
     "TCMB": 100,
-    "Reuters": 24,
+    "Reuters": 17,
     "BloombergHT": 50,
     "AA Ekonomi": 30,
     "Dunya": 25,
     "Foreks": 100,
-    "Makro-Asya": 72,
+    "Makro-Asya": 71,
     "Makro-Jeopolitik": 100,
     "Makro-Fed": 100,
-    "Makro-TUIK": 100,
+    "Makro-TUIK": 0,
     "GN:AKBNK": 100,
     "GN:YKBNK": 71,
     "GN:GARAN": 100,
@@ -21,21 +21,21 @@
     "GN:SAHOL": 100,
     "GN:KCHOL": 100,
     "GN:THYAO": 100,
-    "GN:TAVHL": 77,
+    "GN:TAVHL": 76,
     "GN:EREGL": 100,
     "GN:ASELS": 100,
     "GN:ASTOR": 100,
     "GN:MGROS": 100,
     "GN:BIMAS": 100,
     "GN:TUPRS": 100,
-    "GN:TOASO": 82,
+    "GN:TOASO": 81,
     "GN:FROTO": 100,
     "GN:ENKAI": 100,
-    "GN:TTKOM": 76,
+    "GN:TTKOM": 75,
     "GN:AEFES": 100,
     "GN:PGSUS": 100,
     "GN:HALKB": 100,
-    "GN:VAKBN": 77,
+    "GN:VAKBN": 75,
     "GN:OTKAR": 86,
     "GN:PETKM": 100,
     "GN:SISE": 100,
@@ -43,7 +43,7 @@
     "GN:TRMET": 73,
     "GN:ALARK": 71,
     "GN:ENJSA": 77,
-    "GN:ULKER": 76,
+    "GN:ULKER": 77,
     "GN:TRALT": 100,
     "GN:TCELL": 100
   },
@@ -55,12 +55,12 @@
     },
     "TCMB": {
       "ham": 100,
-      "suzulen": 18,
+      "suzulen": 20,
       "hata": null
     },
     "Reuters": {
-      "ham": 24,
-      "suzulen": 24,
+      "ham": 17,
+      "suzulen": 17,
       "hata": null
     },
     "BloombergHT": {
@@ -80,11 +80,11 @@
     },
     "Foreks": {
       "ham": 100,
-      "suzulen": 5,
+      "suzulen": 4,
       "hata": null
     },
     "Makro-Asya": {
-      "ham": 72,
+      "ham": 71,
       "suzulen": 0,
       "hata": null
     },
@@ -99,9 +99,9 @@
       "hata": null
     },
     "Makro-TUIK": {
-      "ham": 100,
-      "suzulen": 22,
-      "hata": null
+      "ham": 0,
+      "suzulen": 0,
+      "hata": "<unknown>:2:252: not well-formed (invalid token)"
     },
     "GN:AKBNK": {
       "ham": 100,
@@ -110,12 +110,12 @@
     },
     "GN:YKBNK": {
       "ham": 71,
-      "suzulen": 1,
+      "suzulen": 0,
       "hata": null
     },
     "GN:GARAN": {
       "ham": 100,
-      "suzulen": 2,
+      "suzulen": 1,
       "hata": null
     },
     "GN:ISCTR": {
@@ -139,7 +139,7 @@
       "hata": null
     },
     "GN:TAVHL": {
-      "ham": 77,
+      "ham": 76,
       "suzulen": 1,
       "hata": null
     },
@@ -155,7 +155,7 @@
     },
     "GN:ASTOR": {
       "ham": 100,
-      "suzulen": 4,
+      "suzulen": 3,
       "hata": null
     },
     "GN:MGROS": {
@@ -165,22 +165,22 @@
     },
     "GN:BIMAS": {
       "ham": 100,
-      "suzulen": 0,
+      "suzulen": 1,
       "hata": null
     },
     "GN:TUPRS": {
       "ham": 100,
-      "suzulen": 4,
+      "suzulen": 6,
       "hata": null
     },
     "GN:TOASO": {
-      "ham": 82,
+      "ham": 81,
       "suzulen": 1,
       "hata": null
     },
     "GN:FROTO": {
       "ham": 100,
-      "suzulen": 2,
+      "suzulen": 1,
       "hata": null
     },
     "GN:ENKAI": {
@@ -189,7 +189,7 @@
       "hata": null
     },
     "GN:TTKOM": {
-      "ham": 76,
+      "ham": 75,
       "suzulen": 3,
       "hata": null
     },
@@ -209,7 +209,7 @@
       "hata": null
     },
     "GN:VAKBN": {
-      "ham": 77,
+      "ham": 75,
       "suzulen": 0,
       "hata": null
     },
@@ -249,7 +249,7 @@
       "hata": null
     },
     "GN:ULKER": {
-      "ham": 76,
+      "ham": 77,
       "suzulen": 1,
       "hata": null
     },
@@ -267,100 +267,167 @@
   "toplam_haber": 100,
   "haberler": [
     {
-      "zaman_utc": "2026-12-06T03:55:39.190883+00:00",
-      "yayin_zamani": "Fri, 04 Dec 2026 05:46:07 GMT",
-      "kaynak": "TCMB",
-      "baslik": "Morgan Stanley: TCMB Faiz İndirim Beklentisi Mart Ayına Ötelendi - Finans Hattı",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVFJyRjYxV2cwN3FqcC1ZOVE0UWdxRDM2c25hNUR2TndDSDl1YVlNRE83QzN3MDFWbjVZTEZNMlN6YXJiMllTbmFwbS1iSmpyM0pnSnJ4STdkbUtKa0xRdWdIQzFkNnkwaFdjcVc4OHc3ZE83WHlMaVJZdVVjSjU2RU15eWt2TFBreFhrZmI5OUpWQ2c?oc=5",
-      "puan": 5,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:39.190941+00:00",
-      "yayin_zamani": "Fri, 04 Dec 2026 07:05:00 GMT",
-      "kaynak": "TCMB",
-      "baslik": "Dev bankadan TCMB için faiz indirimi tahmini - BirGün Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTS1rVDhNOEdManA0ZVF2Z2lJQnU0aGpYSG0tV3h3ek5sM0VjclZGMTN3cm1TLXdyYUJpaTdSMEFJUlB3QzFEVDRNXzdZZG9VYk9oTGpLeVM3azNld3J4TENVR2N1cFpia1VGcDdRUXhTYzFNWlphVnRaS3NxcmNuaFlCMFJXTk0?oc=5",
-      "puan": 5,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:39.190963+00:00",
-      "yayin_zamani": "Sat, 05 Dec 2026 05:50:00 GMT",
-      "kaynak": "TCMB",
-      "baslik": "TCMB rezervlerinde kritik seviye: Prof. Dr. Serap Durusoy’dan faiz, sanayi ve asgari ücret uyarıları - Ekonomim",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQTZHZUFxY19ZbHR1R2lqTjR2cTh5UUFSRzc2Nk85dzJiTWd6Y0g4R1FMQkh4WFcwdmd1dllmeWhsdVF1Rm5VUTZrYTBWdXJCMkV0ZDJad1FFd3RJSnl3WnVwWHA5UkFmNUZaMHNGcE1ScmZfWEVnRmtZa0x3d1dYTVZQOU1jWEFJdER2WUNRQWF1cTFhS1lkckhva0k4U0pWbmFNRFR1VE4tNzZlZ2Fxb3BtaHZGRVo5eGFOVVdLM3BCOHZzalFzWUp5V1N3aXVWZ3J6WW1Mc3FHZw?oc=5",
-      "puan": 5,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:39.190990+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 09:30:54 GMT",
-      "kaynak": "TCMB",
-      "baslik": "ING: TCMB'nin aralık ayında faiz indirimine gitmesi artık beklenmiyor - Foreks.com",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbDZPWHV2TTlYT0E0ZWsweVYtR0xfNl9DT3ZTUDEtb1hJUjNHVXNrR2s3SjR0aXFZTl9wNzMwQUkxNkN4MVpDOVpVY0hORWdaSGZIM09QbVlHd3V1RmpSakkwU3A2a29YbU9JNWh6SVFhTmdONmdHcEZBdTBqdUo4RWp6Sm1GbEM5eVlJQl83SVNwRng2UXpBUG1WTlk1MGFXeGM3ekp5OUU3X2UtdFYxMnFXZUhDT0QtdjJkbUhzbEJkOGpOUlBLQWtEMThLaXNHTmg1RmY2SFptTlgybjZ6UDlydw?oc=5",
-      "puan": 5,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:39.191007+00:00",
-      "yayin_zamani": "Fri, 04 Dec 2026 06:45:00 GMT",
-      "kaynak": "TCMB",
-      "baslik": "Morgan Stanley: TCMB ilk faiz indirimini Mart 2027'ye bıraktı - Ekonomim",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd1V1RzExYmZLSkR6QnR3Q05meHhibUE2Uld1WTlPcEV5MDBoRWV4eTF3Tm5kX21hYngzaG96R0NNdlFPY1BJeDN3SWZWZDBwZVA2dFd0WVdmX0U1bEhDTWh5M2tzZmIxNkU4dEtoaHhuTG94c2xJUkFXeE1DNGJ3SDRURV9CdFJCQlQyYTZwZy1kLVQ4eXBJZlByd0NTZjRxZU13MWxiZ0tuUQ?oc=5",
-      "puan": 5,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:39.191026+00:00",
-      "yayin_zamani": "Wed, 02 Dec 2026 12:24:00 GMT",
-      "kaynak": "TCMB",
-      "baslik": "Faiz indirimi beklentisi rafa kalktı: Ekonomistler mart ayını işaret etti - Ekonomim",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQVVCaGNOSUVwS0F3S1ZrMG80Mm53a3Z0NmFpZHFYdHdtWjlGbWdmdDhGaEVoQUlPblVQYUNqNFZmNnM2VkN0Z2ZlcVYxSGR5cm1UMzgtem52MnJuRE5lcWFEeDhDSjN2eXBPWkoyMF9VVXlKMmh3LUhPU3RyQXhwVDVkb3dQNlVGSko3em1jRHY0NWJWRGRyWnhhTEVjdjZyQlhibVZNWTBrc3FHQm9lOWhMMVVoelFwS1VF?oc=5",
-      "puan": 5,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:55.229572+00:00",
-      "yayin_zamani": "Wed, 02 Dec 2026 18:26:38 GMT",
-      "kaynak": "GN:GARAN",
-      "baslik": "Garanti BBVA, hisse geri alımını 36,7 milyon TL nominale taşıdı - Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOclBvOXdNUnExN0pTSlQwcWcyUmVzMVZ3UDhoSE1zd2oxWXd0RTdQVXJPZV9VXzd0bkVLTDFndnVrXzNLUnhLXzlxWXg3WnNCWXBIcFFET3ZXbVpaS1NzeEJYYXpOclB2dEVudVRCNmJTVWlsYkNNaUJHT0VEU2tlRngwbnhYcUpHRmlCYy1ESWdlZw?oc=5",
-      "puan": 5,
-      "ilgili_semboller": [
-        "GARAN"
-      ]
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:55.229628+00:00",
-      "yayin_zamani": "Mon, 30 Nov 2026 13:08:08 GMT",
-      "kaynak": "GN:GARAN",
-      "baslik": "FROTO Hisse Hedef Fiyatı: Garanti BBVA'dan %90 Potansiyel - Finans Hattı",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWE1VR0FmS3BPN1lvazBCSmFvWnJuU3Q5aERtUWZ6X2VtVVQwV2RpYVJ2eXpGQ09tTVZGRDFXTjdTWnoxTkd3OWFTbU5WTzZKT0VjRnM4Y1pCVkFfWjdnQmc5U01weVhmQ1U5b3psTkxhdEF2c0RqVzRQaS1oRzhRSkphdzI2X1F4a0JMSFRR?oc=5",
-      "puan": 5,
-      "ilgili_semboller": [
-        "GARAN",
-        "FROTO"
-      ]
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:57.315434+00:00",
-      "yayin_zamani": "Wed, 02 Dec 2026 06:54:00 GMT",
-      "kaynak": "GN:SAHOL",
-      "baslik": "Yabancı Payı Günlük En Çok ASTOR'da Arttı, SAHOL'da Azaldı - Borsa Gundem",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLUhONGZLd2djTzdsa0lraEgtbjNtYlRPVmdQa0dlOHVTYXJZWjNKQlZqNURqel8zTURVUWVJWW9EeUZLMVRrLXVlZmVwdVVrMmNQOWVkdU9MX2YyNmFBdlhQeE1ZaUdmdzFhT2Rjd2ZfY0FtT3gxQzMxODBncnFjSGl0SXhWajg5WlVoc2ZROA?oc=5",
-      "puan": 5,
-      "ilgili_semboller": [
-        "SAHOL",
-        "ASTOR"
-      ]
-    },
-    {
-      "zaman_utc": "2026-12-06T03:56:02.824307+00:00",
-      "yayin_zamani": "Fri, 04 Dec 2026 09:05:00 GMT",
+      "zaman_utc": "2026-12-06T13:21:16.122695+00:00",
+      "yayin_zamani": "Tue, 01 Dec 2026 08:28:00 GMT",
       "kaynak": "GN:ASELS",
-      "baslik": "Banka Dışı Likit 10’da Makas Açıldı: Karda Tüpraş, 5 Yılda ASELSAN, Yabancıda Astor Önde - Borsa Gundem",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX1BWeldaNHl5XzM4UTNOSXRUanE2WGVvZWx2eGRIZy1DX19uczJuWko5MzN5b0JtelAxZHVLWHk3ZUVhbVpLLWJpM0FCdFpxSTlXZEk3VEtfbjZaT090YUI4cEpHVTVxT0p0Z1F2SXBsay1fdG1UQ1RmQlViQXlZY0o0dGJPbjZ5YUp2RFJiS0pya2Fla3pJU3J6R1dNOHlQMEJUMjJIS21JZ0dvbXNtQVRnb0JFQQ?oc=5",
+      "baslik": "Kasım’ın son günü HSBC üzerinden en fazla alım yapılan 5 hisse! TUPRS, THYAO, ASELS, BIMAS… - Ekonomim",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWGVOYXFSalA3M2lMTTNoRTB1YWJ4am1ubHlndGctaVdUUVJiR2tfdW83OVAwM3JkdmtuM09zUU9LbUhfX19ValBwczBrdXIxVVVWdXZ2cENHUFhDM3VXcXFUc05UazJQWnJFOUVCdE1uNkZEYzhCRGpLY05PQWN1cnRPVWZzX3lYVlVGelNZZWpBNFpiSG5sempvOHRsTmFhaUhic2M0N28wYmwwVGtrenMzMnlKUmstZmU5MGJxY1kwckhaUG9SUU13V1FQRzRNOHEwZTBoWDZFZjhMVjRF?oc=5",
+      "puan": 9,
+      "ilgili_semboller": [
+        "THYAO",
+        "ASELS",
+        "BIMAS",
+        "TUPRS"
+      ]
+    },
+    {
+      "zaman_utc": "2026-12-06T13:21:13.950236+00:00",
+      "yayin_zamani": "Wed, 02 Dec 2026 09:14:04 GMT",
+      "kaynak": "GN:TAVHL",
+      "baslik": "ENKAI, TAVHL ve TOASO dahil 8 hisse için kritik seviyeler belli oldu - Paratic Haber",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTkdaRDVtbGdTdjNZM1NhdUdjV1pEdUVjRmExWWhLVGZnTkpUUzVBWlNxYkNSMWhEMC12a0dCM1IwQ29qN2haRU95N3JwV0RIa3VfOElwbnZoRy1CNDNpcFhXRVp2ellNdjU1MlNCdjhsbVBQaGRuNlVTV3YtTlUwNnZCWlA1c2pJR01jbE0yUUtDdw?oc=5",
+      "puan": 7,
+      "ilgili_semboller": [
+        "TAVHL",
+        "TOASO",
+        "ENKAI"
+      ]
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:53.240833+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 09:15:00 GMT",
+      "kaynak": "TCMB",
+      "baslik": "Yılın son faiz kararı perşembe günü açıklanacak - TRT Haber",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN0RkeTB2VGZTQkRtT3dIOXJjMkdSOGtTVzJaSzdnQ21KYllMTnNfVS1iNVphc09vVnJSaUd2SFRQMEZQMHN3RGZPbVBLcDFIMDRETVQzSlMxakpDdFU0NVZQRHlPaE9iZDh5TjdaT3FEXzJZbU15ZlNWakVVRXU5bGk5dU1sZGJvYlFaQUpoMHBOYzBmSVBhMFNUM0pxUnc?oc=5",
+      "puan": 5,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:53.240866+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 11:00:09 GMT",
+      "kaynak": "TCMB",
+      "baslik": "Piyasalarda kritik hafta! Gözler FED ve TCMB’nin son faiz kararında - Sabah",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMjl3Q2ZVVG5oZ2JFaFEwWW9nSTlfUWRoamVWNmFiRlN1MkpnR3VoUF9rYlRQdFRyMnRmQUNrRmRBcURZeEE5VTFXNGdGRXp6X0lLdkpwTHluYTVaM0xiWmpMZjlJS0NqM1gyc0o5VENFUjl2OTY4MU9vcHZZWGtENWI3bV96OWlTVU00TVdCTHpBYjRTT2VxcU0xWU5IN0o5Y1dVVkx0cDc3SW9lZUh4dtIBswFBVV95cUxNc1VLZlZTMHdTbmktbndpdXRHMVVKRXZodHVkNEJxNmRSeHdYSkZjZi14RWZVYWpVeTBHRmJpMHV1VHdrb0Y1MGpjYnl3TDZsdm5iWVFOamZkc2xUckU3WFVtMEtLcjMwNWRaUWgxb0FZaU9Ta1FDTmwyYjBWSDMwM0NTVUQ4WVNCSWZURm14S3FWalNkLVltRnVOWTV5T0RzU0VsVnN4YzFORVZQNUhDcDktUQ?oc=5",
+      "puan": 5,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:53.240898+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 12:38:46 GMT",
+      "kaynak": "TCMB",
+      "baslik": "Yılın son faiz kararı perşembe günü açıklanacak - Doviz.com",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTkJsNVBrSUNjSzJjOHU3bVFmb0FreFJVTm05ZHBqam5qLUVzbWp3dDZ0MXVBNjh6VF9uYlBqUzhfdDhGOWpfVkE4UWNwV2JRWTRPMTNCYzN1dmlwMFB5aEZFd1RHTUM3NDlIbHROZjNQdU5ENU11VXJJLUR6aS1VSjFZbGNodjk5RmtoQTl6bWlGLVd3RmtOV1RsTVMwUdIBowFBVV95cUxPRmp0Mi1tWnZkcUZ0NnVlajJaNi1UX2J1QVA2Q2ZITlA1a2FCZGNDeVE1V20xRlFXbk1LOUo2SzIxV2I3bHZ5aFVtdmFvZmVKVkt1RHN4VEsxRWlZUUhUd2pjUnVGTlNwSmQ0dXl5b3FOc0VrV01PSFVCZHVQcExUbVZIRXhuM3lJSFZoRm5JU2R2YWhaTVpQbm5QLWZFUzcwNTRn?oc=5",
+      "puan": 5,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:53.240919+00:00",
+      "yayin_zamani": "Thu, 03 Dec 2026 10:36:01 GMT",
+      "kaynak": "TCMB",
+      "baslik": "TCMB anketinde faiz tahminleri yukarı yönlü değişti - Paratic Haber",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aSnZfMFg3NDhwYzdPVXZyWWF5bFVWb0VaLUVkZU10cF9WdXZ1NlRvb0o4RGx1Q29ScDhWaW9uODl5dmdfX3VQeXdmeEF2WlFacE9kaXZ5MGJwNnlXZzN0eFJCbDZkTk9ONlBFZ0k5d0wxWkpQVmlXazlWTk0?oc=5",
+      "puan": 5,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:53.240938+00:00",
+      "yayin_zamani": "Fri, 04 Dec 2026 05:37:19 GMT",
+      "kaynak": "TCMB",
+      "baslik": "Morgan Stanley TCMB faiz indirim beklentisini öteledi - Bloomberght",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeHphaWM0dnFaZ0RrQ1BNbF9hVDgyY1B0WlNKaHNYY1JJRG1Ua2ZDVDBaZmNkc0xIb0lBWlJvTHgtS2ZsRFpma3VjTEc5azZVeEtIYzl1NjNNM0w4UWhTS2tDUkFRTVk5a1NoMkdvNmlGTzJLRmVJUHRWTzRsUHdCRzRNWHQ1Q3VWNF9TVDRyb3NQWjQ?oc=5",
+      "puan": 5,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:53.240962+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 06:57:00 GMT",
+      "kaynak": "TCMB",
+      "baslik": "Merkez bankalarının faiz haftası: TCMB'nin indirimlere ara vermesi, Fed'in faiz artırması bekleniyor - T24",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWG1WZ3YwdEc3NzROVnhoRVVTNmNRR1I2T0RiSFZmMHZESzluWW4xSVF0VzF2OUdDaTdLaGRUN1l3N0l6Mkg5cVp0MmxEYmU3aUJtOUhKYnNZckdzczUtdm9sUEVHX2t2aWJiOTRxclZlY3hKYzBsNmVhUE8xMlQtVzNsYl91NXk1TDRUWFQ5dlQ3YXBwWWRPWUdiaFpBZ1ZOVjB3Wm1KMlBGbEctcDRjWHQ3cHZkTmdKNUhlQTlINTAtdmxQSWhWRnozbw?oc=5",
+      "puan": 5,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:53.240981+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 09:00:00 GMT",
+      "kaynak": "TCMB",
+      "baslik": "Küresel piyasalarda kritik hafta: Fed ve TCMB faiz kararlarını açıklayacak - Ekonomim",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYnJteUg4Xy0zYzRUUEd3czM4OGxCZ0RXdUV3ZVVHUHE5MUVybXJ3VGJQSjNfTklzc0k4NHVNYWxLd0htYUZXMjJPUmZMa2JHV21SdTBNSVNQeWhWakR5aW9YMGtpUElnZkhPVkszVGFOME55ZkhNRmdHVC02eHRCdEVuUkFHSmhaNGhIWEdaZkpKTE5pOTdkR3ZjLVRnT0s3QWJHemNCZTFlZ0pvS0wxOHNfbENIRTdvZ2FwS2QwUWhxdG9NOVlR?oc=5",
+      "puan": 5,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:53.241030+00:00",
+      "yayin_zamani": "Fri, 04 Dec 2026 14:16:19 GMT",
+      "kaynak": "TCMB",
+      "baslik": "Deutsche Bank'tan Türkiye değerlendirmesi: TCMB'den faiz artırımı beklenmiyor - Foreks.com",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTktXSVFlbTBPUnVPdGVGa2ZMUFQ5RHNoN2hZR29kbzNaRDRucjc5SVNaRzA4NkVnS08xZmJtZ3JTVE1KMUZONDlrX2ZwT0p3dTlJcUlkNmh6YlB1SmZNeWhOT29BNHdmakxQQkU5RXdPZjNrdXZUek5SVW1TN3NkakpVUXMxQ2N3ME0xckhlUGhQSWtrajRGNEtkcDg3N0xBVmFIMUxnMGJXYmpoX1pWMzk3Qll1Q3AtSk1ZMFJDcGdRYlo1bVA4dC1fN3ZlaFFQTzY3MGZNcDh1YjlYR1VRT1cwOXJWVzJBU2dmQ3JB?oc=5",
+      "puan": 5,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:53.241066+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 10:47:39 GMT",
+      "kaynak": "TCMB",
+      "baslik": "Merkez Bankası perşembe günü kararını açıklayacak - Sanayi Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVU5OZE9vc05GdG9yTVhGbFI2QzlyT1dEUUlVNkZyNG5PNU9fWWpVcEFlcFc0WmxsTWJ0Tllncm1NekxNVHBHdjN6WVdPb0theEw3VDNxbGRfTmxSZlQ0RWVOUVJRNi1lY25tSHVoTlZuSGlDalZkNFkxQnNRUGVucFc0cWlNVkp3NzBQTWFNSUstQVIyX1llMnpn?oc=5",
+      "puan": 5,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:53.241085+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 10:30:00 GMT",
+      "kaynak": "TCMB",
+      "baslik": "Merkez Bankası faiz kararını 10 Aralık'ta açıklayacak - Borsa Gundem",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb3ZuU3ZZbWRzdTJPRlZqbDBGQlZfdmRMQ3lpVE11NFlIZ09ZVE1CYWVCS1dEWUZKaXFZT1FLMm5CTGhmeFllbHFhNzNwZGl6NDBzUE9mRENVdzFIb2htZk9EMG1JQ29XLVFLRWZ2QkZPX3ZwYjBRM0gteE93ZEdUeUkxVjlkVmZwSTBv?oc=5",
+      "puan": 5,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:53.241238+00:00",
+      "yayin_zamani": "Fri, 04 Dec 2026 13:50:00 GMT",
+      "kaynak": "TCMB",
+      "baslik": "Ekonomistler yanıtladı: TCMB'nin faiz kararı ne olacak? - Memurlar.Net",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR04ydEpwQm9Ibk91M3N6Z2dPdWZoZUg5cnRPZ1RHTDJ2SHdzRVRxMmRieGE5SWswVllYWTBNUTRuNHlpQklLTktkX212Vmh0aWozRUJZZlJjMWtDWlN2WnctSEhmaEphYUVMNmE5c19oTzJ2cHQzdVVwTU1keDN2OExkZmVXbS1aSjZkZ1A3V1p3ZWFZUzloTVhZODJ5Z9IBpgFBVV95cUxNQWlNR01tZmFuN1NsM2l5Y0RlbVMtdHREVE1RTEdxNkdseGg1MVJjSzJza0xQQ0xlODVKSlJrZVc0dTh2Q3RIUkpJY19BQy1lc0RpMC1CX2ZVeDVtRV9uUFlwNkJYbS1GS0FLTnZiS18tbTE1LUZLYnVWd0dzUzVKVmpJUGlpQ05yNzhIYWVFeEQ1QVpRZ0xRY2NST2JSekd1WFZOMGJR?oc=5",
+      "puan": 5,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:53.241257+00:00",
+      "yayin_zamani": "Mon, 30 Nov 2026 08:19:00 GMT",
+      "kaynak": "TCMB",
+      "baslik": "TCMB'den 37 ay sonra faiz indirimi: Kredi kartlarında yeni dönem yarın başlıyor - Ekonomim",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObW5ERzlDaXNqSWlfb3ZzTjViU21zd2dTWW1UMmw0YnozVDBocHJJdzdyUmdsM3V4Tkx1bGhKanpVZnhpZUJibUp3Um10UU9ycWJKWFhHam52TzNqazA2VThYVGtzM3FmTHUwR04yaXh5OXlwcVdFRW15emUxQWlUaGhxQ2h4Vk9vaDkyaW10eEhET1BpYTZVcWhFNng4SmFQbTc2S1pNUzJMal9IVnUzeklLVDU2TDhXMk50OGp6TThaZw?oc=5",
+      "puan": 5,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:53.241282+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 12:47:36 GMT",
+      "kaynak": "TCMB",
+      "baslik": "Türkiye'de faiz indirimi bekleyenlere kötü haber: Ekonomistlerin tamamı aynı noktada buluştu - Notbir",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOclVHRFhQUDNmMVlheS02U1hkY2g1QXdNbGRWUzhmeVFrdUlsajVsVGlHekxyRWhxY3VUQ2w3blZYYm9SenpTZVRMb0oyUE5oSFhDcHp3bWE3ZHZfWDgzbFBGdmRlWVY3dlhDSGxGWnI2SUVqNGR6d2ZWMloxX29fQkE5eHV1bUVzMkMtNEV1VlFMR2dwLVRNOWxodnl3Nm12OHptdnFZN2M3U1MwUFFYdmxUR3lwVDNrUHJ4Q3dR?oc=5",
+      "puan": 5,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:21:12.936686+00:00",
+      "yayin_zamani": "Wed, 02 Dec 2026 08:51:13 GMT",
+      "kaynak": "GN:THYAO",
+      "baslik": "THYAO, SASA ve ASELS'i geçti... İşte borsada en fazla yatırımcıya sahip hisse - Ekonomim",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNd2I1V1NZVDJyZTlqRkFiaUxrOXpIdXJmenVTYUtqSEUyeTBDeXVoUjBsTGgzSTExN08yN2lMM1RPM215bW43OGoxMjB5WC1YQ0RLV0xOdnloSjhmQ1MzQzZlTXlHbVdNQXRTU3VJeWpqa0pSQWswWEtzeDdFUTV0SENILV9qb0RyM2JGUDZLaUh0QXY3enVYS2hwV3ZKT3B1UW13aWYzTE0ySTAxaC1ZNWNQNE1GaGUwenVNUW1KcEVERlRyZ3FjREpn?oc=5",
+      "puan": 5,
+      "ilgili_semboller": [
+        "THYAO",
+        "ASELS"
+      ]
+    },
+    {
+      "zaman_utc": "2026-12-06T13:21:16.122447+00:00",
+      "yayin_zamani": "Mon, 30 Nov 2026 09:41:16 GMT",
+      "kaynak": "GN:ASELS",
+      "baslik": "Aselsan, THY, Astor: Hangisi ucuz? %60’a varan indirim yarın bitiyor - Investing.com Türkiye",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNUVMbGFKUzhHZ2xXSEs3NXhYN2hfLVlEenkzT3lzd0hDRktaQnZ2Z05XeGNCcFVoV0E0dXgxY09iRXU1ZzN5cXVyTWN5ckxfOTFmMkJSM3ctXzRreUJtX3dkc0Uyd0Nna0tWbHBETkhkelZTcFZuVjZEYjYycllFakZZZnJiOTEtenpxT1c5c0JkLU9NWExIdnlqMjMwSmtMcnVSLWF2TFk3ekQwZ185ZWdCaTNMeG1YS296VWFydXhwZw?oc=5",
       "puan": 5,
       "ilgili_semboller": [
         "ASELS",
@@ -368,838 +435,784 @@
       ]
     },
     {
-      "zaman_utc": "2026-12-06T03:56:07.307951+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 18:53:34 GMT",
-      "kaynak": "GN:TUPRS",
-      "baslik": "İş Yatırım İşlem Verileri: TUPRS Ve KCHOL'de Güçlü Alımlar - Finans Hattı",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSktFUWJzd1NKSDkwRnBZdVFEd2kzTmRtSS1sTTZ5RHFqb1N2dXNJSjRQTUsxTlVoYnJKcUZhOFhjU3JZUGp5bk41OW1JVFFONEJka2JQQWx4d2V5Z1VLUi1xRW9waWZRczNNTHpfc2M2ZERiWmVZTXZvQWJaSzVWMURvWUlKUkZT?oc=5",
-      "puan": 5,
-      "ilgili_semboller": [
-        "KCHOL",
-        "TUPRS"
-      ]
-    },
-    {
-      "zaman_utc": "2026-12-06T03:56:12.668802+00:00",
-      "yayin_zamani": "Tue, 01 Dec 2026 18:22:39 GMT",
-      "kaynak": "GN:AEFES",
-      "baslik": "TUPRS Ve AEFES İçin Yeni Hedef Fiyatlar Açıklandı - Finans Hattı",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Xd0pVZ2oyVU9rMl9EYm50c0NaN3h0Y1R4bUNWRTltNk1nUHprQ0NCN2tvYVVCSG8yeGZ1NUs1eG5wZlJWQWxBWjk2d3JUWmNVSGxQUk5qNjBhTEV0WkE2MnNzeUJaT1ZaX21IMXZUR2tSalFwV0F0UmxXeDlnQUU?oc=5",
-      "puan": 5,
-      "ilgili_semboller": [
-        "TUPRS",
-        "AEFES"
-      ]
-    },
-    {
-      "zaman_utc": "2026-12-06T03:56:25.923508+00:00",
-      "yayin_zamani": "Fri, 04 Dec 2026 06:07:37 GMT",
-      "kaynak": "GN:TRALT",
-      "baslik": "BofA FORMT Ve TRALT'ta Pay Sınırının Altına Düştü - Finans Hattı",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQnBQLXZEa0ZIcjVvM1JyMERkREYyU3l5RDVrUDlMXzJsbnlieC04RWRNa01NNV9XaUxIbXhEZkpMdS00SGk2M2RyMjR4TU5pUXhXemlfWkl0SldpWGJYMHR4S0hwdmMzZzdSTU1zNHFPSW5sWEtXUGJnTVY3SlVRekYwNmJaeWN1X0Vxag?oc=5",
-      "puan": 5,
-      "ilgili_semboller": [
-        "TRALT"
-      ]
-    },
-    {
-      "zaman_utc": "2026-12-06T03:56:27.132734+00:00",
-      "yayin_zamani": "Sat, 05 Dec 2026 18:37:41 GMT",
-      "kaynak": "GN:TCELL",
-      "baslik": "TCELL, OYAKC Ve SUMAS Temettü Ödeme Takvimi - Finans Hattı",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNjJpVHB1anBUNFRyQUJyVU1JMXY3cjE0NFdkZ0k4Qm5BRTlhdGZRUUd0YkZlbjJlZEl6U3hkOUJLT1hWUXZjYkZKUDlnTndPWjhoRHVBRTk3OGRKV2FhbkxnRVc3NEQ2REJQWFRVY3hqNFFpYktZM1JPWVlacFRoOWhzSldnQUhaV1E?oc=5",
-      "puan": 5,
-      "ilgili_semboller": [
-        "TCELL"
-      ]
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:40.231038+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 18:19:58 GMT",
-      "kaynak": "Reuters",
-      "baslik": "Reuters: 'TCMB, 60 ton altınla swap işlemi yaptı' - Euronews.com",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZUJXZXBEUkxhVTdxQ2FmNTNQNWVObTZwMjhGcWY5dHhkMDVMQWNDWDNTQzlSX1ljVTZic3IzNXZndDZyRmp5UGRYN1pDVXR0c2M5N3BqYVBPMjVRNTBBZHp6Rk9YQmstNEI3Y0RxZnJFUENjeFdKbldITWJnUkN3d00wZmZoZ3RWMDF0UkluY05hbWs5ekNld2tOWVJTX19CenhJWnB6SFFiOW1manFR?oc=5",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:40.231066+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 13:27:00 GMT",
-      "kaynak": "Reuters",
-      "baslik": "Reuters: Merkez Bankasından 7 milyar dolarlık altın hamlesi - Ekonomim",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRHNaWkJRTHNUcUEyaGVBalJYcUdZMjNPUTNHTGZzZEg1UGl2a3Z2V0VfTlBCaC01Q2x1TzhGcjNxb1BKQ2VaekRMRDlLbUpvcW5NaWI1U25JNy0yTmY5aXpselZSUlIyS2FjWVkyYzRBU2laQmVCdlRFYUFPR2R6eDRkakFKTlIwUHc2YzB0SHNwd2JlSDdSTFhaVWdXMnlUTWxJZUllM0M?oc=5",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:40.231111+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 14:04:37 GMT",
-      "kaynak": "Reuters",
-      "baslik": "Reuters duyurdu: Merkez Bankasından 7 milyar dolarlık altın hamlesi - Ekonomi Dünya",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSU14eTdKZjRLR3FqNmZhb2xaWHVwdG1JaHlxZ0hDUGNRN2U5cDVxMVo5SlpodkdPai1FUkxOTWt1cE5NV2J5dkZoTGhTelg5UjBYMThhNDZBNWFqZW9lUnZFT290MkdWOFVxVGpEclc2UHpLbWQwMzFDUE4tRUoxX1NSNnpyX2d2bU9IRnVRNDQ0Z2tKTTBQT0lOZmo4clZSd1o3SA?oc=5",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:40.231131+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 13:19:12 GMT",
-      "kaynak": "Reuters",
-      "baslik": "Gazze'de sel: Binlerce Filistinlinin çadırı sular altında - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLa2RYNVUyd2FKVjdGUjY4Q0cyMXFjTzJINVBRc19iVHl1Z2tEcWg5WmM2a05tbUlabWpodmJjYmlUQXdkT09sLUNvU1JlZEl3UFppLXZBS1RIbzhDYnfSAWNBVV95cUxPQzdPVHlld0dXa3F5dlBVUWR6LW02RjRVSkNUVUJETC1uVnpHMkxhdVpFNjFQVjdNeTh2NlI5NHJ5MjRIOXBFZ2FNR3FHRmpfTzdVeVhWd1IxbzZ5aERjTG1vdk0?oc=5",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:40.231175+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 21:24:34 GMT",
-      "kaynak": "Reuters",
-      "baslik": "Washington’da uçak, Moskova’da doğalgaz | Deniz SİPAHİ Köşe Yazısı - Hürriyet",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQmJrRzV6akJES2lWWDdVMXBkU05sTm00UUZ6V1JBUmVtQmY4SEJUNXllbnMtbEFlakhVTDBkMUVDS2J4cHNFYzN0bmVUUzdrUjRzZWhxcmhDOEUyUEh6YWt6S2cySzBoQVcwWUpHZGthSFgxZlg2OUVfN1RURnN0OEs3bGhJdjB4WW9ZT2p4b2J3bmEwZWxZcXh1NA?oc=5",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:40.231197+00:00",
-      "yayin_zamani": "Fri, 04 Dec 2026 14:02:17 GMT",
-      "kaynak": "Reuters",
-      "baslik": "Reuters anketi sonuçlandı: TCMB’nin faizi sabit tutması bekleniyor - Doviz.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSG45TG9JWVVMNlFVYXcwNGZXY1l0Q2lxVVZYU1I1QWtGaG1EYmIwYXN3bXZ3UVlxZnVYN0xMeGUySWFad0QyOFl6NW1tNG9Raks0NjhTS2Y0QzE4VFBaYUZVTkM0SXBmTnRqQjlxMnBSNnFzYU1SbmtVSWRSQk9mWFJFT0VzM2t3UVAtY2UxdlZTbVlseklZOVVkU2VxM21JS3F1ZHVDTlhfM2RySWhiT0JqSdIBuwFBVV95cUxPc2dCNnZKanRmYTZZcFI2OUpsZzBtdmxfM0p2NVRiM1BUSDYzb2dBWi11YW12NWFJbmd0R0swbjRrRFFzYXNVRU9IWmpzYWJ6VjRDZW9uclljOUs5NjRHUWpidHEtRVRTZ3F2Vy1PUG9BLS0wUm85UW1DT2IxV1NVUUdLSDZsSVZrM19NN1lYZWF3a2NnbW5LRGZkdHdmOUhzVWlRbGhjSk50RGVhM09oSTBaSXFpT2diU0tN?oc=5",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:40.231276+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 15:41:01 GMT",
-      "kaynak": "Reuters",
-      "baslik": "Reuters duyurdu: Merkez Bankası 7 milyar dolarlık altın hamlesi yaptı - Kronos Haber - Howl.Link",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE55eUFUaHZjbi13UGhpbmgzLUVGaU9rbnpMU3Y5SXhMUUMwWWRLcHVUZDJESUJIZW5ESlRJ?oc=5",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:40.231316+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 05:22:58 GMT",
-      "kaynak": "Reuters",
-      "baslik": "ABD'de faiz artırımı beklentilerinin desteğiyle dolar son 21 ayın en yüksek seviyesine ulaştı - شبكة تواصل الإخبارية",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yZ0RYVWRmQkJXcWY2OXhDN0pLdFh6clNfdEEwTEtuWXNmN1EzODZwdG4wWVhwZERDNWs3M1AwQy05ZFdvZW51aUxwQi1NTXhaVERF?oc=5",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:40.231333+00:00",
-      "yayin_zamani": "Fri, 04 Dec 2026 17:48:39 GMT",
-      "kaynak": "Reuters",
-      "baslik": "Reuters anketi: TCMB’nin faizi yüzde 36’da sabit tutması bekleniyor - EKOTÜRK",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSl9SdnRVU2lUS3NjOWVxLS1KMXY3OWJhdnRlUGF6cjFqZkItOHJfTUE1dElRV19GM24zcnBWbUN1V2ZzdEE2VU9SeHFQdUw1ZXFGZWRiZ2lMcC1Ga2JKWXhlenVLZVlTUUwtaUktU2lrY1VPRlJNcEJwYVdzcm5tbW9RYTU2Y1BXOFpoaHRPYWd1RVlxbmRubHllRUgwQ1p6TUZQX1U0ZG8?oc=5",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:40.231350+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 13:58:29 GMT",
-      "kaynak": "Reuters",
-      "baslik": "Reuters yazdı: TCMB'den 7 milyar dolarlık altın hamlesi - YatırımX",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeG1pM1RpRS1yOGZwb2hwbWRKWTdFQk5VT3NiWUZPX2dKcUNsY3VPRXZ2ckZURFJsdE5ibmJkZW1fa0Z4bTBlNS1takoxZnFieHdWREtsM1hfRllaY3B3bmoyZDR6Nlo5TkVuUHZVUnlVV2cyZVREekptTHQ3cU9mbTNfZENpb2tKMnFyaGtEczdpT0VsRzVGWmxBdw?oc=5",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:40.231386+00:00",
-      "yayin_zamani": "Fri, 04 Dec 2026 13:45:28 GMT",
-      "kaynak": "Reuters",
-      "baslik": "Fitch'ten Türk bankalarına risk uyarısı - Nefes Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NRURoeXNEZXMwczhRZFY5Qm1WOThIU2wwdFBzLWlVSDRnU3RtQklLMmp6YllGeFRHWmZqblk0RUY1SjNZTFdrQ1FYYjllQkZwUEhJcFRKZ2xkUVVGZGt4NWdnT1Y5ZzdDc0pWTlV2azdSNC1LdUl3TkR3?oc=5",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:40.231401+00:00",
-      "yayin_zamani": "Fri, 04 Dec 2026 10:21:01 GMT",
-      "kaynak": "Reuters",
-      "baslik": "TCMB 60 ton altınla swap işlemi yaptı - EKOTÜRK",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOGl6M25FYjlHWW5MNnJfek50WFB5aURMN3JuaUhZUjVEWGtwZlF3blFjeXJ1X0xjQ044Qm9xS2hQQWdLMnIwdUhfOFZvS1dxd0lzVm9BRVJGdVJ1X3FtRzFXZVlNMHhGdUxVSmMxa3JkRmdGY3dyakVQaVl3dWJ6RThTVHNJY1UzLTZUQ3V2bw?oc=5",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:40.231418+00:00",
-      "yayin_zamani": "Fri, 04 Dec 2026 11:04:35 GMT",
-      "kaynak": "Reuters",
-      "baslik": "Hindistan Merkez Bankası faizi beklentilerin üzerinde artırdı - EKOTÜRK",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZzI2d25pcDkyM1dsRWQxdkN6ZXFCcWlsMHVaV1M0SkdPU2hoVTl2blowZGt3QS1VdkFCZElEcEdGSHNSSy10dDRlQS0tR0d6OWpsNkFMaDdoQU82SkFROWxkNnlpWkpuakUtNDdLbk5hRlFYaEpwTC1oQ1V6Nl9qZUkyOERtRk5oeVdvYnE4QkVNRjNQa2dfQU16dE8xc3c5LXhtUA?oc=5",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:40.231485+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 16:09:55 GMT",
-      "kaynak": "Reuters",
-      "baslik": "Eski Merkez Bankası Başkanı Durmuş Yılmaz’dan 'fon vurgununda' kasıt iddiası: Bu işler bilerek yapıldı, arkasında 'kara para' var - Velev",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWlg4S00tSkRUbDYtWWR5Q3dNQWdxbjlEM3F5MVF0SUt6OF9MVms5R05pem5obkMwSDFtNFRjcmxqanY0OTJpbTdXRlVFd01GdHljRkRCc2hURmRMWHFBVUFFMWxGUWZjbU1FcjNwOUtXNXA4TTNhS3dEbFMzNVF5YlJ6MlRyOVo0bnlVZGR2YnVhdHhUdzZrT2dGYUR2c0VodVR2QmlWZFlrTnFnX3Q1bW04NWRFRXZlTDBXbWVHaERGanpUSkhTazlKRGk0ZDZBWmxvSjJFTmhoWkhoZVJiVURQRkFIZw?oc=5",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:40.231500+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 14:00:00 GMT",
-      "kaynak": "Reuters",
-      "baslik": "TCMB'den 60 Tonluk Altın Swap Hamlesi - Paranın Yönü",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSDBmbEFDcUpFRDRXZjZyc2cxZEE1ck02ZXNXb1IwdDVoOGFUZ05XY0d0T3BfRVBsREtmN0s5ODdTMFNmd0MwaUdWR052dE1lQzMzRVlNV2FHeUJrdEVjRWtrekhjTWlOXzZCa3F3Vm5WQjVzNEJGanp1MnNzbk5pOFJiZzBpZw?oc=5",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:39.190771+00:00",
-      "yayin_zamani": "Sat, 05 Dec 2026 22:10:58 GMT",
-      "kaynak": "TCMB",
-      "baslik": "Dikkatler ‘merkez’lerde | Zeynel Balcı Köşe Yazısı - Hürriyet",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc3NCNFozd3RGeDVmck40ZUxBWTFFZ2M3Z0ljM3Z5UE1xcGtWV0xNOEJTX0dScWFiRXRBRDlaTHdSQ2tGdDViaHd6U0w0enMwMzZyUFNSdkg2V3JxQmxmQzZCeFJyWi13by1FYXNyXzJZUUF1ZjkzOVptcW5yZnNHMFFKcFNhTFE?oc=5",
-      "puan": 3,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:47.493401+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 07:02:27 GMT",
-      "kaynak": "Foreks",
-      "baslik": "Enflasyon yeniden yüzde 30'u aştı: Kasım ayı rakamları açıklandı - Foreks.com",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQU08xam5EMnpULXJ6SHE3MVlmU3Z5TlJTUFdLYTN2d0NrTXZZcVM5WDJpa1U3amtJby1zUnR0ZkpCRTJ3T1JQS1ZvUzVJZGtPWXRDRmF1S2lBWUdvWUFsWXZSQnd4UUliUV85bEt5eExWRFZNQXpFZFVURzZSQ2hqbnVGMGw0Tks5ZWo2aTEzV2N3NVlOdDlUUlV0cXRqME51RDQ4aHgxcU9nbmdIa3NiNEpYeE9Yek1raGtyRXZxQmZSUUdXRDZ3aHdpTGhmZlhSWk5jSFpSeXNFeF85?oc=5",
-      "puan": 3,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:47.493457+00:00",
-      "yayin_zamani": "Wed, 02 Dec 2026 16:53:11 GMT",
-      "kaynak": "Foreks",
-      "baslik": "SPK'dan fon soruşturmalarıyla ilgili dolandırıcılık uyarısı - Foreks.com",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQc1RjZ2VOUU9xbWZpNzQ2QXFGRF9mYzRJUUxZUThqRDJmWnlhX1VoakY2Sk9zY2F2TFlCTlFIRjZGRmtPdlc4c210UmJtUHA5T0JOSnJwNjgzVzV0WE1pcjg1VkpuYkw4WGw4N3pPMmFXQTRUenBudDdfQk56eWczaGlndE9pVm9xTEVkTEJTYmNkbFcwVDBUYjBRYjdTQ3YwWU5VdEExNXJKQjNMeGtBZU9tcUxCS3BrOHdvVzBJRFp0MUxuUFdhWXAwS0p0N1o1dGlTUlRZNA?oc=5",
-      "puan": 3,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:47.493500+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 06:02:50 GMT",
-      "kaynak": "Foreks",
-      "baslik": "Kamu alacaklarının taksitlendirilmesinde faiz indirimine ilişkin tebliğ Resmi Gazete'de yayımlandı - Foreks.com",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNazRDMVMxZXJ3STFwT2szVG1XWmtQRzc5NWdFcWFZTmNsMDRYM0g2SEFCd3dmWU4zLVhqd3I1Y190ZTBLMGZCQVBGdjQ0TGt2MWhNY1VsUGVreHZDMnJjZUFsOVVYdG8yaHhZdDFZUDczVjVQZ2pjdUFySzI1YkdJcENabnJCbDU5dW5lTWRKbmdVQ2ZnMTlXQjllbFlmTm1tb3VMeHFXVHNGc0ctbU5HUjdtNTBNWHgtWEpWMjRteFpBaE5yVGx4cmZWa0thR3JtS3NEYnRTVkFHc1lZanM2YXN5UDNYQmdmYmNnYkZMT3FFWHpjZTd0VjlkT3JXWjI4N1IyeA?oc=5",
-      "puan": 3,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:47.493639+00:00",
-      "yayin_zamani": "Fri, 04 Dec 2026 19:44:32 GMT",
-      "kaynak": "Foreks",
-      "baslik": "Bitcoin 50 bin doların altına gerileyerek Ağustos 2024'ten bu yana en düşük seviyesini gördü - Foreks.com",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSWFQRm9RQk5jcDV4OGk3MW9LQk5JZ1F5Vkw4bjJWTmZYVzByZnhvRFRNNzg0TmJ1dktVR0JpanVId3UxbHdiVDh1bmVKWl9BcU4wUi1ydE84elp1M0Y0dnVPLUZEWlBadDFsaVZBeXJKWkRTWFM5LUl5c3FtVDV6ZWlQWVhZQnk4OWg2T2JRaVdpMEhCRDcxUDA4LU0xdUp4VFdFMy1lODV2cU9CQVp1M3N0R0VxamN5XzZ4LVNYZWN6Nl9FYU1VNEY2WkJuc3Y5WUNqVV9sU3NLU2h3YVVZamlHeWNsaUZpOEoxQk91UkVoRXkwdjZSbEtGVzk?oc=5",
-      "puan": 3,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:47.493666+00:00",
-      "yayin_zamani": "Wed, 02 Dec 2026 15:29:12 GMT",
-      "kaynak": "Foreks",
-      "baslik": "Fitch: Çin gayrimenkul sektöründe olumsuz görünüm 2027'de de sürecek - Foreks.com",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQU9QYl9IT2V1OWphckFWRlZVUTJMbWdtOWx0cU9ySHFjRFA0akc2ZGVaczhld3lPbmZvRTQxbndiUjZmT09Wc2ZZVEpyd3A1NWJKekk3M1dXUDczb2lUaW1sdldtOWp2bG15dVJpcDdxelBhcjM1T01jYUF2d0hUWjlJRUcwRWRLM05Rai1yMF96bUFIUFJpaVJ5S3R5T1o5YkJlZzR5MUF2UDRtMVJFeHZGaEtHWm5LcFNGSWNmWllvNVpNUjVMRGRwazN4b2xzOUN0bVNaLXJYaWQza3RoWjZR?oc=5",
-      "puan": 3,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:54.124229+00:00",
-      "yayin_zamani": "Wed, 02 Dec 2026 16:11:24 GMT",
-      "kaynak": "GN:YKBNK",
-      "baslik": "Yapı Kredi'den (YKBNK) 19,5 milyar TL'lik dev satış: Portföy şirketi Azimut'a geçti - CNBC-e",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR3ctbXN0ZjUtYWlzY3M0ekFWbnUycVN6ZmJCYnZYaTgxb2lBWVRjcUs3LW5tZFV5MDF1T0FReGdUbjZsSnF4bDY4OVZMVVplcVhxSVBQT0hiMk5yQUxvbTF3eGlfZ095TFZpbUNhdXR5YUt2UTJCVWZRX1B2YTExcFlMdG1FSElSdlhvRkpxaDVSRjdmTHBuOW4wQXFkWlZ0VlcyZTRDSzl5aVhsbzFxdQ?oc=5",
-      "puan": 3,
-      "ilgili_semboller": [
-        "YKBNK"
-      ]
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:56.288677+00:00",
-      "yayin_zamani": "Wed, 02 Dec 2026 15:23:08 GMT",
-      "kaynak": "GN:ISCTR",
-      "baslik": "ISCTR Hisselerinde 56 Milyon Lot Devir Bildirimi - Finans Hattı",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOREhDZm16Z3psNnJoZW02dUkwOVNpWU1XZXJSWEZ0THdHbXMwdDFaR2RuYnZ5Vi14ZDNqZWN2dkY4TEZPcnVQS2hvR215UGFaOGtlLV9BaUcxN25aVEotaFVoeFRvVms4RmNyWUMxMmZqN2xBSjFnWHNHYkloUFd0UDdGZ1Zaa28?oc=5",
-      "puan": 3,
-      "ilgili_semboller": [
-        "ISCTR"
-      ]
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:57.315514+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 15:23:29 GMT",
-      "kaynak": "GN:SAHOL",
-      "baslik": "Goldman Sachs SAHOL Hisselerinde %5 Eşiğini Aştı! - Finans Hattı",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPajU4aTZtX0EyUmdlUVJaMlJlZjlqakM1RF9WeGhfNkVlREtoMndUQzZhaUVqWG9lTklyR1FVX3JXVTU4Z0tNbXdyaEc4TEliZ0lPTmZIYzlUb0NPMnREN29HSTlhSHhFLWpTdWpTcHVNcW9IMGhrVVJ5NUxxRjhWOUE1STlqamhaNWc?oc=5",
-      "puan": 3,
-      "ilgili_semboller": [
-        "SAHOL"
-      ]
-    },
-    {
-      "zaman_utc": "2026-12-06T03:56:02.824351+00:00",
-      "yayin_zamani": "Mon, 30 Nov 2026 21:50:00 GMT",
+      "zaman_utc": "2026-12-06T13:21:16.122518+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 09:08:36 GMT",
       "kaynak": "GN:ASELS",
-      "baslik": "Borsanın devleri için beklenti değişti: 54 hedef fiyat açıklandı! Aselsan, Tüpraş, THY, BİM, Migros... - Ekonomim",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMXpLSmhpU1dwNkNvbWhkTHdKSnM3Q0tBOWtYYm9uMUd5RC1JZ1ZHaFh6WUtlWnMtNmVQa1BraXR2OXY5MFByWmhGNnRqM3BkSHl3MHNKR2NaWXBzdnRnVzhoT0tVNmdIUkc2OTc1Rk52eWtHaXpXWUNzVFRQc2RZWlp0MHRVUmI4UTFWZmw5S3E0ejBZdTZQVHlQcGF4S1V3YTRrUWtwWWJ0ZEd4Wkt3cng4UVU1UC1LbTI1TTUyeW0yNnNHWFdGb3VacFRBSldTSDlnczI1Yl9hYkd0X09udDRaRmhhOUI3MlE?oc=5",
-      "puan": 3,
+      "baslik": "ASELS: Aselsan 2026/3Ç Bilanço Ve Bedelsiz Potansiyeli - Finans Hattı",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRk9xMWh4bGxUNFpjcWxEWlE1WW9td0RJdEQwbVdPQXN5UXhXSTU0QlAzNmtsZHgxTDZTbGZRczhtejRvZFFabWUyd1l4aEtSZkI0RV83dXhWd04xVHdadF9QQi10NWRldGVvZGFJdUlBaVFEbjNLcjFoLUF4REJvWkhCTmxjU2tucU9SNnpn?oc=5",
+      "puan": 5,
       "ilgili_semboller": [
         "ASELS"
       ]
     },
     {
-      "zaman_utc": "2026-12-06T03:56:07.307744+00:00",
-      "yayin_zamani": "Tue, 01 Dec 2026 17:32:02 GMT",
+      "zaman_utc": "2026-12-06T13:21:20.644601+00:00",
+      "yayin_zamani": "Mon, 30 Nov 2026 13:38:38 GMT",
       "kaynak": "GN:TUPRS",
-      "baslik": "TUPRS ve ARCLK dahil 11 hisse için hedef fiyat - Paratic Haber",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jdjBaWV8xNG5FTUx6SmxrdnYzeFZJWlluVEdTMWpkQ0xfYzlscmxyMnQ5NzJGN0dNWGV6UExEWS1VbWwtOVdnaE1uZ09BaE1TRHFLdWI2TWxSUExfRUVva0JGVjJFbWc5d2Zpc0prTUlRdE1rVlE?oc=5",
+      "baslik": "TUPRS Hisse Hedef Fiyat: Garanti BBVA Yatırım Güncelledi - Finans Hattı",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOTRJbFZGUjFidDRkUnh2dUc4ZjRBNGt3elZEY1lGSGdWczI4VDk0QUpCYVJSTVVkWEJPZDRlakZXZGZDSGdaOGdKZ2lXYUJ5SHhxT28tWl9WeXNsN1R0VE85OTZuZTJJX0h4MTE3RTF5WXpnakhpWnRvNEV5OUlDRUxwSU9PeTg?oc=5",
+      "puan": 5,
+      "ilgili_semboller": [
+        "GARAN",
+        "TUPRS"
+      ]
+    },
+    {
+      "zaman_utc": "2026-12-06T13:21:24.903121+00:00",
+      "yayin_zamani": "Thu, 03 Dec 2026 16:14:19 GMT",
+      "kaynak": "GN:TTKOM",
+      "baslik": "Türk Telekom'dan (TTKOM) pay geri alımı hamlesi: 2,5 milyar TL'lik program - CNBC-e",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUm9aa1VvMjA1WV9lWnVkeXgtSmdkZDhHQ1hjYmZSbmZwbVkydFA3bnlVbWJ4Zk1jSkk1TjA4c0lFVkUxVjVybHB5UGs2Zm1WaVY2UjR0OFNJQjV1Vzgtc01id1VJeHo2bnFtV0dYM1ljV3N6V0hHMkJfejl6aWU1Ui1FcHdpMVl3RDBYUmlwUGJWUnBjNXgyb0pLM3VOcjFXRlFXcFBn?oc=5",
+      "puan": 5,
+      "ilgili_semboller": [
+        "TTKOM"
+      ]
+    },
+    {
+      "zaman_utc": "2026-12-06T13:21:24.903154+00:00",
+      "yayin_zamani": "Fri, 04 Dec 2026 17:23:44 GMT",
+      "kaynak": "GN:TTKOM",
+      "baslik": "HSBC'den TCELL Ve TTKOM İçin Hedef Fiyat Güncellemesi - Finans Hattı",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOG41Qk54MXFHaV9TR00yY2NVMFpjR0ZPWkNyZUV5VzNibnVsMEkyQTk4cjZJejBKM2UtLUpScEZKSlF0ZUh1Q1RKR1RjcVdkZGM2N201Q1gyQzdmX0lpX1JMTVo4WGM5bmlZd2FIajFXbXptR1k1aENUUlJPcElrcmcwRQ?oc=5",
+      "puan": 5,
+      "ilgili_semboller": [
+        "TTKOM",
+        "TCELL"
+      ]
+    },
+    {
+      "zaman_utc": "2026-12-06T13:21:24.903189+00:00",
+      "yayin_zamani": "Thu, 03 Dec 2026 15:53:12 GMT",
+      "kaynak": "GN:TTKOM",
+      "baslik": "TTKOM Pay Geri Alım Açıklaması: İşte Son Durum - Finans Hattı",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOenBuMThIWmM2TUlNdXhnLTZnRnUxTUdhXy1RU3JJODlVSW9vUzFkSEREaEVDU3RSblJnaTdTVGFyWDVEdF82ZXp0RGRqRk53WWthbGdaUVBYcG5FV0pMNWNtN0RvQU1ReDVrLTZtOTBYNzBnSnkwcHJ5eEl6SF9qUTdsYw?oc=5",
+      "puan": 5,
+      "ilgili_semboller": [
+        "TTKOM"
+      ]
+    },
+    {
+      "zaman_utc": "2026-12-06T13:21:33.269430+00:00",
+      "yayin_zamani": "Fri, 04 Dec 2026 17:37:00 GMT",
+      "kaynak": "GN:EKGYO",
+      "baslik": "BIST'te geri alım yapan şirketler: EKGYO zirvede - Borsa Gundem",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc1RLY1A4VzhqU1Y1ejFJVUF2NENHZExOSU80TmlvTnpiTEtWLWlUbHVUSDQ4bDd1RjRlSlpUOTJsTXptVVE2VFcwU0FjZlhVSy1nRDQydkdwQ2VRWUY0YWlEVTJOQkNMS0JCR1lHLXE4SHpOSzRHc2xEQ1M3YWpyTzJ4UQ?oc=5",
+      "puan": 5,
+      "ilgili_semboller": [
+        "EKGYO"
+      ]
+    },
+    {
+      "zaman_utc": "2026-12-06T13:21:36.294859+00:00",
+      "yayin_zamani": "Thu, 03 Dec 2026 06:53:15 GMT",
+      "kaynak": "GN:ENJSA",
+      "baslik": "ENJSA Ve TRALT Hisse Analizi | İş Yatırım Teknik Bülten - Finans Hattı",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSUJGSjN6WnVQd0ZYeEx2YjRFOC0yejZ1elMwR0I0MmJnU1hOMjBMUnpEVmNKamtZcFZkeWc1TDVkd0VWcjdSdE5MMGpGMWl2NVBJVHBuc3lCV1diZmdwYU5tdDhLaUx4eE5xZjh3aG9teS1HeVF3UHNzcldoanhLdVI3cjZPTXBfdnRFaVppUlU?oc=5",
+      "puan": 5,
+      "ilgili_semboller": [
+        "ENJSA",
+        "TRALT"
+      ]
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:55.856392+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 09:03:42 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Küresel piyasalar Fed'e odaklandı",
+      "link": "https://www.bloomberght.com/kuresel-piyasalar-fed-e-odaklandi-3796696",
+      "puan": 4,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:52.132505+00:00",
+      "yayin_zamani": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "kaynak": "KAP",
+      "baslik": "KAP - KAP",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mMmFWdTBLWXVrc1hqR2IxZ2ljZEhWZmNsdV9xUGx2akJIU3R4Rk5LakkxZG1FaU5XSUF3MV9jbVZsdVkzdTVSaHJRVDRzSUk?oc=5",
+      "puan": 3,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:52.132549+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 21:40:09 GMT",
+      "kaynak": "KAP",
+      "baslik": "- KAP",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxSUZQU2xxTlZ4Z0ttMndkQmN6a3poMFE1V3lvTlJ1NzlXRUF2Vk5zUGd5ZnBfbnNZQlZWbURNSFJUWWVzQ3U2Ulp1YUxfeS1nbG9iVw?oc=5",
+      "puan": 3,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:21:00.048153+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 15:34:00 +0300",
+      "kaynak": "Dunya",
+      "baslik": "Zeytin fiyatları maliyetin altına indi: Üretici iki seçenek arasında kaldı",
+      "link": "https://www.dunya.com/ekonomi/zeytin-fiyatlari-maliyetin-altina-indi-uretici-iki-secenek-arasinda-kaldi-haberi-850055",
+      "puan": 3,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:21:00.048251+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 14:44:00 +0300",
+      "kaynak": "Dunya",
+      "baslik": "Bitcoin mi altın mı? 2027'de dengeler değişiyor",
+      "link": "https://www.dunya.com/ekonomi/bitcoin-mi-altin-mi-2027de-dengeler-degisiyor-haberi-850051",
+      "puan": 3,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:21:00.048356+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 13:40:00 +0300",
+      "kaynak": "Dunya",
+      "baslik": "Milli sporcu Emre Sakçı altın madalya kazandı",
+      "link": "https://www.dunya.com/spor/milli-sporcu-emre-sakci-altin-madalya-kazandi-haberi-850042",
+      "puan": 3,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:21:12.936717+00:00",
+      "yayin_zamani": "Mon, 30 Nov 2026 09:15:08 GMT",
+      "kaynak": "GN:THYAO",
+      "baslik": "THYAO Hisse Hedef Fiyatı Güncellendi: İşte Yeni Rakam - Finans Hattı",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdzRDOWw4NFBxb0dpeU9tWC1vb1ZYakpFaFh4VlFwcGxnc0JPMlVuM0FnTFBSVVM0Slp2NEFaZGJDOEkyOXUyTVBOcjhPZlBlcEFnQU9SR3BqUVp5Y1JINVUzY0Fqa1ROWXJxR2gyTkh5eDdfNGpIUnNKN3Y5eTEzQ1V5MlREQVJEcjhvamFaWVBqSGM?oc=5",
+      "puan": 3,
+      "ilgili_semboller": [
+        "THYAO"
+      ]
+    },
+    {
+      "zaman_utc": "2026-12-06T13:21:19.532481+00:00",
+      "yayin_zamani": "Fri, 04 Dec 2026 15:10:00 GMT",
+      "kaynak": "GN:BIMAS",
+      "baslik": "BIM MAGAZALAR Hisse Senedi Fiyatı: BIMAS (BIM MAGAZALAR) Borsa Canlı Grafik - Bigpara",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ2pVTU8wdWxjRjRoeTJVYWxIUmRoVnlMeTVINkViQl81MTlUU1dpd2prejhxZXFDcm9tcWVPZWVZQm9UMjlJSlljTndrNDNkS3M4MkJ6NUJTaVpFZzdxUFUtel9zWTBIMmxBbHFia0hHb2Q0ZmhUNmdVd2RackVvajkwdHRKYmM?oc=5",
+      "puan": 3,
+      "ilgili_semboller": [
+        "BIMAS"
+      ]
+    },
+    {
+      "zaman_utc": "2026-12-06T13:21:20.644373+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 12:37:39 GMT",
+      "kaynak": "GN:TUPRS",
+      "baslik": "TUPRS Hisse Haberleri: Yapı Kredi Yatırım'dan Yüklü Alım - Finans Hattı",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTkcycEtULUVRcVNlRUdCaEYxNThCRXpOOFVWZTU2Q213RnVTME0zeURDSjRVZF9Nd2NacjNnT2w0ajIyelFOeGRZWFQ0SFc4aG1GT1h4aXltOHZKLW9reEJJS1FTV3lzdHVlZzNQeUVRNG82eU9WT1lVaGpaVmMtU3Y3MDcwYkIwUWdibXZIb3M?oc=5",
       "puan": 3,
       "ilgili_semboller": [
         "TUPRS"
       ]
     },
     {
-      "zaman_utc": "2026-12-06T03:56:13.780867+00:00",
-      "yayin_zamani": "Mon, 30 Nov 2026 12:22:37 GMT",
-      "kaynak": "GN:PGSUS",
-      "baslik": "PGSUS Hedef Fiyat: 3 Kurumdan Yeni Pegasus Analizi - Finans Hattı",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ3BVN2owOEpDWHM1bFRvaFRtVEZ0d3V1bWFNQ0kwQS04YUZiS2R3V3J3bkZjakpnRWhMTGlvUnpEU1BobndTdHRZQlJ5b3VpNHZTazNsMy0taGNOU1pKQVRmRElRakg3S1hkZHR6Qzd6VmVtNWI5cFg2WGRsajdFUk9NNTBmWFBUYjhTZDBn?oc=5",
+      "zaman_utc": "2026-12-06T13:21:20.644466+00:00",
+      "yayin_zamani": "Fri, 04 Dec 2026 19:23:47 GMT",
+      "kaynak": "GN:TUPRS",
+      "baslik": "TUPRS Hisse Senedinde 3 Kurumdan Yüklü Alım - Finans Hattı",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX0pzMDREeGpjSkhjakNvaml5NTBZRHFrY3p1TTI0aUxUZGV5NXFYeFdNZTJMU3E1MGxhSkVYOTFraVFnR3NKT2dvZ0luU3pzZy1OWXdpQnh6S3h0bW9NR25tWkdjS3ljSllvazJ0WDBmTy1tVlNld1BaNzFLRWM3TjFISm5TckU5dVE?oc=5",
       "puan": 3,
       "ilgili_semboller": [
-        "PGSUS"
+        "TUPRS"
       ]
     },
     {
-      "zaman_utc": "2026-12-06T03:56:27.132863+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 15:44:18 GMT",
-      "kaynak": "GN:TCELL",
-      "baslik": "TCELL: TOGG’daki Pay Devri Tamamlandı, Yeni Ortaklık Yapısı Belirlendi - Finans Hattı",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX09DazdZNVNwZFZNOXo4LWZyMXdMNUFlQTR4VFc5UHRla21zWWU4YVFRczNrOVBiRzBwanNEQjdNOGhNN3lNTl9TZVBvMmJLR3psVmhZSzFwUFRzQklFbG9iUUdoOTBLS1FLalQwZTZUYUxuRGJzY2FpMXAtMWxNZ0l5NmRBQmNCX0lHLUV2c1pZa0FLeWdJ?oc=5",
+      "zaman_utc": "2026-12-06T13:21:20.644538+00:00",
+      "yayin_zamani": "Wed, 02 Dec 2026 19:53:23 GMT",
+      "kaynak": "GN:TUPRS",
+      "baslik": "TUPRS Hisse Analizi: Ak Yatırım’dan 852 Milyon TL’lik Alım - Finans Hattı",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdWRIVU5aTW01UDNxNUV1Mkw5YURwUjNtMXJjbDVZdDh2QkRpbWlDbVBjT1N2MVBYQXcwS0RKaEZpWjZ5VV8xdTNXaHBoaFB5N3NhQy1GNndvMnRKRktXREVYdk1UTGV3MkRjVzl5dGRvOVpzd1JLMTlBZHdNQU1pbUpTV282b0U?oc=5",
       "puan": 3,
       "ilgili_semboller": [
-        "TCELL"
+        "TUPRS"
       ]
     },
     {
-      "zaman_utc": "2026-12-06T03:56:27.132890+00:00",
-      "yayin_zamani": "Mon, 30 Nov 2026 11:23:36 GMT",
-      "kaynak": "GN:TCELL",
-      "baslik": "TCELL Yayın Hakları İhalesine Katılıyor! - Finans Hattı",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSlJpNk9WYlByQ0NIaHkzLV9ucnZRYllXYUlUYlBWX3NpcVpCaTQ4bFdWZXBFSFk3clpYNWFueDdGU3ItNU9VNk5XWE5iQjVRbkRWX2FYQThSdXNqRmJMVDE2bDN5RmdpcWxyeW5sVnByX0VPN1RhbmpiUkZYaVRFc0tGdjdFS2x6UkE?oc=5",
+      "zaman_utc": "2026-12-06T13:21:22.866439+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 08:08:10 GMT",
+      "kaynak": "GN:FROTO",
+      "baslik": "FROTO Hisse Hedef Fiyat: 14 Kurumun Beklentisi Belli Oldu - Finans Hattı",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOVg1dzJiY2xHNjZ1dTFiY3BiemJOb2d3U0pPSUtWQVNnUTFobm0yNm9xdlpvYWNBSTVpTFZfbXVKMzZzQjQxNm5ZNDdwWnNNTUx3bVVnbGJtQl9qZDZQWXMwcXFnb0pHUFNPM0Y4N3ZTb0hQTW95ZGJSa05UcjFBQl9GOUxSZw?oc=5",
       "puan": 3,
       "ilgili_semboller": [
-        "TCELL"
+        "FROTO"
       ]
     },
     {
-      "zaman_utc": "2026-12-06T03:55:40.231091+00:00",
-      "yayin_zamani": "Tue, 01 Dec 2026 13:27:55 GMT",
-      "kaynak": "Reuters",
-      "baslik": "Türkiye ekonomisi üçüncü çeyrekte yüzde 3 büyüyerek beklentileri aştı - Şarkul Avsat Türkçe",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxONWlNZk50Q3ExeFZqRWZieE92UFN5SFgydWt6Tnl5bXY5ZWtuaU1FcmFPRWtaVXkwelRQaDRzdk1qNUJtZ3pxX3VxVTdRMkN0Z25xUWJ6RDBSUWhoLVFFLVJUVnhNcUE3R2F1NnJZUjBIa2RrQm45anZpcF8yTUEzLUVPNU0tajY4TEJucnhNeE9GQWFZQXJHWk1jS3ZtNzBvRVFNdk00UTJEOTR6UUo0andaY1l2ci1FMjAwLV85Yl9aZ05VU2l1R2lBZS1PMDgwUUYwZW5HMnBkNjV5VjY1Ym0zd3pBYzgtQU9FT3NVaENmLVN6OGN0R1Z0TjNMSndTTTh4MnFsY3hLdFF2VkY3Nw?oc=5",
+      "zaman_utc": "2026-12-06T13:21:32.214551+00:00",
+      "yayin_zamani": "Wed, 02 Dec 2026 03:22:42 GMT",
+      "kaynak": "GN:SISE",
+      "baslik": "SISE Hisse Senedi Fiyatı ve Grafiği - Türkiye Şişe ve Cam Fabrikaları A.Ş. - Sanayi Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWEdmU0s2NVlHTmpnT0RmVzFIeG5VNzZIck11N1VmSHZuYUxIN1l2NzlYd1JfRFdDNGc1OUlkNGdfX1BSLVctcGNRZHNMeDlQN0dWem5TYllNcG9zSW1odmNoX2laQjhpOHdqSjdwRnVfdUJpd0VhbHJicHI0UGVER0oyaEFaejdCVG1VYQ?oc=5",
+      "puan": 3,
+      "ilgili_semboller": [
+        "SISE"
+      ]
+    },
+    {
+      "zaman_utc": "2026-12-06T13:21:37.313204+00:00",
+      "yayin_zamani": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "kaynak": "GN:ULKER",
+      "baslik": "ULKER BISKUVI Hisse Senedi Canlı Grafik - Mynet Finans",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84RDhIU2xkR1lkT0FmNGpGeEhmWG9scGZLUnFfTGZzeW5Fc3owaTFWU1pqUmNoekMxbWFzZkZMU0NDWHVLMTZWbWpUNGxUbmxwWEFWTnlYMUpZVDVBNmNJZ19fOTYwMEVPOEtvQQ?oc=5",
+      "puan": 3,
+      "ilgili_semboller": [
+        "ULKER"
+      ]
+    },
+    {
+      "zaman_utc": "2026-12-06T13:21:38.383636+00:00",
+      "yayin_zamani": "Mon, 30 Nov 2026 14:55:00 GMT",
+      "kaynak": "GN:TRALT",
+      "baslik": "TRALT Hisse Analizi: BofA'dan Büyük Alım Ve Yeni Seviye - Finans Hattı",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTmRJR3lxTDUzV1RNbUg4SzhRWktxVjhWdE52NHhVUHdtWEdIMzJtRlpjOFdBeERDVzJPYm9rLW5FbEZkSG1FdHp4cXYtQ3Z6amVoS1JfODAwMUFjajFXZng5RVFEaG5zcGZRT0ZubW5UMG51cHFNNlBWRGdpN3NYN1VrMkNubDg1SGI3TklB?oc=5",
+      "puan": 3,
+      "ilgili_semboller": [
+        "TRALT"
+      ]
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:55.855954+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 11:41:41 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Milyarderlerin servisi tüm zamanların rekorunu kırdı",
+      "link": "https://www.bloomberght.com/milyarderlerin-servisi-tum-zamanlarin-rekorunu-kirdi-3796718",
       "puan": 2,
       "ilgili_semboller": []
     },
     {
-      "zaman_utc": "2026-12-06T03:55:40.231154+00:00",
-      "yayin_zamani": "Tue, 01 Dec 2026 08:44:38 GMT",
-      "kaynak": "Reuters",
-      "baslik": "Türkiye ekonomisi üçüncü çeyrekte yüzde 3 büyüdü: İnşaat sektörü küçüldü - Herbir Emlak",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDRHM1phVmlHeTRqVF9CdDdaS1lVczItdmNOZVBCcFNpaUtpR2J1X3pxY1ZOdDdzbVNHTHA5eUNrU1JjQjhVUlFBRktwb0ViSzAzc1NWdUZhcDdkRUxOQTVJd2RKeFVHRVc0Q3duUnhodVJuQnVNdUMzZUxGTEVpdVhRRjhfdHVaQjl1d003NVhWVC1SNFJTcHVmRG1ka0wwMFZ1T3ZTaHMzUQ?oc=5",
+      "zaman_utc": "2026-12-06T13:20:55.855981+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 08:48:33 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Fonlarda kan kaybı sürüyor",
+      "link": "https://www.bloomberght.com/fonlarda-kan-kaybi-suruyor-3796717",
       "puan": 2,
       "ilgili_semboller": []
     },
     {
-      "zaman_utc": "2026-12-06T03:55:40.231230+00:00",
-      "yayin_zamani": "Tue, 01 Dec 2026 13:24:46 GMT",
-      "kaynak": "Reuters",
-      "baslik": "Türkiye ekonomisi üçüncü çeyrekte yüzde 3 büyüyerek beklentileri aştı - شبكة تواصل الإخبارية",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sVS01WUlTRVg2a041WDJ2a1FGTHFXcURwa21IZmRwQnk3bmhTWmoxaVNKeHR1aXNHZTVUeHN4QnVFcFJUWk1GY0lnSHNsYWFRMFhv?oc=5",
+      "zaman_utc": "2026-12-06T13:20:55.856003+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 08:37:28 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Arkas: Denizcilikte önümüzdeki altı ayı planlayamıyoruz",
+      "link": "https://www.bloomberght.com/arkas-denizcilikte-onumuzdeki-alti-ayi-planlayamiyoruz-3796716",
       "puan": 2,
       "ilgili_semboller": []
     },
     {
-      "zaman_utc": "2026-12-06T03:55:40.231256+00:00",
-      "yayin_zamani": "Mon, 30 Nov 2026 13:13:18 GMT",
-      "kaynak": "Reuters",
-      "baslik": "İmamoğlu'nun Belçika üniversitesinden diploma alması dünya basınında: Cumhurbaşkanı adaylığının önünü açabilir - Anka Haber",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSWpuRXJWTWI4YkdnQko3R0hHZFpJLUZrZjA2dUFKSkhRdTZCVXA1TTRtb2pXS2p3TTNweWhObWhaS0hEb0RjSmVxa1NaWlRuU1hTOTBYOUZwX1RFd181bG5vRWpHYWRxbW5ZT0M3WDFxUVBtT1dzSEUxakNpUllGRFpiNFlFeWZTSVpjRk9sRG1lclYwNk4tQVU4b2ttRzlscV9JX3k1eGYtUUxEdElWbFlmREg4STdfRE16Vk9sT3JTYU45YkhYTUhHa2g2RE93dmR5TTJoT1lsRzlGV2s0?oc=5",
+      "zaman_utc": "2026-12-06T13:20:55.856023+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 12:00:24 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Emtia piyasalarında kripto para satışı etkisi",
+      "link": "https://www.bloomberght.com/emtia-piyasalarinda-kripto-para-satisi-etkisi-3796719",
       "puan": 2,
       "ilgili_semboller": []
     },
     {
-      "zaman_utc": "2026-12-06T03:55:40.231296+00:00",
-      "yayin_zamani": "Tue, 01 Dec 2026 04:27:52 GMT",
-      "kaynak": "Reuters",
-      "baslik": "ABD'de Nidal Hasan'ın kurşuna dizilerek idamı ertelendi - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FQUFmM2JXSlU1WFFycG5MSjNpdnBxdHZOM2hQRW1Fdnd0UlJiUVhpWDMxOFNkWVVyejRYRlpnU2RqR2c3TVY1MEN0R2JEREVDc015NjJ6SW9QUnJKRmfSAWNBVV95cUxOZnBlSi1WQTJEMGJKSEszZG5KRGhva1dyNC1HSHZyS05QRFRKcE9pOTJ2TXppcDNIaHpiVUZoV0t4cmZsZXNzODg0QUZUWEljamtlT05NVkZ3SXM0aUhGS0NURkE?oc=5",
+      "zaman_utc": "2026-12-06T13:20:55.856042+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 08:27:47 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Küresel deniz ticaretinde alternatif rotaların payı arttı",
+      "link": "https://www.bloomberght.com/kuresel-deniz-ticaretinde-alternatif-rotalarin-payi-artti-3796715",
       "puan": 2,
       "ilgili_semboller": []
     },
     {
-      "zaman_utc": "2026-12-06T03:55:40.231368+00:00",
-      "yayin_zamani": "Fri, 04 Dec 2026 11:06:00 GMT",
-      "kaynak": "Reuters",
-      "baslik": "OECD, Türkiye ekonomisi için tahminini düşürdü - Haber Global",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUTFzd3FvbHNMSll4Y1BZVHhyX1cwQXlMdmpsREppakZ4QkdzTG8xVkVJTjVHcTYtNEtaX2JTckJqeEVGZGE2WWI0NC16ZTJnZFJDWFFXWkxteVNBRFlITHRhWXdKeXRMTUFrRHVibGU2ajFBTnlTaGNtVXI2RXhFcmVVSFMtUHhnRExaWQ?oc=5",
+      "zaman_utc": "2026-12-06T13:20:55.856059+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 08:00:24 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "TBMM'de 2027 yılı bütçe maratonu başlıyor",
+      "link": "https://www.bloomberght.com/tbmm-de-2027-yili-butce-maratonu-basliyor-3796714",
       "puan": 2,
       "ilgili_semboller": []
     },
     {
-      "zaman_utc": "2026-12-06T03:55:40.231440+00:00",
-      "yayin_zamani": "Mon, 30 Nov 2026 17:23:53 GMT",
-      "kaynak": "Reuters",
-      "baslik": "100 milyar Euroluk dev banka kuruluyor. Türkiye de imza attı - Nefes Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZF9oWDJIalhQZjlmdTJKZEVuNHplVnpwekRlSGVHTW5hUDBHak5wYmZwak9USGczR2gtMkdnU0RuUDR0VnFBMk5zanY2Z09RMklPS2ZnWndFOS1IcGJSMDRZMGlTbjQ4SDVHQnNDQzFHemsyQnE2dUY4SDFDQmtjTE9la0RyeUVuS281Z3h4cVZnV2t0SWc?oc=5",
+      "zaman_utc": "2026-12-06T13:20:55.856076+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 07:51:00 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Ekonomi ve siyaset gündemi- 06 Aralık 2026",
+      "link": "https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-06-aralik-2026-3796713",
       "puan": 2,
       "ilgili_semboller": []
     },
     {
-      "zaman_utc": "2026-12-06T03:55:40.231462+00:00",
-      "yayin_zamani": "Fri, 04 Dec 2026 19:58:21 GMT",
-      "kaynak": "Reuters",
-      "baslik": "SK Hynix’in ABD birimi 45 milyar dolarlık çip tesisi planını rafa kaldırdı - EKOTÜRK",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRzc0c1lMS0ZQbVotZUc4YXdCYTRUNEkyM2w0S0ZvSkRvdGJNT0NXeVhvam1iU2t5bFJhTE9odEVnQnpPMEV6NjQ1VE9pd1gzNHZpSHotUldpZExnN0o3NzA0NC1YZDhFdnB6VU05ODNWT0pWSnFjY2wzcmh4U0ZObnBycFdGUENOYkFRRUNlZV9oNG1TOWh1TVNvN2tiS29WcGJOMklVTEt2em8?oc=5",
+      "zaman_utc": "2026-12-06T13:20:55.856091+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 21:00:23 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Resmi Gazete'de bugün (06.12.2026)",
+      "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-06122026-3796712",
       "puan": 2,
       "ilgili_semboller": []
     },
     {
-      "zaman_utc": "2026-12-06T03:55:40.231524+00:00",
-      "yayin_zamani": "Tue, 01 Dec 2026 08:25:35 GMT",
-      "kaynak": "Reuters",
-      "baslik": "Ekrem İmamoğlu'nun ikinci diploması dünya basınında: Adaylığının önü teorik olarak açılıyor - Gazete Pencere",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX0lCTVhXanZfY0E2N2lIY0c2d1ZtY1ZhcTBnOWtrLWlPdXQwTi1rYnd5ZEFHblg5TGxfYVoxTFFzbVZnbzQ1YWVfLXhiM0pRVEdJY1VPcnZJdl9rOEtmNC0tNzhsUXNCeVJiYUNvSHVaeFd1UkZkQTlmUVY4UU44SlVDT2d3dXdFTVl1T2cwRndZZWxRUFdIMkFwM3ZfX195dkJaalhWZFVIX2ZJZnFZN2FzU1RrYjNsVEF5Wm9yaEd6dWJ2WDhOUmloMnNvbXM?oc=5",
+      "zaman_utc": "2026-12-06T13:20:55.856113+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 19:14:59 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Anthropic ve OpenAI internet şifrelemesinde zayıflıklar saptadı",
+      "link": "https://www.bloomberght.com/anthropic-ve-openai-internet-sifrelemesinde-zayifliklar-saptadi-3796711",
       "puan": 2,
       "ilgili_semboller": []
     },
     {
-      "zaman_utc": "2026-12-06T03:55:49.787332+00:00",
-      "yayin_zamani": "Sat, 05 Dec 2026 19:20:00 GMT",
+      "zaman_utc": "2026-12-06T13:20:55.856133+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 18:55:10 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Mercedes-Benz ile çalışanlar daha uzun çalışma haftasında anlaştı",
+      "link": "https://www.bloomberght.com/mercedes-benz-ile-calisanlar-daha-uzun-calisma-haftasinda-anlasti-3796710",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:55.856151+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 16:59:45 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Anthropic'in önemli yatırımcısından yapay zeka uyarısı",
+      "link": "https://www.bloomberght.com/anthropic-in-onemli-yatirimcisindan-yapay-zeka-uyarisi-3796709",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:55.856168+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 16:52:54 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Musk'ın babası Roma'da hastaneye kaldırıldı",
+      "link": "https://www.bloomberght.com/musk-in-babasi-roma-da-hastaneye-kaldirildi-3796708",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:55.856189+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 16:47:06 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "İran: ABD ile müzakere yolu hâlâ açık, yeter ki ciddi olsunlar",
+      "link": "https://www.bloomberght.com/iran-abd-ile-muzakere-yolu-hl-acik-yeter-ki-ciddi-olsunlar-3796707",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:55.856206+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 16:37:50 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Fransa'dan Rusya'ya vize kısıtı",
+      "link": "https://www.bloomberght.com/fransa-dan-rusya-ya-vize-kisiti-3796706",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:55.856223+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 16:35:41 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Avrupalı sanayici \"DiversifyEU\" ya karşı çıktı",
+      "link": "https://www.bloomberght.com/avrupali-sanayici-diversifyeu-ya-karsi-cikti-3796705",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:55.856243+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 13:30:01 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Şimşek: Programın üçüncü evresinde gecikme var ama vazgeçmek yok",
+      "link": "https://www.bloomberght.com/simsek-programin-ucuncu-evresinde-gecikme-var-ama-vazgecmek-yok-3796704",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:55.856264+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 13:12:43 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Bloomberg HT Yeni Ekonomi Forumu'nda ekonomi ve iş dünyasının liderleri buluşacak",
+      "link": "https://www.bloomberght.com/bloomberg-ht-yeni-ekonomi-forumu-nda-ekonomi-ve-is-dunyasinin-liderleri-bulusacak-3796703",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:55.856284+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 13:05:13 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "COP31: Teşhiste anlaşıyoruz, tedavinin bedelinde anlaşamıyoruz",
+      "link": "https://www.bloomberght.com/cop31-teshiste-anlasiyoruz-tedavinin-bedelinde-anlasamiyoruz-3796702",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:55.856303+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 12:38:18 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Bakan Bolat: Savaş krizlerini ekonomiye yansıtmamayı başardık",
+      "link": "https://www.bloomberght.com/bakan-bolat-savas-krizlerini-ekonomiye-yansitmamayi-basardik-3796701",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:55.856321+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 11:08:39 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Avrupa'nın en yoğun 10 havalimanından 3'ü Türkiye'de",
+      "link": "https://www.bloomberght.com/avrupa-nin-en-yogun-10-havalimanindan-3-u-turkiye-de-3796700",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:55.856337+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 11:01:30 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Katar'dan Hürmüz Boğazı itirafı",
+      "link": "https://www.bloomberght.com/katar-dan-hurmuz-bogazi-itirafi-3796699",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:55.856356+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 09:42:14 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Erdoğan: Üretimi, yatırımı, istihdamı ve ihracatı merkeze alıyoruz",
+      "link": "https://www.bloomberght.com/erdogan-uretimi-yatirimi-istihdami-ve-ihracati-merkeze-aliyoruz-3796698",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:55.856376+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 09:12:48 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "ABD borsalarında haftanın 5 günü 23 saat işlem dönemi başlıyor",
+      "link": "https://www.bloomberght.com/abd-borsalarinda-haftanin-5-gunu-23-saat-islem-donemi-basliyor-3796697",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:55.856411+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 08:35:36 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Tek kullanımlık plastikler aşamalı olarak yasaklanıyor",
+      "link": "https://www.bloomberght.com/tek-kullanimlik-plastikler-asamali-olarak-yasaklaniyor-3796695",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213301+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 15:46:18 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Türkiye'den Suriye'ye 500 megavat elektrik sağlayacak iletim hattı Halep'te açıldı",
+      "link": "https://www.aa.com.tr/tr/ekonomi/turkiyeden-suriyeye-500-megavat-elektrik-saglayacak-iletim-hatti-halepte-acildi/4149539",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213331+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 15:23:20 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Asya Kalkınma Bankası bugüne kadar Türkiye'ye 3,1 milyar dolar finansman sağladı",
+      "link": "https://www.aa.com.tr/tr/ekonomi/asya-kalkinma-bankasi-bugune-kadar-turkiyeye-3-1-milyar-dolar-finansman-sagladi/4149526",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213353+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 15:20:36 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Otomotiv endüstrisinin kasım ihracatı 3,4 milyar doları aştı",
+      "link": "https://www.aa.com.tr/tr/ekonomi/otomotiv-endustrisinin-kasim-ihracati-3-4-milyar-dolari-asti/4149522",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213375+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 14:59:15 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Orta Koridor'un gelişmesiyle Erzurum'da yatırım ve istihdamın artması bekleniyor",
+      "link": "https://www.aa.com.tr/tr/ekonomi/orta-koridorun-gelismesiyle-erzurumda-yatirim-ve-istihdamin-artmasi-bekleniyor/4149513",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213397+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 14:57:36 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Yirmi metreyi aşan dev dalgalar Nazare kasabasının geçim kaynağını sağlıyor",
+      "link": "https://www.aa.com.tr/tr/ekonomi/yirmi-metreyi-asan-dev-dalgalar-nazare-kasabasinin-gecim-kaynagini-sagliyor/4149511",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213418+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 14:39:46 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "2. Palandöken Ekonomi Forumu'nda küresel ekonomide risk, getiri ve güven konuşuldu",
+      "link": "https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumunda-kuresel-ekonomide-risk-getiri-ve-guven-konusuldu/4149490",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213443+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 14:25:12 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Elektrik dağıtım ekiplerinin zorlu çalışma koşullarına yönelik farkındalığın artırılması hedefleniyor",
+      "link": "https://www.aa.com.tr/tr/ekonomi/elektrik-dagitim-ekiplerinin-zorlu-calisma-kosullarina-yonelik-farkindaligin-artirilmasi-hedefleniyor/4149484",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213464+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 13:24:00 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "2. Palandöken Ekonomi Forumu'nda \"Türk Dünyası Ekonomi ve Yatırım Oturumu\" düzenlendi",
+      "link": "https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumunda-turk-dunyasi-ekonomi-ve-yatirim-oturumu-duzenlendi/4149431",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213485+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 13:24:37 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "2. Palandöken Ekonomi Forumu'nda küresel ekonominin değişen kuralları konuşuldu",
+      "link": "https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumunda-kuresel-ekonominin-degisen-kurallari-konusuldu/4149432",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213503+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 13:18:39 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "EGM'den dijital dolandırıcılığa karşı uyarı",
+      "link": "https://www.aa.com.tr/tr/ekonomi/egmden-dijital-dolandiriciliga-karsi-uyari/4149427",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213522+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 11:14:34 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Bal arısı zehrinden yapılan kremler 36 ülkeye ihraç ediliyor",
+      "link": "https://www.aa.com.tr/tr/ekonomi/bal-arisi-zehrinden-yapilan-kremler-36-ulkeye-ihrac-ediliyor/4149344",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213540+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 11:35:32 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Hava yolu yolcu sayısı 11 ayda 234,7 milyona ulaştı",
+      "link": "https://www.aa.com.tr/tr/ekonomi/hava-yolu-yolcu-sayisi-11-ayda-234-7-milyona-ulasti/4149360",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213560+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 11:10:49 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Türkiye, 25 yılda dünyanın en çok ziyaret edilen 4. ülkesi konumuna yükseldi",
+      "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-25-yilda-dunyanin-en-cok-ziyaret-edilen-4-ulkesi-konumuna-yukseldi/4149339",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213584+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 11:13:22 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Emtia piyasalarında kripto paralardaki satışlar ve zayıf ABD istihdamı değerli metalleri destekledi",
+      "link": "https://www.aa.com.tr/tr/ekonomi/emtia-piyasalarinda-kripto-paralardaki-satislar-ve-zayif-abd-istihdami-degerli-metalleri-destekledi/4149342",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213606+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 11:11:12 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Kasımda e-ticarette yakalanan ivmenin yıl sonu kampanyalarıyla aralıkta sürmesi bekleniyor",
+      "link": "https://www.aa.com.tr/tr/ekonomi/kasimda-e-ticarette-yakalanan-ivmenin-yil-sonu-kampanyalariyla-aralikta-surmesi-bekleniyor/4149340",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213627+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 11:08:28 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Küresel deniz ticaretinin ağırlığı alternatif ticaret koridorlarına kayıyor",
+      "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-deniz-ticaretinin-agirligi-alternatif-ticaret-koridorlarina-kayiyor/4149336",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213647+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 11:08:11 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Doğa olayları kaynaklı araç hasarlarında kasko teminatı kilit önemde",
+      "link": "https://www.aa.com.tr/tr/ekonomi/doga-olaylari-kaynakli-arac-hasarlarinda-kasko-teminati-kilit-onemde/4149335",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213665+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 11:04:57 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "TBMM Genel Kurulunda \"bütçe maratonu\" yarın başlıyor",
+      "link": "https://www.aa.com.tr/tr/ekonomi/tbmm-genel-kurulunda-butce-maratonu-yarin-basliyor/4149331",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213684+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 11:01:58 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Ormanları koruma kalkanı yeni bütçeyle daha da güçlendirilecek",
+      "link": "https://www.aa.com.tr/tr/ekonomi/ormanlari-koruma-kalkani-yeni-butceyle-daha-da-guclendirilecek/4149328",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213707+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 09:46:49 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "ABD Savunma Bakanı Hegseth, Kongre'yi 1,5 trilyon dolarlık savunma bütçesini onaylamaya çağırdı",
+      "link": "https://www.aa.com.tr/tr/ekonomi/abd-savunma-bakani-hegseth-kongreyi-1-5-trilyon-dolarlik-savunma-butcesini-onaylamaya-cagirdi/4149289",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213724+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 09:13:51 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "TİGEM 375 reforme küçükbaş satacak",
+      "link": "https://www.aa.com.tr/tr/ekonomi/tigem-375-reforme-kucukbas-satacak/4149278",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213747+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 23:43:29 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "2. Palandöken Ekonomi Forumu'nda Türkiye-Arap devletleri arasındaki ekonomik işbirliği konuşuldu",
+      "link": "https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumunda-turkiye-arap-devletleri-arasindaki-ekonomik-isbirligi-konusuldu/4149204",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213770+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 20:05:15 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "2. Palandöken Ekonomi Forumu kapsamında \"Türk Dünyası Stratejik İşbirliği Paneli\" düzenlendi",
+      "link": "https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumu-kapsaminda-turk-dunyasi-stratejik-isbirligi-paneli-duzenlendi/4149089",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213790+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 17:54:32 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Avrupalı sanayiciler AB'nin zorunlu tedarik şartlarına karşı çıktı",
+      "link": "https://www.aa.com.tr/tr/ekonomi/avrupali-sanayiciler-abnin-zorunlu-tedarik-sartlarina-karsi-cikti/4148996",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:20:59.213812+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 17:47:24 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Bakan Şimşek: 2027'nin başında parti grubumuz birçok alanda reformu Meclise sunacak",
+      "link": "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-2027nin-basinda-parti-grubumuz-bircok-alanda-reformu-meclise-sunacak/4148991",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-06T13:21:03.407616+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 06:52:41 GMT",
       "kaynak": "Makro-Jeopolitik",
-      "baslik": "İran: Hürmüz Boğazı'nın doğusunda 5 petrol tankerinde patlama meydana geldi - TRT Haber",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM0lCXzM4bjVXWXFyR0dIREhPcG56VWRZX0dhMFBaaE10UGhMTFV2c2xEZzFnVXJqUWx2ZzVEQnZneW9ka2p4aTZiTnd5OEJvM2ZiWGV1Y05paDZhZTI3LVpwVzU2U3F0dWxUbE85a3pDanpRWC1jUmlSMTdBaUxMdmJlZ3N5MHpUdmxWUzU2QmdZRkJkd1JPX3AwTW1vVnlNWXpRdEdyLXBCbTl4dWNGOTI3VHFMMkh0VFY3bVU3MA?oc=5",
+      "baslik": "CIA Direktörü Ratcliffe, İran'ın petrol ihracatının aralık sonunda duracağını öne sürdü - Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa2JHcmFVY21aT0RnVzVUampVMmNUbkZlVThJdkJuVV9oUlM1aUxwZ08zVUZDcDlUR0FZYzlEUVlQVE5YZzViWU1vajROLVFTM2FCSzdZWHZiQkxtRnZjb1lLdk1LNzlSOU4xVzAyd2NfSlU5MUJKWjVwWVNQTjNVWUV2Y0IyaU84OFhNeVdHS0NqM2xqb3RRUUJMb000ZThHNjJEUUctYm8tM0VreWFVMjVMMmZyY3ZLUnF1dTJCcnd2UQ?oc=5",
       "puan": 2,
       "ilgili_semboller": []
     },
     {
-      "zaman_utc": "2026-12-06T03:55:49.787414+00:00",
-      "yayin_zamani": "Sat, 05 Dec 2026 19:58:58 GMT",
+      "zaman_utc": "2026-12-06T13:21:03.407643+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 05:28:00 GMT",
       "kaynak": "Makro-Jeopolitik",
-      "baslik": "İran, Hürmüz Boğazı'nın doğusunda petrol taşıyan 5 tankerde patlama olduğunu duyurdu - Habertürk",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORVNUWHMtQ0JyX0pVSE5xNXJ3V2syQ1pleFcwbXhMNjFBbUtHaTZWQVhmRktjWXBiU19POGFkc1VZYWlDUTUxQ0Zvb1MwN19qdTIwMWlkWFZOX25senB3RUg5UWlCdWd2bTIzcFBkN1BpMmo2VThzYkxUcDU5YjFKbFBEVHY0TkNPRUlFRnc5NmpJWk1ub3Yya096QnhZR0MwNXFMVEJKODJrbVNHR3NZbjJ0WVNaYnBOSUFMbDFyaFk?oc=5",
+      "baslik": "İran'dan 'izinsiz güzergah' uyarısı: Hürmüz Boğazı'nda 5 petrol tankerinde patlama meydana geldi - Evrensel",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSUVJZUh2c0lla2RQM1g1Z1d0SUN3VEJ5d2IxVy1hdjJSelNkbm9Id2hpS2FaWC01bEJmLWIyc0FjXzdBemxzcjZBRmJ6ZU9XUDFCWkExR3J5MEw2dDA4ZGVqWWhXSGVLTFBvRUx6YVZiREFZS2RuOFUtQnI2YUFKMnlMZ015eWs5cHpfTU9YWmhMQ0E0eTEzYWVlaEo1MldLNmxlYVNjVGM1VnNrYk4xd2pCT2gyN2lsRWdkdjBmTklBa0p1NUdPTzFNa1Q?oc=5",
       "puan": 2,
       "ilgili_semboller": []
     },
     {
-      "zaman_utc": "2026-12-06T03:55:49.787434+00:00",
-      "yayin_zamani": "Sat, 05 Dec 2026 21:04:00 GMT",
+      "zaman_utc": "2026-12-06T13:21:03.407665+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 09:10:48 GMT",
       "kaynak": "Makro-Jeopolitik",
-      "baslik": "Hürmüz Boğazı'nda 5 petrol tankerinde patlama - Ekonomim",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZXAtbVFaZjVvVGVfRVVNam1sQVdzWnJOMHVFODhKWXU4NVVzUGZaUFRsTmhGeG1JM3p0NElqNFZwaVZPcDIxelMydVJZakpWRWx2OWswMnIzeEpyd2VMMXNjNmtWSHd5LXJacDY0WDZQRENDQXVPR0VXZUZFOVNrZWZ1Rl9CLTJuU2c1RE5NQjFGRW8?oc=5",
+      "baslik": "Hürmüz Boğazı’nın doğusunda 5 petrol tankerinde patlama - Yurtsever",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOXZKQzhhY013dTBUSVhmbU0xNE0zSXdqZWFpTFBRZGd0dC03ZkhuUjVvVXd4Zlg3R09VWkEwX1J3S1phQUlkZkRlWDRNaFdjZl9fN2lzUmtfbkcyYTFzZmtpS1VfcTE2TE4tZHlhSzFDNGtaVU1fS2dvUE1LM1hvNnJMNFdEOEU2TmtFUFdiY0xsbWpDQk1v0gGcAUFVX3lxTFBnUGp6UW5MTVk1Qmg0T3hDUHJDaS1LMGVfUk90Vi1fNDczOUEzaThUb1FjMmEyWUxBZ3J2VUk1QTI5NERfN21JTmdiMWE4R1dDN21fZ2tiTFk3YkM1RE5YZmd5bTQtZnRKTVJOWmx0N2lUOHJObFZQcjNpQnloeXdXRFpDa21NM3hrNzNaVExCQTU2Sk5VaVRrTlpSdA?oc=5",
       "puan": 2,
       "ilgili_semboller": []
     },
     {
-      "zaman_utc": "2026-12-06T03:55:49.787477+00:00",
-      "yayin_zamani": "Sat, 05 Dec 2026 20:31:00 GMT",
+      "zaman_utc": "2026-12-06T13:21:03.407709+00:00",
+      "yayin_zamani": "Fri, 04 Dec 2026 22:46:14 GMT",
       "kaynak": "Makro-Jeopolitik",
-      "baslik": "İran duyurdu: Hürmüz Boğazı'nın doğusunda 5 petrol tankerinde patlama - Ege'de Sonsöz",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQmM3MklwWWs3cC1YTng2aU1iRW4xT1JrY1Q5NUo5SGo4OUNuN09EcGprTzhTUk5ZUTlJMGtPLXI2a0RYdFVhWVhhMVl2SGFpWlFjZHZFZXlJZXlxRGRvc1pkT3h5NHkxcTVpVlJfY0dhaXF4NjNPY1lLZ1pDVlhkZnh4cTJhSFEwYTZUbWRRb2RfempBbWtGaDZHdw?oc=5",
+      "baslik": "İran duyurdu… Hürmüz Boğazı’nda petrol tankerinde patlama meydana geldi - Hürriyet",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVVFyNkFVakN1WjZ3LWVuUHZQNUkzZUg0VlQzcjY4cXdWR0R3NVRiNlFLOFZWczA1eU1YbXR5c2c4WUM0eXVxRm4zaUlhS1hMX0xmREF2aTlYVjBzcUx6ZzBObVF4dHZOQW9HVHh4ODd5NG9EOUJaZjRZbDFhN3lrOGxnZ2ZyZUVaeDRWR2tTVm1YSUFIc1FtMVp3REFGNWJoeG5TZWNSNk5zYWd2RURNbEk2bw?oc=5",
       "puan": 2,
       "ilgili_semboller": []
     },
     {
-      "zaman_utc": "2026-12-06T03:55:49.787519+00:00",
-      "yayin_zamani": "Sat, 05 Dec 2026 07:54:37 GMT",
+      "zaman_utc": "2026-12-06T13:21:03.407779+00:00",
+      "yayin_zamani": "Fri, 04 Dec 2026 09:34:05 GMT",
       "kaynak": "Makro-Jeopolitik",
-      "baslik": "Hürmüz Boğazı yakınlarında Amerikan F-16’sı düştü: Petrol piyasaları nasıl tepki verdi? - Para Analiz",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRVE0bVd5QjJFTGZWSTBPTWZ1eUZjQ0NiR0lNYUE1MFlkcEhqZDJPcWh4b0lEdDg0X1MyQ3FUTW52bGFFaURzMTBSM1lUNjdRNGhVQzBpeVVNZlBqLUR5M3M4QXFwZmhuRURIR1FBYWt5a2ljYzljaTZfbkJkSkFxWVNXTF9xeVdobmk2YmtucWRZY3hrMTMtMF9XWGZZQzkwQ1ljZ0F1cml2QXZrVnU3clZrUlFBbzQ?oc=5",
+      "baslik": "İran: Hürmüz Boğazı'nda 3 petrol tankeri deniz mayınlarına çarparak patladı - Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNDd1ZlFlQUwyUkNPRGpHbEFoTXh3dGFnUXpQMTdMMnR3QUFMdnVrN0RfUEhIMHhOWl9McW82YTE3U0pWcl9XcFBVdXBtRUFaVWF0RjdVMC1MbXNfY2lWMHdpa3lGemRzUEZxVlI0SGtfWmhaR01RcEtReXJmMFRCcWF3MG8wUkVvaWNMdkYzTXliYXFGY1JoNF9pa2l2WnhlT0owMEk2dGx1WW9wemhyV2xFQlpLc1lOdDVDSQ?oc=5",
       "puan": 2,
       "ilgili_semboller": []
     },
     {
-      "zaman_utc": "2026-12-06T03:55:49.787537+00:00",
-      "yayin_zamani": "Sat, 05 Dec 2026 20:21:40 GMT",
+      "zaman_utc": "2026-12-06T13:21:03.408146+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 06:11:24 GMT",
       "kaynak": "Makro-Jeopolitik",
-      "baslik": "Hürmüz yangın yeri! 5 petrol tankerinde patlama - CNN Türk",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTWdTMzU5YWd5TnFZcmxWRnRmMFg5bXNoZkpjcGI2NkMzZmFqcmVBYW44QlVaODU3aWNudHJmQ3l6WHhfYTVhOFc1RjdSQ0RIUUF5YzZjUUhyMks3YWMwUUpONGVObHBtRE1SR3JiYmxIZFJrNi1Nbkc3anIzb0lKTEI4ZzZkRzBOYlA3Qw?oc=5",
+      "baslik": "Hürmüz Boğazı'nda 5 petrol tankerinde patlama duyuruldu | Ortadoğu Haberleri - Yeni Şafak",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbGppWElMRWdSVjl1bUdWQVBXa190N1U2eU4tT2k2T29ZRUVOM3Z2b09fcXVwRXFCeWZHMnpReDNtRnVnWFhmYU5YdENyTHl5RmE0eUpna052ZV84U3ItRmQ0VkZtaHJRX05IaTQ1RmJyb202RG1aTGJKcm9uWkxqcUZyTW0zSVVyeFVteTNQeTJjU0ZrWTB0MGNB?oc=5",
       "puan": 2,
       "ilgili_semboller": []
     },
     {
-      "zaman_utc": "2026-12-06T03:55:49.787558+00:00",
-      "yayin_zamani": "Sat, 05 Dec 2026 19:20:43 GMT",
-      "kaynak": "Makro-Jeopolitik",
-      "baslik": "İran duyurdu: Hürmüz'ün doğusunda 5 petrol tankerinde patlama! - Sabah",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOEVoTmdTMWdBR0ttX3R0REZMUUtmS3EtSUlxeGtIcWRUeUp6bS05ekpjTmdqSHdySlJCenVISUVHNmNLR29haHVTbk82bWg5NVFZTkNReU1fS1VRRi15ZHVaV2I2RU9MX3RBeklIa1g2WWozVDZFX1dEMmhLRHIxOVBPNklDbFhLRmxrRkFkMmV3d3NjLU5QZzhwS2xnRE1IOXfSAaIBQVVfeXFMUDhFaE5nUzFnQUdLbV90dERGTFFLZktxLUlJcXhrSHFkVHlKem0tOXpKY05nakh3ckpSQnp1SElFRzZjS0dvYWh1U25PNm1oOTVRWU5DUXlNX0tVUUYteWR1WldiNkVPTF90QXpJSGtYNllqM1Q2RV9XRDJoS0RyMTlQTzZJQ2xYS0Zsa0ZBZDJld3dzYy1OUGc4cEtsZ0RNSDl3?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:49.787583+00:00",
-      "yayin_zamani": "Wed, 02 Dec 2026 09:08:44 GMT",
-      "kaynak": "Makro-Jeopolitik",
-      "baslik": "WSJ: İran, petrolü ABD'nin Hürmüz Boğazı'ndaki ablukasını kara ve deniz yoluyla aşarak ülkeden çıkarıyor - Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU3FIZlh6OHNqX0lubFFKdnZLN0JqMVNjU0ZFVEtKMUVoWGVUZ053MEo0ZlZtU2JkR05TYTFuaUZDV3dGR2dNZkRFUXFLaVlDTTdnNS1RQ3EyQW1icGhEY3hLVzBNT0VQOWhZaTE4NzNiLUlhY09icDNHT3kyNE1MX3ZSQ2h2Vm52OWtJT3FqSkZydEJPUmxLcjlXTE9sWmJ1NDlYSWQ0aWtYdzlvYUF5VWp6YURaaHpwUkJaelhZdU93SWw5by0zTXYyV2J1amhwZ3AxQzV3?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:49.787609+00:00",
-      "yayin_zamani": "Fri, 04 Dec 2026 19:48:50 GMT",
-      "kaynak": "Makro-Jeopolitik",
-      "baslik": "İran Devrim Muhafızları Ordusu: Hürmüz Boğazı'nın doğusunda bir petrol tankerinde patlama meydana geldi - Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONm5UVkN4RGtfTW95WWpmeW1nSlNUQW5zb0hBMjJRLWV3TGYybHF5YkxVOFZJMVB2bXNMdjdHa2ZSRnNxUG9keVlKbWE5aWc1bGR1NDQwMjA0VWtFS2ZwRm9IQVkzc2FvM29xM3hxSzJ4SThodjNHWnZDNWNGQXVTTk11NzM0czl6aU12eGhlQ0toUVpITVM0T1RyRzlMZ01Tc2k5Q3ppazZCRGVjM2lNQlVvT2xaQ1E5cDlPV1FFdXB5cW5sbFVBQXE5X3pYc0t0ZWNVaA?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:49.787631+00:00",
-      "yayin_zamani": "Wed, 02 Dec 2026 12:35:00 GMT",
-      "kaynak": "Makro-Jeopolitik",
-      "baslik": "İran: Hürmüz Boğazı'nda 3. petrol tankeri deniz mayınına çarparak patladı - Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUms3b3ZQZnJaMWNfa0c5V2J6V0U4ZzlXMXFOMG8wOTZUVm54Vm9JVlRRcGtpY0I4WDZleEljeWtPQy1WZkIxbEhlQUlBYmdKUW9MaUJsbk9OUUxMMkZrR3RJUmFRMzU3a0dnUXVNU1VIQWhJVjZmTkFhMjNjQlFLRTJkMkI5blZVSE13dm9HQjJ3WjNIUEhkd3JYeldzUWdKT1FveThydDdJcWVaMnc?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:49.787655+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 08:49:21 GMT",
-      "kaynak": "Makro-Jeopolitik",
-      "baslik": "İran Devrim Muhafızları: Hürmüz Boğazı'nda bir petrol tankeri deniz mayınına çarparak patladı - Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVFNoUnM2WV9Uc2VXRnM2SXN5VldrbVU2RmdseGlEVHh6NHFZcjgzSUV1M1c4WFNxT3hhc3FydmZrRHhucFVlWDNTdU52aVBhNFFYRldIdnl2d3lZcUtzNVRHTTdfUFVDMnc5amZYU0VvVlI3SEJ3RWZwU1ZIaHVtWlZhb184UzVreDcxTGF5blY0LWZEQlYxM1Q2eGw0QzB0RUNOVm5SbGgyZ0F4UENSdG5xU0xoZGZ0R1R3bmI2ZGE4UTFZU3J1Um9B?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:49.787678+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 09:17:00 GMT",
-      "kaynak": "Makro-Jeopolitik",
-      "baslik": "İran: Hürmüz Boğazı'nın güneyinde bir petrol tankeri deniz mayınına çarparak patladı - TRT Haber",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdmlHY3FHNTRONDVBa1dqMzFPOHB3UVpvSG55Qjg3VlBGYXBCekhpQjdmY0hZWDlLRTlkR2JpM3FsUFdTV3hoTWk3QUktV212Z1lsaDY5ZnNhZWFxOEdYRDNEZ1Y2bXVQWHlKNXVCeUxxRVhRb2tjZHI3cnJmbG1WcS1IMVBGZkxnNDI5bk1TbHdONHJPY0U2TkN4ZjNlNFZDcXhWbEtYVFp4MUF5Wl8zTlQwa2lkRm8zdVhMczNiMkpPUXNNWWRQemdRSQ?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:49.787738+00:00",
-      "yayin_zamani": "Wed, 02 Dec 2026 07:41:15 GMT",
-      "kaynak": "Makro-Jeopolitik",
-      "baslik": "İran: Hürmüz Boğazı'nda 2 petrol tankeri deniz mayınlarına çarparak patladı - Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT3BGcWVGMDFLV0RaQ09YN1RVMlpmMXUzc1NyU24tOE9VMHJFOWpNX2phbFJ0MkRqLW5DRVIybFphSTZ5Yk52V3QyMFNMVFhMYWc4YThGMUFqSGJtd1picUN0b2xPbHU0RHYtSmYybVRSTWV2ZTZFcTY3eldLVWNCSUk2dVhOV21SOHpHdXRjYjFUYUR3bERSMm9zWjYyX3BrLXJhbFpCeFNuZGZIdi1J?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:49.787761+00:00",
-      "yayin_zamani": "Tue, 01 Dec 2026 11:04:21 GMT",
-      "kaynak": "Makro-Jeopolitik",
-      "baslik": "İran, Hürmüz Boğazı'nda üçüncü petrol tankerinin mayına çarparak patladığını duyurdu - Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRXpQZDZmbEgwWTA2Sm1sVkc0b2t4dE9BNi1yQ3NsQ2Z5c2dXZzlwbGNKNkVQa0dKeFdwVnVQZmlKZmlVNnRoc0UtU2lma3I3dHNHN2J2QzNYSFIxbHdobUVyZzVEQ05sdGdNc0x5NkxzaXczOTNwRmlEaUdpampTYXhCVlgzQ3dCcUdVQ2hGejVsaEdzd0VHbTVhQndiUk1oVmZKUnVOdDVJN3FyQU8zUGtXNjZUMVR0eW1BUXRn?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:49.787780+00:00",
-      "yayin_zamani": "Sat, 05 Dec 2026 19:48:00 GMT",
-      "kaynak": "Makro-Jeopolitik",
-      "baslik": "Hürmüz Boğazı'nda 5 petrol tankerinde patlama - Haberci TV",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NZEFrcE9fYkViZjFyZmNNRzJMRDdXLW8tcWVaN2gzZmtkaXlUNWtQMllKdFJvZWhURldSTmlXRnFReFhMeTlGeHdZNXpFZDRUcTEwZmpyRUpaWnR3WFBtNHV2eTRWalJzZVNvQVBmampDSTk2YThJX0hlWjgxdw?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:49.787801+00:00",
-      "yayin_zamani": "Tue, 01 Dec 2026 17:12:07 GMT",
-      "kaynak": "Makro-Jeopolitik",
-      "baslik": "İran'dan ABD'ye Hürmüz resti: Biz petrol ihraç edemiyorsak hiç kimse edememeli - CNBC-e",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRGZSOVQ2QUE5R2w4MHl5TnlHWEpva0FGNm1lb1ZxSWZsdUdkS0VXajRtVGE4dzB2T2RJbFFGbFNWdXVkNzc1OXNaRDhzaldacG9Ca3pXZE5fQ1VxRnRqSnpSNDVRQlJLQ1NpcGZseGpKNUx2N3ZNQnFmZkNhWWtmam5pVkp3UWZneUtLRzlNN184dEJYc3hDQTctYjRDSGF4UEhPSW80SlZzbHBEVDZXaQ?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:49.787837+00:00",
-      "yayin_zamani": "Wed, 02 Dec 2026 08:20:37 GMT",
-      "kaynak": "Makro-Jeopolitik",
-      "baslik": "WSJ: İran, petrolü ABD'nin Hürmüz ablukasını kara ve deniz yoluyla aşarak ülkeden çıkarıyor - Doviz.com",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM3Z3OFE0Z01FaG9PNnNobDBkeHJaZVhLekpNdlVjb2Y2RGhsUWtmYi11ejJmSlhlVU5JM2VzSEFQcVF4S0F4aHBzYkJoMGVRdnVpZFpfWFpQemQ5M0l5NUJsd0dPajhWYjdyUHpfM3JMMzFEX2ZLUmc2b1ktcGpESHgyNEhWcHo3RWx6RFAwZ0U2ay03a1pfaTRMNk5pdTBXOURSanUtdFlEVTRhSERsbTZiMklyWHFCMVpwTG1WYVVSZXBkMF90R0I1a3NPWkdWd2tfMEdIQXNaZ9IB2gFBVV95cUxQM3Z3OFE0Z01FaG9PNnNobDBkeHJaZVhLekpNdlVjb2Y2RGhsUWtmYi11ejJmSlhlVU5JM2VzSEFQcVF4S0F4aHBzYkJoMGVRdnVpZFpfWFpQemQ5M0l5NUJsd0dPajhWYjdyUHpfM3JMMzFEX2ZLUmc2b1ktcGpESHgyNEhWcHo3RWx6RFAwZ0U2ay03a1pfaTRMNk5pdTBXOURSanUtdFlEVTRhSERsbTZiMklyWHFCMVpwTG1WYVVSZXBkMF90R0I1a3NPWkdWd2tfMEdIQXNaZw?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:49.787864+00:00",
-      "yayin_zamani": "Fri, 04 Dec 2026 19:40:10 GMT",
-      "kaynak": "Makro-Jeopolitik",
-      "baslik": "İran: Hürmüz Boğazı’nın doğusunda ham petrol transferi yapan petrol tankerinde patlama meydana geldi - Canlı Gaste",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSzRpUE9VYzlyWmh6WndzM205WWt6b2hzSGVGRUJGTUU0MlVEWTVMd1ZOMnhfMElRb0ZzdThESEFQV2h6eUw2ajQ4Wnk2NlRTakdpQ2MwQjc1VEpjOHh1WDFyYmJXZTBmSmJFMUlFUy1taE8xV1A0TGdobW9IbXk5RlMyNlJlczd3b29kNEVsZ3lXOHVUa2NtN0lhWHRCckJ0LV9wS0Z2eHJ0U0pBVm9WLVJQU3M4Uk12MUdkQUhJbU9QTGpCaHdrdVFwRVVDRUk?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:50.901163+00:00",
-      "yayin_zamani": "Sat, 05 Dec 2026 09:32:00 GMT",
+      "zaman_utc": "2026-12-06T13:21:04.448997+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 11:35:10 GMT",
       "kaynak": "Makro-Fed",
-      "baslik": "Küresel piyasalar Fed'in faiz kararına odaklandı - TRT Haber",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFRuZTlFSWZVNjVUbUlEZnBVZzg2Nk9HajVrQ0d0SkZLR3pWZVY4Ql9Rc2lZdWJxMm54SHo2dHJWS3E3Zm53WFZyTzZwSjBTcVg0dUV0VkNPWGdFS1Z2M0F5eTlWdVdZTXVwM2tZVFlYTTBTUlZSajhqZ0Q5d1h3RG1UT2NLWllGc0loOTRUTV9GMHVRNjE2SzR4VXhjdTA?oc=5",
+      "baslik": "Robin Brooks’tan Fed’e sert eleştiri: Faiz artırımları büyük hata - Paratic Haber",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeFR4YWk2bEM1YUdHU01yMEVwSWtZTDdtek5YTl82cDc5c2tNYjFhbHg5WFhOdThhdnhrWlIzRzgyVXczT1pENi10MktCZlp0S0tod1B5QXkyc2R0d1NDVUUwSnlOSWNmM2NFR2Nmc0p4NEt5U2drNGkwa2tXNlJ3TldkRVUwakdScEpR?oc=5",
       "puan": 2,
       "ilgili_semboller": []
     },
     {
-      "zaman_utc": "2026-12-06T03:55:50.901190+00:00",
-      "yayin_zamani": "Sat, 05 Dec 2026 08:17:16 GMT",
+      "zaman_utc": "2026-12-06T13:21:04.449050+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 13:00:18 GMT",
       "kaynak": "Makro-Fed",
-      "baslik": "Fed'in faiz artıracağı tahminleri ağırlıkta - Bloomberght",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDNjBhTjJ6bWIzZXBnbHhXUnlSZXpDd3JmV29WajBGdkNOblN6QVdyWXFBZFFNNWtjV2h5RjFKR3BaRWtETUZMTktSdUpra3diR1VvM0oyQWhpWjFlYThUWUVMR0pBS2lobzJxRnBiZ25Sdw?oc=5",
+      "baslik": "MUFG yapay zekayla merkez bankalarını analiz etti: Faiz artırımı sinyalleri güçleniyor - Foreks.com",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTDRTdTdUX2pRVno5cUVsYUZsMFhiUGN5UThsblNrdHFCMHVnaXgyblhwcnYxZDlhU1FWekcyRmpGVTZpMGQ3WU5KakxsdlltajBDSExHT0xkXzZicWRKTkRRUEt2bEhjV3daMm1oSkgteE9URXdJMFJWdTdVU0d6MERLQmc0Wldyc0RIcldTandSSHpZOVlfM1AxQy0zUkQ1cEluaEJXeFU2ck8xUERKbnRIalpZQm14ZW5GSjNMMzg4ZGotMFVOc1BMNTJEdnpJeVU5cWY5TUZGX1NRYzBoS2UwalIzYm55S05MSEpMaEtqNTFfN24tdy1B?oc=5",
       "puan": 2,
       "ilgili_semboller": []
     },
     {
-      "zaman_utc": "2026-12-06T03:55:50.901254+00:00",
-      "yayin_zamani": "Fri, 04 Dec 2026 16:01:54 GMT",
+      "zaman_utc": "2026-12-06T13:21:04.449143+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 07:12:10 GMT",
       "kaynak": "Makro-Fed",
-      "baslik": "ABD'de Fed'in faiz hesaplarını değiştirebilecek veri - NTV Haber",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDFZVjA4aFg1QzdYMFRvVktBU0lnNjdQVkozT2V5YkVNVUloWWxRQkRhVlBUOXpxUGk1YmpYTFRMdVFxVkFTRHVVdlN3OEtja1VkWGZmVDhDYThSRktfcVdXcDRSWE90VW5KSklqU2sxV0FTNkpKSnYxc29JRTFWcVhFbUVrSWhZRUZ4MFAzNHFGWE0?oc=5",
+      "baslik": "Wall Street’te kritik hafta: Fed, borsaların kırılgan toparlanmasını tehdit ediyor - Para Analiz",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ2JsUVdCdDRxOWpDclZGWnhJQXdaMjN6WmlaMWZ6OEtxSUdQNnFkVjAyVlZ6NkZKQXlKZ1N6RmYwdlB3QWs5NHJFZ1VpZjdBSG9lRzZ1cVhDenFKLV9KU01uT2xidDBQU0c5OFZweVdyWlZMWnI2NldvNWpxYlp1QW1sakJubWxSMTRtVTduQlFiamlhY2hyV0xmNlVWUjRWUEhnS3dmNW0yLUdIYm9QZnQtZk9NZw?oc=5",
       "puan": 2,
       "ilgili_semboller": []
     },
     {
-      "zaman_utc": "2026-12-06T03:55:50.901276+00:00",
-      "yayin_zamani": "Sat, 05 Dec 2026 11:18:00 GMT",
+      "zaman_utc": "2026-12-06T13:21:04.449222+00:00",
+      "yayin_zamani": "Sun, 06 Dec 2026 05:58:44 GMT",
       "kaynak": "Makro-Fed",
-      "baslik": "Fed'in faiz artıracağı tahminleri güçlendi: ABD'de istihdam verileri beklentileri değiştirmedi - Ekonomim",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOWpfNHI3REVzY1BHQTBQOHNDWWlwS2lHR0lkMTVZWndMd3ZqdzY4YkJSbm8wX1FmbUpUdFRKaTd2TXpIWTE3S3F1SkdSai14SnhNSkQtUWU3XzN3aWFkQmtUaENqWk9yT0VNdHE0anNsYjRTcWVpdi1wUHNENXI4OUZhbndjUFRjSGZYbkJreDZPSWZnZzlIVEdVcnBzR202SU9TX3pLZVRtWHFiUWRDcGpGSm8wMGZ6RV9NaG52clkwOG5mQkJjR1RLb1lOYjlfUUpNODhrb085MEFJUlN3?oc=5",
+      "baslik": "Altın fiyatlarında sert toparlanma: Yükselişin yönünü Fed ve ABD enflasyonu belirleyecek - Herbir Emlak",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaVRxWnhvTTRyaXpySDFuMm16LUQyUDZZanRxbG45Yl9DbzNraXRlMXJyZWRtSkhMM2NvX05HbHVEcWlKelJVNlRuT1F3NTJla2RNWnVLazRJV3lQRGdiWnltWWdmM0NIblNCYllUTFRWTl9GUm5xMFRndkhKemZEblgwMkFwRU5fVlNvYUlYSTBCSU1RSDBMRmlkdV9xaUdmMkRYNjZlb1lpRVlNamRJQndVWHdSY0NmaDEyVkJTOA?oc=5",
       "puan": 2,
       "ilgili_semboller": []
     },
     {
-      "zaman_utc": "2026-12-06T03:55:50.901315+00:00",
-      "yayin_zamani": "Sat, 05 Dec 2026 10:30:00 GMT",
+      "zaman_utc": "2026-12-06T13:21:04.449244+00:00",
+      "yayin_zamani": "Sat, 05 Dec 2026 14:18:14 GMT",
       "kaynak": "Makro-Fed",
-      "baslik": "Küresel piyasalarda gözler Fed'in faiz kararında - Kibris Gerçek",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSDQzMVdXTEtXam1VLVM1QnVjOGxMZFpPOGMtZnRSWVBVVTgyMFhFcWFrbU1UZDJkNFI2MGFSS05oSjZNTDFvQlhickppQWVmdDcxdjJVWWpqMnl1cjllTzRIT1VpZE1Ld0Vhdjk0NWM2MzdoczV5VjdzVWhPajBaNFFB?oc=5",
+      "baslik": "Piyasalarda gözler faiz kararlarına çevrildi: Fed ve Merkez Bankası ne yapacak? - İstanbul Ticaret Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcWZUMFZfcE9MRmRKTWpZcFJzNGdEQ2FUY29IMldfZUQwU0ZJLW05ZG12Nkt5S0I4dkVxNUpzMnlYb3F4djh1MFhqc0JTdWZwVUZIWUpscjZENk92S3laaHNEYkQ3b3gzenVqMTBFVVk1eWxQY0s3RWxfNFNqbnhUY09CSmRHLWZnRHhzNUFEbmF3cnowakdjSVAxOTg0SlRta1ZJUm43bWZUVm82cmVjZGo4dw?oc=5",
       "puan": 2,
       "ilgili_semboller": []
     },
     {
-      "zaman_utc": "2026-12-06T03:55:50.901356+00:00",
-      "yayin_zamani": "Fri, 04 Dec 2026 13:56:58 GMT",
+      "zaman_utc": "2026-12-06T13:21:04.449425+00:00",
+      "yayin_zamani": "Fri, 04 Dec 2026 14:59:58 GMT",
       "kaynak": "Makro-Fed",
-      "baslik": "Zayıf ABD istihdam verisi Fed’i nasıl etkileyecek? 2027 planı değişebilir - Paratic Haber",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNkhxU3A4eHduWFpYTEt1TXpuTnF5NlBQbE11YXNlck5tYkMtbFFVVWFaYW5aSXBsdnJvMnMwWWFvNWxPcEZoMjVGUGp2YzQxTS05V1hzc3paQm5VUnYtNGx5bUVSV3hydGRjaWR0N09RdzZYdGtzY1kxeFN5bDQyVjFuQmwxNUZnV1ZrM2hncHQwX3pTLVhn?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:50.901388+00:00",
-      "yayin_zamani": "Sun, 06 Dec 2026 02:06:14 GMT",
-      "kaynak": "Makro-Fed",
-      "baslik": "Altın fiyatları güçlü bir şekilde toparlandı, iyimserlik geri döndü, ancak yatırımcılar Fed'in faiz oranı kararı öncesinde bölünmüş durumdaydı. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSE1wb3J4NUFCMU1LcTktajRQZ296YUxRY0pPOV9jTkZINEtGRDBMWGplal9IZXlXRF9rVWFMUXRFYU0yQzF0N0I3QkZWMFdGZ0tONjc5M0VZRk5NNDlLQlBqQzlMRDc2Z3dDLVg2NmhENlVoTll5OExjVkpSaHE2MWs2T2VwTFUzSWhnbWtCLS0xeXJtU1pUX3N4VmhOaW8tUk9hWUJWQmZZRThEbWlxYmpJUzdJeU1GOElBVklTSWhydWNk?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:50.901409+00:00",
-      "yayin_zamani": "Fri, 04 Dec 2026 13:25:53 GMT",
-      "kaynak": "Makro-Fed",
-      "baslik": "Fed'in faiz kararı öncesinde dolarda iki senaryo: Euro 1,08'in altına gerileyebilir - Foreks.com",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPaFlKVlpKZ3BrdW5ic1VORW04Sm10cEhtUnhJa3NGQUxGN3lDTkhCdTBBYXprV3JFeURudGVGVnR1b1B6d3dya0hvYk5EdjdzZ25qU19fNmhjbzBwNENINFhTS3FXQ2NleVlJaWF6R2x5My1XU1Y0SnBuc0l1b2EyNGZJa01HelBIQlV5NzR0RGRreFZFRTlqcktyMVhJdEdGTmxxeXRNdzRLUW54WTNqTEYtd0xhYnN0aWxTNkM1MWdxRzhybnIxbjJ5VG5tY19xajd6akcwRWVsbldtWldWOUMxNnRWMHRyNVU1emY0bDNsbWc0R1E?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:50.901431+00:00",
-      "yayin_zamani": "Fri, 04 Dec 2026 13:58:48 GMT",
-      "kaynak": "Makro-Fed",
-      "baslik": "ABD istihdam şokunun ardından Japon Yeni yükseliyor, ancak Fed faiz artırımı beklentileri yükselişi sınırlayabilir - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0OGwyNnV0Z0J1b3prMDlpaDB1NHlZTFpFWVJhaHNqTVB3SjhmeEgtcUNCd3pBcUR2dDM5ZkY1RzE5N09OejNjVHZUWkk2T19ya25xdFFiN2NYTWhnZlJXUEtHTXBFOUl1WkE?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:50.901454+00:00",
-      "yayin_zamani": "Sat, 05 Dec 2026 08:45:00 GMT",
-      "kaynak": "Makro-Fed",
-      "baslik": "ABD istihdamında sürpriz fren: Fed'in faiz planı değişecek mi? - Ekonomim",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSmNER3BMSHNLbllzRnZYOW94cDh6aHpaMnlvU3dCd2I4Z1RmY1o3YlRDVWdxSXBmTzhWQjFLRFNHbUZFWmc3TUd2dWE1ZzNFLW9VVEx2YnY4ODhaVUp1Mmc4TjdvVjdsb3ZVTUF2WWpaRkVIOFFHVjR6djhJbFUtWmZRV0FVaU5VakNVMjVfTDNGdmFrWDlod1F4ZUhubi1lR1JFQTlwM1VBQjRmYVlFRjNwaFA?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:50.901474+00:00",
-      "yayin_zamani": "Sat, 05 Dec 2026 11:54:06 GMT",
-      "kaynak": "Makro-Fed",
-      "baslik": "ABD'de istihdam sürprizi: Fed'in faiz kararı öncesi belirsizlik arttı - İstanbul Ticaret Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWDV5dzZnUHVaQlBiMjJaUEhxM2R1eldSUUJMRTVWVnNMMlNZQWtIRjV5dWxQYVdnd09wU0hNaVpxd3RrYnh3UGFsUDFCaGwxYWxWdDBpSFhad0ZHQUVMUzJEWlRLM3Y2ZWNQcTZRb0FhUUhxem1UUW5HOE9iTVA4VXpjdTBrcUtFYWpHaGdIYTllWkRfSTFrV0NvSGQ5MG00aDJHeA?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:50.901492+00:00",
-      "yayin_zamani": "Fri, 04 Dec 2026 14:02:56 GMT",
-      "kaynak": "Makro-Fed",
-      "baslik": "Natixis: Zayıf istihdam raporu Fed'i faiz artırımından vazgeçirmeyecek - Foreks.com",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSjJBWlhjZzJfSFZMVWNEdDZTNm9GWjVlU2RFeENJWlY4UXJaYlN6aGViMkZuVUdHdHVISzBHVi10OFhYc1N2N0o4dV9zeFFxc0FyUXVTTzJTcHhJVkQtS1RVT21VS2lwbXo5dUtqSEFvX2MyQWU1VUNJZVpDc181ZjB5NjU0cVdlbG4zcHlXd25tZUFKVUVyNG41M0pCNjYwcnpmRFZmZGRmT2l3djlEckhJVmNtYlpwQzJ2bUN0a3VtQnZVa090Z3lyYWxlX2szTW5xWWhKQ0hVNi1MSFVxUEI4UXY?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:50.901512+00:00",
-      "yayin_zamani": "Sat, 05 Dec 2026 07:24:00 GMT",
-      "kaynak": "Makro-Fed",
-      "baslik": "Goldman Sachs'tan Fed tahmini: Zayıf istihdam verisi faiz artırımlarını durdurmayacak - Ekonomim",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOT3c5eHVQZzh5T1RLRC02MFNxZFh6bHBtZWgzNElianZ1QURCY0U3UlRsYmtjd1VWdERjSzFVSTNTNldlLThiNUdBM3pTTlNjZzk1QWpGdEhsWE5TODd4NFJLS3dBd0VYb0lYNVRjS0RHNTNudGo0dmJCU1BGclhBTUNsSnJmR210b2tjLUQ1UUVjeUttVl8wa0VEblpTYUQwX2JkVHZkWVdVVmF4dzM2MGJSeHR6Y2hYYmlJM2FpU2VwMlZUSGNROWJQRW9nRE1ZdW9aOA?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:50.901532+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 07:51:28 GMT",
-      "kaynak": "Makro-Fed",
-      "baslik": "Dolar 21 ayın zirvesinde: Fed'in 50 baz puanlık faiz artışı ihtimali güçleniyor - Foreks.com",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRXRTR1p3NTZDNVFoSmVfMEdmV0NOb2lQS3k1TGpZZjl6SVZKVHRmXzlPYlVYVXRINFRVTnFzOTlycWlqZldzZVhlVGFfNXNYTHpuZGk3a2IyMGtZemN4cWZ5VFVxLUM1dldGaDBocVJodmd4MXJ2SkM3SGtiOHUwT1VzaHFZb3EyOHBuSmxlTzQ2VUxQSkUxQ0F5WkRmV2YtbC1CdFd1MGVzQ1F3Z19vUnJCQUtUTlBjb0JoVU16bmtoX0Nad2tJa0pUNmcwY0NnMTc3LVlxSExIbmhwM0loMHRMZldDdnhqeDFNWGpvdFQ?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:50.901550+00:00",
-      "yayin_zamani": "Sat, 05 Dec 2026 08:31:05 GMT",
-      "kaynak": "Makro-Fed",
-      "baslik": "Fed Faiz Kararı Öncesi ABD İstihdam Verileri Ve Piyasa Etkisi - Finans Hattı",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY0EwSFZHeFZha1BwMlJ0MklrUVF0NXlHRXJLVzJUeGM3VWFJTmlZUzJYOG9zWWJCMDM1R09malM4blRBMzR6cmluYTQ3SzBNUk1uWmhkUENySzlObHlCWEI1Y00xa19SLTd0UjBpQ256Xy1BbU54bTRfd2VIOHVkaWhzVHh2d3V5WEE?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:50.901574+00:00",
-      "yayin_zamani": "Fri, 04 Dec 2026 04:37:00 GMT",
-      "kaynak": "Makro-Fed",
-      "baslik": "Altın, Fed faiz indirimi beklentileri ve İran risklerinin ABD NFP öncesinde USD'yi desteklemesiyle 3.700$ seviyesinin altında zayıflıyor - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwSlhUOTVSNDdKOGZFcUxLTWZBWnRBN3JoNUU5cUVnQnlWLXkzd3BmazhtRVVLZTYtSWtfaWJNTkxqNWNGVG1leXVmZlJGNVlvVDhjSTAxdUExX1VNSUN6R09fQW9md0tp?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:50.901594+00:00",
-      "yayin_zamani": "Sat, 05 Dec 2026 03:25:02 GMT",
-      "kaynak": "Makro-Fed",
-      "baslik": "İşgücü piyasası \"endişe verici derecede\" kötüleşirse Fed faiz oranlarını artıracak mı? - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSkFLbVlldkRJamVfYmdfU2FVaGN3am1zUEFfQVlOU2NqZXdYcmRnU0FqNXRLanl4MnRKeWdGQ0ZUaUxCNi12YkMyVjQ2aG4tLWdkQVFxajJTdWs2MTNubWFnbmtrekY0eGJUSE1Hd2d6aEgtNTI2Qi1LdFlGWXhxMVg0Z1ZsWTFwUlQ5cTltSmtyTWtl?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:52.053112+00:00",
-      "yayin_zamani": "Wed, 02 Dec 2026 15:13:33 GMT",
-      "kaynak": "Makro-TUIK",
-      "baslik": "Kasım ayı enflasyonu TÜİK’e göre %30,08; ENAG’a göre %44,57 - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tNDZseVpsNjBaVXJoa0t1cFJDUldScHRTcWRBZFY0U3E0M2p0UjIxSmJzV0gwZXNtdU9NMkpEaUNsdjdLWk9iVFB0Y3JBZ25KLW1zSkFaZlZvU29WQ1HSAWNBVV95cUxPZDZFRGdVVjQ4YkpGdjRkSTJJTWRvRkI1WXpqNWlYR0IyLUhGbTdDMjkxbFhjclNJYS1wbmx6LTRUOUc1RWJyU0s0WUh1bGJCMW1STW9FYXpRdG5zcGZRcFYwVEU?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:52.053149+00:00",
-      "yayin_zamani": "Fri, 04 Dec 2026 14:37:42 GMT",
-      "kaynak": "Makro-TUIK",
-      "baslik": "KASIM AYI ENFLASYON ORANI: TÜİK Kasım Enflasyon Rakamları Açıklandı Mı? Kasım Enflasyon Oranı Ne Oldu? Aralık Ayı Kira Artış Oranı Ne Oldu? - CNN Türk",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOeDdUbHVGTzdob3dTYVFBQ3JIQmhMSm9DT3dJQVJKOGUzRnpIZlAtN2ZUYlpCUTJYYzhKUVBxNWxWSkI2R2Z5bFE4clUyamE5T2d2Y0twbEZpN2pkX3QtVks1SXdVR0xVM0RDSnQ3UVREY0hNc0Y1STFkVWl0N2NjeFk4VUk1MzVZOE9OTmVUNVdJXzlOUGJWeUxzaWRic2w2cFByNGgzaktycElmeEJ0cU9aek5iMG5VRktuLUVEOXNDanFzMHVqZGkxNy1kOF8zcXNiVjRpNV84YkxVY1dEVGZUeXBpTDQwLVptbXVZZmlUQk5qSmpXeXRnX2NKNk05V1J4LWl3?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:52.053173+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 12:54:27 GMT",
-      "kaynak": "Makro-TUIK",
-      "baslik": "KASIM AYI ENFLASYON ORANI 2026 AÇIKLANDI! Kasım enflasyon oranı yüzde kaç oldu? TEFE-TÜFE verileri - Uzmanpara",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNcjZySEw3N0RTd0gxcHpOMFFmUXIwa2FiVDlZV0pDdzF5MVhFbUxsenlhWmdPM2g3a2M4MUpXM1dUMFByQ0JHdXZOdGdOeEwzajJMWThRWHpubVEtUVRvUE5NblZGWVJ0NXJQaDM1QkZKUG1jMXJCQlVnSVdBTjlEa2hXb19kbVJTR044Nk50MTRmcGEyOE5zazVBOUdmeHJaNlNjdnBZZHlreW9UUS1CQURwMzZqcFd1U0ZReXJyS3F1bEJYOERYWjlMMUplbnJ0NHVvWFJOZVlWZjVVWW4tY0dvMGVJT0JkQ2ZabklreXh4cDloV1VQdGNObU9xa1JTY1NqX3RB?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:52.053215+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 07:04:51 GMT",
-      "kaynak": "Makro-TUIK",
-      "baslik": "🚨 Son Dakika 📊 TÜİK Kasım ayı enflasyon rakamlarını açıkladı. Aylık enflasyon yüzde 1,11 olarak açıklanırken yıllık enflasyon yüzde 30,08 oldu. - Instagram",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HclhXZ0hkNVkwdWpDUWtoS29xdU5zUURjWjl2Tm9NSHlyZEVxYlFscGk0aXlZWU1ocDJRbGpGcC1DclZOaU5fTjhGNEpLbkNNU3c?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:52.053240+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 06:59:33 GMT",
-      "kaynak": "Makro-TUIK",
-      "baslik": "SON DAKİKA: Kasım 2026 enflasyon oranı açıklandı! TÜİK enflasyon yüzde kaç oldu? 5 aylık tablo netleşti - İstanbul Ticaret Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORS1wcmdENk9BUTZVbGs0a1BCUjMzM1lHcm1IbE5XbE1JdlhvU2xFRE5NWkplY0hUOHo1d3pPLW16UDBCbVdEaWlWX0kwU2NfY2htRzRaWmpzNno3c21jLW5URW96aGp2bmZ2N2NwTjR3MG1hUHNBRDAyUTZ2LUJUbmxHVkhBY0E0d2loTnN2d19haE5ra0tNUmJkUURJOVgtQUtDVTREblg1LVp3WHBLZDNUbFpxczdmaVQ4aW9SUVpFVEk0N3hfdzFVb001LTlYMEE?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:52.053269+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 15:04:44 GMT",
-      "kaynak": "Makro-TUIK",
-      "baslik": "ENFLASYON ORANLARI KASIM 2026 BELLİ OLDU || Aralık ayı enflasyonu yüzde kaç oldu? TÜİK enflasyon (TÜFE) rakamları ne kadar oldu? Maaş zammında kritik veriler... - Bigpara",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxONW1OVlBYTGxtRmtlVTljcUlwRGNLb3dSTVBXbmVNb2s0WEdFcWpOODRxRnl2eG5YMEo5cnh1ZHRDUElWcDZ5RzZxODROMXBrZ3FoLXhQS19JbUY5dlJuXzQ0MjJZNHl5VF85amctbGVTWE96US1IbUJaMGU4bWVtS041cHRISVVMWWZDSmR2cTVpeFJQWndjVFBrTWsxdk8wT1JMdVlxTnJSaXp2ZkJ2NlZhLXVMRkR0N29lMWotdWlvb01HM0gzWUZKMmRubDlsby1MWm5XV1VKRFpYMGpWaXFKZHNjSlBZTFJOWXBvWWRZSWR4ZkZrdTVma3ZrNUY1c2MtZ09mMEQ?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:52.053287+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 10:06:01 GMT",
-      "kaynak": "Makro-TUIK",
-      "baslik": "Enflasyon rakamları açıklandı - Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtSjBUdmE1Y1lyMjdvQUZ6M3hVQzlTQjJOMlplTUZqZkhDS01fQktVbjNVazJ5MWV3eWVvNmFuOGU5Q3VTeFMxc2l4c1BLZW4xZ1dKX1Z1S0tmd1BpalJ5SWVVTzFuM1RzR3Q1NzVGWGVmZzRUS2cxekZ3?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:52.053303+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 07:00:00 GMT",
-      "kaynak": "Makro-TUIK",
-      "baslik": "Kasım enflasyonu açıklandı - TRT Haber",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNlE5RWtPUVJIMkVXNlRFZXJWMmU4T0h0ZjRIcEVaQ01rSnFfTGI0YUdCZmdsVnJpcXVsSFBtNEZlVGFXSTVmcC12WU9MVE1Pc2o3a3MySzRkWGZCdEdNNUZVNTN0ZTNoY0x2TXoxNlVBQWxUWkhrckxieWZKb1gzbUYyVQ?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:52.053320+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 08:18:29 GMT",
-      "kaynak": "Makro-TUIK",
-      "baslik": "Kasım ayı enflasyon verisi açıklandı - Bloomberght",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hSFBaem16b2xyTW9yaExzcTI2VHgwZXVoQmI3RVFYd0pmUGNVaEs5RFVub0ZqRmhteW5zcTJLTmNUZU1YOV94ZDRWZXFaRnh3NkJ1QW91R3AwekNPOEpnZUIxZ3ZvQlZUR1o5Z3BXa2RGdWdzU2Z2emVFNlA?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:52.053345+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 06:18:00 GMT",
-      "kaynak": "Makro-TUIK",
-      "baslik": "KASIM AYI ENFLASYON ORANLARI AÇIKLANDI 2026! TÜİK kasım ayı enflasyon oranı yüzde kaç oldu? İşte aylık ve yıllık enflasyon rakamları - Gazete Vatan",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOUEF6SnBzS1RfM0NQYzltcnRKSlhBNTBwSFpnSkR6YWZKZmFlc080eGltbG1vcTgtRnZmeDVaMU1TUjFMb3RLelowRzRUNmI4dXN3OVF3WkppSjZVZjBrYWhuc1o1S3RzZGNDUVY3NVhoeVRNSEtIYXh0bTVuV0hLbFdQMkc0ZlpPTi1kUUt4X2poS1FwcWh1ZXFWQ2pOM2NuLTZTSWZsaHlkT0h1R2FFbWpYUVVORHQ1Zm5TRzE1RHdfdFZxTW5RNDJQLTZTNG53Nl9YRHNLRFkwQkdyYThQMlRmcVFNN1VvVnpUa1pUZ09MMlRRVHZVRUZSWGRkLXRzeTdR?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:52.053366+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 08:10:00 GMT",
-      "kaynak": "Makro-TUIK",
-      "baslik": "2026 Kasım Ayı Enflasyon Oranı Yüzde Kaç Oldu? TÜİK Kasım Enflasyonu Açıklandı - BirGün Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVEhZZTAxVDN4M0M5REVwREItSlhZNlVyblVjYUdFUmNvcHU5SWEyQ0ZYNGVwcUt3QmlNQWFWcW9nZ0g5X2dnQ3lmRVN5YUE0aWJyd20yajV5bFc4eHhPUkhUeW1YeDNzNWx5djZGbk1lRVJkWmdTZ2M2SDllb0FzS0pfU1RZeGtkbEExZGlYZnBEMHpBekZPLUpRTEV0dGI3YkM5NnFuVGtsV1dCMEpOSEs4WQ?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:52.053385+00:00",
-      "yayin_zamani": "Thu, 03 Dec 2026 06:30:09 GMT",
-      "kaynak": "Makro-TUIK",
-      "baslik": "2026 kasım enflasyonu açıklandı! TÜİK aylık ve yıllık rakamları duyurdu - A Haber",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUlBLalBEblZDSENsRUZoWWJfb2d3NkRaSDRBUDFJVl9aTE05ZnBLRnNOM2FHT0g0RXRuM3hHY2ltWENkV0t4RUZERk8xc3JJaXloVHFUajJpbGstUXhWcl93YXIyV0ZNOGwxUnlQbU9FcmRPaWE5cko3TmdBaGZzanlCMkFacGoxbWpFZFdqMUJaWmo3?oc=5",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-06T03:55:52.053402+00:00",
-      "yayin_zamani": "Fri, 04 Dec 2026 07:56:21 GMT",
-      "kaynak": "Makro-TUIK",
-      "baslik": "Enflasyon Rakamları (Kasım 2026) Açıklandı - Branding Türkiye",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CWkJPclM4M3AwTjFlQmhUVkRWVEphbnV5V3h4M05jTUdDRTFzSHZUaHdUdTNpeVR2VUtjRnR3OXhZWlZtU0lZcWdYMTZxeF9uTUszQmJDVTJDdnpSUHozLXE3djJjOGxsWDhRNEk0c08yUTVDTElkVVlidHV4UQ?oc=5",
+      "baslik": "Goldman Sachs: Fed, aralık ayının ardından ocak veya martta yeniden faiz artırabilir - Foreks.com",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQXpoSmtKZ1gwMVZvM0NRZFNjX01wYVFvNnJfai1IanQtWWRCTndQS0hzclc3NzVRMVhOUWl0elEzSUdEMGxLbFpHNGh5MkFUWUNqX256MGZtSVlRMXEzMldMb0owNlpRUGJSdVJhMTdqWUhvcXpIWUxEMk1FMDN3cnA4bVFiR0pOMnBhbDdiRDFJNkJxRGxuTzItcEFDdDhvZEVyN3BiNjg5RnVHNlE3RG8zbzRNc0pkQkl3aktyTERydTFXbVFWOU12T2hzTVM1YmRoU21IcURPeDhaXzFsU3FIbFRBTFktUzZpY0ZyTmRZYlVwemc?oc=5",
       "puan": 2,
       "ilgili_semboller": []
     }
