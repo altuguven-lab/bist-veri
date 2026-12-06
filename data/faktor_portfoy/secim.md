@@ -46,7 +46,7 @@ Model portfoy, salt olcum. Tavsiye degildir; emir uretmez.
 
 - Hisse orani: **%23.4** (prim -4.46 puan; medyan kazanc getirisi %10.5)
 - Secilen: GLYHO, VAKBN, AKBNK, AYGAZ, GRSEL, TUPRS, CLEBI, TOASO, THYAO, GWIND
-- USDTRY 50.98379898071289 (yfinance)
+- USDTRY 50.98540115356445 (yfinance)
 
 ## Test portfoyleri (ayrinti data/test_portfoyleri/secim.md)
 
