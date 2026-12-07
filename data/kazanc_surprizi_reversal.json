@@ -1,21 +1,46 @@
 {
-  "olusturma_utc": "2026-11-30T20:02:30.690808+00:00",
+  "olusturma_utc": "2026-12-07T20:37:30.431317+00:00",
   "not": "Bu bir AL/SAT tavsiyesi DEGILDIR. 'GERI_CEKILME_ADAYI' etiketi, kar surprizi SONRASI fiyatin zirveden en az %3 geri cekildigi durumlari isaretler - KCHOL orneginden genellestirilen bir ON-FILTREDIR. makro_hassasiyet_faktorleri TAHMIN URETMEZ, yalniz 'bu sembole hangi haberler onemli olabilir' diye YAPISAL REHBERLIK eder.",
   "toplam_kar_surprizi": 2,
   "sonuclar": [
+    {
+      "sembol": "KCHOL",
+      "sektor": "Holding",
+      "kar_surprizi_tarihi": "2026-08-05",
+      "kar_surprizi_notu": "2C26 net kari 19.7mlr TL, piyasa beklentisi 13.6mlr TL'nin cok uzerinde (%93 yillik artis, onceki ceyrekten -558mn TL'den sert sicrama). (deger hedef fiyat DEGIL, milyar TL net kar - konsensus vs gerceklesen kullanildi, TUPRS/ASELS Ziraat kaydiyla ayni desen).",
+      "kayit_gunu_fiyat": 219.7,
+      "zirve_fiyat": 225.5,
+      "zirve_tarihi": "2026-09-11",
+      "zirve_gun_sayisi": 37,
+      "son_fiyat": 184.2,
+      "son_tarih": "2026-12-07",
+      "zirveden_geri_cekilme_pct": -18.31,
+      "kayit_gununden_bugune_pct": -16.16,
+      "makro_hassasiyet_faktorleri": [
+        [
+          "USD_TRY_KURU",
+          "Cok sektorlü yapida doviz pozisyonu genis, kur hareketine genis maruziyet"
+        ],
+        [
+          "GENEL_PIYASA_RISK_ISTAHI",
+          "Cesitlendirilmis yapida ozel-sirket haberinden cok genel risk istahi belirleyici"
+        ]
+      ],
+      "etiket": "SINYAL_ESKIMIS_30GUN_ASILDI"
+    },
     {
       "sembol": "ASELS",
       "sektor": "Savunma",
       "kar_surprizi_tarihi": "2026-08-06",
       "kar_surprizi_notu": "Sabah Stratejisi - 2C26 net kar 8.5mlr TL, piyasa beklentisi 6.9mlr TL'nin uzerinde (%61.3 yillik artis). Bakiye siparis 20.7mlr USD'den 23.2mlr USD'ye yukseldi. (deger hedef fiyat DEGIL, milyar TL net kar - piyasa beklentisi vs gerceklesen kullanildi).",
-      "kayit_gunu_fiyat": 385.74,
+      "kayit_gunu_fiyat": 391.98,
       "zirve_fiyat": 401.72,
       "zirve_tarihi": "2026-09-09",
       "zirve_gun_sayisi": 34,
-      "son_fiyat": 330.5,
-      "son_tarih": "2026-11-30",
-      "zirveden_geri_cekilme_pct": -17.73,
-      "kayit_gununden_bugune_pct": -14.32,
+      "son_fiyat": 333.75,
+      "son_tarih": "2026-12-07",
+      "zirveden_geri_cekilme_pct": -16.92,
+      "kayit_gununden_bugune_pct": -14.86,
       "makro_hassasiyet_faktorleri": [
         [
           "BOLGESEL_JEOPOLITIK_RISK",
@@ -28,31 +53,6 @@
         [
           "SAVUNMA_IHRACAT_SIPARISLERI",
           "Yeni ihracat anlasmalari dogrudan gelir gorunumunu etkiler"
-        ]
-      ],
-      "etiket": "SINYAL_ESKIMIS_30GUN_ASILDI"
-    },
-    {
-      "sembol": "KCHOL",
-      "sektor": "Holding",
-      "kar_surprizi_tarihi": "2026-08-05",
-      "kar_surprizi_notu": "2C26 net kari 19.7mlr TL, piyasa beklentisi 13.6mlr TL'nin cok uzerinde (%93 yillik artis, onceki ceyrekten -558mn TL'den sert sicrama). (deger hedef fiyat DEGIL, milyar TL net kar - konsensus vs gerceklesen kullanildi, TUPRS/ASELS Ziraat kaydiyla ayni desen).",
-      "kayit_gunu_fiyat": 214.9,
-      "zirve_fiyat": 225.5,
-      "zirve_tarihi": "2026-09-11",
-      "zirve_gun_sayisi": 37,
-      "son_fiyat": 191.0,
-      "son_tarih": "2026-11-30",
-      "zirveden_geri_cekilme_pct": -15.3,
-      "kayit_gununden_bugune_pct": -11.12,
-      "makro_hassasiyet_faktorleri": [
-        [
-          "USD_TRY_KURU",
-          "Cok sektorlü yapida doviz pozisyonu genis, kur hareketine genis maruziyet"
-        ],
-        [
-          "GENEL_PIYASA_RISK_ISTAHI",
-          "Cesitlendirilmis yapida ozel-sirket haberinden cok genel risk istahi belirleyici"
         ]
       ],
       "etiket": "SINYAL_ESKIMIS_30GUN_ASILDI"
