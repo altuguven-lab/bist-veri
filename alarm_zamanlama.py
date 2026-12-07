@@ -243,3 +243,8 @@ def main():
 
 if __name__ == "__main__":
     main()
+    try:                                   # 07.12 (paket85): eventId uctan uca izleme (ayni is akisi, ayni commit dizini)
+        import sinyal_izleme
+        sinyal_izleme.main()
+    except Exception as e:
+        print(f"UYARI: sinyal izleme: {e}")

@@ -250,3 +250,8 @@ def main():
 
 if __name__ == "__main__":
     main()
+    try:                                   # 07.12 (paket85): kesif duyarliligi (hukme girmez)
+        import h10d_duyarlilik
+        h10d_duyarlilik.main()
+    except Exception as e:
+        print(f"UYARI: h10d duyarlilik: {e}")

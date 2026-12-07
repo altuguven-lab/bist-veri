@@ -124,8 +124,9 @@ def p1(xu, bas, son, gf, hedef):
     return pd.Series(nav, index=c.index[bas:son + 1])
 
 
-def p2(alarm, C, O, takvim, gf, bas, son, sektor, sadece_al=False):
-    """Gunluk simulasyon. alarm: sembol, sinyal, taban_gun, zaman_utc, karar sutunlu DataFrame."""
+def p2(alarm, C, O, takvim, gf, bas, son, sektor, sadece_al=False, maruz=None):
+    """Gunluk simulasyon. alarm: sembol, sinyal, taban_gun, zaman_utc, karar sutunlu DataFrame.
+    07.12 (paket85): maruz (liste) verilirse her gun kapanista hisse payi (1 - nakit / deger) eklenir; NAV DEGISMEZ."""
     faiz_kontrol(gf, bas, son)
     a = alarm[alarm["sembol"].isin(C.columns)].copy()
     if sadece_al:
@@ -179,6 +180,8 @@ def p2(alarm, C, O, takvim, gf, bas, son, sektor, sadece_al=False):
                 p["son"] = C[s].iat[i]
         deger = nakit + sum(p["adet"] * p.get("son", p["fiyat"]) for s, p in poz.items())
         nav.append(deger)
+        if maruz is not None:
+            maruz.append(1 - nakit / deger if deger else 0.0)
         nakit *= 1 + gf.iat[i]
         # 4) bugunun alarmlari -> yarinin acilisi
         for sembol, sinyal in gune.get(str(takvim[i].date()), ()):
@@ -330,7 +333,7 @@ def hukum(p2nav, p1nav, pl=None, islem_sayisi=None):
             "kosullar": {"getiri": k1, "dusus": k2, "t": k3, "plasebo": k4}, "gunluk_fark": t, "plasebo": pl}
 
 
-def calistir(xu, C, O, alarm, kararlar, sektor, bas_tarih, son_tarih=None, plasebo_n=PLASEBO_SIM, secimler=None, ek=None):
+def calistir(xu, C, O, alarm, kararlar, sektor, bas_tarih, son_tarih=None, plasebo_n=PLASEBO_SIM, secimler=None, ek=None, ayristir=False):
     takvim = xu.index
     C, O = C.reindex(takvim), O.reindex(takvim)
     gf = gun_faiz(takvim, faiz_serisi(takvim, kararlar))
@@ -370,7 +373,15 @@ def calistir(xu, C, O, alarm, kararlar, sektor, bas_tarih, son_tarih=None, plase
             islemler[ad] = pd.DataFrame({"dengeleme": [k["fiyat_tarihi"] for k in sec1]})
             if plasebo_n:
                 pl[ad] = p3_plasebo(sec1, C1, O1, takvim, gf, bas, son, e["sektor"], navs[ad], n=plasebo_n)
-    return {"hedef_vol": round(hedef, 4), "navs": navs, "islemler": islemler, "plasebo": pl,
+    ayr = None
+    if ayristir:                     # 07.12 (paket85): KESIF; hukme girmez
+        try:
+            import sys as _s
+            import p2_ayristirma
+            ayr = p2_ayristirma.ayristir(_s.modules[__name__], alarm, C, O, xu, takvim, gf, bas, son, sektor)
+        except Exception as e:
+            ayr = {"hata": f"{type(e).__name__}: {str(e)[:160]}"}
+    return {"hedef_vol": round(hedef, 4), "navs": navs, "islemler": islemler, "plasebo": pl, "ayristirma": ayr,
             "olcu": {k: olcu(v, islem=islemler.get(k)) for k, v in navs.items()}}
 
 
@@ -395,7 +406,7 @@ def main():
     import sonuc_meta as sm      # 04.12 (paket80)
     sonuc["meta"] = sm.meta_guvenli(fiyat_paneller=(C, xu[["Close"]]), aile="PORTFOY_KIYAS", evren="32 hisse + XU030",
                                     eksik=sm.eksik_orani(C))
-    A = calistir(xu, C, O, alarm, kararlar, sektor, ASAMA_A_BAS, kt)
+    A = calistir(xu, C, O, alarm, kararlar, sektor, ASAMA_A_BAS, kt, ayristir=True)
     sonuc["asama_A"] = {"bas": ASAMA_A_BAS, "son": kt, "hedef_vol": A and A["hedef_vol"], "olcu": A and A["olcu"],
                         "plasebo": A and A["plasebo"],
                         "not": "Betimleyici; hukum verilmez (alarm karnesi bu donemi gordu)."}
@@ -419,7 +430,7 @@ def main():
                            "sektor": {x: SEKTOR100.get(x, "_" + x) for x in sem100}})
     if kt:
         B = calistir(xu, C, O, alarm, kararlar, sektor, (pd.Timestamp(kt) + pd.Timedelta(days=1)).date().isoformat(),
-                     secimler=secimler, ek=ek)
+                     secimler=secimler, ek=ek, ayristir=True)
     if B:
         sonuc["asama_B"] = {"olcu": B["olcu"], "plasebo": B["plasebo"],
                             "hukum": {k: hukum(B["navs"][k], B["navs"]["P1"], B["plasebo"].get(k), None if k[:2] in ("P3", "P5", "P6", "P7", "P8") else len(B["islemler"][k])) for k in ("P2a", "P2b", "P3", "P3_E100", "P5", "P6", "P7", "P8") if k in B["navs"]}}
@@ -458,6 +469,19 @@ def main():
     if B:
         L += ["## Hukum (Asama B)", ""] + [f"- {k}: **{v['hukum']}** {json.dumps({x: y for x, y in v.items() if x != 'hukum'}, ensure_ascii=False)}"
                                           for k, v in sonuc["asama_B"]["hukum"].items()]
+    # 07.12 (paket85): P2 getiri ayristirmasi (KESIF; sonuc.json'daki hukum alanlarina girmez, ayri dosya)
+    try:
+        import p2_ayristirma
+        AY = {"uretim_utc": sonuc["uretim_utc"], "not": "Kesif; ON_KAYIT_PORTFOY_KIYAS hukmune girmez.",
+              "asama_A": (A or {}).get("ayristirma"), "asama_B": (B or {}).get("ayristirma")}
+        json.dump(AY, open(f"{CIKTI}/ayristirma.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=str)
+        ML = ["# P2 getiri ayristirmasi (kesif)", ""]
+        for ad, k in (("Asama A (gecmis)", "asama_A"), ("Asama B (ileri)", "asama_B")):
+            v = AY[k]
+            ML += (p2_ayristirma.md(v, ad) if v and "hata" not in v else [f"## {ad}", "", f"- {v.get('hata') if v else '(yok)'}", ""])
+        open(f"{CIKTI}/ayristirma.md", "w", encoding="utf-8").write("\n".join(ML + ["Gozlem amaclidir, tavsiye degildir.", ""]))
+    except Exception as e:
+        print(f"UYARI: ayristirma yazilamadi: {e}")
     open(f"{CIKTI}/sonuc.md", "w", encoding="utf-8").write("\n".join(L) + "\n")
     print("\n".join(L))
 
