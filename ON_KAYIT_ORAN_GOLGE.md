@@ -2,7 +2,7 @@
 
 **Kayıt tarihi:** Bu satırın ONAYLANDI olarak `main`'e commit edildiği commit'in tarihi. Taslak 07.12.2026'da yazıldı (paket83).
 **Uygulayan betik:** `oran_golge.py`
-**Durum:** TASLAK. Onay için bu satır `**Durum:** ONAYLANDI` yapılıp `main`'e commit edilir; o commit'in tarihi **kayıt tarihidir** ve ileri dönem onun ertesi işlem günü başlar. Betik, onay satırı yokken ileri dönem hesaplamaz. Her çalışmada bu dosyanın SHA-256 parmak izi sonuca yazılır. Onaydan sonra yapılan her değişiklik ön kayıt değişikliğidir.
+**Durum:** ONAYLANDI. Onay için bu satır `**Durum:** ONAYLANDI` yapılıp `main`'e commit edilir; o commit'in tarihi **kayıt tarihidir** ve ileri dönem onun ertesi işlem günü başlar. Betik, onay satırı yokken ileri dönem hesaplamaz. Her çalışmada bu dosyanın SHA-256 parmak izi sonuca yazılır. Onaydan sonra yapılan her değişiklik ön kayıt değişikliğidir.
 
 Bu belge salt ölçüm tasarımıdır. Yatırım tavsiyesi değildir. Emir üretmez. Yeni araştırma sorusu değildir: `config/model_kayit.yaml`'daki `ORAN_KURALI` modelinin 4. kapısı (canlı gölge ≥ 120 gün) için ölçümdür; iki açık soru yuvasından birini kullanmaz.
 
