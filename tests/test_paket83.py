@@ -160,3 +160,25 @@ def test_sembol_suzgeci_eski_bicim_ve_hesapla_dosya_yazmaz(tmp_path, monkeypatch
     monkeypatch.chdir(tmp_path)
     out = sz.hesapla(dt.date(2026, 12, 7))
     assert "gercek_para_haric" in out and not (tmp_path / "data/spk_tedbir/suzgec.json").exists()
+
+
+def test_spk_arsiv_yeniden_okuma_surumu(tmp_path, monkeypatch):
+    """YENIDEN=1: okuma_surumu eski (ya da yok) olan bulten yeniden okunur; guncel olan atlanir."""
+    import spk_arsiv as sa
+    monkeypatch.chdir(tmp_path)
+    os.makedirs("data/spk_tedbir")
+    json.dump({"2026/1": {"bulten_no": "2026/1", "durum": "OK", "kod_gerekce": {}},
+               "2026/2": {"bulten_no": "2026/2", "durum": "OK", "kod_gerekce": {}, "okuma_surumu": sa.OKUMA_SURUMU}},
+              open("data/spk_tedbir/arsiv.json", "w"))
+    okunan = []
+    monkeypatch.setattr(sa, "YENIDEN", True)
+    monkeypatch.setattr(sa, "BEKLEME", 0)
+    monkeypatch.setattr(sa, "bilinen_kodlar_genis", lambda: set())
+    monkeypatch.setattr(sa, "yil_bultenleri", lambda yil: [{"bulten_no": "2026/1", "url": "u1.pdf", "tarih": "2026-01-02"},
+                                                          {"bulten_no": "2026/2", "url": "u2.pdf", "tarih": "2026-01-09"}] if yil == 2026 else [])
+    import kurum_taramasi as kt2
+    monkeypatch.setattr(kt2, "spk_pdf_ozet", lambda k, bilinen=None: okunan.append(k["bulten_no"]) or {"durum": "OK", "kod_gerekce": {}})
+    monkeypatch.setenv("SPK_BAS_YIL", "2026")
+    sa.main()
+    assert okunan == ["2026/1"]
+    assert json.load(open("data/spk_tedbir/arsiv.json"))["2026/1"]["okuma_surumu"] == sa.OKUMA_SURUMU
