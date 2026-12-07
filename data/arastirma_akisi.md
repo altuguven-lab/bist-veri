@@ -8,9 +8,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 30 |
-| haber | OK | 45 |
+| haber | OK | 46 |
 | kurum_yayin_sayfalari | OK | 47 |
-| kuresel_gorunum | OK | 15 |
+| kuresel_gorunum | OK | 16 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -150,6 +150,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Küresel kurum görünümleri ve yayınları (son 14 gün; haber ◐, kurum sayfası ✅)
 
+- 2026-12-07 **JPMorgan**: [J.P. Morgan Releases 2027 Alternative Investments Outlook, Highlighting Selectivity and Expertise as Private and Public Markets Converge - Yahoo Finance](https://news.google.com/rss/articles/CBMikwFBVV95cUxOZzFNWkxyRm5Ic3BERkhuR2c5dFVRLV9acFRaUmFxVEFMODFxYnBSeU0weTRZUFpWcXFqSFRxaWhPVS1TLUZOSnphUHZYZHRWWGwxYVVnUnBGeEwyTXc4SmpkQ0hGdFc2RjZOdTFlMGJuQ2tWNXlUR1E4MlR6RUtIdTc2dnI3dHpVblN4TFFIcm1mb1k?oc=5)
 - 2026-12-07 **Invesco**: [Invesco’s 2027 outlook looks beyond AI as market concentration risks mount - Alternatives Watch](https://news.google.com/rss/articles/CBMitgFBVV95cUxQSnJ4QTNPM1ltMFRpZ3h2THJQNzlBS2xSeGduLUhuWEFQbUIwa05ucnJuZ1huaGtqemVUMVVrbmlrcUFVTFZCTFE0YmNpZG1wRnBQYVA4THlqNlpCVThRYVVSUkptUFhQeWJWOS1FaWVHUjlFbDBuZnNqSzdRWWpxZkotTzJSVDNRTVlBNUlGUkNaNFhQRkxtVUJLNl9JQnBfWWFpaHJiOENwaWNlWG51WHRYMjhYdw?oc=5)
 - 2026-12-07 **ING**: [ING Romania projects 2.2% growth in 2027, but the outlook looks particularly iffy - Romania Insider](https://news.google.com/rss/articles/CBMilAFBVV95cUxONk91ZUx5SGhsM1pFcGFtaVFBOXBVV0NKNnFUeW5XbjlXSFJrV29HaFQ2cUp3M003c1dvOXdVa2JBblAzUGVJLThZbThLSGl5M3k1aFpMYUxxRXpCNFZiNmRHMTNrU25NVG9FT3pNN0ZFcUZFeXUtN3A1bzh3N2tELVNVZFhfejNkUENZNlRhb3FVcWox?oc=5)
 - 2026-12-05 **UBS**: [UBS Lowers Near-Term Gold Price Forecasts but Maintains $5,000 Target for End of 2027 - Yahoo Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWZ1YmhCWThYNEZ0OUgyQjlEcnJXN2tHODJMWVVUM1lQLUJpTmhKRkdFZkRhZmk0NU9SdzRBU0g4SnRoOE9GVk80UGlsSm1YTklmdnBETHF1Rzl1TmxzX2FQT3o4U041aVlIZk91ZjV2bjhGNEdVNVBXRWx1OWdEVGxPbkF2c3daQWxwb2FpNVljYkIxc1ZtMUt6TQ?oc=5)
@@ -169,7 +170,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-01 **BlackRock**: [BlackRock bets on AI adopters over infrastructure builders in 2027 outlook - Crypto Briefing](https://news.google.com/rss/articles/CBMid0FVX3lxTE83N1JrbENjZTZaUzljd3dEVU9FTzFXWjhuSWZucjBmMldNWmVkS0IxN1NBbjJRQ2ZKOWwzMmdwMElKbzJRTVN6YndhWnZEU3k2NjNDelRyeWZUeDExbUxIbzB5M3JBQmwxa25FX20wZWNPdFlVOTdn?oc=5)
 - 2026-12-01 **BlackRock**: [BlackRock upgrades US equities to overweight in 2027 outlook after tech selloff - PrimeXBT](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRVl1TjZNcUVUMTBveFNBQWpPaWUyVmMxWE5IcS03SU9uOExkRWVJRnc4X08yRVRpeVhFY3pqblo3ajV2N2ZrYno2UElqa1pQS3RncTFWOU9fTzhqWEdfVkFrWGJvYmNwWGp1QVpBeGpBT093MmlWWmd3aTdrcFdLOWlSQndtNmNJMkQ3R04yWVpibVVETDRTb093REh5b3ZFOWNkNjVLNDNhQQ?oc=5)
 - 2026-12-01 **BlackRock**: [S&P 500 & Nasdaq Forecast 2027: BlackRock Turns Bullish on US Stocks - Coinpaper](https://news.google.com/rss/articles/CBMipAFBVV95cUxNRHVucHFVRWFtUDI0b0xRaUQtb3BkRDg1WnBMN0hqWTUyaDVHNHFGVFVOdDZfUEhsa1IwT0pOYzlmZUx4UURrQ25Xb0NIRDZpZW5YWU0ydjhCb2lvZEQzRlhselpLNW1ub0xqZVZnQ19OSElZdE50UjhLZUQ0czduWDJqU01yMnBXR2tmZjZMRGFFdFFWa1BrSk0tT3dIZ282MnlXcw?oc=5)
-- 2026-12-01 **Morgan Stanley**: [Watch Equity Markets Strategy: Morgan Stanley Says Europe to Be 'Great Diversifier' in 2027 - Bloomberg](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWGluUkUxdmpTSzZMZjAzcUR2bGZSUXFlUEI2Y3hXWDBHa2d3TjlUZVNvMThlNkVmU0NPNnpTZVBUWjVFczJOVDFXWFZaSk9scmtTMnFzbmxSZGNZTTBWX3ZZOXlDR05FWVdMcm5kMWV2aW5Od2dHYWFmSjM4NTZxMDdXemd0SlpsdGFOVHdlMVY3SlN3TnRFbzZtelU5eVJ5WUpXS3FFV28tQUJK?oc=5)
 
 ## Yabancı aracı kurum takas haberleri (son 7 gün, ◐; araştırma değil, işlem akışı)
 
