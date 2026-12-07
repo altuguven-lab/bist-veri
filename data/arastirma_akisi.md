@@ -8,9 +8,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 30 |
-| haber | OK | 42 |
+| haber | OK | 38 |
 | kurum_yayin_sayfalari | OK | 47 |
-| kuresel_gorunum | OK | 13 |
+| kuresel_gorunum | OK | 15 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -96,10 +96,19 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
-- (yok)
+- 2026-12-07 [ELÜS Günlük Bülteni 07/12/2026](https://arastirma.isyatirim.com.tr/2026/12/07/elus-gunluk-bulteni-07-12-2026/) (diger)
+- 2026-12-07 [FX Teknik Analiz Raporu 7/12/2026](https://arastirma.isyatirim.com.tr/2026/12/07/fx-teknik-analiz-raporu-7-12-2026/) (diger)
+- 2026-12-07 [Piyasalarda Bugün 07/12/2026](https://arastirma.isyatirim.com.tr/2026/12/07/piyasalarda-bugun-07-12-2026/) (diger)
+- 2026-12-07 [Sermaye Artırımları/Azaltımları ve Temettü Ödemeleri 07/12/2026](https://arastirma.isyatirim.com.tr/2026/12/07/sermaye-artirimlari-azaltimlari-ve-temettu-odemeleri-07-12-2026/) (diger)
+- 2026-12-07 [Pay Geri Alımları 07/12/2026](https://arastirma.isyatirim.com.tr/2026/12/07/pay-geri-alimlari-07-12-2026/) (diger)
+- 2026-12-07 [Teknik Bülten 07/12/2026](https://arastirma.isyatirim.com.tr/2026/12/07/teknik-bulten-07-12-2026/) (diger)
+- 2026-12-07 [Günlük Açığa Satış Bilgileri 07/12/2026](https://arastirma.isyatirim.com.tr/2026/12/07/gunluk-aciga-satis-bilgileri-07-12-2026/) (diger)
+- 2026-12-07 [Günlük Yabancı Oranları 07/12/2026](https://arastirma.isyatirim.com.tr/2026/12/07/gunluk-yabanci-oranlari-07-12-2026/) (diger)
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
+- 2026-12-07 **Goldman Sachs**: [Goldman Sachs'tan Türkiye raporu: Faiz ve cari fazla tahmini belli oldu - Ekonomim](https://news.google.com/rss/articles/CBMitwFBVV95cUxOX2lwRF9pWG5obDg2Sy00enYyZi0zZ1FkMlhTZGhFVExZN1NCUTBNMHJFcjFQbU5sTU5EZHo0eXpOVFNOLWdyTXlVWm5DTGliYW9WTE1nNU45WkVDZkVwYkFzVDZIUmduMmd6cG5oSjdrZlA5SDV0OHFSX09uam5aWWc2eFZXTHNiN09lTHB2MTN1ck5NTzFPZlNBVzlhcS1zMXdyOVFJWUhwaFNNRmpVd2wwVnZqVU0?oc=5)
+- 2026-12-07 **Goldman Sachs**: [Goldman Sachs'tan Türkiye raporu: Faiz ve cari fazla tahmini - CNBC-e](https://news.google.com/rss/articles/CBMinAFBVV95cUxPLWJqU0F6cHE0dFFEbWRnY2tLTHJBcEVabk9wSG1FU2hmV0JSem9zb2dLZzNsVmFCOWVrQVZsLV92NDhiSmlNVFdSaEY4aDl3dHg2Mk9qWTdpblF5RzBiVzhiMGs3ME5Qd3VyTXlUTThMNUJOci04OHZvYTFqQ0NFMi0yWkhXWEI5WWc3Nkx2VlBXcmNaa1JQeFVEWmU?oc=5)
 - 2026-12-06 **Morgan Stanley**: [Morgan Stanley TCMB İçin Mart 2027'yi İşaret Etti - www.flashistanbul.com.tr](https://news.google.com/rss/articles/CBMisAFBVV95cUxPNVhZMC1BZXRnenVsQUZrVjdrUTNYYVE0WDlscTlJMHplb21EWVNnYWZ2V2dINXVvLUxFLUZwWnp0YmhlcjVfLWowWVJJQU1WZlNScWYzN0UtRGlQNEg3Y0U0RGh2VmdzVTNUUFdoTWJBMlQ1YTdLNlpSWWJWYmdtSFQzU21neEpXR3N4VjFIZzgzSW1OY3BsVUE0ZmpRZTFPSUVjenBJblNSM2JRdmw0Qg?oc=5)
 - 2026-12-06 **HSBC**: [SASA Hisselerinde HSBC Satışları Ve Güncel Durum - Finans Hattı](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRFNHZzNyNldoMHpKbzZ4Q3pHazZ3SGc3YjFIVG52cXBUb19OaWVQRkFqZERyMUpnZ3NwMHNsLV9lSWRuZW42bFJyNlA5R1VnVjBWUWtFcWRGNHMwRFJ2Mll1NWllSVg4b0otQURHdkRNMDhRVFVES3pHRy1JeFg0UWJn?oc=5)
 - 2026-12-06 **HSBC**: [Sasa Polyester (SASA) hisselerinde HSBC üzerinden yüklü satış - Rota Borsa](https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ1lXVjhzamxkUUpwbW95cE5pbzdQbG85S0FTdVhPZlNjeHFnTzBGNzhLT2oyYk9Pb1c3YjFYazVScmxUN0VkOE9ieXZlUWc2OE9lOWJsZmtQS2dJdzJhZjJSMV9xSWpqTEZXbXdwTkN0aVk2Y1pXYkg3SXlqc2JuZVJzTHNhRWdtdEtzMw?oc=5)
@@ -123,8 +132,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-04 **Bank of America**: [BofA'dan dolar/TL'de yeni tavsiye - Bloomberght](https://news.google.com/rss/articles/CBMid0FVX3lxTFBmS1Bqa0twNlFBelFmaU1TQnJMSFVBTE9hTU5VcHpFRDZJenFrTDh6SC1WUXBkV1hWNDlUXzNzVGxjWjA1XzhLbEp2bl9MbHpvckcxcG85RGw1c18zTThyQWUyUEJ2cUlUaEhLc1gxTXJtZ0lqLU1j?oc=5)
 - 2026-12-04 **Bank of America**: [BofA'dan Dolar/TL İçin Farklı Tahmin - Paranın Yönü](https://news.google.com/rss/articles/CBMiogFBVV95cUxPTl95QmFtTmN6MzhVX0VUQ0lVOGpIZlRPYk5LTVI5SlVoUGZoWk9oYjBvaUVUMEJKeFIzV2RfNkRacm9JTWNXWHFHWWVaaExCMFBNejdwcXBMak9vczVrNngzdmRYNnp1OXBuclhCYTdwWVBDNGE3eHBMbURseHpiNEFubndrc2QwcTFudFBad0hfWElnS0x0Uk1DdjRLQW02UEE?oc=5)
 - 2026-12-04 **Fitch**: [Fitch'ten Türk bankalarının dış borçlarına ilişkin uyarı - Doviz.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS28wU3RNd2dpcEN4RnZ0Tm1ZUUJwWEFrVTRlMFJidHQ1Vy16aUhwQkR2T3hiSEZVSHVEY2dKV1lSd0dLN3FwRmhpQzRQTEI3R1RTa0E5ZnkxUG1HZmhDYmRXQW51T0hHUGx4bkdiUFQwUTg4ZEN4elpBc2pTTVJ0YUFxRWxxajZwbldMMmt0dVRRVkh6UG5ZazFYX05YZjBtc1pFaHJ1NjTSAa4BQVVfeXFMTlRpV1g0NFZsQ21yYTM1RGE5WURuR2tZcTlrY2lYc1VJWXBPeDJiMXpiZVZYazY5Y0cxZlEyYUg0YzlUaFMtRDRDODVuV0lldEYyRzhYUHczZ0hzNWNOREpNWk4yaDliMDNWQ1dqUUFZcDkwLXduWG5hZGxxV0ZOWkNrMkRsR2R4QnJSc19ZWE1HeUVZSU16b3JiMkFyUjd2dVhlM1p6cXlyNVBKb2x3?oc=5)
-- 2026-12-04 **Morgan Stanley**: [Morgan Stanley’den Türkiye için yeni faiz tahmini: Aralık ve ocak beklentisi değişti - Paratic Haber](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdkdXMVg5TE5CSFlLTXFZZzJoTGN2ZEtjWkhwX0d5bWdDbklHcUdzNHpMWTE3NGpvMkFEd1lDX1hsTGFwbzJPdnI4TW1tRDhZdmozSjMzTEpSczNGMTgwYlZtWElIM01Nd000UTNJLWwwQktzTHNka0ZlcUNjNTgyc09ZVlphbklYNy14TzkxTDFsNnhBbWoyZlZoYnQ4RHZqR2tTMGxR?oc=5)
-- 2026-12-04 **Morgan Stanley**: [Morgan Stanley TCMB tahminini öteledi - Doviz.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxOWW16UXRBMF9NMGRpeUpRSDRyYzBXVTkxQ0RGb0pJcjBUeW9xQTFSeG5rSGpTMmZGbTJCd2FrNE1CVnFXYUlvZ2hVSzNmVUJYQTZPa1NsZVowWXdiWm1YUzd5cENJQlJZbk9mcjRyMEozN2RmUHlPT2QyZmNXT0JyUjZDMW1kMEZqOTRLUjN0cU5INVl0UUHSAZYBQVVfeXFMTlltelF0QTBfTTBkaXlKUUg0cmMwV1U5MUNERm9KSXIwVHlvcUExUnhua0hqUzJmRm0yQndhazRNQlZxV2FJb2doVUszZlVCWEE2T2tTbGVaMFl3YlptWFM3eXBDSUJSWW5PZnI0cjBKMzdkZlB5T09kMmZjV09CclI2QzFtZDBGajk0S1IzdHFOSDVZdFFB?oc=5)
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
@@ -141,7 +148,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Küresel kurum görünümleri ve yayınları (son 14 gün; haber ◐, kurum sayfası ✅)
 
+- 2026-12-07 **ING**: [ING Romania projects 2.2% growth in 2027, but the outlook looks particularly iffy - Romania Insider](https://news.google.com/rss/articles/CBMilAFBVV95cUxONk91ZUx5SGhsM1pFcGFtaVFBOXBVV0NKNnFUeW5XbjlXSFJrV29HaFQ2cUp3M003c1dvOXdVa2JBblAzUGVJLThZbThLSGl5M3k1aFpMYUxxRXpCNFZiNmRHMTNrU25NVG9FT3pNN0ZFcUZFeXUtN3A1bzh3N2tELVNVZFhfejNkUENZNlRhb3FVcWox?oc=5)
 - 2026-12-05 **UBS**: [UBS Lowers Near-Term Gold Price Forecasts but Maintains $5,000 Target for End of 2027 - Yahoo Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWZ1YmhCWThYNEZ0OUgyQjlEcnJXN2tHODJMWVVUM1lQLUJpTmhKRkdFZkRhZmk0NU9SdzRBU0g4SnRoOE9GVk80UGlsSm1YTklmdnBETHF1Rzl1TmxzX2FQT3o4U041aVlIZk91ZjV2bjhGNEdVNVBXRWx1OWdEVGxPbkF2c3daQWxwb2FpNVljYkIxc1ZtMUt6TQ?oc=5)
+- 2026-12-04 **Invesco**: [Invesco Mortgage Capital Stock Price Forecast. Should You Buy IVR? - StockInvest.us](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5id2dELUcyZHNoMDdRakNqTW5HMEd0QUNGWHBiYjFtcHp0ZDNkLVJPSTYwbjZpRWYyLThlMWM1emhJYmllZmZR?oc=5)
 - 2026-12-04 **Morgan Stanley**: [Morgan Stanley upgrades Ford, Visteon and Rivian in 2027 auto outlook - Investing.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUUxaZElxei13eEJNb1NJQnlYdmM5eGhDY3RodExHZTFxSzBjZi1vdUpiQnQxNlZPUzZXZ0Q0QUhHLWNUcWc2UmNfMkRWZ3ZRSC1qdHJwUlhUUVlTaWxEWFhUTXk0cVQtVi1oUGs3VDd5X3RLam80ZDFkYjVtWHFGOFdKMDdvbXRlMWgyOEd0M0dJWm93Ul92QjRRRVA5cnRnUDlVTWVTQTNnVzBxZkNtRVFCQmpYcE0wTDVHVjhSeHY3YUE?oc=5)
 - 2026-12-04 **Goldman Sachs**: [Global Research Selection | Goldman Sachs’ 2027 Semiconductor Outlook: AI Investment Has Not Peaked; Equipment Sector Poised to Lead - Moomoo](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQams2cnJFc3dwWXd2dDJFck94SHlmLVVJcUlxcUJLNW5FX2pwYi1YUU1FczNsUTF5OUZkMVNsd1FNcVpFNFVuc2NfOEhuTGYtRmZlSHIzZzF0TDA3QTZQNFRsbjMxR2lobVZsTC04SjJKSXFOTFF0Mmo2QWVCZ3lHZG8zTUc4Q0UxOG9mWkpSaFpiaFBIdVB3Q1dSNVVFck9DZHNmM2g0U1YzTDZfTjRZa3JRY0NPd0lYSnJyT1l6RXBmZw?oc=5)
 - 2026-12-04 **Bank of America**: [BofA'dan altın raporu: 2027 ve 2028 için tahminler tersine döndü - BirGün Gazetesi](https://news.google.com/rss/articles/CBMioAFBVV95cUxPWDliZTFFSUhhUDhJQjg3bkFqTEZEaHpoTWZ6TUpSU0gyaVNaa3dySVFrdnJYYWJCdC1BTHVSZmlNcHh4ZlM2clVpOUdvcnFGa1N6RmtJN0ZfVm85UjBnZVo1dTZhT3RxRkpHWWtlVWdkQUtrWTV5dzBDTk1LVmRBTHZodXo5N2tjQjFJaDItZkFTa3AtVURqOWkteWxiSE13?oc=5)
@@ -159,8 +168,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-01 **BlackRock**: [S&P 500 & Nasdaq Forecast 2027: BlackRock Turns Bullish on US Stocks - Coinpaper](https://news.google.com/rss/articles/CBMipAFBVV95cUxNRHVucHFVRWFtUDI0b0xRaUQtb3BkRDg1WnBMN0hqWTUyaDVHNHFGVFVOdDZfUEhsa1IwT0pOYzlmZUx4UURrQ25Xb0NIRDZpZW5YWU0ydjhCb2lvZEQzRlhselpLNW1ub0xqZVZnQ19OSElZdE50UjhLZUQ0czduWDJqU01yMnBXR2tmZjZMRGFFdFFWa1BrSk0tT3dIZ282MnlXcw?oc=5)
 - 2026-12-01 **Morgan Stanley**: [Watch Equity Markets Strategy: Morgan Stanley Says Europe to Be 'Great Diversifier' in 2027 - Bloomberg](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWGluUkUxdmpTSzZMZjAzcUR2bGZSUXFlUEI2Y3hXWDBHa2d3TjlUZVNvMThlNkVmU0NPNnpTZVBUWjVFczJOVDFXWFZaSk9scmtTMnFzbmxSZGNZTTBWX3ZZOXlDR05FWVdMcm5kMWV2aW5Od2dHYWFmSjM4NTZxMDdXemd0SlpsdGFOVHdlMVY3SlN3TnRFbzZtelU5eVJ5WUpXS3FFV28tQUJK?oc=5)
 - 2026-12-01 **HSBC**: [HSBC Private Bank sees volatile markets but positive outlook for 2027 - China Labour Bulletin](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeDg1NmhXdVVMTDAzTFhWN2hoRzVrUGdRQlpFQ1VnNlp2S19hV19uMUpYdHA1QnZSd3VLbkYzR0JzV1d6elBvY2x4bGxmcGhreWRBdTV1VWJMMjVuM3RvSVBoVGdNd3owSjVaMjNOMjdqTEwwa1FiQ0h5c2F0NnZBQUJMWTdMdi1fNFlKM0tJTXlRSnNGS09qYU9zX1NsX1E?oc=5)
-- 2026-12-01 **BlackRock**: [Watch Markets: BlackRock Going Overweight US Equities in 2027 Outlook - Bloomberg.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxNXzBBMXRDM1NyM3NRSlNaUWVzSWJOaGZ0NEY1UktDVDJyQU5xa2pGbnJBYjNfUndRdXRXeTc2bnluVkl2Zzh4OXdZVGdlaUcxQ2hsNEJ2MDA5aEtqa3N0YW1CSHBTcm1EMFZ0cG9DZk9aSVg5ZGtaSmUyWWI2aWVoS21CUUtrWEk3WVEzcHRuWHROXy1Za2dKSTdBTXVMTzVVLVRtQmlsSUlaZGY1aEE?oc=5)
-- 2026-11-30 **UBS**: [Rio Tinto gets UBS upgrade despite 17% cut to 2027 EPS forecast - Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxOYmRwYzhBS2NfZUk5SDFVcXdoYnRTdDFnRnRzdlRoNDhUV3VNZ3UyTjdod2RhR1VFb1Z4cXYxVzN4YnhNUngzU2dCang1b25Wbk5Ta0JJUnpXTDNGdVBVU1ZOczU5Sm52bWJIQnBtazJiVVdKTk13a1c2N0dadzBwdlA0b0RVNHdiN1c2Ul85aDVjTm55N2c?oc=5)
 
 ## Yabancı aracı kurum takas haberleri (son 7 gün, ◐; araştırma değil, işlem akışı)
 
