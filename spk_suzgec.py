@@ -52,6 +52,13 @@ def bulten_kayitlari():
 AGIR = {"islem_bazli_manipulasyon", "bilgi_bazli_manipulasyon", "bilgi_suistimali"}
 
 
+def bilinen_bultenler(kayitlar, bugun, ayni_gun=True):
+    """07.12 (paket84): nokta-zaman. bugun itibariyla BILINEN bultenler: tarih <= bugun (ayni_gun=True; aksam calisan canli
+    suzgec icin) ya da tarih < bugun (ayni_gun=False; bultenler genelde aksam yayimlanir, gun ici alarm o gunun bultenini bilemez)."""
+    b = bugun.isoformat() if hasattr(bugun, "isoformat") else str(bugun)
+    return [k for k in kayitlar if k.get("tarih") and (k["tarih"] <= b if ayni_gun else k["tarih"] < b)]
+
+
 def ampirik_tedbir_suresi(kayitlar, varsayilan=6):
     """07.12 (paket83): arsivde SURESI OKUNAN tedbir kararlarinin en sik suresi (ay). Suresi okunamayan tedbire uygulanir.
     paket82 arsivinde: 6 ay 181, 3 ay 15 (3 aylar 2017 donemi). Veri yoksa varsayilan."""
@@ -89,11 +96,13 @@ def sure_kapsama(kayitlar):
     return out
 
 
-def suz(kayitlar, bugun, gun_yaptirim=90, gun_satis=14, tedbir_ay=None):
+def suz(kayitlar, bugun, gun_yaptirim=90, gun_satis=14, tedbir_ay=None, ayni_gun=True):
     """07.12 (paket82): pencere = max(90 gun, bultende okunan tedbir suresi). Kayit: bulten, tur, gerekce, sure.
     07.12 (paket83): suresi okunamayan TEDBIR kararina arsivdeki en sik tedbir suresi uygulanir (sure_kaynak alani);
     tedbirsiz kararlar (suc duyurusu, kisi islem yasagi) 90 gun kalir."""
     s2 = (bugun - dt.timedelta(days=gun_satis)).isoformat()
+    # 07.12 (paket84): yalniz bugun itibariyla yayimlanmis bultenler; varsayilan sure de AYNI kumeden (ileri bilgi yok)
+    kayitlar = bilinen_bultenler(kayitlar, bugun, ayni_gun)
     tedbir_ay = tedbir_ay if tedbir_ay is not None else ampirik_tedbir_suresi(kayitlar)
     yap, sat = {}, {}
     for b in kayitlar:

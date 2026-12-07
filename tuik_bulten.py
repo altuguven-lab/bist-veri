@@ -215,6 +215,20 @@ def main():
             b["icerik_durum"] = "HATA"
             b["hata"] = str(ex)[:200]
         time.sleep(1)
+    # 07.12 (paket84): liste okunamazsa onceki basarili liste KORUNUR ve "ESKI_VERI" diye isaretlenir; dosyanin yeni uretim saati
+    # verinin de guncellendigi izlenimini vermesin. son_basarili_liste_utc her zaman yazilir.
+    o = onceki()
+    if liste:
+        out["veri_durumu"], out["son_basarili_liste_utc"] = "GUNCEL", simdi.isoformat()
+    elif o.get("bultenler"):
+        liste = o["bultenler"]
+        out["veri_durumu"] = "ESKI_VERI"
+        out["son_basarili_liste_utc"] = o.get("son_basarili_liste_utc") or o.get("uretim_utc")
+        out["son_basarisiz_deneme_utc"] = simdi.isoformat()
+        out["notlar"].append(f"Liste okunamadi; {out['son_basarili_liste_utc']} tarihli son basarili liste gosteriliyor.")
+    else:
+        out["veri_durumu"] = "VERI_YOK"
+        out["son_basarili_liste_utc"] = o.get("son_basarili_liste_utc")
     out["bultenler"] = liste
     ok = sum(1 for b in liste if b.get("icerik_durum") == "OK")
     out["icerik_durum"] = "OK" if ok else ("YOK" if liste else "LISTE_YOK")

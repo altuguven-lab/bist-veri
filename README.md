@@ -9,7 +9,7 @@ araştırma (backtest) katmanı.
 | Kanal | Dosya | Ne içerir | Güncelleme sıklığı |
 |---|---|---|---|
 | 1. Fiyat (Yahoo Finance, çekme) | `data/bist_quotes.json`, `data/bist_intraday.json` | 30 sembolün fiyat/hacim verisi | Hafta içi seans saatlerinde (GitHub Actions, `update.yml`) |
-| 2. Sinyal (TradingView Webhook, itme) | `data/tv_alerts_latest.json` | V162 BIST IRE FOCUS göstergesinin ürettiği sinyaller (P3_SKOR_AL, ACIL_CIK, GUNLUK_OZET vb.) — **son 100 sinyal** birikimli tutulur | Alarm tetiklendiği an (TradingView → Pipedream → GitHub) |
+| 2. Sinyal (TradingView Webhook, itme) | `data/tv_alerts_latest.json` (+ aylık arşiv `data/arsiv/tv_alerts_YYYY_MM.json`) | IRE FOCUS göstergesinin (schemaVersion v163.x) ürettiği sinyaller — son 400 kayıt; ay dönümünde arşive taşınır | Alarm anında Cloudflare Worker'a (`cloudflare/cloudflare_kopru.js`) gelir, KV'de bekler, ~2 dakikada bir GitHub'a toplu yazılır |
 | 3. Haber (RSS, çekme) | `data/haber_akisi.json` | KAP, TCMB, ajanslar ve sembol bazlı Google News akışından süzülmüş, puanlanmış haberler (son ~100) | Düzenli aralıklarla, 7/24 (GitHub Actions, `haber_update.yml`) |
 
 > **Not (20.08.2026):** Gösterge önceki sürümlerde V151/V195 diye
@@ -17,6 +17,15 @@ araştırma (backtest) katmanı.
 > ayrı bir gösterge (30-sembol radar/skor paneli), sinyal üretmez.
 
 ## Mimari
+
+> **Güncel durum (07.12.2026, paket84):**
+> - **Üretimdeki sinyal hattı:** TradingView → Cloudflare Worker (`cloudflare/cloudflare_kopru.js`, kopru: `cloudflare-v1`) → KV → GitHub (`data/tv_alerts_latest.json`). Her kayıt `eventId` taşır; aynı eventId ikinci kez gelirse tekrar yazılmaz ve bildirim gitmez.
+> - **Telegram:** Worker gönderir; alarm etiketi (AKSİYON/İZLE/BİLGİ) `data/alarm_etiket.json`'dan KV'ye alınır.
+> - **Pipedream:** Yalnız Worker'ın isteğe bağlı kopyası (`PIPEDREAM_URL`). Google Sheets yazımı ve IP-8/V195 akışı bu depoda doğrulanmıyor.
+> - **Son doğrulanmış teslim:** Arşivde Cloudflare kökenli kayıtlar ve günlük özet kapsaması (`gunluk_ozet_kapsama.py`).
+> - **Zamanlayıcı:** GitHub `schedule:` gecikmeli çalıştığı için işler Worker'ın zamanlı tetiğinden (repository_dispatch, `ZAMANLI` tablosu) başlatılır.
+>
+> Aşağıdaki şema tarihsel (20.08.2026) haliyle korunmuştur.
 
 ```
 TradingView alarmı ──► Pipedream ──► data/tv_alerts_latest.json ┐
@@ -126,6 +135,8 @@ etkilemez. Her biri kendi ön kayıt/karar kuralı belgesiyle gelir:
 - 24.08.2026 — `hafta_denetim.py` ve `saglik_kontrol.py`'nin işlem
   günlüğü okuma mantığı yeni şemaya güncellendi (M3 metriği tekrar
   hesaplanabilir hale geldi).
+
+- 07.12.2026 — Sinyal hattı Cloudflare Worker'a taşınmış durumda (Pipedream yalnız yedek kopya). README güncellendi (paket84).
 
 ## Notlar
 

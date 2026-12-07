@@ -116,7 +116,7 @@ def test_alarm_etiket_kurali():
     karne = {"turler": {"A": {"hukum": "KALITELI", "olay": 40, "net_T3": {"ort": 1, "t_kume": 2.5}},
                         "B": {"hukum": "ADAY", "olay": 40, "net_T3": {}}, "C": {"hukum": "KENAR_YOK", "olay": 40, "net_T3": {}},
                         "D": {"hukum": "YETERSIZ_ORNEK", "olay": 3, "net_T3": {}}}}
-    T = ae.tur_etiketleri(karne)
+    T = ae.tur_etiketleri(karne, p2_katki=True)          # paket84: giriste AKSIYON icin P2 KATKI_VAR da gerekir
     assert {k: v["etiket"] for k, v in T.items()} == {"A": "AKSIYON", "B": "IZLE", "C": "BILGI", "D": "BILGI"}
 
 
@@ -132,26 +132,10 @@ def test_kopru_etiket_tazeleme_zamanli_tetikte():
     assert "etiketTazele(env, event.scheduledTime)" in js and "bildirimMetni(k, et)" in js
 
 
-# ---------------------------------------------------------------- oran golge
-def test_oran_golge_gecikmeli_oran_ve_hukum():
-    idx = pd.bdate_range("2027-01-04", periods=5)
-    xu = pd.Series([100, 110, 110, 121, 121.0], index=idx)
-    faiz = pd.Series(0.0, index=idx)
-    # 04.01 aksami (kapanistan sonra) uretilen kayit 05.01 getirisine; 05.01 aksami uretilen 06.01 getirisine uygulanir
-    oranlar = [(pd.Timestamp("2027-01-04"), 1.0), (pd.Timestamp("2027-01-05"), 0.5)]
-    D = og.simule(xu, faiz, oranlar, "2027-01-04")
-    assert D["w"].iloc[1] == 1.0 and D["w"].iloc[2] == 0.5
-    o = og.olcu(D)
-    assert o["gun"] == 4 and og.hukum(o).startswith("BEKLIYOR")
-    o2 = {"gun": 130, "ORAN-NAKIT": {"toplam_fark_pct": 1}, "ORAN-SABIT": {"toplam_fark_pct": 2}}
-    assert og.hukum(o2) == "ILERI_TEYIT"
-    o2["ORAN-SABIT"]["toplam_fark_pct"] = -1
-    assert og.hukum(o2) == "KARISIK"
-
-
-def test_oran_golge_onaysiz_taslak():
+# ---------------------------------------------------------------- oran golge (paket84'te yontem 2; testler test_paket84.py'de)
+def test_oran_golge_on_kayit_onayli():
     metin = open(os.path.join(KOK, "ON_KAYIT_ORAN_GOLGE.md"), encoding="utf-8").read()
-    assert not og.onay_satiri_var(metin)                 # onay Altug'da
+    assert og.onay_satiri_var(metin) and "Değişiklik 1" in metin
 
 
 def test_sembol_suzgeci_eski_bicim_ve_hesapla_dosya_yazmaz(tmp_path, monkeypatch):

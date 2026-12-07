@@ -4,7 +4,8 @@
 Git gecmisindeki her ardisik surum ciftinde eski kayit listesi, yeni listenin basi olmali (yalniz ekleme). Bir kayit
 silinmis ya da degistirilmisse cikis 1. Tam gecmis gerekir (actions/checkout fetch-depth: 0).
 Kapsam: data/faktor_portfoy/secim_gecmisi*.json, data/test_portfoyleri/secim_gecmisi_*.json ('kayitlar'),
-        data/*/deneme_kaydi.json ('denemeler'), data/test_portfoyleri/kurul/*.json (ilk commit'ten sonra degismez).
+        data/*/deneme_kaydi.json ('denemeler'), data/test_portfoyleri/kurul/*.json (ilk commit'ten sonra degismez),
+        data/oran_golge/hukumler.json ('hukumler'; paket84).
 """
 import glob
 import json
@@ -12,7 +13,8 @@ import subprocess
 import sys
 
 KAPSAM = [("data/faktor_portfoy/secim_gecmisi*.json", "kayitlar"), ("data/test_portfoyleri/secim_gecmisi_*.json", "kayitlar"),
-          ("data/*/deneme_kaydi.json", "denemeler"), ("data/test_portfoyleri/kurul/*.json", None)]
+          ("data/*/deneme_kaydi.json", "denemeler"), ("data/test_portfoyleri/kurul/*.json", None),
+          ("data/oran_golge/hukumler.json", "hukumler")]          # 07.12 (paket84): oran golge hukumleri degismez
 
 
 def git(*a):

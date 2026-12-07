@@ -1,9 +1,10 @@
 {
- "uretim_utc": "2026-12-07T12:15:54.284325+00:00",
+ "uretim_utc": "2026-12-07T13:45:36.522537+00:00",
  "karne_uretim_utc": "2026-12-05T16:33:18.164024+00:00",
  "suzgec_tarih": "2026-12-07",
+ "p2_hukum": "BASLAMADI",
  "kural": {
-  "KALITELI": "AKSIYON",
+  "KALITELI": "AKSIYON (giris turunde ayrica P2 KATKI_VAR)",
   "ADAY": "IZLE",
   "diger": "BILGI",
   "spk_suzgeci": "sembol gercek_para_haric ise her tur BILGI"
@@ -12,6 +13,7 @@
   "ACIL_CIK": {
    "etiket": "BILGI",
    "hukum": "KENAR_YOK",
+   "yon": "ASAGI",
    "olay": 37,
    "net_T3": -1.678,
    "t_kume": -1.35,
@@ -20,6 +22,7 @@
   "EKLEME_ADAYI": {
    "etiket": "BILGI",
    "hukum": "YETERSIZ_ORNEK",
+   "yon": "YUKARI",
    "olay": 3,
    "net_T3": 1.801,
    "t_kume": 1.47,
@@ -28,6 +31,7 @@
   "IC_STOP": {
    "etiket": "IZLE",
    "hukum": "ADAY",
+   "yon": "ASAGI",
    "olay": 137,
    "net_T3": 0.006,
    "t_kume": 0.02,
@@ -36,6 +40,7 @@
   "P2_ADAY": {
    "etiket": "BILGI",
    "hukum": "KENAR_YOK",
+   "yon": "YUKARI",
    "olay": 101,
    "net_T3": -0.21,
    "t_kume": -0.42,
@@ -44,6 +49,7 @@
   "P2_DIP_DONUS": {
    "etiket": "BILGI",
    "hukum": "YETERSIZ_ORNEK",
+   "yon": "YUKARI",
    "olay": 24,
    "net_T3": 1.834,
    "t_kume": 1.19,
@@ -52,6 +58,7 @@
   "P3_HACIM_BEKLE": {
    "etiket": "BILGI",
    "hukum": "KENAR_YOK",
+   "yon": "YUKARI",
    "olay": 259,
    "net_T3": -0.509,
    "t_kume": -3.07,
@@ -60,6 +67,7 @@
   "P3_RADAR": {
    "etiket": "BILGI",
    "hukum": "KENAR_YOK",
+   "yon": "YUKARI",
    "olay": 197,
    "net_T3": -0.339,
    "t_kume": -1.22,
@@ -68,6 +76,7 @@
   "P3_SKOR_AL": {
    "etiket": "BILGI",
    "hukum": "KENAR_YOK",
+   "yon": "YUKARI",
    "olay": 322,
    "net_T3": -0.48,
    "t_kume": -1.5,
@@ -76,6 +85,7 @@
   "P4_HAZIRLIK": {
    "etiket": "BILGI",
    "hukum": "KENAR_YOK",
+   "yon": "YUKARI",
    "olay": 485,
    "net_T3": -0.245,
    "t_kume": -1.6,
@@ -84,6 +94,7 @@
   "POZ_AZALT": {
    "etiket": "BILGI",
    "hukum": "KENAR_YOK",
+   "yon": "ASAGI",
    "olay": 39,
    "net_T3": -1.931,
    "t_kume": -1.95,
@@ -92,6 +103,7 @@
   "SEKTOR_ROTASYONU": {
    "etiket": "IZLE",
    "hukum": "ADAY",
+   "yon": "YUKARI",
    "olay": 425,
    "net_T3": 0.034,
    "t_kume": 0.18,
@@ -100,6 +112,7 @@
   "STOP_KIRILDI": {
    "etiket": "BILGI",
    "hukum": "YETERSIZ_ORNEK",
+   "yon": "ASAGI",
    "olay": 3,
    "net_T3": -2.307,
    "t_kume": -0.95,
@@ -108,6 +121,7 @@
   "TASIMA": {
    "etiket": "BILGI",
    "hukum": "YETERSIZ_ORNEK",
+   "yon": "YUKARI",
    "olay": 33,
    "net_T3": -0.212,
    "t_kume": -0.42,
@@ -227,7 +241,7 @@
    "suc_duyurusu"
   ],
   "ODINE": [
-   "diger",
+   "islem_bazli_manipulasyon",
    "suc_duyurusu"
   ],
   "OZATD": [
@@ -254,7 +268,7 @@
    "islem_bazli_manipulasyon"
   ],
   "SKYLP": [
-   "diger",
+   "islem_bazli_manipulasyon",
    "suc_duyurusu"
   ],
   "SMRVA": [
@@ -274,7 +288,6 @@
    "suc_duyurusu"
   ],
   "TERA": [
-   "diger",
    "islem_bazli_manipulasyon",
    "suc_duyurusu"
   ],
@@ -286,7 +299,7 @@
    "islem_bazli_manipulasyon"
   ],
   "TRHOL": [
-   "diger",
+   "islem_bazli_manipulasyon",
    "suc_duyurusu"
   ],
   "TUKAS": [
@@ -312,9 +325,9 @@
   },
   "P3_SKOR_AL": {
    "olay": 313,
-   "cikarilan": 10,
+   "cikarilan": 5,
    "net_T3_tum": -0.48,
-   "net_T3_suzgecli": -0.542
+   "net_T3_suzgecli": -0.547
   },
   "STOP_KIRILDI": {
    "olay": 3,

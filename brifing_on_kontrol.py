@@ -291,6 +291,9 @@ def main():
     if tb:
         resmi["tuik_bulten"] = {"uretim_tr": tb.get("uretim_tr"), "liste_durum": tb.get("liste_durum"),
                                 "icerik_durum": tb.get("icerik_durum"), "notlar": tb.get("notlar"),
+                                # 07.12 (paket84): son basarili liste zamani ve veri durumu (ESKI_VERI ise yeni uretim saati veri saati degildir)
+                                "veri_durumu": tb.get("veri_durumu"), "son_basarili_liste_utc": tb.get("son_basarili_liste_utc"),
+                                "son_basarisiz_deneme_utc": tb.get("son_basarisiz_deneme_utc"),
                                 "bultenler": [{k: b.get(k) for k in ("baslik", "donem", "url", "icerik_durum", "degerler")}
                                               for b in (tb.get("bultenler") or [])[:8]],
                                 "teyit": "✅ TUIK (depo, Actions okumasi); icerik_durum OK degilse degerler ◐ haberden"}
@@ -534,7 +537,9 @@ def main():
               f" · PPK ile: {(fz.get('ppk_karsilastirma') or {}).get('durum')}"]
     if resmi.get("tuik_bulten"):
         tbm = resmi["tuik_bulten"]
-        L += ["", f"## TÜİK bültenleri ({tbm['uretim_tr']}; liste {tbm['liste_durum']}, içerik {tbm['icerik_durum']})", ""]
+        L += ["", f"## TÜİK bültenleri ({tbm['uretim_tr']}; liste {tbm['liste_durum']}, içerik {tbm['icerik_durum']})", "",
+              f"- Veri durumu: {tbm.get('veri_durumu') or '-'} · son başarılı liste: {tbm.get('son_basarili_liste_utc') or '-'}"
+              + (f" · son başarısız deneme: {tbm['son_basarisiz_deneme_utc']}" if tbm.get("son_basarisiz_deneme_utc") else "")]
         for b in tbm["bultenler"]:
             d = b.get("degerler") or {}
             L.append(f"- [{b['baslik']} {b.get('donem') or ''}]({b['url']}) · {b.get('icerik_durum')}"
@@ -550,7 +555,8 @@ def main():
         if o.get("suzgec_alarm"):
             L.append(f"  - SPK süzgecindeki sembollerde alarm (BİLGİ): {', '.join(f'{k} {v}' for k, v in sorted(o['suzgec_alarm'].items()))}")
     L += [f"- Son alarm: {al['son_alarm_tr']} TR · tekil kayıt {al['tekil_kayit']}", f"- Not: {al['not']}",
-          "- Etiket kuralı (alarm_etiket.py): karne KALİTELİ → AKSİYON, ADAY → İZLE, diğerleri BİLGİ; SPK süzgecindeki sembolde her tür BİLGİ.", "",
+          "- Etiket kuralı (alarm_etiket.py): karne KALİTELİ → AKSİYON (giriş türünde ayrıca portföy kıyası KATKI_VAR; yoksa İZLE), "
+          "ADAY → İZLE, diğerleri BİLGİ; SPK süzgecindeki sembolde her tür BİLGİ.", "",
           "## Hedef/fiyat oranı tuhaf kayıtlar (hedef olarak yazılmaz)", ""] + \
         ([f"- {t['sembol']} {t['kurum']} {t['tarih']}: hedef {t['hedef_tl']} / kapanış {t['kapanis']} = {t['oran']}" for t in resmi["hedef_fiyat_tuhaf"]["kayitlar"]] or ["- (yok)"])
     if resmi.get("spk_bulten_ozetleri"):

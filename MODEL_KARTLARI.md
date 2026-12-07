@@ -64,6 +64,11 @@ Kurallar `ARASTIRMA_CERCEVESI.md` 10–12. Rakamlar `data/pbo/sonuc.md` (2016-07
   - KAP'la doğrulanmış küçük bedelsizler fiyat düzeltmesine eklenebiliyor (`fiyat_duzeltme_kontrol.py` → `bedelsiz_ek.json`).
 - **Kapı durumları değişmedi.**
 
+**paket84 notları (07.12.2026, ölçüm bütünlüğü):**
+- **Kapı 4:** Yalnız modelin kendi ileri sonuç dosyasındaki değişmez 120 seans hükmüyle açılır. Ön kayıt parmak izi tutmalıdır. Elle yazılan `ileri_hukum` kapıyı açmaz.
+- **Oran gölge:** Geriye testle aynı muhasebeyle ölçülür (Değişiklik 1; ileri veri yokken).
+- **SPK süzgeci:** Geçmiş günlere nokta-zaman uygulanır.
+
 **Her kart için ortak varsayımlar:**
 - **Veri:** Yahoo (bölünme düzeltmeli kapanış), İş Yatırım mali tabloları, KAP tarihleri, EVDS.
 - **Gecikme:** KAP tarihi; yoksa dönem sonu + 60/70 gün.

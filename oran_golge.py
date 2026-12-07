@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
-"""ORAN KURALI ILERI GOLGE OLCUMU (07.12.2026, paket83). SALT OLCUM, emir uretmez, TAVSIYE DEGILDIR.
-Kurallar: ON_KAYIT_ORAN_GOLGE.md (Durum ONAYLANDI olmadan ileri donem hesaplanmaz; onay commit'inin tarihi kayit tarihidir).
+"""ORAN KURALI ILERI GOLGE OLCUMU (07.12.2026, paket83; yontem 2 paket84). SALT OLCUM, emir uretmez, TAVSIYE DEGILDIR.
+Kurallar: ON_KAYIT_ORAN_GOLGE.md (Durum ONAYLANDI olmadan ileri donem hesaplanmaz; ILK onay commit'inin tarihi kayit tarihidir).
 
 Soru: Hisse orani kurali (faktor_portfoy.hisse_orani; aylik kayit data/faktor_portfoy/secim_gecmisi.json) ILERI donemde
 nakdi ve sabit orani geciyor mu? Geriye testte 2021-26 gecti (p 0,017), 2016-21 gecemedi (TEYIT_YOK) -> rejime bagli olabilir.
 
-Portfoyler (gunluk, kayit tarihinin ertesi gununden):
-  ORAN  : w x XU030 + (1 - w) x nakit. w = t gunu kapanisinda bilinen SON aylik kayit (uretim tarihi < t+1); t+1 getirisine uygulanir.
-  SABIT : 0,526 x XU030 + 0,474 x nakit (0,526 = geriye testte 2021-06..2026-11 aylik oranlarin ortalamasi; on kayitli sabit).
-  XU030 : al-tut.   NAKIT : politika faizi (TCMB PPK; karar ertesi gun yururluge girer), takvim gunu / 365.
-  Maliyet: oran degisiminde |dw| x %0,125 (tek yon).
-Hukum (>= 120 islem gunu; 250. gunde ikinci bakis): ILERI_TEYIT = ORAN toplam getirisi NAKIT'ten VE SABIT'ten buyuk;
-  ILERI_RED = ikisinden de kucuk; aksi KARISIK. t (gunluk fark) yalniz raporlanir (120 gunde guc dusuktur).
-Cikti: data/oran_golge/sonuc.json, sonuc.md, nav.csv
+YONTEM 2 (paket84, On kayit Degisiklik 1; ileri veri yokken): geriye testle AYNI muhasebe (geriye_p3.endeks_oranli):
+  hisse (XU030 adedi) ve nakit bakiyesi ayri tasinir; agirlik getiriyle kayar; yeni oran kaydi (ya da kayit tarihindeki son oran)
+  bir SONRAKI islem gununun ACILISINDA uygulanir; maliyet yalniz gerceklesen islemde |islem| x %0,125. Nakit politika faiziyle
+  (karar ertesi gun) takvim gunu/365 islenir.
+  SABIT: ayni tarihlerde 0,526'ya dengelenir. XU030: kayit gunu kapanisindan al-tut. NAKIT: yalniz faiz.
+HUKUM (degismez kayit): kayit gununden sonraki ILK 120 Yahoo XU030 seansi tamamlaninca bir kez yazilir; 250. seansta ikinci bakis.
+  ILERI_TEYIT = ORAN toplam getirisi NAKIT'ten VE SABIT'ten buyuk; ILERI_RED = ikisinden de kucuk; aksi KARISIK.
+  Kayit data/oran_golge/hukumler.json'a EKLENIR (kayit_butunluk.py: yalniz ekleme). Sonraki gunler hukmu degistirmez.
+Cikti: data/oran_golge/sonuc.json, sonuc.md, nav.csv (guncel, hukum degil), hukumler.json (degismez)
 """
 import datetime as dt
 import json
@@ -23,10 +24,10 @@ import pandas as pd
 
 ON_KAYIT = "ON_KAYIT_ORAN_GOLGE.md"
 CIKTI = "data/oran_golge"
+HUKUM_DOSYA = f"{CIKTI}/hukumler.json"
 SABIT_ORAN = 0.526
-MALIYET_TEK = 0.00125
-MIN_GUN = 120
-IKINCI_BAKIS = 250
+BAKISLAR = (120, 250)
+YONTEM = 2
 
 
 def onay_satiri_var(metin):
@@ -50,55 +51,42 @@ def kayit_tarihi(yol=ON_KAYIT):
     return None
 
 
-def oran_serisi(kayitlar):
-    """[(gecerlilik_tarihi, w)]: kaydin uretim (UTC) tarihinden SONRAKI islem gununden itibaren gecerli."""
-    out = []
+def oranlar_kur(kayitlar, kt):
+    """{tarih: w}: kayit tarihinde bilinen SON kayit (kayit tarihine yazilir -> ertesi seans acilisi) + sonraki kayitlar.
+    Kaydin tarihi uretim (UTC) tarihidir; endeks_oranli bir sonraki islem gununde uygular."""
+    L = []
     for r in kayitlar or []:
         w = r.get("hisse_orani")
         w = w.get("hisse_orani") if isinstance(w, dict) else w
         u = (r.get("uretim_utc") or "")[:10]
-        if w is None or not u:
-            continue
-        out.append((pd.Timestamp(u), float(w)))
-    return sorted(out)
+        if w is not None and u:
+            L.append((u, float(w)))
+    L.sort()
+    once = [x for x in L if x[0] <= kt]
+    out = {kt: once[-1][1]} if once else {}
+    for u, w in L:
+        if u > kt:
+            out[u] = w
+    return out
 
 
-def simule(xu, faiz, oranlar, bas):
-    """xu: XU030 kapanis Series; faiz: yillik % Series (ayni takvim); oranlar: [(tarih, w)]; bas: kayit tarihi.
-    Donus: DataFrame[ORAN, SABIT, XU030, NAKIT, w] NAV (bas gunu kapanisi = 1)."""
-    takvim = xu.index[xu.index >= pd.Timestamp(bas)]
-    if len(takvim) < 2:
+def simule(xu, gf, oranlar, kt, son=None):
+    """xu: DataFrame[Open, Close] (takvim indeksli); gf: gunluk nakit getirisi (i kapanisi -> i+1). Donus: DataFrame NAV."""
+    import geriye_p3 as g3
+    takvim = xu.index
+    bas = int(takvim.searchsorted(pd.Timestamp(kt), side="right")) - 1    # kayit gunu (ya da oncesindeki son seans)
+    son = len(takvim) - 1 if son is None else son
+    if bas < 0 or son - bas < 1:
         return None
-    r_xu = xu.pct_change().reindex(takvim)
-    gun = pd.Series(takvim[1:] - takvim[:-1], index=takvim[1:]).dt.days
-    r_n = (faiz.reindex(takvim).shift(1) / 100 * gun / 365).reindex(takvim)
-    nav = {"ORAN": [1.0], "SABIT": [1.0], "XU030": [1.0], "NAKIT": [1.0]}
-    w_onceki, ws = None, []
-
-    def w_t(t):
-        g = [w for d, w in oranlar if d < t]
-        return g[-1] if g else None
-    for i in range(1, len(takvim)):
-        t0, t = takvim[i - 1], takvim[i]
-        w = w_t(t0 + pd.Timedelta(days=1))           # t0 kapanisinda bilinen son kayit
-        if w is None:
-            w = w_onceki if w_onceki is not None else 0.0
-        mal = abs(w - w_onceki) * MALIYET_TEK if w_onceki is not None else w * MALIYET_TEK
-        rx, rn = float(r_xu[t]), float(r_n[t])
-        nav["ORAN"].append(nav["ORAN"][-1] * (1 + w * rx + (1 - w) * rn - mal))
-        nav["SABIT"].append(nav["SABIT"][-1] * (1 + SABIT_ORAN * rx + (1 - SABIT_ORAN) * rn - (SABIT_ORAN * MALIYET_TEK if i == 1 else 0)))
-        nav["XU030"].append(nav["XU030"][-1] * (1 + rx))
-        nav["NAKIT"].append(nav["NAKIT"][-1] * (1 + rn))
-        ws.append(w)
-        w_onceki = w
-    D = pd.DataFrame(nav, index=takvim)
-    D["w"] = [None] + ws
-    return D
+    oran = g3.endeks_oranli(xu, takvim, gf, bas, son, oranlar)
+    sabit = g3.endeks_oranli(xu, takvim, gf, bas, son, {d: SABIT_ORAN for d in oranlar})
+    nak = g3.nakit_nav(gf, takvim, bas, son)
+    c = xu["Close"].iloc[bas:son + 1]
+    return pd.DataFrame({"ORAN": oran / oran.iat[0], "SABIT": sabit / sabit.iat[0], "XU030": c / c.iat[0], "NAKIT": nak / nak.iat[0]})
 
 
 def olcu(D):
-    gun = len(D) - 1
-    out = {"gun": gun}
+    out = {"gun": len(D) - 1, "son_tarih": str(D.index[-1].date())}
     for c in ("ORAN", "SABIT", "XU030", "NAKIT"):
         s = D[c]
         out[c] = {"toplam_pct": round((s.iloc[-1] - 1) * 100, 3), "maks_dusus_pct": round(((s / s.cummax()) - 1).min() * 100, 3)}
@@ -111,40 +99,63 @@ def olcu(D):
 
 
 def hukum(o):
-    if o["gun"] < MIN_GUN:
-        return f"BEKLIYOR ({o['gun']}/{MIN_GUN} islem gunu)"
     n, s = o["ORAN-NAKIT"]["toplam_fark_pct"], o["ORAN-SABIT"]["toplam_fark_pct"]
     return "ILERI_TEYIT" if (n > 0 and s > 0) else ("ILERI_RED" if (n < 0 and s < 0) else "KARISIK")
 
 
+def hukumleri_yaz(D, meta, yol=HUKUM_DOSYA):
+    """Her bakis (120, 250) icin, o seans sayisina ulasildiysa ve daha once yazilmadiysa ILK N seansin olcusunu EKLER."""
+    try:
+        H = json.load(open(yol, encoding="utf-8"))
+    except Exception:
+        H = {"not": "Degismez kayit: her bakis bir kez yazilir; kayit_butunluk.py yalniz eklemeye izin verir.", "hukumler": []}
+    var = {h["bakis"] for h in H["hukumler"]}
+    yeni = []
+    for n in BAKISLAR:
+        if n in var or len(D) - 1 < n:
+            continue
+        o = olcu(D.iloc[:n + 1])
+        yeni.append({"bakis": n, "hukum": hukum(o), "olcu": o, **meta, "yazim_utc": dt.datetime.now(dt.timezone.utc).isoformat()})
+    if yeni:
+        H["hukumler"] += yeni
+        os.makedirs(os.path.dirname(yol), exist_ok=True)
+        json.dump(H, open(yol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return H["hukumler"]
+
+
 def main():
-    from portfoy_kiyas import faiz_serisi
+    from portfoy_kiyas import faiz_serisi, gun_faiz
     from h_testleri import _cek, sha256
     os.makedirs(CIKTI, exist_ok=True)
     kt = kayit_tarihi()
-    out = {"uretim_utc": dt.datetime.now(dt.timezone.utc).isoformat(), "on_kayit_sha256": sha256(ON_KAYIT), "kayit_tarihi": kt,
-           "sabit_oran": SABIT_ORAN, "min_gun": MIN_GUN}
+    meta = {"on_kayit_sha256": sha256(ON_KAYIT), "kayit_tarihi": kt, "git_sha": os.environ.get("GITHUB_SHA"), "yontem": YONTEM}
+    out = {"uretim_utc": dt.datetime.now(dt.timezone.utc).isoformat(), **meta, "sabit_oran": SABIT_ORAN, "bakislar": list(BAKISLAR)}
     if not kt:
         out["durum"] = "ON_KAYIT_ONAYLANMADI"
         out["not"] = f"{ON_KAYIT} satir basinda '**Durum:** ONAYLANDI' ile main'e commit edilmeden ileri donem baslamaz."
     else:
-        xu = _cek("XU030", False)["Close"]
+        xu = _cek("XU030", False)
         kararlar = json.load(open("data/tcmb_ppk.json", encoding="utf-8"))["kararlar"]
-        faiz = faiz_serisi(xu.index, kararlar)
+        gf = gun_faiz(xu.index, faiz_serisi(xu.index, kararlar))
         kay = (json.load(open("data/faktor_portfoy/secim_gecmisi.json", encoding="utf-8")).get("kayitlar") or [])
-        D = simule(xu, faiz, oran_serisi(kay), kt)
+        D = simule(xu, gf, oranlar_kur(kay, kt), kt)
         if D is None:
-            out["durum"] = "VERI_YOK (kayit tarihinden sonra en az iki islem gunu gerekir)"
+            out["durum"] = "VERI_YOK (kayit tarihinden sonra en az bir seans gerekir)"
         else:
             D.to_csv(f"{CIKTI}/nav.csv")
-            o = olcu(D)
-            out.update({"durum": "OLCULDU", "olcu": o, "hukum": hukum(o), "son_oran": D["w"].dropna().iloc[-1] if D["w"].notna().any() else None,
-                        "ikinci_bakis_gunu": IKINCI_BAKIS})
+            meta["veri_son_tarih"] = str(D.index[-1].date())
+            H = hukumleri_yaz(D, meta)
+            out.update({"durum": "OLCULDU", "guncel_olcu": olcu(D), "hukumler": H,
+                        "sonraki_bakis": next((n for n in BAKISLAR if n not in {h["bakis"] for h in H}), None)})
     json.dump(out, open(f"{CIKTI}/sonuc.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=str)
-    L = ["# Oran kurali ileri golge olcumu", "", f"On kayit: {ON_KAYIT} · kayit tarihi {kt or '-'} · durum {out['durum']}", ""]
-    if out.get("olcu"):
-        o = out["olcu"]
-        L += [f"Hukum: **{out['hukum']}** · {o['gun']} islem gunu · son oran {out.get('son_oran')}", "",
+    L = ["# Oran kurali ileri golge olcumu", "",
+         f"On kayit: {ON_KAYIT} · kayit tarihi {kt or '-'} · yontem {YONTEM} · durum {out['durum']}", ""]
+    for h in out.get("hukumler") or []:
+        L.append(f"- **{h['bakis']}. seans hukmu (degismez): {h['hukum']}** · veri sonu {h['olcu']['son_tarih']} · "
+                 f"ORAN-NAKIT {h['olcu']['ORAN-NAKIT']['toplam_fark_pct']} · ORAN-SABIT {h['olcu']['ORAN-SABIT']['toplam_fark_pct']}")
+    if out.get("guncel_olcu"):
+        o = out["guncel_olcu"]
+        L += ["", f"Guncel durum (HUKUM DEGILDIR): {o['gun']} seans · sonraki bakis {out.get('sonraki_bakis')}. seans", "",
               "| Portfoy | Toplam % | Maks dusus % |", "|---|---|---|"] + \
              [f"| {c} | {o[c]['toplam_pct']} | {o[c]['maks_dusus_pct']} |" for c in ("ORAN", "SABIT", "XU030", "NAKIT")] + \
              ["", "| Fark | Toplam fark (puan) | t (gunluk) |", "|---|---|---|"] + \
