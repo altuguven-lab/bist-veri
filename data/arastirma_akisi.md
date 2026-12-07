@@ -8,9 +8,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 30 |
-| haber | OK | 46 |
+| haber | OK | 43 |
 | kurum_yayin_sayfalari | OK | 47 |
-| kuresel_gorunum | OK | 16 |
+| kuresel_gorunum | OK | 17 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -96,6 +96,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-07 [Uluslararası Piyasalar Kapanış Raporu – 07.12.2026](https://arastirma.isyatirim.com.tr/2026/12/08/uluslararasi-piyasalar-kapanis-raporu-07-12-2026/) (diger)
 - 2026-12-07 [İş Varant Raporu: İş Varant 07/12/2026](https://arastirma.isyatirim.com.tr/2026/12/07/is-varant-raporu-is-varant-07-12-2026/) (diger)
 - 2026-12-07 [CFTC FX Trader Raporu -7.12.2026](https://arastirma.isyatirim.com.tr/2026/12/07/cftc-fx-trader-raporu-7-12-2026/) (diger)
 - 2026-12-07 [ELÜS Günlük Bülteni 07/12/2026](https://arastirma.isyatirim.com.tr/2026/12/07/elus-gunluk-bulteni-07-12-2026/) (diger)
@@ -124,6 +125,8 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-05 **Fitch**: [Fitch: Türkiye sınırının açılması Ermenistan ekonomisini güçlendirebilir - Operativ Məlumat Mərkəzi](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT3VIb0dHY0Uwa255SXBZTjdYSHV1QkVSNVNEbjZ1dFRIczFjdjlOS2JrWEJEMGxBaFl1emZMU2JmaU1lNzAxTjZtckZyZ2FJd0w4YlRSZXpybTJ6VzFhNzM2dl9IRndUTi1zelcxcGNtVEhvLUViRTlIN2FGS3Q4UUprYVZiMmVZbUtQYmhxRGxiZHVzSzBFVVhPSTBnU3VYZ25DSzdDOU9JUk0?oc=5)
 - 2026-12-05 **Morgan Stanley**: [Morgan Stanley: TCMB ilk faiz indirimini Mart 2027'ye bıraktı - Ekonomim](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd1V1RzExYmZLSkR6QnR3Q05meHhibUE2Uld1WTlPcEV5MDBoRWV4eTF3Tm5kX21hYngzaG96R0NNdlFPY1BJeDN3SWZWZDBwZVA2dFd0WVdmX0U1bEhDTWh5M2tzZmIxNkU4dEtoaHhuTG94c2xJUkFXeE1DNGJ3SDRURV9CdFJCQlQyYTZwZy1kLVQ4eXBJZlByd0NTZjRxZU13MWxiZ0tuUQ?oc=5)
 - 2026-12-05 **Bank of America**: [» BofA’ya göre dolar 3 ay sonra kaç lira olacak? - 10Haber](https://news.google.com/rss/articles/CBMihwFBVV95cUxOQzNhWXZ0Q3N0Y0p3QTBoWVgtLVEzNXlxYjRFdjRRQmUzSW1oV3FkLUphek40Um1VNlNOUXRkRkNPSHpwVmFOamNDYTdWTHFtdkpEV1ZTVEs1Um1FR29Kb2EzREd2N21PSFFqNlJfWWhxbGp2X0JPdksxcmc5Z2sxTkw3M0NodTA?oc=5)
+- 2026-12-04 **Morgan Stanley**: [Morgan Stanley TCMB faiz indiriminde rotayı Mart 2027’ye çevirdi - Bölge Gündemi](https://news.google.com/rss/articles/CBMisgFBVV95cUxPTEpjNllrUE5EMktQMnZKdFJkMmtGa3NUMWk2bzVaTFMzaUpTVnhqSlB2Y2gycmJIVnI2dDI4UUNvNWhfdkw4dW9pcmFsVDQtV0tFNUxkU1NNQjN1VHdLWVlYTHBMMEFPNDFrZnhLR3lYd0JaZ3kzQzdqZXdlUWZrVmthUXRjdS1xYk5WQ1dOX01GeXhjYnJNblI3aWlWNl9fTTc0M2N5Z2tCbkJySlNvYlJ3?oc=5)
+- 2026-12-04 **Bank of America**: [Bank of America'nın Üç Aylık Türk Lirası Stratejisi Belli Oldu - Dosya Haber](https://news.google.com/rss/articles/CBMiowFBVV95cUxOZXhscUtGTTlDS2ZCQnQ5LWxTSUZpclJKcGt1T0JkLVF1WjVEdnZ0cUxaU1o0T3hHN0NVenlUNzBpRDRKRG9vRjRoUGJGOTVpa0lDTFRuM3BlaU83Z01XNkZzQzNaLU52dFcxR2RSYkttMXFhc1NtbURib1dwV2VqY2dYblZjWVg1LTNJMmdIdjN5elV3T0VPMFNCWl90TXJFZjdR?oc=5)
 - 2026-12-04 **Bank of America**: [BofA FORMT Ve TRALT'ta Pay Sınırının Altına Düştü - Finans Hattı](https://news.google.com/rss/articles/CBMijAFBVV95cUxNQnBQLXZEa0ZIcjVvM1JyMERkREYyU3l5RDVrUDlMXzJsbnlieC04RWRNa01NNV9XaUxIbXhEZkpMdS00SGk2M2RyMjR4TU5pUXhXemlfWkl0SldpWGJYMHR4S0hwdmMzZzdSTU1zNHFPSW5sWEtXUGJnTVY3SlVRekYwNmJaeWN1X0Vxag?oc=5)
 - 2026-12-04 **Bank of America**: [Bank of America’dan Türk lirasına kritik destek - Nirvana Haber](https://news.google.com/rss/articles/CBMihAFBVV95cUxPS0JNRkN0S1FTeEp5X2tDQzF2TTVYZUZ5UEk0bnZUVEVkRXRvOHZuczZuSjVqM0pjb2RjcEoyNHpGRlVIa3VrU1hRZmxmeDlGeWktSkE3VGJWdkdfSmszbzZJN29BSi1MbENzVk9yeVpSRFFwTFNRYTluZDBFVzZzcG9sRE0?oc=5)
 - 2026-12-04 **Bank of America**: [BofA'nın TL stratejisi belli oldu: Üç aylık öngörüsünü açıkladı - Ekonomim](https://news.google.com/rss/articles/CBMirAFBVV95cUxNb05MWUF3eTlsaFFleWxSSGJpcmlSSDVnck05VGJyTUlOVnNhZDNRODRlaFdXNFZ0aW54YlRIcVkweWUzT1k5N290UjZsTmw5VHRxS0JEUFFfY3FHMlJiSV8wcFZVUkUyTExETWI5bXZYTE0xMWE1aHNUeU43bmFPZWxEbERXNTZ4RXg2SjFLMTRSejJtdXJuOU5kN3FWb0pHUnVybWNZa2tjZHR0?oc=5)
@@ -132,8 +135,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-04 **HSBC**: [HSBC'den TCELL Ve TTKOM İçin Hedef Fiyat Güncellemesi - Finans Hattı](https://news.google.com/rss/articles/CBMigwFBVV95cUxPOG41Qk54MXFHaV9TR00yY2NVMFpjR0ZPWkNyZUV5VzNibnVsMEkyQTk4cjZJejBKM2UtLUpScEZKSlF0ZUh1Q1RKR1RjcVdkZGM2N201Q1gyQzdmX0lpX1JMTVo4WGM5bmlZd2FIajFXbXptR1k1aENUUlJPcElrcmcwRQ?oc=5)
 - 2026-12-04 **Deutsche Bank**: [Deutsche Bank'tan Türkiye değerlendirmesi: TCMB'den faiz artırımı beklenmiyor - Foreks.com](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTktXSVFlbTBPUnVPdGVGa2ZMUFQ5RHNoN2hZR29kbzNaRDRucjc5SVNaRzA4NkVnS08xZmJtZ3JTVE1KMUZONDlrX2ZwT0p3dTlJcUlkNmh6YlB1SmZNeWhOT29BNHdmakxQQkU5RXdPZjNrdXZUek5SVW1TN3NkakpVUXMxQ2N3ME0xckhlUGhQSWtrajRGNEtkcDg3N0xBVmFIMUxnMGJXYmpoX1pWMzk3Qll1Q3AtSk1ZMFJDcGdRYlo1bVA4dC1fN3ZlaFFQTzY3MGZNcDh1YjlYR1VRT1cwOXJWVzJBU2dmQ3JB?oc=5)
 - 2026-12-04 **Deutsche Bank**: [Deutsche Bank'tan 2027 Uyarısı: Küresel Likidite ve Türkiye Tablosu - Dosya Haber](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1RjZFdpMUJiTXFlVjRjbk56ejMzSzFJdzFYS3lfTjFZOUJ5N3F1NHlLM3FwTlR6MjNkcTZNOWRIN19BVWxienBrYmVzYm9tcHN4c1pLdHJMNzZrRER4Z0xVVXlISEgtVnZOT2VvTlRCVU9aVlF0OTJubjl3WjN6N0sxUlY5SHVYWC1GdEVwQXR2VzdoZUZQODU4Wk1WMElnRlFjQ1hCTm4?oc=5)
-- 2026-12-04 **Fitch**: [Fitch'ten Türk bankalarına risk uyarısı - Nefes Gazetesi](https://news.google.com/rss/articles/CBMiekFVX3lxTE1NRURoeXNEZXMwczhRZFY5Qm1WOThIU2wwdFBzLWlVSDRnU3RtQklLMmp6YllGeFRHWmZqblk0RUY1SjNZTFdrQ1FYYjllQkZwUEhJcFRKZ2xkUVVGZGt4NWdnT1Y5ZzdDc0pWTlV2azdSNC1LdUl3TkR3?oc=5)
-- 2026-12-04 **JPMorgan**: [JPMorgan: Türkiye hisseleri kasımda gelişen piyasalardan daha az geriledi - EKOTÜRK](https://news.google.com/rss/articles/CBMipAFBVV95cUxOcGw5THBZWjQzSTVHSUljRFpKb2p0NGkxMjNiMVVVTDJHbmY5ZjJPRktyWkZiNV9iVE1odVM2UlNzbk5FdTdXNmRlQ3pseVo3WDhuRUNJQzlKNk8wZnAyU1hod0FpWnpGMHEtc0xLejQxXzFpU2ZQU0VFc010YURqNkh2bmhXcUVEeTZLSHZNX210NVZEX2ZXRUZ0bm1PY2s4OVFjeQ?oc=5)
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
