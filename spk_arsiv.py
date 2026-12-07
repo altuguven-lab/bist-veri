@@ -21,6 +21,9 @@ CIKTI = "data/spk_tedbir"
 YAPTIRIM_TURLERI = ("islem_yasagi", "tedbir", "suc_duyurusu")   # manipulasyon/piyasa bozucu eylem kararlari
 BEKLEME = float(os.environ.get("SPK_BEKLEME", "1.0"))
 YENIDEN = os.environ.get("SPK_YENIDEN", "0") == "1"   # 07.12 (paket82): gerekce alani olmayan bultenleri yeniden oku
+# 07.12 (paket83c): okuma surumu. paket82 kosulu ("kod_gerekce" yoksa yeniden oku) paket83'un yeni okuyucusunu (yaziyla sure,
+# madde numaralari) tetiklemiyordu: butun bultenlerde alan zaten vardi. YENIDEN=1 artik okuma_surumu eski olan her bulteni okur.
+OKUMA_SURUMU = 2
 
 
 def yil_url(yil, bugun=None):
@@ -135,14 +138,15 @@ def main():
         ok = 0
         for k in L:
             eski = arsiv.get(k["bulten_no"])
-            if eski and eski.get("durum") == "OK" and (not YENIDEN or "kod_gerekce" in eski):
+            if eski and eski.get("durum") == "OK" and (not YENIDEN or eski.get("okuma_surumu", 1) >= OKUMA_SURUMU):
                 ok += 1
                 continue
+            ozet["yeniden_okunan"] = ozet.get("yeniden_okunan", 0) + bool(eski)
             oz = kt.spk_pdf_ozet(k, bilinen=bilinen)
             arsiv[k["bulten_no"]] = {"bulten_no": k["bulten_no"], "tarih": k.get("tarih"), "url": k["url"], "durum": oz.get("durum"),
                                      "karar_kodlari": oz.get("karar_kodlari"), "gecen_kodlar": oz.get("gecen_kodlar"),
                                      "pay_satis_kodlari": oz.get("pay_satis_kodlari"), "metin_yetersiz": oz.get("metin_yetersiz"),
-                                     "kod_gerekce": oz.get("kod_gerekce")}
+                                     "kod_gerekce": oz.get("kod_gerekce"), "okuma_surumu": OKUMA_SURUMU}
             ok += oz.get("durum") == "OK"
             time.sleep(BEKLEME)
         ozet["yil"][yil] = {"bulten": len(L), "okunan": ok}
