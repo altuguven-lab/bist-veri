@@ -1,9 +1,13 @@
 {
- "uretim_utc": "2026-12-07T12:15:55.496878+00:00",
- "on_kayit_sha256": "c571faf4c9adca59e1009c8f4e65eebf1766a81c9703e1603fb01831c0065a70",
- "kayit_tarihi": null,
+ "uretim_utc": "2026-12-07T16:42:45.002360+00:00",
+ "on_kayit_sha256": "00118074e881e8e775128dc58fc65ab602a73cead1f539b449c73b1a7a1a4336",
+ "kayit_tarihi": "2026-12-07",
+ "git_sha": "46e921d2524b4fb2847a1b2823beddaba3cc82fb",
+ "yontem": 2,
  "sabit_oran": 0.526,
- "min_gun": 120,
- "durum": "ON_KAYIT_ONAYLANMADI",
- "not": "ON_KAYIT_ORAN_GOLGE.md satir basinda '**Durum:** ONAYLANDI' ile main'e commit edilmeden ileri donem baslamaz."
+ "bakislar": [
+  120,
+  250
+ ],
+ "durum": "VERI_YOK (kayit tarihinden sonra en az bir seans gerekir)"
 }
