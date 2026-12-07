@@ -1,34 +1,242 @@
 {
- "uretim_tr": "2026-11-30 20:05",
- "deger_tarama_uretim_utc": "2026-11-30T17:05:20.318189+00:00",
+ "uretim_tr": "2026-12-07 20:24",
+ "deger_tarama_uretim_utc": "2026-12-07T17:23:35.165077+00:00",
  "h6_siralama_tarihi": "2026-10-30T07:21:42.062288+00:00",
  "not": "Salt olcum, tavsiye degildir. K1 = bilanco surprizi ust %20 + tahmini degerin altinda (orta guven). Kanit AYLIK ufukta (H6 F5). Kisa vade (10 gun) icin yalniz H10c listesi var (asagida). Deger tek basina OOS'ta ise yaramadi (H6 F3). Kurum kumesi/MKK listesinde yer almak sirket hakkinda hukum degildir.",
- "k1": [],
- "k2": [],
- "k3": [
+ "k1": [
+  {
+   "kod": "KRDMD",
+   "sektor": "Metal",
+   "f5": 0.89,
+   "bilesik": 0.679,
+   "bilesik_ust": true,
+   "fiyat": 34.76,
+   "tahmini_deger": 52.67,
+   "potansiyel_pct": 51.5,
+   "guven": "orta",
+   "yontem_dagilimi_pct": 15.5,
+   "yahoo_potansiyel_pct": 49.8,
+   "yahoo_analist": 6,
+   "son_bilanco": "2026/09",
+   "degerlenmedi": null,
+   "etiketler": [
+    "kurum_kumesi=2"
+   ],
+   "kume_ayrinti": [
+    "2026-12-02 Pay Alım Satım Bildirimi",
+    "2026-11-23 Pay Alım Satım Bildirimi"
+   ]
+  },
+  {
+   "kod": "TOASO",
+   "sektor": "Otomotiv",
+   "f5": 0.85,
+   "bilesik": 0.644,
+   "bilesik_ust": false,
+   "fiyat": 247.4,
+   "tahmini_deger": 353.51,
+   "potansiyel_pct": 42.9,
+   "guven": "orta",
+   "yontem_dagilimi_pct": 16.3,
+   "yahoo_potansiyel_pct": 65.7,
+   "yahoo_analist": 11,
+   "son_bilanco": "2026/09",
+   "degerlenmedi": null,
+   "etiketler": [
+    "kurum_kumesi=1"
+   ],
+   "kume_ayrinti": [
+    "2026-12-03 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
+   ]
+  },
   {
    "kod": "YEOTK",
    "sektor": "Enerji",
    "f5": 1.0,
    "bilesik": 0.739,
    "bilesik_ust": true,
-   "fiyat": null,
-   "tahmini_deger": null,
-   "potansiyel_pct": null,
-   "guven": null,
-   "yontem_dagilimi_pct": null,
+   "fiyat": 23.16,
+   "tahmini_deger": 44.78,
+   "potansiyel_pct": 93.3,
+   "guven": "orta",
+   "yontem_dagilimi_pct": 54.2,
    "yahoo_potansiyel_pct": null,
    "yahoo_analist": null,
-   "son_bilanco": null,
-   "degerlenmedi": "fiyat veya PD/DD yok",
+   "son_bilanco": "2026/09",
+   "degerlenmedi": null,
    "etiketler": [
-    "devre_kesici_10g=1",
+    "devre_kesici_10g=3",
     "kurum_kumesi=1"
    ],
    "kume_ayrinti": [
-    "2026-11-18 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
+    "2026-12-03 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
    ]
   },
+  {
+   "kod": "TCKRC",
+   "sektor": "Metal",
+   "f5": 0.97,
+   "bilesik": 0.64,
+   "bilesik_ust": false,
+   "fiyat": 114.8,
+   "tahmini_deger": 178.44,
+   "potansiyel_pct": 55.4,
+   "guven": "orta",
+   "yontem_dagilimi_pct": 66.6,
+   "yahoo_potansiyel_pct": null,
+   "yahoo_analist": null,
+   "son_bilanco": "2026/09",
+   "degerlenmedi": null,
+   "etiketler": [
+    "devre_kesici_10g=3"
+   ],
+   "kume_ayrinti": []
+  },
+  {
+   "kod": "GWIND",
+   "sektor": "Enerji",
+   "f5": 0.88,
+   "bilesik": 0.675,
+   "bilesik_ust": true,
+   "fiyat": 17.11,
+   "tahmini_deger": 41.1,
+   "potansiyel_pct": 140.2,
+   "guven": "orta",
+   "yontem_dagilimi_pct": 70.3,
+   "yahoo_potansiyel_pct": 108.2,
+   "yahoo_analist": 3,
+   "son_bilanco": "2026/09",
+   "degerlenmedi": null,
+   "etiketler": [],
+   "kume_ayrinti": []
+  },
+  {
+   "kod": "GUBRF",
+   "sektor": "Kimya",
+   "f5": 0.82,
+   "bilesik": 0.564,
+   "bilesik_ust": false,
+   "fiyat": 276.75,
+   "tahmini_deger": 480.47,
+   "potansiyel_pct": 73.6,
+   "guven": "orta",
+   "yontem_dagilimi_pct": 92.5,
+   "yahoo_potansiyel_pct": null,
+   "yahoo_analist": null,
+   "son_bilanco": "2026/09",
+   "degerlenmedi": null,
+   "etiketler": [
+    "devre_kesici_10g=1"
+   ],
+   "kume_ayrinti": []
+  }
+ ],
+ "k2": [
+  {
+   "kod": "AKBNK",
+   "sektor": "Banka",
+   "f5": 0.68,
+   "bilesik": 0.682,
+   "bilesik_ust": true,
+   "fiyat": 56.35,
+   "tahmini_deger": 85.36,
+   "potansiyel_pct": 51.5,
+   "guven": "orta",
+   "yontem_dagilimi_pct": 66.6,
+   "yahoo_potansiyel_pct": 59.2,
+   "yahoo_analist": 14,
+   "son_bilanco": "2026/09",
+   "degerlenmedi": null,
+   "etiketler": [
+    "kurum_kumesi=2"
+   ],
+   "kume_ayrinti": [
+    "2026-12-03 SPK İşlem Yasağı Nedeniyle Pay Duyurusu",
+    "2026-11-30 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
+   ]
+  },
+  {
+   "kod": "YKBNK",
+   "sektor": "Banka",
+   "f5": 0.69,
+   "bilesik": 0.657,
+   "bilesik_ust": true,
+   "fiyat": 30.9,
+   "tahmini_deger": 44.35,
+   "potansiyel_pct": 43.5,
+   "guven": "orta",
+   "yontem_dagilimi_pct": 58.8,
+   "yahoo_potansiyel_pct": 49.7,
+   "yahoo_analist": 14,
+   "son_bilanco": "2026/09",
+   "degerlenmedi": null,
+   "etiketler": [],
+   "kume_ayrinti": []
+  },
+  {
+   "kod": "GARAN",
+   "sektor": "Banka",
+   "f5": 0.57,
+   "bilesik": 0.692,
+   "bilesik_ust": true,
+   "fiyat": 137.1,
+   "tahmini_deger": 188.84,
+   "potansiyel_pct": 37.7,
+   "guven": "orta",
+   "yontem_dagilimi_pct": 87.3,
+   "yahoo_potansiyel_pct": 33.4,
+   "yahoo_analist": 15,
+   "son_bilanco": "2026/09",
+   "degerlenmedi": null,
+   "etiketler": [
+    "kurum_kumesi=1"
+   ],
+   "kume_ayrinti": [
+    "2026-12-03 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
+   ]
+  },
+  {
+   "kod": "AKSA",
+   "sektor": "Kimya",
+   "f5": 0.79,
+   "bilesik": 0.65,
+   "bilesik_ust": true,
+   "fiyat": 9.9,
+   "tahmini_deger": 12.45,
+   "potansiyel_pct": 25.8,
+   "guven": "orta",
+   "yontem_dagilimi_pct": 36.5,
+   "yahoo_potansiyel_pct": 57.1,
+   "yahoo_analist": 3,
+   "son_bilanco": "2026/09",
+   "degerlenmedi": null,
+   "etiketler": [
+    "kurum_kumesi=1"
+   ],
+   "kume_ayrinti": [
+    "2026-11-30 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
+   ]
+  },
+  {
+   "kod": "BIMAS",
+   "sektor": "Perakende",
+   "f5": 0.77,
+   "bilesik": 0.658,
+   "bilesik_ust": true,
+   "fiyat": 365.75,
+   "tahmini_deger": 383.31,
+   "potansiyel_pct": 4.8,
+   "guven": "orta",
+   "yontem_dagilimi_pct": 41.1,
+   "yahoo_potansiyel_pct": 48.9,
+   "yahoo_analist": 14,
+   "son_bilanco": "2026/09",
+   "degerlenmedi": null,
+   "etiketler": [],
+   "kume_ayrinti": []
+  }
+ ],
+ "k3": [
   {
    "kod": "VESTL",
    "sektor": "Dayanikli",
@@ -43,13 +251,13 @@
    "yahoo_potansiyel_pct": null,
    "yahoo_analist": null,
    "son_bilanco": null,
-   "degerlenmedi": "fiyat veya PD/DD yok",
+   "degerlenmedi": "zarar (ROE -110.4), degerlenmedi",
    "etiketler": [
     "devre_kesici_10g=3",
     "kurum_kumesi=1"
    ],
    "kume_ayrinti": [
-    "2026-11-18 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
+    "2026-12-03 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
    ]
   },
   {
@@ -66,55 +274,11 @@
    "yahoo_potansiyel_pct": null,
    "yahoo_analist": null,
    "son_bilanco": null,
-   "degerlenmedi": "fiyat veya PD/DD yok",
-   "etiketler": [],
+   "degerlenmedi": "veri supheli (duzeltilmemis bedelsiz 2024-09-09)",
+   "etiketler": [
+    "devre_kesici_10g=1"
+   ],
    "kume_ayrinti": []
-  },
-  {
-   "kod": "TCKRC",
-   "sektor": "Metal",
-   "f5": 0.97,
-   "bilesik": 0.64,
-   "bilesik_ust": false,
-   "fiyat": null,
-   "tahmini_deger": null,
-   "potansiyel_pct": null,
-   "guven": null,
-   "yontem_dagilimi_pct": null,
-   "yahoo_potansiyel_pct": null,
-   "yahoo_analist": null,
-   "son_bilanco": null,
-   "degerlenmedi": "fiyat veya PD/DD yok",
-   "etiketler": [
-    "devre_kesici_10g=1",
-    "kurum_kumesi=1"
-   ],
-   "kume_ayrinti": [
-    "2026-11-18 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
-   ]
-  },
-  {
-   "kod": "TRENJ",
-   "sektor": "Enerji",
-   "f5": 0.96,
-   "bilesik": 0.655,
-   "bilesik_ust": true,
-   "fiyat": null,
-   "tahmini_deger": null,
-   "potansiyel_pct": null,
-   "guven": null,
-   "yontem_dagilimi_pct": null,
-   "yahoo_potansiyel_pct": null,
-   "yahoo_analist": null,
-   "son_bilanco": null,
-   "degerlenmedi": "fiyat veya PD/DD yok",
-   "etiketler": [
-    "devre_kesici_10g=2",
-    "kurum_kumesi=1"
-   ],
-   "kume_ayrinti": [
-    "2026-11-30 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
-   ]
   },
   {
    "kod": "PETKM",
@@ -130,37 +294,13 @@
    "yahoo_potansiyel_pct": null,
    "yahoo_analist": null,
    "son_bilanco": null,
-   "degerlenmedi": "fiyat veya PD/DD yok",
+   "degerlenmedi": "zarar (ROE -4.8), degerlenmedi",
    "etiketler": [
     "kurum_kumesi=2"
    ],
    "kume_ayrinti": [
-    "2026-11-30 SPK İşlem Yasağı Nedeniyle Pay Duyurusu",
-    "2026-11-18 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
-   ]
-  },
-  {
-   "kod": "TUPRS",
-   "sektor": "Kimya",
-   "f5": 0.94,
-   "bilesik": 0.728,
-   "bilesik_ust": true,
-   "fiyat": null,
-   "tahmini_deger": null,
-   "potansiyel_pct": null,
-   "guven": null,
-   "yontem_dagilimi_pct": null,
-   "yahoo_potansiyel_pct": null,
-   "yahoo_analist": null,
-   "son_bilanco": null,
-   "degerlenmedi": "fiyat veya PD/DD yok",
-   "etiketler": [
-    "kurum_kumesi=3"
-   ],
-   "kume_ayrinti": [
-    "2026-11-30 SPK İşlem Yasağı Nedeniyle Pay Duyurusu",
-    "2026-11-19 SPK İşlem Yasağı Nedeniyle Pay Duyurusu",
-    "2026-11-18 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
+    "2026-12-03 SPK İşlem Yasağı Nedeniyle Pay Duyurusu",
+    "2026-11-30 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
    ]
   },
   {
@@ -178,9 +318,7 @@
    "yahoo_analist": null,
    "son_bilanco": null,
    "degerlenmedi": "sermaye kalemi yok",
-   "etiketler": [
-    "devre_kesici_10g=1"
-   ],
+   "etiketler": [],
    "kume_ayrinti": []
   },
   {
@@ -198,9 +336,7 @@
    "yahoo_analist": null,
    "son_bilanco": null,
    "degerlenmedi": "sermaye kalemi yok",
-   "etiketler": [
-    "devre_kesici_10g=2"
-   ],
+   "etiketler": [],
    "kume_ayrinti": []
   },
   {
@@ -217,59 +353,13 @@
    "yahoo_potansiyel_pct": null,
    "yahoo_analist": null,
    "son_bilanco": null,
-   "degerlenmedi": "fiyat veya PD/DD yok",
-   "etiketler": [
-    "kurum_kumesi=2"
-   ],
-   "kume_ayrinti": [
-    "2026-11-30 SPK İşlem Yasağı Nedeniyle Pay Duyurusu",
-    "2026-11-18 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
-   ]
-  },
-  {
-   "kod": "KRDMD",
-   "sektor": "Metal",
-   "f5": 0.89,
-   "bilesik": 0.679,
-   "bilesik_ust": true,
-   "fiyat": null,
-   "tahmini_deger": null,
-   "potansiyel_pct": null,
-   "guven": null,
-   "yontem_dagilimi_pct": null,
-   "yahoo_potansiyel_pct": null,
-   "yahoo_analist": null,
-   "son_bilanco": null,
-   "degerlenmedi": "fiyat veya PD/DD yok",
-   "etiketler": [
-    "kurum_kumesi=2"
-   ],
-   "kume_ayrinti": [
-    "2026-11-23 Pay Alım Satım Bildirimi",
-    "2026-11-18 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
-   ]
-  },
-  {
-   "kod": "GWIND",
-   "sektor": "Enerji",
-   "f5": 0.88,
-   "bilesik": 0.675,
-   "bilesik_ust": true,
-   "fiyat": null,
-   "tahmini_deger": null,
-   "potansiyel_pct": null,
-   "guven": null,
-   "yontem_dagilimi_pct": null,
-   "yahoo_potansiyel_pct": null,
-   "yahoo_analist": null,
-   "son_bilanco": null,
-   "degerlenmedi": "fiyat veya PD/DD yok",
+   "degerlenmedi": "zarar (ROE -9.6), degerlenmedi",
    "etiketler": [
     "devre_kesici_10g=1",
     "kurum_kumesi=1"
    ],
    "kume_ayrinti": [
-    "2026-11-18 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
+    "2026-11-30 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
    ]
   },
   {
@@ -286,7 +376,7 @@
    "yahoo_potansiyel_pct": null,
    "yahoo_analist": null,
    "son_bilanco": null,
-   "degerlenmedi": "fiyat veya PD/DD yok",
+   "degerlenmedi": "zarar (ROE -9.5), degerlenmedi",
    "etiketler": [],
    "kume_ayrinti": []
   },
@@ -304,56 +394,13 @@
    "yahoo_potansiyel_pct": null,
    "yahoo_analist": null,
    "son_bilanco": null,
-   "degerlenmedi": "fiyat veya PD/DD yok",
+   "degerlenmedi": "veri supheli (duzeltilmemis bedelsiz 2024-08-01)",
    "etiketler": [
-    "kurum_kumesi=2"
-   ],
-   "kume_ayrinti": [
-    "2026-11-30 SPK İşlem Yasağı Nedeniyle Pay Duyurusu",
-    "2026-11-18 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
-   ]
-  },
-  {
-   "kod": "TOASO",
-   "sektor": "Otomotiv",
-   "f5": 0.85,
-   "bilesik": 0.644,
-   "bilesik_ust": false,
-   "fiyat": null,
-   "tahmini_deger": null,
-   "potansiyel_pct": null,
-   "guven": null,
-   "yontem_dagilimi_pct": null,
-   "yahoo_potansiyel_pct": null,
-   "yahoo_analist": null,
-   "son_bilanco": null,
-   "degerlenmedi": "fiyat veya PD/DD yok",
-   "etiketler": [
-    "devre_kesici_10g=1"
-   ],
-   "kume_ayrinti": []
-  },
-  {
-   "kod": "ASTOR",
-   "sektor": "Enerji",
-   "f5": 0.84,
-   "bilesik": 0.571,
-   "bilesik_ust": false,
-   "fiyat": null,
-   "tahmini_deger": null,
-   "potansiyel_pct": null,
-   "guven": null,
-   "yontem_dagilimi_pct": null,
-   "yahoo_potansiyel_pct": null,
-   "yahoo_analist": null,
-   "son_bilanco": null,
-   "degerlenmedi": "fiyat veya PD/DD yok",
-   "etiketler": [
-    "devre_kesici_10g=3",
+    "devre_kesici_10g=1",
     "kurum_kumesi=1"
    ],
    "kume_ayrinti": [
-    "2026-11-18 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
+    "2026-11-30 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
    ]
   },
   {
@@ -370,32 +417,13 @@
    "yahoo_potansiyel_pct": null,
    "yahoo_analist": null,
    "son_bilanco": null,
-   "degerlenmedi": "fiyat veya PD/DD yok",
+   "degerlenmedi": "zarar (ROE -32.2), degerlenmedi",
    "etiketler": [
-    "devre_kesici_10g=2"
-   ],
-   "kume_ayrinti": []
-  },
-  {
-   "kod": "GUBRF",
-   "sektor": "Kimya",
-   "f5": 0.82,
-   "bilesik": 0.564,
-   "bilesik_ust": false,
-   "fiyat": null,
-   "tahmini_deger": null,
-   "potansiyel_pct": null,
-   "guven": null,
-   "yontem_dagilimi_pct": null,
-   "yahoo_potansiyel_pct": null,
-   "yahoo_analist": null,
-   "son_bilanco": null,
-   "degerlenmedi": "fiyat veya PD/DD yok",
-   "etiketler": [
+    "devre_kesici_10g=1",
     "kurum_kumesi=1"
    ],
    "kume_ayrinti": [
-    "2026-11-18 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
+    "2026-12-03 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
    ]
   },
   {
@@ -412,12 +440,13 @@
    "yahoo_potansiyel_pct": null,
    "yahoo_analist": null,
    "son_bilanco": null,
-   "degerlenmedi": "fiyat veya PD/DD yok",
+   "degerlenmedi": "zarar (ROE -2.0), degerlenmedi",
    "etiketler": [
+    "devre_kesici_10g=1",
     "kurum_kumesi=1"
    ],
    "kume_ayrinti": [
-    "2026-11-18 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
+    "2026-12-03 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
    ]
   },
   {
@@ -435,37 +464,33 @@
    "yahoo_analist": null,
    "son_bilanco": null,
    "degerlenmedi": "sermaye kalemi yok",
-   "etiketler": [
-    "kurum_kumesi=1"
-   ],
-   "kume_ayrinti": [
-    "2026-11-18 SPK İşlem Yasağı Nedeniyle Pay Duyurusu"
-   ]
+   "etiketler": [],
+   "kume_ayrinti": []
   }
  ],
  "h10c": {
-  "tarih": "2026-11-30",
-  "url": "https://arastirma.isyatirim.com.tr/2026/11/30/gunluk-yabanci-oranlari-30-11-2026/",
+  "tarih": "2026-12-07",
+  "url": "https://arastirma.isyatirim.com.tr/2026/12/07/gunluk-yabanci-oranlari-07-12-2026/",
   "hisseler": [
    {
-    "kod": "ENDAE",
-    "gun": 8
-   },
-   {
-    "kod": "AKSEN",
+    "kod": "PAPIL",
     "gun": 7
    },
    {
-    "kod": "CLEBI",
+    "kod": "GMTAS",
     "gun": 7
    },
    {
-    "kod": "KUVVA",
+    "kod": "TMSN",
     "gun": 6
    },
    {
-    "kod": "LILAK",
+    "kod": "ADEL",
     "gun": 6
+   },
+   {
+    "kod": "BAHKM",
+    "gun": 5
    }
   ]
  },
