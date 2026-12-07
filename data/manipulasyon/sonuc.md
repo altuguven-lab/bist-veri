@@ -1,4 +1,4 @@
-# Manipulasyon duyarliligi (2026-12-04T14:18 UTC)
+# Manipulasyon duyarliligi (2026-12-07T07:25 UTC)
 
 On kayit `868c5d0bedaaf8e9`. Kesif; kurallari degistirmez. SPK yaptirim bolumlerinde gecen kod: 194. Genel karar: **DUYARLI**.
 
@@ -6,10 +6,10 @@ On kayit `868c5d0bedaaf8e9`. Kesif; kurallari degistirmez. SPK yaptirim bolumler
 
 | Varyant | P6_tam | P6_sistem | P5_tam | F1_tam | P3_E30_tam | P3_E30_sistem | P3_E100_tam | Evren_esit | P6-Evren t | P6-XU030 t | P6 plasebo p |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| TEMEL | 13.68 | 31.29 | 7.44 | 17.22 | 12.83 | 25.51 | 6.36 | -0.95 | 1.9 | -0.12 | 0.008 |
-| A_LISTESIZ | 16.76 | 33.7 | 6.95 | 17.96 | 12.83 | 25.51 | 6.36 | -1.1 | 1.99 | 0.17 | 0.0 |
-| B_SPK_NOKTA | 18.43 | 35.88 | 9.48 | 18.97 | 11.89 | 24.34 | 13.78 | 2.79 | 1.87 | 0.32 | 0.006 |
-| C_SPK_HEPSI | 17.12 | 34.98 | 12.52 | 18.17 | 11.56 | 25.48 | 13.22 | 3.02 | 1.72 | 0.2 | 0.002 |
+| TEMEL | 13.68 | 31.29 | 7.55 | 17.16 | 12.82 | 25.51 | 6.36 | -0.92 | 1.89 | -0.12 | 0.01 |
+| A_LISTESIZ | 16.76 | 33.7 | 7.06 | 17.9 | 12.82 | 25.51 | 6.36 | -1.08 | 1.99 | 0.18 | 0.0 |
+| B_SPK_NOKTA | 18.45 | 35.89 | 9.54 | 18.9 | 11.84 | 24.33 | 13.76 | 2.8 | 1.87 | 0.33 | 0.006 |
+| C_SPK_HEPSI | 17.13 | 34.99 | 12.58 | 18.11 | 11.52 | 25.46 | 13.19 | 3.03 | 1.72 | 0.21 | 0.002 |
 
 ## 2016-2021
 
@@ -25,8 +25,8 @@ Hucreler: nakde gore yillik fark (puan).
 ## Yorum
 
 - 2021-2026/A_LISTESIZ: SONUC_DEGISMEZ  {'P6_sistem': 2.41, 'P3_E30_sistem': 0.0, 'P6_tam': 3.08}
-- 2021-2026/B_SPK_NOKTA: SONUC_DEGISMEZ  {'P6_sistem': 4.59, 'P3_E30_sistem': -1.17, 'P6_tam': 4.75}
-- 2021-2026/C_SPK_HEPSI: SONUC_DEGISMEZ  {'P6_sistem': 3.69, 'P3_E30_sistem': -0.03, 'P6_tam': 3.44}
+- 2021-2026/B_SPK_NOKTA: SONUC_DEGISMEZ  {'P6_sistem': 4.6, 'P3_E30_sistem': -1.18, 'P6_tam': 4.77}
+- 2021-2026/C_SPK_HEPSI: SONUC_DEGISMEZ  {'P6_sistem': 3.7, 'P3_E30_sistem': -0.05, 'P6_tam': 3.45}
 - 2016-2021/A_LISTESIZ: SONUC_DEGISMEZ  {'P6_sistem': 2.67, 'P3_E30_sistem': 0.0, 'P6_tam': 2.78}
 - 2016-2021/B_SPK_NOKTA: DUYARLI ['P6_sistem', 'P6_tam', 'P6 plasebo sinifi'] {'P6_sistem': 7.22, 'P3_E30_sistem': 0.99, 'P6_tam': 7.52}
 - 2016-2021/C_SPK_HEPSI: DUYARLI ['P6 plasebo sinifi'] {'P6_sistem': 2.8, 'P3_E30_sistem': -2.76, 'P6_tam': 2.48}
