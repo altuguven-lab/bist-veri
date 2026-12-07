@@ -152,3 +152,11 @@ def test_oran_golge_gecikmeli_oran_ve_hukum():
 def test_oran_golge_onaysiz_taslak():
     metin = open(os.path.join(KOK, "ON_KAYIT_ORAN_GOLGE.md"), encoding="utf-8").read()
     assert not og.onay_satiri_var(metin)                 # onay Altug'da
+
+
+def test_sembol_suzgeci_eski_bicim_ve_hesapla_dosya_yazmaz(tmp_path, monkeypatch):
+    s = {"gercek_para_haric": ["ALKLC"], "yaptirimli_90g": {"ALKLC": ["2026/73 suc_duyurusu", "2026/73 islem_yasagi+tedbir"]}}
+    assert ae.sembol_suzgeci(s) == {"ALKLC": ["suc_duyurusu"]}
+    monkeypatch.chdir(tmp_path)
+    out = sz.hesapla(dt.date(2026, 12, 7))
+    assert "gercek_para_haric" in out and not (tmp_path / "data/spk_tedbir/suzgec.json").exists()

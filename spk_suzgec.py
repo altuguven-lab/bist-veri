@@ -141,7 +141,13 @@ def son_secim(yol):
     return d.get("secilen") or []
 
 
-def main(bugun=None):
+def hesapla(bugun=None):
+    """07.12 (paket83b): suzgec sozlugu (dosya YAZMADAN). alarm_etiket.py gibi baska is akislari, kurum taramasinin
+    yazdigi suzgec.json'un (eski bicimde ya da bayat olabilir) yerine bunu kullanir."""
+    return main(bugun, yaz=False)
+
+
+def main(bugun=None, yaz=True):
     bugun = bugun or dt.date.today()
     kayitlar = bulten_kayitlari()
     yap, sat = suz(kayitlar, bugun)
@@ -161,6 +167,8 @@ def main(bugun=None):
            "gercek_para_haric": sorted(haric), "yalniz_uyari": sorted(set(yap) - agir), "secim_uyarilari": uyari, "takvim": takvim(bugun),
            "sure_kapsama": sure_kapsama(kayitlar), "tedbir_varsayilan_ay": ampirik_tedbir_suresi(kayitlar),
            "not": "Bultende adi gecmek ilgili sirket hakkinda hukum degildir; islem yasaklarinin cogu kisiler hakkindadir."}
+    if not yaz:
+        return out
     os.makedirs(CIKTI, exist_ok=True)
     json.dump(out, open(f"{CIKTI}/suzgec.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     L = [f"# SPK suzgeci ve duzenleme takvimi ({bugun})", "", "## Takvim", ""] + \

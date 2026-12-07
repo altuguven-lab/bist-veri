@@ -12,7 +12,8 @@ fon krizi listesi, kapsam disi) alarm evrenine uygulanir: bu sembollerdeki alarm
 Gecmis etki (betimleyici, hukum degildir): karnedeki olaylardan, alarm GUNUNDE SPK penceresinde olan sembollerin olaylari
 cikarilinca tur basina net T+3 ortalamasi nasil degisiyor (nokta-zaman; o gun bilinen bultenlerle).
 
-Girdi : data/alarm_karne.json, data/alarm_karne_olaylar.csv, data/spk_tedbir/suzgec.json, data/spk_tedbir/arsiv.json
+Girdi : data/alarm_karne.json, data/alarm_karne_olaylar.csv, data/spk_tedbir/arsiv.json (+ kurum taramasi son bultenleri;
+        suzgec bellekte spk_suzgec.hesapla ile; yedek data/spk_tedbir/suzgec.json)
 Cikti : data/alarm_etiket.json (Cloudflare kopru bu dosyayi okuyup Telegram metnine etiket ekler), data/alarm_etiket.md
 """
 import csv
@@ -54,6 +55,10 @@ def sembol_suzgeci(sz):
     for s in sz.get("gercek_para_haric") or []:
         g = set()
         for x in yap.get(s) or []:
+            if isinstance(x, str):                      # paket81 bicimi: "2026/73 suc_duyurusu"
+                if "suc_duyurusu" in x:
+                    g.add("suc_duyurusu")
+                continue
             g |= set(x.get("gerekce") or [])
             if "suc_duyurusu" in (x.get("tur") or ""):
                 g.add("suc_duyurusu")
@@ -100,8 +105,14 @@ def gecmis_etki(olay_csv, kayitlar, karne_turleri):
 
 def main():
     karne = oku("data/alarm_karne.json", {})
-    sz = oku("data/spk_tedbir/suzgec.json", {})
     import spk_suzgec
+    # 07.12 (paket83b): suzgec bellekte, guncel kodla hesaplanir (kurum taramasinin suzgec.json'u bayat/eski bicimde olabilir;
+    # o dosyaya bu is akisi yazmaz). Hesaplanamazsa dosyaya dusulur.
+    try:
+        sz = spk_suzgec.hesapla()
+    except Exception as e:
+        print(f"UYARI: suzgec hesaplanamadi ({type(e).__name__}: {e}); suzgec.json kullaniliyor")
+        sz = oku("data/spk_tedbir/suzgec.json", {})
     kayitlar = spk_suzgec.bulten_kayitlari()
     T = tur_etiketleri(karne)
     S = sembol_suzgeci(sz)
