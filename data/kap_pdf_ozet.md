@@ -1,11 +1,15 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-07 12:57 TR · durum SECILEN_YOK · seçilen 0 · yeni 0 · hata 0
+Üretim: 2026-12-07 18:57 TR · durum OK · seçilen 4 · yeni 4 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 07.12.2026 10:23:13 | TKFEN | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1707143) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 07.12.2026 09:07:45 | OYAKC,SUMAS | [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1707082) | tur=kar_payi · OYAKC.E Pay Başına Brüt Temettü: 0,5 TL Teorik Fiyat: 17,34 TL (Teorik fiyat, fiyat adımına yuvarlanmamıştır.) SUMAS.E Pay Başına Brüt Temettü: 2,1688837 TL Teorik Fiyat: 149,831 TL (Teorik fiyat, fiyat ad | OK |
+| 07.12.2026 08:55:05 | BINHO,DZGYO,FORMT,KGYO,LTS,TRALT | [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1707072) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
+| 07.12.2026 08:30:00 | KCHOL | [Finansal Duran Varlık Edinimi](https://www.kap.org.tr/tr/Bildirim/1707069) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 04.12.2026 18:15:04 | JCRAV,TKFEN | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1706948) | tur=derecelendirme · Tekfen Holding A.Ş. JCR Avrasya Derecelendirme Anonim Şirketi tarafından değerlendirilmiştir. Ayrıntılı bilgilere ekteki PDF dosyasından ulaşabilirsiniz. Kredi Derecelendirmesi | OK |
 | 04.12.2026 17:54:48 | KONTR,SMRFA | [Merkezi Kayıt Kuruluşu A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1706928) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 04.12.2026 17:00:44 | OYAKC,SUMAS | [Hak Kullanımı](https://www.kap.org.tr/tr/Bildirim/1706849) | BORSA İSTANBUL A.Ş. [kişi] KAP'ta yayınlanma tarihi ve saati: 04.12.2026 16:59:38 https://www.kap.org.tr/tr/Bildirim/1706849 Yapılan Açıklama Düzeltme mi ? [kişi], SUMAS 07.12.2026 tarihinden itibaren hak kullanımı işlem | OK |
@@ -62,7 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 27.11.2026 18:27:44 | GARAN,TGB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703415) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 27.11.2026 18:23:39 | GSDHO,GARAN,TGB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703409) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 27.11.2026 18:17:27 | KCAER | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703398) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
-| 27.11.2026 18:17:19 | KRDMA,KRDMB,KRDMD | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703396) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
-| 27.11.2026 18:16:29 | JCRAV,SOKM | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1703391) | [kişi] Avrasya Derecelendirme Anonim Şirketi tarafından değerlendirilmiştir. Ayrıntılı bilgilere ekteki PDF dosyasından ulaşabilirsiniz. Kredi Derecelendirmesi | OK |
-| 27.11.2026 18:16:12 | KCAER | [Finansal Duran Varlık Edinimi](https://www.kap.org.tr/tr/Bildirim/1703389) | Şirketimizin 17.06.2026 tarihli özel durum açıklamasında sivil havacılık, otomotiv yan sanayi, dijital ve robotik teknolojiler, yapay zekâ ve diğer ileri teknolojiler alanlarında faaliyet göstermek üzere bir şirket kurul | OK |
-| 27.11.2026 16:10:38 | AKSEN | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703336) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
