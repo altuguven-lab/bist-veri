@@ -39,6 +39,10 @@ const ETIKET = {
   P3_SKOR_AL: "P3 SKOR AL", EKLEME_ADAYI: "EKLEME ADAYI",
 };
 const CIKIS = new Set(["STOP_KIRILDI", "ACIL_CIK", "POZ_AZALT", "IC_STOP", "KAR_KORU"]);
+// 07.12 (paket83): alarm karnesine gore etiket (alarm_etiket.py -> data/alarm_etiket.json). Zamanli tetik 30 dakikada bir
+// dosyayi GitHub'dan okuyup KV'ye yazar; kabul her bildirimde KV'den okur (GitHub'a ek istek yok).
+const ETIKET_YOL = "data/alarm_etiket.json";
+const ETIKET_KV = "cfg:etiket";
 
 // ---------- yardimcilar ----------
 const s = (x) => String(x ?? "?");
@@ -72,17 +76,63 @@ export function kayitlariKur(body, simdi = new Date().toISOString()) {
   }));
 }
 
-export function bildirimMetni(k) {
+// et: KV'deki etiket ozeti {turler: {TUR: {etiket, hukum}}, semboller_haric: {SEMBOL: [gerekce]}} ya da null (okunamadi).
+export function bildirimMetni(k, et = null) {
   const ad = ETIKET[k.sinyal];
   if (!ad || BILGI.has(k.sinyal)) return null;
-  const tur = CIKIS.has(k.sinyal) ? "CIKIS/RISK" : "GIRIS";
+  let tur = CIKIS.has(k.sinyal) ? "CIKIS/RISK" : "GIRIS";
   const karar = k.karar && k.karar !== "?" ? k.karar : "bilinmiyor";
   const celiski = (tur === "GIRIS" && karar === "PAS GEC") || (tur === "CIKIS/RISK" && /AL$/.test(karar))
     ? " (sinyal ile karar celisiyor)" : "";
   const saat = new Date(k.zaman_utc).toLocaleTimeString("tr-TR", { timeZone: "Europe/Istanbul", hour: "2-digit", minute: "2-digit" });
+  let etiketSatiri = "Karne etiketi okunamadi\n";
+  if (et && et.turler) {
+    const t = et.turler[k.sinyal] || {};
+    const etiket = t.etiket || "BILGI";
+    const hukum = t.hukum || "karnede yok";
+    const suz = (et.semboller_haric || {})[k.sembol];
+    if (suz) {
+      tur = `BILGI (${tur}; SPK suzgeci)`;
+      etiketSatiri = `SPK suzgeci: ${suz.join(", ")} - gercek para disi\n`;
+    } else if (etiket === "AKSIYON") {
+      etiketSatiri = `Karne: ${hukum} (kenar kanitli)\n`;
+    } else if (etiket === "IZLE") {
+      tur = `IZLE (${tur})`;
+      etiketSatiri = `Karne: ${hukum} - isaret dogru, anlamli degil\n`;
+    } else {
+      tur = `BILGI (${tur})`;
+      etiketSatiri = `Karne: ${hukum} - islem sinyali sayilmaz\n`;
+    }
+  }
   return `${tur} | ${ad} | ${k.sembol} ${k.interval}dk ${saat}\nFiyat ${k.fiyat} | Stop ${k.stop}\n` +
          `Karar: ${karar}${celiski} | Skor ${k.skor0 !== "?" ? k.skor0 : k.skor} | KGS ${k.kgs0 !== "?" ? k.kgs0 : k.kgs}\n` +
-         `Gozlem amaclidir, tavsiye degildir.`;
+         etiketSatiri + `Gozlem amaclidir, tavsiye degildir.`;
+}
+
+export function etiketOzeti(d) {
+  if (!d || typeof d !== "object" || !d.turler) return null;
+  const turler = {};
+  for (const [t, v] of Object.entries(d.turler)) turler[t] = { etiket: v.etiket, hukum: v.hukum };
+  return { turler, semboller_haric: d.semboller_haric || {}, uretim_utc: d.uretim_utc || null };
+}
+
+async function etiketOku(env) {
+  try {
+    const v = await env.OLAYLAR.get(ETIKET_KV);
+    return v ? JSON.parse(v) : null;
+  } catch (e) {
+    return null;
+  }
+}
+
+export async function etiketTazele(env, zamanMs, zorla = false) {
+  const dk = new Date(zamanMs).getUTCMinutes();
+  if (!zorla && dk % 30 !== 0 && (await env.OLAYLAR.get(ETIKET_KV)) !== null) return { durum: "atlandi" };
+  const m = await gh(env).oku(ETIKET_YOL);
+  const oz = etiketOzeti(m?.icerik);
+  if (!oz) return { durum: "dosya yok" };
+  await env.OLAYLAR.put(ETIKET_KV, JSON.stringify(oz), { expirationTtl: 3 * 24 * 3600 });
+  return { durum: "yazildi", tur: Object.keys(oz.turler).length };
 }
 
 // ---------- GitHub ----------
@@ -126,8 +176,9 @@ async function kabul(request, env, ctx) {
     { expirationTtl: KV_TTL_SN, metadata: k })));
   const arka = [];
   if (env.TELEGRAM_TOKEN && env.TELEGRAM_CHAT) {
+    const et = await etiketOku(env);
     for (const k of kayitlar.filter((_, i) => yeniMi[i])) {
-      const metin = bildirimMetni(k);
+      const metin = bildirimMetni(k, et);
       if (metin) arka.push(fetch(`https://api.telegram.org/bot${env.TELEGRAM_TOKEN}/sendMessage`, {
         method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ chat_id: env.TELEGRAM_CHAT, text: metin }),
@@ -358,5 +409,5 @@ export default {
   // iki aktarma birbirinden bagimsiz: biri hata verirse digeri yine calisir
   // aktarmalar ve zamanli tetik birbirinden bagimsiz: biri hata verirse digerleri yine calisir
   scheduled: (event, env, ctx) => ctx.waitUntil(Promise.allSettled([
-    aktar(env), piyasaAktar(env), zamanliTetik(env, event.scheduledTime)])),
+    aktar(env), piyasaAktar(env), zamanliTetik(env, event.scheduledTime), etiketTazele(env, event.scheduledTime)])),
 };

@@ -71,7 +71,7 @@ def fiyat_cek(kod, adj=False, eski=None):
     if df.empty:
         return df, set()
     ham = df["Close"]
-    duz, olay = bolunme_duzelt(ham)
+    duz, olay = bolunme_duzelt(ham, kod)   # 07.12 (paket83): KAP dogrulamali kucuk bedelsizler
     if kod == "XU100" and float(ham.pct_change().abs().max()) <= 0.25:
         duz, olay = ham, []
     carpan = duz / ham

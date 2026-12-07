@@ -1,15 +1,21 @@
 # DUZENLEME TAKVIMI (04.12.2026, paket81). Sabah brifinginde geri sayim olarak gosterilir (spk_suzgec.py).
 # teyit: birincil = SPK bulteni/karar metni dogrudan okundu; ikincil = haber kaynagi (birincil kaynakla teyit edilmeli).
+# 07.12 (paket83): iki madde birincil kaynakla teyit edildi. Fon uyum tarihi DUZELTILDI: 31.12.2026 degil 31.01.2027
+# (SPK 26.10.2026 basin duyurusu; kademeli uyum tarihleri 31.10 ve 30.11 kaldirildi).
 olaylar:
   - id: kredili_ozkaynak_esnekligi_bitis
     tarih: 2026-12-31
     olay: "Kredili islemlerde ozkaynak oraninin esnek uygulanmasi seans sonunda sona erer (yeni karar yoksa)"
-    kaynak: "SPK 27.10.2026 tarih 76/1918 sayili karar (2026/78 bulteni); 13.11.2026 uzatma"
+    kaynak: "SPK Bulteni 2026/80 (13.11.2026), Kurul Karar Organi 13.11.2026 tarih 83/1985 sayili karar; 27.10.2026 tarih 76/1918 sayili kararin (2026/78) uzatmasi"
+    kaynak_url: "https://spk.gov.tr/data/6af772b98f95db208cf81cc3/2026-80.pdf"
     etki: "Uzatilmazsa Ocak basinda teminat tamamlama satislari; kaldiracli alimin yogun oldugu kucuk hisseler"
-    teyit: ikincil
+    teyit: birincil
+    teyit_tarihi: 2026-12-07
   - id: fon_portfoy_siniri_tam_uyum
-    tarih: 2026-12-31
-    olay: "Yatirim fonlarinda portfoy ve yatirim sinirlamalarina tam ve nihai uyum"
-    kaynak: "SPK Kurul Karar Organi 26.10.2026 toplantisi (kademeli uyum 31.10 ve 30.11)"
-    etki: "Fonlarin yogunlastigi hisselerde yil sonuna kadar satis baskisi olasiligi"
-    teyit: ikincil
+    tarih: 2027-01-31
+    olay: "Yatirim fonlarinda portfoy ve yatirim sinirlamalarina nihai ve tam uyum (kademeli uyum yok)"
+    kaynak: "SPK basin duyurusu 26.10.2026 (Yatirim Fonlarina Iliskin Rehber 4.3 maddesi degisikligi)"
+    kaynak_url: "https://spk.gov.tr/data/6adef9948f95db2330f21fea/Fon Rehberi_Duyuru_26.10.2026.pdf"
+    etki: "Fonlarin yogunlastigi hisselerde Ocak sonuna kadar satis baskisi olasiligi"
+    teyit: birincil
+    teyit_tarihi: 2026-12-07

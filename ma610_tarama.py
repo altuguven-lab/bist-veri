@@ -34,10 +34,27 @@ def seri(kod):
     c = c[c > 0]
     return c
 
-def bolunme_duzelt(c):
+_EK = None
+
+
+def ek_bedelsiz(kod, yol="data/fiyat_kontrol/bedelsiz_ek.json"):
+    """07.12 (paket83): KAP bildirimiyle dogrulanmis, esigin (<%85) kacirdigi kucuk bedelsizler: [(gun, carpan)].
+    fiyat_duzeltme_kontrol.py (KAP_PDF=1) yazar; dosya yoksa bos."""
+    global _EK
+    if _EK is None:
+        try:
+            _EK = (json.load(open(yol, encoding="utf-8")).get("duzeltmeler") or {})
+        except Exception:
+            _EK = {}
+    return [(x["gun"], float(x["carpan"])) for x in _EK.get(kod or "", [])]
+
+
+def bolunme_duzelt(c, kod=None):
     """Yahoo bedelsizleri bazen DUZELTMIYOR (SASA, FENER...). Tek gunde <%85 kapanis oranini
     duzeltilmemis bolunme sayar, oncesini bu carpanla boler. YAKLASIKTIR: o gunun gercek
-    fiyat hareketi (en fazla ~%10) carpana karisir. Donus: (duzeltilmis seri, [(tarih, carpan)])"""
+    fiyat hareketi (en fazla ~%10) carpana karisir. Donus: (duzeltilmis seri, [(tarih, carpan)])
+    07.12 (paket83): kod verilirse KAP'la dogrulanmis kucuk bedelsizler (ek_bedelsiz) de KAP oraniyla uygulanir;
+    ayni gun zaten esikle duzeltildiyse tekrar uygulanmaz."""
     c = c.copy()
     olaylar = []
     oran = c / c.shift(1)
@@ -45,6 +62,13 @@ def bolunme_duzelt(c):
         f = float(c.shift(1)[t] / c[t])
         c[c.index < t] = c[c.index < t] / f
         olaylar.append((str(t.date()), round(f, 2)))
+    yapilan = {g for g, _ in olaylar}
+    for g, f in ek_bedelsiz(kod):
+        t = pd.Timestamp(g)
+        if g in yapilan or t not in c.index:
+            continue
+        c[c.index < t] = c[c.index < t] / f
+        olaylar.append((g, round(f, 4)))
     return c, olaylar
 
 def main():

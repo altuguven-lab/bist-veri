@@ -233,7 +233,7 @@ def fiyat_cek(kod, bas):
     df = df[df["Close"] > 0].dropna(subset=["Close"])
     df.index = pd.to_datetime(df.index).tz_localize(None).normalize()
     ham = df["Close"].copy()
-    duz, olay = bolunme_duzelt(ham)
+    duz, olay = bolunme_duzelt(ham, kod)   # 07.12 (paket83): KAP dogrulamali kucuk bedelsizler
     if kod == "XU100" and float(ham.pct_change().abs().max()) <= 0.25:
         duz, olay = ham, []
     carpan = duz / ham
@@ -633,7 +633,7 @@ def md_rapor(out):
          "Salt olcum, tavsiye degildir. Net = yon-ayarli XU100-goreli getiri (YUKARI turlerde maliyet dusulu). "
          "t_kume = gun/hafta kumelenmis t; t_naif yalniz karsilastirma icindir.", "",
          "## Tur karnesi (net, XU100'e gore)", "",
-         "| Tur | Sinif | Yon | Olay | Brut yon T+3 (t_kume) | Net T+1 | Net T+3 (t_kume / t_naif) | Alarm fiyatindan net T+3 (t_kume) | Net T+5 (t_kume) | Net T+10 | Isabet T+3 | Sektore gore T+3 | Hukum |",
+         "| Tur | Sinif | Yon | Olay | Brut yon T+3 (t_kume) | Net T+1 | Net T+3 (t_kume / t_naif) | Alarm fiyatindan net T+3 (t_kume) | Net T+5 (t_kume) | Net T+10 | Isabet T+3 | Sektore gore T+3 (ham: hisse - sektor) | Hukum |",
          "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     sira = {"KALITELI": 0, "ADAY": 1, "KENAR_YOK": 2, "TERS": 3, "YETERSIZ_ORNEK": 4, "YON_TANIMSIZ": 5}
     for tur, r in sorted(out["turler"].items(), key=lambda kv: (sira.get(kv[1]["hukum"], 9), -kv[1]["olay"])):
@@ -642,6 +642,18 @@ def md_rapor(out):
                  f"{g('net_T3')} ({g('net_T3','t_kume')} / {g('net_T3','t_naif')}) | {g('af_net_T3')} ({g('af_net_T3','t_kume')}) | "
                  f"{g('net_T5')} ({g('net_T5','t_kume')}) | "
                  f"{g('net_T10')} | {g('net_T3','isabet_pct')} | {g('sek_rel_T3')} | **{r['hukum']}** |")
+    # 07.12 (paket83): cikis turleri uc kiyas olcutuyle (YON-AYARLI; + = cikis dogru, dusus/goreli kayip onlendi). Betimleyici.
+    # Portfoy modellerinde (P3, P5-P8) cikistan sonra para nakitte bekler -> ilgili olcut MUTLAK (nakit getirisi ayrica eklenir).
+    cik = [(t, r) for t, r in out["turler"].items() if r["yon"] == "ASAGI"]
+    if cik:
+        L += ["", "## Cikis turleri: uc kiyas olcutu (T+3, yon-ayarli; + = cikis dogru)", "",
+              "| Tur | Olay | Mutlak (t_kume) | XU100'e gore (t_kume) | Sektore gore (t_kume) |", "|---|---|---|---|---|"]
+        for tur, r in sorted(cik, key=lambda kv: -kv[1]["olay"]):
+            def y(k, r=r):
+                v, t = r.get(k, {}).get("ort"), r.get(k, {}).get("t_kume")
+                return "-" if v is None else f"{round(-v, 3)} ({None if t is None else round(-t, 2)})"
+            L.append(f"| {tur} | {r['olay']} | {y('mutlak_T3')} | {y('rel_T3')} | {y('sek_rel_T3')} |")
+        L += ["", "Mutlak olcute o 3 gunun nakit getirisi eklenmez (politika faizi / 365 x takvim gunu kadar cikis lehine)."]
     L += ["", "## Rejim kirilimi (net T+3)", "", "| Tur | Kriz oncesi n / ort | Kriz sonrasi n / ort | relvol>=1 n / ort | relvol<1 n / ort | Zincir % |",
           "|---|---|---|---|---|---|"]
     for tur, r in out["turler"].items():

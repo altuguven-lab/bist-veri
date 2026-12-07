@@ -57,6 +57,13 @@ Kurallar `ARASTIRMA_CERCEVESI.md` 10–12. Rakamlar `data/pbo/sonuc.md` (2016-07
   - Kapı durumları değişmedi.
 - **SPK süzgeci süreli ve gerekçeli:** Gerçek parada yalnız manipülasyon/bilgi suistimali gerekçeli kararlar ve suç duyuruları, max(90 gün, tedbir süresi) boyunca dışlanıyor.
 
+**paket83 notları (07.12.2026):**
+- **Veri kusurları düzeltildi:**
+  - 11 sembolde "delik çeyrek" (servis bütün kalemleri 0 döndürmüş; AKBNK ve GARAN 2025/09 dahil) boş veriye çevrildi (`temel_delik.py`). Toplayıcı bu çeyrekleri yeniden ister.
+  - Resmi BIST sektör haritası kuruldu (`sektor_resmi.py`; endeks ağırlık dosyası). SEKTOR100'ün 101 payından 87'si resmiyle uyumlu, 5'i farklı (ASTOR, DOAS, KORDS, TABGD, TRENJ). SEKTOR100 ön kayıtlı olduğu için P5–P8'de değişmedi.
+  - KAP'la doğrulanmış küçük bedelsizler fiyat düzeltmesine eklenebiliyor (`fiyat_duzeltme_kontrol.py` → `bedelsiz_ek.json`).
+- **Kapı durumları değişmedi.**
+
 **Her kart için ortak varsayımlar:**
 - **Veri:** Yahoo (bölünme düzeltmeli kapanış), İş Yatırım mali tabloları, KAP tarihleri, EVDS.
 - **Gecikme:** KAP tarihi; yoksa dönem sonu + 60/70 gün.

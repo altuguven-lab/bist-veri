@@ -37,3 +37,6 @@ aileler:
   - {id: ASAMALI, on_kayit: ON_KAYIT_ASAMALI.md, deneme: 10, donem: "2016-06..2026-11", not: "P3_E30, P3_E100, oran sabit/oynaklik/prim, F1-F3, P6_lik25, gecikme91; asama 3 yeni deneme degil (ayni kurallar)"}
   - {id: UYGULANABILIRLIK, on_kayit: ON_KAYIT_UYGULANABILIRLIK.md, deneme: 0, donem: "2016-06..2026-11", not: "yeni secim kurali degil; mevcut P6/P3 secimlerinin islenebilirligi ve kapasitesi"}
   - {id: MANIPULASYON, on_kayit: ON_KAYIT_MANIPULASYON.md, deneme: 0, donem: "2016-06..2026-11", not: "yeni secim kurali degil; evren tanimina (fon krizi/SPK yaptirim) duyarlilik"}
+  # --- 07.12.2026 (paket83) ---
+  - {id: ORAN_GOLGE, on_kayit: ON_KAYIT_ORAN_GOLGE.md, bekleyen: 1, not: "yeni soru degil; ORAN_KURALI modelinin canli golge kapisi (>= 120 islem gunu); TASLAK, onay Altug'da"}
+  - {id: CIKIS, on_kayit: ON_KAYIT_CIKIS.md, deneme: 0, not: "TASLAK; iki soru yuvasi doluyken acilmaz. Yalniz olcut secimini (mutlak/nakde gore) veri oncesi sabitler"}

@@ -370,11 +370,45 @@ GEREKCE_DESEN = [  # 07.12 (paket82): kodun gectigi paragraftaki yasal gerekce (
     ("kayyum_tmsf", r"kayyum|kayy[ıI]m|TMSF"),
 ]
 SURE_RE = re.compile(r"(\d{1,2})\s*\(?[^)]{0,12}\)?\s*(ay|y[ıi]l)\s*s[üu]re", re.I)
+# 07.12 (paket83): yaziyla yazilan sureler ("altı ay süreyle", "iki yıl boyunca") ve "süreyle/boyunca/süresince" kaliplari.
+# paket82 kosusunda 193 anilmada sure okunamamisti; cogu sure tasimayan karar turleri (idari para cezasi, suc duyurusu),
+# geri kalaninin bir kismi yaziyla yazilmis sureydi.
+SAYI_YAZI = {"bir": 1, "iki": 2, "üç": 3, "uc": 3, "üc": 3, "dört": 4, "dort": 4, "beş": 5, "bes": 5, "altı": 6, "alti": 6,
+             "yedi": 7, "sekiz": 8, "dokuz": 9, "on": 10, "on iki": 12, "oniki": 12, "on sekiz": 18, "onsekiz": 18,
+             "yirmi dört": 24, "yirmidört": 24, "otuz altı": 36}
+_YAZI = "|".join(sorted((re.escape(k) for k in SAYI_YAZI), key=len, reverse=True))
+SURE_RE2 = re.compile(
+    r"(?:(\d{1,2})\s*(?:\([^)]{0,15}\))?|(" + _YAZI + r")\s*(?:\(\s*(\d{1,2})\s*\))?)\s*(ay|y[ıi]l)\b\s*"
+    r"(?:s[üu]re(?:yle|\s*[iİ]le|since)?|boyunca|m[üu]ddet)", re.I)
+MADDE_RE = re.compile(r"\b(10[4-7]|115|128)\s*(?:/\s*(\d))?(?:\s*[-–]\s*\(?([a-zçğıöşü])\)?)?|"
+                      r"\b(10[4-7]|115|128)\s*['’]?\s*(?:nc[iı]|[iı]nc[iı]|nc[uü]|[uü]nc[uü])\s+madde", re.I)
 
 
-def kod_baglam(satirli, kod_re, bilinen, pencere=8):
+def sure_oku(par):
+    """Paragraftaki ilk tedbir/yasak suresi (ay) ya da None. Rakamla ve yaziyla."""
+    for m in SURE_RE2.finditer(par):
+        n = int(m.group(1)) if m.group(1) else (int(m.group(3)) if m.group(3) else SAYI_YAZI.get(m.group(2).lower()))
+        if n:
+            return n * (12 if m.group(4).lower().startswith("y") else 1)
+    m = SURE_RE.search(par)
+    return (int(m.group(1)) * (12 if m.group(2).lower().startswith("y") else 1)) if m else None
+
+
+def madde_ipuclari(par):
+    """Paragrafta gecen SPKn madde numaralari (104, 106, 107/1, 107/2, 115, 128/1-b ...). Metin saklanmaz."""
+    out = set()
+    for m in MADDE_RE.finditer(par):
+        if m.group(1):
+            out.add(m.group(1) + (f"/{m.group(2)}" if m.group(2) else "") + (f"-{m.group(3).lower()}" if m.group(2) and m.group(3) else ""))
+        elif m.group(4):
+            out.add(m.group(4))
+    return sorted(out)
+
+
+def kod_baglam(satirli, kod_re, bilinen, pencere=10):
     """07.12 (paket82): her kodun gectigi satir + sonraki `pencere` satirlik paragraftan yasal gerekce ve sure (ay).
-    Gerekce bulunamazsa 'diger'. Kisi adi ya da metin SAKLANMAZ; yalniz etiket."""
+    Gerekce bulunamazsa 'diger'. Kisi adi ya da metin SAKLANMAZ; yalniz etiket.
+    07.12 (paket83): pencere 8 -> 10, yaziyla sure, ve 'maddeler' (yalniz bulunursa) = gecen SPKn madde numaralari."""
     S = satirli.splitlines()
     out = {}
     for i, s in enumerate(S):
@@ -383,13 +417,15 @@ def kod_baglam(satirli, kod_re, bilinen, pencere=8):
             continue
         par = " ".join(S[i:i + pencere + 1])
         ger = [ad for ad, d in GEREKCE_DESEN if re.search(d, par, re.I)] or ["diger"]
-        m = SURE_RE.search(par)
-        sure = (int(m.group(1)) * (12 if m.group(2).lower().startswith("y") else 1)) if m else None
+        sure = sure_oku(par)
+        mad = madde_ipuclari(par)
         for k in kodlar:
             e = out.setdefault(k, {"gerekce": [], "sure_ay": None})
             e["gerekce"] = sorted(set(e["gerekce"]) | set(ger))
             if sure and (e["sure_ay"] or 0) < sure:
                 e["sure_ay"] = sure
+            if mad:
+                e["maddeler"] = sorted(set(e.get("maddeler") or []) | set(mad))
     for e in out.values():
         if len(e["gerekce"]) > 1 and "diger" in e["gerekce"]:
             e["gerekce"].remove("diger")

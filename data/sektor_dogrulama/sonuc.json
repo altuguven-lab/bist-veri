@@ -1,7 +1,7 @@
 {
  "donem": [
   "2023-12-04",
-  "2026-12-03"
+  "2026-12-04"
  ],
  "hisse": 89,
  "haritada": 101,
@@ -20,30 +20,47 @@
   "YEOTK"
  ],
  "bayrakli": 22,
+ "bayrakli_resmi_teyitli": [
+  "TABGD",
+  "TRENJ"
+ ],
+ "resmi_farkli_tum": [
+  "ASTOR",
+  "DOAS",
+  "KORDS",
+  "TABGD",
+  "TRENJ"
+ ],
  "tablo": [
   {
    "sembol": "TRENJ",
    "sektor": "Enerji",
-   "kendi_ort_korelasyon": 0.116,
+   "kendi_ort_korelasyon": 0.115,
    "en_yakin_sektor": "Madencilik",
    "en_yakin_korelasyon": 0.712,
-   "bayrak": "baska_sektore_yakin"
+   "bayrak": "baska_sektore_yakin",
+   "resmi_sektor": "Madencilik",
+   "resmi_teyit": true
   },
   {
    "sembol": "ZOREN",
    "sektor": "Enerji",
    "kendi_ort_korelasyon": 0.17,
    "en_yakin_sektor": "Dayanikli",
-   "en_yakin_korelasyon": 0.278,
-   "bayrak": "baska_sektore_yakin"
+   "en_yakin_korelasyon": 0.279,
+   "bayrak": "baska_sektore_yakin",
+   "resmi_sektor": "Elektrik",
+   "resmi_teyit": false
   },
   {
    "sembol": "TABGD",
    "sektor": "Gida",
-   "kendi_ort_korelasyon": 0.09,
+   "kendi_ort_korelasyon": 0.089,
    "en_yakin_sektor": "Madencilik",
-   "en_yakin_korelasyon": 0.202,
-   "bayrak": "baska_sektore_yakin"
+   "en_yakin_korelasyon": 0.203,
+   "bayrak": "baska_sektore_yakin",
+   "resmi_sektor": "Turizm",
+   "resmi_teyit": true
   },
   {
    "sembol": "AGHOL",
@@ -51,15 +68,19 @@
    "kendi_ort_korelasyon": 0.062,
    "en_yakin_sektor": "Gida",
    "en_yakin_korelasyon": 0.273,
-   "bayrak": "baska_sektore_yakin"
+   "bayrak": "baska_sektore_yakin",
+   "resmi_sektor": "Holding ve Yatirim",
+   "resmi_teyit": false
   },
   {
    "sembol": "ALARK",
    "sektor": "Holding",
    "kendi_ort_korelasyon": 0.088,
    "en_yakin_sektor": "Dayanikli",
-   "en_yakin_korelasyon": 0.183,
-   "bayrak": "baska_sektore_yakin"
+   "en_yakin_korelasyon": 0.182,
+   "bayrak": "baska_sektore_yakin",
+   "resmi_sektor": "Holding ve Yatirim",
+   "resmi_teyit": false
   },
   {
    "sembol": "BRYAT",
@@ -67,15 +88,19 @@
    "kendi_ort_korelasyon": 0.093,
    "en_yakin_sektor": "Metal",
    "en_yakin_korelasyon": 0.21,
-   "bayrak": "baska_sektore_yakin"
+   "bayrak": "baska_sektore_yakin",
+   "resmi_sektor": "Holding ve Yatirim",
+   "resmi_teyit": false
   },
   {
    "sembol": "DOHOL",
    "sektor": "Holding",
    "kendi_ort_korelasyon": 0.124,
    "en_yakin_sektor": "Dayanikli",
-   "en_yakin_korelasyon": 0.177,
-   "bayrak": "baska_sektore_yakin"
+   "en_yakin_korelasyon": 0.178,
+   "bayrak": "baska_sektore_yakin",
+   "resmi_sektor": "Holding ve Yatirim",
+   "resmi_teyit": false
   },
   {
    "sembol": "ECZYT",
@@ -83,7 +108,9 @@
    "kendi_ort_korelasyon": 0.063,
    "en_yakin_sektor": "Saglik",
    "en_yakin_korelasyon": 0.304,
-   "bayrak": "baska_sektore_yakin"
+   "bayrak": "baska_sektore_yakin",
+   "resmi_sektor": "Holding ve Yatirim",
+   "resmi_teyit": false
   },
   {
    "sembol": "KCHOL",
@@ -91,23 +118,29 @@
    "kendi_ort_korelasyon": 0.053,
    "en_yakin_sektor": "Dayanikli",
    "en_yakin_korelasyon": 0.114,
-   "bayrak": "baska_sektore_yakin"
+   "bayrak": "baska_sektore_yakin",
+   "resmi_sektor": "Holding ve Yatirim",
+   "resmi_teyit": false
   },
   {
    "sembol": "SAHOL",
    "sektor": "Holding",
    "kendi_ort_korelasyon": 0.038,
    "en_yakin_sektor": "Banka",
-   "en_yakin_korelasyon": 0.204,
-   "bayrak": "baska_sektore_yakin"
+   "en_yakin_korelasyon": 0.206,
+   "bayrak": "baska_sektore_yakin",
+   "resmi_sektor": "Holding ve Yatirim",
+   "resmi_teyit": false
   },
   {
    "sembol": "TKFEN",
    "sektor": "Holding",
    "kendi_ort_korelasyon": 0.04,
    "en_yakin_sektor": "Insaat",
-   "en_yakin_korelasyon": 0.12,
-   "bayrak": "baska_sektore_yakin"
+   "en_yakin_korelasyon": 0.121,
+   "bayrak": "baska_sektore_yakin",
+   "resmi_sektor": "Holding ve Yatirim",
+   "resmi_teyit": false
   },
   {
    "sembol": "GLRMK",
@@ -115,7 +148,9 @@
    "kendi_ort_korelasyon": 0.048,
    "en_yakin_sektor": "Saglik",
    "en_yakin_korelasyon": 0.149,
-   "bayrak": "baska_sektore_yakin"
+   "bayrak": "baska_sektore_yakin",
+   "resmi_sektor": "Insaat",
+   "resmi_teyit": false
   },
   {
    "sembol": "GUBRF",
@@ -123,15 +158,19 @@
    "kendi_ort_korelasyon": 0.066,
    "en_yakin_sektor": "Madencilik",
    "en_yakin_korelasyon": 0.397,
-   "bayrak": "baska_sektore_yakin"
+   "bayrak": "baska_sektore_yakin",
+   "resmi_sektor": "Kimya Petrol Plastik",
+   "resmi_teyit": false
   },
   {
    "sembol": "SISE",
    "sektor": "Kimya",
    "kendi_ort_korelasyon": 0.063,
    "en_yakin_sektor": "Dayanikli",
-   "en_yakin_korelasyon": 0.166,
-   "bayrak": "baska_sektore_yakin"
+   "en_yakin_korelasyon": 0.167,
+   "bayrak": "baska_sektore_yakin",
+   "resmi_sektor": "Holding ve Yatirim",
+   "resmi_teyit": false
   },
   {
    "sembol": "BRSAN",
@@ -139,23 +178,29 @@
    "kendi_ort_korelasyon": 0.098,
    "en_yakin_sektor": "Holding",
    "en_yakin_korelasyon": 0.153,
-   "bayrak": "baska_sektore_yakin"
+   "bayrak": "baska_sektore_yakin",
+   "resmi_sektor": "Metal Ana",
+   "resmi_teyit": false
   },
   {
    "sembol": "EGEEN",
    "sektor": "Otomotiv",
    "kendi_ort_korelasyon": 0.134,
    "en_yakin_sektor": "Dayanikli",
-   "en_yakin_korelasyon": 0.193,
-   "bayrak": "baska_sektore_yakin"
+   "en_yakin_korelasyon": 0.194,
+   "bayrak": "baska_sektore_yakin",
+   "resmi_sektor": "Metal Esya Makina",
+   "resmi_teyit": false
   },
   {
    "sembol": "KARSN",
    "sektor": "Otomotiv",
-   "kendi_ort_korelasyon": 0.092,
+   "kendi_ort_korelasyon": 0.091,
    "en_yakin_sektor": "Madencilik",
-   "en_yakin_korelasyon": 0.151,
-   "bayrak": "baska_sektore_yakin"
+   "en_yakin_korelasyon": 0.15,
+   "bayrak": "baska_sektore_yakin",
+   "resmi_sektor": "Metal Esya Makina",
+   "resmi_teyit": false
   },
   {
    "sembol": "ECILC",
@@ -163,15 +208,19 @@
    "kendi_ort_korelasyon": 0.033,
    "en_yakin_sektor": "GYO",
    "en_yakin_korelasyon": 0.141,
-   "bayrak": "baska_sektore_yakin"
+   "bayrak": "baska_sektore_yakin",
+   "resmi_sektor": "Holding ve Yatirim",
+   "resmi_teyit": false
   },
   {
    "sembol": "MPARK",
    "sektor": "Saglik",
    "kendi_ort_korelasyon": 0.033,
    "en_yakin_sektor": "Madencilik",
-   "en_yakin_korelasyon": 0.165,
-   "bayrak": "baska_sektore_yakin"
+   "en_yakin_korelasyon": 0.166,
+   "bayrak": "baska_sektore_yakin",
+   "resmi_sektor": "Hizmetler (alt sektor yok)",
+   "resmi_teyit": false
   },
   {
    "sembol": "KATMR",
@@ -179,7 +228,9 @@
    "kendi_ort_korelasyon": 0.086,
    "en_yakin_sektor": "Enerji",
    "en_yakin_korelasyon": 0.138,
-   "bayrak": "baska_sektore_yakin"
+   "bayrak": "baska_sektore_yakin",
+   "resmi_sektor": "Metal Esya Makina",
+   "resmi_teyit": false
   },
   {
    "sembol": "FENER",
@@ -187,7 +238,9 @@
    "kendi_ort_korelasyon": null,
    "en_yakin_sektor": "Enerji",
    "en_yakin_korelasyon": 0.071,
-   "bayrak": "sektorunde_tek"
+   "bayrak": "sektorunde_tek",
+   "resmi_sektor": "Spor",
+   "resmi_teyit": false
   },
   {
    "sembol": "GRSEL",
@@ -195,23 +248,29 @@
    "kendi_ort_korelasyon": 0.061,
    "en_yakin_sektor": "Madencilik",
    "en_yakin_korelasyon": 0.156,
-   "bayrak": "baska_sektore_yakin"
+   "bayrak": "baska_sektore_yakin",
+   "resmi_sektor": "Ulastirma",
+   "resmi_teyit": false
   },
   {
    "sembol": "AKBNK",
    "sektor": "Banka",
-   "kendi_ort_korelasyon": 0.415,
+   "kendi_ort_korelasyon": 0.417,
    "en_yakin_sektor": "Banka",
-   "en_yakin_korelasyon": 0.415,
-   "bayrak": null
+   "en_yakin_korelasyon": 0.417,
+   "bayrak": null,
+   "resmi_sektor": "Banka",
+   "resmi_teyit": false
   },
   {
    "sembol": "ALBRK",
    "sektor": "Banka",
-   "kendi_ort_korelasyon": 0.236,
+   "kendi_ort_korelasyon": 0.238,
    "en_yakin_sektor": "Banka",
-   "en_yakin_korelasyon": 0.236,
-   "bayrak": null
+   "en_yakin_korelasyon": 0.238,
+   "bayrak": null,
+   "resmi_sektor": "Banka",
+   "resmi_teyit": false
   },
   {
    "sembol": "GARAN",
@@ -219,7 +278,9 @@
    "kendi_ort_korelasyon": 0.401,
    "en_yakin_sektor": "Banka",
    "en_yakin_korelasyon": 0.401,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Banka",
+   "resmi_teyit": false
   },
   {
    "sembol": "HALKB",
@@ -227,71 +288,89 @@
    "kendi_ort_korelasyon": 0.187,
    "en_yakin_sektor": "Banka",
    "en_yakin_korelasyon": 0.187,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Banka",
+   "resmi_teyit": false
   },
   {
    "sembol": "ISCTR",
    "sektor": "Banka",
-   "kendi_ort_korelasyon": 0.433,
+   "kendi_ort_korelasyon": 0.435,
    "en_yakin_sektor": "Banka",
-   "en_yakin_korelasyon": 0.433,
-   "bayrak": null
+   "en_yakin_korelasyon": 0.435,
+   "bayrak": null,
+   "resmi_sektor": "Banka",
+   "resmi_teyit": false
   },
   {
    "sembol": "TSKB",
    "sektor": "Banka",
-   "kendi_ort_korelasyon": 0.291,
+   "kendi_ort_korelasyon": 0.293,
    "en_yakin_sektor": "Banka",
-   "en_yakin_korelasyon": 0.291,
-   "bayrak": null
+   "en_yakin_korelasyon": 0.293,
+   "bayrak": null,
+   "resmi_sektor": "Banka",
+   "resmi_teyit": false
   },
   {
    "sembol": "VAKBN",
    "sektor": "Banka",
-   "kendi_ort_korelasyon": 0.352,
+   "kendi_ort_korelasyon": 0.353,
    "en_yakin_sektor": "Banka",
-   "en_yakin_korelasyon": 0.352,
-   "bayrak": null
+   "en_yakin_korelasyon": 0.353,
+   "bayrak": null,
+   "resmi_sektor": "Banka",
+   "resmi_teyit": false
   },
   {
    "sembol": "YKBNK",
    "sektor": "Banka",
-   "kendi_ort_korelasyon": 0.413,
+   "kendi_ort_korelasyon": 0.415,
    "en_yakin_sektor": "Banka",
-   "en_yakin_korelasyon": 0.413,
-   "bayrak": null
+   "en_yakin_korelasyon": 0.415,
+   "bayrak": null,
+   "resmi_sektor": "Banka",
+   "resmi_teyit": false
   },
   {
    "sembol": "AKCNS",
    "sektor": "Cimento",
-   "kendi_ort_korelasyon": 0.227,
+   "kendi_ort_korelasyon": 0.228,
    "en_yakin_sektor": "Cimento",
-   "en_yakin_korelasyon": 0.227,
-   "bayrak": null
+   "en_yakin_korelasyon": 0.228,
+   "bayrak": null,
+   "resmi_sektor": "Tas Toprak",
+   "resmi_teyit": false
   },
   {
    "sembol": "BTCIM",
    "sektor": "Cimento",
-   "kendi_ort_korelasyon": 0.089,
+   "kendi_ort_korelasyon": 0.09,
    "en_yakin_sektor": "Enerji",
    "en_yakin_korelasyon": 0.109,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Tas Toprak",
+   "resmi_teyit": false
   },
   {
    "sembol": "CIMSA",
    "sektor": "Cimento",
-   "kendi_ort_korelasyon": 0.269,
+   "kendi_ort_korelasyon": 0.268,
    "en_yakin_sektor": "Cimento",
-   "en_yakin_korelasyon": 0.269,
-   "bayrak": null
+   "en_yakin_korelasyon": 0.268,
+   "bayrak": null,
+   "resmi_sektor": "Tas Toprak",
+   "resmi_teyit": false
   },
   {
    "sembol": "OYAKC",
    "sektor": "Cimento",
-   "kendi_ort_korelasyon": 0.252,
+   "kendi_ort_korelasyon": 0.253,
    "en_yakin_sektor": "Cimento",
-   "en_yakin_korelasyon": 0.252,
-   "bayrak": null
+   "en_yakin_korelasyon": 0.253,
+   "bayrak": null,
+   "resmi_sektor": "Tas Toprak",
+   "resmi_teyit": false
   },
   {
    "sembol": "ARCLK",
@@ -299,7 +378,9 @@
    "kendi_ort_korelasyon": 0.215,
    "en_yakin_sektor": "Dayanikli",
    "en_yakin_korelasyon": 0.215,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Metal Esya Makina",
+   "resmi_teyit": false
   },
   {
    "sembol": "VESTL",
@@ -307,7 +388,9 @@
    "kendi_ort_korelasyon": 0.215,
    "en_yakin_sektor": "Dayanikli",
    "en_yakin_korelasyon": 0.215,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Metal Esya Makina",
+   "resmi_teyit": false
   },
   {
    "sembol": "AHGAZ",
@@ -315,15 +398,19 @@
    "kendi_ort_korelasyon": 0.114,
    "en_yakin_sektor": "Madencilik",
    "en_yakin_korelasyon": 0.135,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Elektrik",
+   "resmi_teyit": false
   },
   {
    "sembol": "AKFYE",
    "sektor": "Enerji",
-   "kendi_ort_korelasyon": 0.144,
+   "kendi_ort_korelasyon": 0.143,
    "en_yakin_sektor": "Enerji",
-   "en_yakin_korelasyon": 0.144,
-   "bayrak": null
+   "en_yakin_korelasyon": 0.143,
+   "bayrak": null,
+   "resmi_sektor": "Elektrik",
+   "resmi_teyit": false
   },
   {
    "sembol": "AKSEN",
@@ -331,7 +418,9 @@
    "kendi_ort_korelasyon": 0.151,
    "en_yakin_sektor": "Enerji",
    "en_yakin_korelasyon": 0.151,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Elektrik",
+   "resmi_teyit": false
   },
   {
    "sembol": "ASTOR",
@@ -339,7 +428,9 @@
    "kendi_ort_korelasyon": 0.085,
    "en_yakin_sektor": "Cimento",
    "en_yakin_korelasyon": 0.114,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Metal Esya Makina",
+   "resmi_teyit": false
   },
   {
    "sembol": "CANTE",
@@ -347,15 +438,19 @@
    "kendi_ort_korelasyon": 0.166,
    "en_yakin_sektor": "Enerji",
    "en_yakin_korelasyon": 0.166,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Elektrik",
+   "resmi_teyit": false
   },
   {
    "sembol": "CWENE",
    "sektor": "Enerji",
    "kendi_ort_korelasyon": 0.156,
    "en_yakin_sektor": "Insaat",
-   "en_yakin_korelasyon": 0.17,
-   "bayrak": null
+   "en_yakin_korelasyon": 0.171,
+   "bayrak": null,
+   "resmi_sektor": "Elektrik",
+   "resmi_teyit": false
   },
   {
    "sembol": "ENERY",
@@ -363,7 +458,9 @@
    "kendi_ort_korelasyon": 0.133,
    "en_yakin_sektor": "Enerji",
    "en_yakin_korelasyon": 0.133,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Elektrik",
+   "resmi_teyit": false
   },
   {
    "sembol": "ENJSA",
@@ -371,7 +468,9 @@
    "kendi_ort_korelasyon": 0.122,
    "en_yakin_sektor": "Madencilik",
    "en_yakin_korelasyon": 0.156,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Elektrik",
+   "resmi_teyit": false
   },
   {
    "sembol": "GWIND",
@@ -379,7 +478,9 @@
    "kendi_ort_korelasyon": 0.155,
    "en_yakin_sektor": "Enerji",
    "en_yakin_korelasyon": 0.155,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Elektrik",
+   "resmi_teyit": false
   },
   {
    "sembol": "ODAS",
@@ -387,7 +488,9 @@
    "kendi_ort_korelasyon": 0.183,
    "en_yakin_sektor": "Enerji",
    "en_yakin_korelasyon": 0.183,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Elektrik",
+   "resmi_teyit": false
   },
   {
    "sembol": "ANHYT",
@@ -395,7 +498,9 @@
    "kendi_ort_korelasyon": 0.307,
    "en_yakin_sektor": "FinansDiger",
    "en_yakin_korelasyon": 0.307,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Sigorta",
+   "resmi_teyit": false
   },
   {
    "sembol": "ANSGR",
@@ -403,7 +508,9 @@
    "kendi_ort_korelasyon": 0.332,
    "en_yakin_sektor": "FinansDiger",
    "en_yakin_korelasyon": 0.332,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Sigorta",
+   "resmi_teyit": false
   },
   {
    "sembol": "ISMEN",
@@ -411,7 +518,9 @@
    "kendi_ort_korelasyon": 0.171,
    "en_yakin_sektor": "FinansDiger",
    "en_yakin_korelasyon": 0.171,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Araci Kurumlar",
+   "resmi_teyit": false
   },
   {
    "sembol": "TURSG",
@@ -419,7 +528,9 @@
    "kendi_ort_korelasyon": 0.275,
    "en_yakin_sektor": "FinansDiger",
    "en_yakin_korelasyon": 0.275,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Sigorta",
+   "resmi_teyit": false
   },
   {
    "sembol": "EKGYO",
@@ -427,15 +538,19 @@
    "kendi_ort_korelasyon": 0.278,
    "en_yakin_sektor": "GYO",
    "en_yakin_korelasyon": 0.278,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "GYO",
+   "resmi_teyit": false
   },
   {
    "sembol": "SNGYO",
    "sektor": "GYO",
-   "kendi_ort_korelasyon": 0.253,
+   "kendi_ort_korelasyon": 0.254,
    "en_yakin_sektor": "GYO",
-   "en_yakin_korelasyon": 0.253,
-   "bayrak": null
+   "en_yakin_korelasyon": 0.254,
+   "bayrak": null,
+   "resmi_sektor": "GYO",
+   "resmi_teyit": false
   },
   {
    "sembol": "TRGYO",
@@ -443,7 +558,9 @@
    "kendi_ort_korelasyon": 0.184,
    "en_yakin_sektor": "GYO",
    "en_yakin_korelasyon": 0.184,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "GYO",
+   "resmi_teyit": false
   },
   {
    "sembol": "AEFES",
@@ -451,7 +568,9 @@
    "kendi_ort_korelasyon": 0.214,
    "en_yakin_sektor": "Gida",
    "en_yakin_korelasyon": 0.214,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Gida Icecek",
+   "resmi_teyit": false
   },
   {
    "sembol": "CCOLA",
@@ -459,23 +578,29 @@
    "kendi_ort_korelasyon": 0.17,
    "en_yakin_sektor": "Gida",
    "en_yakin_korelasyon": 0.17,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Gida Icecek",
+   "resmi_teyit": false
   },
   {
    "sembol": "TUKAS",
    "sektor": "Gida",
-   "kendi_ort_korelasyon": 0.089,
+   "kendi_ort_korelasyon": 0.088,
    "en_yakin_sektor": "Enerji",
    "en_yakin_korelasyon": 0.111,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Gida Icecek",
+   "resmi_teyit": false
   },
   {
    "sembol": "ULKER",
    "sektor": "Gida",
-   "kendi_ort_korelasyon": 0.167,
+   "kendi_ort_korelasyon": 0.166,
    "en_yakin_sektor": "Perakende",
    "en_yakin_korelasyon": 0.191,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Gida Icecek",
+   "resmi_teyit": false
   },
   {
    "sembol": "GLYHO",
@@ -483,7 +608,9 @@
    "kendi_ort_korelasyon": 0.067,
    "en_yakin_sektor": "FinansDiger",
    "en_yakin_korelasyon": 0.1,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Holding ve Yatirim",
+   "resmi_teyit": false
   },
   {
    "sembol": "ENKAI",
@@ -491,15 +618,19 @@
    "kendi_ort_korelasyon": 0.048,
    "en_yakin_sektor": "Cimento",
    "en_yakin_korelasyon": 0.092,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Insaat",
+   "resmi_teyit": false
   },
   {
    "sembol": "AKSA",
    "sektor": "Kimya",
-   "kendi_ort_korelasyon": 0.073,
+   "kendi_ort_korelasyon": 0.072,
    "en_yakin_sektor": "Dayanikli",
-   "en_yakin_korelasyon": 0.117,
-   "bayrak": null
+   "en_yakin_korelasyon": 0.118,
+   "bayrak": null,
+   "resmi_sektor": "Kimya Petrol Plastik",
+   "resmi_teyit": false
   },
   {
    "sembol": "AYGAZ",
@@ -507,7 +638,9 @@
    "kendi_ort_korelasyon": 0.098,
    "en_yakin_sektor": "Kimya",
    "en_yakin_korelasyon": 0.098,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Kimya Petrol Plastik",
+   "resmi_teyit": false
   },
   {
    "sembol": "EGGUB",
@@ -515,7 +648,9 @@
    "kendi_ort_korelasyon": 0.052,
    "en_yakin_sektor": "Enerji",
    "en_yakin_korelasyon": 0.101,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Kimya Petrol Plastik",
+   "resmi_teyit": false
   },
   {
    "sembol": "HEKTS",
@@ -523,7 +658,9 @@
    "kendi_ort_korelasyon": 0.122,
    "en_yakin_sektor": "Madencilik",
    "en_yakin_korelasyon": 0.167,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Kimya Petrol Plastik",
+   "resmi_teyit": false
   },
   {
    "sembol": "KORDS",
@@ -531,7 +668,9 @@
    "kendi_ort_korelasyon": 0.084,
    "en_yakin_sektor": "Metal",
    "en_yakin_korelasyon": 0.128,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Tekstil Deri",
+   "resmi_teyit": false
   },
   {
    "sembol": "PETKM",
@@ -539,7 +678,9 @@
    "kendi_ort_korelasyon": 0.142,
    "en_yakin_sektor": "Kimya",
    "en_yakin_korelasyon": 0.142,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Kimya Petrol Plastik",
+   "resmi_teyit": false
   },
   {
    "sembol": "SASA",
@@ -547,7 +688,9 @@
    "kendi_ort_korelasyon": 0.116,
    "en_yakin_sektor": "Enerji",
    "en_yakin_korelasyon": 0.124,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Kimya Petrol Plastik",
+   "resmi_teyit": false
   },
   {
    "sembol": "TUPRS",
@@ -555,7 +698,9 @@
    "kendi_ort_korelasyon": 0.077,
    "en_yakin_sektor": "Kimya",
    "en_yakin_korelasyon": 0.077,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Kimya Petrol Plastik",
+   "resmi_teyit": false
   },
   {
    "sembol": "TRALT",
@@ -563,7 +708,9 @@
    "kendi_ort_korelasyon": 0.69,
    "en_yakin_sektor": "Madencilik",
    "en_yakin_korelasyon": 0.69,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Madencilik",
+   "resmi_teyit": false
   },
   {
    "sembol": "TRMET",
@@ -571,7 +718,9 @@
    "kendi_ort_korelasyon": 0.69,
    "en_yakin_sektor": "Madencilik",
    "en_yakin_korelasyon": 0.69,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Madencilik",
+   "resmi_teyit": false
   },
   {
    "sembol": "EREGL",
@@ -579,7 +728,9 @@
    "kendi_ort_korelasyon": 0.294,
    "en_yakin_sektor": "Metal",
    "en_yakin_korelasyon": 0.294,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Metal Ana",
+   "resmi_teyit": false
   },
   {
    "sembol": "ISDMR",
@@ -587,7 +738,9 @@
    "kendi_ort_korelasyon": 0.334,
    "en_yakin_sektor": "Metal",
    "en_yakin_korelasyon": 0.334,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Metal Ana",
+   "resmi_teyit": false
   },
   {
    "sembol": "KCAER",
@@ -595,7 +748,9 @@
    "kendi_ort_korelasyon": 0.174,
    "en_yakin_sektor": "Madencilik",
    "en_yakin_korelasyon": 0.196,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Metal Ana",
+   "resmi_teyit": false
   },
   {
    "sembol": "KRDMD",
@@ -603,15 +758,19 @@
    "kendi_ort_korelasyon": 0.294,
    "en_yakin_sektor": "Metal",
    "en_yakin_korelasyon": 0.294,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Metal Ana",
+   "resmi_teyit": false
   },
   {
    "sembol": "DOAS",
    "sektor": "Otomotiv",
-   "kendi_ort_korelasyon": 0.165,
+   "kendi_ort_korelasyon": 0.164,
    "en_yakin_sektor": "Otomotiv",
-   "en_yakin_korelasyon": 0.165,
-   "bayrak": null
+   "en_yakin_korelasyon": 0.164,
+   "bayrak": null,
+   "resmi_sektor": "Toptan Ticaret",
+   "resmi_teyit": false
   },
   {
    "sembol": "FROTO",
@@ -619,7 +778,9 @@
    "kendi_ort_korelasyon": 0.163,
    "en_yakin_sektor": "Otomotiv",
    "en_yakin_korelasyon": 0.163,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Metal Esya Makina",
+   "resmi_teyit": false
   },
   {
    "sembol": "OTKAR",
@@ -627,23 +788,29 @@
    "kendi_ort_korelasyon": 0.124,
    "en_yakin_sektor": "Dayanikli",
    "en_yakin_korelasyon": 0.137,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Metal Esya Makina",
+   "resmi_teyit": false
   },
   {
    "sembol": "TOASO",
    "sektor": "Otomotiv",
-   "kendi_ort_korelasyon": 0.147,
+   "kendi_ort_korelasyon": 0.148,
    "en_yakin_sektor": "Otomotiv",
-   "en_yakin_korelasyon": 0.147,
-   "bayrak": null
+   "en_yakin_korelasyon": 0.148,
+   "bayrak": null,
+   "resmi_sektor": "Metal Esya Makina",
+   "resmi_teyit": false
   },
   {
    "sembol": "TTRAK",
    "sektor": "Otomotiv",
-   "kendi_ort_korelasyon": 0.203,
+   "kendi_ort_korelasyon": 0.202,
    "en_yakin_sektor": "Otomotiv",
-   "en_yakin_korelasyon": 0.203,
-   "bayrak": null
+   "en_yakin_korelasyon": 0.202,
+   "bayrak": null,
+   "resmi_sektor": "Metal Esya Makina",
+   "resmi_teyit": false
   },
   {
    "sembol": "BIMAS",
@@ -651,31 +818,39 @@
    "kendi_ort_korelasyon": 0.229,
    "en_yakin_sektor": "Perakende",
    "en_yakin_korelasyon": 0.229,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Perakende Ticaret",
+   "resmi_teyit": false
   },
   {
    "sembol": "MAVI",
    "sektor": "Perakende",
    "kendi_ort_korelasyon": 0.114,
    "en_yakin_sektor": "Gida",
-   "en_yakin_korelasyon": 0.164,
-   "bayrak": null
+   "en_yakin_korelasyon": 0.163,
+   "bayrak": null,
+   "resmi_sektor": "Perakende Ticaret",
+   "resmi_teyit": false
   },
   {
    "sembol": "MGROS",
    "sektor": "Perakende",
-   "kendi_ort_korelasyon": 0.285,
+   "kendi_ort_korelasyon": 0.284,
    "en_yakin_sektor": "Perakende",
-   "en_yakin_korelasyon": 0.285,
-   "bayrak": null
+   "en_yakin_korelasyon": 0.284,
+   "bayrak": null,
+   "resmi_sektor": "Perakende Ticaret",
+   "resmi_teyit": false
   },
   {
    "sembol": "SOKM",
    "sektor": "Perakende",
-   "kendi_ort_korelasyon": 0.238,
+   "kendi_ort_korelasyon": 0.237,
    "en_yakin_sektor": "Perakende",
-   "en_yakin_korelasyon": 0.238,
-   "bayrak": null
+   "en_yakin_korelasyon": 0.237,
+   "bayrak": null,
+   "resmi_sektor": "Perakende Ticaret",
+   "resmi_teyit": false
   },
   {
    "sembol": "ASELS",
@@ -683,23 +858,29 @@
    "kendi_ort_korelasyon": 0.086,
    "en_yakin_sektor": "Savunma",
    "en_yakin_korelasyon": 0.086,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Teknoloji (alt sektor yok)",
+   "resmi_teyit": false
   },
   {
    "sembol": "TCELL",
    "sektor": "Telekom",
-   "kendi_ort_korelasyon": 0.453,
+   "kendi_ort_korelasyon": 0.454,
    "en_yakin_sektor": "Telekom",
-   "en_yakin_korelasyon": 0.453,
-   "bayrak": null
+   "en_yakin_korelasyon": 0.454,
+   "bayrak": null,
+   "resmi_sektor": "Iletisim",
+   "resmi_teyit": false
   },
   {
    "sembol": "TTKOM",
    "sektor": "Telekom",
-   "kendi_ort_korelasyon": 0.453,
+   "kendi_ort_korelasyon": 0.454,
    "en_yakin_sektor": "Telekom",
-   "en_yakin_korelasyon": 0.453,
-   "bayrak": null
+   "en_yakin_korelasyon": 0.454,
+   "bayrak": null,
+   "resmi_sektor": "Iletisim",
+   "resmi_teyit": false
   },
   {
    "sembol": "PGSUS",
@@ -707,7 +888,9 @@
    "kendi_ort_korelasyon": 0.223,
    "en_yakin_sektor": "Ulastirma",
    "en_yakin_korelasyon": 0.223,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Ulastirma",
+   "resmi_teyit": false
   },
   {
    "sembol": "RYSAS",
@@ -715,7 +898,9 @@
    "kendi_ort_korelasyon": 0.075,
    "en_yakin_sektor": "GYO",
    "en_yakin_korelasyon": 0.101,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Ulastirma",
+   "resmi_teyit": false
   },
   {
    "sembol": "TAVHL",
@@ -723,7 +908,9 @@
    "kendi_ort_korelasyon": 0.169,
    "en_yakin_sektor": "Ulastirma",
    "en_yakin_korelasyon": 0.169,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Holding ve Yatirim",
+   "resmi_teyit": false
   },
   {
    "sembol": "THYAO",
@@ -731,7 +918,9 @@
    "kendi_ort_korelasyon": 0.225,
    "en_yakin_sektor": "Ulastirma",
    "en_yakin_korelasyon": 0.225,
-   "bayrak": null
+   "bayrak": null,
+   "resmi_sektor": "Ulastirma",
+   "resmi_teyit": false
   }
  ]
 }

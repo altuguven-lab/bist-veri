@@ -95,7 +95,34 @@ def sembol_ham(sembol, hata_log):
             if ok and deneme:
                 secilen, kalemler = grup, deneme
                 break
+        # 07.12 (paket83): delik ceyrek (servis butun kalemleri 0 dondurmus) -> o ceyregi bitiren 4'lu paketle bir kez daha iste;
+        # 0 olmayan degerle gelen kalemler duzeltilir. Hala delik olanlar asagida temel_delik.onar ile null yapilir.
+        if secilen:
+            import temel_delik
+            for p in sorted(temel_delik.delikler(kalemler)):
+                y_, a_ = (int(x) for x in p.split("/"))
+                i_ = donemler.index((y_, a_)) if (y_, a_) in donemler else None
+                if i_ is None:
+                    continue
+                paket = donemler[max(0, i_ - 3): max(0, i_ - 3) + 4]
+                if len(paket) < 4:
+                    continue
+                try:
+                    time.sleep(0.5)
+                    d = cek(sembol, borsa, secilen, paket)
+                    j_ = paket.index((y_, a_)) + 1
+                    for it in d.get("value") or []:
+                        v = it.get(f"value{j_}")
+                        e = kalemler.get(it.get("itemCode"))
+                        if e is not None and v not in (None, "0", 0, "0.0"):
+                            e["v"][p] = v
+                except Exception as ex:
+                    hata_log.append(f"{sembol} {borsa} delik {p} yeniden: {type(ex).__name__}: {str(ex)[:120]}")
         sonuc[borsa] = {"grup": secilen, "kalem_sayisi": len(kalemler), "kalemler": kalemler}
+    import temel_delik
+    dl = temel_delik.onar(sonuc)
+    if dl:
+        hata_log.append(f"{sembol} delik ceyrek (null yapildi): {dl}")
     return sonuc
 
 def main():

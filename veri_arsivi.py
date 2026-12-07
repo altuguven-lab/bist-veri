@@ -283,6 +283,13 @@ def main():
     elif kip == "gunluk":
         ham, xu100, xutum = evren()
         rapor["agirlik_yeni_surum"] = agirlik_arsivle(ham)
+        # 07.12 (paket83): resmi sektor haritasi (BIST sektor endeksi uyelikleri) her calismada en yeni agirlik dosyasindan
+        # yeniden kurulur; cikti data/arsiv/endeks_agirlik/sektor_resmi/ (bu is akisinin commit ettigi dizin).
+        try:
+            import sektor_resmi
+            rapor["sektor_resmi"] = sektor_resmi.main() == 0
+        except Exception as e:
+            HATA.append(f"sektor_resmi: {type(e).__name__}: {str(e)[:120]}")
         rapor["intraday15_gun"] = intraday(sorted(set(xu100)) + ENDEKSLER, "5d", "15m", "intraday15")
         rapor["gunluk_gun_sembol"] = gunluk_ohlcv(sorted(set(xutum) | set(ENDEKSLER)))
         rapor["kuresel_sembol"] = kuresel()

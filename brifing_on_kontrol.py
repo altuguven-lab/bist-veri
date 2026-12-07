@@ -110,10 +110,34 @@ def tr_tarih(s):
     return f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}" if m else s
 
 
+# 07.12 (paket83): alarm etiketi (alarm_etiket.py; karne hukmune gore AKSIYON / IZLE / BILGI) ve SPK suzgecindeki semboller
+_ET = None
+SUZGEC_SEMBOL = {}
+
+
+def alarm_etiketleri():
+    global _ET, SUZGEC_SEMBOL
+    if _ET is None:
+        d = oku("data/alarm_etiket.json") or {}
+        _ET = {t: v.get("etiket") for t, v in (d.get("turler") or {}).items()}
+        SUZGEC_SEMBOL = d.get("semboller_haric") or {}
+    return _ET
+
+
+def etiketli_ozet(sinyal_say):
+    """{'AKSIYON': 'X 2', 'IZLE': 'IC_STOP 3', 'BILGI': '...'} - karnede olmayan tur BILGI sayilir."""
+    et = alarm_etiketleri()
+    grup = {}
+    for k, v in sorted(sinyal_say.items()):
+        grup.setdefault(et.get(k, "BILGI"), []).append(f"{k} {v}")
+    return {g: ", ".join(grup.get(g, [])) or "-" for g in ("AKSIYON", "IZLE", "BILGI")}
+
+
 def alarm_sayimi():
     """01.12 (paket64): alarm sayimi tv_alerts_latest.json'un ~200 kayitlik penceresinden DEGIL, aylik arsivden
     (data/arsiv/tv_alerts_YYYY_MM.json) + latest birlesimiyle, eventId ile tekillestirilerek yapilir.
     Gun = TR takvim gunu. 'karar' alani giris motorunun o anki durumudur; cikis alarmlarinda da gonderilir (celiski degil)."""
+    alarm_etiketleri()
     kay = {}
     aylar = {BUGUN_TR.strftime("%Y_%m"), (BUGUN_TR.replace(day=1) - dt.timedelta(days=1)).strftime("%Y_%m")}
     kaynaklar = []
@@ -146,6 +170,9 @@ def alarm_sayimi():
                 continue
             o["toplam"] += 1
             sg, kr = r.get("sinyal") or "?", r.get("karar") or "?"
+            if r.get("sembol") in SUZGEC_SEMBOL:
+                o.setdefault("suzgec_alarm", {})
+                o["suzgec_alarm"][f"{r.get('sembol')} {sg}"] = o["suzgec_alarm"].get(f"{r.get('sembol')} {sg}", 0) + 1
             o["sinyal"][sg] = o["sinyal"].get(sg, 0) + 1
             o["sinyal_karar"][f"{sg} / {kr}"] = o["sinyal_karar"].get(f"{sg} / {kr}", 0) + 1
     out["son_alarm_tr"] = son.astimezone(TR).strftime("%Y-%m-%d %H:%M") if son else None
@@ -516,8 +543,14 @@ def main():
     al = resmi["alarm_sayimi"]
     for anah in ("onceki_is_gunu", "bugun"):
         o = al[anah]
-        L.append(f"- {o['tarih']} ({anah}): {o['toplam']} alarm (GUNLUK_OZET hariç: {o.get('gunluk_ozet', 0)}) · " + (", ".join(f"{k} {v}" for k, v in sorted(o["sinyal"].items())) or "-"))
-    L += [f"- Son alarm: {al['son_alarm_tr']} TR · tekil kayıt {al['tekil_kayit']}", f"- Not: {al['not']}", "",
+        L.append(f"- {o['tarih']} ({anah}): {o['toplam']} alarm (GUNLUK_OZET hariç: {o.get('gunluk_ozet', 0)})")
+        eo = etiketli_ozet(o["sinyal"])
+        L.append(f"  - AKSİYON (karne KALİTELİ): {eo['AKSIYON']} · İZLE (karne ADAY): {eo['IZLE']}")
+        L.append(f"  - BİLGİ (işlem sinyali sayılmaz): {eo['BILGI']}")
+        if o.get("suzgec_alarm"):
+            L.append(f"  - SPK süzgecindeki sembollerde alarm (BİLGİ): {', '.join(f'{k} {v}' for k, v in sorted(o['suzgec_alarm'].items()))}")
+    L += [f"- Son alarm: {al['son_alarm_tr']} TR · tekil kayıt {al['tekil_kayit']}", f"- Not: {al['not']}",
+          "- Etiket kuralı (alarm_etiket.py): karne KALİTELİ → AKSİYON, ADAY → İZLE, diğerleri BİLGİ; SPK süzgecindeki sembolde her tür BİLGİ.", "",
           "## Hedef/fiyat oranı tuhaf kayıtlar (hedef olarak yazılmaz)", ""] + \
         ([f"- {t['sembol']} {t['kurum']} {t['tarih']}: hedef {t['hedef_tl']} / kapanış {t['kapanis']} = {t['oran']}" for t in resmi["hedef_fiyat_tuhaf"]["kayitlar"]] or ["- (yok)"])
     if resmi.get("spk_bulten_ozetleri"):
