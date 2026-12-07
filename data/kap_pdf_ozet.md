@@ -1,11 +1,20 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-07 18:57 TR · durum OK · seçilen 4 · yeni 4 · hata 0
+Üretim: 2026-12-07 22:01 TR · durum OK · seçilen 13 · yeni 9 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 07.12.2026 18:47:30 | GLYHO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708049) | Şirketimiz Bağlı Ortaklıkları GGY1 Gayrimenkul Yatırımları A.Ş. (38.500.000,-TL'den 91.500.000,-TL'ye), GGY3 Gayrimenkul Yatırımları A.Ş. (1.500.000,-TL'den 2.500.000,-TL'ye), Global Sigorta Aracılık Hizmetleri A.Ş. (3.6 | OK |
+| 07.12.2026 18:24:39 | HALKB,THL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708033) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
+| 07.12.2026 18:24:09 | HALKB,THL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708032) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 07.12.2026 18:12:17 | ANHYT | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708021) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 07.12.2026 18:11:01 | KRDMA,KRDMB,KRDMD | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708017) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 07.12.2026 17:31:50 | ANSGR | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1707856) | brut_kar_payi_tl=99.412.319.095 · Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 07.12.2026 16:46:43 |  | [Hak Kullanımı](https://www.kap.org.tr/tr/Bildirim/1707731) | BORSA İSTANBUL A.Ş. [kişi] KAP'ta yayınlanma tarihi ve saati: 07.12.2026 16:45:37 https://www.kap.org.tr/tr/Bildirim/1707731 Yapılan Açıklama Düzeltme mi ? Hayır 08.12.2026 tarihinde hak kullanımı işlemleri nedeniyle ilg | OK |
+| 07.12.2026 14:40:21 | BINHO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1707453) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
+| 07.12.2026 14:14:42 | TSK,TSKB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1707437) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 07.12.2026 10:23:13 | TKFEN | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1707143) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 07.12.2026 09:07:45 | OYAKC,SUMAS | [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1707082) | tur=kar_payi · OYAKC.E Pay Başına Brüt Temettü: 0,5 TL Teorik Fiyat: 17,34 TL (Teorik fiyat, fiyat adımına yuvarlanmamıştır.) SUMAS.E Pay Başına Brüt Temettü: 2,1688837 TL Teorik Fiyat: 149,831 TL (Teorik fiyat, fiyat ad | OK |
 | 07.12.2026 08:55:05 | BINHO,DZGYO,FORMT,KGYO,LTS,TRALT | [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1707072) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
@@ -57,12 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 30.11.2026 18:17:25 | JCRAV,VESTL | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1703922) | Vestel Elektronik [kişi] Avrasya Derecelendirme Anonim Şirketi tarafından değerlendirilmiştir. Ayrıntılı bilgilere ekteki PDF dosyasından ulaşabilirsiniz. Kredi Derecelendirmesi | OK |
 | 30.11.2026 18:16:14 | JCRAV,HALKB,THL | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1703916) | [kişi] Avrasya Derecelendirme Anonim Şirketi tarafından değerlendirilmiştir. Ayrıntılı bilgilere ekteki PDF dosyasından ulaşabilirsiniz. Kredi Derecelendirmesi | OK |
 | 30.11.2026 18:15:19 | KCHOL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703912) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 30.11.2026 17:56:06 | AKBNK,AKFIS,AKSA,AKSEN,AKYHO,ALKLC,BIGEN,BIOEN,BRMEN,BTCIM,CCOLA,CEMAS,CEMTS,CITAS,DMRGD,DURKN,EFOR,EGEGY,ENKAI,EREGL,GESAN,HDFGS,HEKTS,HRKET,IHEVA,IHLAS,IHLGM,IHYAY,INFO,ISCTR,ISGYO,ISMEN,IZFAS,KLGYO,KOTON,LILAK,LOGO,MARMR,MAVI,MTRYO,ODAS,ORCAY,PETKM,SISE,SMRTG,TEHOL,TEKTU,TERA,TKFEN,TKNKA,TRENJ,TUPRS,YESIL | [SPK İşlem Yasağı Nedeniyle Pay Duyurusu](https://www.kap.org.tr/tr/Bildirim/1703880) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
-| 30.11.2026 16:47:52 |  | [Hak Kullanımı](https://www.kap.org.tr/tr/Bildirim/1703791) | - Hak Kullanımı | OK |
-| 30.11.2026 15:49:14 | EKGYO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703713) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 30.11.2026 13:59:32 | TCELL | [İhale Süreci / Sonucu](https://www.kap.org.tr/tr/Bildirim/1703624) | Şirketimiz Yönetim Kurulu, Türkiye Futbol Federasyonu tarafından 30 Kasım 2026 tarihinde (bugün) gerçekleştirilecek olan "TFF Süper Lig ve TFF 1. Lig Müsabakaları Yayın Hakları İhalesi" ("İşlem")'ne, bağlı ortaklıklarımı | OK |
-| 30.11.2026 11:31:29 | RYGYO,RYSAS | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703567) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 30.11.2026 08:58:05 | BORLS,DAGI,DHS,FORMT,GSIPD,MANAS,PETKM,PHN,PKART,PKZ,SAHOL,SKYLP | [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1703488) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
-| 27.11.2026 18:27:44 | GARAN,TGB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703415) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 27.11.2026 18:23:39 | GSDHO,GARAN,TGB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703409) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 27.11.2026 18:17:27 | KCAER | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703398) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
