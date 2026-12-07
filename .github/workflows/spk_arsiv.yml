@@ -7,6 +7,9 @@ on:
       bas_yil:
         description: "Baslangic yili (tam arsiv icin 2016)"
         default: "2016"
+      yeniden:
+        description: "Gerekce alani olmayan bultenleri yeniden oku (1 = evet; paket82 sonrasi bir kez)"
+        default: "0"
   schedule:
     - cron: "23 6 * * 0"
 permissions:
@@ -27,6 +30,7 @@ jobs:
       - name: Arsiv
         env:
           SPK_BAS_YIL: ${{ github.event.inputs.bas_yil || '0' }}
+          SPK_YENIDEN: ${{ github.event.inputs.yeniden || '0' }}
         run: |
           if [ "$SPK_BAS_YIL" = "0" ]; then export SPK_BAS_YIL=$(date -u +%Y); fi
           python spk_arsiv.py
