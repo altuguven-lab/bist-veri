@@ -411,6 +411,7 @@ def main():
     sz = oku("data/spk_tedbir/suzgec.json")
     if sz:
         resmi["spk_suzgec"] = {"tarih": sz.get("tarih"), "takvim": sz.get("takvim"), "yaptirimli_90g": sorted(sz.get("yaptirimli_90g") or {}),
+                               "gercek_para_haric_spk": sorted(set(sz.get("yaptirimli_90g") or {}) - set(sz.get("yalniz_uyari") or [])),
                                "pay_satis_14g": sorted(sz.get("pay_satis_14g") or {}), "secim_uyarilari": sz.get("secim_uyarilari"),
                                "teyit": "✅ depo (spk.gov.tr bultenleri, Actions okumasi); takvim maddelerinin teyidi satirinda"}
         for t in sz.get("takvim") or []:
@@ -526,7 +527,8 @@ def main():
         sz = resmi["spk_suzgec"]
         L += ["", "## Düzenleme takvimi ve SPK süzgeci (spk_suzgec.py)", ""] + \
             [f"- {t['tarih']} ({t['kalan_gun']} gün): {t['olay']} · etki: {t['etki']} · teyit: {t['teyit']}" for t in sz["takvim"] or []] + \
-            [f"- SPK yaptırım bölümlerinde geçen (90 gün): {', '.join(sz['yaptirimli_90g']) or '-'}",
+            [f"- SPK yaptırım bölümlerinde geçen (90 gün ya da tedbir süresi): {', '.join(sz['yaptirimli_90g']) or '-'}",
+             f"- Gerçek para süzgecinde hariç (manipülasyon/bilgi suistimali gerekçeli ya da suç duyurusu): {', '.join(sz.get('gercek_para_haric_spk') or []) or '-'}",
              f"- Pay satış bilgi formu (14 gün): {', '.join(sz['pay_satis_14g']) or '-'}",
              f"- Son seçimlerde uyarı: {sz['secim_uyarilari'] or '-'}"]
     if resmi.get("bilanco"):

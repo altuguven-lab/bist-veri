@@ -49,15 +49,23 @@ def bulten_kayitlari():
     return [b for b in out.values() if b and b.get("tarih")]
 
 
+AGIR = {"islem_bazli_manipulasyon", "bilgi_bazli_manipulasyon", "bilgi_suistimali"}
+
+
 def suz(kayitlar, bugun, gun_yaptirim=90, gun_satis=14):
-    s1, s2 = (bugun - dt.timedelta(days=gun_yaptirim)).isoformat(), (bugun - dt.timedelta(days=gun_satis)).isoformat()
+    """07.12 (paket82): pencere = max(90 gun, bultende okunan tedbir suresi). Kayit: bulten, tur, gerekce, sure."""
+    s2 = (bugun - dt.timedelta(days=gun_satis)).isoformat()
     yap, sat = {}, {}
     for b in kayitlar:
-        if b["tarih"] >= s1:
-            for tur, kod in (b.get("karar_kodlari") or {}).items():
-                if any(t in tur for t in YAPTIRIM):
-                    for k in kod:
-                        yap.setdefault(k, []).append(f"{b['bulten_no']} {tur}")
+        for tur, kod in (b.get("karar_kodlari") or {}).items():
+            if not any(t in tur for t in YAPTIRIM):
+                continue
+            for k in kod:
+                g_ = (b.get("kod_gerekce") or {}).get(k) or {}
+                pencere = max(gun_yaptirim, 30 * (g_.get("sure_ay") or 0))
+                if b["tarih"] >= (bugun - dt.timedelta(days=pencere)).isoformat():
+                    yap.setdefault(k, []).append({"bulten": b["bulten_no"], "tarih": b["tarih"], "tur": tur,
+                                                  "gerekce": g_.get("gerekce") or ["okunmadi"], "sure_ay": g_.get("sure_ay")})
         if b["tarih"] >= s2:
             for k in b.get("pay_satis_kodlari") or []:
                 sat.setdefault(k, []).append(b["bulten_no"])
@@ -90,25 +98,31 @@ def main(bugun=None):
     bugun = bugun or dt.date.today()
     yap, sat = suz(bulten_kayitlari(), bugun)
     fon, kd = liste("config/fon_krizi_baglantili.txt"), liste("config/kapsam_disi.txt")
-    haric = set(yap) | fon | kd
+    # 07.12 (paket82): gercek parada HARIC = manipulasyon/bilgi suistimali gerekceli ya da suc duyurusu; digerleri yalniz uyari
+    agir = {k for k, v in yap.items() if any(set(x["gerekce"]) & AGIR or "suc_duyurusu" in x["tur"] for x in v)}
+    haric = agir | fon | kd
     uyari = {}
     for m, yol in SECIMLER.items():
         for s in son_secim(yol):
-            n = [x for x, kume in (("SPK yaptirim (90 gun)", yap), ("pay satis bilgi formu (14 gun)", sat), ("fon krizi listesi", fon),
+            n = [x for x, kume in (("SPK yaptirim (pencere)", yap), ("pay satis bilgi formu (14 gun)", sat), ("fon krizi listesi", fon),
                                    ("kapsam disi", kd)) if s in kume]
             if n:
                 uyari.setdefault(m, {})[s] = n
     out = {"uretim_utc": dt.datetime.now(dt.timezone.utc).isoformat(), "tarih": bugun.isoformat(),
            "yaptirimli_90g": {k: v for k, v in sorted(yap.items())}, "pay_satis_14g": {k: v for k, v in sorted(sat.items())},
-           "gercek_para_haric": sorted(haric), "secim_uyarilari": uyari, "takvim": takvim(bugun),
+           "gercek_para_haric": sorted(haric), "yalniz_uyari": sorted(set(yap) - agir), "secim_uyarilari": uyari, "takvim": takvim(bugun),
            "not": "Bultende adi gecmek ilgili sirket hakkinda hukum degildir; islem yasaklarinin cogu kisiler hakkindadir."}
     os.makedirs(CIKTI, exist_ok=True)
     json.dump(out, open(f"{CIKTI}/suzgec.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     L = [f"# SPK suzgeci ve duzenleme takvimi ({bugun})", "", "## Takvim", ""] + \
         [f"- {t['tarih']} ({t['kalan_gun']} gun): {t['olay']} - etki: {t['etki']} [teyit: {t['teyit']}]" for t in out["takvim"]] + \
-        ["", f"## SPK yaptirim bolumlerinde gecen (90 gun): {', '.join(out['yaptirimli_90g']) or '-'}",
+        ["", "## SPK yaptirim bolumlerinde gecen (90 gun ya da tedbir suresi)", ""] + \
+        [f"- {k}: " + "; ".join(f"{x['bulten']} {x['tur']} [{', '.join(x['gerekce'])}]" + (f" {x['sure_ay']} ay" if x.get("sure_ay") else "")
+                                for x in v) for k, v in out["yaptirimli_90g"].items()] + \
+        ["",
          f"## Pay satis bilgi formu (14 gun): {', '.join(out['pay_satis_14g']) or '-'}",
-         f"## Gercek para suzgeci (haric): {len(haric)} kod", "", "## Son secimlerde uyari", ""] + \
+         f"## Gercek para suzgeci (haric): {len(haric)} kod; yalniz uyari (gerekce agir degil): {', '.join(out['yalniz_uyari']) or '-'}",
+         "", "## Son secimlerde uyari", ""] + \
         ([f"- {m}: " + "; ".join(f"{s} ({', '.join(n)})" for s, n in v.items()) for m, v in uyari.items()] or ["- (yok)"]) + \
         ["", out["not"], "Gozlem amaclidir, tavsiye degildir.", ""]
     open(f"{CIKTI}/suzgec.md", "w", encoding="utf-8").write("\n".join(L))

@@ -363,6 +363,39 @@ BOLUM_BASLIKLARI = [("islem_yasagi", r"[İIi]şlem yasa[ğgk]|[İI]ŞLEM YASA[Ğ
                     ("kayyum_tmsf", r"kayyum|kayy[ıI]m|TMSF")]
 
 
+GEREKCE_DESEN = [  # 07.12 (paket82): kodun gectigi paragraftaki yasal gerekce (SPKn maddeleri)
+    ("islem_bazli_manipulasyon", r"107\s*/\s*1|107\s*nc[iı] madde\S*\s+(?:1|birinci)|[İIi]şlem baz|yapay p[iİI]yasa|olağandışı f[iİI]yat"),
+    ("bilgi_bazli_manipulasyon", r"107\s*/\s*2|107\s*nc[iı] madde\S*\s+(?:2|ikinci)|b[iİI]lg[iİI] baz|yan[ıi]lt[ıi]c[ıi]|söylenti|sosyal medya|tw[iİI]tter|telegram"),
+    ("bilgi_suistimali", r"\b106\b|b[iİI]lg[iİI]n[iİI]n kötüye|[İIi]ç(?:sel)? b[iİI]lg[iİI]|b[iİI]lg[iİI] su[iİI][iİI]st[iİI]mal"),
+    ("kayyum_tmsf", r"kayyum|kayy[ıI]m|TMSF"),
+]
+SURE_RE = re.compile(r"(\d{1,2})\s*\(?[^)]{0,12}\)?\s*(ay|y[ıi]l)\s*s[üu]re", re.I)
+
+
+def kod_baglam(satirli, kod_re, bilinen, pencere=8):
+    """07.12 (paket82): her kodun gectigi satir + sonraki `pencere` satirlik paragraftan yasal gerekce ve sure (ay).
+    Gerekce bulunamazsa 'diger'. Kisi adi ya da metin SAKLANMAZ; yalniz etiket."""
+    S = satirli.splitlines()
+    out = {}
+    for i, s in enumerate(S):
+        kodlar = {a or b for a, b in re.findall(kod_re, s)} & bilinen
+        if not kodlar:
+            continue
+        par = " ".join(S[i:i + pencere + 1])
+        ger = [ad for ad, d in GEREKCE_DESEN if re.search(d, par, re.I)] or ["diger"]
+        m = SURE_RE.search(par)
+        sure = (int(m.group(1)) * (12 if m.group(2).lower().startswith("y") else 1)) if m else None
+        for k in kodlar:
+            e = out.setdefault(k, {"gerekce": [], "sure_ay": None})
+            e["gerekce"] = sorted(set(e["gerekce"]) | set(ger))
+            if sure and (e["sure_ay"] or 0) < sure:
+                e["sure_ay"] = sure
+    for e in out.values():
+        if len(e["gerekce"]) > 1 and "diger" in e["gerekce"]:
+            e["gerekce"].remove("diger")
+    return out
+
+
 PAY_SATIS_RE = re.compile(r"pay sat[ıi][şs] b[iİI]lg[iİI] form", re.I)
 
 
@@ -426,6 +459,8 @@ def spk_pdf_ozet(kayit, bilinen=None):
                 "bist100_gecen": sorted(set(kodlar) & evren_kod),
                 "gecen_kodlar": kodlar[:60],
                 "pay_satis_kodlari": pay_satis_kodlari(satirli, kod_re, bilinen),
+                "kod_gerekce": {k: v for k, v in kod_baglam(satirli, kod_re, bilinen).items()
+                                if any(k in kk for kk in karar_kodlari.values())},
                 "not": "Sayimlar metinde gecen ifadelerdir; karar ayrintisi icin PDF okunmalidir. "
                        "Bultende adi gecmek ilgili sirket hakkinda hukum degildir."}
     except Exception as e:

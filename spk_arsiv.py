@@ -20,6 +20,7 @@ import time
 CIKTI = "data/spk_tedbir"
 YAPTIRIM_TURLERI = ("islem_yasagi", "tedbir", "suc_duyurusu")   # manipulasyon/piyasa bozucu eylem kararlari
 BEKLEME = float(os.environ.get("SPK_BEKLEME", "1.0"))
+YENIDEN = os.environ.get("SPK_YENIDEN", "0") == "1"   # 07.12 (paket82): gerekce alani olmayan bultenleri yeniden oku
 
 
 def yil_url(yil, bugun=None):
@@ -108,7 +109,9 @@ def yaptirim_tablosu(arsiv):
             if not any(t in tur for t in YAPTIRIM_TURLERI):
                 continue
             for k in kodlar:
-                out.setdefault(k, []).append({"tarih": b["tarih"], "bulten_no": b["bulten_no"], "tur": tur})
+                g_ = (b.get("kod_gerekce") or {}).get(k) or {}
+                out.setdefault(k, []).append({"tarih": b["tarih"], "bulten_no": b["bulten_no"], "tur": tur,
+                                              "gerekce": g_.get("gerekce"), "sure_ay": g_.get("sure_ay")})
     for k in out:
         out[k].sort(key=lambda x: x["tarih"])
     return out
@@ -132,13 +135,14 @@ def main():
         ok = 0
         for k in L:
             eski = arsiv.get(k["bulten_no"])
-            if eski and eski.get("durum") == "OK":
+            if eski and eski.get("durum") == "OK" and (not YENIDEN or "kod_gerekce" in eski):
                 ok += 1
                 continue
             oz = kt.spk_pdf_ozet(k, bilinen=bilinen)
             arsiv[k["bulten_no"]] = {"bulten_no": k["bulten_no"], "tarih": k.get("tarih"), "url": k["url"], "durum": oz.get("durum"),
                                      "karar_kodlari": oz.get("karar_kodlari"), "gecen_kodlar": oz.get("gecen_kodlar"),
-                                     "pay_satis_kodlari": oz.get("pay_satis_kodlari"), "metin_yetersiz": oz.get("metin_yetersiz")}
+                                     "pay_satis_kodlari": oz.get("pay_satis_kodlari"), "metin_yetersiz": oz.get("metin_yetersiz"),
+                                     "kod_gerekce": oz.get("kod_gerekce")}
             ok += oz.get("durum") == "OK"
             time.sleep(BEKLEME)
         ozet["yil"][yil] = {"bulten": len(L), "okunan": ok}

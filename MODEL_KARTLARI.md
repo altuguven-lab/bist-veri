@@ -49,6 +49,14 @@ Kurallar `ARASTIRMA_CERCEVESI.md` 10–12. Rakamlar `data/pbo/sonuc.md` (2016-07
 - **Düzenleme takvimi** brifinge girdi: 31.12 kredili işlem esnekliği bitişi ve 31.12 fon portföy sınırlarına tam uyum.
 - **Manipülasyon duyarlılığı** (`ON_KAYIT_MANIPULASYON.md`): Sonuç gelince ilgili kartlara işlenecek.
 
+**paket82 ekleri (07.12):**
+- **Manipülasyon duyarlılığı** (`raporlar/manipulasyon_yorum_2026-12-07.md`). Ön kayda göre DUYARLI, ama yorum:
+  - Geriye dönük fon krizi dışlaması sonuçları şişirmemiş; P6 listesiz varyantta 2–3 puan daha iyi.
+  - 2016–21'deki duyarlılık, büyük şirketlerin (KCHOL, TCELL …) SPK kaydından sonra kalıcı dışlanmasından geliyor.
+  - 2021–26'da P6 – XU030 farkı hiçbir varyantta anlamlı değil.
+  - Kapı durumları değişmedi.
+- **SPK süzgeci süreli ve gerekçeli:** Gerçek parada yalnız manipülasyon/bilgi suistimali gerekçeli kararlar ve suç duyuruları, max(90 gün, tedbir süresi) boyunca dışlanıyor.
+
 **Her kart için ortak varsayımlar:**
 - **Veri:** Yahoo (bölünme düzeltmeli kapanış), İş Yatırım mali tabloları, KAP tarihleri, EVDS.
 - **Gecikme:** KAP tarihi; yoksa dönem sonu + 60/70 gün.
