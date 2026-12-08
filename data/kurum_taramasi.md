@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-08 21:45
+# Kurum taramasi - 2026-12-08 23:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -10,7 +10,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-08 | 2 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 3 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-04 | 4 |
-| KAP arsivi | **OK** | 2026-12-08 | 61 kurum bildirimi |
+| KAP arsivi | **OK** | 2026-12-08 | 62 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -43,6 +43,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## KAP: kurum bildirimleri (SPK, BIST, Takasbank, MKK, KAP)
 
+- 08.12.2026 21:36:34 SERMAYE PİYASASI KURULU - [SPK Bülteni](https://www.kap.org.tr/tr/Bildirim/1708978) SPK BÜLTENİ
 - **[KRITIK]** 08.12.2026 18:19:14 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708873) Pay Piyasasında Volatilite Bazlı Tedbir Sistemi
 - **[KRITIK]** 08.12.2026 18:04:29 MERKEZİ KAYIT KURULUŞU A.Ş. - [SPK İşlem Yasağı Nedeniyle Pay Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708848) SPK İşlem Yasağı Nedeniyle Pay Duyurusu
 - **[KRITIK]** 08.12.2026 17:41:32 BORSA İSTANBUL A.Ş. - [İşlem İptali](https://www.kap.org.tr/tr/Bildirim/1708813) BAP İşlem İptali
@@ -82,7 +83,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 03.12.2026 09:01:49 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1705745) Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama
 - 03.12.2026 08:57:57 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1705741) Yatırım Fonlarına İlişkin Rehberin 9.8. maddesi gereğince yapılan açıklama
 - 02.12.2026 18:49:59 BORSA İSTANBUL A.Ş. - [BIST Pay Endeksleri](https://www.kap.org.tr/tr/Bildirim/1705654) BIST Geri Alım Endeksi Dönemsel Değişiklikleri
-- **[KRITIK]** 02.12.2026 18:27:00 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1705628) Pay Piyasasında Volatilite Bazlı Tedbir Sistemi
 
 ## Izleme listesi eslesmeleri
 
