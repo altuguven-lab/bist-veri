@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2026-12-08T16:45:51.873655+00:00",
- "uretim_tr": "2026-12-08 19:45",
+ "uretim_utc": "2026-12-08T18:45:53.044395+00:00",
+ "uretim_tr": "2026-12-08 21:45",
  "pencere_gun": 7,
  "not": "Salt veri toplama; tavsiye degildir. Brifing bu dosyayi kurum_kumesi.json ile birlikte okur. Durumu OK olmayan kaynak icin 'yok' denmez.",
  "kaynaklar": [
@@ -9,9 +9,15 @@
    "url": "https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri",
    "durum": "OK",
    "hata": null,
-   "en_son_kayit": "2026-12-03",
-   "kontrol_tr": "2026-12-08 19:45",
+   "en_son_kayit": "2026-12-08",
+   "kontrol_tr": "2026-12-08 21:45",
    "son_7_gun": [
+    {
+     "tarih": "2026-12-08",
+     "baslik": "Bülten No : 2026/89 Yayımlanma : 08 Aralık 2026 Salı",
+     "url": "https://spk.gov.tr/data/6b184c3d8f95db33a42eca8c/2026-89.pdf",
+     "bulten_no": "2026/89"
+    },
     {
      "tarih": "2026-12-03",
      "baslik": "Bülten No : 2026/88 Yayımlanma : 03 Aralık 2026 Perşembe",
@@ -27,35 +33,43 @@
    ],
    "son_bulten_ozet": {
     "durum": "OK",
-    "bulten_no": "2026/88",
-    "sayfa_karakter": 7749,
+    "bulten_no": "2026/89",
+    "sayfa_karakter": 7406,
     "sayfa_sayisi": 3,
     "metin_yetersiz": false,
     "karar_turleri": {
-     "islem_yasagi": 4,
-     "tedbir": 4,
-     "suc_duyurusu": 1,
-     "idari_para_cezasi": 1,
-     "tasfiye": 1,
-     "ilke_karari": 2,
-     "halka_arz_onayi": 3
+     "ilke_karari": 5,
+     "halka_arz_onayi": 2
     },
-    "karar_kodlari": {
-     "islem_yasagi+tedbir": [
-      "EPLAS",
-      "HKTM"
-     ]
-    },
+    "karar_kodlari": {},
     "bist100_gecen": [],
-    "gecen_kodlar": [
-     "EPLAS",
-     "HKTM"
-    ],
+    "gecen_kodlar": [],
+    "pay_satis_kodlari": [],
+    "kod_gerekce": {},
     "not": "Sayimlar metinde gecen ifadelerdir; karar ayrintisi icin PDF okunmalidir. Bultende adi gecmek ilgili sirket hakkinda hukum degildir.",
-    "tarih": "2026-12-03",
-    "pdf": "https://spk.gov.tr/data/6b11d6298f95db283010139d/2026-88.pdf"
+    "tarih": "2026-12-08",
+    "pdf": "https://spk.gov.tr/data/6b184c3d8f95db33a42eca8c/2026-89.pdf"
    },
    "bulten_ozetleri": {
+    "2026/89": {
+     "durum": "OK",
+     "bulten_no": "2026/89",
+     "sayfa_karakter": 7406,
+     "sayfa_sayisi": 3,
+     "metin_yetersiz": false,
+     "karar_turleri": {
+      "ilke_karari": 5,
+      "halka_arz_onayi": 2
+     },
+     "karar_kodlari": {},
+     "bist100_gecen": [],
+     "gecen_kodlar": [],
+     "pay_satis_kodlari": [],
+     "kod_gerekce": {},
+     "not": "Sayimlar metinde gecen ifadelerdir; karar ayrintisi icin PDF okunmalidir. Bultende adi gecmek ilgili sirket hakkinda hukum degildir.",
+     "tarih": "2026-12-08",
+     "pdf": "https://spk.gov.tr/data/6b184c3d8f95db33a42eca8c/2026-89.pdf"
+    },
     "2026/88": {
      "durum": "OK",
      "bulten_no": "2026/88",
@@ -138,7 +152,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-08",
-   "kontrol_tr": "2026-12-08 19:45",
+   "kontrol_tr": "2026-12-08 21:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-08",
@@ -172,7 +186,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-07",
-   "kontrol_tr": "2026-12-08 19:45",
+   "kontrol_tr": "2026-12-08 21:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-07",
@@ -197,7 +211,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-04",
-   "kontrol_tr": "2026-12-08 19:45",
+   "kontrol_tr": "2026-12-08 21:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-04",
@@ -1037,6 +1051,20 @@
   "terim_sayisi": 20,
   "kod_sayisi": 13,
   "eslesmeler": [
+   {
+    "gun": "2026-12-08",
+    "zaman": "08.12.2026 21:15:55",
+    "kurum": "TUKAŞ GIDA SANAYİ VE TİCARET A.Ş.",
+    "konu": "Payların Geri Alınmasına İlişkin Bildirim",
+    "ozet": "Payların Geri Alınmasına İlişkin Bildirim",
+    "kod": "TUKAS",
+    "ilgili": "",
+    "kritik": false,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1708974",
+    "eslesen": [
+     "TUKAS"
+    ]
+   },
    {
     "gun": "2026-12-08",
     "zaman": "08.12.2026 19:08:10",

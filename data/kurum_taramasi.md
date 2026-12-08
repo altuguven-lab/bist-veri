@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-08 19:45
+# Kurum taramasi - 2026-12-08 21:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -6,7 +6,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 | Kaynak | Durum | En son kayit | Son 7 gun |
 |---|---|---|---|
-| [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-03 | 2 |
+| [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-08 | 3 |
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-08 | 2 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 3 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-04 | 4 |
@@ -14,11 +14,12 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## spk_bulten (son 7 gun)
 
+- 2026-12-08 [Bülten No : 2026/89 Yayımlanma : 08 Aralık 2026 Salı](https://spk.gov.tr/data/6b184c3d8f95db33a42eca8c/2026-89.pdf)
 - 2026-12-03 [Bülten No : 2026/88 Yayımlanma : 03 Aralık 2026 Perşembe](https://spk.gov.tr/data/6b11d6298f95db283010139d/2026-88.pdf)
 - 2026-12-01 [Bülten No : 2026/87 Yayımlanma : 01 Aralık 2026 Salı](https://spk.gov.tr/data/6b0e65438f95db11440f11cc/2026-87-.pdf)
+- Bulten 2026/88 (2026-12-03): karar turleri {'islem_yasagi': 4, 'tedbir': 4, 'suc_duyurusu': 1, 'idari_para_cezasi': 1, 'tasfiye': 1, 'ilke_karari': 2, 'halka_arz_onayi': 3}; gecen kodlar EPLAS, HKTM
 - Bulten 2026/87 (2026-12-01): karar turleri {'islem_yasagi': 8, 'tedbir': 17, 'suc_duyurusu': 31, 'idari_para_cezasi': 1, 'halka_arz_onayi': 1}; gecen kodlar ESEN, GESAN, IZFAS, TATEN, TEHOL
-- Son bulten 2026/88: karar turleri {'islem_yasagi': 4, 'tedbir': 4, 'suc_duyurusu': 1, 'idari_para_cezasi': 1, 'tasfiye': 1, 'ilke_karari': 2, 'halka_arz_onayi': 3}; gecen kodlar EPLAS, HKTM
-  - Karar turune gore kodlar: islem_yasagi+tedbir: EPLAS, HKTM
+- Son bulten 2026/89: karar turleri {'ilke_karari': 5, 'halka_arz_onayi': 2}; gecen kodlar -
 
 ## takasbank (son 7 gun)
 
@@ -85,6 +86,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Izleme listesi eslesmeleri
 
+- 08.12.2026 21:15:55 TUKAŞ GIDA SANAYİ VE TİCARET A.Ş. - [Payların Geri Alınmasına İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1708974) eslesen: TUKAS
 - 08.12.2026 19:08:10 ANEL ELEKTRİK PROJE TAAHHÜT VE TİCA - [Şirket Genel Bilgi Formu](https://www.kap.org.tr/tr/Bildirim/1708933) eslesen: ANELE
 - 08.12.2026 18:04:29 MERKEZİ KAYIT KURULUŞU A.Ş. - [SPK İşlem Yasağı Nedeniyle Pay Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708848) eslesen: ANELE, SELEC
 - 08.12.2026 16:59:14 VİŞNE MADENCİLİK ÜRETİM SANAYİ VE T - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708732) eslesen: VSNMD
@@ -104,7 +106,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 03.12.2026 16:39:57 SAHA KURUMSAL YÖNETİM VE KREDİ DERE - [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1706131) eslesen: Fair Finansman
 - 03.12.2026 16:35:25 MERKEZİ KAYIT KURULUŞU A.Ş. - [Borsada İşlem Gören Tipe Dönüşüm Duyurusu](https://www.kap.org.tr/tr/Bildirim/1706128) eslesen: GUNDG
 - 03.12.2026 09:22:10 MERKEZİ KAYIT KURULUŞU A.Ş. - [SPK İşlem Yasağı Nedeniyle Pay Duyurusu](https://www.kap.org.tr/tr/Bildirim/1705757) eslesen: KTLEV, GUNDG, TEHOL, TRHOL, PEKGY, SELEC
-- 03.12.2026 09:08:54 ODİNE SOLUTİONS TEKNOLOJİ TİCARET V - [Şirket Genel Bilgi Formu](https://www.kap.org.tr/tr/Bildirim/1705751) eslesen: ODINE
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
