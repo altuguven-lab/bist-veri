@@ -1,11 +1,13 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-07 22:01 TR · durum OK · seçilen 13 · yeni 9 · hata 0
+Üretim: 2026-12-08 09:03 TR · durum OK · seçilen 15 · yeni 2 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 07.12.2026 20:35:04 | TTRAK | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708087) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
+| 07.12.2026 19:31:11 | TTKOM | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708071) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 07.12.2026 18:47:30 | GLYHO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708049) | Şirketimiz Bağlı Ortaklıkları GGY1 Gayrimenkul Yatırımları A.Ş. (38.500.000,-TL'den 91.500.000,-TL'ye), GGY3 Gayrimenkul Yatırımları A.Ş. (1.500.000,-TL'den 2.500.000,-TL'ye), Global Sigorta Aracılık Hizmetleri A.Ş. (3.6 | OK |
 | 07.12.2026 18:24:39 | HALKB,THL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708033) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 07.12.2026 18:24:09 | HALKB,THL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708032) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
@@ -64,5 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 30.11.2026 18:44:56 | TSK,TSKB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703967) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 30.11.2026 18:44:37 | TSK,TSKB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703966) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 30.11.2026 18:17:25 | JCRAV,VESTL | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1703922) | Vestel Elektronik [kişi] Avrasya Derecelendirme Anonim Şirketi tarafından değerlendirilmiştir. Ayrıntılı bilgilere ekteki PDF dosyasından ulaşabilirsiniz. Kredi Derecelendirmesi | OK |
-| 30.11.2026 18:16:14 | JCRAV,HALKB,THL | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1703916) | [kişi] Avrasya Derecelendirme Anonim Şirketi tarafından değerlendirilmiştir. Ayrıntılı bilgilere ekteki PDF dosyasından ulaşabilirsiniz. Kredi Derecelendirmesi | OK |
-| 30.11.2026 18:15:19 | KCHOL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703912) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
