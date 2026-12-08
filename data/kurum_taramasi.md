@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-08 23:45
+# Kurum taramasi - 2026-12-09 01:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -6,19 +6,17 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 | Kaynak | Durum | En son kayit | Son 7 gun |
 |---|---|---|---|
-| [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-08 | 3 |
+| [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-08 | 2 |
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-08 | 2 |
-| [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 3 |
-| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-04 | 4 |
-| KAP arsivi | **OK** | 2026-12-08 | 62 kurum bildirimi |
+| [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 2 |
+| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-04 | 2 |
+| KAP arsivi | **OK** | 2026-12-08 | 48 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
 - 2026-12-08 [Bülten No : 2026/89 Yayımlanma : 08 Aralık 2026 Salı](https://spk.gov.tr/data/6b184c3d8f95db33a42eca8c/2026-89.pdf)
 - 2026-12-03 [Bülten No : 2026/88 Yayımlanma : 03 Aralık 2026 Perşembe](https://spk.gov.tr/data/6b11d6298f95db283010139d/2026-88.pdf)
-- 2026-12-01 [Bülten No : 2026/87 Yayımlanma : 01 Aralık 2026 Salı](https://spk.gov.tr/data/6b0e65438f95db11440f11cc/2026-87-.pdf)
 - Bulten 2026/88 (2026-12-03): karar turleri {'islem_yasagi': 4, 'tedbir': 4, 'suc_duyurusu': 1, 'idari_para_cezasi': 1, 'tasfiye': 1, 'ilke_karari': 2, 'halka_arz_onayi': 3}; gecen kodlar EPLAS, HKTM
-- Bulten 2026/87 (2026-12-01): karar turleri {'islem_yasagi': 8, 'tedbir': 17, 'suc_duyurusu': 31, 'idari_para_cezasi': 1, 'halka_arz_onayi': 1}; gecen kodlar ESEN, GESAN, IZFAS, TATEN, TEHOL
 - Son bulten 2026/89: karar turleri {'ilke_karari': 5, 'halka_arz_onayi': 2}; gecen kodlar -
 
 ## takasbank (son 7 gun)
@@ -32,14 +30,11 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 - 2026-12-07 [Sermaye Piyasasında Gündem’in Aralık Sayısı Yayımlandı Birliğimiz tarafından aylık hazırlanan Sermaye Piyasasında Gündem Dergisi’nin Aralık 2026 sayısına buradan ulaşabilirsiniz. 7 Aralık 2026 Devamı](https://tspb.org.tr/bilgi/sermaye-piyasasinda-gundemin-aralik-sayisi-yayimlandi-3/)
 - 2026-12-03 [2026/09 Dönemine Ait Aracı Kurum ve Portföy Yönetim Şirketleri Verileri Yayımlandı. Birliğimiz tarafından derlenen aracı kurumların ve portföy yönetim şirketlerinin 2026 yılı üçüncü çeyreğine ait finansal tabloları ve fa](https://tspb.org.tr/bilgi/2026-09-donemine-ait-araci-kurum-ve-portfoy-yonetim-sirketleri-verileri-yayimlandi/)
-- 2026-12-01 [Gösterge Güz 2026 Sayısı Yayımlandı Birliğimiz tarafından hazırlanan Gösterge dergisinin Güz 2026 sayısına buradan ulaşabilirsiniz. 1 Aralık 2026 Devamı](https://tspb.org.tr/bilgi/gosterge-guz-2026-sayisi-yayimlandi/)
 
 ## bist (son 7 gun)
 
 - 2026-12-04 [04 Aralık 2026 Borsa Yatırım Fonu İşlemlerinden Emir İptali, Miktar Azaltımı, Fiyat Kötüleştirme Ücretlerinin Alınmamasına Devam Edilmesi](https://www.borsaistanbul.com/duyuru/15655/borsa-yatirim-fonu-islemlerinden-emir-iptali-miktar-azaltimi-fiyat-kotulestirme-ucretlerinin-alinmamasina-devam-edilmesi)
 - 2026-12-02 [02 Aralık 2026 BIST Geri Alım Endeksi Dönemsel Değişiklikleri](https://www.borsaistanbul.com/duyuru/15652/bist-geri-alim-endeksi-donemsel-degisiklikleri)
-- 2026-12-01 [01 Aralık 2026 Vadeli İşlem ve Opsiyon Piyasası’nda İşlem İptallerinde Zarar Kriteri, Piyasa Yapıcılık Programında Pay Vadeli İşlem Sözleşmeleri Grup Dağılımı ve Endeks ile Döviz Opsiyon Sözleşmelerinde Minimum Fiyat Adı](https://www.borsaistanbul.com/duyuru/15649/vadeli-islem-ve-opsiyon-piyasasinda-islem-iptallerinde-zarar-kriteri-piyasa-yapicilik-programinda-pay-vadeli-islem-sozlesmeleri-grup-dagilimi-ve-endeks-ile-doviz-opsiyon-sozlesmelerinde)
-- 2026-12-01 [01 Aralık 2026 2027 Yılı Teknoloji Hizmetleri ve Piyasa Erişim Ücretlerine İlişkin Duyuru](https://www.borsaistanbul.com/duyuru/15648/2027-yili-teknoloji-hizmetleri-ve-piyasa-erisim-ucretlerine-iliskin-duyuru)
 
 ## KAP: kurum bildirimleri (SPK, BIST, Takasbank, MKK, KAP)
 
@@ -109,19 +104,17 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
-- ANELE: 12-01: 1, 12-02: 5, 12-03: 1, 12-04: 1, 12-07: 3, 12-08: 2
-- DSTKF: 12-01: 1, 12-02: 2, 12-03: 1, 12-04: 4, 12-07: 7, 12-08: 5
-- IEYHO: 12-01: 4, 12-02: 1, 12-03: 2, 12-04: 2, 12-07: 3, 12-08: 1
-- KTLEV: 12-01: 1, 12-02: 1, 12-03: 1, 12-04: 1, 12-07: 3, 12-08: 1
-- ODINE: 12-01: 1, 12-03: 1, 12-04: 2, 12-07: 1, 12-08: 2
-- OZATD: 12-01: 8, 12-02: 6, 12-03: 4, 12-04: 3, 12-07: 5, 12-08: 1
-- SELEC: 12-01: 3, 12-03: 1, 12-07: 1
-- TEHOL: 12-01: 6, 12-02: 1, 12-03: 2, 12-04: 1, 12-07: 3, 12-08: 1
-- TUKAS: 12-01: 1
+- ANELE: 12-02: 5, 12-03: 1, 12-04: 1, 12-07: 3, 12-08: 2
+- DSTKF: 12-02: 2, 12-03: 1, 12-04: 4, 12-07: 7, 12-08: 5
+- IEYHO: 12-02: 1, 12-03: 2, 12-04: 2, 12-07: 3, 12-08: 1
+- KTLEV: 12-02: 1, 12-03: 1, 12-04: 1, 12-07: 3, 12-08: 1
+- ODINE: 12-03: 1, 12-04: 2, 12-07: 1, 12-08: 2
+- OZATD: 12-02: 6, 12-03: 4, 12-04: 3, 12-07: 5, 12-08: 1
+- SELEC: 12-03: 1, 12-07: 1
+- TEHOL: 12-02: 1, 12-03: 2, 12-04: 1, 12-07: 3, 12-08: 1
 
 ## Takvim (bugun-1 .. +14 gun)
 
-- 2026-12-07 saat ? HMB ihaleleri: 14 ay kuponsuz (ilk ihrac, itfa 09.02.2028) ve 4 yil sabit kuponlu (yeniden ihrac, itfa 16.04.2031); valor 09.12 (teyitli)
 - 2026-12-08 16:30 ABD dis ticaret (Ekim, BEA) (teyitli)
 - 2026-12-08 saat ? HMB ihaleleri: 4 yil TLREF'e endeksli (itfa 11.09.2030) ve 8 yil sabit kuponlu (itfa 27.09.2034); valor 09.12 (teyitli)
 - 2026-12-09 21:00 Fed FOMC faiz karari (teyitli)
