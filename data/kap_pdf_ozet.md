@@ -1,11 +1,15 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-08 18:57 TR · durum OK · seçilen 23 · yeni 7 · hata 0
+Üretim: 2026-12-08 21:03 TR · durum OK · seçilen 27 · yeni 4 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 08.12.2026 19:40:09 | HEKTS | [Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bi](https://www.kap.org.tr/tr/Bildirim/1708956) | tur=bedelli_sermaye_artirimi · Tahsisli sermaye artırımı kapsamında Şirketimiz esas sözleşmesinin "Sermaye" başlıklı 7. maddesinin tadil edilmesi için uygun görüş alınmak üzere 23.10.2026 tarihinde Sermaye Piyasası Kurul | OK |
+| 08.12.2026 18:14:12 | TRENJ | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708868) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 08.12.2026 18:10:54 | GARAN,TGB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708860) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 08.12.2026 18:04:29 | AAGYO,ADESE,AHSGY,AKHAN,ALTNY,ANELE,ARFYE,ARMGD,ARZUM,ASTOR,ATATR,BAHKM,BESTE,BINHO,BKRGY,BORLS,CEMZY,CITAS,COSMO,CWENE,DOHOL,ECZYT,EKDMR,EKIM,EKSUN,ENERY,EPLAS,FRMPL,GARAN,GLRMK,GRNYO,HDFGS,HEDEF,HKTM,HOROZ,ISCTR,ISVEA,KGYO,KLSER,KOCMT,KRDMB,LUKSK,LXGYO,MASFN,MCARD,METEN,MEYSU,NETAS,NETCD,NETGL,ORZAX,OYAKC,PATEK,SANKO,SARAE,SASA,SELEC,SILVR,SKTAS,SOHOE,SSAAT,SURGY,SVGYO,TABGD,TEZOL,TKNKA,TUPRS,UCAYM,VEYAS,ZGYO | [SPK İşlem Yasağı Nedeniyle Pay Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708848) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 08.12.2026 17:33:00 | BINHO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708776) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 08.12.2026 17:08:17 | THYAO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708751) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 08.12.2026 16:47:14 | TCELL | [Hak Kullanımı](https://www.kap.org.tr/tr/Bildirim/1708718) | brut_kar_payi_tl=1 · BORSA İSTANBUL A.Ş. [kişi] KAP'ta yayınlanma tarihi ve saati: 08.12.2026 16:46:10 https://www.kap.org.tr/tr/Bildirim/1708718 Yapılan Açıklama Düzeltme mi ? [kişi] 09.12.2026 tarihinden itibaren hak k | OK |
@@ -62,7 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 01.12.2026 18:30:01 | GWIND | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704834) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 01.12.2026 18:15:15 | ARCLK | [Finansal Duran Varlık Satışı](https://www.kap.org.tr/tr/Bildirim/1704817) | tur=birlesme_bolunme · 21 Nisan 2026 tarihli özel durum açıklamamızda, Şirketimizin sahibi olduğu Arçelik Hitachi Home Appliances B.V.'nin (" Arçelik Hitachi") sermayesinin %60'ını temsil eden payların, Arçelik Hitachi'n | OK |
 | 01.12.2026 17:32:06 | KRDMA,KRDMB,KRDMD,CATES | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704681) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 01.12.2026 16:47:52 |  | [Hak Kullanımı](https://www.kap.org.tr/tr/Bildirim/1704603) | - Hak Kullanımı | OK |
-| 01.12.2026 16:23:20 | AKFYE | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704568) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 01.12.2026 14:52:19 | HALKB,THL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704467) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 01.12.2026 14:44:02 | VESTL | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1704462) | derecelendirme_notu=B (tr) · JCR-Eurasia Rating Vestel Elektronik Sanayi ve Ticaret AŞ'nin konsolide yapısını değerlendirerek Uzun Vadeli Ulusal Notu'nu "B (tr)" ve söz konusu nota ilişkin görünümü ise " Negatif" olarak  | OK |
