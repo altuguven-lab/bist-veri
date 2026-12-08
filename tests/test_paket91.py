@@ -78,37 +78,58 @@ GS = "v163.3-golge"
 TEL = dict(bar_kapanis_utc="2026-12-10T08:15:00Z", stop0="1", rejim0="1", rejim="0", pozsebep0="0")
 
 
-def test_kapsam_ortak_seans_ve_eksik():
-    canli = [_oz("2026-12-10"), _oz("2026-12-11"), _oz("2026-12-11", sembol="GARAN"), _oz("2026-12-12"),
-             _k("ACIL_CIK", "2026-12-11T08:00:00Z"), _k("ACIL_CIK", "2026-12-11T08:00:00Z", sembol="GARAN"),
-             _k("P3_RADAR", "2026-12-12T08:00:00Z")]
-    golge = [_oz("2026-12-10", GS, risk_tel="acil:0/0/0|poz:0/0/0|gercek_kayip:0"),
-             _oz("2026-12-11", GS, risk_tel="acil:1/1/0|poz:0/0/0|gercek_kayip:0"),
-             _k("ACIL_CIK", "2026-12-11T08:00:00Z", GS, acil_ilk_utc="2026-12-11T07:45:00Z", **TEL)]
-    s = gk.kiyasla(canli, golge)
-    assert s["ortak_seans"] == 2 and s["son_ortak_seans"] == "2026-12-11"
-    assert s["beklenen_sembol"] == 2 and s["golge_eksik_seans"] == 1        # GARAN 11.12 golgede yok
-    assert s["risk"]["ACIL_CIK"]["yalniz_canli"] == 0                        # GARAN ve 12.12 kapsam disi
-    assert s["telemetri"]["acil_ham"] == 1 and s["telemetri"]["acil_gon"] == 1
-    assert s["teslim_eksik"] == []
+def test_kapsam_kurulum_listesi_ve_ilk_tam_seans():
+    # golge 09.12 (Car) ogleden sonra kuruldu -> ilk tam seans 10.12; 09.12 sayilmaz
+    T4 = "acil:1/1/0/0|poz:0/0/0/0|gercek_kayip:0|gercek_bekleyen:0"
+    bos = "acil:0/0/0/0|poz:0/0/0/0|gercek_kayip:0|gercek_bekleyen:0"
+    canli = [_oz("2026-12-09"), _oz("2026-12-10"), _oz("2026-12-11"), _oz("2026-12-11", sembol="GARAN"),
+             _k("ACIL_CIK", "2026-12-10T08:00:00Z"), _k("ACIL_CIK", "2026-12-11T08:00:00Z", sembol="GARAN")]
+    golge = [_oz("2026-12-09", GS, risk_tel=bos), _oz("2026-12-10", GS, risk_tel=T4), _oz("2026-12-14", GS, risk_tel=bos),
+             _k("ACIL_CIK", "2026-12-10T08:00:00Z", GS, acil_ilk_utc="2026-12-10T08:15:00Z", **TEL),
+             _oz("2026-12-10", GS, sembol="GARAN", risk_tel=bos)]
+    s = gk.kiyasla(canli, golge, semboller=["ENJSA", "GARAN", "ASELS"])
+    v = s["kapsama_sembol"]
+    assert v["ENJSA"]["ilk_tam_seans"] == "2026-12-10"
+    assert v["ENJSA"]["ikisi_var"] == 1 and v["ENJSA"]["golge_eksik"] == 1 and v["ENJSA"]["canli_eksik"] == 1
+    assert v["GARAN"]["ilk_tam_seans"] == "2026-12-11" and v["GARAN"]["golge_eksik"] == 1
+    assert v["GARAN"]["ikisi_eksik"] == 1                       # 14.12: GARAN iki tarafta da sessiz
+    assert s["kurulmayan"] == ["ASELS"] and s["sembol_basina_ortak_seans_min"] == 0
+    assert s["risk"]["ACIL_CIK"]["yalniz_canli"] == 0             # GARAN 11.12 ortak degil
+    assert s["telemetri"]["acil_gon"] == 1 and s["teslim_eksik"] == []
+    assert s["risk_gecikme_dk_medyan"] == 0.0                      # ayni barda teyit -> 0 dk
 
 
-def test_teslim_eksigi_ve_bozuk_telemetri():
-    canli = [_oz("2026-12-10"), _oz("2026-12-11")]
-    golge = [_oz("2026-12-10", GS, risk_tel="bozuk"), _oz("2026-12-11", GS, risk_tel="acil:2/2/1|poz:1/1/0|gercek_kayip:1")]
-    s = gk.kiyasla(canli, golge)
-    assert s["telemetri"]["telemetrisiz_seans"] == 1 and s["telemetri"]["gercek_kayip"] == 1
-    assert {x["sinyal"] for x in s["teslim_eksik"]} == {"ACIL_CIK", "POZ_AZALT"}
+def test_teslim_eventid_tekil_ve_bozuk_telemetri():
+    canli = [_oz("2026-12-09"), _oz("2026-12-10"), _oz("2026-12-11")]
+    a = _k("ACIL_CIK", "2026-12-11T08:00:00Z", GS, **TEL)
+    a2 = dict(a, zaman_utc="2026-12-11T08:20:00.000Z")             # ayni olay, farkli kabul zamani
+    golge = [_oz("2026-12-09", GS), _oz("2026-12-10", GS, risk_tel="bozuk"),
+             _oz("2026-12-11", GS, risk_tel="acil:2/2/1/1|poz:1/1/0/0|gercek_kayip:1|gercek_bekleyen:1"), a, a2]
+    s = gk.kiyasla(canli, golge, semboller=["ENJSA"])
+    t = s["telemetri"]
+    assert t["telemetrisiz_seans"] == 1 and t["gercek_kayip"] == 1 and t["gercek_bekleyen"] == 1 and t["acil_bekleyen"] == 1
+    eks = {x["sinyal"]: x for x in s["teslim_eksik"]}
+    assert eks["ACIL_CIK"]["arsive_ulasan"] == 1 and "POZ_AZALT" in eks
+    assert s["kalici_yazim_beklenen"] == 1
 
 
 def test_risk_tel_ayristir():
-    assert gk.risk_tel("acil:3/2/1|poz:0/0/0|gercek_kayip:0") == {"acil": [3, 2, 1], "poz": [0, 0, 0], "gercek_kayip": 0}
-    assert gk.risk_tel("NaN") is None
+    assert gk.risk_tel("acil:3/2/1/1|poz:0/0/0/0|gercek_kayip:0|gercek_bekleyen:1") == {
+        "acil": [3, 2, 1, 1], "poz": [0, 0, 0, 0], "gercek_kayip": 0, "gercek_bekleyen": 1}
+    assert gk.risk_tel("acil:3/2/1|poz:0/0/0|gercek_kayip:0")["acil"] == [3, 2, 1, 0]   # paket92 bicimi
+    assert gk.risk_tel("NaN") is None and gk.risk_tel("acil:1|poz:0/0/0|gercek_kayip:0") is None
+
+
+def test_islem_gunleri_tatil():
+    assert gk.islem_gunleri("2026-12-31", "2027-01-04", {"2027-01-01"}) == ["2026-12-31", "2027-01-04"]
+    assert gk.sonraki_islem_gunu("2026-12-11") == "2026-12-14"
 
 
 def test_pine_telemetri_ve_g7():
     s = open(PINE, encoding="utf-8").read()
     assert '"risk_tel": "acil:' in s and '"acil_ilk_utc"' in s and '"poz_ilk_utc"' in s
     assert "(canAlert or (portfolioPosition and barstate.isconfirmed)) and _urgentExitRaw" in s
+    assert "_acilIlkT := time_close" in s and "_pozIlkT := time_close" in s
+    assert "_tKayipGercek += _acilPozG ? 1 : 0" in s and "gercek_bekleyen:" in s
     js = open(os.path.join(KOK, "cloudflare", "cloudflare_kopru.js"), encoding="utf-8").read()
     assert '"risk_tel", "acil_ilk_utc", "poz_ilk_utc"' in js

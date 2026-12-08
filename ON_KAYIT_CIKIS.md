@@ -59,12 +59,13 @@ Bu bölüm yeni kural değildir; canlıda zaten gönderilen üç çıkış alarm
   - Bir alarmın AKSIYON etiketinde "çıkış" olarak kullanılması için S'de GEÇTİ, G'de en az 10 olayda aynı işaret gerekir. G 10 olaya ulaşmazsa etiket "çıkış (yalnız sinyal kanıtı)" olur.
 - **POZ_AZALT payı:** pozisyonun **%50'si** azaltılır, kalan %50 tutulur. Değer: payın 0,5 katı.
 
-### Fiyat ve maliyet
+### Fiyat ve maliyet (08.12 paket93 revizyonu: alarm ve plasebo aynı giriş kuralı)
 
-- **Birincil fiyat (erişilebilir):** köprü kabul zamanından (`zaman_utc`; Telegram bildirimi bununla aynı akışta gider) sonra **açılan** ilk 15 dk barın açılışı (intraday15 arşivi).
-- **İyimser (ikincil):** alarm barının kapanışından sonraki ilk 15 dk barın açılışı.
-- **Muhafazakâr (ikincil):** birincil barın **kapanışı** (+15 dk icra gecikmesi).
-- Bar verisi yoksa ertesi seansın açılışı kullanılır ve bayraklanır. Bayraklı olay oranı %20'yi geçerse hüküm VERI_YETERSIZ olur.
+- **Karar anı:** alarmda köprü kabul zamanı (`zaman_utc`). Bu, bildirimin kullanıcıya ulaştığı anın **vekilidir**; Telegram teslimi ve kullanıcının görmesi ölçülmez. Sonuç raporunda bu açıkça yazılır.
+- **Birincil giriş (alarm ve plasebo için aynı):** karar anından sonra **açılan** ilk işlem yapılabilir 15 dk barın açılışı (intraday15 arşivi). Plasebo gününde karar anı, alarmın karar anıyla **aynı seans saati** olarak yerleştirilir (ör. alarm 11:37'de kabul edildiyse plasebo günü 11:37; giriş 11:45 barının açılışı). Karar anı seans kapanışından sonraya düşerse iki tarafta da ertesi seansın ilk barı kullanılır.
+- **İyimser (ikincil):** alarm barının kapanışından sonraki ilk 15 dk barın açılışı; plaseboda aynı seans saatinde başlayan barın açılışı.
+- **Muhafazakâr (ikincil):** birincil barın **kapanışı** (+15 dk icra gecikmesi), iki tarafta da.
+- **Yedek kural (veri yetmezse):** Bir olayın ya da plasebo gününün intraday15 verisi yoksa o olay için **iki taraf da** ertesi seans açılışından ölçülür ve bayraklanır. Bayraklı olay oranı %20'yi geçerse hüküm VERI_YETERSIZ olur. Ayrıca bütün olaylar için "ertesi açılıştan" sonucu ve seans içi kısım (giriş → o günün kapanışı) ayrı tabloda raporlanır; böylece gece/gün içi getiri farkı ayrılır.
 - **Maliyet, iki ekonomi ayrı:**
   - **Nakitte kal (birincil):** tek yön %0,125 (satış). Değer = nakit getirisi − hisse getirisi − %0,125.
   - **Sat ve ufuk sonunda geri al (ikincil):** iki yön toplam %0,25.
@@ -74,7 +75,7 @@ Bu bölüm yeni kural değildir; canlıda zaten gönderilen üç çıkış alarm
 
 - **Karşı olgu: aynı pozisyonu tutmak.** Değer = (nakit getirisi − hissenin mutlak getirisi), giriş fiyatından H işlem günü sonrasının kapanışına kadar. Pozitif = çıkış işe yaradı. Nakit getirisi: TCMB politika faizi, günlük bileşik (EVDS).
 - **Ufuk:** birincil H = 10 işlem günü; H = 3 ve 20 yalnız raporlanır.
-- **Plasebo:** her olay için aynı sembolde, olaydan **önceki** 11.–60. işlem günleri arasında, o sembolde aynı alarmın olmadığı rastgele 20 gün (sabit tohum 91). Plasebo değerleri olayınkiyle aynı tanımla (ertesi seans açılışı, H = 10) hesaplanır. Yalnız geçmişe bakılır; plasebo için ileri veri beklenmez.
+- **Plasebo:** her olay için aynı sembolde, olaydan **önceki** 11.–60. işlem günleri arasında, o sembolde aynı alarmın olmadığı rastgele 20 gün (sabit tohum 91). Plasebo değeri olayınkiyle **aynı giriş kuralı** (aynı seans saati) ve aynı ufukla hesaplanır. Yalnız geçmişe bakılır; plasebo için ileri veri beklenmez.
 
 ### Örneklem, belirsizlik ve hüküm
 

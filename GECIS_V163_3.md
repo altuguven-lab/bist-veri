@@ -20,6 +20,7 @@ P2 ön kaydı (`ON_KAYIT_PORTFOY_KIYAS.md`, Aşama B) hükmü en az 120 işlem g
 | G3 | ACIL_CIK ve POZ_AZALT yalnız yükselen kenarda gidiyordu. Bekleme süresi (canAlert) içinde oluşan kritik olay hiç gitmiyordu | Risk mandalı: koşul sürdükçe bekleme biter bitmez bir kez gider. POZ_AZALT'ta mandal, debounce'tan geçip gerçekten gönderilince temizlenir |
 | G5 | Webhook'ta karar barı ile 1 bar gecikmeli alanlar karışıktı | Ek alanlar: `bar_kapanis_utc`, `stop0`, `rejim0`, `pozsebep0`. Eski alanlar aynen kalır. **`stop0` anlamı olaya göre değişir:** IC_STOP barında son simüle dolum fiyatı, diğer olaylarda stop seviyesi. Çıkış araştırması `stop0`'ı fiyat olarak kullanmaz |
 | G6 | Kayıp ölçülemiyordu: ham risk koşulu ile bildirim ayrı görülmüyordu | Telemetri: `risk_tel` (seans başından beri ACIL/POZ ham başlangıç / gönderilen / gönderilmeden sönen, gerçek pozisyonda kayıp) ve `acil_ilk_utc` / `poz_ilk_utc` |
+| G6b | (paket93) Kayıp sayımı pozisyonu olayın söndüğü barda okuyordu; seans sonunda bekleyen olay görünmüyordu; başlangıç zamanı barın açılışıydı | Gerçek pozisyon olay başında saklanır; `risk_tel` dört sayı (ham / gönderilen / sönen / bekleyen) ve `gercek_bekleyen`; `acil_ilk_utc` / `poz_ilk_utc` başlangıç barının kapanışı (`time_close`) |
 | G7 | Gerçek (MANUAL) pozisyonda ACIL_CIK, başka bir alarmın açtığı ortak bekleme süresine takılabiliyordu | Gerçek pozisyonda ACIL_CIK ilk teyitli kapanışta gider. Araştırma pozisyonlarında (INTERNAL, RESEARCH) G3 mandalı geçerli; bekleme içinde sönen koşul orada bildirilmez ve telemetride "sönen" olarak sayılır |
 | (G4) | STOP_TEMAS | **Çıkarıldı.** Yeni sinyal olurdu (kural 7). P2 hükmünden sonra aday |
 
@@ -31,17 +32,17 @@ P2 ön kaydı (`ON_KAYIT_PORTFOY_KIYAS.md`, Aşama B) hükmü en az 120 işlem g
 
 ## Teknik kabul ölçütleri (veriye bakmadan sabit; 08.12 paket92 revizyonu, gölge verisi gelmeden önce)
 
-**Kapsam:** iki sürümün de GUNLUK_OZET gönderdiği (sembol, seans) çiftleri, yani ortak tam seanslar. Beklenen sembol listesi canlının GUNLUK_OZET'inden gelir. Gölgenin kurulduğu gün kısmi sayılır ve eksik sayımına girmez. Son ortak seanstan sonrası kıyasa girmez.
+**Kapsam (08.12 paket93 revizyonu, gölge verisi gelmeden önce):** Beklenen evren kurulumda sabitlenen `config/golge_kurulum.yml` listesidir (32 sembol). Sembol başına **ilk tam seans**, o sembolün ilk gölge kaydının gününden sonraki işlem günüdür; kurulum günü hiçbir sayıma girmez. İlk tam seanstan son veri gününe kadar her işlem günü dört sınıftan birine düşer: ikisi var / canlı eksik / gölge eksik / ikisi eksik. Kıyas yalnız "ikisi var" seanslarında yapılır.
 
 | # | Ölçüt | Eşik |
 |---|---|---|
-| T1 | Kapsama | Beklenen her sembolde ≥ 8 ortak seans; kurulum gününden sonra gölgede eksik seans = 0 |
+| T1 | Kapsama | Listedeki her sembolde ≥ 8 "ikisi var" tam seans; "gölge eksik" = 0; kurulmamış sembol = 0. "Canlı eksik" ve "ikisi eksik" raporlanır (canlı/TradingView sorunu, gölge kusuru sayılmaz) |
 | T2 | Derleme ve çalışma | Derleme hatası yok; `request.security` ≤ 40; çalışma zamanı hatası yok; TradingView senaryo denetimi (aşağıda) tamam |
 | T3 | Ek alan bütünlüğü | Ortak seanslardaki gölge kayıtlarında `bar_kapanis_utc`, `stop0`, `rejim0`, `pozsebep0`, `risk_tel` eksik = 0; telemetrisiz GUNLUK_OZET = 0 |
-| T4a | Gerçek pozisyonda risk kaybı | `risk_tel` gerçek pozisyon kaybı toplamı = 0 |
-| T4b | Teslim kaybı | Pine'ın gönderdiği ACIL_CIK / POZ_AZALT sayısı (telemetri) − arşive ulaşan = 0, her (sembol, seans) için |
-| T5a | Köprü kabul gecikmesi | Bar kapanışı → köprü kabul (`zaman_utc`) medyan ≤ 120 sn |
-| T5b | Kalıcı yazım | Köprü kabul → GitHub'daki gölge dosyasına ilk giriş (commit) medyan ≤ 600 sn |
+| T4a | Gerçek pozisyonda risk kaybı | `gercek_kayip` toplamı = 0 **ve** `gercek_bekleyen` toplamı = 0. Gerçek pozisyon bilgisi olayın başladığı barda saklanır, söndüğü barda değil. "Bekleyen" seans sonunda hâlâ bildirilmemiş olaydır |
+| T4b | Teslim kaybı | Pine'ın gönderdiği ACIL_CIK / POZ_AZALT sayısı (telemetri) − arşive ulaşan **farklı eventId** sayısı = 0, her (sembol, seans) için |
+| T5a | Köprü kabul gecikmesi | Bar kapanışı → köprü kabul (`zaman_utc`) medyan ≤ 120 sn; ölçülen kayıt sayısı raporlanır |
+| T5b | Kalıcı yazım | Köprü kabul → GitHub'daki gölge dosyasına ilk giriş (commit) medyan ≤ 600 sn **ve** eşleşen / beklenen eventId ≥ 0,95 |
 | T6 | Ortak barlarda aynı sinyal seti | **Bilgi.** Oran < 0,50 ise Kurul farkın kaynağını açıklamadan geçiş yapılmaz |
 
 Ham alarm setindeki "yalnız canlıda / yalnız gölgede" farkı kayıp ölçüsü değildir. HTF düzeltmesi koşulun oluştuğu barı, mandal da bildirim barını kaydırabilir. Bu fark yalnız bilgi olarak raporlanır. Araştırma pozisyonlarında bekleme içinde sönen risk (telemetride "sönen") bilinen tasarım davranışıdır ve raporlanır.

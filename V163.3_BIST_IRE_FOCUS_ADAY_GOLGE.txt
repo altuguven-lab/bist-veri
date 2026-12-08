@@ -14,6 +14,9 @@
 //       stop0 anlami olaya gore: IC_STOP barinda son simule DOLUM fiyati; diger olaylarda stop seviyesi (pozisyonda _stopPrice, degilse plan stop).
 //  [G6] (paket92) Telemetri: risk_tel = "acil:ham/gonderilen/sonen|poz:ham/gonderilen/sonen|gercek_kayip:n" (seans basindan beri),
 //       acil_ilk_utc / poz_ilk_utc = son ham risk baslangic bari. Gecis olcutu T4 bununla olculur (GUNLUK_OZET seans sonu degeri).
+//  [G6b] (paket93) risk_tel = "acil:ham/gon/sonen/bekleyen|poz:ham/gon/sonen/bekleyen|gercek_kayip:n|gercek_bekleyen:n".
+//       Gercek pozisyon bilgisi olayin BASLADIGI barda saklanir (sondugu barda degil). Bekleyen = mesaj anindaki acik mandal
+//       (GUNLUK_OZET'te seans sonunda bildirilmemis olay). acil_ilk_utc / poz_ilk_utc = baslangic barinin time_close'u.
 //  [G7] (paket92) Gercek (MANUAL) pozisyonda ACIL_CIK ortak bekleme suresine takilmaz (ilk teyitli kapanista gider).
 //       Yeni sinyal degil; mevcut alarmin bastirilma hatasi.
 // ==========================================================================================================
@@ -2783,6 +2786,8 @@ var int _tPozKayip = 0
 var int _tKayipGercek = 0
 var int _acilIlkT = na
 var int _pozIlkT = na
+var bool _acilPozG = false      // [G6b] olay BASLADIGINDA gercek (MANUAL) pozisyon var miydi
+var bool _pozPozG = false
 if session.isfirstbar_regular
     _tAcilHam := 0
     _tAcilGon := 0
@@ -2795,16 +2800,18 @@ _acilOnceBekliyor = _urgentBekliyor
 _pozOnceBekliyor = _pozAzaltBekliyor
 if _acilOnceBekliyor and not _urgentExitRaw
     _tAcilKayip += 1
-    _tKayipGercek += portfolioPosition ? 1 : 0
+    _tKayipGercek += _acilPozG ? 1 : 0
 if _pozOnceBekliyor and not _pozAzaltRaw
     _tPozKayip += 1
-    _tKayipGercek += portfolioPosition ? 1 : 0
+    _tKayipGercek += _pozPozG ? 1 : 0
 if _urgentExitRaw and not _urgentExitRaw[1]
     _tAcilHam += 1
-    _acilIlkT := time
+    _acilIlkT := time_close       // [G6b] teyitli baslangic = baslangic barinin KAPANISI (alarm bariyla ayni olcek)
+    _acilPozG := portfolioPosition
 if _positionManaged and _pozAzaltRaw and not _pozAzaltRaw[1]
     _tPozHam += 1
-    _pozIlkT := time
+    _pozIlkT := time_close
+    _pozPozG := portfolioPosition
 if _urgentExitRaw and not _urgentExitRaw[1]
     _urgentBekliyor := true
 if not _urgentExitRaw
@@ -3527,8 +3534,9 @@ _alP3 = '", "schemaVersion": "v163.3-golge", "carrierLagBars": 1, "interval": "'
      '", "skor0": "' + str.tostring(_wSkor) + '", "kgs0": "' + str.tostring(_wKgs) +
      '", "relvol0": "' + str.tostring(_wRelVol) + '", "stop0": "' + str.tostring(_wStop) + '", "rejim0": "' + str.tostring(_wRejim) +
      '", "pozsebep0": "' + str.tostring(_wPozSebep) +
-     '", "risk_tel": "acil:' + str.tostring(_tAcilHam) + '/' + str.tostring(_tAcilGon) + '/' + str.tostring(_tAcilKayip) +
-     '|poz:' + str.tostring(_tPozHam) + '/' + str.tostring(_tPozGon) + '/' + str.tostring(_tPozKayip) + '|gercek_kayip:' + str.tostring(_tKayipGercek) +
+     '", "risk_tel": "acil:' + str.tostring(_tAcilHam) + '/' + str.tostring(_tAcilGon) + '/' + str.tostring(_tAcilKayip) + '/' + (_urgentBekliyor ? "1" : "0") +
+     '|poz:' + str.tostring(_tPozHam) + '/' + str.tostring(_tPozGon) + '/' + str.tostring(_tPozKayip) + '/' + (_pozAzaltBekliyor ? "1" : "0") +
+     '|gercek_kayip:' + str.tostring(_tKayipGercek) + '|gercek_bekleyen:' + str.tostring((_urgentBekliyor and _acilPozG ? 1 : 0) + (_pozAzaltBekliyor and _pozPozG ? 1 : 0)) +
      '", "acil_ilk_utc": "' + (na(_acilIlkT) ? "" : str.format_time(_acilIlkT, "yyyy-MM-dd'T'HH:mm:ss'Z'", "UTC")) +
      '", "poz_ilk_utc": "' + (na(_pozIlkT) ? "" : str.format_time(_pozIlkT, "yyyy-MM-dd'T'HH:mm:ss'Z'", "UTC")) + '", "bar_kapanis_utc": "' + str.format_time(time_close, "yyyy-MM-dd'T'HH:mm:ss'Z'", "UTC") + '", "manuel_poz": "' + (portfolioPosition ? "1" : "0") +
      '", "poz_kaynak": "' + positionSource + '", "karar": "' + _finalDecision + '", "faktor": "' + f_topFactor(scoreTrend, scoreRsIndex, scoreSectorLead, scoreFlow, scoreObv, scoreInstF) + '"}'

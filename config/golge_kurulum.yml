@@ -1,0 +1,8 @@
+# V163.3 golge kurulum listesi (08.12.2026, paket93) - GECIS_V163_3.md T1 kapsama olcutunun BEKLENEN evreni.
+# Liste kurulumda sabitlenir: canli V163.2'nin 07.12.2026 GUNLUK_OZET gonderen 32 sembolu (data/tv_alerts_latest.json).
+# Kurulum zamani elle girilmez: golge_kiyas.py her sembol icin ilk golge kaydini bulur; "ilk tam seans" o kaydin
+# gununden SONRAKI ilk islem gunudur (ogleden sonra kurulan alarm o gunu doldurmaz).
+# Liste degisirse degisiklik tarihi ve gerekcesi bu dosyaya yazilir; gecis olcutu yeni listeyle bastan sayilir.
+sabitlenme: "2026-12-08"
+semboller: [AEFES, AKBNK, ALARK, ASELS, ASTOR, BIMAS, EKGYO, ENJSA, ENKAI, EREGL, FROTO, GARAN, HALKB, ISCTR, KCHOL, MGROS,
+            OTKAR, PETKM, PGSUS, SAHOL, SISE, TAVHL, TCELL, THYAO, TOASO, TRALT, TRMET, TTKOM, TUPRS, ULKER, VAKBN, YKBNK]
