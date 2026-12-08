@@ -133,3 +133,35 @@ def test_pine_telemetri_ve_g7():
     assert "_tKayipGercek += _acilPozG ? 1 : 0" in s and "gercek_bekleyen:" in s
     js = open(os.path.join(KOK, "cloudflare", "cloudflare_kopru.js"), encoding="utf-8").read()
     assert '"risk_tel", "acil_ilk_utc", "poz_ilk_utc"' in js
+
+
+# --- paket94 ---
+def test_son_tamamlanmis_seans():
+    from datetime import datetime, timezone
+    u = lambda s_: datetime.fromisoformat(s_).replace(tzinfo=timezone.utc)  # noqa: E731
+    assert gk.son_tamamlanmis_seans(u("2026-12-15T16:59")) == "2026-12-14"
+    assert gk.son_tamamlanmis_seans(u("2026-12-15T17:10")) == "2026-12-15"
+    assert gk.son_tamamlanmis_seans(u("2026-12-14T08:00")) == "2026-12-11"           # Pazartesi sabah -> Cuma
+    assert gk.son_tamamlanmis_seans(u("2027-01-01T18:00"), {"2027-01-01"}) == "2026-12-31"
+
+
+def test_susan_son_gunler_ve_istisna():
+    canli = [_oz(g) for g in ("2026-12-09", "2026-12-10", "2026-12-11")]
+    golge = [_oz(g, GS) for g in ("2026-12-09", "2026-12-10", "2026-12-11")]
+    s = gk.kiyasla(canli, golge, semboller=["ENJSA"], son_gun="2026-12-15")
+    v = s["kapsama_sembol"]["ENJSA"]
+    assert v["ikisi_var"] == 2 and v["ikisi_eksik"] == 2 and v["ikisi_eksik_aciklanmamis"] == 2   # 14 ve 15.12 iki hat da sessiz
+    s2 = gk.kiyasla(canli, golge, semboller=["ENJSA"], son_gun="2026-12-15", istisnalar={("ENJSA", "2026-12-14")})
+    assert s2["kapsama_sembol"]["ENJSA"]["ikisi_eksik_aciklanmamis"] == 1
+
+
+def test_teslim_iki_yonlu_ve_ozet_tekrari():
+    canli = [_oz("2026-12-09"), _oz("2026-12-10")]
+    a1 = _k("ACIL_CIK", "2026-12-10T08:00:00Z", GS, **TEL)
+    a2 = _k("ACIL_CIK", "2026-12-10T09:00:00Z", GS, **TEL)
+    oz1 = _oz("2026-12-10", GS, risk_tel="acil:1/1/0/0|poz:0/0/0/0|gercek_kayip:0|gercek_bekleyen:0")
+    oz2 = dict(oz1, zaman_utc="2026-12-10T15:05:00.000Z")                           # ayni ozet tekrar geldi
+    s = gk.kiyasla(canli, [_oz("2026-12-09", GS), oz1, oz2, a1, a2], semboller=["ENJSA"])
+    assert s["telemetri"]["acil_gon"] == 1                                            # bir kez toplandi
+    assert s["teslim_fazla_sayi"] == 1 and s["teslim_eksik_sayi"] == 0
+    assert s["teslim_eksik"][0]["yon"] == "FAZLA"

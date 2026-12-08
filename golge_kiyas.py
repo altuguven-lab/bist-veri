@@ -26,6 +26,9 @@ GOLGE = ["data/golge/tv_alerts_golge.json"]
 GOLGE_DESEN = "data/golge/arsiv/tvgolge_*.json"
 CIKTI = "data/golge"
 RISK = ("ACIL_CIK", "POZ_AZALT")
+# 08.12 (paket94): rapor bitisi = BIST takvimine gore son TAMAMLANMIS seans. GUNLUK_OZET seans sonunda (~15:00 UTC)
+# gelir; kopru 2 dk'da bir aktarir. Arsiv gecikmesi payi: seans gunu 17:00 UTC'den once o gun "tamamlanmis" sayilmaz.
+ARSIV_KESIM_UTC = (17, 0)
 EK_ALANLAR = ("bar_kapanis_utc", "stop0", "rejim0", "pozsebep0", "risk_tel")
 
 
@@ -118,14 +121,29 @@ def sonraki_islem_gunu(gun, tatiller=()):
     return g.isoformat()
 
 
-def kapsama(canli, golge, semboller, tatiller=()):
+def son_tamamlanmis_seans(simdi, tatiller=()):
+    """simdi (UTC aware) icin raporlanabilir son islem gunu: bugun islem gunuyse ve kesim saati gectiyse bugun, degilse onceki islem gunu."""
+    from datetime import timedelta
+    g = simdi.date()
+    gecti = (simdi.hour, simdi.minute) >= ARSIV_KESIM_UTC
+    if g.weekday() < 5 and g.isoformat() not in tatiller and gecti:
+        return g.isoformat()
+    g -= timedelta(days=1)
+    while g.weekday() >= 5 or g.isoformat() in tatiller:
+        g -= timedelta(days=1)
+    return g.isoformat()
+
+
+def kapsama(canli, golge, semboller, tatiller=(), son_gun=None, istisnalar=()):
     """T1: kurulumda sabitlenen sembol listesi; sembol basina ilk tam seans = ilk golge kaydinin gununden SONRAKI islem gunu.
-    Her (sembol, seans) icin: ikisi_var / canli_eksik / golge_eksik / ikisi_eksik."""
+    Her (sembol, seans) icin: ikisi_var / canli_eksik / golge_eksik / ikisi_eksik.
+    son_gun: takvime gore son tamamlanmis seans (paket94; veri gelmese de o gune kadar sayilir). Verilmezse veriden (yedek).
+    istisnalar: {(sembol, gun)} - config'te gerekcesi yazilmis "ikisi eksik" gunleri (aciklanmis)."""
     Sc, Sg = seanslar(canli), seanslar(golge)
     tum = [g for _, g in Sc | Sg]
-    if not tum:
+    if not tum and not son_gun:
         return {"son_gun": None, "semboller": {}, "ortak": set()}
-    son = max(tum)
+    son = son_gun or max(tum)
     ilk_kayit = {}
     for k in golge:
         sm, g = k.get("sembol"), _gun(k)
@@ -134,15 +152,18 @@ def kapsama(canli, golge, semboller, tatiller=()):
     tablo, ortak = {}, set()
     for sm in semboller:
         if sm not in ilk_kayit:
-            tablo[sm] = {"durum": "KURULMADI", "ilk_tam_seans": None, "ikisi_var": 0, "canli_eksik": 0, "golge_eksik": 0, "ikisi_eksik": 0}
+            tablo[sm] = {"durum": "KURULMADI", "ilk_tam_seans": None, "ikisi_var": 0, "canli_eksik": 0, "golge_eksik": 0, "ikisi_eksik": 0,
+                         "ikisi_eksik_aciklanmamis": 0}
             continue
         ilk = sonraki_islem_gunu(ilk_kayit[sm], tatiller)
-        say = {"ikisi_var": 0, "canli_eksik": 0, "golge_eksik": 0, "ikisi_eksik": 0}
+        say = {"ikisi_var": 0, "canli_eksik": 0, "golge_eksik": 0, "ikisi_eksik": 0, "ikisi_eksik_aciklanmamis": 0}
         eksikler = []
         for g in islem_gunleri(ilk, son, tatiller) if ilk <= son else []:
             c, o = (sm, g) in Sc, (sm, g) in Sg
             k_ = "ikisi_var" if c and o else "golge_eksik" if c else "canli_eksik" if o else "ikisi_eksik"
             say[k_] += 1
+            if k_ == "ikisi_eksik" and (sm, g) not in istisnalar:
+                say["ikisi_eksik_aciklanmamis"] += 1
             if c and o:
                 ortak.add((sm, g))
             else:
@@ -151,14 +172,14 @@ def kapsama(canli, golge, semboller, tatiller=()):
     return {"son_gun": son, "semboller": tablo, "ortak": ortak}
 
 
-def kiyasla(canli, golge, ilk_commit=None, semboller=None, tatiller=()):
+def kiyasla(canli, golge, ilk_commit=None, semboller=None, tatiller=(), son_gun=None, istisnalar=()):
     """Kapsam: kapsama() - kurulum listesi, sembol basina ilk tam seans, iki tarafin da GUNLUK_OZET gonderdigi seanslar."""
     if not golge:
         return {"durum": "GOLGE_VERISI_YOK", "canli_kayit": len(canli), "golge_kayit": 0}
     Sc = seanslar(canli)
     if semboller is None:                      # yedek: kurulum listesi verilmezse canlinin GUNLUK_OZET sembolleri
         semboller = sorted({sm for sm, _ in Sc})
-    KP = kapsama(canli, golge, semboller, tatiller)
+    KP = kapsama(canli, golge, semboller, tatiller, son_gun, istisnalar)
     ortak = KP["ortak"]
     if not ortak:
         return {"durum": "ORTAK_SEANS_YOK", "canli_kayit": len(canli), "golge_kayit": len(golge),
@@ -166,7 +187,7 @@ def kiyasla(canli, golge, ilk_commit=None, semboller=None, tatiller=()):
     T = KP["semboller"]
     ilk_gun = min((v["ilk_tam_seans"] for v in T.values() if v["ilk_tam_seans"]), default=None)
     son_ortak = max(g for _, g in ortak)
-    toplam = {k_: sum(v[k_] for v in T.values()) for k_ in ("ikisi_var", "canli_eksik", "golge_eksik", "ikisi_eksik")}
+    toplam = {k_: sum(v[k_] for v in T.values()) for k_ in ("ikisi_var", "canli_eksik", "golge_eksik", "ikisi_eksik", "ikisi_eksik_aciklanmamis")}
     ck = [k for k in canli if (k.get("sembol"), _gun(k)) in ortak and k.get("sinyal") != "GUNLUK_OZET"]
     gk_ = [k for k in golge if (k.get("sembol"), _gun(k)) in ortak and k.get("sinyal") != "GUNLUK_OZET"]
     C, G = bar_setleri(ck), bar_setleri(gk_)
@@ -181,9 +202,13 @@ def kiyasla(canli, golge, ilk_commit=None, semboller=None, tatiller=()):
     tel = {"acil_ham": 0, "acil_gon": 0, "acil_sonen": 0, "acil_bekleyen": 0, "poz_ham": 0, "poz_gon": 0, "poz_sonen": 0,
            "poz_bekleyen": 0, "gercek_kayip": 0, "gercek_bekleyen": 0, "telemetrisiz_seans": 0}
     teslim_eksik = []
+    tek_oz = {}                                  # paket94: ayni GUNLUK_OZET tekrar gelirse (sembol, seans) basina en gec kabul edilen
     for k in golge:
-        if k.get("sinyal") != "GUNLUK_OZET" or (k.get("sembol"), _gun(k)) not in ortak:
-            continue
+        if k.get("sinyal") == "GUNLUK_OZET" and (k.get("sembol"), _gun(k)) in ortak:
+            a = (k.get("sembol"), _gun(k))
+            if a not in tek_oz or str(k.get("zaman_utc", "")) > str(tek_oz[a].get("zaman_utc", "")):
+                tek_oz[a] = k
+    for k in tek_oz.values():
         t = risk_tel(k.get("risk_tel"))
         if not t:
             tel["telemetrisiz_seans"] += 1
@@ -199,8 +224,8 @@ def kiyasla(canli, golge, ilk_commit=None, semboller=None, tatiller=()):
         anahtar = (k.get("sembol"), _gun(k))
         for ad, sinyal in (("acil", "ACIL_CIK"), ("poz", "POZ_AZALT")):
             ulasan = len({x.get("eventId") for x in gk_ if x.get("sinyal") == sinyal and (x.get("sembol"), _gun(x)) == anahtar})
-            if ulasan < t[ad][1]:
-                teslim_eksik.append({"sembol": anahtar[0], "gun": anahtar[1], "sinyal": sinyal,
+            if ulasan != t[ad][1]:                 # paket94: iki yonlu (eksik ve fazla teslim)
+                teslim_eksik.append({"sembol": anahtar[0], "gun": anahtar[1], "sinyal": sinyal, "yon": "EKSIK" if ulasan < t[ad][1] else "FAZLA",
                                      "pine_gonderdi": t[ad][1], "arsive_ulasan": ulasan})
     risk_gecikme = []
     for k in gk_:
@@ -232,6 +257,8 @@ def kiyasla(canli, golge, ilk_commit=None, semboller=None, tatiller=()):
         "ortak_ayni_set_orani": round(ayni / len(ob), 3) if ob else None,
         "yalniz_golge_bar": len(set(G) - set(C)), "yalniz_canli_bar": len(set(C) - set(G)),
         "risk": risk, "telemetri": tel, "teslim_eksik": teslim_eksik,
+        "teslim_eksik_sayi": sum(1 for x in teslim_eksik if x["yon"] == "EKSIK"),
+        "teslim_fazla_sayi": sum(1 for x in teslim_eksik if x["yon"] == "FAZLA"),
         "risk_gecikme_dk_medyan": med(risk_gecikme),
         "rejim0_farkli": sum(1 for k in gk_ if k.get("rejim0") not in (None, "", "NaN") and k.get("rejim0") != k.get("rejim")),
         "ek_alan_eksik": eksik_alan,
@@ -249,6 +276,16 @@ def kurulum_listesi(yol="config/golge_kurulum.yml"):
     except Exception as e:
         print(f"UYARI: kurulum listesi okunamadi ({e}); canli GUNLUK_OZET sembolleri kullanilacak")
         return None
+
+
+def istisnalar(yol="config/golge_kurulum.yml"):
+    """config istisnalar: [{sembol, gun, gerekce}] - gerekcesi bos olan sayilmaz."""
+    try:
+        import yaml
+        L = yaml.safe_load(open(yol, encoding="utf-8")).get("istisnalar") or []
+        return {(x["sembol"], str(x["gun"])) for x in L if str(x.get("gerekce", "")).strip()}
+    except Exception:
+        return set()
 
 
 def tatil_kumesi():
@@ -285,19 +322,20 @@ def md(s):
          "Kapsam: iki surumun da GUNLUK_OZET gonderdigi (sembol, seans) ciftleri.", "",
          f"- Golge ilk gun {s['golge_ilk_gun']}, son ortak seans {s['son_ortak_seans']}",
          f"- Kurulum listesi {s['beklenen_sembol']} sembol (config/golge_kurulum.yml); kurulmayan: {', '.join(s['kurulmayan']) or '-'}",
-         f"- Ilk tam seanstan {s['kapsama_son_gun']} gunune: {s['kapsama_toplam']}; sembol basina en az {s['sembol_basina_ortak_seans_min']} ortak tam seans (T1)",
+         f"- Ilk tam seanstan son tamamlanmis seans {s['kapsama_son_gun']} gunune: {s['kapsama_toplam']}; sembol basina en az {s['sembol_basina_ortak_seans_min']} ortak tam seans (T1)",
          f"- Bar: canli {s['bar_canli']}, golge {s['bar_golge']}, ortak {s['bar_ortak']}; ayni sinyal seti orani {s['ortak_ayni_set_orani']} (T6, bilgi)",
          f"- Ek alan eksik: {s['ek_alan_eksik']} (T3)",
          f"- Risk telemetrisi: ACIL ham {t['acil_ham']} / gonderilen {t['acil_gon']} / gonderilmeden sonen {t['acil_sonen']}; "
          f"POZ ham {t['poz_ham']} / {t['poz_gon']} / {t['poz_sonen']}; seans sonunda bekleyen ACIL {t['acil_bekleyen']}, POZ {t['poz_bekleyen']}; "
          f"gercek pozisyonda kayip {t['gercek_kayip']}, bekleyen {t['gercek_bekleyen']} (T4a); telemetrisiz seans {t['telemetrisiz_seans']}",
-         f"- Teslim eksigi (Pine gonderdi, arsive ulasmadi): {len(s['teslim_eksik'])} (T4b)",
+         f"- Teslim farki (T4b): eksik {s['teslim_eksik_sayi']} (Pine gonderdi, arsivde yok), fazla {s['teslim_fazla_sayi']} (arsivde Pine sayisindan fazla tekil olay)",
          f"- Teyitli risk baslangicindan (bar kapanisi) alarm barina medyan: {s['risk_gecikme_dk_medyan']} dk ({s['risk_gecikme_olculen']} olay)",
          f"- Bar kapanisi -> kopru kabul medyan {s['gecikme_medyan_sn']} sn ({s['kopru_gecikme_olculen']} kayit) (T5a)",
          f"- Kopru -> GitHub kalici yazim medyan {s['kalici_yazim_medyan_sn']} sn; eslesen {s['kalici_yazim_eslesen']} / beklenen {s['kalici_yazim_beklenen']} (T5b)", "",
-         "| Sembol | ilk tam seans | ikisi var | canli eksik | golge eksik | ikisi eksik |", "|---|---|---|---|---|---|"]
+         "| Sembol | ilk tam seans | ikisi var | canli eksik | golge eksik | ikisi eksik (aciklanmamis) |", "|---|---|---|---|---|---|"]
     for sm, v in s["kapsama_sembol"].items():
-        r.append(f"| {sm} | {v['ilk_tam_seans'] or 'KURULMADI'} | {v['ikisi_var']} | {v['canli_eksik']} | {v['golge_eksik']} | {v['ikisi_eksik']} |")
+        r.append(f"| {sm} | {v['ilk_tam_seans'] or 'KURULMADI'} | {v['ikisi_var']} | {v['canli_eksik']} | {v['golge_eksik']} | "
+                 f"{v['ikisi_eksik']} ({v['ikisi_eksik_aciklanmamis']}) |")
     r += ["",
          "| Risk alarmi (bilgi) | canli | golge | yalniz golge | yalniz canli |", "|---|---|---|---|---|"]
     for k, v in s["risk"].items():
@@ -307,8 +345,9 @@ def md(s):
 
 
 def main(yaz=True):
+    tat = tatil_kumesi()
     s = kiyasla(kayitlar(CANLI, CANLI_DESEN, False), kayitlar(GOLGE, GOLGE_DESEN, True), ilk_commitler(),
-                kurulum_listesi(), tatil_kumesi())
+                kurulum_listesi(), tat, son_tamamlanmis_seans(datetime.now(timezone.utc), tat), istisnalar())
     s["uretim_utc"] = datetime.now(timezone.utc).isoformat()
     if yaz:
         os.makedirs(CIKTI, exist_ok=True)

@@ -32,15 +32,15 @@ P2 ön kaydı (`ON_KAYIT_PORTFOY_KIYAS.md`, Aşama B) hükmü en az 120 işlem g
 
 ## Teknik kabul ölçütleri (veriye bakmadan sabit; 08.12 paket92 revizyonu, gölge verisi gelmeden önce)
 
-**Kapsam (08.12 paket93 revizyonu, gölge verisi gelmeden önce):** Beklenen evren kurulumda sabitlenen `config/golge_kurulum.yml` listesidir (32 sembol). Sembol başına **ilk tam seans**, o sembolün ilk gölge kaydının gününden sonraki işlem günüdür; kurulum günü hiçbir sayıma girmez. İlk tam seanstan son veri gününe kadar her işlem günü dört sınıftan birine düşer: ikisi var / canlı eksik / gölge eksik / ikisi eksik. Kıyas yalnız "ikisi var" seanslarında yapılır.
+**Kapsam (08.12 paket93 revizyonu, gölge verisi gelmeden önce):** Beklenen evren kurulumda sabitlenen `config/golge_kurulum.yml` listesidir (32 sembol). Sembol başına **ilk tam seans**, o sembolün ilk gölge kaydının gününden sonraki işlem günüdür; kurulum günü hiçbir sayıma girmez. İlk tam seanstan **BIST takvimine göre son tamamlanmış seansa** kadar (veri gelmese de; arşiv gecikmesi payı: seans günü 17:00 UTC'den önce o gün tamamlanmış sayılmaz) her işlem günü dört sınıftan birine düşer: ikisi var / canlı eksik / gölge eksik / ikisi eksik. Kıyas yalnız "ikisi var" seanslarında yapılır.
 
 | # | Ölçüt | Eşik |
 |---|---|---|
-| T1 | Kapsama | Listedeki her sembolde ≥ 8 "ikisi var" tam seans; "gölge eksik" = 0; kurulmamış sembol = 0. "Canlı eksik" ve "ikisi eksik" raporlanır (canlı/TradingView sorunu, gölge kusuru sayılmaz) |
+| T1 | Kapsama | Listedeki her sembolde ≥ 8 "ikisi var" tam seans; "gölge eksik" = 0; kurulmamış sembol = 0; **açıklanmamış "ikisi eksik" = 0**. "İkisi eksik" gün sayılmaz; geçiş için ya `config/golge_kurulum.yml` `istisnalar` listesinde gerekçesiyle açıklanır ya da yerine yeni tam seans beklenir. "Canlı eksik" raporlanır (canlı/TradingView sorunu) |
 | T2 | Derleme ve çalışma | Derleme hatası yok; `request.security` ≤ 40; çalışma zamanı hatası yok; TradingView senaryo denetimi (aşağıda) tamam |
 | T3 | Ek alan bütünlüğü | Ortak seanslardaki gölge kayıtlarında `bar_kapanis_utc`, `stop0`, `rejim0`, `pozsebep0`, `risk_tel` eksik = 0; telemetrisiz GUNLUK_OZET = 0 |
 | T4a | Gerçek pozisyonda risk kaybı | `gercek_kayip` toplamı = 0 **ve** `gercek_bekleyen` toplamı = 0. Gerçek pozisyon bilgisi olayın başladığı barda saklanır, söndüğü barda değil. "Bekleyen" seans sonunda hâlâ bildirilmemiş olaydır |
-| T4b | Teslim kaybı | Pine'ın gönderdiği ACIL_CIK / POZ_AZALT sayısı (telemetri) − arşive ulaşan **farklı eventId** sayısı = 0, her (sembol, seans) için |
+| T4b | Teslim farkı | Her (sembol, seans) için Pine'ın gönderdiği ACIL_CIK / POZ_AZALT sayısı (telemetri) = arşive ulaşan **farklı eventId** sayısı. Eksik ve fazla teslim ayrı raporlanır; ikisi de 0 olmalı. Aynı GUNLUK_OZET tekrar gelirse telemetri (sembol, seans) başına bir kez (en geç kabul edilen) sayılır |
 | T5a | Köprü kabul gecikmesi | Bar kapanışı → köprü kabul (`zaman_utc`) medyan ≤ 120 sn; ölçülen kayıt sayısı raporlanır |
 | T5b | Kalıcı yazım | Köprü kabul → GitHub'daki gölge dosyasına ilk giriş (commit) medyan ≤ 600 sn **ve** eşleşen / beklenen eventId ≥ 0,95 |
 | T6 | Ortak barlarda aynı sinyal seti | **Bilgi.** Oran < 0,50 ise Kurul farkın kaynağını açıklamadan geçiş yapılmaz |
