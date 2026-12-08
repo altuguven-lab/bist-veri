@@ -79,3 +79,18 @@ Kurallar `ARASTIRMA_CERCEVESI.md` 10–12. Rakamlar `data/pbo/sonuc.md` (2016-07
 **Onay:** Bu kartlar komite önerisidir; Altuğ commit ettiğinde geçerlidir. Bir sonraki tam gözden geçirme: ilk ileri dönem hükmü ya da 31.03.2027, hangisi önceyse.
 
 Gözlem amaçlıdır, tavsiye değildir.
+
+## Alarm aileleri (08.12.2026, paket91 — Kurul K5)
+
+Kaynak: `data/alarm_karne.json` (üretim 08.12.2026 05:26 UTC), T+3 net, küme t'si. Hepsi geçmiş veride betimlemedir, hüküm değildir. Giriş alarmları kural 8 gereği "yalnız bilgi" statüsündedir.
+
+| Aile | Alarmlar | Karne (08.12) | Bilinen hatalar | Ölçüm yolu | Devreden çıkarma koşulu |
+|---|---|---|---|---|---|
+| **Giriş — kalite/momentum** | P3_SKOR_AL, P3_RADAR, P4_HAZIRLIK, P2_ADAY | Dördü de KENAR_YOK (olay 322 / 197 / 485 / 101) | V163.2 HTF EMA ve XBANK repaint (G1, G2); webhook alanları 1 bar gecikmeli | P2 (ileri, ≥ 120 işlem günü), H14 | P2 KATKI_YOK → AKSIYON etiketinde giriş olarak hiç kullanılmaz |
+| **Giriş — hacim** | P3_HACIM_BEKLE | KENAR_YOK, T+3 net −0,509 (t_küme −3,07) | Aynı | P2, H14 | Zaten olumsuz: AKSIYON'da kullanılmaz; P2 sonrasında kaldırma adayı |
+| **Giriş — dönüş/ekleme** | P2_DIP_DONUS, EKLEME_ADAYI, TASIMA | YETERSIZ_ORNEK (olay < 30) | Aynı | Karne birikimi | 30 olaya ulaşınca karne hükmüne göre |
+| **Rotasyon** | SEKTOR_ROTASYONU | ADAY, anlamlı değil (olay 425) | Aynı | Karne | KENAR_YOK'a düşerse bilgi notuna indirilir |
+| **Çıkış — IRE** | ACIL_CIK, POZ_AZALT | İkisi de KENAR_YOK (olay 37 / 39) | Bekleme süresinde olay kaybı (G3; V163.3'te mandal) | `ON_KAYIT_CIKIS.md` IRE kohortu (onay bekliyor) | Kohort hükmü TERS ya da KENAR_YOK → "çıkış" etiketi kaldırılır (kural 6) |
+| **Çıkış — stop** | IC_STOP, STOP_KIRILDI | IC_STOP ADAY, anlamlı değil (olay 137); STOP_KIRILDI YETERSIZ_ORNEK | STOP_KIRILDI yalnız kapanışla ihlal; bar içi temas görülmez (yeni sinyal gerektirdiği için P2 hükmüne kadar ertelendi) | IC_STOP: IRE kohortu | Aynı |
+
+**Genel kural:** Bir aile karnede ya da ileri dönemde TERS (t < −2,58) çıkarsa brifingde "ters işaret" olarak gösterilir ve AKSIYON etiketinden çıkarılır. Sürüm geçişi (`GECIS_V163_3.md`) karne geçmişini sıfırlamaz; sürüm ayrımlı tablo ek olarak verilir.

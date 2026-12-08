@@ -248,3 +248,8 @@ if __name__ == "__main__":
         sinyal_izleme.main()
     except Exception as e:
         print(f"UYARI: sinyal izleme: {e}")
+    try:                                   # 08.12 (paket91): V163.2 - V163.3 golge teknik kiyasi (GECIS_V163_3.md)
+        import golge_kiyas
+        golge_kiyas.main()
+    except Exception as e:
+        print(f"UYARI: golge kiyas: {e}")

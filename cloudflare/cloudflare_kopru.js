@@ -26,6 +26,11 @@
 const OWNER = "altuguven-lab";
 const REPO = "bist-veri";
 const PATH = "data/tv_alerts_latest.json";
+// 08.12 (paket91): V163.3 ADAY GOLGE kayitlari (schemaVersion "...golge") canli dosyaya, karneye, H14'e ve P2'ye KARISMAZ;
+// ayri KV oneki ("gv:") ve ayri dosya. Telegram bildirimi gitmez.
+const GOLGE_PATH = "data/golge/tv_alerts_golge.json";   // canli globlarina (data/tv_alerts_*, data/arsiv/*) GIRMEZ
+const GOLGE_ARSIV = "data/golge/arsiv/tvgolge";
+export const golgeMi = (body) => /golge/i.test(String(body?.schemaVersion || ""));
 // 19.11 (paket40): gunluk piyasa kaydi (TradingView TVC tahvil getirileri vb.) V163 sinyal dosyasindan AYRI dosyaya
 const PIYASA_PATH = "data/piyasa_gunluk.json";
 const PIYASA_ALANLAR = new Set(["TR02Y", "TR05Y", "TR10Y"]);
@@ -67,6 +72,8 @@ export function kayitlariKur(body, simdi = new Date().toISOString()) {
     skor0: s(body.skor0), kgs0: s(body.kgs0), relvol0: s(body.relvol0), manuel_poz: s(body.manuel_poz),
     poz_kaynak: s(body.poz_kaynak), karar: s(body.karar), faktor: s(body.faktor), kopru: "cloudflare-v1",
   };
+  // 08.12 (paket91): V163.3 karar barina ait ek alanlar (varsa)
+  for (const a of ["bar_kapanis_utc", "stop0", "rejim0", "pozsebep0"]) if (body[a] !== undefined) sablon[a] = s(body[a]);
   const adlar = body.signals
     ? String(body.signals).split(",").map((x) => x.trim()).filter(Boolean)
     : [s(body.signal)];
@@ -258,6 +265,11 @@ async function kabul(request, env, ctx) {
   if (body.kanal === "PIYASA_GUNLUK") return piyasaKabul(body, env);   // V163 akisina hic dokunmaz
   if (IP8_TIPLER.includes(body.tip)) return ip8Yaz(env, body);          // 08.12 (paket88): IP-8 / V195 gunluk kayitlari
   if (!body.schemaVersion) return new Response("schemaVersion yok - yazilmadi", { status: 200 });
+  if (golgeMi(body)) {                                                   // 08.12 (paket91): gölge sürüm ayrı yola
+    const g = kayitlariKur(body);
+    await Promise.all(g.map((k) => env.OLAYLAR.put(`gv:${k.eventId}`, "1", { expirationTtl: KV_TTL_SN, metadata: k })));
+    return new Response(`golge kaydedildi: ${g.length}`, { status: 200 });
+  }
   const kayitlar = kayitlariKur(body);
   // ayni alarm ikinci kez gelirse (TradingView yeniden denemesi) bildirim tekrar gitmesin
   const yeniMi = await Promise.all(kayitlar.map(async (k) => (await env.OLAYLAR.get(`ev:${k.eventId}`)) === null));
@@ -342,15 +354,16 @@ export async function piyasaAktar(env, simdi = new Date()) {
 }
 
 // ---------- 2) AKTARMA ----------
-async function temizle(env, kayitlar) {
-  await Promise.all(kayitlar.map((k) => env.OLAYLAR.delete(`ev:${k.eventId}`).catch(() => null)));
+async function temizle(env, kayitlar, onEk = "ev:") {
+  await Promise.all(kayitlar.map((k) => env.OLAYLAR.delete(`${onEk}${k.eventId}`).catch(() => null)));
 }
 
-export async function aktar(env, simdi = new Date()) {
+// 08.12 (paket91): onEk/yol/arsivAd parametreli; canli icin varsayilanlar degismedi, gölge icin ("gv:", GOLGE_PATH, GOLGE_ARSIV) - gölge arsivi data/golge/arsiv/ altinda, canli globlarina girmez.
+export async function aktar(env, simdi = new Date(), onEk = "ev:", yol = PATH, arsivAd = "tv_alerts") {
   // KV'deki tum bekleyen kayitlar (metadata icinde tam kayit var; ayrica okuma gerekmez)
   let imlec, bekleyen = [];
   do {
-    const l = await env.OLAYLAR.list({ prefix: "ev:", cursor: imlec });
+    const l = await env.OLAYLAR.list({ prefix: onEk, cursor: imlec });
     for (const k of l.keys) if (k.metadata) bekleyen.push(k.metadata);
     imlec = l.list_complete ? undefined : l.cursor;
   } while (imlec);
@@ -359,7 +372,7 @@ export async function aktar(env, simdi = new Date()) {
   let sonHata;
   for (let deneme = 1; deneme <= 5; deneme++) {
     try {
-      const m = await G.oku(PATH);
+      const m = await G.oku(yol);
       let gecmis = Array.isArray(m?.icerik?.sinyal_gecmisi) ? m.icerik.sinyal_gecmisi : [];
       let sayac = m?.icerik?.ay_sayac ?? { ay: simdi.toISOString().slice(0, 7), adet: 0 };
       const dosyaAy = (m?.icerik?.son_sinyal?.zaman_utc ?? simdi.toISOString()).slice(0, 7);
@@ -368,11 +381,11 @@ export async function aktar(env, simdi = new Date()) {
       // depoda zaten olanlar ya da arsive gecmis eski ay kayitlari atlanir
       const yeniler = bekleyen.filter((k) => !varolan.has(k.eventId) && k.zaman_utc.slice(0, 7) >= dosyaAy);
       if (!yeniler.length) {
-        await temizle(env, bekleyen);
+        await temizle(env, bekleyen, onEk);
         return { durum: "yeni yok", bekleyen: bekleyen.length };
       }
       if (dosyaAy !== buAy && gecmis.length) {          // ay donumu: eski ayi arsive tasi
-        const arsivYol = `data/arsiv/tv_alerts_${dosyaAy.replace("-", "_")}.json`;
+        const arsivYol = `${arsivAd.includes("/") ? arsivAd : "data/arsiv/" + arsivAd}_${dosyaAy.replace("-", "_")}.json`;
         const a = await G.oku(arsivYol);
         const eski = Array.isArray(a?.icerik?.sinyaller) ? a.icerik.sinyaller : [];
         const birlesik = [...new Map([...eski, ...gecmis].map((x) => [x.eventId + x.zaman_utc, x])).values()];
@@ -391,8 +404,8 @@ export async function aktar(env, simdi = new Date()) {
         sinyal_sayisi: gecmis.length, ay_sayac: sayac, son_sinyal: gecmis[0], sinyal_gecmisi: gecmis,
       };
       const ozet = semboller.length <= 4 ? semboller.join(",") : `${semboller.length} sembol`;
-      await G.yaz(PATH, dosya, `TV sinyal: CF ${yeniler.length} kayit, ${ozet}`, m?.sha);
-      await temizle(env, bekleyen);      // depoya gecenler KV'den silinir (TTL yalniz emniyet)
+      await G.yaz(yol, dosya, `${onEk === "ev:" ? "TV sinyal" : "TV GOLGE"}: CF ${yeniler.length} kayit, ${ozet}`, m?.sha);
+      await temizle(env, bekleyen, onEk);      // depoya gecenler KV'den silinir (TTL yalniz emniyet)
       return { durum: "yazildi", yeni: yeniler.length };
     } catch (e) {
       sonHata = e;
@@ -549,6 +562,6 @@ export default {
   // iki aktarma birbirinden bagimsiz: biri hata verirse digeri yine calisir
   // aktarmalar ve zamanli tetik birbirinden bagimsiz: biri hata verirse digerleri yine calisir
   scheduled: (event, env, ctx) => ctx.waitUntil(Promise.allSettled([
-    aktar(env), piyasaAktar(env), zamanliTetik(env, event.scheduledTime), etiketTazele(env, event.scheduledTime),
+    aktar(env), aktar(env, new Date(), "gv:", GOLGE_PATH, GOLGE_ARSIV), piyasaAktar(env), zamanliTetik(env, event.scheduledTime), etiketTazele(env, event.scheduledTime),
     tazelikUyari(env, event.scheduledTime)])),
 };

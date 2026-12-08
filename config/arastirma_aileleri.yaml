@@ -24,7 +24,7 @@ aileler:
   - {id: H14, on_kayit: ON_KAYIT_H14.md, bekleyen: 1}
   - {id: H16, on_kayit: ON_KAYIT_H16.md, bekleyen: 1}
   - {id: H17, on_kayit: ON_KAYIT_H17.md, bekleyen: 1}
-  - {id: H10D, on_kayit: ON_KAYIT_H10D.md, bekleyen: 2, not: "H10d ve H10e ileri donem"}
+  - {id: H10D, on_kayit: ON_KAYIT_H10D.md, bekleyen: 0, durum: KAPANDI, not: "08.12 KAPANDI: Asama 1 H10d ve H10e KENAR_YOK (data/h10d/sonuc.json); on kayit satir 55 geregi Asama 2 baslatilmaz. Duyarlilik (kesif) hukmu degistirmedi. Yuva bosaldi."}
   - {id: PORTFOY_KIYAS, on_kayit: ON_KAYIT_PORTFOY_KIYAS.md, bekleyen: 4, not: "P1, P2, P2b, P3 ileri donem"}
   - id: P3_TASARIM
     on_kayit: ON_KAYIT_PORTFOY_KIYAS.md
@@ -39,4 +39,4 @@ aileler:
   - {id: MANIPULASYON, on_kayit: ON_KAYIT_MANIPULASYON.md, deneme: 0, donem: "2016-06..2026-11", not: "yeni secim kurali degil; evren tanimina (fon krizi/SPK yaptirim) duyarlilik"}
   # --- 07.12.2026 (paket83) ---
   - {id: ORAN_GOLGE, on_kayit: ON_KAYIT_ORAN_GOLGE.md, bekleyen: 1, not: "yeni soru degil; ORAN_KURALI modelinin canli golge kapisi (>= 120 islem gunu); TASLAK, onay Altug'da"}
-  - {id: CIKIS, on_kayit: ON_KAYIT_CIKIS.md, deneme: 0, not: "TASLAK; iki soru yuvasi doluyken acilmaz. Yalniz olcut secimini (mutlak/nakde gore) veri oncesi sabitler"}
+  - {id: CIKIS, on_kayit: ON_KAYIT_CIKIS.md, deneme: 0, not: "TASLAK (08.12: H10D yuvasi bosaldi, onay Altug da). Yeni kurallar + IRE kohortu (ACIL_CIK, POZ_AZALT, IC_STOP) ayri olculur"}

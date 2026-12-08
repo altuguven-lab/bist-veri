@@ -123,6 +123,12 @@ SEKTOR = {
     "TRMET": "Madencilik", "TRALT": "Madencilik",
     "TTKOM": "Iletisim", "TCELL": "Iletisim", "AEFES": "Icecek", "ENKAI": "Insaat", "EKGYO": "GYO",
 }
+def rejim_degeri(s):
+    """08.12 (paket91): karar bari rejimi (rejim0, V163.3+) varsa o; yoksa eski 1-bar gecikmeli 'rejim'."""
+    r0 = s.get("rejim0")
+    return r0 if r0 not in (None, "", "NaN") else s.get("rejim")
+
+
 ALANLAR = ["fiyat", "skor", "kgs", "stop", "rejim", "relvol", "v112n", "v112wr", "p3ozet", "pozsebep",
            "schemaVersion", "eventId", "carrierLagBars"]
 
@@ -286,7 +292,7 @@ def olaylari_kur(alarmlar, fiyatlar, xu):
         yon = YON.get(tur, "BELIRSIZ")
         r = {"sembol": kod, "sinyal": tur, "sinif": SINIF.get(tur, "TANIMSIZ"), "yon": yon,
              "zaman_utc": s["zaman_utc"], "taban_gun": str(g0.date()),
-             "rejim_alani": s.get("rejim"), "donem": "KRIZ_SONRASI" if g0 > kriz else "KRIZ_ONCESI",
+             "rejim_alani": rejim_degeri(s), "donem": "KRIZ_SONRASI" if g0 > kriz else "KRIZ_ONCESI",
              "relvol": f(s.get("relvol")), "skor": f(s.get("skor")), "kgs": f(s.get("kgs")),
              # 11.11 EKI: V163.1 alanlari (eski kayitlarda bos) + seans dilimi
              "seans": seans_dilimi(s["_t_utc"]), "schemaVersion": s.get("schemaVersion"),
