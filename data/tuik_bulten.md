@@ -1,6 +1,6 @@
 # TÜİK haber bültenleri
 
-Üretim: 2026-12-07 23:52 TR · liste: HATA · içerik: LISTE_YOK
+Üretim: 2026-12-08 03:51 TR · liste: HATA · içerik: LISTE_YOK
 
 Kaynak: www.tuik.gov.tr ana sayfa bülten listesi ve veriportali.tuik.gov.tr bülten sayfaları (birincil). Salt veri, tavsiye değildir.
 
