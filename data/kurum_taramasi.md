@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-08 13:45
+# Kurum taramasi - 2026-12-08 15:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -10,7 +10,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-11-27 | 0 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 3 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-04 | 4 |
-| KAP arsivi | **OK** | 2026-12-08 | 55 kurum bildirimi |
+| KAP arsivi | **OK** | 2026-12-08 | 56 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -35,6 +35,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## KAP: kurum bildirimleri (SPK, BIST, Takasbank, MKK, KAP)
 
+- 08.12.2026 12:20:56 BORSA İSTANBUL A.Ş. - [Endekslerde Kullanılan Fiili Dolaşımdaki Pay Oranı Değişiklikleri](https://www.kap.org.tr/tr/Bildirim/1708381) 
 - 08.12.2026 08:45:57 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708107) Yatırım Fonlarına İlişkin Rehberin 9.8. maddesi gereğince yapılan açıklama
 - 08.12.2026 08:45:44 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708105) Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama
 - **[KRITIK]** 07.12.2026 18:25:49 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708036) Pay Piyasasında Volatilite Bazlı Tedbir Sistemi
@@ -74,10 +75,10 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - **[KRITIK]** 02.12.2026 17:42:18 BORSA İSTANBUL A.Ş. - [İşlem İptali](https://www.kap.org.tr/tr/Bildirim/1705551) BAP İşlem İptali
 - 02.12.2026 17:26:04 MERKEZİ KAYIT KURULUŞU A.Ş. - [Merkezi Kayıt Kuruluşu A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1705520) Gerçekleşmeyen İtfa/Kupon/Getiri Ödemesi
 - 02.12.2026 16:36:10 MERKEZİ KAYIT KURULUŞU A.Ş. - [Borsada İşlem Gören Tipe Dönüşüm Duyurusu](https://www.kap.org.tr/tr/Bildirim/1705392) DÖNÜŞÜM
-- 02.12.2026 09:03:22 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1704917) Yatırım Fonlarına İlişkin Rehberin 9.8. maddesi gereğince yapılan açıklama
 
 ## Izleme listesi eslesmeleri
 
+- 08.12.2026 12:20:56 BORSA İSTANBUL A.Ş. - [Endekslerde Kullanılan Fiili Dolaşımdaki Pay Oranı Değişiklikleri](https://www.kap.org.tr/tr/Bildirim/1708381) eslesen: fiili dolaşım
 - 07.12.2026 18:23:45 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708031) eslesen: ANELE
 - 07.12.2026 17:24:40 İSTANBUL TAKAS VE SAKLAMA BANKASI A - [Temerrüt İşlemi](https://www.kap.org.tr/tr/Bildirim/1707843) eslesen: OZATD
 - 07.12.2026 17:15:59 SELÇUK ECZA DEPOSU TİCARET VE SANAY - [İhraç Tavanına İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1707811) eslesen: SELEC
@@ -97,12 +98,11 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 03.12.2026 08:50:09 ODİNE SOLUTİONS TEKNOLOJİ TİCARET V - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1705738) eslesen: ODINE
 - 02.12.2026 19:12:07 KATILIMEVİM TASARRUF FİNANSMAN A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1705665) eslesen: KTLEV
 - 02.12.2026 18:49:59 BORSA İSTANBUL A.Ş. - [BIST Pay Endeksleri](https://www.kap.org.tr/tr/Bildirim/1705654) eslesen: SELEC
-- 02.12.2026 18:21:43 TUKAŞ GIDA SANAYİ VE TİCARET A.Ş. - [Payların Geri Alınmasına İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1705614) eslesen: TUKAS
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
 - ANELE: 12-01: 1, 12-02: 5, 12-03: 1, 12-04: 1, 12-07: 3, 12-08: 2
-- DSTKF: 12-01: 1, 12-02: 2, 12-03: 1, 12-04: 4, 12-07: 7, 12-08: 3
+- DSTKF: 12-01: 1, 12-02: 2, 12-03: 1, 12-04: 4, 12-07: 7, 12-08: 5
 - IEYHO: 12-01: 4, 12-02: 1, 12-03: 2, 12-04: 2, 12-07: 3, 12-08: 1
 - KTLEV: 12-01: 1, 12-02: 1, 12-03: 1, 12-04: 1, 12-07: 3
 - ODINE: 12-01: 1, 12-03: 1, 12-04: 2, 12-07: 1, 12-08: 1
