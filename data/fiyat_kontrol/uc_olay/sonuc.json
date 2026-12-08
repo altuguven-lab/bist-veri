@@ -1,13 +1,16 @@
 {
- "uretim_utc": "2026-12-08T06:18:27.176752+00:00",
- "saglayici": "yerel",
+ "uretim_utc": "2026-12-08T06:23:58.167451+00:00",
+ "saglayici": "yfinance",
  "olay": 50,
  "bolum": 28,
  "dusus_olay": 16,
  "yukselis_olay": 34,
  "sinif_olay": {
-  "FIYAT_YOK": 49,
-  "FON_KRIZI_COKUSU (fiyat yolu bekleniyor)": 1
+  "TAVAN_SERISI": 16,
+  "GERCEK_HAREKET": 17,
+  "TABAN_SERISI": 15,
+  "FON_KRIZI_COKUSU": 1,
+  "VERI_SUPHELI": 1
  },
  "bolumler": [
   {
@@ -17,7 +20,7 @@
    "olay": 1,
    "yon": "YUKSELIS",
    "siniflar": [
-    "FIYAT_YOK"
+    "TAVAN_SERISI"
    ],
    "fon_krizi_listesi": true,
    "kap": {
@@ -69,7 +72,7 @@
    "olay": 1,
    "yon": "YUKSELIS",
    "siniflar": [
-    "FIYAT_YOK"
+    "GERCEK_HAREKET"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -88,7 +91,7 @@
    "olay": 2,
    "yon": "DUSUS",
    "siniflar": [
-    "FIYAT_YOK"
+    "TABAN_SERISI"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -113,7 +116,7 @@
    "olay": 1,
    "yon": "YUKSELIS",
    "siniflar": [
-    "FIYAT_YOK"
+    "GERCEK_HAREKET"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -130,7 +133,7 @@
    "olay": 1,
    "yon": "DUSUS",
    "siniflar": [
-    "FON_KRIZI_COKUSU (fiyat yolu bekleniyor)"
+    "FON_KRIZI_COKUSU"
    ],
    "fon_krizi_listesi": true,
    "kap": {
@@ -171,7 +174,7 @@
    "olay": 1,
    "yon": "YUKSELIS",
    "siniflar": [
-    "FIYAT_YOK"
+    "GERCEK_HAREKET"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -194,7 +197,7 @@
    "olay": 1,
    "yon": "YUKSELIS",
    "siniflar": [
-    "FIYAT_YOK"
+    "GERCEK_HAREKET"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -221,7 +224,7 @@
    "olay": 1,
    "yon": "YUKSELIS",
    "siniflar": [
-    "FIYAT_YOK"
+    "GERCEK_HAREKET"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -248,7 +251,8 @@
    "olay": 4,
    "yon": "YUKSELIS",
    "siniflar": [
-    "FIYAT_YOK"
+    "GERCEK_HAREKET",
+    "TAVAN_SERISI"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -267,7 +271,7 @@
    "olay": 1,
    "yon": "YUKSELIS",
    "siniflar": [
-    "FIYAT_YOK"
+    "GERCEK_HAREKET"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -289,7 +293,7 @@
    "olay": 1,
    "yon": "YUKSELIS",
    "siniflar": [
-    "FIYAT_YOK"
+    "GERCEK_HAREKET"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -317,7 +321,7 @@
    "olay": 2,
    "yon": "YUKSELIS",
    "siniflar": [
-    "FIYAT_YOK"
+    "TAVAN_SERISI"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -340,7 +344,7 @@
    "olay": 1,
    "yon": "YUKSELIS",
    "siniflar": [
-    "FIYAT_YOK"
+    "GERCEK_HAREKET"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -361,7 +365,7 @@
    "olay": 1,
    "yon": "YUKSELIS",
    "siniflar": [
-    "FIYAT_YOK"
+    "TAVAN_SERISI"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -380,7 +384,7 @@
    "olay": 1,
    "yon": "YUKSELIS",
    "siniflar": [
-    "FIYAT_YOK"
+    "TAVAN_SERISI"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -403,7 +407,8 @@
    "olay": 3,
    "yon": "YUKSELIS",
    "siniflar": [
-    "FIYAT_YOK"
+    "GERCEK_HAREKET",
+    "VERI_SUPHELI"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -431,7 +436,7 @@
    "olay": 2,
    "yon": "DUSUS",
    "siniflar": [
-    "FIYAT_YOK"
+    "TABAN_SERISI"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -454,7 +459,7 @@
    "olay": 2,
    "yon": "YUKSELIS",
    "siniflar": [
-    "FIYAT_YOK"
+    "GERCEK_HAREKET"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -478,7 +483,7 @@
    "olay": 1,
    "yon": "YUKSELIS",
    "siniflar": [
-    "FIYAT_YOK"
+    "TAVAN_SERISI"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -518,7 +523,7 @@
    "olay": 1,
    "yon": "YUKSELIS",
    "siniflar": [
-    "FIYAT_YOK"
+    "TAVAN_SERISI"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -539,7 +544,7 @@
    "olay": 1,
    "yon": "YUKSELIS",
    "siniflar": [
-    "FIYAT_YOK"
+    "TAVAN_SERISI"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -558,7 +563,7 @@
    "olay": 2,
    "yon": "YUKSELIS",
    "siniflar": [
-    "FIYAT_YOK"
+    "TAVAN_SERISI"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -582,7 +587,7 @@
    "olay": 1,
    "yon": "YUKSELIS",
    "siniflar": [
-    "FIYAT_YOK"
+    "GERCEK_HAREKET"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -602,7 +607,8 @@
    "olay": 2,
    "yon": "YUKSELIS",
    "siniflar": [
-    "FIYAT_YOK"
+    "GERCEK_HAREKET",
+    "TAVAN_SERISI"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -621,7 +627,7 @@
    "olay": 1,
    "yon": "YUKSELIS",
    "siniflar": [
-    "FIYAT_YOK"
+    "GERCEK_HAREKET"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -638,7 +644,7 @@
    "olay": 10,
    "yon": "DUSUS",
    "siniflar": [
-    "FIYAT_YOK"
+    "TABAN_SERISI"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -663,7 +669,7 @@
    "olay": 3,
    "yon": "YUKSELIS",
    "siniflar": [
-    "FIYAT_YOK"
+    "TAVAN_SERISI"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -686,7 +692,7 @@
    "olay": 1,
    "yon": "DUSUS",
    "siniflar": [
-    "FIYAT_YOK"
+    "TABAN_SERISI"
    ],
    "fon_krizi_listesi": false,
    "kap": {
@@ -705,8 +711,18 @@
    "h10e": 42.15142821105104,
    "bolum": "ANELE 2026-11-05",
    "fon_krizi_listesi": true,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2026-11-05",
+   "yahoo_getiri": 107.241,
+   "fark_puan": 0.0,
+   "tavan_gun": 9,
+   "taban_gun": 1,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TAVAN_SERISI"
   },
   {
    "tarih": "2025-12-03",
@@ -715,8 +731,18 @@
    "h10e": 54.74473001203464,
    "bolum": "ARMGD 2025-12-03",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2025-12-03",
+   "yahoo_getiri": 54.571,
+   "fark_puan": 0.0,
+   "tavan_gun": 2,
+   "taban_gun": 0,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 9.95,
+   "sinif": "GERCEK_HAREKET"
   },
   {
    "tarih": "2026-09-17",
@@ -725,8 +751,24 @@
    "h10e": -30.187207270934632,
    "bolum": "CRDFA 2026-09-17",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2026-09-17",
+   "yahoo_getiri": -61.037,
+   "fark_puan": 0.0,
+   "tavan_gun": 0,
+   "taban_gun": 10,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [
+    [
+     "2026-09-30",
+     7.29,
+     -0.0
+    ]
+   ],
+   "en_buyuk_gun": 9.99,
+   "sinif": "TABAN_SERISI"
   },
   {
    "tarih": "2026-09-18",
@@ -735,8 +777,24 @@
    "h10e": -28.55266395926977,
    "bolum": "CRDFA 2026-09-17",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2026-09-18",
+   "yahoo_getiri": -52.435,
+   "fark_puan": 0.0,
+   "tavan_gun": 1,
+   "taban_gun": 9,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [
+    [
+     "2026-09-30",
+     7.29,
+     -0.0
+    ]
+   ],
+   "en_buyuk_gun": 9.99,
+   "sinif": "TABAN_SERISI"
   },
   {
    "tarih": "2026-03-31",
@@ -745,8 +803,18 @@
    "h10e": 69.18786964831212,
    "bolum": "DGNMO 2026-03-31",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2026-03-31",
+   "yahoo_getiri": 71.268,
+   "fark_puan": 0.0,
+   "tavan_gun": 4,
+   "taban_gun": 0,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 9.95,
+   "sinif": "GERCEK_HAREKET"
   },
   {
    "tarih": "2026-10-08",
@@ -755,8 +823,18 @@
    "h10e": -57.71296503155136,
    "bolum": "DSTKF 2026-10-08",
    "fon_krizi_listesi": true,
-   "fiyat": "yok",
-   "sinif": "FON_KRIZI_COKUSU (fiyat yolu bekleniyor)"
+   "fiyat": "ok",
+   "giris": "2026-10-08",
+   "yahoo_getiri": -61.14,
+   "fark_puan": 0.0,
+   "tavan_gun": 0,
+   "taban_gun": 10,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 9.99,
+   "sinif": "FON_KRIZI_COKUSU"
   },
   {
    "tarih": "2026-09-30",
@@ -765,8 +843,24 @@
    "h10e": NaN,
    "bolum": "EKIM 2026-09-30",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2026-09-30",
+   "yahoo_getiri": 54.43,
+   "fark_puan": 0.0,
+   "tavan_gun": 3,
+   "taban_gun": 1,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [
+    [
+     "2026-09-30",
+     11.45,
+     -0.0
+    ]
+   ],
+   "en_buyuk_gun": 10.0,
+   "sinif": "GERCEK_HAREKET"
   },
   {
    "tarih": "2025-05-02",
@@ -775,8 +869,18 @@
    "h10e": NaN,
    "bolum": "ENDAE 2025-05-02",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2025-05-02",
+   "yahoo_getiri": 50.501,
+   "fark_puan": 0.0,
+   "tavan_gun": 2,
+   "taban_gun": 0,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 9.97,
+   "sinif": "GERCEK_HAREKET"
   },
   {
    "tarih": "2023-07-05",
@@ -785,8 +889,18 @@
    "h10e": NaN,
    "bolum": "EUPWR 2023-07-05",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2023-07-05",
+   "yahoo_getiri": 55.186,
+   "fark_puan": 0.0,
+   "tavan_gun": 3,
+   "taban_gun": 0,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "GERCEK_HAREKET"
   },
   {
    "tarih": "2025-09-22",
@@ -795,8 +909,18 @@
    "h10e": 64.09550873959536,
    "bolum": "GMTAS 2025-09-22",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2025-09-22",
+   "yahoo_getiri": 53.292,
+   "fark_puan": 0.0,
+   "tavan_gun": 2,
+   "taban_gun": 0,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "GERCEK_HAREKET"
   },
   {
    "tarih": "2025-09-25",
@@ -805,8 +929,18 @@
    "h10e": 52.0453318739204,
    "bolum": "GMTAS 2025-09-22",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2025-09-25",
+   "yahoo_getiri": 57.857,
+   "fark_puan": 0.0,
+   "tavan_gun": 4,
+   "taban_gun": 1,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "GERCEK_HAREKET"
   },
   {
    "tarih": "2025-09-26",
@@ -815,8 +949,18 @@
    "h10e": 77.34124516615128,
    "bolum": "GMTAS 2025-09-22",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2025-09-26",
+   "yahoo_getiri": 74.527,
+   "fark_puan": 0.0,
+   "tavan_gun": 5,
+   "taban_gun": 1,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TAVAN_SERISI"
   },
   {
    "tarih": "2025-09-29",
@@ -825,8 +969,18 @@
    "h10e": 48.52803957258893,
    "bolum": "GMTAS 2025-09-22",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2025-09-29",
+   "yahoo_getiri": 58.581,
+   "fark_puan": 0.0,
+   "tavan_gun": 5,
+   "taban_gun": 1,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TAVAN_SERISI"
   },
   {
    "tarih": "2026-04-10",
@@ -835,8 +989,18 @@
    "h10e": 60.02101652736903,
    "bolum": "GMTAS 2026-04-10",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2026-04-10",
+   "yahoo_getiri": 70.0,
+   "fark_puan": 0.0,
+   "tavan_gun": 1,
+   "taban_gun": 0,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 9.98,
+   "sinif": "GERCEK_HAREKET"
   },
   {
    "tarih": "2025-03-03",
@@ -845,8 +1009,18 @@
    "h10e": 48.496954850977176,
    "bolum": "GRTHO 2025-03-03",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2025-03-03",
+   "yahoo_getiri": 50.318,
+   "fark_puan": 0.0,
+   "tavan_gun": 0,
+   "taban_gun": 0,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 9.42,
+   "sinif": "GERCEK_HAREKET"
   },
   {
    "tarih": "2025-11-26",
@@ -855,8 +1029,18 @@
    "h10e": 34.22847376551287,
    "bolum": "GZNMI 2025-11-26",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2025-11-26",
+   "yahoo_getiri": 56.821,
+   "fark_puan": 0.0,
+   "tavan_gun": 5,
+   "taban_gun": 1,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TAVAN_SERISI"
   },
   {
    "tarih": "2025-11-27",
@@ -865,8 +1049,18 @@
    "h10e": 51.11896314804697,
    "bolum": "GZNMI 2025-11-26",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2025-11-27",
+   "yahoo_getiri": 59.365,
+   "fark_puan": 0.0,
+   "tavan_gun": 5,
+   "taban_gun": 1,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 9.99,
+   "sinif": "TAVAN_SERISI"
   },
   {
    "tarih": "2026-05-12",
@@ -875,8 +1069,18 @@
    "h10e": 59.63338343353149,
    "bolum": "ICBCT 2026-05-12",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2026-05-12",
+   "yahoo_getiri": 51.515,
+   "fark_puan": 0.0,
+   "tavan_gun": 4,
+   "taban_gun": 0,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 9.99,
+   "sinif": "GERCEK_HAREKET"
   },
   {
    "tarih": "2024-02-22",
@@ -885,8 +1089,18 @@
    "h10e": 78.01898548185822,
    "bolum": "KERVN 2024-02-22",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2024-02-22",
+   "yahoo_getiri": 81.944,
+   "fark_puan": 0.0,
+   "tavan_gun": 5,
+   "taban_gun": 1,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TAVAN_SERISI"
   },
   {
    "tarih": "2025-05-08",
@@ -895,8 +1109,18 @@
    "h10e": 65.89148919341876,
    "bolum": "KLRHO 2025-05-08",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2025-05-08",
+   "yahoo_getiri": 74.027,
+   "fark_puan": 0.0,
+   "tavan_gun": 7,
+   "taban_gun": 0,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.18,
+   "sinif": "TAVAN_SERISI"
   },
   {
    "tarih": "2024-03-29",
@@ -905,8 +1129,18 @@
    "h10e": 95.2609191503527,
    "bolum": "KSTUR 2024-03-29",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2024-03-29",
+   "yahoo_getiri": 94.059,
+   "fark_puan": 0.99,
+   "tavan_gun": 4,
+   "taban_gun": 0,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "GERCEK_HAREKET"
   },
   {
    "tarih": "2024-04-01",
@@ -915,8 +1149,18 @@
    "h10e": 57.094222666192486,
    "bolum": "KSTUR 2024-03-29",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2024-04-01",
+   "yahoo_getiri": 62.003,
+   "fark_puan": -0.25,
+   "tavan_gun": 3,
+   "taban_gun": 0,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "GERCEK_HAREKET"
   },
   {
    "tarih": "2024-04-02",
@@ -925,8 +1169,18 @@
    "h10e": 30.53358139388501,
    "bolum": "KSTUR 2024-03-29",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2024-04-02",
+   "yahoo_getiri": 46.774,
+   "fark_puan": -11.05,
+   "tavan_gun": 3,
+   "taban_gun": 0,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "VERI_SUPHELI"
   },
   {
    "tarih": "2026-09-29",
@@ -935,8 +1189,24 @@
    "h10e": -24.0315746987325,
    "bolum": "KUYAS 2026-09-29",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2026-09-29",
+   "yahoo_getiri": -59.524,
+   "fark_puan": 0.0,
+   "tavan_gun": 0,
+   "taban_gun": 9,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [
+    [
+     "2026-09-30",
+     26.82,
+     -0.0
+    ]
+   ],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TABAN_SERISI"
   },
   {
    "tarih": "2026-09-30",
@@ -945,8 +1215,24 @@
    "h10e": -23.043067455081665,
    "bolum": "KUYAS 2026-09-29",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2026-09-30",
+   "yahoo_getiri": -57.196,
+   "fark_puan": 0.0,
+   "tavan_gun": 0,
+   "taban_gun": 9,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [
+    [
+     "2026-09-30",
+     26.82,
+     -0.0
+    ]
+   ],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TABAN_SERISI"
   },
   {
    "tarih": "2025-10-16",
@@ -955,8 +1241,18 @@
    "h10e": 56.07601442487739,
    "bolum": "LYDYE 2025-10-16",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2025-10-16",
+   "yahoo_getiri": 55.813,
+   "fark_puan": 0.0,
+   "tavan_gun": 3,
+   "taban_gun": 0,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "GERCEK_HAREKET"
   },
   {
    "tarih": "2025-10-17",
@@ -965,8 +1261,18 @@
    "h10e": 61.153033323953466,
    "bolum": "LYDYE 2025-10-16",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2025-10-17",
+   "yahoo_getiri": 61.774,
+   "fark_puan": 0.0,
+   "tavan_gun": 3,
+   "taban_gun": 0,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "GERCEK_HAREKET"
   },
   {
    "tarih": "2026-10-30",
@@ -975,8 +1281,18 @@
    "h10e": 48.36149342374379,
    "bolum": "MANAS 2026-10-30",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2026-10-30",
+   "yahoo_getiri": 56.522,
+   "fark_puan": 0.0,
+   "tavan_gun": 6,
+   "taban_gun": 2,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 9.87,
+   "sinif": "TAVAN_SERISI"
   },
   {
    "tarih": "2023-10-04",
@@ -985,8 +1301,18 @@
    "h10e": 95.65232312957788,
    "bolum": "MRSHL 2023-10-04",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2023-10-04",
+   "yahoo_getiri": 85.489,
+   "fark_puan": 0.0,
+   "tavan_gun": 8,
+   "taban_gun": 1,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TAVAN_SERISI"
   },
   {
    "tarih": "2023-09-12",
@@ -995,8 +1321,18 @@
    "h10e": 53.399817554386416,
    "bolum": "NUHCM 2023-09-12",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2023-09-12",
+   "yahoo_getiri": 56.0,
+   "fark_puan": 0.0,
+   "tavan_gun": 5,
+   "taban_gun": 0,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TAVAN_SERISI"
   },
   {
    "tarih": "2023-07-03",
@@ -1005,8 +1341,18 @@
    "h10e": 48.704696807722826,
    "bolum": "OYAYO 2023-07-03",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2023-07-03",
+   "yahoo_getiri": 63.675,
+   "fark_puan": 0.0,
+   "tavan_gun": 6,
+   "taban_gun": 0,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TAVAN_SERISI"
   },
   {
    "tarih": "2023-07-04",
@@ -1015,8 +1361,18 @@
    "h10e": 57.86127382974204,
    "bolum": "OYAYO 2023-07-03",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2023-07-04",
+   "yahoo_getiri": 61.627,
+   "fark_puan": 0.0,
+   "tavan_gun": 6,
+   "taban_gun": 0,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TAVAN_SERISI"
   },
   {
    "tarih": "2023-07-17",
@@ -1025,8 +1381,18 @@
    "h10e": 9.82703812212022,
    "bolum": "POLTK 2023-07-17",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2023-07-17",
+   "yahoo_getiri": 57.875,
+   "fark_puan": 0.0,
+   "tavan_gun": 2,
+   "taban_gun": 0,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "GERCEK_HAREKET"
   },
   {
    "tarih": "2023-09-29",
@@ -1035,8 +1401,18 @@
    "h10e": 60.65197016771543,
    "bolum": "POLTK 2023-09-29",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2023-09-29",
+   "yahoo_getiri": 56.956,
+   "fark_puan": 0.0,
+   "tavan_gun": 4,
+   "taban_gun": 0,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "GERCEK_HAREKET"
   },
   {
    "tarih": "2023-10-02",
@@ -1045,8 +1421,18 @@
    "h10e": 67.46193095487224,
    "bolum": "POLTK 2023-09-29",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2023-10-02",
+   "yahoo_getiri": 65.368,
+   "fark_puan": 0.0,
+   "tavan_gun": 5,
+   "taban_gun": 0,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TAVAN_SERISI"
   },
   {
    "tarih": "2023-11-10",
@@ -1055,8 +1441,18 @@
    "h10e": 51.56140641590131,
    "bolum": "POLTK 2023-11-10",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2023-11-10",
+   "yahoo_getiri": 54.621,
+   "fark_puan": 0.0,
+   "tavan_gun": 3,
+   "taban_gun": 0,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 9.99,
+   "sinif": "GERCEK_HAREKET"
   },
   {
    "tarih": "2026-10-09",
@@ -1065,8 +1461,18 @@
    "h10e": -19.554147133935253,
    "bolum": "RALYH 2026-10-09",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2026-10-09",
+   "yahoo_getiri": -56.867,
+   "fark_puan": 0.0,
+   "tavan_gun": 0,
+   "taban_gun": 9,
+   "marj_disi": [],
+   "sifir_hacim_gun": 1,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TABAN_SERISI"
   },
   {
    "tarih": "2026-10-12",
@@ -1075,8 +1481,18 @@
    "h10e": -18.815141970758333,
    "bolum": "RALYH 2026-10-09",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2026-10-12",
+   "yahoo_getiri": -56.868,
+   "fark_puan": 0.0,
+   "tavan_gun": 0,
+   "taban_gun": 9,
+   "marj_disi": [],
+   "sifir_hacim_gun": 1,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TABAN_SERISI"
   },
   {
    "tarih": "2026-10-13",
@@ -1085,8 +1501,18 @@
    "h10e": -12.337474484917053,
    "bolum": "RALYH 2026-10-09",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2026-10-13",
+   "yahoo_getiri": -56.846,
+   "fark_puan": 0.0,
+   "tavan_gun": 0,
+   "taban_gun": 9,
+   "marj_disi": [],
+   "sifir_hacim_gun": 1,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TABAN_SERISI"
   },
   {
    "tarih": "2026-10-14",
@@ -1095,8 +1521,18 @@
    "h10e": 0.2556904461962048,
    "bolum": "RALYH 2026-10-09",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2026-10-14",
+   "yahoo_getiri": -56.865,
+   "fark_puan": 0.0,
+   "tavan_gun": 0,
+   "taban_gun": 9,
+   "marj_disi": [],
+   "sifir_hacim_gun": 1,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TABAN_SERISI"
   },
   {
    "tarih": "2026-10-15",
@@ -1105,8 +1541,18 @@
    "h10e": -9.630089273384876,
    "bolum": "RALYH 2026-10-09",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2026-10-15",
+   "yahoo_getiri": -56.845,
+   "fark_puan": 0.0,
+   "tavan_gun": 0,
+   "taban_gun": 9,
+   "marj_disi": [],
+   "sifir_hacim_gun": 1,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TABAN_SERISI"
   },
   {
    "tarih": "2026-10-16",
@@ -1115,8 +1561,18 @@
    "h10e": -1.1934279432448491,
    "bolum": "RALYH 2026-10-09",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2026-10-19",
+   "yahoo_getiri": -56.841,
+   "fark_puan": 0.0,
+   "tavan_gun": 0,
+   "taban_gun": 9,
+   "marj_disi": [],
+   "sifir_hacim_gun": 1,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TABAN_SERISI"
   },
   {
    "tarih": "2026-10-19",
@@ -1125,8 +1581,18 @@
    "h10e": -1.1934279432448491,
    "bolum": "RALYH 2026-10-09",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2026-10-19",
+   "yahoo_getiri": -56.841,
+   "fark_puan": 0.0,
+   "tavan_gun": 0,
+   "taban_gun": 9,
+   "marj_disi": [],
+   "sifir_hacim_gun": 1,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TABAN_SERISI"
   },
   {
    "tarih": "2026-10-20",
@@ -1135,8 +1601,18 @@
    "h10e": -9.054413269718005,
    "bolum": "RALYH 2026-10-09",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2026-10-20",
+   "yahoo_getiri": -61.157,
+   "fark_puan": 0.0,
+   "tavan_gun": 0,
+   "taban_gun": 9,
+   "marj_disi": [],
+   "sifir_hacim_gun": 1,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TABAN_SERISI"
   },
   {
    "tarih": "2026-10-21",
@@ -1145,8 +1621,18 @@
    "h10e": -13.239426334894446,
    "bolum": "RALYH 2026-10-09",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2026-10-21",
+   "yahoo_getiri": -61.142,
+   "fark_puan": 0.0,
+   "tavan_gun": 0,
+   "taban_gun": 10,
+   "marj_disi": [],
+   "sifir_hacim_gun": 1,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TABAN_SERISI"
   },
   {
    "tarih": "2026-10-22",
@@ -1155,8 +1641,18 @@
    "h10e": -45.15436861503737,
    "bolum": "RALYH 2026-10-09",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2026-10-22",
+   "yahoo_getiri": -61.133,
+   "fark_puan": 0.0,
+   "tavan_gun": 0,
+   "taban_gun": 10,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TABAN_SERISI"
   },
   {
    "tarih": "2023-11-16",
@@ -1165,8 +1661,18 @@
    "h10e": 110.77955339571832,
    "bolum": "SAMAT 2023-11-16",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2023-11-16",
+   "yahoo_getiri": 116.241,
+   "fark_puan": 0.0,
+   "tavan_gun": 7,
+   "taban_gun": 0,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TAVAN_SERISI"
   },
   {
    "tarih": "2023-11-17",
@@ -1175,8 +1681,18 @@
    "h10e": 125.72512761846464,
    "bolum": "SAMAT 2023-11-16",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2023-11-17",
+   "yahoo_getiri": 130.291,
+   "fark_puan": 0.0,
+   "tavan_gun": 8,
+   "taban_gun": 0,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TAVAN_SERISI"
   },
   {
    "tarih": "2023-11-20",
@@ -1185,8 +1701,18 @@
    "h10e": 133.1616976940697,
    "bolum": "SAMAT 2023-11-16",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2023-11-20",
+   "yahoo_getiri": 137.694,
+   "fark_puan": 0.0,
+   "tavan_gun": 9,
+   "taban_gun": 0,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TAVAN_SERISI"
   },
   {
    "tarih": "2026-09-17",
@@ -1195,8 +1721,24 @@
    "h10e": -6.993046973225376,
    "bolum": "SVGYO 2026-09-17",
    "fon_krizi_listesi": false,
-   "fiyat": "yok",
-   "sinif": "FIYAT_YOK"
+   "fiyat": "ok",
+   "giris": "2026-09-17",
+   "yahoo_getiri": -61.032,
+   "fark_puan": 0.0,
+   "tavan_gun": 0,
+   "taban_gun": 10,
+   "marj_disi": [],
+   "sifir_hacim_gun": 0,
+   "bolunme": {},
+   "resmi_capraz": [
+    [
+     "2026-09-30",
+     4.91,
+     -0.0
+    ]
+   ],
+   "en_buyuk_gun": 10.0,
+   "sinif": "TABAN_SERISI"
   }
  ],
  "not": "KAP konulari yalniz konu basligi ve sayidir; metin kopyalanmaz. Yerel kosuda fiyat yolu yoktur (FIYAT_YOK)."
