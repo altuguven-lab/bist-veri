@@ -36,7 +36,7 @@ P2 ön kaydı (`ON_KAYIT_PORTFOY_KIYAS.md`, Aşama B) hükmü en az 120 işlem g
 
 | # | Ölçüt | Eşik |
 |---|---|---|
-| T1 | Kapsama | Listedeki her sembolde ≥ 8 "ikisi var" tam seans; "gölge eksik" = 0; kurulmamış sembol = 0; **açıklanmamış "ikisi eksik" = 0**. "İkisi eksik" gün sayılmaz; geçiş için ya `config/golge_kurulum.yml` `istisnalar` listesinde gerekçesiyle açıklanır ya da yerine yeni tam seans beklenir. "Canlı eksik" raporlanır (canlı/TradingView sorunu) |
+| T1 | Kapsama | Listedeki her sembolde ≥ 8 "ikisi var" tam seans; "gölge eksik" = 0; kurulmamış sembol = 0; **açıklanmamış "ikisi eksik" = 0**. "İkisi eksik" gün tam seans sayılmaz ve **birikimli kayıtta kalır**. Yeni tam seanslar 8 seans hedefine katkı verir ama eski açığı kapatmaz. Açığı **yalnız** `config/golge_kurulum.yml` `istisnalar` listesine gerekçesiyle yazılmış istisna kapatır. Gerekçe yazılamıyorsa geçiş yapılmaz. "Canlı eksik" raporlanır (canlı/TradingView sorunu) |
 | T2 | Derleme ve çalışma | Derleme hatası yok; `request.security` ≤ 40; çalışma zamanı hatası yok; TradingView senaryo denetimi (aşağıda) tamam |
 | T3 | Ek alan bütünlüğü | Ortak seanslardaki gölge kayıtlarında `bar_kapanis_utc`, `stop0`, `rejim0`, `pozsebep0`, `risk_tel` eksik = 0; telemetrisiz GUNLUK_OZET = 0 |
 | T4a | Gerçek pozisyonda risk kaybı | `gercek_kayip` toplamı = 0 **ve** `gercek_bekleyen` toplamı = 0. Gerçek pozisyon bilgisi olayın başladığı barda saklanır, söndüğü barda değil. "Bekleyen" seans sonunda hâlâ bildirilmemiş olaydır |
