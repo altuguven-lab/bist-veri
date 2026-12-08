@@ -1,9 +1,9 @@
 {
- "uretim_utc": "2026-12-07T16:57:35.908843+00:00",
- "uretim_tr": "2026-12-07 19:57",
+ "uretim_utc": "2026-12-08T05:28:56.642029+00:00",
+ "uretim_tr": "2026-12-08 08:28",
  "denetlenen_gun": "2026-12-07",
  "not": "Yalniz okur. Salt veri, tavsiye degildir.",
- "calisma_sayisi": 74,
+ "calisma_sayisi": 93,
  "cf_slotlari": [
   {
    "slot_utc": "05:00",
@@ -505,8 +505,8 @@
     "Aksam Denetimi"
    ],
    "baslangic_tr": "19:57",
-   "sonuc": "in_progress",
-   "durum": "CALISIYOR",
+   "sonuc": "success",
+   "durum": "OK",
    "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/47872723548"
   },
   {
@@ -516,7 +516,10 @@
    "workflow": [
     "H5 Alarm Filtresi"
    ],
-   "durum": "BEKLIYOR"
+   "baslangic_tr": "20:11",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/47875626877"
   },
   {
    "slot_utc": "17:30",
@@ -525,16 +528,24 @@
    "workflow": [
     "Konsensus Topla"
    ],
-   "durum": "BEKLIYOR"
+   "baslangic_tr": "20:31",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/47879704720"
   }
  ],
  "cf_ozet": {
-  "BEKLIYOR": 2,
-  "CALISIYOR": 1,
   "HATA": 3,
-  "OK": 38
+  "OK": 41
  },
  "basarisiz": [
+  {
+   "workflow": "Risk ve Saglik Paketi",
+   "event": "schedule",
+   "saat_tr": "23:04",
+   "adim": "saglik / Saglik kontrolu",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/47907161982"
+  },
   {
    "workflow": "Risk ve Saglik Paketi",
    "event": "repository_dispatch",
@@ -579,23 +590,39 @@
   }
  ],
  "schedule_ve_workflow_run": {
+  "Arastirma Akisi (schedule)": 1,
+  "BIST Veri Guncelleme (schedule)": 1,
+  "BIST100 Tarama (workflow_run)": 1,
+  "Bilanco Takvimi (schedule)": 1,
   "Deger Tarama (workflow_run)": 1,
+  "Endeks KAP Topla (schedule)": 1,
   "Faktor Portfoyu (schedule)": 1,
+  "Gunluk Gozlem Cetveli (schedule)": 1,
+  "H6 Golge Izleme (schedule)": 1,
   "Haber Akisi Guncelle (schedule)": 3,
   "KAP Bildirim Guncelle (schedule)": 1,
   "KAP Finansal Rapor Tarihleri (schedule)": 2,
-  "Makro Guncel Durum (workflow_run)": 2,
+  "KAP PDF Ozet (schedule)": 1,
+  "Kuresel Gosterge (schedule)": 1,
+  "Kurum Taramasi (schedule)": 1,
+  "Makro Guncel Durum (workflow_run)": 3,
   "Paket83 Olcum (workflow_run)": 1,
+  "Pazartesi Paketi (schedule)": 1,
+  "Risk ve Saglik Paketi (schedule)": 1,
+  "Sabah Veri Paketi (schedule)": 1,
+  "TCMB EVDS Veri (schedule)": 1,
   "TCMB EVDS Veri (workflow_run)": 1,
+  "TCMB Yayin Takibi (schedule)": 1,
   "Temel Veri Topla (schedule)": 1,
-  "Veri Arsivi Haber (schedule)": 2
+  "Veri Arsivi Haber (schedule)": 2,
+  "Yabanci Oran Arsiv (schedule)": 1
  },
  "kopru_commitleri": {
   "pipedream_tv_sinyal": 0,
   "cloudflare_tv_sinyal": 25,
   "cloudflare_kayit": 100,
   "piyasa_gunluk_cf": 1,
-  "toplam_commit": 99
+  "toplam_commit": 123
  },
  "gunluk_ozet_kapsama": {
   "durum": "TAM",
@@ -639,25 +666,12 @@
   "uyari": "7 gunden eski"
  },
  "hazirlik": {
-  "bayat_ya_da_yok": [
-   {
-    "dosya": "data/endeks_intraday.json",
-    "ad": "Endeks/kur (Yahoo)",
-    "uretim_tr": "2026-12-04 18:44",
-    "yas_saat": 73.2,
-    "izin_saat": 66,
-    "durum": "BAYAT"
-   }
-  ],
+  "bayat_ya_da_yok": [],
   "acik_celiskiler": [],
   "erisilemeyen": [
    {
-    "kaynak": "duzenleme takvimi kredili_ozkaynak_esnekligi_bitis",
-    "neden": "2026-12-31 - birincil kaynakla teyit edilmedi"
-   },
-   {
-    "kaynak": "duzenleme takvimi fon_portfoy_siniri_tam_uyum",
-    "neden": "2026-12-31 - birincil kaynakla teyit edilmedi"
+    "kaynak": "TÜİK takvimi (Actions)",
+    "neden": "durum KESIF (ayristirici kesif asamasinda)"
    }
   ],
   "hedef_fiyat_tuhaf": [
@@ -710,56 +724,6 @@
     "kapanis_tarihi": "2026-12-07",
     "oran": 2.3,
     "link": "https://hedeffiyat.com.tr/hedef-fiyat/t%C3%BCrkiye-sinai-kalkinma-bankasi-a%C5%9F-hedef-fiyat-2026-10778"
-   },
-   {
-    "sembol": "MGROS",
-    "kurum": "Garanti BBVA Yatırım",
-    "tarih": "2026-11-30",
-    "hedef_tl": 856.1,
-    "kapanis": 388.25,
-    "kapanis_tarihi": "2026-12-07",
-    "oran": 2.21,
-    "link": "https://hedeffiyat.com.tr/hedef-fiyat/migros-ticaret-a%C5%9F-hedef-fiyat-2026-12223"
-   },
-   {
-    "sembol": "SOKM",
-    "kurum": "Garanti BBVA Yatırım",
-    "tarih": "2026-11-30",
-    "hedef_tl": 90.0,
-    "kapanis": 35.48,
-    "kapanis_tarihi": "2026-12-07",
-    "oran": 2.54,
-    "link": "https://hedeffiyat.com.tr/hedef-fiyat/sok-marketler-ticaret-hedef-fiyat-2026-12221"
-   },
-   {
-    "sembol": "LMKDC",
-    "kurum": "Garanti BBVA Yatırım",
-    "tarih": "2026-11-30",
-    "hedef_tl": 56.0,
-    "kapanis": 19.53,
-    "kapanis_tarihi": "2026-12-07",
-    "oran": 2.87,
-    "link": "https://hedeffiyat.com.tr/hedef-fiyat/limak-dogu-anadolu-cimento-hedef-fiyat-2026-12217"
-   },
-   {
-    "sembol": "EKGYO",
-    "kurum": "Garanti BBVA Yatırım",
-    "tarih": "2026-11-30",
-    "hedef_tl": 42.0,
-    "kapanis": 15.08,
-    "kapanis_tarihi": "2026-12-07",
-    "oran": 2.79,
-    "link": "https://hedeffiyat.com.tr/hedef-fiyat/emlak-konut-gyo-hedef-fiyat-2026-12205"
-   },
-   {
-    "sembol": "RGYAS",
-    "kurum": "Garanti BBVA Yatırım",
-    "tarih": "2026-11-30",
-    "hedef_tl": 398.0,
-    "kapanis": 148.0,
-    "kapanis_tarihi": "2026-12-07",
-    "oran": 2.69,
-    "link": "https://hedeffiyat.com.tr/hedef-fiyat/r%C3%B6nesans-gayrimenkul-yatirim-a%C5%9F-hedef-fiyat-2026-12203"
    }
   ],
   "bilanco_son_tarihi_gecmis": []

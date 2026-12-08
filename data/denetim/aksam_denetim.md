@@ -1,16 +1,16 @@
-# Akşam denetimi — 2026-12-07 (üretim 2026-12-07 19:57 TR)
+# Akşam denetimi — 2026-12-07 (üretim 2026-12-08 08:28 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
-## (a) Cloudflare zamanlı tetikleri: {'BEKLIYOR': 2, 'CALISIYOR': 1, 'HATA': 3, 'OK': 38}
+## (a) Cloudflare zamanlı tetikleri: {'HATA': 3, 'OK': 41}
 
 - 09:04 risk_saglik_tetikle → Risk ve Saglik Paketi: **HATA** (failure, 09:05) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/47761018484)
 - 14:36 risk_saglik_tetikle → Risk ve Saglik Paketi: **HATA** (failure, 14:37) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/47811864964)
 - 18:44 risk_saglik_tetikle → Risk ve Saglik Paketi: **HATA** (failure, 18:45) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/47857870308)
-- 19:56 aksam_denetim_tetikle → Aksam Denetimi: **CALISIYOR** (in_progress, 19:57) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/47872723548)
 
-## (b) Başarısız çalışmalar (6)
+## (b) Başarısız çalışmalar (7)
 
+- 23:04 Risk ve Saglik Paketi (schedule): saglik / Saglik kontrolu [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/47907161982)
 - 18:45 Risk ve Saglik Paketi (repository_dispatch): saglik / Saglik kontrolu [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/47857870308)
 - 15:29 Testler (push): test / Testler (tests/ - pytest.ini) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/47820670898)
 - 15:05 Paket83 Olcum (workflow_dispatch): olc / Alarm etiketi [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/47816428242)
@@ -18,7 +18,7 @@ Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir
 - 14:37 Risk ve Saglik Paketi (repository_dispatch): saglik / Saglik kontrolu [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/47811864964)
 - 09:05 Risk ve Saglik Paketi (repository_dispatch): saglik / Saglik kontrolu [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/47761018484)
 
-Bilgi: schedule / workflow_run çalışmaları: Deger Tarama (workflow_run) 1, Faktor Portfoyu (schedule) 1, Haber Akisi Guncelle (schedule) 3, KAP Bildirim Guncelle (schedule) 1, KAP Finansal Rapor Tarihleri (schedule) 2, Makro Guncel Durum (workflow_run) 2, Paket83 Olcum (workflow_run) 1, TCMB EVDS Veri (workflow_run) 1, Temel Veri Topla (schedule) 1, Veri Arsivi Haber (schedule) 2
+Bilgi: schedule / workflow_run çalışmaları: Arastirma Akisi (schedule) 1, BIST Veri Guncelleme (schedule) 1, BIST100 Tarama (workflow_run) 1, Bilanco Takvimi (schedule) 1, Deger Tarama (workflow_run) 1, Endeks KAP Topla (schedule) 1, Faktor Portfoyu (schedule) 1, Gunluk Gozlem Cetveli (schedule) 1, H6 Golge Izleme (schedule) 1, Haber Akisi Guncelle (schedule) 3, KAP Bildirim Guncelle (schedule) 1, KAP Finansal Rapor Tarihleri (schedule) 2, KAP PDF Ozet (schedule) 1, Kuresel Gosterge (schedule) 1, Kurum Taramasi (schedule) 1, Makro Guncel Durum (workflow_run) 3, Paket83 Olcum (workflow_run) 1, Pazartesi Paketi (schedule) 1, Risk ve Saglik Paketi (schedule) 1, Sabah Veri Paketi (schedule) 1, TCMB EVDS Veri (schedule) 1, TCMB EVDS Veri (workflow_run) 1, TCMB Yayin Takibi (schedule) 1, Temel Veri Topla (schedule) 1, Veri Arsivi Haber (schedule) 2, Yabanci Oran Arsiv (schedule) 1
 
 ## (c) Köprü ve alarmlar
 
@@ -29,18 +29,12 @@ Bilgi: schedule / workflow_run çalışmaları: Deger Tarama (workflow_run) 1, F
 
 ## (d) Veri tazeliği ve tutarlılık (brifing_on_kontrol.py, akşam)
 
-- Bayat/yok: Endeks/kur (Yahoo) (son 2026-12-04 18:44)
-- Erişilemeyen: duzenleme takvimi kredili_ozkaynak_esnekligi_bitis: 2026-12-31 - birincil kaynakla teyit edilmedi
-- Erişilemeyen: duzenleme takvimi fon_portfoy_siniri_tam_uyum: 2026-12-31 - birincil kaynakla teyit edilmedi
+- Bayat dosya yok.
+- Erişilemeyen: TÜİK takvimi (Actions): durum KESIF (ayristirici kesif asamasinda)
 - Hedef/fiyat oranı tuhaf: DOAS Deniz Yatırım 2026-12-03 (oran 2.35)
 - Hedef/fiyat oranı tuhaf: DOAS Gedik Yatırım 2026-12-02 (oran 2.38)
 - Hedef/fiyat oranı tuhaf: FROTO Gedik Yatırım 2026-12-02 (oran 2.56)
 - Hedef/fiyat oranı tuhaf: ARCLK Gedik Yatırım 2026-12-01 (oran 2.32)
 - Hedef/fiyat oranı tuhaf: TSKB İş Yatırım 2026-12-01 (oran 2.3)
-- Hedef/fiyat oranı tuhaf: MGROS Garanti BBVA Yatırım 2026-11-30 (oran 2.21)
-- Hedef/fiyat oranı tuhaf: SOKM Garanti BBVA Yatırım 2026-11-30 (oran 2.54)
-- Hedef/fiyat oranı tuhaf: LMKDC Garanti BBVA Yatırım 2026-11-30 (oran 2.87)
-- Hedef/fiyat oranı tuhaf: EKGYO Garanti BBVA Yatırım 2026-11-30 (oran 2.79)
-- Hedef/fiyat oranı tuhaf: RGYAS Garanti BBVA Yatırım 2026-11-30 (oran 2.69)
 
 Gözlem amaçlıdır, tavsiye değildir.
