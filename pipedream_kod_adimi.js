@@ -1,3 +1,5 @@
+// *** KULLANILMIYOR (08.12.2026, paket89) *** Pipedream devre disi (kota; 05.12'den beri 503). Butun TradingView
+// alarmlari (V163, IP-8, V195, PIYASA_GUNLUK) Cloudflare koprusune (cloudflare/cloudflare_kopru.js) gider. Dosya tarihce icin tutulur.
 // PIPEDREAM CODE ADIMI - v6 (11.11.2026)
 // v5'ten fark (V163.2): Pine artik sembol basina bar basina TEK webhook gonderir; o barin
 //  tum sinyalleri "signals" alaninda virgulle gelir ("P4_HAZIRLIK,P3_HACIM_BEKLE").

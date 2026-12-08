@@ -309,7 +309,7 @@ def ingest():
     except urllib.error.HTTPError as e:
         if e.code == 404:
             print(f"UYARI: {GITHUB_RAW_URL} henuz yok - ilk webhook henuz "
-                  f"GitHub'a yazilmamis olabilir (Pipedream kurulumunu kontrol edin).")
+                  f"GitHub'a yazilmamis olabilir (TradingView alarminin webhook adresi Cloudflare koprusu mu kontrol edin; Pipedream 08.12.2026'dan beri kullanilmiyor).")
         else:
             print(f"HATA: GitHub'dan okuma basarisiz ({e.code}): {e}")
         return

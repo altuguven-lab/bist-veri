@@ -1,3 +1,5 @@
+// *** KULLANILMIYOR (08.12.2026, paket89) *** Pipedream devre disi (kota; 05.12'den beri 503). Butun TradingView
+// alarmlari (V163, IP-8, V195, PIYASA_GUNLUK) Cloudflare koprusune (cloudflare/cloudflare_kopru.js) gider. Dosya tarihce icin tutulur.
 // IP-8 + V195 PIPEDREAM CODE ADIMI - v2 (12.11.2026; v1: 14.09.2026)
 // v2: ayni is akisi V195_GUNLUK_RADAR ve IP-8 degisim olaylarini da yazar (asagida 'v2' notuna bakin).
 // V162'nin pipedream_kod_adimi.js'sindeki KANITLANMIS desene (suru kirici

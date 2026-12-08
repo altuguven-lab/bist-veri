@@ -21,7 +21,8 @@ araştırma (backtest) katmanı.
 > **Güncel durum (07.12.2026, paket84):**
 > - **Üretimdeki sinyal hattı:** TradingView → Cloudflare Worker (`cloudflare/cloudflare_kopru.js`, kopru: `cloudflare-v1`) → KV → GitHub (`data/tv_alerts_latest.json`). Her kayıt `eventId` taşır; aynı eventId ikinci kez gelirse tekrar yazılmaz ve bildirim gitmez.
 > - **Telegram:** Worker gönderir; alarm etiketi (AKSİYON/İZLE/BİLGİ) `data/alarm_etiket.json`'dan KV'ye alınır.
-> - **Pipedream:** Yalnız Worker'ın isteğe bağlı kopyası (`PIPEDREAM_URL`). Google Sheets yazımı ve IP-8/V195 akışı bu depoda doğrulanmıyor.
+> - **Pipedream: DEVRE DIŞI (08.12.2026, paket89).** Kota nedeniyle 05.12'den beri 503 dönüyordu; IP-8 ve V195 kayıtları 04.12'den sonra yazılmadı. Bütün alarmlar (V163, IP-8, V195, PIYASA_GUNLUK) artık Cloudflare köprüsüne gider. Google Sheets yazımı Pipedream'e bağlıysa o da durmuştur.
+> - **Tazelik uyarısı:** IP-8 kaydı 10:30'a, V195 kaydı 18:40'a kadar gelmezse köprü Telegram'a uyarı gönderir; `saglik_kontrol.py` işlem günü takvimine göre GitHub Issue açar.
 > - **Son doğrulanmış teslim:** Arşivde Cloudflare kökenli kayıtlar ve günlük özet kapsaması (`gunluk_ozet_kapsama.py`).
 > - **Zamanlayıcı:** GitHub `schedule:` gecikmeli çalıştığı için işler Worker'ın zamanlı tetiğinden (repository_dispatch, `ZAMANLI` tablosu) başlatılır.
 >

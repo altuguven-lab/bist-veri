@@ -8,8 +8,8 @@ Denetimler:
 2. haber_akisi.json  : 2 saatten eskiyse ARIZA (7/24 kanal)
 3. tv_alerts_latest  : okunabilir/gecerli JSON mu (sinyal yoklugu ariza DEGIL)
 4. kaynak_sagligi    : haber kaynagi 0 haber veriyorsa bilgi notu
-5. Pipedream sayaci  : aylik cagri adedi esigi asarsa ARIZA;
-   ay sonu PROJEKSIYONU esigin %80'ini asarsa erken bilgi notu
+5. (08.12.2026, paket89) Pipedream devre disi: kota denetimi kaldirildi. IP-8 / V195 gunluk kayitlari artik
+   Cloudflare koprusunden gelir ve ISLEM GUNU takvimine gore denetlenir (beklenen kayit tarihi; 80 saatlik esik degil).
 6. portfoy.json + islem_gunlugu.json : varlik + gecerli JSON + zorunlu
    alan denetimi (tazelik denetimi YOK - elle guncellenen dosyalar)
 7. (11.11) kurum_kumesi.json 26 saat, alarm_karne.json 80 saat,
@@ -33,7 +33,9 @@ QUOTES_ESIK_DK = 40      # seans icinde fiyat dosyasi azami yasi
                          # (05.08: update.yml sikligi saatte 4->2'ye
                          # dusurulunce esik de 30->40 dk'ya genisletildi)
 HABER_ESIK_SAAT = 2      # haber dosyasi azami yasi
-PIPEDREAM_AYLIK_ESIK = 2500  # uyari esigi (ucretsiz plan tamponuyla)
+# 08.12 (paket89): IP-8 kaydi her islem gunu 10:00 TR, V195 kaydi 18:11 TR gelir. Pay: 20 dk.
+IP8_SAAT_UTC = (7, 20)
+V195_SAAT_UTC = (15, 30)
 
 SEANS_BAS, SEANS_SON = 7, 15   # UTC (10:00-18:00 TR)
 
@@ -57,6 +59,18 @@ except Exception as e:
         "2026-10-29",  # Cumhuriyet Bayrami
         "2027-01-01",  # Yilbasi
     }
+
+
+def beklenen_tarih(simdi, saat_utc, tatiller):
+    """08.12 (paket89): gunluk kaydin bu an itibariyla OLMASI GEREKEN en son tarihi (islem gunu takvimi).
+    Bugun islem gunu ve saat_utc gecildiyse bugun; degilse bir onceki islem gunu."""
+    g = simdi.date()
+    gecti = (simdi.hour, simdi.minute) >= saat_utc
+    if not (g.weekday() < 5 and g.isoformat() not in tatiller and gecti):
+        g -= datetime.timedelta(days=1)
+        while g.weekday() >= 5 or g.isoformat() in tatiller:
+            g -= datetime.timedelta(days=1)
+    return g.isoformat()
 
 
 def simdi_utc():
@@ -164,21 +178,7 @@ def main():
     if "_okuma_hatasi" in a:
         arizalar.append(("SAGLIK: SINYAL kanali", f"tv_alerts_latest.json okunamadi: {a['_okuma_hatasi']}"))
     else:
-        sayac = a.get("ay_sayac", {})
-        if sayac.get("adet", 0) > PIPEDREAM_AYLIK_ESIK:
-            arizalar.append(("SAGLIK: SINYAL kanali (kota)",
-                             f"Pipedream aylik cagri {sayac.get('adet')} - esik {PIPEDREAM_AYLIK_ESIK} asildi, plan limitini kontrol et."))
-
-        # Ay sonu projeksiyonu (K2): dogrusal tahmin esigin %80'ini asarsa erken uyari
-        gun = simdi_utc().day
-        adet = sayac.get("adet", 0)
-        if gun >= 3 and adet > 0:
-            ay_uzunluk = 31
-            projeksiyon = adet / gun * ay_uzunluk
-            if projeksiyon > PIPEDREAM_AYLIK_ESIK * 0.8 and adet <= PIPEDREAM_AYLIK_ESIK:
-                bilgiler.append(
-                    f"Pipedream projeksiyon: ay sonu ~{round(projeksiyon)} cagri "
-                    f"(mevcut {adet}, esik {PIPEDREAM_AYLIK_ESIK}) - egime dikkat.")
+        pass   # 08.12 (paket89): Pipedream kota denetimi kaldirildi (kopru Cloudflare)
 
     # 4) Portfoy ve islem gunlugu (K2): varlik + gecerlilik + zorunlu alanlar
     # 24.08 DUZELTME: islem_gunlugu.json 20.08'de olay-tabanli semaya
@@ -220,13 +220,17 @@ def main():
         ]
         # 12.11 (Denetim 2.6/2.7): IP-8 ve V195 gunluk kayitlari. IP-8 kaydi iki ay boyunca hic gelmedi ve
         # arsiv is akisi yesil kaldigi icin fark edilmedi. Kurulum payi: 17.11.2026'dan once denetlenmez.
-        if simdi.strftime("%Y-%m-%d") >= "2026-11-17":
-            ek_kanallar += [
-                ("data/ip8_sinyal_latest.json", "IP-8 GUNLUK OZET", "son_guncelleme_utc", 80,
-                 "IP-8 alarmi (alert() cagrisi) ya da Pipedream IP-8 is akisi calismiyor olabilir."),
-                ("data/v195_radar_latest.json", "V195 GUNLUK RADAR", "son_guncelleme_utc", 80,
-                 "V195 alarmi (alert() cagrisi) ya da Pipedream IP-8 is akisi calismiyor olabilir."),
-            ]
+        # 08.12 (paket89): 80 saatlik esik yerine islem gunu takvimi: beklenen son kayit tarihi gecmisse ARIZA.
+        for yol, kanal, saat in (("data/ip8_sinyal_latest.json", "IP-8 GUNLUK OZET", IP8_SAAT_UTC),
+                                 ("data/v195_radar_latest.json", "V195 GUNLUK RADAR", V195_SAAT_UTC)):
+            d = oku(yol)
+            son = ((d.get("son_kayit") or {}).get("tarih")) if "_okuma_hatasi" not in d else None
+            bek = beklenen_tarih(simdi, saat, TATIL_GUNLERI)
+            if not son or son < bek:
+                arizalar.append((f"SAGLIK: {kanal} kanali",
+                                 f"{yol} son kayit {son or '-'}; beklenen {bek}. Kayit Cloudflare koprusunden gelir: TradingView "
+                                 f"alarminin webhook adresi kopru adresi mi, alarm aktif mi, kopru loglarinda 4xx/5xx var mi? "
+                                 f"(Pipedream 08.12.2026'dan beri kullanilmiyor.)"))
         # 18.11: kurum taramasi (SPK/Takasbank/TSPB/BIST + KAP kurum bildirimleri). Kurulum payi 20.11.
         if simdi.strftime("%Y-%m-%d") >= "2026-11-20":
             ek_kanallar.append(("data/kurum_taramasi.json", "KURUM TARAMASI", "uretim_utc", 26,
