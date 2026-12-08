@@ -1,4 +1,4 @@
-# Akşam denetimi — 2026-12-07 (üretim 2026-12-08 08:28 TR)
+# Akşam denetimi — 2026-12-07 (üretim 2026-12-08 18:45 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
@@ -25,12 +25,11 @@ Bilgi: schedule / workflow_run çalışmaları: Arastirma Akisi (schedule) 1, BI
 - Köprü commit'leri: Pipedream TV sinyal 0, Cloudflare yedeği 25 commit / 100 kayıt (0 normal), Piyasa günlük CF 1
 - GUNLUK_OZET kapsaması: {'durum': 'TAM', 'beklenen': 32, 'gelen': 32, 'eksik': [], 'ana_surum': 'v163.2', 'denetim_tr': '07.12 18:31'}
 - Alarm sayımı (aylık arşiv, eventId tekil): 68 (GUNLUK_OZET hariç), IC_STOP 5, P2_ADAY 2, P3_HACIM_BEKLE 10, P3_RADAR 1, P4_HAZIRLIK 10, SEKTOR_ROTASYONU 39, TASIMA 1
-- Portföy kaydı: son güncelleme 2026-08-26T06:50:00.787081+00:00 (103 gün) ⚠ 7 günden eski
+- Portföy kaydı: son güncelleme 2026-08-26T06:50:00.787081+00:00 (104 gün) ⚠ 7 günden eski
 
 ## (d) Veri tazeliği ve tutarlılık (brifing_on_kontrol.py, akşam)
 
 - Bayat dosya yok.
-- Erişilemeyen: TÜİK takvimi (Actions): durum KESIF (ayristirici kesif asamasinda)
 - Hedef/fiyat oranı tuhaf: DOAS Deniz Yatırım 2026-12-03 (oran 2.35)
 - Hedef/fiyat oranı tuhaf: DOAS Gedik Yatırım 2026-12-02 (oran 2.38)
 - Hedef/fiyat oranı tuhaf: FROTO Gedik Yatırım 2026-12-02 (oran 2.56)

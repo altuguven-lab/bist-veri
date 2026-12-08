@@ -1,39 +1,38 @@
-# Brifing hazırlık (2026-12-08 08:28 TR)
+# Brifing hazırlık (2026-12-08 18:45 TR)
 
 Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Açık maddeler (Teyitsiz listesinin başlangıcı)
 
-- TÜİK takvimi (Actions): durum KESIF (ayristirici kesif asamasinda)
+- (yok)
 
 ## Çelişkiler ve kararlar
 
 | Konu | A | B | Karar | Durum |
 |---|---|---|---|---|
-| BRENT onceki kapanis | onceki_kapanis 91.63 (gunluk_seri) | onceki gun son bar 87.72 | Vade/kontrat farki olasi; yuzde tek basina yazilmaz, son bara gore %2.22 birlikte verilir. | cozuldu |
 
 ## Dosya tazeliği
 
 | Kaynak | Üretim (TR) | Yaş (sa) | İzin (sa) | Durum |
 |---|---|---|---|---|
-| TCMB yayin akisi | 2026-12-08 08:21 | 0.1 | 8 | GUNCEL |
-| TCMB duyuru metinleri | 2026-12-08 08:21 | 0.1 | 8 | GUNCEL |
-| TCMB PPK karar gecmisi | 2026-12-08 08:21 | 0.1 | 8 | GUNCEL |
-| TCMB EVDS (kur, politika faizi) | 2026-12-08 06:00 | 2.5 | 26 | GUNCEL |
-| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2026-12-08 07:35 | 0.9 | 26 | GUNCEL |
-| KAP PDF ozetleri | 2026-12-07 22:01 | 10.5 | 26 | GUNCEL |
-| Arastirma akisi | 2026-12-08 08:21 | 0.1 | 26 | GUNCEL |
-| Kurum kumesi | 2026-12-08 02:56 | 5.5 | 26 | GUNCEL |
-| TUIK takvimi | 2026-12-08 08:22 | 0.1 | 26 | GUNCEL |
-| TUIK bultenleri | 2026-12-08 08:24 | 0.1 | 26 | GUNCEL |
-| TCMB faiz tablolari | 2026-12-08 08:24 | 0.1 | 26 | GUNCEL |
-| Endeks/kur (Yahoo) | 2026-12-07 23:35 | 8.9 | 18 | GUNCEL |
-| BIST resmi | 2026-12-08 07:30 | 1.0 | 26 | GUNCEL |
-| TL tahvil | 2026-12-07 18:12 | 14.3 | 26 | GUNCEL |
-| Takvim (takvim.json) | 2026-12-01 12:00 | 164.5 | 216 | GUNCEL |
-| Kuresel asya | 2026-12-08 08:21 | 0.1 | 26 | GUNCEL |
-| Kuresel avrupa | 2026-12-08 00:49 | 7.6 | 26 | GUNCEL (önceki gün) |
-| Kuresel amerika | 2026-12-08 06:08 | 2.3 | 26 | GUNCEL (önceki gün) |
+| TCMB yayin akisi | 2026-12-08 17:21 | 1.4 | 8 | GUNCEL |
+| TCMB duyuru metinleri | 2026-12-08 17:21 | 1.4 | 8 | GUNCEL |
+| TCMB PPK karar gecmisi | 2026-12-08 17:21 | 1.4 | 8 | GUNCEL |
+| TCMB EVDS (kur, politika faizi) | 2026-12-08 16:18 | 2.4 | 26 | GUNCEL |
+| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2026-12-08 17:45 | 1.0 | 26 | GUNCEL |
+| KAP PDF ozetleri | 2026-12-08 12:57 | 5.8 | 26 | GUNCEL |
+| Arastirma akisi | 2026-12-08 12:52 | 5.9 | 26 | GUNCEL |
+| Kurum kumesi | 2026-12-08 17:45 | 1.0 | 26 | GUNCEL |
+| TUIK takvimi | 2026-12-08 17:22 | 1.4 | 26 | GUNCEL |
+| TUIK bultenleri | 2026-12-08 17:24 | 1.4 | 26 | GUNCEL |
+| TCMB faiz tablolari | 2026-12-08 17:24 | 1.4 | 26 | GUNCEL |
+| Endeks/kur (Yahoo) | 2026-12-08 18:35 | 0.2 | 18 | GUNCEL |
+| BIST resmi | 2026-12-08 18:21 | 0.4 | 26 | GUNCEL |
+| TL tahvil | 2026-12-08 18:12 | 0.5 | 26 | GUNCEL |
+| Takvim (takvim.json) | 2026-12-01 12:00 | 174.8 | 216 | GUNCEL |
+| Kuresel asya | 2026-12-08 08:21 | 10.4 | 26 | GUNCEL |
+| Kuresel avrupa | 2026-12-08 12:21 | 6.4 | 26 | GUNCEL |
+| Kuresel amerika | 2026-12-08 17:51 | 0.9 | 26 | GUNCEL |
 
 ## TCMB duyuruları (son 7 gün)
 
@@ -42,17 +41,17 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 - PPK son karar: {'tarih': '2026-10-22', 'duyuru_no': '2026-45', 'link': 'https://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/basin/2026/duy2026-45', 'politika_faizi': 36.0, 'onceki': 37.0, 'karar': 'indirim', 'ifade': 'politika faizi olan bir hafta vadeli repo ihale faiz oranının yüzde 37’den yüzde 36', 'gecelik_borc_verme': 39.0, 'gecelik_borc_alma': 34.5}
 - EVDS (aylık BIS serisi): {'donem': '2026-10', 'deger': 36.0, 'seri': 'TP.BISPOLFAIZ.TUR (aylik, BIS)'}
-- TCMB faiz tabloları (2026-12-08 08:24, OK): bir_hafta_repo 2026-10-23 alma None / verme 36.0; gecelik 2026-10-23 alma 34.5 / verme 39.0; gec_likidite_penceresi 2026-10-23 alma 0.0 / verme 42.0 · PPK ile: UYUMLU
+- TCMB faiz tabloları (2026-12-08 17:24, OK): bir_hafta_repo 2026-10-23 alma None / verme 36.0; gecelik 2026-10-23 alma 34.5 / verme 39.0; gec_likidite_penceresi 2026-10-23 alma 0.0 / verme 42.0 · PPK ile: UYUMLU
 
-## TÜİK bültenleri (2026-12-08 08:24; liste HATA, içerik OK)
+## TÜİK bültenleri (2026-12-08 17:24; liste OK, içerik OK)
 
-- Veri durumu: ESKI_VERI · son başarılı liste: 2026-12-08T03:41:42.652087+00:00 · son başarısız deneme: 2026-12-08T05:24:13.649936+00:00
+- Veri durumu: GUNCEL · son başarılı liste: 2026-12-08T14:24:03.318913+00:00
+- [Sağlık Harcamaları İstatistikleri 2025](https://veriportali.tuik.gov.tr/tr/press/58148) · ATLANDI
+- [Türkiye Spor Kültürü Araştırması 2025](https://veriportali.tuik.gov.tr/tr/press/62068) · ATLANDI
+- [Finansal Yatırım Araçlarının Reel Getiri Oranları Kasım 2026](https://veriportali.tuik.gov.tr/tr/press/58226) · ATLANDI
 - [Eğitim Harcamaları İstatistikleri 2025](https://veriportali.tuik.gov.tr/tr/press/58306) · ATLANDI
 - [Yurt İçi Üretici Fiyat Endeksi Kasım 2026](https://veriportali.tuik.gov.tr/tr/press/58036) · OK · aylık %1.31, yıllık %28.0
 - [Tüketici Fiyat Endeksi Kasım 2026](https://veriportali.tuik.gov.tr/tr/press/58299) · OK · aylık %1.11, yıllık %30.08
-- [Kültür Ekonomisi 2025](https://veriportali.tuik.gov.tr/tr/press/58004) · ATLANDI
-- [Dönemsel Gayrisafi Yurt İçi Hasıla III. Çeyrek: Temmuz-Eylül 2026](https://veriportali.tuik.gov.tr/tr/press/58214) · METIN_ALINDI
-- [İşgücü İstatistikleri Ekim 2026](https://veriportali.tuik.gov.tr/tr/press/57989) · METIN_ALINDI
 
 ## Alarm sayımı (aylık arşiv, eventId tekil)
 
@@ -60,10 +59,11 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
   - AKSİYON (karne KALİTELİ): - · İZLE (karne ADAY): IC_STOP 5, SEKTOR_ROTASYONU 39
   - BİLGİ (işlem sinyali sayılmaz): P2_ADAY 2, P3_HACIM_BEKLE 10, P3_RADAR 1, P4_HAZIRLIK 10, TASIMA 1
   - SPK süzgecindeki sembollerde alarm (BİLGİ): TRALT IC_STOP 2
-- 2026-12-08 (bugun): 0 alarm (GUNLUK_OZET hariç: 0)
-  - AKSİYON (karne KALİTELİ): - · İZLE (karne ADAY): -
-  - BİLGİ (işlem sinyali sayılmaz): -
-- Son alarm: 2026-12-07 18:11 TR · tekil kayıt 3142
+- 2026-12-08 (bugun): 86 alarm (GUNLUK_OZET hariç: 32)
+  - AKSİYON (karne KALİTELİ): - · İZLE (karne ADAY): IC_STOP 1, SEKTOR_ROTASYONU 49
+  - BİLGİ (işlem sinyali sayılmaz): P3_HACIM_BEKLE 11, P3_RADAR 1, P4_HAZIRLIK 24
+  - SPK süzgecindeki sembollerde alarm (BİLGİ): ASTOR P3_HACIM_BEKLE 2, ASTOR P4_HAZIRLIK 2, ASTOR SEKTOR_ROTASYONU 1, TRALT IC_STOP 1, TRALT P3_HACIM_BEKLE 1, TRALT P4_HAZIRLIK 1, TRALT SEKTOR_ROTASYONU 1
+- Son alarm: 2026-12-08 18:11 TR · tekil kayıt 3260
 - Not: Sayim aylik arsiv + latest, eventId tekil. 'karar' giris motorunun durumudur; cikis alarmlarinda celiski sayilmaz.
 - Etiket kuralı (alarm_etiket.py): karne KALİTELİ → AKSİYON (giriş türünde ayrıca portföy kıyası KATKI_VAR; yoksa İZLE), ADAY → İZLE, diğerleri BİLGİ; SPK süzgecindeki sembolde her tür BİLGİ.
 
