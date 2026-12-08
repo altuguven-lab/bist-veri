@@ -42,11 +42,15 @@ def yalniz_ekleme(eski, yeni):
 
 
 def dosya_kontrol(yol, alan):
+    """07.12 (paket86): bir surum okunamiyorsa (dosya silinmis ya da JSON bozuk) ve daha once gecerli bir surum varsa IHLAL.
+    (Onceden bu surumler sessizce atlaniyordu; silme/bozma kontrolden kaciyordu.)"""
     hashler = git("log", "--format=%H", "--reverse", "--follow", "--", yol).split()
     hatalar, onceki = [], None
     for h in hashler:
         L = liste(git("show", f"{h}:{yol}"), alan)
         if L is None:
+            if onceki is not None:
+                hatalar.append(f"{yol}: {h[:8]} commit'inde dosya silinmis ya da okunamaz (bozuk JSON / alan yok)")
             continue
         if alan is None and onceki is not None and onceki != L:
             hatalar.append(f"{yol}: {h[:8]} commit'inde degistirilmis (kurul dosyasi sabit olmali)")
@@ -62,7 +66,9 @@ def main():
         return 1
     toplam, hatalar = 0, []
     for desen, alan in KAPSAM:
-        for yol in sorted(glob.glob(desen)):
+        # 07.12 (paket86): calisma agacinda artik OLMAYAN (silinmis) dosyalar da git gecmisinden bulunur
+        gecmis = {y for y in git("log", "--format=", "--name-only", "--", f":(glob){desen}").split() if y}
+        for yol in sorted(set(glob.glob(desen)) | gecmis):
             n, h = dosya_kontrol(yol, alan)
             toplam += n
             hatalar += h

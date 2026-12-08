@@ -4,7 +4,7 @@
 Kapi 1 Veri          : veri sozlesmesi GECTI
 Kapi 2 Istatistik    : aile PBO < 0,25; DSR (deneme 'merkez' senaryosu) > 0,95; bagimsiz donemde BAGIMSIZ_TEYIT
 Kapi 3 Uygulanabilir : tanimli satis kurali; kapasite >= planlanan portfoy (PLAN_MN_TL)
-Kapi 4 Canli golge   : modelin KENDI ileri sonuc dosyasindaki (ileri_sonuc) degismez hukum: olculen seans >= 120, hukum
+Kapi 4 Canli golge   : modelin DEGISMEZ hukum dosyasindaki (ileri_hukum_dosya; paket86) ilk 120 seans kaydi: kayit 120 seans, hukum
                        ileri_gecer listesinde (varsayilan GECTI) ve hukmun on kayit parmak izi bugunku on kayitla ayni.
                        07.12 (paket84): elle yazilan ileri_hukum ve takvim sayimi kapiyi ACAMAZ; sonuc dosyasi yoksa kapi kapali.
                        Ileri kayit gunu BIST tatilleri (config/market_calendar.yml) dusulerek sayilir (yalniz bilgi).
@@ -22,6 +22,7 @@ import yaml
 DURUMLAR = ["fikir", "on_kayit", "kesif", "ic_dogrulama", "bagimsiz_dogrulama", "golge", "kucuk_sermaye", "kademeli", "emekli"]
 SERMAYE = DURUMLAR.index("kucuk_sermaye")
 PLAN_MN_TL = 5.0
+MIN_SEANS = 120
 BAGIMSIZ_ANAHTAR = {"P6": "P6", "P3": "P3_E30", "F1": "F1", "F2": "F2", "F3": "F3", "ORAN_KURALI": "Oran_kurali"}
 CIKTI = "data/model_kapilari"
 
@@ -50,21 +51,28 @@ def sha256(yol):
 
 
 def ileri_hukum_oku(m, kok="."):
-    """07.12 (paket84): modelin ileri sonuc dosyasindan ILK (120 seans) degismez hukum. Donus: (hukum, seans, gerekce)."""
-    yol = m.get("ileri_sonuc")
+    """07.12 (paket86): DEGISMEZ hukum dosyasindan (ileri_hukum_dosya; kayit_butunluk.py yalniz eklemeye izin verir) ILK 120
+    seans kaydi okunur. Yeniden uretilen sonuc dosyasi (ileri_sonuc) kapi icin KULLANILMAZ. Kayit tam MIN_SEANS gecerli seans
+    icermeli (kaydin kendi olcusu); guncel raporun seans sayisi karistirilmaz. Donus: (hukum, kayit_seans, gerekce)."""
+    yol = m.get("ileri_hukum_dosya")
     if not yol:
-        return None, 0, "ileri sonuc dosyasi tanimli degil"
-    d = oku(os.path.join(kok, yol))
-    if not d:
-        return None, 0, f"{yol} yok"
-    H = [h for h in (d.get("hukumler") or []) if h.get("bakis") == 120]
-    seans = (d.get("guncel_olcu") or {}).get("gun", 0)
+        return None, 0, "degismez hukum dosyasi (ileri_hukum_dosya) tanimli degil"
+    tam = os.path.join(kok, yol)
+    if not os.path.exists(tam):
+        return None, 0, f"{yol} henuz yok (120 seans hukmu yazilmadi)"
+    d = oku(tam)
+    if d is None or not isinstance(d.get("hukumler"), list):
+        return None, 0, f"{yol} okunamadi ya da bicim bozuk"
+    H = [h for h in d["hukumler"] if h.get("bakis") == MIN_SEANS]
     if not H:
-        return None, seans, "120 seans hukmu henuz yazilmadi"
+        return None, 0, f"{MIN_SEANS} seans hukmu henuz yazilmadi"
     h = H[0]
+    seans = int((h.get("olcu") or {}).get("gun") or 0)
+    if seans != MIN_SEANS:
+        return h.get("hukum"), seans, f"hukum kaydi {seans} seans iceriyor ({MIN_SEANS} olmali)"
     if m.get("on_kayit") and h.get("on_kayit_sha256") != sha256(os.path.join(kok, m["on_kayit"])):
         return h.get("hukum"), seans, "hukmun on kayit parmak izi bugunku on kayittan farkli"
-    return h.get("hukum"), max(seans, (h.get("olcu") or {}).get("gun", 0)), None
+    return h.get("hukum"), seans, None
 
 
 def ileri_gun(yol, bugun=None):
@@ -91,7 +99,7 @@ def degerlendir(m, pbo, asama3, kartlar, bugun=None):
     k = {"kapi1_veri": m.get("sozlesme") == "GECTI",
          "kapi2_istatistik": bool(aile_pbo is not None and aile_pbo < 0.25 and dsr_m is not None and dsr_m > 0.95 and bag == "BAGIMSIZ_TEYIT"),
          "kapi3_uygulanabilirlik": bool(m.get("satis_kurali")) and (m.get("kapasite_mn_tl") or 0) >= PLAN_MN_TL,
-         "kapi4_canli_golge": bool(ih_not is None and seans >= 120 and ih in (m.get("ileri_gecer") or ["GECTI"]))}
+         "kapi4_canli_golge": bool(ih_not is None and seans == MIN_SEANS and ih in (m.get("ileri_gecer") or ["GECTI"]))}
     hata = []
     if m.get("durum") not in DURUMLAR:
         hata.append(f"gecersiz durum: {m.get('durum')}")

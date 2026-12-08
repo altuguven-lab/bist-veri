@@ -94,6 +94,10 @@ export function bildirimMetni(k, et = null) {
     if (suz) {
       tur = `BILGI (${tur}; SPK suzgeci)`;
       etiketSatiri = `SPK suzgeci: ${suz.join(", ")} - gercek para disi\n`;
+    } else if (etiket === "AKSIYON" && Array.isArray(t.aksiyon_karar_kosulu) && !t.aksiyon_karar_kosulu.includes(karar)) {
+      // 07.12 (paket86): yalniz P2b gecmisse AKSIYON yalniz AL / ADAY AL / ERKEN AL kararli girislerde
+      tur = `IZLE (${tur})`;
+      etiketSatiri = `Karne: ${hukum}; portfoy kiyasi yalniz ${t.aksiyon_karar_kosulu.join("/")} kararini kapsiyor\n`;
     } else if (etiket === "AKSIYON") {
       etiketSatiri = `Karne: ${hukum} (kenar kanitli)\n`;
     } else if (etiket === "IZLE") {
@@ -112,7 +116,7 @@ export function bildirimMetni(k, et = null) {
 export function etiketOzeti(d) {
   if (!d || typeof d !== "object" || !d.turler) return null;
   const turler = {};
-  for (const [t, v] of Object.entries(d.turler)) turler[t] = { etiket: v.etiket, hukum: v.hukum };
+  for (const [t, v] of Object.entries(d.turler)) turler[t] = { etiket: v.etiket, hukum: v.hukum, aksiyon_karar_kosulu: v.aksiyon_karar_kosulu || null };
   return { turler, semboller_haric: d.semboller_haric || {}, uretim_utc: d.uretim_utc || null };
 }
 

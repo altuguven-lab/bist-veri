@@ -90,18 +90,9 @@ def test_hukum_ilk_120_seansta_sabitlenir(tmp_path):
 
 
 # ---------------------------------------------------------------- model kapisi
-def test_kapi4_elle_hukum_acmaz_ve_sonuc_dosyasina_bagli(tmp_path):
+def test_kapi4_elle_hukum_acmaz():
     m = {"id": "X", "ileri_hukum": "GECTI"}
-    assert mk.ileri_hukum_oku(m, str(tmp_path))[2] == "ileri sonuc dosyasi tanimli degil"
-    (tmp_path / "ok.md").write_text("on kayit")
-    sha = mk.sha256(str(tmp_path / "ok.md"))
-    os.makedirs(tmp_path / "d")
-    json.dump({"guncel_olcu": {"gun": 130}, "hukumler": [{"bakis": 120, "hukum": "ILERI_TEYIT", "on_kayit_sha256": sha, "olcu": {"gun": 120}}]},
-              open(tmp_path / "d/s.json", "w"))
-    m2 = {"id": "X", "ileri_sonuc": "d/s.json", "on_kayit": "ok.md", "ileri_gecer": ["ILERI_TEYIT"]}
-    assert mk.ileri_hukum_oku(m2, str(tmp_path)) == ("ILERI_TEYIT", 130, None)
-    (tmp_path / "ok.md").write_text("degisti")
-    assert mk.ileri_hukum_oku(m2, str(tmp_path))[2].startswith("hukmun on kayit parmak izi")
+    assert mk.ileri_hukum_oku(m)[2].startswith("degismez hukum dosyasi")      # paket86: ayrintili testler test_paket86.py
 
 
 def test_tatiller_dusulur():

@@ -35,16 +35,25 @@ def oku(yol, varsayilan=None):
         return varsayilan
 
 
+AL_KARAR = ["AL", "ADAY AL", "ERKEN AL"]      # portfoy_kiyas.AL_KARAR ile ayni (P2b kapsami)
+
+
 def p2_hukmu(pk):
-    """07.12 (paket84): portfoy kiyasi Asama B hukmu. KATKI_VAR ise True (P2a ya da P2b). Dosya yoksa/baslamadiysa False."""
+    """07.12 (paket84/86): portfoy kiyasi Asama B hukmu. Donus: (izin, ayrinti, karar_kosulu).
+    P2a KATKI_VAR -> butun giris alarmlari (karar_kosulu None); yalniz P2b KATKI_VAR -> yalniz karari AL/ADAY AL/ERKEN AL olan
+    giris alarmlari (P2b'nin kapsami); ikisi de degilse izin yok."""
     h = ((pk or {}).get("asama_B") or {}).get("hukum")
-    if isinstance(h, dict):
-        return any((v or {}).get("hukum") == "KATKI_VAR" for k, v in h.items() if str(k).startswith("P2")), \
-            {k: (v or {}).get("hukum") for k, v in h.items()}
-    return False, h
+    if not isinstance(h, dict):
+        return False, h, None
+    ayr = {k: (v or {}).get("hukum") for k, v in h.items()}
+    if ayr.get("P2a") == "KATKI_VAR":
+        return True, ayr, None
+    if ayr.get("P2b") == "KATKI_VAR":
+        return True, ayr, list(AL_KARAR)
+    return False, ayr, None
 
 
-def tur_etiketleri(karne, p2_katki=False):
+def tur_etiketleri(karne, p2_katki=False, karar_kosulu=None):
     """07.12 (paket84): GIRIS (YUKARI) turunde AKSIYON icin karne KALITELI + portfoy kiyasi KATKI_VAR gerekir
     (ARASTIRMA_CERCEVESI kural 8); KALITELI ama P2 hukmu yoksa IZLE. CIKIS/RISK (ASAGI) turleri acik pozisyonun risk
     uyarisidir: KALITELI ise AKSIYON (P2'ye bagli degil)."""
@@ -55,7 +64,8 @@ def tur_etiketleri(karne, p2_katki=False):
         if e == "AKSIYON" and r.get("yon") != "ASAGI" and not p2_katki:
             e = "IZLE"
         n3 = r.get("net_T3") or {}
-        out[tur] = {"etiket": e, "hukum": h, "yon": r.get("yon"), "olay": r.get("olay"), "net_T3": n3.get("ort"), "t_kume": n3.get("t_kume"),
+        kk = karar_kosulu if (e == "AKSIYON" and r.get("yon") != "ASAGI") else None
+        out[tur] = {"etiket": e, "aksiyon_karar_kosulu": kk, "hukum": h, "yon": r.get("yon"), "olay": r.get("olay"), "net_T3": n3.get("ort"), "t_kume": n3.get("t_kume"),
                     "aciklama": ACIKLAMA[e] + (" - giris icin P2 KATKI_VAR bekleniyor" if h == "KALITELI" and e == "IZLE" else "")}
     return out
 
@@ -129,8 +139,8 @@ def main():
         print(f"UYARI: suzgec hesaplanamadi ({type(e).__name__}: {e}); suzgec.json kullaniliyor")
         sz = oku("data/spk_tedbir/suzgec.json", {})
     kayitlar = spk_suzgec.bulten_kayitlari()
-    p2_katki, p2_ayrinti = p2_hukmu(oku("data/portfoy_kiyas/sonuc.json", {}))
-    T = tur_etiketleri(karne, p2_katki)
+    p2_katki, p2_ayrinti, karar_kosulu = p2_hukmu(oku("data/portfoy_kiyas/sonuc.json", {}))
+    T = tur_etiketleri(karne, p2_katki, karar_kosulu)
     S = sembol_suzgeci(sz)
     G = gecmis_etki("data/alarm_karne_olaylar.csv", kayitlar, set(T))
     out = {"uretim_utc": dt.datetime.now(dt.timezone.utc).isoformat(), "karne_uretim_utc": karne.get("uretim_utc"),

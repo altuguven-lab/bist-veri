@@ -1,7 +1,8 @@
 # MODEL KAYDI (makine okunur) - 04.12.2026, paket80
 # Nicel alanlar (PBO, DSR, maks. dusus, ileri kayit gunu) BURAYA YAZILMAZ: model_kapilari.py onlari data/pbo/sonuc.json ve
 # ileri kayit dosyalarindan okur (elle girilen bayat rakam olmasin). Burada yalniz durum ve nitel alanlar tutulur.
-# 07.12 (paket84): kapi 4 yalniz 'ileri_sonuc' dosyasindaki degismez hukmu okur (ileri_gecer, on_kayit parmak izi);
+# 07.12 (paket84/86): kapi 4 yalniz 'ileri_hukum_dosya' (degismez, kayit_butunluk denetimli) ilk 120 seans kaydini okur
+# (ileri_gecer, on_kayit parmak izi);
 # 'ileri_hukum' alani artik kapiyi acmaz, yalniz not icindir.
 # Durumlar (sirali): fikir, on_kayit, kesif, ic_dogrulama, bagimsiz_dogrulama, golge, kucuk_sermaye, kademeli, emekli
 # CI: durum 'kucuk_sermaye' ya da sonrasi olan model dort kapidan gecmiyorsa KIRMIZI (model_kapilari.py).
@@ -68,7 +69,8 @@ modeller:
     hipotez: "hisse primi yuksekken hisse, dusukken nakit"
     pbo_anahtari: Oran_kurali_XU030
     ileri_kayit: data/faktor_portfoy/secim_gecmisi.json
-    ileri_sonuc: data/oran_golge/sonuc.json      # 07.12 (paket84): kapi 4 bu dosyadaki degismez 120 seans hukmunu okur
+    ileri_sonuc: data/oran_golge/sonuc.json      # guncel rapor (bilgi; kapi bunu OKUMAZ)
+    ileri_hukum_dosya: data/oran_golge/hukumler.json   # 07.12 (paket86): kapi 4 yalniz bu degismez dosyadaki ilk 120 seans kaydini okur
     on_kayit: ON_KAYIT_ORAN_GOLGE.md
     ileri_gecer: [ILERI_TEYIT]
     ileri_hukum: null
