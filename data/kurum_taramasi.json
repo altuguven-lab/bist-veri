@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2026-12-08T12:45:33.232171+00:00",
- "uretim_tr": "2026-12-08 15:45",
+ "uretim_utc": "2026-12-08T14:45:37.140212+00:00",
+ "uretim_tr": "2026-12-08 17:45",
  "pencere_gun": 7,
  "not": "Salt veri toplama; tavsiye degildir. Brifing bu dosyayi kurum_kumesi.json ile birlikte okur. Durumu OK olmayan kaynak icin 'yok' denmez.",
  "kaynaklar": [
@@ -10,7 +10,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-03",
-   "kontrol_tr": "2026-12-08 15:45",
+   "kontrol_tr": "2026-12-08 17:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-03",
@@ -137,9 +137,34 @@
    "url": "https://www.takasbank.com.tr/tr/duyurular",
    "durum": "OK",
    "hata": null,
-   "en_son_kayit": "2026-11-27",
-   "kontrol_tr": "2026-12-08 15:45",
-   "son_7_gun": []
+   "en_son_kayit": "2026-12-08",
+   "kontrol_tr": "2026-12-08 17:45",
+   "son_7_gun": [
+    {
+     "tarih": "2026-12-08",
+     "baslik": "12 Aralık 2026 Planlı Çalışması Hk.",
+     "url": "https://www.takasbank.com.tr/tr/duyurular/duyuru-detay/12-aralik-2026-planli-calismasi-hk"
+    },
+    {
+     "tarih": "2026-12-08",
+     "baslik": "Kolektif Yatırım Kuruluşları Şartlı Virman Talimatına Gerekçe Alanının Eklenmesi Hk.",
+     "url": "https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2183-3e4d44aa-ab4e-46bf-887e-9785e56cfd97.pdf",
+     "pdf_ozet": {
+      "konu": "Bu kapsamda, virman işlemlerinde yeknesaklığın sağlanması amacıyla Kolektif Yatırım Kuruluşlarının Pay Piyasası şartlı virman talimatlarına da \"virman gerekçesi\" alanı eklenmesine yönelik geliştirmeler tamamlanmış olup, Pay Piyasası şartlı virman işlemlerinin gerçekleştirildiği;",
+      "yururluk": [
+       "Halka Açık (Tasnif Dışı) Dosya aktarma yöntemi ile yapılacak virman girişlerine ilişkin dosya formatı da ekte yer almakta olup, ilgili format geçiş ile birlikte kullanılmaya başlanacak olup ilgili revizyon 16.12.2026 tarihinden itibaren uygulamaya alınacaktır."
+      ],
+      "degisen_bolum": [],
+      "evren_satirlari": {},
+      "metindeki_tarihler": [
+       "2019-07-26",
+       "2026-12-08",
+       "2026-12-16"
+      ],
+      "not": "Otomatik cikarim; ayrinti ve degerler icin PDF okunmalidir. Onceki degerler belgede yoksa degisimin yonu bilinmez."
+     }
+    }
+   ]
   },
   {
    "kaynak": "tspb",
@@ -147,7 +172,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-07",
-   "kontrol_tr": "2026-12-08 15:45",
+   "kontrol_tr": "2026-12-08 17:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-07",
@@ -172,7 +197,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-04",
-   "kontrol_tr": "2026-12-08 15:45",
+   "kontrol_tr": "2026-12-08 17:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-04",
@@ -820,6 +845,17 @@
   ],
   "portfoy_sirketleri": [
    {
+    "gun": "2026-12-08",
+    "zaman": "08.12.2026 14:17:07",
+    "kurum": "ASTRA PORTFÖY YÖNETİMİ A.Ş.",
+    "konu": "Genel Açıklama",
+    "ozet": "2026/11.Ay Kaldıraç Seviyeleri ve Risk Limitleri hakkında",
+    "kod": "IEP",
+    "ilgili": "BCC, IAS, KOP, MSO, OIS, OJH, OMB, OPU, ORC, OUY, OZC, PBK, PDF, PRV",
+    "kritik": false,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1708506"
+   },
+   {
     "gun": "2026-12-06",
     "zaman": "06.12.2026 15:52:34",
     "kurum": "QNB PORTFÖY YÖNETİMİ A.Ş.",
@@ -921,13 +957,14 @@
   ],
   "tasfiye_tedbir_diger": [],
   "rutin_sayim": {
-   "Pay Alım Satım Bildirimi": 96,
+   "Pay Alım Satım Bildirimi": 98,
    "Borçlanma Araçlarının / Kira Sertifikalarının İşlem Görmeye Başlaması": 5,
    "Borçlanma Araçları, Yatırım Fonları ve Varant İtfa/Kupon/Getiri/ Nakdi Uzlaşı Ödeme İşlemleri": 5,
    "Takasbank Ödünç Pay Piyasası Günlük Bülten": 5,
    "Hak Kullanımı": 5,
    "Takasbank Para Piyasası Günlük Bülten": 5,
-   "Pay Mali Hak Kullanım İşlemi - Nakit Ödeme": 2
+   "Pay Mali Hak Kullanım İşlemi - Nakit Ödeme": 2,
+   "Varantların veya Sertifikaların İşlem Görmeye Başlaması": 1
   }
  },
  "izleme": {
@@ -1352,7 +1389,8 @@
     "2026-12-02": 1,
     "2026-12-03": 1,
     "2026-12-04": 1,
-    "2026-12-07": 3
+    "2026-12-07": 3,
+    "2026-12-08": 1
    },
    "ODINE": {
     "2026-12-01": 1,

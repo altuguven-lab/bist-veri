@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-08 15:45
+# Kurum taramasi - 2026-12-08 17:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -7,7 +7,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | Kaynak | Durum | En son kayit | Son 7 gun |
 |---|---|---|---|
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-03 | 2 |
-| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-11-27 | 0 |
+| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-08 | 2 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 3 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-04 | 4 |
 | KAP arsivi | **OK** | 2026-12-08 | 56 kurum bildirimi |
@@ -19,6 +19,13 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - Bulten 2026/87 (2026-12-01): karar turleri {'islem_yasagi': 8, 'tedbir': 17, 'suc_duyurusu': 31, 'idari_para_cezasi': 1, 'halka_arz_onayi': 1}; gecen kodlar ESEN, GESAN, IZFAS, TATEN, TEHOL
 - Son bulten 2026/88: karar turleri {'islem_yasagi': 4, 'tedbir': 4, 'suc_duyurusu': 1, 'idari_para_cezasi': 1, 'tasfiye': 1, 'ilke_karari': 2, 'halka_arz_onayi': 3}; gecen kodlar EPLAS, HKTM
   - Karar turune gore kodlar: islem_yasagi+tedbir: EPLAS, HKTM
+
+## takasbank (son 7 gun)
+
+- 2026-12-08 [12 Aralık 2026 Planlı Çalışması Hk.](https://www.takasbank.com.tr/tr/duyurular/duyuru-detay/12-aralik-2026-planli-calismasi-hk)
+- 2026-12-08 [Kolektif Yatırım Kuruluşları Şartlı Virman Talimatına Gerekçe Alanının Eklenmesi Hk.](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2183-3e4d44aa-ab4e-46bf-887e-9785e56cfd97.pdf)
+  - PDF konu: Bu kapsamda, virman işlemlerinde yeknesaklığın sağlanması amacıyla Kolektif Yatırım Kuruluşlarının Pay Piyasası şartlı virman talimatlarına da "virman gerekçesi" alanı eklenmesine yönelik geliştirmeler tamamlanmış olup, 
+  - PDF yururluk: Halka Açık (Tasnif Dışı) Dosya aktarma yöntemi ile yapılacak virman girişlerine ilişkin dosya formatı da ekte yer almakta olup, ilgili format geçiş ile birlikte kullanılmaya başlanacak olup ilgili revizyon 16.12.2026 tar
 
 ## tspb (son 7 gun)
 
@@ -104,7 +111,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - ANELE: 12-01: 1, 12-02: 5, 12-03: 1, 12-04: 1, 12-07: 3, 12-08: 2
 - DSTKF: 12-01: 1, 12-02: 2, 12-03: 1, 12-04: 4, 12-07: 7, 12-08: 5
 - IEYHO: 12-01: 4, 12-02: 1, 12-03: 2, 12-04: 2, 12-07: 3, 12-08: 1
-- KTLEV: 12-01: 1, 12-02: 1, 12-03: 1, 12-04: 1, 12-07: 3
+- KTLEV: 12-01: 1, 12-02: 1, 12-03: 1, 12-04: 1, 12-07: 3, 12-08: 1
 - ODINE: 12-01: 1, 12-03: 1, 12-04: 2, 12-07: 1, 12-08: 1
 - OZATD: 12-01: 8, 12-02: 6, 12-03: 4, 12-04: 3, 12-07: 5, 12-08: 1
 - SELEC: 12-01: 3, 12-03: 1, 12-07: 1
