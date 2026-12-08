@@ -1,11 +1,18 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-08 12:57 TR · durum OK · seçilen 16 · yeni 1 · hata 0
+Üretim: 2026-12-08 18:57 TR · durum OK · seçilen 23 · yeni 7 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 08.12.2026 17:33:00 | BINHO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708776) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
+| 08.12.2026 17:08:17 | THYAO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708751) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 08.12.2026 16:47:14 | TCELL | [Hak Kullanımı](https://www.kap.org.tr/tr/Bildirim/1708718) | brut_kar_payi_tl=1 · BORSA İSTANBUL A.Ş. [kişi] KAP'ta yayınlanma tarihi ve saati: 08.12.2026 16:46:10 https://www.kap.org.tr/tr/Bildirim/1708718 Yapılan Açıklama Düzeltme mi ? [kişi] 09.12.2026 tarihinden itibaren hak k | OK |
+| 08.12.2026 16:21:39 | AKSEN | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708687) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 08.12.2026 15:18:59 | TURSG | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708598) | brut_kar_payi_tl=163.711.485.341 · Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 08.12.2026 13:04:46 | TAVHL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708408) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 08.12.2026 12:20:56 | BALSU,GLYHO,KRSTL,LYDHO | [Endekslerde Kullanılan Fiili Dolaşımdaki Pay Oranı](https://www.kap.org.tr/tr/Bildirim/1708381) | - Endekslerde Kullanılan Fiili Dolaşımdaki [kişi] (%) [kişi] 41 09/12/2026 [kişi]. HOLDING 58 09/12/2026 [kişi] 80 09/12/2026 LYDIA HOLDING 16 09/12/2026 Endekslerde Kullanılan Fiili Dolaşımdaki Pay Oranı Değişiklikleri | OK |
 | 08.12.2026 09:22:09 | CLEBI | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708130) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 07.12.2026 20:35:04 | TTRAK | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708087) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 07.12.2026 19:31:11 | TTKOM | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708071) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
@@ -59,10 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 01.12.2026 16:23:20 | AKFYE | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704568) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 01.12.2026 14:52:19 | HALKB,THL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704467) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 01.12.2026 14:44:02 | VESTL | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1704462) | derecelendirme_notu=B (tr) · JCR-Eurasia Rating Vestel Elektronik Sanayi ve Ticaret AŞ'nin konsolide yapısını değerlendirerek Uzun Vadeli Ulusal Notu'nu "B (tr)" ve söz konusu nota ilişkin görünümü ise " Negatif" olarak  | OK |
-| 01.12.2026 09:07:57 | TVB,VAKBN | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704048) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 30.11.2026 23:18:30 | VESTL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704027) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 30.11.2026 19:52:18 | TCELL | [İhale Süreci / Sonucu](https://www.kap.org.tr/tr/Bildirim/1704001) | 30 Kasım 2026 (bugün) tarihli özel durum açıklamamıza ilişkin olarak bağlı ortaklıklarımızdan Lifecell Dijital Servisler ve Çözümler A.Ş. ("Lifecell")'nin katılmış olduğu "TFF Süper Lig ve TFF 1. Lig Müsabakaları Yayın H | OK |
-| 30.11.2026 19:19:47 | VESTL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703990) | derecelendirme_notu=B (tr) · JCR-Eurasia Rating Vestel Elektronik Sanayi ve [kişi]'nin konsolide yapısını değerlendirerek Uzun Vadeli Ulusal Notu'nu "B (tr)" ve söz konusu nota ilişkin görünümü ise " Negatif" olarak revi | OK |
-| 30.11.2026 19:15:18 | HALKB,THL | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1703987) | İlgi: 28.11.2025 tarihli özel durum açıklamamız. JCR Eurasia Rating, Bankamızı en yüksek düzeyde yatırım yapılabilir kategori içerisinde değerlendirerek Uzun Vadeli Ulusal Notunu "AAA (tr)", Kısa Vadeli Ulusal Notunu "J1 | OK |
-| 30.11.2026 18:44:56 | TSK,TSKB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703967) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
-| 30.11.2026 18:44:37 | TSK,TSKB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1703966) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
