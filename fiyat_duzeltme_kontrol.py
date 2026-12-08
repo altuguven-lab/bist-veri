@@ -240,3 +240,9 @@ def main():
 
 if __name__ == "__main__":
     main()
+    # 08.12 (paket87): H10d uc olaylarin tek tek fiyat dogrulamasi (ayni saglayici; cikti data/fiyat_kontrol/uc_olay)
+    try:
+        import uc_olay_dogrulama
+        uc_olay_dogrulama.main()
+    except Exception as e:
+        print(f"UYARI: uc olay dogrulama: {e}")
