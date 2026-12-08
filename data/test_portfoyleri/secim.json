@@ -1,8 +1,8 @@
 {
- "uretim_utc": "2026-12-06T22:57:20.514295+00:00",
+ "uretim_utc": "2026-12-08T05:28:20.621763+00:00",
  "fiyat_tarihi": "2026-12-04",
- "hisse_orani": 0.388,
- "uygun_sayisi": 79,
+ "hisse_orani": 0.403,
+ "uygun_sayisi": 77,
  "uygun": [
   "ASELS",
   "TUPRS",
@@ -68,8 +68,6 @@
   "BINHO",
   "TRENJ",
   "AGHOL",
-  "GRSEL",
-  "BRYAT",
   "AHGAZ",
   "AKFYE",
   "AYGAZ",
@@ -92,20 +90,22 @@
   "GLRMK": "kapsam disi / fon krizi listesi",
   "HEKTS": "kapsam disi / fon krizi listesi",
   "CWENE": "kapsam disi / fon krizi listesi",
-  "OBAMS": "hacim < 50 mn TL (47.568142078)",
+  "OBAMS": "hacim < 50 mn TL (45.20516608199999)",
   "ANSGR": "temel veri yok",
-  "TTRAK": "hacim < 50 mn TL (36.36609359999999)",
-  "TUREX": "hacim < 50 mn TL (25.477201373999996)",
-  "CLEBI": "hacim < 50 mn TL (25.91769875)",
+  "GRSEL": "hacim < 50 mn TL (49.614144259999996)",
+  "BRYAT": "hacim < 50 mn TL (49.08062159999999)",
+  "TTRAK": "hacim < 50 mn TL (35.991081475)",
+  "TUREX": "hacim < 50 mn TL (24.258377867)",
+  "CLEBI": "hacim < 50 mn TL (26.0727215)",
   "KONTR": "hacim < 50 mn TL (13.8684133)",
-  "AKCNS": "hacim < 50 mn TL (37.536019825)",
+  "AKCNS": "hacim < 50 mn TL (35.442390745)",
   "ALBRK": "temel veri yok",
   "ANHYT": "temel veri yok",
-  "ENTRA": "hacim < 50 mn TL (34.252025429999996)",
-  "GWIND": "hacim < 50 mn TL (30.715213315499994)",
-  "KORDS": "hacim < 50 mn TL (45.7957384045)",
-  "LMKDC": "hacim < 50 mn TL (35.76485088400001)",
-  "SNGYO": "hacim < 50 mn TL (38.2337181825)"
+  "ENTRA": "hacim < 50 mn TL (35.62457254)",
+  "GWIND": "hacim < 50 mn TL (28.793768402499996)",
+  "KORDS": "hacim < 50 mn TL (45.569320573000006)",
+  "LMKDC": "hacim < 50 mn TL (36.613835167000005)",
+  "SNGYO": "hacim < 50 mn TL (35.910207705)"
  },
  "konsensus": {
   "durum": "OK",
@@ -139,7 +139,7 @@
    "VAKBN",
    "KRDMD",
    "DOHOL",
-   "GRSEL"
+   "YKBNK"
   ],
   "P7": [
    "RGYAS",
@@ -179,26 +179,26 @@
    "KCHOL": 0.0586
   },
   "P6": {
-   "TUPRS": 0.8741,
-   "AYGAZ": 0.8526,
-   "TOASO": 0.8367,
-   "GLYHO": 0.8297,
-   "YEOTK": 0.8029,
-   "TCKRC": 0.7963,
-   "VAKBN": 0.7767,
-   "KRDMD": 0.7619,
-   "DOHOL": 0.738,
-   "KCHOL": 0.6899,
-   "GRSEL": 0.6886,
-   "YKBNK": 0.6877,
-   "GUBRF": 0.6866,
-   "BIMAS": 0.6759,
-   "THYAO": 0.6757,
-   "CIMSA": 0.6728,
-   "TSKB": 0.665,
-   "AKFYE": 0.656,
-   "TRENJ": 0.6484,
-   "HALKB": 0.648
+   "TUPRS": 0.8746,
+   "AYGAZ": 0.8518,
+   "TOASO": 0.8396,
+   "GLYHO": 0.8249,
+   "YEOTK": 0.8074,
+   "TCKRC": 0.8006,
+   "VAKBN": 0.7727,
+   "KRDMD": 0.7705,
+   "DOHOL": 0.7398,
+   "GUBRF": 0.6898,
+   "KCHOL": 0.6897,
+   "YKBNK": 0.6834,
+   "BIMAS": 0.6788,
+   "CIMSA": 0.6782,
+   "THYAO": 0.6735,
+   "TSKB": 0.6627,
+   "AKFYE": 0.6563,
+   "TRENJ": 0.653,
+   "HALKB": 0.6527,
+   "ISDMR": 0.6506
   },
   "P7": {
    "RGYAS": 0.7979,
@@ -224,7 +224,7 @@
   }
  },
  "meta": {
-  "data_asof": "2026-12-06",
+  "data_asof": "2026-12-08",
   "price_provider": "yfinance",
   "adjustment": "ham_kapanis+bedelsiz_duzeltme (h_testleri.panel_kur adj=False)",
   "universe_asof": "BIST 100 (guncel liste) + uygunluk filtresi",
@@ -233,11 +233,11 @@
   "source_hash": "18f1bc6dc3cb7645",
   "veri_hashleri": {
    "mali_tablolar": {
-    "hash": "4e096249adc175f4",
+    "hash": "0907cdd69f98386b",
     "dosya": 101
    },
    "kap_tarihleri": {
-    "hash": "05a7c04490d46f7e",
+    "hash": "b8c36363ce1c126e",
     "dosya": 1
    },
    "endeks_uyelik": {
@@ -245,15 +245,15 @@
     "dosya": 1
    },
    "sektor_haritasi": {
-    "hash": "3daece93c2a0a7e9",
+    "hash": "05da9fc48e751148",
     "dosya": 2
    },
    "faiz_makro": {
-    "hash": "d8da2bb2e606289c",
+    "hash": "22f36366645dc04f",
     "dosya": 2
    },
    "kap_haber": {
-    "hash": "326596d08d824478",
+    "hash": "d7d5f7de4f807898",
     "dosya": 1
    }
   },
@@ -265,7 +265,7 @@
    "merkez": 175,
    "ust": 350
   },
-  "code_commit": "76c3dd8b8b5b27f6b5fc29c9598bf15df8fe4ac3",
+  "code_commit": "a2095d4da8d6e1745495465d3aeccd658f21e83c",
   "paketler": {
    "pandas": "3.1.2",
    "numpy": "2.4.6",
