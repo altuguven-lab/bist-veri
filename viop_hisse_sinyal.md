@@ -1,44 +1,44 @@
-# VİOP hisse vadeli — açık pozisyon sinyalleri — 2026-12-07
+# VİOP hisse vadeli — açık pozisyon sinyalleri — 2026-12-08
 
-Toplam APS: 74.8 mlr TL (gün içi değişim +0.86 mlr TL) · hacim 32.4 mlr TL · 47 hisse
+Toplam APS: 74.0 mlr TL (gün içi değişim -0.36 mlr TL) · hacim 30.6 mlr TL · 47 hisse
 
-**yeni short / satış baskısı:** ISCTR (fiyat -3.5%, APS +6.6% / +216 mn TL), BIMAS (fiyat -1.9%, APS +4.2% / +176 mn TL), ASTOR (fiyat -3.8%, APS +15.8% / +157 mn TL), ASELS (fiyat -0.5%, APS +1.3% / +121 mn TL), TTKOM (fiyat -6.2%, APS +16.9% / +115 mn TL), TCELL (fiyat -5.0%, APS +6.9% / +114 mn TL), SAHOL (fiyat -3.0%, APS +3.0% / +107 mn TL), YKBNK (fiyat -2.5%, APS +1.9% / +101 mn TL)
+**yeni short / satış baskısı:** GARAN (fiyat -0.5%, APS +8.5% / +186 mn TL), TUPRS (fiyat -1.2%, APS +3.8% / +167 mn TL), PGSUS (fiyat -0.5%, APS +8.8% / +77 mn TL), SAHOL (fiyat -0.6%, APS +1.5% / +54 mn TL), KRDMD (fiyat -2.0%, APS +9.7% / +49 mn TL), ENKAI (fiyat -1.0%, APS +8.8% / +45 mn TL), SISE (fiyat -1.4%, APS +3.8% / +34 mn TL), TAVHL (fiyat -1.6%, APS +1.8% / +28 mn TL)
 **short kapama:** –
-**long tasfiyesi:** TUPRS (fiyat -0.8%, APS -9.2% / -454 mn TL), THYAO (fiyat -2.5%, APS -3.8% / -377 mn TL), TRALT (fiyat -1.9%, APS -4.0% / -35 mn TL), TRMET (fiyat -2.5%, APS -2.9% / -14 mn TL), ALARK (fiyat -1.4%, APS -1.7% / -6 mn TL)
-**yeni long:** –
+**long tasfiyesi:** ASELS (fiyat -0.8%, APS -3.2% / -307 mn TL), KCHOL (fiyat -1.5%, APS -5.7% / -234 mn TL), AKBNK (fiyat -1.2%, APS -3.2% / -199 mn TL), ISCTR (fiyat -0.6%, APS -3.1% / -107 mn TL), EREGL (fiyat -1.5%, APS -4.0% / -60 mn TL), HALKB (fiyat -0.5%, APS -1.5% / -8 mn TL), AKSEN (fiyat -0.7%, APS -1.6% / -7 mn TL)
+**yeni long:** BIMAS (fiyat +1.5%, APS +1.8% / +78 mn TL), TOASO (fiyat +1.5%, APS +4.3% / +37 mn TL), PETKM (fiyat +0.8%, APS +4.8% / +23 mn TL)
 
 **Son 3 gün birikim (APS % değişim, kümülatif fiyat %)** — fiyat düşerken APS sürekli artıyorsa short birikiyor:
 
-- YKBNK: fiyat -6.5%, APS +11.5% (+582 mn TL)
-- ISCTR: fiyat -7.1%, APS +11.1% (+369 mn TL)
-- THYAO: fiyat -2.7%, APS +3.5% (+343 mn TL)
-- KCHOL: fiyat -4.3%, APS +6.3% (+250 mn TL)
-- TCELL: fiyat -9.8%, APS +12.0% (+201 mn TL)
-- TTKOM: fiyat -10.5%, APS +24.2% (+165 mn TL)
+- YKBNK: fiyat -5.5%, APS +5.1% (+256 mn TL)
+- GARAN: fiyat -2.6%, APS +11.4% (+246 mn TL)
+- ASTOR: fiyat -2.7%, APS +17.5% (+179 mn TL)
+- SAHOL: fiyat -5.1%, APS +4.5% (+165 mn TL)
+- ISCTR: fiyat -6.7%, APS +4.5% (+151 mn TL)
+- SISE: fiyat -4.5%, APS +16.1% (+135 mn TL)
 
-**Açığa satış taramasıyla kesişim (2026-10-19):** AEFES (AS pay 10.6%, skor 1/4), EKGYO (AS pay 12.2%, skor 2/4), FROTO (AS pay 10.5%, skor 1/4), MGROS (AS pay 6.1%, skor 1/4), SISE (AS pay 9.7%, skor 1/4), TCELL (AS pay 21.2%, skor 1/4), VAKBN (AS pay 7.7%, skor 2/4), YKBNK (AS pay 15.6%, skor 2/4)
+**Açığa satış taramasıyla kesişim (2026-10-19):** AEFES (AS pay 10.6%, skor 1/4), EKGYO (AS pay 12.2%, skor 2/4), GUBRF (AS pay 16.9%, skor 2/4), KRDMD (AS pay 20.5%, skor 2/4), SISE (AS pay 9.7%, skor 1/4), TAVHL (AS pay 10.2%, skor 1/4)
 
 | Hisse | APS mlr TL | APS Δ% | Fiyat Δ% | Devir % | Takvim faizi % | Sinyal |
 |---|---|---|---|---|---|---|
-| ASELS | 9.74 | +1.3 | -0.52 | 32 | 34.5 | yeni short / satış baskısı |
-| THYAO | 9.69 | -3.8 | -2.50 | 35 | 32.63 | long tasfiyesi |
-| AKBNK | 6.22 | +1.1 | -2.79 | 45 | 35.43 | yeni short / satış baskısı |
-| YKBNK | 5.34 | +1.9 | -2.52 | 43 | 36.46 | yeni short / satış baskısı |
-| TUPRS | 4.47 | -9.2 | -0.78 | 58 | 32.99 | long tasfiyesi |
-| BIMAS | 4.36 | +4.2 | -1.89 | 26 | 32.47 | yeni short / satış baskısı |
-| KCHOL | 4.17 | +0.4 | -2.43 | 37 | 35.63 |  |
-| SAHOL | 3.66 | +3.0 | -3.05 | 27 | 32.96 | yeni short / satış baskısı |
-| ISCTR | 3.48 | +6.6 | -3.51 | 69 | 35.96 | yeni short / satış baskısı |
-| GARAN | 2.20 | +2.7 | -1.57 | 54 | 33.97 | yeni short / satış baskısı |
-| TCELL | 1.76 | +6.9 | -5.03 | 45 | 31.35 | yeni short / satış baskısı |
-| TAVHL | 1.61 | +0.8 | -1.15 | 21 | 28.96 |  |
-| EREGL | 1.54 | +1.1 | -0.61 | 38 | 33.91 | yeni short / satış baskısı |
-| ASTOR | 1.15 | +15.8 | -3.83 | 150 | 27.02 | yeni short / satış baskısı |
-| EKGYO | 1.14 | +2.0 | -1.71 | 31 | 34.15 | yeni short / satış baskısı |
-| SASA | 1.00 | +2.9 | -3.65 | 41 | 28.61 | yeni short / satış baskısı |
-| SISE | 0.92 | +12.2 | -2.25 | 41 | 33.86 | yeni short / satış baskısı |
-| PGSUS | 0.89 | +4.5 | -2.82 | 60 | 28.48 | yeni short / satış baskısı |
-| TOASO | 0.86 | +7.1 | -0.92 | 50 | 34.08 | yeni short / satış baskısı |
-| TRALT | 0.84 | -4.0 | -1.93 | 82 | 31.74 | long tasfiyesi |
+| THYAO | 9.63 | -0.2 | -0.42 | 37 | 34.55 |  |
+| ASELS | 9.35 | -3.2 | -0.80 | 31 | 34.41 | long tasfiyesi |
+| AKBNK | 5.95 | -3.2 | -1.17 | 45 | 33.87 | long tasfiyesi |
+| YKBNK | 5.16 | -3.7 | +0.25 | 42 | 34.0 |  |
+| TUPRS | 4.59 | +3.8 | -1.20 | 50 | 33.01 | yeni short / satış baskısı |
+| BIMAS | 4.50 | +1.8 | +1.52 | 22 | 30.48 | yeni long |
+| KCHOL | 3.87 | -5.7 | -1.48 | 26 | 34.14 | long tasfiyesi |
+| SAHOL | 3.69 | +1.5 | -0.58 | 28 | 33.32 | yeni short / satış baskısı |
+| ISCTR | 3.35 | -3.1 | -0.61 | 56 | 33.99 | long tasfiyesi |
+| GARAN | 2.37 | +8.5 | -0.53 | 54 | 32.35 | yeni short / satış baskısı |
+| TCELL | 1.75 | -0.7 | +0.29 | 27 | 35.22 |  |
+| TAVHL | 1.61 | +1.8 | -1.55 | 23 | 35.95 | yeni short / satış baskısı |
+| EREGL | 1.46 | -4.0 | -1.53 | 60 | 34.43 | long tasfiyesi |
+| ASTOR | 1.17 | +0.9 | +0.47 | 102 | 24.91 |  |
+| EKGYO | 1.15 | +1.9 | -1.10 | 32 | 32.06 | yeni short / satış baskısı |
+| SASA | 1.00 | +2.2 | -2.27 | 69 | 29.27 | yeni short / satış baskısı |
+| PGSUS | 0.96 | +8.8 | -0.51 | 60 | 33.75 | yeni short / satış baskısı |
+| SISE | 0.94 | +3.8 | -1.38 | 34 | 34.75 | yeni short / satış baskısı |
+| TOASO | 0.91 | +4.3 | +1.48 | 68 | 26.23 | yeni long |
+| MGROS | 0.84 | +1.6 | +0.15 | 34 | 33.82 |  |
 
 Not: APS artışı yeni pozisyon demektir, kimin short/long olduğunu söylemez; fiyat yönüyle birlikte okunur. Takvim faizi = yakın ve sonraki vade arasındaki yıllıklandırılmış fark (spot gerektirmez). Tavsiye değildir.
