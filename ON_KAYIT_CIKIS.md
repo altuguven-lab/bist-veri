@@ -44,19 +44,51 @@ Sektör ölçütünde resmi BIST sektör haritası kullanılır (`sektor_resmi.p
 
 Bu gözlemler ailenin hipotezlerini seçmede kullanılmaz; aile yeni kurallarla (tez/zaman/göreli güç) açılır.
 
-## IRE kohortu — mevcut çıkış alarmları (08.12.2026, paket91; onaydan önce eklendi)
+## IRE kohortu — mevcut çıkış alarmları (08.12.2026 paket91, 08.12 paket92 revizyonu; onaydan önce, ileri veri görülmeden)
 
 Bu bölüm yeni kural değildir; canlıda zaten gönderilen üç çıkış alarmını ileri dönemde, yeni kurallardan **ayrı** ölçer. İki grup birbirine eklenmez, ayrı hüküm alır.
 
+### Olay ve pozisyon
+
 - **Alarmlar:** ACIL_CIK, POZ_AZALT, IC_STOP (her biri ayrı; aile içi 3 deneme).
-- **Olay:** Kayıt tarihinden sonraki ilk işlem gününden itibaren canlı webhook arşivindeki (`data/tv_alerts_latest.json`, `data/arsiv/tv_alerts_*.json`) her kayıt. Gölge kayıtlar (`data/golge/`) girmez. Aynı sembolde aynı alarm 10 işlem günü içinde tekrar ederse ilki sayılır.
-- **Giriş zamanı:** alarm barının kapanışından sonraki ilk 15 dk barın açılışı (intraday15 arşivi; yoksa ertesi seansın açılışı, bayrakla).
-- **Karşı olgu: aynı pozisyonu tutmak.** Çıkışın değeri = (nakit getirisi − hissenin mutlak getirisi), giriş zamanından H işlem günü sonrasının kapanışına kadar. Pozitif = çıkış işe yaradı. Nakit getirisi: TCMB politika faizi, günlük bileşik (EVDS).
+- **Olay kaynağı:** Kayıt tarihinden sonraki ilk işlem gününden itibaren canlı webhook arşivi (`data/tv_alerts_latest.json`, `data/arsiv/tv_alerts_*.json`). Gölge kayıtlar (`data/golge/`) girmez. Aynı sembolde aynı alarm 10 işlem günü içinde tekrar ederse ilki sayılır.
+- **Pozisyon kaynağı her olayda görünür tutulur:** webhook `poz_kaynak` alanı (MANUAL, INTERNAL, RESEARCH, NONE). Pine'da ACIL_CIK gerçek pozisyonla sınırlı değildir; POZ_AZALT araştırma pozisyonlarını da kapsar.
+- **İki kohort, veriden önce sabit:**
+  - **S (sinyal kohortu, hükmün tabanı):** bütün olaylar. Soru: "Alarm, hisseyi tutmaya göre daha kötü bir sonraki dönemi öngörüyor mu?" İstatistiksel hüküm bu kohortta verilir.
+  - **G (gerçek pozisyon kohortu):** alarm anında TradeMaster ekstresinden üretilen pozisyon kaydında (`data/portfoy.json`, kural 9) gerçekten açık olan pozisyonlar. Ekstre yoksa ya da pozisyon doğrulanamazsa olay G'ye girmez. G'de az olay beklenir. Ayrı hüküm verilmez; işaret ve büyüklük raporlanır.
+  - Bir alarmın AKSIYON etiketinde "çıkış" olarak kullanılması için S'de GEÇTİ, G'de en az 10 olayda aynı işaret gerekir. G 10 olaya ulaşmazsa etiket "çıkış (yalnız sinyal kanıtı)" olur.
+- **POZ_AZALT payı:** pozisyonun **%50'si** azaltılır, kalan %50 tutulur. Değer: payın 0,5 katı.
+
+### Fiyat ve maliyet
+
+- **Birincil fiyat (erişilebilir):** köprü kabul zamanından (`zaman_utc`; Telegram bildirimi bununla aynı akışta gider) sonra **açılan** ilk 15 dk barın açılışı (intraday15 arşivi).
+- **İyimser (ikincil):** alarm barının kapanışından sonraki ilk 15 dk barın açılışı.
+- **Muhafazakâr (ikincil):** birincil barın **kapanışı** (+15 dk icra gecikmesi).
+- Bar verisi yoksa ertesi seansın açılışı kullanılır ve bayraklanır. Bayraklı olay oranı %20'yi geçerse hüküm VERI_YETERSIZ olur.
+- **Maliyet, iki ekonomi ayrı:**
+  - **Nakitte kal (birincil):** tek yön %0,125 (satış). Değer = nakit getirisi − hisse getirisi − %0,125.
+  - **Sat ve ufuk sonunda geri al (ikincil):** iki yön toplam %0,25.
+  - Stres: maliyetlerin iki katı.
+
+### Getiri, ufuk ve plasebo
+
+- **Karşı olgu: aynı pozisyonu tutmak.** Değer = (nakit getirisi − hissenin mutlak getirisi), giriş fiyatından H işlem günü sonrasının kapanışına kadar. Pozitif = çıkış işe yaradı. Nakit getirisi: TCMB politika faizi, günlük bileşik (EVDS).
 - **Ufuk:** birincil H = 10 işlem günü; H = 3 ve 20 yalnız raporlanır.
-- **Maliyet:** tek yön %0,125 bir kez düşülür (çıkış ve ufuk sonunda yeniden giriş varsayımıyla toplam %0,25); stres %0,50.
-- **Plasebo:** her olay için aynı sembolde, olay tarihinden ±60 işlem günü içinde, alarm olmayan rastgele 20 gün (sabit tohum 91). Alarmın ortalaması plasebo dağılımının %95'inin üstünde olmalı.
-- **Hüküm (alarm başına):** GEÇTİ = ortalama > 0, t > 2,58, plasebo p < 0,05 ve en az 60 bağımsız olay. ZAYIF = işaret doğru, t 1,65–2,58. TERS = t < −2,58 (alarm zarar veriyor). KENAR_YOK = diğer. VERI_YETERSIZ = 250 işlem günü dolduğunda 60 olaya ulaşılmadıysa.
-- **Hüküm zamanı:** alarm 60 olaya ulaşınca ya da 250 işlem günü dolunca (hangisi önce). Ara bakış hüküm değildir; erken durdurma yoktur.
-- **Sürüm:** V163.3 canlıya geçerse (`GECIS_V163_3.md`) olaylar `schemaVersion` ile etiketlenir. Hüküm havuzlanmış olaylarla verilir; sürüm ayrımı duyarlılık olarak raporlanır. V163.3 risk mandalı bekleme süresinde kaybolan olayları geri getirdiği için olay sayısı artabilir; bu bilinen bir farktır.
+- **Plasebo:** her olay için aynı sembolde, olaydan **önceki** 11.–60. işlem günleri arasında, o sembolde aynı alarmın olmadığı rastgele 20 gün (sabit tohum 91). Plasebo değerleri olayınkiyle aynı tanımla (ertesi seans açılışı, H = 10) hesaplanır. Yalnız geçmişe bakılır; plasebo için ileri veri beklenmez.
+
+### Örneklem, belirsizlik ve hüküm
+
+- **Olgunluk:** Hükme yalnız T+10 kapanışı hüküm tarihinden önce gerçekleşmiş olaylar girer. Olgunlaşmamış olay sayılmaz, ara raporda ayrıca gösterilir.
+- **Bağımsızlık:** Asgari örneklem 60 olgun olay **ve** en az 30 farklı seans.
+- **Belirsizlik:** Ana t, gün kümelemeli standart hatayla hesaplanır (aynı gün birden çok sembolde çıkış ortak piyasa hareketidir). Duyarlılık: hafta blokları ile blok bootstrap (10.000 tekrar, tohum 91).
+- **Hüküm (alarm başına, S kohortu):**
+  - GEÇTİ = ortalama > 0, gün kümeli t > 2,58, plasebo p < 0,05, blok bootstrap %95 alt sınırı > 0.
+  - ZAYIF = işaret doğru, t 1,65–2,58.
+  - TERS = t < −2,58 (alarm zarar veriyor).
+  - KENAR_YOK = diğer.
+  - VERI_YETERSIZ = 250 işlem günü dolduğunda asgari örneklem sağlanmadıysa.
+- **Hüküm zamanı:** asgari örneklem olgun olaylarla sağlanınca ya da 250 işlem günü dolunca (hangisi önce). Ara bakış hüküm değildir; erken durdurma yoktur.
+- **Sürüm:** V163.3 canlıya geçerse (`GECIS_V163_3.md`) olaylar `schemaVersion` ile etiketlenir. Hüküm havuzlanmış olaylarla verilir; sürüm ayrımı duyarlılık olarak raporlanır. V163.3 olay sayısını artırabilir (mandal, G7); bu bilinen bir farktır.
+- **Alan uyarısı:** `stop0` IC_STOP olayında simüle dolum fiyatıdır; fiyat olarak kullanılmaz. Fiyat yalnız intraday15 arşivinden alınır.
 - **Öldürme:** TERS ya da KENAR_YOK alan alarm, AKSIYON etiketinde "çıkış" olarak kullanılmaz (kural 6); model kartında "devreden çıkarıldı" yazılır.
 - **Uygulayan betik:** `cikis_ailesi.py` (onaydan sonra, ilk ileri olaydan önce yazılır; sha256 bu dosyaya bağlanır).

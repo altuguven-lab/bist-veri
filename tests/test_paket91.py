@@ -22,25 +22,13 @@ def test_golge_yoksa_durum():
     assert gk.kiyasla([_k("P3_RADAR", "2026-12-10T08:00:00Z")], [])["durum"] == "GOLGE_VERISI_YOK"
 
 
-def test_kiyas_risk_ve_alanlar():
-    b1, b2 = "2026-12-10T08:00:00Z", "2026-12-10T09:00:00Z"
-    ek = dict(bar_kapanis_utc="2026-12-10T08:15:00Z", stop0="1", rejim0="1", rejim="0", pozsebep0="0")
-    canli = [_k("ACIL_CIK", b1), _k("P3_RADAR", b2)]
-    golge = [_k("ACIL_CIK", b1, "v163.3-golge", **ek), _k("POZ_AZALT", b2, "v163.3-golge", **ek)]
-    s = gk.kiyasla(canli, golge)
-    assert s["bar_ortak"] == 2 and s["ortak_ayni_set_orani"] == 0.5
-    assert s["risk"]["ACIL_CIK"]["yalniz_canli"] == 0
-    assert s["risk"]["POZ_AZALT"]["yalniz_golge"] == 1
-    assert s["ek_alan_eksik"] == {a: 0 for a in gk.EK_ALANLAR}
-    assert s["rejim0_farkli"] == 2
+def _oz(gun, sv="v163.2", sembol="ENJSA", **ek):
+    return _k("GUNLUK_OZET", f"{gun}T14:45:00Z", sv, sembol, **ek)
 
 
-def test_kapsam_disi_sembol_ve_tarih():
-    golge = [_k("ACIL_CIK", "2026-12-10T08:00:00Z", "v163.3-golge")]
-    canli = [_k("ACIL_CIK", "2026-12-09T08:00:00Z"), _k("ACIL_CIK", "2026-12-10T08:00:00Z", sembol="GARAN")]
-    assert gk.kiyasla(canli, golge)["canli_kayit_kapsamda"] == 0
-
-
+def test_ortak_seans_yoksa():
+    g = [_k("ACIL_CIK", "2026-12-10T08:00:00Z", "v163.3-golge")]
+    assert gk.kiyasla([_oz("2026-12-10")], g)["durum"] == "ORTAK_SEANS_YOK"
 def test_kayitlar_surum_ayrimi(tmp_path):
     import json
     p = tmp_path / "a.json"
@@ -84,3 +72,43 @@ def test_golge_yolu_canli_globlarina_girmez():
     ars = re.search(r'GOLGE_ARSIV = "([^"]+)"', js).group(1) + "_2026_12.json"
     for desen in ("data/tv_alerts_*.json", "data/tv_alerts_2*.json", "data/arsiv/*.json", "data/arsiv/tv_alerts*.json"):
         assert not fnmatch.fnmatch(yol, desen) and not fnmatch.fnmatch(ars, desen)
+
+
+GS = "v163.3-golge"
+TEL = dict(bar_kapanis_utc="2026-12-10T08:15:00Z", stop0="1", rejim0="1", rejim="0", pozsebep0="0")
+
+
+def test_kapsam_ortak_seans_ve_eksik():
+    canli = [_oz("2026-12-10"), _oz("2026-12-11"), _oz("2026-12-11", sembol="GARAN"), _oz("2026-12-12"),
+             _k("ACIL_CIK", "2026-12-11T08:00:00Z"), _k("ACIL_CIK", "2026-12-11T08:00:00Z", sembol="GARAN"),
+             _k("P3_RADAR", "2026-12-12T08:00:00Z")]
+    golge = [_oz("2026-12-10", GS, risk_tel="acil:0/0/0|poz:0/0/0|gercek_kayip:0"),
+             _oz("2026-12-11", GS, risk_tel="acil:1/1/0|poz:0/0/0|gercek_kayip:0"),
+             _k("ACIL_CIK", "2026-12-11T08:00:00Z", GS, acil_ilk_utc="2026-12-11T07:45:00Z", **TEL)]
+    s = gk.kiyasla(canli, golge)
+    assert s["ortak_seans"] == 2 and s["son_ortak_seans"] == "2026-12-11"
+    assert s["beklenen_sembol"] == 2 and s["golge_eksik_seans"] == 1        # GARAN 11.12 golgede yok
+    assert s["risk"]["ACIL_CIK"]["yalniz_canli"] == 0                        # GARAN ve 12.12 kapsam disi
+    assert s["telemetri"]["acil_ham"] == 1 and s["telemetri"]["acil_gon"] == 1
+    assert s["teslim_eksik"] == []
+
+
+def test_teslim_eksigi_ve_bozuk_telemetri():
+    canli = [_oz("2026-12-10"), _oz("2026-12-11")]
+    golge = [_oz("2026-12-10", GS, risk_tel="bozuk"), _oz("2026-12-11", GS, risk_tel="acil:2/2/1|poz:1/1/0|gercek_kayip:1")]
+    s = gk.kiyasla(canli, golge)
+    assert s["telemetri"]["telemetrisiz_seans"] == 1 and s["telemetri"]["gercek_kayip"] == 1
+    assert {x["sinyal"] for x in s["teslim_eksik"]} == {"ACIL_CIK", "POZ_AZALT"}
+
+
+def test_risk_tel_ayristir():
+    assert gk.risk_tel("acil:3/2/1|poz:0/0/0|gercek_kayip:0") == {"acil": [3, 2, 1], "poz": [0, 0, 0], "gercek_kayip": 0}
+    assert gk.risk_tel("NaN") is None
+
+
+def test_pine_telemetri_ve_g7():
+    s = open(PINE, encoding="utf-8").read()
+    assert '"risk_tel": "acil:' in s and '"acil_ilk_utc"' in s and '"poz_ilk_utc"' in s
+    assert "(canAlert or (portfolioPosition and barstate.isconfirmed)) and _urgentExitRaw" in s
+    js = open(os.path.join(KOK, "cloudflare", "cloudflare_kopru.js"), encoding="utf-8").read()
+    assert '"risk_tel", "acil_ilk_utc", "poz_ilk_utc"' in js

@@ -73,7 +73,7 @@ export function kayitlariKur(body, simdi = new Date().toISOString()) {
     poz_kaynak: s(body.poz_kaynak), karar: s(body.karar), faktor: s(body.faktor), kopru: "cloudflare-v1",
   };
   // 08.12 (paket91): V163.3 karar barina ait ek alanlar (varsa)
-  for (const a of ["bar_kapanis_utc", "stop0", "rejim0", "pozsebep0"]) if (body[a] !== undefined) sablon[a] = s(body[a]);
+  for (const a of ["bar_kapanis_utc", "stop0", "rejim0", "pozsebep0", "risk_tel", "acil_ilk_utc", "poz_ilk_utc"]) if (body[a] !== undefined) sablon[a] = s(body[a]);
   const adlar = body.signals
     ? String(body.signals).split(",").map((x) => x.trim()).filter(Boolean)
     : [s(body.signal)];

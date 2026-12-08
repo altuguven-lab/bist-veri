@@ -94,3 +94,5 @@ Kaynak: `data/alarm_karne.json` (üretim 08.12.2026 05:26 UTC), T+3 net, küme t
 | **Çıkış — stop** | IC_STOP, STOP_KIRILDI | IC_STOP ADAY, anlamlı değil (olay 137); STOP_KIRILDI YETERSIZ_ORNEK | STOP_KIRILDI yalnız kapanışla ihlal; bar içi temas görülmez (yeni sinyal gerektirdiği için P2 hükmüne kadar ertelendi) | IC_STOP: IRE kohortu | Aynı |
 
 **Genel kural:** Bir aile karnede ya da ileri dönemde TERS (t < −2,58) çıkarsa brifingde "ters işaret" olarak gösterilir ve AKSIYON etiketinden çıkarılır. Sürüm geçişi (`GECIS_V163_3.md`) karne geçmişini sıfırlamaz; sürüm ayrımlı tablo ek olarak verilir.
+
+**08.12 eki (H12 hükmü):** `data/h12/durum.md` (08.12 08:17 UTC): yüksek hacimli P4_HAZIRLIK (relvol ≥ 1) KENAR_YOK. Ana grup 107 olay, net T+3 −%0,776 (gün kümeli t −3,4). Düşük hacimli grup da negatif: 206 olay, −%0,346 (t −2,25). P4_HAZIRLIK yalnız relvol ≥ 1 diye alım alarmına yükseltilmez (kural 6). Kapsam P4 ve H12 ön kaydıdır. P3 için hacim ayrı bir sorudur ve yeni yuva ister.
