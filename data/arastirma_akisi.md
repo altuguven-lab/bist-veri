@@ -8,9 +8,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 31 |
-| haber | OK | 39 |
+| haber | OK | 38 |
 | kurum_yayin_sayfalari | OK | 47 |
-| kuresel_gorunum | OK | 16 |
+| kuresel_gorunum | OK | 14 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -127,6 +127,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Küresel kurum görünümleri ve yayınları (son 14 gün; haber ◐, kurum sayfası ✅)
 
+- 2026-12-08 **Goldman Sachs**: [Goldman Sachs CFO upbeat on 2027 outlook, cites risks - marketscreener.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMDV3UUNnLWFVOGhvbjBKeVFoTXJnR3o2QlVEYWRFODRvd1hQTUVzai1uQnJabllWR2hiZHh3enFjOE9XM0E0bWhMYWdnUVdlWTJNZDA2MmEtM2NWdWIxelE1Xzd6Qi1GNTBOVmlOc0I2UU5fNVF2ZDhBaXExUGxGTnBwUE0wTXZzQU9UOXlsS3Vxa01TbnlsUnZMejdlUy03ZzV2cS05cTM?oc=5)
 - 2026-12-08 **Morgan Stanley**: [Morgan Stanley 2027 North America IT Hardware Outlook: Top Five Stock Picks for Position Upsizing, TD Synnex Tops the L… - 深潮TechFlow](https://news.google.com/rss/articles/CBMixwFBVV95cUxPUnlhTzltbi1QTklsdHBmeUNuZVN6Sm9INzZ0ZkVXSjJtUTdlWE5sdmhIcHhoNkYxMU5odlN2c2xyMzRDRENPaHRCWm1SVWUtN2xxZERJUWZ2cWZkbG1yb3pkUll3dGkzemtnR2dFY2pPZzJaQlZaZzdzRmRqOFpaazM5QmU3amZ2RzhIb2tYbXlzMnBhdjRIU2NvNVRzdVNMdWZrTjdTc1RmNTZMMkRBUWxidnFSbjZTbFZlRmQwanRNRGxwUEZV?oc=5)
 - 2026-12-08 **Barclays**: [Barclays cuts ADM stock price target to $80 on flat 2027 outlook - Investing.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbHNRZ2ItOHlsQlZmTEd6b1VPRzlmd3ZCVnpkVlBZWF84ckg4WmVSTU01djk4aG1VdzZSNFpIVGJFV2J3MGpiYldIRU5nQUhsNW4wb0ZMQ0Z2ZXRfZnlSQTZCbVZMbE9QRnZ4VmNkS0N2STJLSDljaUdOb3lFQ2JpZVhxTUI4bmRiVV9YVXpvblFBS1VkTWhnTjZvb2tWTXVxaWhBQzhNZU5oVl9HdjNnNWUxblpaLUc5X2VWSUhqRXk?oc=5)
 - 2026-12-07 **JPMorgan**: [J.P. Morgan Releases 2027 Alternative Investments Outlook, Highlighting Selectivity and Expertise as Private and Public Markets Converge - Yahoo Finance](https://news.google.com/rss/articles/CBMikwFBVV95cUxOZzFNWkxyRm5Ic3BERkhuR2c5dFVRLV9acFRaUmFxVEFMODFxYnBSeU0weTRZUFpWcXFqSFRxaWhPVS1TLUZOSnphUHZYZHRWWGwxYVVnUnBGeEwyTXc4SmpkQ0hGdFc2RjZOdTFlMGJuQ2tWNXlUR1E4MlR6RUtIdTc2dnI3dHpVblN4TFFIcm1mb1k?oc=5)
@@ -146,7 +147,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-02 **HSBC**: [NIO stock rating downgraded by HSBC on weaker volume, margin outlook - Investing.com UK](https://news.google.com/rss/articles/CBMixwFBVV95cUxNLWNwQXRrXzdseTBzX0c4RThzS0x2MjFWNHBPV013N19PVlg3M3oyLU9ibFJIdnFRMWdlcHdqUDIteVg1ZjVnQ2xOM2dGdnRhenM0bnRRRDFjNjdGeUhDRTJlUDFQVkxlWE1rLVZsV24wT0swbG5nVUVaaDBsdFgxWXhQeEVZa3c4S3MzM0xvSE94eWFZbHB6RVhZSW41dXB5UzdyS2FQbFBtSmFlemNndmR6bExoMlpHUzZlVU1lc2NSdGN4MkpB?oc=5)
 - 2026-12-02 **Amundi**: [Amundi's 2027 Outlook: Five Forces—Policy, Capital, Technology, Energy and Pricing Power—Intertwine, Urging Investors to Break Free From Traditional Stock-Bond Framework - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE9UYlZnNzhrLS1FODFMblN1YUQ1VUQ2MmtkcHFtdG5INWFWcGlyOGJyYTZ6ZWdqR3NTcklXSFBfT3JSQkZlTWZaaXRvcHZuVkdIY2dBbXotNEY3Z2F4UHdZYjJxVlMwQlZTQmRPb3FmUUVDT0k0Znc?oc=5)
 - 2026-12-02 **BlackRock**: [BlackRock 2027 Outlook Warns State Grid Rules and Cost Fights Govern AI Data Center Pace - CASRAI](https://news.google.com/rss/articles/CBMihwFBVV95cUxPV1NtLWMxQjFrTEdIMkRHQy1Zd2VIYmxQVXhFMzBXSElfZEhMNkZBWV9fU0xVSTVwdkc3a1ZkSjNpNnNXUEtOdlpjdW5OY3BiLTZlRURZVDFKNGR3alpIeGVWajh4dGZtLWQyeE83WkZSQWZRNUdTeXpERjVlLWhaQWtwMXNYZ2c?oc=5)
-- 2026-12-02 **BlackRock**: [BlackRock’s 2027 Outlook: Gold and Bitcoin Failed to Diversify Risk During Asset Selloffs - TradingView](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNV2dCc3c2RWc0ZWI2dWViaTNJdGs1UERXWkFrQnoxMngwMEZmZ1BpMnJsN3Y5X1FkZmo0OHBDWUNzZEhudlZ3YWZBdS0zQW54ODlaUnp3TmJXUDJ6N2ppYnE4Q0FFbzBoOUUyOGJJQnFVN1BKOFd1cWZpSjM5bG81VVpYdTZEVkJ5X1RqVmVBN2tHOVhmblVpbWMzTDRiMDNYbktWWDlnNEFZbzNrMm9tWWlfY25IVk9Dc1MxYl9jSTNFRXA3N0hVMTFPNm5CVlBPbUhTc08yTnFrak9wZEhGM2JxVXBJUQ?oc=5)
 
 ## Yabancı aracı kurum takas haberleri (son 7 gün, ◐; araştırma değil, işlem akışı)
 
