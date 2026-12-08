@@ -1,4 +1,4 @@
-# Brifing hazırlık (2026-12-08 18:45 TR)
+# Brifing hazırlık (2026-12-08 19:57 TR)
 
 Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
@@ -15,24 +15,24 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 | Kaynak | Üretim (TR) | Yaş (sa) | İzin (sa) | Durum |
 |---|---|---|---|---|
-| TCMB yayin akisi | 2026-12-08 17:21 | 1.4 | 8 | GUNCEL |
-| TCMB duyuru metinleri | 2026-12-08 17:21 | 1.4 | 8 | GUNCEL |
-| TCMB PPK karar gecmisi | 2026-12-08 17:21 | 1.4 | 8 | GUNCEL |
-| TCMB EVDS (kur, politika faizi) | 2026-12-08 16:18 | 2.4 | 26 | GUNCEL |
-| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2026-12-08 17:45 | 1.0 | 26 | GUNCEL |
-| KAP PDF ozetleri | 2026-12-08 12:57 | 5.8 | 26 | GUNCEL |
-| Arastirma akisi | 2026-12-08 12:52 | 5.9 | 26 | GUNCEL |
-| Kurum kumesi | 2026-12-08 17:45 | 1.0 | 26 | GUNCEL |
-| TUIK takvimi | 2026-12-08 17:22 | 1.4 | 26 | GUNCEL |
-| TUIK bultenleri | 2026-12-08 17:24 | 1.4 | 26 | GUNCEL |
-| TCMB faiz tablolari | 2026-12-08 17:24 | 1.4 | 26 | GUNCEL |
-| Endeks/kur (Yahoo) | 2026-12-08 18:35 | 0.2 | 18 | GUNCEL |
-| BIST resmi | 2026-12-08 18:21 | 0.4 | 26 | GUNCEL |
-| TL tahvil | 2026-12-08 18:12 | 0.5 | 26 | GUNCEL |
-| Takvim (takvim.json) | 2026-12-01 12:00 | 174.8 | 216 | GUNCEL |
-| Kuresel asya | 2026-12-08 08:21 | 10.4 | 26 | GUNCEL |
-| Kuresel avrupa | 2026-12-08 12:21 | 6.4 | 26 | GUNCEL |
-| Kuresel amerika | 2026-12-08 17:51 | 0.9 | 26 | GUNCEL |
+| TCMB yayin akisi | 2026-12-08 17:21 | 2.6 | 8 | GUNCEL |
+| TCMB duyuru metinleri | 2026-12-08 17:21 | 2.6 | 8 | GUNCEL |
+| TCMB PPK karar gecmisi | 2026-12-08 17:21 | 2.6 | 8 | GUNCEL |
+| TCMB EVDS (kur, politika faizi) | 2026-12-08 16:18 | 3.6 | 26 | GUNCEL |
+| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2026-12-08 19:45 | 0.2 | 26 | GUNCEL |
+| KAP PDF ozetleri | 2026-12-08 18:57 | 1.0 | 26 | GUNCEL |
+| Arastirma akisi | 2026-12-08 18:53 | 1.1 | 26 | GUNCEL |
+| Kurum kumesi | 2026-12-08 19:45 | 0.2 | 26 | GUNCEL |
+| TUIK takvimi | 2026-12-08 17:22 | 2.6 | 26 | GUNCEL |
+| TUIK bultenleri | 2026-12-08 17:24 | 2.6 | 26 | GUNCEL |
+| TCMB faiz tablolari | 2026-12-08 17:24 | 2.6 | 26 | GUNCEL |
+| Endeks/kur (Yahoo) | 2026-12-08 18:35 | 1.4 | 18 | GUNCEL |
+| BIST resmi | 2026-12-08 19:33 | 0.4 | 26 | GUNCEL |
+| TL tahvil | 2026-12-08 18:12 | 1.7 | 26 | GUNCEL |
+| Takvim (takvim.json) | 2026-12-01 12:00 | 176.0 | 216 | GUNCEL |
+| Kuresel asya | 2026-12-08 08:21 | 11.6 | 26 | GUNCEL |
+| Kuresel avrupa | 2026-12-08 12:21 | 7.6 | 26 | GUNCEL |
+| Kuresel amerika | 2026-12-08 17:51 | 2.1 | 26 | GUNCEL |
 
 ## TCMB duyuruları (son 7 gün)
 
@@ -56,12 +56,12 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 ## Alarm sayımı (aylık arşiv, eventId tekil)
 
 - 2026-12-07 (onceki_is_gunu): 68 alarm (GUNLUK_OZET hariç: 32)
-  - AKSİYON (karne KALİTELİ): - · İZLE (karne ADAY): IC_STOP 5, SEKTOR_ROTASYONU 39
-  - BİLGİ (işlem sinyali sayılmaz): P2_ADAY 2, P3_HACIM_BEKLE 10, P3_RADAR 1, P4_HAZIRLIK 10, TASIMA 1
+  - AKSİYON (karne KALİTELİ): - · İZLE (karne ADAY): -
+  - BİLGİ (işlem sinyali sayılmaz): IC_STOP 5, P2_ADAY 2, P3_HACIM_BEKLE 10, P3_RADAR 1, P4_HAZIRLIK 10, SEKTOR_ROTASYONU 39, TASIMA 1
   - SPK süzgecindeki sembollerde alarm (BİLGİ): TRALT IC_STOP 2
 - 2026-12-08 (bugun): 86 alarm (GUNLUK_OZET hariç: 32)
-  - AKSİYON (karne KALİTELİ): - · İZLE (karne ADAY): IC_STOP 1, SEKTOR_ROTASYONU 49
-  - BİLGİ (işlem sinyali sayılmaz): P3_HACIM_BEKLE 11, P3_RADAR 1, P4_HAZIRLIK 24
+  - AKSİYON (karne KALİTELİ): - · İZLE (karne ADAY): -
+  - BİLGİ (işlem sinyali sayılmaz): IC_STOP 1, P3_HACIM_BEKLE 11, P3_RADAR 1, P4_HAZIRLIK 24, SEKTOR_ROTASYONU 49
   - SPK süzgecindeki sembollerde alarm (BİLGİ): ASTOR P3_HACIM_BEKLE 2, ASTOR P4_HAZIRLIK 2, ASTOR SEKTOR_ROTASYONU 1, TRALT IC_STOP 1, TRALT P3_HACIM_BEKLE 1, TRALT P4_HAZIRLIK 1, TRALT SEKTOR_ROTASYONU 1
 - Son alarm: 2026-12-08 18:11 TR · tekil kayıt 3260
 - Not: Sayim aylik arsiv + latest, eventId tekil. 'karar' giris motorunun durumudur; cikis alarmlarinda celiski sayilmaz.
@@ -69,11 +69,11 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Hedef/fiyat oranı tuhaf kayıtlar (hedef olarak yazılmaz)
 
-- DOAS Deniz Yatırım 2026-12-03: hedef 255.0 / kapanış 108.4 = 2.35
-- DOAS Gedik Yatırım 2026-12-02: hedef 257.9 / kapanış 108.4 = 2.38
-- FROTO Gedik Yatırım 2026-12-02: hedef 166.4 / kapanış 65.0 = 2.56
-- ARCLK Gedik Yatırım 2026-12-01: hedef 135.9 / kapanış 58.55 = 2.32
-- TSKB İş Yatırım 2026-12-01: hedef 20.0 / kapanış 8.68 = 2.3
+- DOAS Deniz Yatırım 2026-12-03: hedef 255.0 / kapanış 107.1 = 2.38
+- DOAS Gedik Yatırım 2026-12-02: hedef 257.9 / kapanış 107.1 = 2.41
+- FROTO Gedik Yatırım 2026-12-02: hedef 166.4 / kapanış 63.9 = 2.6
+- ARCLK Gedik Yatırım 2026-12-01: hedef 135.9 / kapanış 58.35 = 2.33
+- TSKB İş Yatırım 2026-12-01: hedef 20.0 / kapanış 8.66 = 2.31
 
 ## SPK bültenleri (son 7 gün)
 
