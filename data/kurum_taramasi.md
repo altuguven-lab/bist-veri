@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-08 17:45
+# Kurum taramasi - 2026-12-08 19:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -10,7 +10,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-08 | 2 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 3 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-04 | 4 |
-| KAP arsivi | **OK** | 2026-12-08 | 56 kurum bildirimi |
+| KAP arsivi | **OK** | 2026-12-08 | 61 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -42,6 +42,11 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## KAP: kurum bildirimleri (SPK, BIST, Takasbank, MKK, KAP)
 
+- **[KRITIK]** 08.12.2026 18:19:14 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708873) Pay Piyasasında Volatilite Bazlı Tedbir Sistemi
+- **[KRITIK]** 08.12.2026 18:04:29 MERKEZİ KAYIT KURULUŞU A.Ş. - [SPK İşlem Yasağı Nedeniyle Pay Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708848) SPK İşlem Yasağı Nedeniyle Pay Duyurusu
+- **[KRITIK]** 08.12.2026 17:41:32 BORSA İSTANBUL A.Ş. - [İşlem İptali](https://www.kap.org.tr/tr/Bildirim/1708813) BAP İşlem İptali
+- 08.12.2026 17:13:39 MERKEZİ KAYIT KURULUŞU A.Ş. - [Merkezi Kayıt Kuruluşu A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708754) Gerçekleşmeyen İtfa/Kupon/Getiri Ödemesi
+- 08.12.2026 17:03:24 MERKEZİ KAYIT KURULUŞU A.Ş. - [Borsada İşlem Gören Tipe Dönüşüm Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708738) DÖNÜŞÜM
 - 08.12.2026 12:20:56 BORSA İSTANBUL A.Ş. - [Endekslerde Kullanılan Fiili Dolaşımdaki Pay Oranı Değişiklikleri](https://www.kap.org.tr/tr/Bildirim/1708381) 
 - 08.12.2026 08:45:57 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708107) Yatırım Fonlarına İlişkin Rehberin 9.8. maddesi gereğince yapılan açıklama
 - 08.12.2026 08:45:44 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708105) Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama
@@ -77,14 +82,12 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 03.12.2026 08:57:57 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1705741) Yatırım Fonlarına İlişkin Rehberin 9.8. maddesi gereğince yapılan açıklama
 - 02.12.2026 18:49:59 BORSA İSTANBUL A.Ş. - [BIST Pay Endeksleri](https://www.kap.org.tr/tr/Bildirim/1705654) BIST Geri Alım Endeksi Dönemsel Değişiklikleri
 - **[KRITIK]** 02.12.2026 18:27:00 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1705628) Pay Piyasasında Volatilite Bazlı Tedbir Sistemi
-- **[KRITIK]** 02.12.2026 18:26:01 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1705626) Pay Piyasasında Volatilite Bazlı Tedbir Sistemi
-- 02.12.2026 18:19:04 BORSA İSTANBUL A.Ş. - [Borsa İstanbul A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1705602) Borçlanma Araçlarının Gözaltı Pazarı'na Alınması
-- **[KRITIK]** 02.12.2026 17:42:18 BORSA İSTANBUL A.Ş. - [İşlem İptali](https://www.kap.org.tr/tr/Bildirim/1705551) BAP İşlem İptali
-- 02.12.2026 17:26:04 MERKEZİ KAYIT KURULUŞU A.Ş. - [Merkezi Kayıt Kuruluşu A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1705520) Gerçekleşmeyen İtfa/Kupon/Getiri Ödemesi
-- 02.12.2026 16:36:10 MERKEZİ KAYIT KURULUŞU A.Ş. - [Borsada İşlem Gören Tipe Dönüşüm Duyurusu](https://www.kap.org.tr/tr/Bildirim/1705392) DÖNÜŞÜM
 
 ## Izleme listesi eslesmeleri
 
+- 08.12.2026 19:08:10 ANEL ELEKTRİK PROJE TAAHHÜT VE TİCA - [Şirket Genel Bilgi Formu](https://www.kap.org.tr/tr/Bildirim/1708933) eslesen: ANELE
+- 08.12.2026 18:04:29 MERKEZİ KAYIT KURULUŞU A.Ş. - [SPK İşlem Yasağı Nedeniyle Pay Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708848) eslesen: ANELE, SELEC
+- 08.12.2026 16:59:14 VİŞNE MADENCİLİK ÜRETİM SANAYİ VE T - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708732) eslesen: VSNMD
 - 08.12.2026 12:20:56 BORSA İSTANBUL A.Ş. - [Endekslerde Kullanılan Fiili Dolaşımdaki Pay Oranı Değişiklikleri](https://www.kap.org.tr/tr/Bildirim/1708381) eslesen: fiili dolaşım
 - 07.12.2026 18:23:45 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708031) eslesen: ANELE
 - 07.12.2026 17:24:40 İSTANBUL TAKAS VE SAKLAMA BANKASI A - [Temerrüt İşlemi](https://www.kap.org.tr/tr/Bildirim/1707843) eslesen: OZATD
@@ -102,9 +105,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 03.12.2026 16:35:25 MERKEZİ KAYIT KURULUŞU A.Ş. - [Borsada İşlem Gören Tipe Dönüşüm Duyurusu](https://www.kap.org.tr/tr/Bildirim/1706128) eslesen: GUNDG
 - 03.12.2026 09:22:10 MERKEZİ KAYIT KURULUŞU A.Ş. - [SPK İşlem Yasağı Nedeniyle Pay Duyurusu](https://www.kap.org.tr/tr/Bildirim/1705757) eslesen: KTLEV, GUNDG, TEHOL, TRHOL, PEKGY, SELEC
 - 03.12.2026 09:08:54 ODİNE SOLUTİONS TEKNOLOJİ TİCARET V - [Şirket Genel Bilgi Formu](https://www.kap.org.tr/tr/Bildirim/1705751) eslesen: ODINE
-- 03.12.2026 08:50:09 ODİNE SOLUTİONS TEKNOLOJİ TİCARET V - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1705738) eslesen: ODINE
-- 02.12.2026 19:12:07 KATILIMEVİM TASARRUF FİNANSMAN A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1705665) eslesen: KTLEV
-- 02.12.2026 18:49:59 BORSA İSTANBUL A.Ş. - [BIST Pay Endeksleri](https://www.kap.org.tr/tr/Bildirim/1705654) eslesen: SELEC
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
@@ -112,10 +112,10 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - DSTKF: 12-01: 1, 12-02: 2, 12-03: 1, 12-04: 4, 12-07: 7, 12-08: 5
 - IEYHO: 12-01: 4, 12-02: 1, 12-03: 2, 12-04: 2, 12-07: 3, 12-08: 1
 - KTLEV: 12-01: 1, 12-02: 1, 12-03: 1, 12-04: 1, 12-07: 3, 12-08: 1
-- ODINE: 12-01: 1, 12-03: 1, 12-04: 2, 12-07: 1, 12-08: 1
+- ODINE: 12-01: 1, 12-03: 1, 12-04: 2, 12-07: 1, 12-08: 2
 - OZATD: 12-01: 8, 12-02: 6, 12-03: 4, 12-04: 3, 12-07: 5, 12-08: 1
 - SELEC: 12-01: 3, 12-03: 1, 12-07: 1
-- TEHOL: 12-01: 6, 12-02: 1, 12-03: 2, 12-04: 1, 12-07: 3
+- TEHOL: 12-01: 6, 12-02: 1, 12-03: 2, 12-04: 1, 12-07: 3, 12-08: 1
 - TUKAS: 12-01: 1
 
 ## Takvim (bugun-1 .. +14 gun)
