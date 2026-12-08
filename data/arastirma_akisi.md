@@ -8,9 +8,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 30 |
-| haber | OK | 43 |
+| haber | OK | 39 |
 | kurum_yayin_sayfalari | OK | 47 |
-| kuresel_gorunum | OK | 17 |
+| kuresel_gorunum | OK | 14 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -44,24 +44,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | 2026-12-01 | VAKBN | İş Yatırım (A) | 45.0 | AL | AYNI | ✅ (toplayıcı) |
 | 2026-12-01 | PETKM | Deniz Yatırım (B) | 21.0 | TUT | AYNI | ✅ (toplayıcı) |
 | 2026-12-01 | AEFES | Gedik Yatırım (B) | 21.63 | Endekse Paralel Getiri | ASAGI (27.2 → -20.5%) | ✅ (toplayıcı) |
-| 2026-11-30 | HALKB | Yapı Kredi Yatırım (A) | 47.0 | TUT | AYNI | ✅ (toplayıcı) |
-| 2026-11-30 | GARAN | Yapı Kredi Yatırım (A) | 165.0 | TUT | AYNI | ✅ (toplayıcı) |
-| 2026-11-30 | AKBNK | Yapı Kredi Yatırım (A) | 88.0 | AL | AYNI | ✅ (toplayıcı) |
-| 2026-11-30 | ULKER | Garanti BBVA Yatırım (A-) | 119.8 | Endeks Üstü Getiri | ASAGI (172.5 → -30.6%) | ✅ (toplayıcı) |
-| 2026-11-30 | TUPRS | Garanti BBVA Yatırım (A-) | 403.6 | Endekse Paralel Getiri | YUKARI (367.3 → 9.9%) | ✅ (toplayıcı) |
-| 2026-11-30 | TTKOM | Garanti BBVA Yatırım (A-) | 86.0 | Endeks Üstü Getiri | ASAGI (88.0 → -2.3%) | ✅ (toplayıcı) |
-| 2026-11-30 | TCELL | Garanti BBVA Yatırım (A-) | 164.0 | Endeks Üstü Getiri | YUKARI (159.0 → 3.1%) | ✅ (toplayıcı) |
-| 2026-11-30 | THYAO | Garanti BBVA Yatırım (A-) | 536.0 | Endeks Üstü Getiri | YUKARI (490.0 → 9.4%) | ✅ (toplayıcı) |
-| 2026-11-30 | MGROS | Garanti BBVA Yatırım (A-) | 856.1 | Endeks Üstü Getiri | ASAGI (970.0 → -11.7%) | ✅ (toplayıcı) |
-| 2026-11-30 | TRALT | Garanti BBVA Yatırım (A-) | 62.0 | Endeks Üstü Getiri | YUKARI (58.0 → 6.9%) | ✅ (toplayıcı) |
-| 2026-11-30 | SISE | Garanti BBVA Yatırım (A-) | 50.8 | Endekse Paralel Getiri | ASAGI (57.0 → -10.9%) | ✅ (toplayıcı) |
-| 2026-11-30 | PGSUS | Garanti BBVA Yatırım (A-) | 260.0 | Endeks Üstü Getiri | ASAGI (266.0 → -2.3%) | ✅ (toplayıcı) |
-| 2026-11-30 | TAVHL | Garanti BBVA Yatırım (A-) | 472.0 | Endeks Üstü Getiri | YUKARI (448.0 → 5.4%) | ✅ (toplayıcı) |
-| 2026-11-30 | TRMET | Garanti BBVA Yatırım (A-) | 160.0 | Endekse Paralel Getiri | YUKARI (142.0 → 12.7%) | ✅ (toplayıcı) |
-| 2026-11-30 | BIMAS | Garanti BBVA Yatırım (A-) | 596.1 | Endeks Üstü Getiri | YUKARI (508.0 → 17.3%) | ✅ (toplayıcı) |
-| 2026-11-30 | FROTO | Garanti BBVA Yatırım (A-) | 128.6 | Endeks Üstü Getiri | ASAGI (148.5 → -13.4%) | ✅ (toplayıcı) |
-| 2026-11-30 | EKGYO | Garanti BBVA Yatırım (A-) | 42.0 | Endeks Üstü Getiri | YUKARI (41.0 → 2.4%) | ✅ (toplayıcı) |
-| 2026-11-30 | AEFES | Garanti BBVA Yatırım (A-) | 22.5 | Endekse Paralel Getiri | ASAGI (25.0 → -10.0%) | ✅ (toplayıcı) |
 
 ## Diğer BIST100 hedef/tavsiye (son 7 gün)
 
@@ -77,22 +59,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | 2026-12-01 | ARCLK | Şeker Yatırım (-) | 111.0 | AL | AYNI | ✅ (toplayıcı) |
 | 2026-12-01 | ALBRK | İş Yatırım (A) | 11.74 | AL | AYNI | ✅ (toplayıcı) |
 | 2026-12-01 | TSKB | İş Yatırım (A) | 20.0 | AL | AYNI | ✅ (toplayıcı) |
-| 2026-11-30 | TSKB | Yapı Kredi Yatırım (A) | 15.0 | AL | AYNI | ✅ (toplayıcı) |
-| 2026-11-30 | YATAS | Garanti BBVA Yatırım (A-) | 33.6 | Endeks Üstü Getiri | ASAGI (62.5 → -46.2%) | ✅ (toplayıcı) |
-| 2026-11-30 | SOKM | Garanti BBVA Yatırım (A-) | 90.0 | Endeks Üstü Getiri | YUKARI (80.0 → 12.5%) | ✅ (toplayıcı) |
-| 2026-11-30 | LMKDC | Garanti BBVA Yatırım (A-) | 56.0 | Endeks Üstü Getiri | YUKARI (52.0 → 7.7%) | ✅ (toplayıcı) |
-| 2026-11-30 | KCAER | Garanti BBVA Yatırım (A-) | 20.0 | Endeks Üstü Getiri | ASAGI (21.4 → -6.5%) | ✅ (toplayıcı) |
-| 2026-11-30 | KRDMD | Garanti BBVA Yatırım (A-) | 47.0 | Endekse Paralel Getiri | AYNI | ✅ (toplayıcı) |
-| 2026-11-30 | DOAS | Garanti BBVA Yatırım (A-) | 206.8 | Endeks Üstü Getiri | ASAGI (242.7 → -14.8%) | ✅ (toplayıcı) |
-| 2026-11-30 | CIMSA | Garanti BBVA Yatırım (A-) | 71.4 | Endeks Üstü Getiri | YUKARI (64.3 → 11.0%) | ✅ (toplayıcı) |
-| 2026-11-30 | GWIND | Garanti BBVA Yatırım (A-) | 31.6 | Endeks Üstü Getiri | ASAGI (39.6 → -20.2%) | ✅ (toplayıcı) |
-| 2026-11-30 | ENTRA | Garanti BBVA Yatırım (A-) | 6.9 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
-| 2026-11-30 | ISGYO | Garanti BBVA Yatırım (A-) | 27.8 | Endekse Paralel Getiri | YUKARI (22.4 → 24.1%) | ✅ (toplayıcı) |
-| 2026-11-30 | AVPGY | Garanti BBVA Yatırım (A-) | 96.0 | Endeks Üstü Getiri | YUKARI (85.0 → 12.9%) | ✅ (toplayıcı) |
-| 2026-11-30 | TRGYO | Garanti BBVA Yatırım (A-) | 168.0 | Endeks Üstü Getiri | YUKARI (111.0 → 51.4%) | ✅ (toplayıcı) |
-| 2026-11-30 | RGYAS | Garanti BBVA Yatırım (A-) | 398.0 | Endeks Üstü Getiri | YUKARI (341.0 → 16.7%) | ✅ (toplayıcı) |
-| 2026-11-30 | ARCLK | Garanti BBVA Yatırım (A-) | 101.0 | Endekse Paralel Getiri | ASAGI (130.0 → -22.3%) | ✅ (toplayıcı) |
-| 2026-11-30 | AKCNS | Garanti BBVA Yatırım (A-) | 305.0 | Endeks Üstü Getiri | ASAGI (308.0 → -1.0%) | ✅ (toplayıcı) |
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
@@ -194,8 +160,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-01 QNB Yatırım: [QNB Türkiye İyilik Kermesi 5. Kez Düzenlendi - Banka Dünyası](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Wck1tTjlSd3Y4MV9YWWl0bUZEOFh3T2VMYWVvMGpwOVhkUm9hRGpnaGl4TTNJR0dYZUdMaWhCY2Q0Zmszc192V19BeGlEZU5RZmZ3YjZGN0MyTHlXTHdfVzA5NTAzQ2U3?oc=5)
 - 2026-12-01 : [TUPRS Ve AEFES İçin Yeni Hedef Fiyatlar Açıklandı - Finans Hattı](https://news.google.com/rss/articles/CBMif0FVX3lxTE5Xd0pVZ2oyVU9rMl9EYm50c0NaN3h0Y1R4bUNWRTltNk1nUHprQ0NCN2tvYVVCSG8yeGZ1NUs1eG5wZlJWQWxBWjk2d3JUWmNVSGxQUk5qNjBhTEV0WkE2MnNzeUJaT1ZaX21IMXZUR2tSalFwV0F0UmxXeDlnQUU?oc=5)
 - 2026-12-01 : [TUPRS için hedef fiyat 500 TL'yi geçti - Hisse.net](https://news.google.com/rss/articles/CBMigwFBVV95cUxQaWZhUE42NDFlLVktVkhvN1ZhblNJa3diZzZsNmhwXzJra2w3OXdfRkFLaXVhSTlid21jQ2pBaHYyRU92YzJKV1BiZ2tjaXgxc2daMEF2U2ZadWxOZU9UMVNXVFdWNHh0TlNTZi1Rc0taNjFxLXJoSGo1MjNfcG9TeDMxY9IBgwFBVV95cUxQaWZhUE42NDFlLVktVkhvN1ZhblNJa3diZzZsNmhwXzJra2w3OXdfRkFLaXVhSTlid21jQ2pBaHYyRU92YzJKV1BiZ2tjaXgxc2daMEF2U2ZadWxOZU9UMVNXVFdWNHh0TlNTZi1Rc0taNjFxLXJoSGo1MjNfcG9TeDMxYw?oc=5)
-- 2026-11-30 Yapı Kredi Yatırım: [Yapı Kredi Yatırım, 10 tüketim hissesinden dokuzunda hedef fiyatı düşürdü - EKOTÜRK](https://news.google.com/rss/articles/CBMipAFBVV95cUxNTkFLSHltdlJKdXZBX0FTWHhHcklodkI3LTFheHN1R2VLVDQzUzk5clNFSUQxU0twZEVoYzF1QmJBWkN3YUNRWFZCSS1zZ2U0MGhOcGpPU01jajVWbk5hcnRacjFwZXpIOWZMSlpzc1ViTENyVWpXY2Q1clVKdFhuUTczOHl4Z0VUN0pvd3ppRmVaT1RlY2JHYlBablRjQUhocTNWOA?oc=5)
-- 2026-11-30 Deniz Yatırım: [BRSAN Hisse Hedef Fiyat: Deniz Yatırım'dan AL Tavsiyesi - Finans Hattı](https://news.google.com/rss/articles/CBMijAFBVV95cUxNYVZuTXRPcUhDVWxnWE5KWWwtMExQTjkxdDN4THRJdWR3VFNrZFBOWGlUa1NLTGJ6N1ZyaUtHWURaZWxIeW5SRHRFbG5QR1A3VWF3d3U4d1NJa0N1QWJEdHlMUGlfUUtxeUtER2RPV3RwNDJLVE5lQmNFUU8zTkNIcFhqU0dGZVh1Tm1iZA?oc=5)
 
 Revizyon yönü yalnız bu arşivdeki önceki kayıtla karşılaştırmadır; arşiv 20.11.2026'da başladı.
 Gözlem amaçlıdır, tavsiye değildir.
