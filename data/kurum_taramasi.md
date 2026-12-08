@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-08 11:45
+# Kurum taramasi - 2026-12-08 13:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -10,7 +10,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-11-27 | 0 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 3 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-04 | 4 |
-| KAP arsivi | **OK** | 2026-12-08 | 53 kurum bildirimi |
+| KAP arsivi | **OK** | 2026-12-08 | 55 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -35,6 +35,8 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## KAP: kurum bildirimleri (SPK, BIST, Takasbank, MKK, KAP)
 
+- 08.12.2026 08:45:57 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708107) Yatırım Fonlarına İlişkin Rehberin 9.8. maddesi gereğince yapılan açıklama
+- 08.12.2026 08:45:44 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708105) Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama
 - **[KRITIK]** 07.12.2026 18:25:49 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708036) Pay Piyasasında Volatilite Bazlı Tedbir Sistemi
 - **[KRITIK]** 07.12.2026 18:23:45 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708031) Pay Piyasasında Volatilite Bazlı Tedbir Sistemi
 - **[KRITIK]** 07.12.2026 17:41:01 BORSA İSTANBUL A.Ş. - [İşlem İptali](https://www.kap.org.tr/tr/Bildirim/1707924) BAP İşlem İptali
@@ -73,8 +75,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 02.12.2026 17:26:04 MERKEZİ KAYIT KURULUŞU A.Ş. - [Merkezi Kayıt Kuruluşu A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1705520) Gerçekleşmeyen İtfa/Kupon/Getiri Ödemesi
 - 02.12.2026 16:36:10 MERKEZİ KAYIT KURULUŞU A.Ş. - [Borsada İşlem Gören Tipe Dönüşüm Duyurusu](https://www.kap.org.tr/tr/Bildirim/1705392) DÖNÜŞÜM
 - 02.12.2026 09:03:22 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1704917) Yatırım Fonlarına İlişkin Rehberin 9.8. maddesi gereğince yapılan açıklama
-- 02.12.2026 09:03:09 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1704916) Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama
-- **[KRITIK]** 01.12.2026 18:24:19 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1704831) Pay Piyasasında Volatilite Bazlı Tedbir Sistemi
 
 ## Izleme listesi eslesmeleri
 
@@ -101,12 +101,12 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
-- ANELE: 12-01: 1, 12-02: 5, 12-03: 1, 12-04: 1, 12-07: 3
-- DSTKF: 12-01: 1, 12-02: 2, 12-03: 1, 12-04: 4, 12-07: 7
-- IEYHO: 12-01: 4, 12-02: 1, 12-03: 2, 12-04: 2, 12-07: 3
+- ANELE: 12-01: 1, 12-02: 5, 12-03: 1, 12-04: 1, 12-07: 3, 12-08: 2
+- DSTKF: 12-01: 1, 12-02: 2, 12-03: 1, 12-04: 4, 12-07: 7, 12-08: 3
+- IEYHO: 12-01: 4, 12-02: 1, 12-03: 2, 12-04: 2, 12-07: 3, 12-08: 1
 - KTLEV: 12-01: 1, 12-02: 1, 12-03: 1, 12-04: 1, 12-07: 3
-- ODINE: 12-01: 1, 12-03: 1, 12-04: 2, 12-07: 1
-- OZATD: 12-01: 8, 12-02: 6, 12-03: 4, 12-04: 3, 12-07: 5
+- ODINE: 12-01: 1, 12-03: 1, 12-04: 2, 12-07: 1, 12-08: 1
+- OZATD: 12-01: 8, 12-02: 6, 12-03: 4, 12-04: 3, 12-07: 5, 12-08: 1
 - SELEC: 12-01: 3, 12-03: 1, 12-07: 1
 - TEHOL: 12-01: 6, 12-02: 1, 12-03: 2, 12-04: 1, 12-07: 3
 - TUKAS: 12-01: 1
