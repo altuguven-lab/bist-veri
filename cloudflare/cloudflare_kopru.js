@@ -12,14 +12,14 @@
 //  3) BILDIRIM (istege bagli): karar sinyalleri (giris / cikis / stop) Telegram'a tek satir okunabilir
 //     mesaj olarak gider; nihai KARAR alani her mesajda gosterilir (16.11 Baskan karari).
 //     Bilgi sinyalleri (P4, P3_RADAR, SEKTOR_ROTASYONU, P3_HACIM_BEKLE, TASIMA, GUNLUK_OZET) gonderilmez.
-//  4) GECIS (istege bagli): PIPEDREAM_URL tanimliysa her istek Pipedream'e de iletilir; gecis haftasi
+//  4) (08.12.2026, paket89) Pipedream kopyasi KALDIRILDI; PIPEDREAM_URL kullanilmaz. Eski not: gecis haftasi
 //     iki hat birlikte yazar, depo eventId ile tekillestirir. Bir hafta sonra bu degisken silinir.
 //
 // GEREKEN AYARLAR (Cloudflare > Worker > Settings):
 //   KV baglantisi  : OLAYLAR  (bir KV namespace)
 //   Gizli (Secret) : GITHUB_TOKEN  (fine-grained, yalniz altuguven-lab/bist-veri, Contents: Read and write)
 //   Gizli          : WEBHOOK_KEY   (uzun rastgele metin; TradingView adresinde ?k= olarak kullanilir)
-//   Istege bagli   : TELEGRAM_TOKEN, TELEGRAM_CHAT, PIPEDREAM_URL
+//   Istege bagli   : TELEGRAM_TOKEN, TELEGRAM_CHAT, IP8_WEBHOOK_KEY (PIPEDREAM_URL 08.12.2026'dan beri kullanilmaz; silinebilir)
 //   Cron Triggers  : "*/2 5-17 * * MON-FRI", "*/10 6-7 * * SAT" ve "30 20 * * MON-FRI"  (UTC; 23.11 paket55)
 // Bu dosyanin aynisi repoda cloudflare_kopru.js olarak yedeklenir. ANAHTARLAR KODDA YOKTUR.
 
@@ -274,9 +274,7 @@ async function kabul(request, env, ctx) {
       }).catch(() => null));
     }
   }
-  if (env.PIPEDREAM_URL) {
-    arka.push(fetch(env.PIPEDREAM_URL, { method: "POST", headers: { "Content-Type": "application/json" }, body: ham }).catch(() => null));
-  }
+  // 08.12 (paket89): Pipedream kopyasi kaldirildi (kota; 05.12'den beri 503). PIPEDREAM_URL artik kullanilmaz.
   if (arka.length) ctx.waitUntil(Promise.all(arka));
   return new Response(`kaydedildi: ${kayitlar.length}`, { status: 200 });
 }
@@ -467,19 +465,37 @@ export const ZAMANLI_CMT = {
   "07:50": ["piyasa_dongusu_tetikle"],                                      // 10:50 TR
 };
 
+// 08.12 (paket90): Pipedream'in cron tetikleri de buraya tasindi. Pipedream 05.12'den beri calismadigi icin:
+//   bist_veri_tetikle (fiyat, update.yml)  : hafta ici 07-15 UTC her saatin 04 ve 34. dakikasi (eski Pipedream ritmi)
+//   haber_tetikle (haber + KAP arsivi + kurum taramasi): HER GUN 2 saatte bir, 44. dakika (Pipedream :43'tu; cift dakika gerekir)
+// Hafta ici 05-17 UTC disindaki haber tetikleri icin Cloudflare'de ek cron gerekir: "44 */2 * * *" (Triggers > Cron).
+export function periyodikOlaylar(zamanMs) {
+  const d = new Date(zamanMs);
+  const g = d.getUTCDay(), h = d.getUTCHours(), m = d.getUTCMinutes();
+  const out = [];
+  if (g >= 1 && g <= 5 && h >= 7 && h <= 15 && (m === 4 || m === 34)) out.push("bist_veri_tetikle");
+  if (h % 2 === 0 && m === 44) out.push("haber_tetikle");
+  return out;
+}
+
 export function zamanliOlaylar(zamanMs) {
   const d = new Date(zamanMs);
   const g = d.getUTCDay();                       // 0 Pazar ... 6 Cumartesi
   const anahtar = `${String(d.getUTCHours()).padStart(2, "0")}:${String(d.getUTCMinutes()).padStart(2, "0")}`;
-  if (g === 0) return [];
-  if (g === 6) return ZAMANLI_CMT[anahtar] || [];
-  return [...(ZAMANLI[anahtar] || []), ...(g === 5 ? (ZAMANLI_CUMA[anahtar] || []) : [])];
+  const per = periyodikOlaylar(zamanMs);
+  if (g === 0) return per;
+  if (g === 6) return [...(ZAMANLI_CMT[anahtar] || []), ...per];
+  return [...(ZAMANLI[anahtar] || []), ...(g === 5 ? (ZAMANLI_CUMA[anahtar] || []) : []), ...per];
 }
 
 export async function zamanliTetik(env, zamanMs) {
   const olaylar = zamanliOlaylar(zamanMs);
   const sonuc = [];
   for (const tur of olaylar) {
+    // 08.12 (paket90): ayni dakikada iki cron tetigi (*/2 ve "44 */2") ayni isi iki kez gondermesin
+    const kilit = `zt:${tur}:${Math.floor(zamanMs / 60000)}`;
+    if (env.OLAYLAR && (await env.OLAYLAR.get(kilit))) { sonuc.push(`${tur}:tekrar`); continue; }
+    if (env.OLAYLAR) await env.OLAYLAR.put(kilit, "1", { expirationTtl: 600 });
     const r = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/dispatches`, {
       method: "POST",
       headers: { Authorization: `Bearer ${env.GITHUB_TOKEN}`, Accept: "application/vnd.github+json",
@@ -493,10 +509,46 @@ export async function zamanliTetik(env, zamanMs) {
   return sonuc;
 }
 
+// ---------- TAZELIK UYARISI (08.12.2026, paket89) ----------
+// IP-8 (10:00 TR) ve V195 (18:11 TR) gunluk kayitlari gelmezse Telegram'a GUNDE BIR KEZ uyari. GitHub Issue (saglik_kontrol.py)
+// e-postasi gozden kacabiliyor (04-08.12 arasi kayitlar boyle kayboldu). Tatiller config/market_calendar.yml'den okunur.
+export const TAZELIK = { "07:30": ["data/ip8_sinyal_latest.json", "IP-8 gunluk sektor ozeti"],
+                         "15:40": ["data/v195_radar_latest.json", "V195 gunluk radar"] };
+
+export function trTarih(zamanMs) {
+  return new Date(zamanMs + 3 * 3600 * 1000).toISOString().slice(0, 10);
+}
+
+export async function tazelikUyari(env, zamanMs) {
+  const d = new Date(zamanMs);
+  const anahtar = `${String(d.getUTCHours()).padStart(2, "0")}:${String(d.getUTCMinutes()).padStart(2, "0")}`;
+  const is = TAZELIK[anahtar];
+  if (!is || d.getUTCDay() === 0 || d.getUTCDay() === 6 || !env.TELEGRAM_TOKEN || !env.TELEGRAM_CHAT) return null;
+  const bugun = trTarih(zamanMs);
+  const kv = `uyari:${is[0]}:${bugun}`;
+  if (await env.OLAYLAR.get(kv)) return "zaten uyarildi";
+  try {
+    const r = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/contents/config/market_calendar.yml?ref=main`,
+      { headers: { Authorization: `Bearer ${env.GITHUB_TOKEN}`, Accept: "application/vnd.github.raw", "User-Agent": "bist-veri-cloudflare" } });
+    if (r.ok && (await r.text()).includes(bugun)) return "tatil";
+  } catch (e) { /* takvim okunamazsa denetime devam */ }
+  const m = await gh(env).oku(is[0]).catch(() => null);
+  const son = m?.icerik?.son_kayit?.tarih || null;
+  if (son === bugun) return "tamam";
+  await env.OLAYLAR.put(kv, "1", { expirationTtl: 2 * 24 * 3600 });
+  await fetch(`https://api.telegram.org/bot${env.TELEGRAM_TOKEN}/sendMessage`, {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ chat_id: env.TELEGRAM_CHAT, text: `VERI UYARISI | ${is[1]} bugun (${bugun}) gelmedi. Son kayit: ${son || "-"}.\n` +
+      `TradingView alarmi aktif mi ve webhook adresi Cloudflare kopru adresi mi? (Pipedream kullanilmiyor.)` }),
+  }).catch(() => null);
+  return `uyari: son ${son}`;
+}
+
 export default {
   fetch: (request, env, ctx) => kabul(request, env, ctx),
   // iki aktarma birbirinden bagimsiz: biri hata verirse digeri yine calisir
   // aktarmalar ve zamanli tetik birbirinden bagimsiz: biri hata verirse digerleri yine calisir
   scheduled: (event, env, ctx) => ctx.waitUntil(Promise.allSettled([
-    aktar(env), piyasaAktar(env), zamanliTetik(env, event.scheduledTime), etiketTazele(env, event.scheduledTime)])),
+    aktar(env), piyasaAktar(env), zamanliTetik(env, event.scheduledTime), etiketTazele(env, event.scheduledTime),
+    tazelikUyari(env, event.scheduledTime)])),
 };
