@@ -163,6 +163,88 @@ function gh(env) {
   };
 }
 
+// ---------- 1c) IP-8 / V195 GUNLUK KAYITLARI (08.12.2026, paket88) ----------
+// Pipedream (ip8_pipedream_kod_adimi.js v2) 05.12'den beri 503 donuyor; IP-8 ve V195 kayitlari 04.12'den beri yazilmiyordu.
+// Ayni kurallar (sema dogrulamasi, test payload'i atlama, tarih/olay anahtariyla tekrar korumasi, ay donumu arsivi,
+// yazilamazsa inbox) burada uygulanir; dosya bicimleri DEGISMEZ (okuyucular ayni kalir).
+export const IP8_TIPLER = ["IP8_GUNLUK_SEKTOR_OZET", "V195_GUNLUK_RADAR", "IP8_REJIM_DEGISTI", "IP8_EN_GUCLU_SEKTOR_DEGISTI"];
+const IP8_MAX_KAYIT = 500;
+
+export function ip8Kayit(body, alinma = new Date().toISOString()) {
+  if (typeof body.tarih !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(body.tarih)) return { hata: `Gecersiz tarih: ${body.tarih}` };
+  if (body.tip === "IP8_GUNLUK_SEKTOR_OZET") {
+    if (body.versiyon !== "0.4-P2") return { hata: `Beklenmeyen sema surumu: ${body.versiyon}` };
+    if (!Array.isArray(body.sektorler) || body.sektorler.length !== 11) return { hata: "Eksik sektor payloadi" };
+    if (body.test === true || body.sektorler.some((x) => x.evre === "TEST" || x.aksiyon === "TEST" || x.lider === "TESTHISSE"))
+      return { atla: "test payload'i" };
+    return { yol: "data/ip8_sinyal_latest.json", etiket: "IP8 gunluk sektor ozet", arsivOnEk: "ip8_sinyal",
+      kaynak: "IP-8 Sektor Rotasyon Motoru (TradingView alert() -> Cloudflare)", anahtar: (k) => k.tarih,
+      yeni: { alinma_zamani_utc: alinma, tarih: body.tarih, versiyon: String(body.versiyon ?? "?"), rejim: String(body.rejim ?? "?"),
+        breadthYumusatilmamis: body.breadthYumusatilmamis ?? null, xuKapanis: body.xuKapanis ?? null,
+        xuGunlukGetiri: body.xuGunlukGetiri ?? null, isinmaTamamMi: body.isinmaTamamMi ?? null,
+        kesitselKapsam: body.kesitselKapsam ?? null, universeVersion: body.universeVersion ?? null,
+        stateAgeDays: body.stateAgeDays ?? null, sektorler: body.sektorler } };
+  }
+  if (body.tip === "V195_GUNLUK_RADAR") {
+    if (!Array.isArray(body.radar) || body.radar.length !== 30) return { hata: "Eksik radar payloadi" };
+    if (body.test === true) return { atla: "test payload'i" };
+    const { webhookKey, tip, ...gerisi } = body;
+    return { yol: "data/v195_radar_latest.json", etiket: "V195 gunluk radar", arsivOnEk: "v195_radar",
+      kaynak: "V195 CTRL KURUMSAL gunluk radar kaydi (TradingView alert() -> Cloudflare)", anahtar: (k) => k.tarih,
+      yeni: { alinma_zamani_utc: alinma, ...gerisi } };
+  }
+  return { yol: "data/ip8_olaylar_latest.json", etiket: "IP8 olay " + body.tip.replace("IP8_", ""), arsivOnEk: "ip8_olaylar",
+    kaynak: "IP-8 rejim ve en guclu sektor degisim olaylari (TradingView alert() -> Cloudflare)", anahtar: (k) => `${k.tarih}|${k.tip}`,
+    yeni: { alinma_zamani_utc: alinma, tarih: body.tarih, tip: body.tip, eski: body.eski ?? null, yeni: body.yeni ?? null,
+      breadth: body.breadth ?? null } };
+}
+
+export function ip8Birlestir(icerik, k, buAy) {
+  let gecmis = Array.isArray(icerik?.gunluk_gecmis) ? icerik.gunluk_gecmis : [];
+  const dosyaAy = icerik?.son_kayit?.tarih ? icerik.son_kayit.tarih.slice(0, 7) : buAy;
+  const arsiv = dosyaAy !== buAy && gecmis.length ? { ay: dosyaAy, gun_sayisi: gecmis.length, gunler: gecmis } : null;
+  if (arsiv) gecmis = [];
+  gecmis = gecmis.filter((x) => k.anahtar(x) !== k.anahtar(k.yeni));
+  gecmis.unshift(k.yeni);
+  gecmis.sort((x, y) => String(k.anahtar(y)).localeCompare(String(k.anahtar(x))));
+  gecmis = gecmis.slice(0, IP8_MAX_KAYIT);
+  return { arsiv, dosya: { son_guncelleme_utc: new Date().toISOString(), kaynak: k.kaynak, kayit_sayisi: gecmis.length,
+    son_kayit: gecmis[0], gunluk_gecmis: gecmis } };
+}
+
+export async function ip8Yaz(env, body) {
+  if (env.IP8_WEBHOOK_KEY && body.webhookKey !== env.IP8_WEBHOOK_KEY) return new Response("yetkisiz (webhookKey)", { status: 401 });
+  const k = ip8Kayit(body);
+  if (k.hata) return new Response(k.hata, { status: 422 });
+  if (k.atla) return new Response(`atlandi: ${k.atla}`, { status: 200 });
+  const G = gh(env);
+  const buAy = k.yeni.tarih.slice(0, 7);
+  let sonHata = null;
+  for (let deneme = 1; deneme <= 5; deneme++) {
+    try {
+      const m = await G.oku(k.yol);
+      const { arsiv, dosya } = ip8Birlestir(m?.icerik, k, buAy);
+      if (arsiv) {
+        const ay = `data/arsiv/${k.arsivOnEk}_${arsiv.ay.replace("-", "_")}.json`;
+        const a = await G.oku(ay).catch(() => null);
+        await G.yaz(ay, arsiv, `${k.etiket} arsivi ${arsiv.ay}`, a?.sha);
+      }
+      await G.yaz(k.yol, dosya, `${k.etiket}: ${k.yeni.tarih}`, m?.sha);
+      return new Response(`${k.etiket} yazildi: ${k.yeni.tarih}`, { status: 200 });
+    } catch (e) {
+      sonHata = e;
+      await new Promise((r) => setTimeout(r, 300 * deneme + Math.floor(Math.random() * 300 * deneme)));
+    }
+  }
+  try {
+    await G.yaz(`data/inbox/${k.arsivOnEk}_${k.yeni.tarih}_${Math.floor(Math.random() * 1e6)}.json`, k.yeni,
+      `${k.etiket} INBOX: ${k.yeni.tarih}`);
+    return new Response("ana dosya yazilamadi, inbox'a birakildi", { status: 202 });
+  } catch (e2) {
+    return new Response(`yazilamadi: ${String(sonHata)}`, { status: 502 });
+  }
+}
+
 // ---------- 1) KABUL ----------
 async function kabul(request, env, ctx) {
   const u = new URL(request.url);
@@ -170,8 +252,11 @@ async function kabul(request, env, ctx) {
   if (env.WEBHOOK_KEY && u.searchParams.get("k") !== env.WEBHOOK_KEY) return new Response("yetkisiz", { status: 401 });
   const ham = await request.text();
   let body;
-  try { body = JSON.parse(ham); } catch (e) { return new Response("gecersiz JSON", { status: 400 }); }
+  // 08.12 (paket88): duz metin alertcondition mesajlari (orn. "IP-8 Sektor Rotasyonu: En guclu sektor ...") bilerek yazilmaz;
+  // 400 yerine 200 doner ki TradingView kaydinda hata gorunmesin (Pipedream de bunlari sessizce atliyordu).
+  try { body = JSON.parse(ham); } catch (e) { return new Response("duz metin - yazilmadi", { status: 200 }); }
   if (body.kanal === "PIYASA_GUNLUK") return piyasaKabul(body, env);   // V163 akisina hic dokunmaz
+  if (IP8_TIPLER.includes(body.tip)) return ip8Yaz(env, body);          // 08.12 (paket88): IP-8 / V195 gunluk kayitlari
   if (!body.schemaVersion) return new Response("schemaVersion yok - yazilmadi", { status: 200 });
   const kayitlar = kayitlariKur(body);
   // ayni alarm ikinci kez gelirse (TradingView yeniden denemesi) bildirim tekrar gitmesin
