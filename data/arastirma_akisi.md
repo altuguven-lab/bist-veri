@@ -8,7 +8,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 30 |
-| haber | OK | 39 |
+| haber | OK | 40 |
 | kurum_yayin_sayfalari | OK | 47 |
 | kuresel_gorunum | OK | 14 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
@@ -62,6 +62,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-08 [Günlük Açığa Satış Bilgileri 08/12/2026](https://arastirma.isyatirim.com.tr/2026/12/08/gunluk-aciga-satis-bilgileri-08-12-2026/) (diger)
 - 2026-12-07 [Uluslararası Piyasalar Kapanış Raporu – 07.12.2026](https://arastirma.isyatirim.com.tr/2026/12/08/uluslararasi-piyasalar-kapanis-raporu-07-12-2026/) (diger)
 - 2026-12-07 [İş Varant Raporu: İş Varant 07/12/2026](https://arastirma.isyatirim.com.tr/2026/12/07/is-varant-raporu-is-varant-07-12-2026/) (diger)
 - 2026-12-07 [CFTC FX Trader Raporu -7.12.2026](https://arastirma.isyatirim.com.tr/2026/12/07/cftc-fx-trader-raporu-7-12-2026/) (diger)
@@ -84,6 +85,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-07 **Citi**: [Citi: Dev fonlar gelişen piyasalara dönüyor, yapay zekânın BIST seçimi +%17 - Investing.com Türkiye](https://news.google.com/rss/articles/CBMixAFBVV95cUxPWXEtVlVLYkNQTTQwMjBkcUtEZVI5MDlNSDgzQk85WXc1V0Nia3NVb09mWmkyQnlhcWdPTG5BUTZHX3RzME5NbGFISUE4UlBRUFQwR09ITm9sUVduRDRaUnBUWk8zYXpjUnpNR3ZJa0theEdlNHBoRkxRejdfbnhnY1c3QXE2R05RYlpSWWlZM3pOWXdjeXNpdWtXMEJkQ1JFb0ZlaDhQMm1JRkFtc29Eel9NTWxDTy1wckd1ek1Wd0lmZF8w?oc=5)
 - 2026-12-07 **Goldman Sachs**: [Goldman Sachs'tan Türkiye raporu: Faiz ve cari fazla tahmini belli oldu - Ekonomim](https://news.google.com/rss/articles/CBMitwFBVV95cUxOX2lwRF9pWG5obDg2Sy00enYyZi0zZ1FkMlhTZGhFVExZN1NCUTBNMHJFcjFQbU5sTU5EZHo0eXpOVFNOLWdyTXlVWm5DTGliYW9WTE1nNU45WkVDZkVwYkFzVDZIUmduMmd6cG5oSjdrZlA5SDV0OHFSX09uam5aWWc2eFZXTHNiN09lTHB2MTN1ck5NTzFPZlNBVzlhcS1zMXdyOVFJWUhwaFNNRmpVd2wwVnZqVU0?oc=5)
 - 2026-12-07 **Goldman Sachs**: [Goldman Sachs'tan Türkiye raporu: Faiz ve cari fazla tahmini - CNBC-e](https://news.google.com/rss/articles/CBMinAFBVV95cUxPLWJqU0F6cHE0dFFEbWRnY2tLTHJBcEVabk9wSG1FU2hmV0JSem9zb2dLZzNsVmFCOWVrQVZsLV92NDhiSmlNVFdSaEY4aDl3dHg2Mk9qWTdpblF5RzBiVzhiMGs3ME5Qd3VyTXlUTThMNUJOci04OHZvYTFqQ0NFMi0yWkhXWEI5WWc3Nkx2VlBXcmNaa1JQeFVEWmU?oc=5)
+- 2026-12-06 **Bank of America**: [BofA, TL için kısa pozisyon açtı, ABD’de 1,2 milyar dolarlık ceza davası sürüyor - Borsatek](https://news.google.com/rss/articles/CBMicEFVX3lxTE1QMnVGYmlPd2hJNEtJd0VTU25GVmtkZFBCRmk3R1p1U09BQTV0VEJmTUpSRzJqODhNUjNEY2dVZXVFU3hmR1RjOUQ4X09RSDRDZDhZcnV3X2ktb1kzOVlKQi1PZHRPTTZlYWFIRmR6Xy0?oc=5)
 - 2026-12-06 **Morgan Stanley**: [Morgan Stanley TCMB İçin Mart 2027'yi İşaret Etti - www.flashistanbul.com.tr](https://news.google.com/rss/articles/CBMisAFBVV95cUxPNVhZMC1BZXRnenVsQUZrVjdrUTNYYVE0WDlscTlJMHplb21EWVNnYWZ2V2dINXVvLUxFLUZwWnp0YmhlcjVfLWowWVJJQU1WZlNScWYzN0UtRGlQNEg3Y0U0RGh2VmdzVTNUUFdoTWJBMlQ1YTdLNlpSWWJWYmdtSFQzU21neEpXR3N4VjFIZzgzSW1OY3BsVUE0ZmpRZTFPSUVjenBJblNSM2JRdmw0Qg?oc=5)
 - 2026-12-06 **HSBC**: [SASA Hisselerinde HSBC Satışları Ve Güncel Durum - Finans Hattı](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRFNHZzNyNldoMHpKbzZ4Q3pHazZ3SGc3YjFIVG52cXBUb19OaWVQRkFqZERyMUpnZ3NwMHNsLV9lSWRuZW42bFJyNlA5R1VnVjBWUWtFcWRGNHMwRFJ2Mll1NWllSVg4b0otQURHdkRNMDhRVFVES3pHRy1JeFg0UWJn?oc=5)
 - 2026-12-06 **HSBC**: [Sasa Polyester (SASA) hisselerinde HSBC üzerinden yüklü satış - Rota Borsa](https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ1lXVjhzamxkUUpwbW95cE5pbzdQbG85S0FTdVhPZlNjeHFnTzBGNzhLT2oyYk9Pb1c3YjFYazVScmxUN0VkOE9ieXZlUWc2OE9lOWJsZmtQS2dJdzJhZjJSMV9xSWpqTEZXbXdwTkN0aVk2Y1pXYkg3SXlqc2JuZVJzTHNhRWdtdEtzMw?oc=5)
@@ -100,7 +102,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-04 **Bank of America**: [BofA'dan dolar/TL için düşüş beklentisi: Hedef 53,50 - Borsa Gundem](https://news.google.com/rss/articles/CBMihgFBVV95cUxOUEp0Yl9WTTY2VjRMS05DanVqUFlpUmk2b1Y4TFZDN1p3blY2S1JvTzl6T21TNnpRWTRQTzVBRFBjeThjR2VfY3MzV19GcGRBUC1Pc0xEb1lrQjZfTDBKZm1md09KdjhPUGI3SG8zVTRMODZndm1lbFZXWkM4S3E1S0FwaE1Qdw?oc=5)
 - 2026-12-04 **HSBC**: [HSBC'den TCELL Ve TTKOM İçin Hedef Fiyat Güncellemesi - Finans Hattı](https://news.google.com/rss/articles/CBMigwFBVV95cUxPOG41Qk54MXFHaV9TR00yY2NVMFpjR0ZPWkNyZUV5VzNibnVsMEkyQTk4cjZJejBKM2UtLUpScEZKSlF0ZUh1Q1RKR1RjcVdkZGM2N201Q1gyQzdmX0lpX1JMTVo4WGM5bmlZd2FIajFXbXptR1k1aENUUlJPcElrcmcwRQ?oc=5)
 - 2026-12-04 **Deutsche Bank**: [Deutsche Bank'tan Türkiye değerlendirmesi: TCMB'den faiz artırımı beklenmiyor - Foreks.com](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTktXSVFlbTBPUnVPdGVGa2ZMUFQ5RHNoN2hZR29kbzNaRDRucjc5SVNaRzA4NkVnS08xZmJtZ3JTVE1KMUZONDlrX2ZwT0p3dTlJcUlkNmh6YlB1SmZNeWhOT29BNHdmakxQQkU5RXdPZjNrdXZUek5SVW1TN3NkakpVUXMxQ2N3ME0xckhlUGhQSWtrajRGNEtkcDg3N0xBVmFIMUxnMGJXYmpoX1pWMzk3Qll1Q3AtSk1ZMFJDcGdRYlo1bVA4dC1fN3ZlaFFQTzY3MGZNcDh1YjlYR1VRT1cwOXJWVzJBU2dmQ3JB?oc=5)
-- 2026-12-04 **Deutsche Bank**: [Deutsche Bank'tan 2027 Uyarısı: Küresel Likidite ve Türkiye Tablosu - Dosya Haber](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1RjZFdpMUJiTXFlVjRjbk56ejMzSzFJdzFYS3lfTjFZOUJ5N3F1NHlLM3FwTlR6MjNkcTZNOWRIN19BVWxienBrYmVzYm9tcHN4c1pLdHJMNzZrRER4Z0xVVXlISEgtVnZOT2VvTlRCVU9aVlF0OTJubjl3WjN6N0sxUlY5SHVYWC1GdEVwQXR2VzdoZUZQODU4Wk1WMElnRlFjQ1hCTm4?oc=5)
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
