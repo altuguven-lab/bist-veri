@@ -27,5 +27,10 @@ jobs:
           git add data/arsiv/bist_duyuru data/arsiv/endeks_uyelik_geri 2>/dev/null || true
           git diff --staged --quiet && exit 0
           git commit -m "BIST 100 gecmis uyelik (geriye kurulum) [skip ci]"
-          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 5; done
+          # 09.12 (paket104): ayni anda iki kosu olursa cakisma -> bu kosunun (yeni) ciktisi korunur
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main || { git rebase --abort 2>/dev/null; git pull --no-rebase -X ours origin main; }
+            git push && exit 0
+            sleep 5
+          done
           exit 1
