@@ -1,9 +1,9 @@
 {
- "uretim_utc": "2026-12-09T16:57:16.493173+00:00",
- "uretim_tr": "2026-12-09 19:57",
+ "uretim_utc": "2026-12-09T18:08:55.327493+00:00",
+ "uretim_tr": "2026-12-09 21:08",
  "denetlenen_gun": "2026-12-09",
  "not": "Yalniz okur. Salt veri, tavsiye degildir.",
- "calisma_sayisi": 171,
+ "calisma_sayisi": 174,
  "cf_slotlari": [
   {
    "slot_utc": "05:00",
@@ -505,8 +505,8 @@
     "Aksam Denetimi"
    ],
    "baslangic_tr": "19:57",
-   "sonuc": "in_progress",
-   "durum": "CALISIYOR",
+   "sonuc": "success",
+   "durum": "OK",
    "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/48355484911"
   },
   {
@@ -516,7 +516,10 @@
    "workflow": [
     "H5 Alarm Filtresi"
    ],
-   "durum": "BEKLIYOR"
+   "baslangic_tr": "20:11",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/48358450270"
   },
   {
    "slot_utc": "17:30",
@@ -525,14 +528,15 @@
    "workflow": [
     "Konsensus Topla"
    ],
-   "durum": "BEKLIYOR"
+   "baslangic_tr": "20:31",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/48362583179"
   }
  ],
  "cf_ozet": {
-  "BEKLIYOR": 2,
-  "CALISIYOR": 1,
   "HATA": 2,
-  "OK": 39
+  "OK": 42
  },
  "basarisiz": [
   {
@@ -649,7 +653,7 @@
   }
  ],
  "schedule_ve_workflow_run": {
-  "Aksam Denetimi (schedule)": 1,
+  "Aksam Denetimi (schedule)": 2,
   "Alarm Karnesi (schedule)": 1,
   "Arastirma Akisi (schedule)": 2,
   "Açığa Satış Topla (schedule)": 1,
@@ -682,7 +686,7 @@
   "cloudflare_tv_sinyal": 31,
   "cloudflare_kayit": 148,
   "piyasa_gunluk_cf": 1,
-  "toplam_commit": 236
+  "toplam_commit": 239
  },
  "gunluk_ozet_kapsama": {
   "durum": "TAM",

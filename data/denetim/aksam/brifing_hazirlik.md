@@ -1,4 +1,4 @@
-# Brifing hazırlık (2026-12-09 19:57 TR)
+# Brifing hazırlık (2026-12-09 21:08 TR)
 
 Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
@@ -15,25 +15,25 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 | Kaynak | Üretim (TR) | Yaş (sa) | İzin (sa) | Durum |
 |---|---|---|---|---|
-| TCMB yayin akisi | 2026-12-09 17:21 | 2.6 | 8 | GUNCEL |
-| TCMB duyuru metinleri | 2026-12-09 17:21 | 2.6 | 8 | GUNCEL |
-| TCMB PPK karar gecmisi | 2026-12-09 17:21 | 2.6 | 8 | GUNCEL |
-| TCMB EVDS (kur, politika faizi) | 2026-12-09 16:18 | 3.6 | 26 | GUNCEL |
-| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2026-12-09 19:45 | 0.2 | 26 | GUNCEL |
-| KAP PDF ozetleri | 2026-12-09 18:57 | 1.0 | 26 | GUNCEL |
-| Arastirma akisi | 2026-12-09 18:51 | 1.1 | 26 | GUNCEL |
-| Kurum kumesi | 2026-12-09 19:45 | 0.2 | 26 | GUNCEL |
-| TUIK takvimi | 2026-12-09 17:22 | 2.6 | 26 | GUNCEL |
-| TUIK bultenleri | 2026-12-09 17:23 | 2.6 | 26 | GUNCEL |
-| TCMB faiz tablolari | 2026-12-09 17:23 | 2.6 | 26 | GUNCEL |
-| Endeks/kur (Yahoo) | 2026-12-09 18:35 | 1.4 | 18 | GUNCEL |
-| BIST resmi | 2026-12-09 19:31 | 0.4 | 26 | GUNCEL |
-| TL tahvil | 2026-12-09 18:12 | 1.7 | 26 | GUNCEL |
-| Likidite panosu (haftalik) | 2026-12-09 14:08 | 5.8 | 192 | GUNCEL |
-| Takvim (takvim.json) | 2026-12-01 12:00 | 200.0 | 216 | GUNCEL |
-| Kuresel asya | 2026-12-09 08:21 | 11.6 | 26 | GUNCEL |
-| Kuresel avrupa | 2026-12-09 12:21 | 7.6 | 26 | GUNCEL |
-| Kuresel amerika | 2026-12-09 17:51 | 2.1 | 26 | GUNCEL |
+| TCMB yayin akisi | 2026-12-09 17:21 | 3.8 | 8 | GUNCEL |
+| TCMB duyuru metinleri | 2026-12-09 17:21 | 3.8 | 8 | GUNCEL |
+| TCMB PPK karar gecmisi | 2026-12-09 17:21 | 3.8 | 8 | GUNCEL |
+| TCMB EVDS (kur, politika faizi) | 2026-12-09 16:18 | 4.8 | 26 | GUNCEL |
+| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2026-12-09 19:45 | 1.4 | 26 | GUNCEL |
+| KAP PDF ozetleri | 2026-12-09 18:57 | 2.2 | 26 | GUNCEL |
+| Arastirma akisi | 2026-12-09 18:51 | 2.3 | 26 | GUNCEL |
+| Kurum kumesi | 2026-12-09 19:45 | 1.4 | 26 | GUNCEL |
+| TUIK takvimi | 2026-12-09 17:22 | 3.8 | 26 | GUNCEL |
+| TUIK bultenleri | 2026-12-09 17:23 | 3.8 | 26 | GUNCEL |
+| TCMB faiz tablolari | 2026-12-09 17:23 | 3.8 | 26 | GUNCEL |
+| Endeks/kur (Yahoo) | 2026-12-09 18:35 | 2.6 | 18 | GUNCEL |
+| BIST resmi | 2026-12-09 19:31 | 1.6 | 26 | GUNCEL |
+| TL tahvil | 2026-12-09 18:12 | 2.9 | 26 | GUNCEL |
+| Likidite panosu (haftalik) | 2026-12-09 14:08 | 7.0 | 192 | GUNCEL |
+| Takvim (takvim.json) | 2026-12-01 12:00 | 201.1 | 216 | GUNCEL |
+| Kuresel asya | 2026-12-09 08:21 | 12.8 | 26 | GUNCEL |
+| Kuresel avrupa | 2026-12-09 12:21 | 8.8 | 26 | GUNCEL |
+| Kuresel amerika | 2026-12-09 17:51 | 3.3 | 26 | GUNCEL |
 
 ## TCMB duyuruları (son 7 gün)
 
