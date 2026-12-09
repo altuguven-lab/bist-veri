@@ -7,10 +7,10 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | Kaynak | Durum | Adet |
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
-| hedeffiyat | OK | 22 |
-| haber | OK | 37 |
+| hedeffiyat | OK | 26 |
+| haber | OK | 38 |
 | kurum_yayin_sayfalari | OK | 47 |
-| kuresel_gorunum | OK | 17 |
+| kuresel_gorunum | OK | 16 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -19,6 +19,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 | Tarih | Sembol | Kurum (kademe) | Hedef TL | Tavsiye | Revizyon | Kaynak |
 |---|---|---|---|---|---|---|
+| 2026-12-09 | PGSUS | Vakıf Yatırım (B) | 220.0 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
+| 2026-12-09 | TAVHL | Vakıf Yatırım (B) | 427.0 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
+| 2026-12-09 | THYAO | Vakıf Yatırım (B) | 450.0 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
 | 2026-12-08 | TAVHL | Deniz Yatırım (B) | 423.7 | AL | AYNI | ✅ (toplayıcı) |
 | 2026-12-08 | PETKM | Deniz Yatırım (B) | 21.0 | TUT | AYNI | ✅ (toplayıcı) |
 | 2026-12-04 | TCELL | HSBC (-) | 95.0 | AL | ASAGI (150.0 → -36.7%) | ✅ (toplayıcı) |
@@ -41,6 +44,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 | Tarih | Sembol | Kurum (kademe) | Hedef TL | Tavsiye | Revizyon | Kaynak |
 |---|---|---|---|---|---|---|
+| 2026-12-09 | TTRAK | Deniz Yatırım (B) | 564.0 | TUT | AYNI | ✅ (toplayıcı) |
 | 2026-12-04 | TSKB | Phillip Capital (B) | 18.4 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
 | 2026-12-03 | ARCLK | Yapı Kredi Yatırım (A) | 110.0 | AL | AYNI | ✅ (toplayıcı) |
 | 2026-12-03 | DOAS | Deniz Yatırım (B) | 255.0 | TUT | AYNI | ✅ (toplayıcı) |
@@ -50,6 +54,14 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-09 [FX Teknik Analiz Raporu 9/12/2026](https://arastirma.isyatirim.com.tr/2026/12/09/fx-teknik-analiz-raporu-9-12-2026/) (diger)
+- 2026-12-09 [ELÜS Günlük Bülteni 09/12/2026](https://arastirma.isyatirim.com.tr/2026/12/09/elus-gunluk-bulteni-09-12-2026/) (diger)
+- 2026-12-09 [Piyasalarda Bugün 09/12/2026](https://arastirma.isyatirim.com.tr/2026/12/09/piyasalarda-bugun-09-12-2026/) (diger)
+- 2026-12-09 [Sermaye Artırımları/Azaltımları ve Temettü Ödemeleri 09/12/2026](https://arastirma.isyatirim.com.tr/2026/12/09/sermaye-artirimlari-azaltimlari-ve-temettu-odemeleri-09-12-2026/) (diger)
+- 2026-12-09 [Pay Geri Alımları 09/12/2026](https://arastirma.isyatirim.com.tr/2026/12/09/pay-geri-alimlari-09-12-2026/) (diger)
+- 2026-12-09 [Teknik Bülten 09/12/2026](https://arastirma.isyatirim.com.tr/2026/12/09/teknik-bulten-09-12-2026/) (diger)
+- 2026-12-09 [Günlük Açığa Satış Bilgileri 09/12/2026](https://arastirma.isyatirim.com.tr/2026/12/09/gunluk-aciga-satis-bilgileri-09-12-2026/) (diger)
+- 2026-12-09 [Günlük Yabancı Oranları 09/12/2026](https://arastirma.isyatirim.com.tr/2026/12/09/gunluk-yabanci-oranlari-09-12-2026/) (diger)
 - 2026-12-08 [Uluslararası Piyasalar Kapanış Raporu – 08.12.2026](https://arastirma.isyatirim.com.tr/2026/12/09/uluslararasi-piyasalar-kapanis-raporu-08-12-2026-2/) (diger)
 - 2026-12-08 [İş Varant Raporu: İş Varant 08/12/2026](https://arastirma.isyatirim.com.tr/2026/12/08/is-varant-raporu-is-varant-08-12-2026/) (diger)
 - 2026-12-08 [ELÜS Günlük Bülteni 08/12/2026](https://arastirma.isyatirim.com.tr/2026/12/08/elus-gunluk-bulteni-08-12-2026/) (diger)
@@ -63,6 +75,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
+- 2026-12-08 **Fitch**: [Fitch: Türkiye ile sınırın açılması ve TRIPP, Ermenistan ekonomisine katkı sağlayabilir - Ermeni haber ajansı](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDMnhSZVJMeXV2MGlIcy03M2FDalUwbnhuYXFUTmdsRkpDUUdBSDRVT0l1UVZNWXVEaDZjM19vYlVnTFpTLVFOcm5IWlpBeVE?oc=5)
 - 2026-12-08 **Fitch**: [Fitch'ten Türk enerji şirketlerine uyarı: Borçluluk, kur riski ve likidite baskısı öne çıkıyor - Foreks.com](https://news.google.com/rss/articles/CBMigwJBVV95cUxNZWU4OFd6V1hWbC1LN1djOXZ5MWgzbGRhUE1MS2g0THFSaEJaNjMydlpoTHJ1Vy1yR0JweVVjdkZOTzBoTUJqdWFPd2V6OG9ZYkY5SFlKUF9aQWtUOWZsYkcyZ3FZSWlGOXpOLVdESHhFNXIwbkJ4RXpLZFp1NkV0U0Jzbng1S2Y2SWxBWFdINDc2Y0QtcDlBSVNCdndaNkZ5VlpPVlYzY09EU2pxM0o0SUxWQ0tqRFdkT2U3Uy00TG01cHpMWU96MXNtSzkxZko4LW53TUdjVFZjQURHLXpTNFc3OUF6eG5HU29MeENZd3BMTVJiY3d2RGpmSGJIa2N6aUg4?oc=5)
 - 2026-12-08 **Fitch**: [Fitch'ten Türk enerji şirketleri için borçluluk uyarısı: 3 şirketin kredi notu mercek altında - CNBC-e](https://news.google.com/rss/articles/CBMixgFBVV95cUxOeW9nUUdVWWdOOWQ5SzVabVZnNWVkMzlobTdqU3k1bmRXTnJwcmR1R3Y2XzBUQWotNW1YQWtKQzdBaEpXNkg5eEJOTnJLZzdKcGJ5UUVvV1lGNVRlZ2NJcVA2b0U3ZERkNU1HY01aOHFLT3hHSmoyQ2hhNjgyY29HUjJiRDlXNm5Rb1RUMlkzNHJaRkxXQVBhYng0dm9Wak5yODUwSjhJZlBNSjdrYXI1aVA1UXlJNFFSVTlZMjFUUE5xODZBenc?oc=5)
 - 2026-12-08 **Goldman Sachs**: [Goldman Sachs'ın Türkiye raporunda dikkat çeken veri: En sert sıkılaşma burada - CNBC-e](https://news.google.com/rss/articles/CBMitAFBVV95cUxOdzQ0R0RoZUNXbTBmN2hlSXBhblJEUWNmeDRCcjFaXzJFX0RKMXI2OExKTEZHTVU2TGNhSjB4T0ZDMXpCZWJUczlpdDg1bTBBODdqV0V3cWE3ajBmMzlsSk1hNVowWHdIREZ4OXRQWlZxWlFZLXJuYzdER0FTNU55U09EcjNGa2NnS3hWeGFBYW41dnNmall5Y293REtKQnhLMFBGRDd0SFNJNEpGeDRzbVZtSEk?oc=5)
@@ -87,7 +100,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-04 **Fitch**: [Fitch, Türk bankacılık sektörünün 2027 görünümünü “nötr”e çekti - EKOTÜRK](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUk5CUDlGSm9OUjlmVXNfeUwzTHdIMjFGUmxyakhOdGZxRjk0WS1qVEFtZTlERkdyVUNSX0xlMk5QRmhOWWxsQUNTYWIzSlBWT2xkRjVIcklEck5qb0V4TnNwN24wRXhfWTNCYmdQTGtua1BPbkZrUk5uS0xTSlNVWHdscFZFaXFHMVI5VjFNY0NLQVdoZGNsa0ln?oc=5)
 - 2026-12-04 **Morgan Stanley**: [Morgan Stanley TCMB faiz indiriminde rotayı Mart 2027’ye çevirdi - Bölge Gündemi](https://news.google.com/rss/articles/CBMisgFBVV95cUxPTEpjNllrUE5EMktQMnZKdFJkMmtGa3NUMWk2bzVaTFMzaUpTVnhqSlB2Y2gycmJIVnI2dDI4UUNvNWhfdkw4dW9pcmFsVDQtV0tFNUxkU1NNQjN1VHdLWVlYTHBMMEFPNDFrZnhLR3lYd0JaZ3kzQzdqZXdlUWZrVmthUXRjdS1xYk5WQ1dOX01GeXhjYnJNblI3aWlWNl9fTTc0M2N5Z2tCbkJySlNvYlJ3?oc=5)
 - 2026-12-04 **Bank of America**: [Bank of America'nın Üç Aylık Türk Lirası Stratejisi Belli Oldu - Dosya Haber](https://news.google.com/rss/articles/CBMiowFBVV95cUxOZXhscUtGTTlDS2ZCQnQ5LWxTSUZpclJKcGt1T0JkLVF1WjVEdnZ0cUxaU1o0T3hHN0NVenlUNzBpRDRKRG9vRjRoUGJGOTVpa0lDTFRuM3BlaU83Z01XNkZzQzNaLU52dFcxR2RSYkttMXFhc1NtbURib1dwV2VqY2dYblZjWVg1LTNJMmdIdjN5elV3T0VPMFNCWl90TXJFZjdR?oc=5)
-- 2026-12-04 **Bank of America**: [BofA FORMT Ve TRALT'ta Pay Sınırının Altına Düştü - Finans Hattı](https://news.google.com/rss/articles/CBMijAFBVV95cUxNQnBQLXZEa0ZIcjVvM1JyMERkREYyU3l5RDVrUDlMXzJsbnlieC04RWRNa01NNV9XaUxIbXhEZkpMdS00SGk2M2RyMjR4TU5pUXhXemlfWkl0SldpWGJYMHR4S0hwdmMzZzdSTU1zNHFPSW5sWEtXUGJnTVY3SlVRekYwNmJaeWN1X0Vxag?oc=5)
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
