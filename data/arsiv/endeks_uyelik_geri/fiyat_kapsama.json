@@ -1,21 +1,24 @@
 {
- "uretim_utc": "2026-12-09T14:17",
- "eski_uye_sayisi": 152,
+ "uretim_utc": "2026-12-09T14:20",
+ "eski_uye_sayisi": 156,
  "hic_fiyat_yok": [
   "ADANA",
   "ANACM",
-  "DGKLB",
   "GUSGR",
-  "IPEKE",
-  "KERVT",
   "KIPA",
   "NTTUR",
   "SODA",
   "TRKCM"
  ],
  "eski_kod_kullanilan": {
+  "DGKLB": "DGNMO",
   "EFORC": "EFOR",
+  "IPEKE": "TRENJ",
   "ITTFH": "LRSHO",
+  "KERVT": "BESLR",
+  "KOZAA": "TRMET",
+  "KOZAL": "TRALT",
+  "MTRYO": "METRO",
   "YAZIC": "AGHOL"
  },
  "eski_uyeler": {
@@ -72,7 +75,7 @@
   "ALFAS": {
    "ilk": "2022-11-16",
    "son": "2026-12-09",
-   "son_uye_ceyrek": "2023Q2"
+   "son_uye_ceyrek": "2025Q3"
   },
   "ALGYO": {
    "ilk": "2015-06-01",
@@ -214,6 +217,11 @@
    "son": "2026-12-09",
    "son_uye_ceyrek": "2025Q4"
   },
+  "CRFSA": {
+   "ilk": "2015-06-01",
+   "son": "2026-12-09",
+   "son_uye_ceyrek": "2018Q1"
+  },
   "DAPGM": {
    "ilk": "2022-02-24",
    "son": "2026-12-09",
@@ -230,8 +238,8 @@
    "son_uye_ceyrek": "2018Q2"
   },
   "DGKLB": {
-   "ilk": null,
-   "son": null,
+   "ilk": "2015-06-01",
+   "son": "2026-12-09",
    "son_uye_ceyrek": "2019Q4"
   },
   "DOCO": {
@@ -380,9 +388,9 @@
    "son_uye_ceyrek": "2022Q3"
   },
   "IPEKE": {
-   "ilk": null,
-   "son": null,
-   "son_uye_ceyrek": "2025Q3"
+   "ilk": "2015-06-01",
+   "son": "2026-12-09",
+   "son_uye_ceyrek": "2025Q4"
   },
   "ISFIN": {
    "ilk": "2015-06-01",
@@ -430,8 +438,8 @@
    "son_uye_ceyrek": "2024Q3"
   },
   "KERVT": {
-   "ilk": null,
-   "son": null,
+   "ilk": "2015-06-01",
+   "son": "2026-12-09",
    "son_uye_ceyrek": "2023Q2"
   },
   "KIPA": {
@@ -442,7 +450,7 @@
   "KLGYO": {
    "ilk": "2015-06-01",
    "son": "2026-12-09",
-   "son_uye_ceyrek": "2017Q4"
+   "son_uye_ceyrek": "2018Q1"
   },
   "KLMSN": {
    "ilk": "2015-06-01",
@@ -473,6 +481,16 @@
    "ilk": "2015-06-01",
    "son": "2026-12-09",
    "son_uye_ceyrek": "2025Q2"
+  },
+  "KOZAA": {
+   "ilk": "2015-06-01",
+   "son": "2026-12-09",
+   "son_uye_ceyrek": "2025Q4"
+  },
+  "KOZAL": {
+   "ilk": "2015-06-01",
+   "son": "2026-12-09",
+   "son_uye_ceyrek": "2025Q4"
   },
   "KRONT": {
    "ilk": "2015-06-01",
@@ -528,6 +546,11 @@
    "ilk": "2021-11-22",
    "son": "2026-12-09",
    "son_uye_ceyrek": "2026Q3"
+  },
+  "MTRYO": {
+   "ilk": "2015-06-01",
+   "son": "2026-12-09",
+   "son_uye_ceyrek": "2018Q2"
   },
   "NETAS": {
    "ilk": "2015-06-01",
@@ -783,372 +806,289 @@
  "ceyrek": {
   "2016Q3": {
    "uye": 100,
-   "fiyatli": 91,
+   "fiyatli": 95,
    "fiyatsiz": [
     "ANACM",
-    "ENJSA",
-    "IPEKE",
     "KIPA",
-    "MAVI",
-    "MPARK",
     "NTTUR",
     "SODA",
     "TRKCM"
    ],
-   "oran": 0.91
+   "oran": 0.95
   },
   "2016Q4": {
    "uye": 100,
-   "fiyatli": 91,
+   "fiyatli": 95,
    "fiyatsiz": [
     "ANACM",
-    "ENJSA",
-    "IPEKE",
     "KIPA",
-    "MAVI",
-    "MPARK",
     "NTTUR",
     "SODA",
     "TRKCM"
    ],
-   "oran": 0.91
+   "oran": 0.95
   },
   "2017Q1": {
    "uye": 100,
-   "fiyatli": 91,
+   "fiyatli": 95,
    "fiyatsiz": [
     "ANACM",
-    "ENJSA",
-    "IPEKE",
     "KIPA",
-    "MAVI",
-    "MPARK",
     "NTTUR",
     "SODA",
     "TRKCM"
    ],
-   "oran": 0.91
+   "oran": 0.95
   },
   "2017Q2": {
    "uye": 100,
-   "fiyatli": 91,
+   "fiyatli": 95,
    "fiyatsiz": [
     "ANACM",
-    "ENJSA",
-    "IPEKE",
     "KIPA",
-    "MAVI",
-    "MPARK",
     "NTTUR",
     "SODA",
     "TRKCM"
    ],
-   "oran": 0.91
+   "oran": 0.95
   },
   "2017Q3": {
    "uye": 100,
-   "fiyatli": 92,
+   "fiyatli": 95,
    "fiyatsiz": [
     "ANACM",
-    "ENJSA",
-    "IPEKE",
     "KIPA",
-    "MPARK",
     "NTTUR",
     "SODA",
     "TRKCM"
    ],
-   "oran": 0.92
+   "oran": 0.95
   },
   "2017Q4": {
    "uye": 100,
-   "fiyatli": 92,
+   "fiyatli": 95,
    "fiyatsiz": [
     "ANACM",
-    "ENJSA",
-    "IPEKE",
     "KIPA",
-    "MPARK",
     "NTTUR",
     "SODA",
     "TRKCM"
    ],
-   "oran": 0.92
+   "oran": 0.95
   },
   "2018Q1": {
    "uye": 100,
-   "fiyatli": 92,
+   "fiyatli": 96,
    "fiyatsiz": [
     "ANACM",
-    "DGKLB",
-    "ENJSA",
-    "IPEKE",
     "KIPA",
-    "MPARK",
     "SODA",
     "TRKCM"
    ],
-   "oran": 0.92
+   "oran": 0.96
   },
   "2018Q2": {
    "uye": 100,
-   "fiyatli": 94,
+   "fiyatli": 96,
    "fiyatsiz": [
     "ANACM",
-    "DGKLB",
-    "IPEKE",
     "KIPA",
     "SODA",
     "TRKCM"
    ],
-   "oran": 0.94
+   "oran": 0.96
   },
   "2018Q3": {
    "uye": 100,
-   "fiyatli": 94,
+   "fiyatli": 96,
    "fiyatsiz": [
     "ANACM",
-    "DGKLB",
-    "IPEKE",
     "KIPA",
     "SODA",
     "TRKCM"
    ],
-   "oran": 0.94
+   "oran": 0.96
   },
   "2018Q4": {
    "uye": 100,
-   "fiyatli": 95,
+   "fiyatli": 97,
    "fiyatsiz": [
     "ANACM",
-    "DGKLB",
-    "IPEKE",
     "SODA",
     "TRKCM"
    ],
-   "oran": 0.95
+   "oran": 0.97
   },
   "2019Q1": {
    "uye": 100,
-   "fiyatli": 94,
+   "fiyatli": 97,
    "fiyatsiz": [
     "ANACM",
-    "DGKLB",
-    "IPEKE",
-    "KERVT",
     "SODA",
     "TRKCM"
    ],
-   "oran": 0.94
+   "oran": 0.97
   },
   "2019Q2": {
    "uye": 100,
-   "fiyatli": 94,
+   "fiyatli": 97,
    "fiyatsiz": [
     "ANACM",
-    "DGKLB",
-    "IPEKE",
-    "KERVT",
     "SODA",
     "TRKCM"
    ],
-   "oran": 0.94
+   "oran": 0.97
   },
   "2019Q3": {
    "uye": 100,
-   "fiyatli": 94,
+   "fiyatli": 97,
    "fiyatsiz": [
     "ANACM",
-    "DGKLB",
-    "IPEKE",
-    "KERVT",
     "SODA",
     "TRKCM"
    ],
-   "oran": 0.94
+   "oran": 0.97
   },
   "2019Q4": {
    "uye": 100,
-   "fiyatli": 93,
+   "fiyatli": 96,
    "fiyatsiz": [
     "ANACM",
-    "DGKLB",
     "GUSGR",
-    "IPEKE",
-    "KERVT",
     "SODA",
     "TRKCM"
    ],
-   "oran": 0.93
+   "oran": 0.96
   },
   "2020Q1": {
    "uye": 100,
-   "fiyatli": 94,
+   "fiyatli": 96,
    "fiyatsiz": [
     "ADANA",
     "ANACM",
-    "IPEKE",
-    "KERVT",
     "SODA",
     "TRKCM"
    ],
-   "oran": 0.94
+   "oran": 0.96
   },
   "2020Q2": {
    "uye": 100,
-   "fiyatli": 94,
+   "fiyatli": 96,
    "fiyatsiz": [
     "ADANA",
     "ANACM",
-    "IPEKE",
-    "KERVT",
     "SODA",
     "TRKCM"
    ],
-   "oran": 0.94
+   "oran": 0.96
   },
   "2020Q3": {
    "uye": 100,
-   "fiyatli": 95,
+   "fiyatli": 97,
    "fiyatsiz": [
     "ANACM",
-    "IPEKE",
-    "KERVT",
     "SODA",
     "TRKCM"
    ],
-   "oran": 0.95
+   "oran": 0.97
   },
   "2020Q4": {
    "uye": 100,
-   "fiyatli": 98,
-   "fiyatsiz": [
-    "IPEKE",
-    "KERVT"
-   ],
-   "oran": 0.98
+   "fiyatli": 100,
+   "fiyatsiz": [],
+   "oran": 1.0
   },
   "2021Q1": {
    "uye": 100,
-   "fiyatli": 98,
-   "fiyatsiz": [
-    "IPEKE",
-    "KERVT"
-   ],
-   "oran": 0.98
+   "fiyatli": 100,
+   "fiyatsiz": [],
+   "oran": 1.0
   },
   "2021Q2": {
    "uye": 100,
-   "fiyatli": 98,
-   "fiyatsiz": [
-    "IPEKE",
-    "KERVT"
-   ],
-   "oran": 0.98
+   "fiyatli": 100,
+   "fiyatsiz": [],
+   "oran": 1.0
   },
   "2021Q3": {
    "uye": 100,
-   "fiyatli": 98,
-   "fiyatsiz": [
-    "IPEKE",
-    "KERVT"
-   ],
-   "oran": 0.98
+   "fiyatli": 100,
+   "fiyatsiz": [],
+   "oran": 1.0
   },
   "2021Q4": {
    "uye": 100,
-   "fiyatli": 99,
-   "fiyatsiz": [
-    "KERVT"
-   ],
-   "oran": 0.99
+   "fiyatli": 100,
+   "fiyatsiz": [],
+   "oran": 1.0
   },
   "2022Q1": {
    "uye": 100,
-   "fiyatli": 98,
-   "fiyatsiz": [
-    "IPEKE",
-    "KERVT"
-   ],
-   "oran": 0.98
+   "fiyatli": 100,
+   "fiyatsiz": [],
+   "oran": 1.0
   },
   "2022Q2": {
    "uye": 100,
-   "fiyatli": 99,
-   "fiyatsiz": [
-    "IPEKE"
-   ],
-   "oran": 0.99
+   "fiyatli": 100,
+   "fiyatsiz": [],
+   "oran": 1.0
   },
   "2022Q3": {
    "uye": 100,
-   "fiyatli": 98,
+   "fiyatli": 99,
    "fiyatsiz": [
-    "INVES",
-    "IPEKE"
+    "INVES"
    ],
-   "oran": 0.98
+   "oran": 0.99
   },
   "2022Q4": {
    "uye": 100,
-   "fiyatli": 99,
-   "fiyatsiz": [
-    "IPEKE"
-   ],
-   "oran": 0.99
+   "fiyatli": 100,
+   "fiyatsiz": [],
+   "oran": 1.0
   },
   "2023Q1": {
    "uye": 100,
-   "fiyatli": 97,
+   "fiyatli": 99,
    "fiyatsiz": [
-    "IPEKE",
-    "KERVT",
     "KLRHO"
    ],
-   "oran": 0.97
+   "oran": 0.99
   },
   "2023Q2": {
    "uye": 100,
-   "fiyatli": 97,
+   "fiyatli": 99,
    "fiyatsiz": [
-    "IPEKE",
-    "KERVT",
     "KLRHO"
    ],
-   "oran": 0.97
+   "oran": 0.99
   },
   "2023Q3": {
    "uye": 100,
-   "fiyatli": 99,
-   "fiyatsiz": [
-    "IPEKE"
-   ],
-   "oran": 0.99
+   "fiyatli": 100,
+   "fiyatsiz": [],
+   "oran": 1.0
   },
   "2023Q4": {
    "uye": 100,
-   "fiyatli": 99,
-   "fiyatsiz": [
-    "IPEKE"
-   ],
-   "oran": 0.99
+   "fiyatli": 100,
+   "fiyatsiz": [],
+   "oran": 1.0
   },
   "2024Q1": {
    "uye": 100,
-   "fiyatli": 98,
+   "fiyatli": 99,
    "fiyatsiz": [
-    "ASGYO",
-    "IPEKE"
+    "ASGYO"
    ],
-   "oran": 0.98
+   "oran": 0.99
   },
   "2024Q2": {
    "uye": 100,
-   "fiyatli": 99,
-   "fiyatsiz": [
-    "IPEKE"
-   ],
-   "oran": 0.99
+   "fiyatli": 100,
+   "fiyatsiz": [],
+   "oran": 1.0
   },
   "2024Q3": {
    "uye": 100,
@@ -1176,11 +1116,9 @@
   },
   "2025Q3": {
    "uye": 100,
-   "fiyatli": 99,
-   "fiyatsiz": [
-    "IPEKE"
-   ],
-   "oran": 0.99
+   "fiyatli": 100,
+   "fiyatsiz": [],
+   "oran": 1.0
   },
   "2025Q4": {
    "uye": 100,
@@ -1214,25 +1152,10 @@
   }
  },
  "T5_ilk_fiyattan_once_uyelik": [
-  "2016Q3 ENJSA (ilk fiyat 2018-02-08)",
-  "2016Q3 MAVI (ilk fiyat 2017-06-15)",
-  "2016Q3 MPARK (ilk fiyat 2018-02-13)",
-  "2016Q4 ENJSA (ilk fiyat 2018-02-08)",
-  "2016Q4 MAVI (ilk fiyat 2017-06-15)",
-  "2016Q4 MPARK (ilk fiyat 2018-02-13)",
-  "2017Q1 ENJSA (ilk fiyat 2018-02-08)",
-  "2017Q1 MAVI (ilk fiyat 2017-06-15)",
-  "2017Q1 MPARK (ilk fiyat 2018-02-13)",
-  "2017Q2 ENJSA (ilk fiyat 2018-02-08)",
-  "2017Q2 MPARK (ilk fiyat 2018-02-13)",
-  "2017Q3 ENJSA (ilk fiyat 2018-02-08)",
-  "2017Q3 MPARK (ilk fiyat 2018-02-13)",
-  "2017Q4 ENJSA (ilk fiyat 2018-02-08)",
-  "2017Q4 MPARK (ilk fiyat 2018-02-13)",
   "2022Q3 INVES (ilk fiyat 2024-03-11)",
   "2023Q1 KLRHO (ilk fiyat 2024-03-21)",
   "2023Q2 KLRHO (ilk fiyat 2024-03-21)"
  ],
- "ortalama_oran": 0.965,
- "en_dusuk": 0.91
+ "ortalama_oran": 0.983,
+ "en_dusuk": 0.95
 }
