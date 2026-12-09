@@ -1,6 +1,6 @@
 # Likidite panosu — hafta 2026-12-04
 
-Uretim 2026-12-09T09:06 UTC. Salt olcum, tavsiye degildir. Her bilesen yalniz o Cuma yayimlanmis veriyle hesaplanir.
+Uretim 2026-12-09T11:08 UTC. Salt olcum, tavsiye degildir. Her bilesen yalniz o Cuma yayimlanmis veriyle hesaplanir.
 
 **Bilesik z: -1.08 → SIKI** (TR -1.13, Kuresel -1.0; 8/8 bilesen)
 
