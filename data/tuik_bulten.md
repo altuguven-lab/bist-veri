@@ -1,6 +1,6 @@
 # TÜİK haber bültenleri
 
-Üretim: 2026-12-09 01:41 TR · liste: OK · içerik: OK
+Üretim: 2026-12-09 03:55 TR · liste: HATA · içerik: OK
 
 Kaynak: www.tuik.gov.tr ana sayfa bülten listesi ve veriportali.tuik.gov.tr bülten sayfaları (birincil). Salt veri, tavsiye değildir.
 
@@ -12,5 +12,10 @@ Kaynak: www.tuik.gov.tr ana sayfa bülten listesi ve veriportali.tuik.gov.tr bü
 | [Eğitim Harcamaları İstatistikleri](https://veriportali.tuik.gov.tr/tr/press/58306) | 2025 |  |  |  |  | ATLANDI |
 | [Yurt İçi Üretici Fiyat Endeksi](https://veriportali.tuik.gov.tr/tr/press/58036) | Kasım 2026 | 1,31 | 28 | 27,05 | 27,89 | OK |
 | [Tüketici Fiyat Endeksi](https://veriportali.tuik.gov.tr/tr/press/58299) | Kasım 2026 | 1,11 | 30,08 | 28,94 | 31,13 | OK |
+
+## Notlar
+
+- Ana sayfa okunamadi: The read operation timed out
+- Liste okunamadi; 2026-12-08T22:41:48.109762+00:00 tarihli son basarili liste gosteriliyor.
 
 Gözlem amaçlıdır, tavsiye değildir.
