@@ -1,8 +1,8 @@
 {
- "uretim_utc": "2026-12-09T07:24:30.483047+00:00",
- "uretim_tr": "2026-12-09 10:24",
+ "uretim_utc": "2026-12-09T11:54:07.730615+00:00",
+ "uretim_tr": "2026-12-09 14:54",
  "liste_durum": "OK",
- "icerik_durum": "YOK",
+ "icerik_durum": "OK",
  "bultenler": [
   {
    "press_no": 58162,
@@ -14,16 +14,23 @@
     "bulten_tarihi": "09 Aralık 2026"
    },
    "icerik_durum": "METIN_ALINDI",
-   "icerik_zamani_utc": "2026-12-09T07:24:47.788041+00:00",
-   "ag_yanit_sayisi": 4
+   "icerik_zamani_utc": "2026-12-09T07:24:47.788041+00:00"
   },
   {
    "press_no": 58207,
    "url": "https://veriportali.tuik.gov.tr/tr/press/58207",
    "baslik": "İnşaat Maliyet Endeksi",
    "donem": "Ekim 2026",
-   "icerik_durum": "HATA",
-   "hata": "Page.goto: net::ERR_TIMED_OUT at https://veriportali.tuik.gov.tr/tr/press/58207\nCall log:\n  - navigating to \"https://veriportali.tuik.gov.tr/tr/press/58207\", waiting until \"networkidle\"\n"
+   "degerler": {
+    "aylik_yuzde": 1.84,
+    "yillik_yuzde": 31.91,
+    "manset_cumlesi": "tr Haber Bülteni Metaveri İnşaat Maliyet Endeksi, Ekim 2026 İnşaat maliyet endeksi yıllık %31,91 arttı, aylık %1,84 arttı İnşaat maliyet endeksi, 2026 yılı Ekim ayında bir önceki aya göre %1,84 arttı, bir önceki yılın aynı ayına göre %31,91 arttı.",
+    "bulten_sayi": "58207",
+    "bulten_tarihi": "09 Aralık 2026"
+   },
+   "icerik_durum": "OK",
+   "icerik_zamani_utc": "2026-12-09T11:54:28.702808+00:00",
+   "ag_yanit_sayisi": 4
   },
   {
    "press_no": 58148,
@@ -57,5 +64,5 @@
  "notlar": [],
  "not": "TUIK bultenleri (birincil). icerik_durum OK olmayan bultende degerler yoktur; brifing ◐ habere doner.",
  "veri_durumu": "GUNCEL",
- "son_basarili_liste_utc": "2026-12-09T07:24:30.483047+00:00"
+ "son_basarili_liste_utc": "2026-12-09T11:54:07.730615+00:00"
 }
