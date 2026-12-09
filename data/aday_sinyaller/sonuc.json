@@ -1,0 +1,156 @@
+{
+ "uretim_utc": "2026-12-09T08:16:58.500238+00:00",
+ "on_kayit_sha256": "f79b934189a52822d80855a811d9138f79bb66b14cbc116393b6af09e91058ee",
+ "toplam_deneme": 130,
+ "global_esik": 3.37,
+ "veri_hatasi": {
+  "TAVHL": "hacim: cannot unpack non-iterable Timestamp object",
+  "EREGL": "hacim: cannot unpack non-iterable Timestamp object",
+  "ASELS": "hacim: cannot unpack non-iterable Timestamp object",
+  "TTKOM": "hacim: cannot unpack non-iterable Timestamp object",
+  "PGSUS": "hacim: cannot unpack non-iterable Timestamp object",
+  "TRMET": "hacim: cannot unpack non-iterable Timestamp object",
+  "ALARK": "hacim: cannot unpack non-iterable Timestamp object",
+  "TRALT": "hacim: cannot unpack non-iterable Timestamp object"
+ },
+ "sembol": [
+  "AKBNK",
+  "YKBNK",
+  "GARAN",
+  "ISCTR",
+  "SAHOL",
+  "KCHOL",
+  "THYAO",
+  "TAVHL",
+  "EREGL",
+  "ASELS",
+  "ASTOR",
+  "MGROS",
+  "BIMAS",
+  "TUPRS",
+  "TOASO",
+  "FROTO",
+  "ENKAI",
+  "TTKOM",
+  "AEFES",
+  "PGSUS",
+  "HALKB",
+  "VAKBN",
+  "OTKAR",
+  "PETKM",
+  "SISE",
+  "EKGYO",
+  "TRMET",
+  "ALARK",
+  "ENJSA",
+  "ULKER",
+  "TRALT",
+  "TCELL"
+ ],
+ "donemler": {
+  "TASARIM": {
+   "A1": {
+    "birincil": {
+     "n": 65,
+     "ort": -0.00498,
+     "t": -1.65
+    },
+    "plasebo_p95": 0.00153,
+    "plasebo_gecti": false,
+    "eslestirilmis_kontrol_orta_kantil": {
+     "n": 65,
+     "ort": -0.00683,
+     "t": -3.02
+    },
+    "hukum": "KENAR_YOK",
+    "donem_sayisi": 65,
+    "strateji_ort": 0.00125,
+    "evren_ort": 0.00623
+   },
+   "A3": {
+    "birincil": {
+     "n": 171,
+     "ort": -0.00517,
+     "t": -1.4,
+     "olay": 234,
+     "gun": 171
+    },
+    "plasebo_p95": -0.0035,
+    "plasebo_gecti": false,
+    "hukum": "KENAR_YOK"
+   },
+   "A4": {
+    "ortalama_fark": {
+     "n": 65,
+     "ort": 0.00027,
+     "t": 0.12
+    },
+    "cvar5_stoplu": -0.06583,
+    "cvar5_stopsuz": -0.09326,
+    "cvar5_fark_bootstrap_95": [
+     0.00771,
+     0.03913
+    ],
+    "hukum": "TARIHSEL_TEYIT",
+    "n": 65
+   },
+   "A2": {
+    "hukum": "TARIHSEL_OLCUM_YOK",
+    "not": "gecmise donuk piyasa degeri ve BIST100 uyeligi yok; yalniz ileri"
+   },
+   "nakit_10_seans_ort": 0.00504
+  },
+  "DIS_ORNEKLEM": {
+   "A1": {
+    "birincil": {
+     "n": 198,
+     "ort": -0.00137,
+     "t": -0.61
+    },
+    "plasebo_p95": 9e-05,
+    "plasebo_gecti": false,
+    "eslestirilmis_kontrol_orta_kantil": {
+     "n": 198,
+     "ort": -0.00178,
+     "t": -1.05
+    },
+    "hukum": "KENAR_YOK",
+    "donem_sayisi": 198,
+    "strateji_ort": 0.01639,
+    "evren_ort": 0.01777
+   },
+   "A3": {
+    "birincil": {
+     "n": 472,
+     "ort": -0.00799,
+     "t": -2.4,
+     "olay": 666,
+     "gun": 472
+    },
+    "plasebo_p95": 0.00159,
+    "plasebo_gecti": false,
+    "hukum": "TERS"
+   },
+   "A4": {
+    "ortalama_fark": {
+     "n": 198,
+     "ort": -0.00178,
+     "t": -1.02
+    },
+    "cvar5_stoplu": -0.07858,
+    "cvar5_stopsuz": -0.11808,
+    "cvar5_fark_bootstrap_95": [
+     0.01293,
+     0.07696
+    ],
+    "hukum": "TARIHSEL_TEYIT",
+    "n": 198
+   },
+   "A2": {
+    "hukum": "TARIHSEL_OLCUM_YOK",
+    "not": "gecmise donuk piyasa degeri ve BIST100 uyeligi yok; yalniz ileri"
+   },
+   "nakit_10_seans_ort": 0.00911
+  }
+ }
+}
