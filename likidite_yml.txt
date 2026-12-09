@@ -1,0 +1,55 @@
+# LIKIDITE PANOSU + L1 OLCUMU (09.12.2026, paket99) - SALT OLCUM, Pine'a dokunmaz, emir uretmez, TAVSIYE DEGILDIR.
+# 1) likidite_pano.py : her Cuma 18:40 TR (15:40 UTC). EVDS + FRED + Yahoo; yalniz o Cuma yayimlanmis veri.
+#    data/likidite/rejim_kayit.json yalniz ekleme ile buyur (ileri donem kaydi).
+# 2) likidite_test.py : ON_KAYIT_LIKIDITE.md ONAYLANDI degilse hicbir sey yapmaz. Tarihsel kesif BIR KEZ; ileri hukum >= 120 gun.
+# Elle de calistirilabilir (Actions > Likidite > Run workflow). Anahtar yalniz GitHub Secret'tan okunur.
+name: Likidite
+on:
+  schedule:
+    - cron: "40 15 * * 5"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: likidite
+  cancel-in-progress: false
+jobs:
+  olc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install yfinance==0.2.66 pandas numpy PyYAML==6.0.2
+      - name: Likidite panosu
+        env:
+          TCMB_EVDS_API_KEY: ${{ secrets.TCMB_EVDS_API_KEY }}
+        run: python likidite_pano.py
+      - name: L1 olcumu (yalniz onayliysa)
+        continue-on-error: true
+        env:
+          TCMB_EVDS_API_KEY: ${{ secrets.TCMB_EVDS_API_KEY }}
+        run: python likidite_test.py
+      - name: Toparlanma betimlemesi (bir kez; 09.12 paket101)
+        continue-on-error: true
+        env:
+          TCMB_EVDS_API_KEY: ${{ secrets.TCMB_EVDS_API_KEY }}
+        run: python toparlanma_betimleme.py
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "likidite-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/likidite 2>/dev/null || true
+          git diff --staged --quiet && exit 0
+          git commit -m "Likidite panosu $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
+          for i in 1 2 3 4 5; do
+            if git push; then exit 0; fi
+            sleep $(( (RANDOM % 8) + 3 ))
+            git pull --rebase origin main
+          done
+          exit 1

@@ -1,0 +1,25 @@
+# BIST ENDEKS DUYURULARI KESIF (09.12.2026, paket101) - tek seferlik, elle. Bes kamuya acik sayfayi ham indirir (robots'a uyar).
+name: BIST Duyuru Kesif
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  kesif:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install yfinance==0.2.66 pandas numpy PyYAML==6.0.2
+      - run: python bist_endeks_duyuru_kesif.py
+      - name: Commit
+        run: |
+          git config user.name "kesif-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/arsiv/bist_duyuru 2>/dev/null || true
+          git diff --staged --quiet && exit 0
+          git commit -m "BIST endeks duyurulari kesif [skip ci]"
+          git pull --rebase origin main && git push

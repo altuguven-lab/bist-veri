@@ -35,7 +35,8 @@ export const golgeMi = (body) => /golge/i.test(String(body?.schemaVersion || "")
 const PIYASA_PATH = "data/piyasa_gunluk.json";
 const PIYASA_ALANLAR = new Set(["TR02Y", "TR05Y", "TR10Y"]);
 const MAX_SINYAL = 400;
-const KV_TTL_SN = 2 * 24 * 3600;
+// 09.12 (paket101, Asama 2 PN4): 2 gunden 7 gune. GitHub uzun sure yazilamazsa (hafta sonu + tatil) kayit KV'de kaybolmasin.
+const KV_TTL_SN = 7 * 24 * 3600;
 const BILGI = new Set(["P4_HAZIRLIK", "P3_RADAR", "SEKTOR_ROTASYONU", "P3_HACIM_BEKLE", "TASIMA", "GUNLUK_OZET"]);
 const ETIKET = {
   STOP_KIRILDI: "STOP KIRILDI", ACIL_CIK: "ACIL CIK", POZ_AZALT: "POZ AZALT", IC_STOP: "IC STOP",
@@ -252,9 +253,34 @@ export async function ip8Yaz(env, body) {
   }
 }
 
+// 09.12 (paket101): kuyruk durumu (nabiz icin). Kayit icerigi DONMEZ; yalniz sayi ve yas.
+export async function kuyrukDurumu(env, simdiMs = Date.now()) {
+  const out = { surum: "kopru v1", zaman_utc: new Date(simdiMs).toISOString(), kuyruk: {} };
+  for (const onEk of ["ev:", "gv:", "pg:"]) {
+    let imlec, n = 0, enEski = null;
+    do {
+      const l = await env.OLAYLAR.list({ prefix: onEk, cursor: imlec });
+      for (const k of l.keys) {
+        n++;
+        const z = k.metadata?.zaman_utc;
+        if (z && (!enEski || z < enEski)) enEski = z;
+      }
+      imlec = l.list_complete ? undefined : l.cursor;
+    } while (imlec);
+    out.kuyruk[onEk.slice(0, 2)] = { bekleyen: n, en_eski_dk: enEski ? Math.round((simdiMs - Date.parse(enEski)) / 60000) : null };
+  }
+  return out;
+}
+
 // ---------- 1) KABUL ----------
 async function kabul(request, env, ctx) {
   const u = new URL(request.url);
+  // 09.12 (paket101, PN4): disaridan nabiz. GET ?durum=1 (gecerli anahtarla) -> KV'de bekleyen kayit sayisi ve en eskisinin yasi.
+  // Anahtarsiz GET eskisi gibi yalniz surum metni doner (KV list kotasi harcanmaz).
+  if (request.method === "GET" && u.searchParams.get("durum") === "1"
+      && (!env.WEBHOOK_KEY || u.searchParams.get("k") === env.WEBHOOK_KEY)) {
+    return new Response(JSON.stringify(await kuyrukDurumu(env)), { status: 200, headers: { "Content-Type": "application/json" } });
+  }
   if (request.method !== "POST") return new Response("bist-veri kopru v1", { status: 200 });
   if (env.WEBHOOK_KEY && u.searchParams.get("k") !== env.WEBHOOK_KEY) return new Response("yetkisiz", { status: 401 });
   const ham = await request.text();

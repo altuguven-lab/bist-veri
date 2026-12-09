@@ -43,3 +43,4 @@ aileler:
   - {id: CIKIS, on_kayit: ON_KAYIT_CIKIS.md, bekleyen: 3, not: "TASLAK (yuva 2; onay Altug da). 09.12 paket100: cikis_ailesi.py yazildi; IRE kohortu 3 deneme, hukumler data/cikis/deneme_kaydi.json dan otomatik. Yeni kurallar + IRE kohortu (ACIL_CIK, POZ_AZALT, IC_STOP) ayri olculur"}
   # --- 09.12.2026 (paket99) ---
   - {id: LIKIDITE, on_kayit: ON_KAYIT_LIKIDITE.md, bekleyen: 1, not: "TASLAK (onay Altug da; kural 1 dorduncu yuva 09.12b). Bilesik likidite rejimi x P1 (L1): tarihsel 2016-07.. kesif bir kez + ileri >= 120 gun. 1 bilesik + 8 tekil bilesen (bilgi) = 9 deneme; sayi data/likidite/deneme_kaydi.json dan otomatik okunur (calismadan once 0)"}
+  - {id: CIKIS_EK1, on_kayit: ON_KAYIT_CIKIS_EK1.md, bekleyen: 2, not: "TASLAK (09.12 paket101). CIKIS ailesinin eki (yuva 2): GG10 ve KAP_RISK, P3/P3_E100 pozisyonlari. Aile ici coklu test CIKIS ile birlikte 5 deneme; sayi data/cikis_ek1/deneme_kaydi.json dan"}

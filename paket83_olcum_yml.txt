@@ -5,6 +5,7 @@
 #  3) oran_golge.py         : oran kurali ileri golge (ON_KAYIT_ORAN_GOLGE.md ONAYLANDI degilse yalniz "onay bekliyor" yazar)
 #  3b) aday_ileri.py      : aday sinyal ailesi ileri donem (A4, A2) + golge ATR stop (09.12 paket98)
 #  3c) cikis_ailesi.py    : ON_KAYIT_CIKIS IRE kohortu (09.12 paket100); ONAYLANDI degilse hicbir sey yapmaz
+#  3d) cikis_kurallari.py : ON_KAYIT_CIKIS_EK1 GG10 + KAP_RISK (09.12 paket101); ONAYLANDI degilse hicbir sey yapmaz
 #  4) fiyat_duzeltme_kontrol.py (Cumartesi ya da elle): KAP bedelsizleri <-> Yahoo serisi; KAP PDF orani -> bedelsiz_ek.json
 # Alarm Karnesi bittikten sonra calisir (workflow_run); schedule yedektir. Yalniz kendi ciktilarina yazar.
 name: Paket83 Olcum
@@ -49,6 +50,9 @@ jobs:
       - name: Cikis ailesi (yalniz onayliysa)
         continue-on-error: true
         run: python cikis_ailesi.py
+      - name: Cikis EK-1 portfoy kurallari (yalniz onayliysa; 09.12 paket101)
+        continue-on-error: true
+        run: python cikis_kurallari.py
       - name: Fiyat duzeltme kontrolu (Cumartesi ya da elle)
         if: github.event_name == 'workflow_dispatch' && inputs.fiyat_kontrol == '1' || github.event.schedule == '10 8 * * 6'
         env:
@@ -62,7 +66,7 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add data/alarm_etiket.json data/alarm_etiket.md data/alarm_zamanlama data/oran_golge data/fiyat_kontrol 2>/dev/null || true
           git add data/golge/kiyas.json data/golge/kiyas.md 2>/dev/null || true
-          git add data/cikis 2>/dev/null || true   # 09.12 paket100
+          git add data/cikis data/cikis_ek1 2>/dev/null || true   # 09.12 paket100/101
           git add data/aday_sinyaller/ileri.json data/aday_sinyaller/ileri.md data/aday_sinyaller/golge.json 2>/dev/null || true   # 08.12 paket92: yalniz rapor; ham golge arsivini kopru yazar
           git diff --staged --quiet && exit 0
           git commit -m "Paket83 olcum $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
