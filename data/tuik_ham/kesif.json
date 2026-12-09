@@ -1,13 +1,10 @@
 {
- "tarih": "2026-12-09T05:22:28.817810+00:00",
+ "tarih": "2026-12-09T07:21:53.621583+00:00",
  "kesif": [
   {
    "url": "https://veriportali.tuik.gov.tr/",
-   "durum": 200,
-   "son_url": "https://veriportali.tuik.gov.tr/",
-   "tur": "text/html",
-   "boyut": 3692,
-   "baglantilar": []
+   "durum": "HATA",
+   "hata": "The read operation timed out"
   },
   {
    "url": "https://data.tuik.gov.tr/",
@@ -19,7 +16,7 @@
    "durum": 200,
    "son_url": "https://www.tuik.gov.tr/",
    "tur": "text/html",
-   "boyut": 432133,
+   "boyut": 432137,
    "baglantilar": [
     {
      "url": "https://www.tuik.gov.tr/Kurumsal/Haber_Bulteni_Hazirlama_El_Kitabi",
@@ -80,40 +77,40 @@
    "yontem": "playwright",
    "durum": "ACILDI",
    "son_url": "https://veriportali.tuik.gov.tr/Takvim",
-   "metin_karakter": 1785,
+   "metin_karakter": 1759,
    "json_yanit": 5,
    "json_adresleri": [
     "https://veriportali.tuik.gov.tr/config.json",
     "https://giris.tuik.gov.tr/realms/web/.well-known/openid-configuration",
     "https://veriportali.tuik.gov.tr/api/tr/data/autocomplete?text=",
-    "https://veriportali.tuik.gov.tr/api/tr/press/latest",
-    "https://veriportali.tuik.gov.tr/api/tr/indicators"
+    "https://veriportali.tuik.gov.tr/api/tr/indicators",
+    "https://veriportali.tuik.gov.tr/api/tr/press/latest"
    ],
-   "olay": 26
+   "olay": 27
   },
   {
    "url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
    "yontem": "playwright",
    "durum": "ACILDI",
    "son_url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
-   "metin_karakter": 450471,
+   "metin_karakter": 450745,
    "json_yanit": 1,
    "json_adresleri": [
     "https://www.tuik.gov.tr/Kurumsal/GetYillikHaberBulteniListesi?yil=2026"
    ],
-   "olay": 476
+   "olay": 477
   },
   {
    "url": "https://takvim.tuik.gov.tr/tr/",
    "yontem": "playwright",
    "durum": "ACILDI",
    "son_url": "https://takvim.tuik.gov.tr/Home/Index",
-   "metin_karakter": 4600,
+   "metin_karakter": 4657,
    "json_yanit": 5,
    "json_adresleri": [
     "https://takvim.tuik.gov.tr/Home/BilgilendirmeDuyurular?value=1",
-    "https://takvim.tuik.gov.tr/Home/BilgilendirmeDuyurular?value=0",
     "https://takvim.tuik.gov.tr/Home/GetPopUp",
+    "https://takvim.tuik.gov.tr/Home/BilgilendirmeDuyurular?value=0",
     "https://takvim.tuik.gov.tr/Home/GetGostergeler",
     "https://takvim.tuik.gov.tr/Home/GetTuketiciFiyatEndeksiGrafik"
    ],

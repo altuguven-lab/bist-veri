@@ -1,8 +1,33 @@
 {
- "uretim_utc": "2026-12-09T05:22:28.817810+00:00",
- "durum": "KESIF",
- "acilan_sayfa": 6,
+ "uretim_utc": "2026-12-09T07:21:53.621583+00:00",
+ "durum": "OK",
+ "acilan_sayfa": 5,
  "denenen_sayfa": 10,
- "olaylar": [],
+ "olaylar": [
+  {
+   "tarih": "2026-12-09",
+   "saat": "10:00",
+   "ad": "İl Bazında Gayrisafi Yurt İçi Hasıla",
+   "kaynak": "https://veriportali.tuik.gov.tr/api/tr/press/latest"
+  },
+  {
+   "tarih": "2026-12-09",
+   "saat": "10:00",
+   "ad": "İnşaat Maliyet Endeksi",
+   "kaynak": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi"
+  },
+  {
+   "tarih": "2026-12-09",
+   "saat": null,
+   "ad": "09 Aralık 2026\tİl Bazında Gayrisafi Yurt İçi Hasıla\t2025\tHaber Bülteni\t",
+   "kaynak": "https://veriportali.tuik.gov.tr/Takvim"
+  },
+  {
+   "tarih": "2026-12-09",
+   "saat": null,
+   "ad": "09 Aralık 2026\tİnşaat Maliyet Endeksi\tEkim 2026\tHaber Bülteni\t",
+   "kaynak": "https://veriportali.tuik.gov.tr/Takvim"
+  }
+ ],
  "not": "TUIK sayfalarindan ayiklanan yayim tarihleri (birincil). durum KESIF ise henuz olay ayristirilamadi; data/tuik_ham/kesif.json'a bakilir. Salt veri, tavsiye degildir."
 }
