@@ -2,7 +2,7 @@
 
 **Kayıt tarihi:** Bu satırın ONAYLANDI olarak `main`'e commit edildiği commit'in tarihi. Taslak 07.12.2026'da yazıldı (paket83).
 **Uygulayan betik:** `cikis_ailesi.py` (09.12 paket100; onaydan önce yazıldı). Betik bu dosyanın SHA-256'sını sonuca yazar.
-**Durum:** TASLAK. Onay için bu satırın başı `**Durum:** ONAYLANDI.` yapılıp `main`'e commit edilir. `ARASTIRMA_CERCEVESI.md` kural 1 gereği iki açık soru yuvası doluyken (PORTFOY_KIYAS, H10D) açılmaz. Yuva boşalınca Altuğ onaylar; onay commit'inin tarihi kayıt tarihidir.
+**Durum:** ONAYLANDI. Onay için bu satırın başı `**Durum:** ONAYLANDI.` yapılıp `main`'e commit edilir. `ARASTIRMA_CERCEVESI.md` kural 1 gereği iki açık soru yuvası doluyken (PORTFOY_KIYAS, H10D) açılmaz. Yuva boşalınca Altuğ onaylar; onay commit'inin tarihi kayıt tarihidir.
 **08.12 (paket91):** H10D kapandı (Aşama 1 H10d ve H10e KENAR_YOK; ön kayıt satır 55). Yuva boştur; bu taslak Altuğ'un ONAYLANDI commit'iyle açılabilir. Aşağıya "IRE kohortu" bölümü eklendi (onaydan önce, ileri veri görülmeden).
 
 Bu belge salt ölçüm tasarımıdır. Yatırım tavsiyesi değildir. Pine koduna dokunmaz.
