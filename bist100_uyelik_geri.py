@@ -362,8 +362,14 @@ def kap_metin_olaylari(liste, adlar):
             eski = str((tum.get(idx) or {}).get("relatedStocks") or "").split(",")[0].strip()
             aday = [k for k in re.findall(r"\b([A-Z][A-Z0-9]{2,5})(?:\.E)?\b", t)
                     if k != eski and k not in {"BIST", "KAP", "TL", "A", "AS", "SA", "ISIN", "TRA", "TRE", "E", "MKK", "TAKASBANK"}]
-            ytn = re.search(r"(?:yeni işlem kodu|işlem kodu)[^A-Z]{0,40}([A-Z][A-Z0-9]{2,5})\b(?! payının)", t, re.I)
-            yeni = ytn.group(1) if ytn and ytn.group(1) != eski else (aday[0] if len(set(aday)) == 1 else None)
+            bilinen = [k for k in dict.fromkeys(aday) if k in adlar]          # 09.12 paket106: agirlik dosyasi/duyurularda gecen kodlar
+            ytn = re.search(r"(?i:yeni işlem kodu|işlem kodu)[^A-Z]{0,40}([A-Z][A-Z0-9]{2,5})\b", t)
+            if len(bilinen) == 1:
+                yeni = bilinen[0]
+            elif ytn and ytn.group(1) != eski and ytn.group(1) in adlar:
+                yeni = ytn.group(1)
+            else:
+                yeni = aday[0] if len(set(aday)) == 1 else None
             dm = re.search(TARIH_RE + r" tarihinden itibaren", t)
             tarih = _iso(dm.groups()[:3]) if dm else pub_iso
             if eski and yeni and tarih:
@@ -373,9 +379,35 @@ def kap_metin_olaylari(liste, adlar):
         for m in re.finditer(r"([A-Z0-9]{3,6})\.E\s*\((?:old ticker is|eski işlem kodu|eski kodu)\s*([A-Z0-9]{3,6})\.?E?\)", t, re.I):
             dm = re.search(TARIH_RE + r" tarihinden itibaren", t)
             degis.append((_iso(dm.groups()[:3]) if dm else pub_iso, m.group(2), m.group(1), f"KAP {idx}"))
+    # 09.12 (paket106): "Endeks Sirketlerinde Degisiklik" tablolari (Pay Adi | Dahil Edildigi | Cikarildigi | Gecerlilik). Duz metinde
+    # satirin hangi sutunda oldugu kaybolur -> "degis" olayi: o tarihte XU100'e giren YA DA cikan paylar; geri alirken uyelige gore
+    # yonu belirlenir (M'de olan girmistir -> cikarilir; olmayan cikmistir -> eklenir). Kod, bildirimin ilgili paylarindan.
+    satir_re = re.compile(r"([A-ZÇĞİÖŞÜ0-9][A-ZÇĞİÖŞÜ0-9 .&()'\-]{2,50}?) XU100 (?:X[A-Z0-9]{3,4} )?(\d{2})/(\d{2})/(\d{4})")
+    for idx, t in met.items():
+        if (tum.get(idx) or {}).get("subject") != "Endeks Şirketlerinde Değişiklik":
+            continue
+        t = " ".join(str(t).split())
+        ilgili = [x.strip() for x in str((tum.get(idx) or {}).get("relatedStocks") or "").split(",")]
+        kodlar, tarih, cozulmedi = set(), None, []
+        for m in satir_re.finditer(t):
+            ad = re.sub(r"^.*\b(?:XU\d{3}|X[A-Z0-9]{3,4}|\d{2}/\d{2}/\d{4})\s+", "", m.group(1)).strip()
+            k = ad_kod_ilgili(ad, {k: v for k, v in adlar.items() if k in ilgili} or adlar, ilgili)
+            tarih = f"{m.group(4)}-{m.group(3)}-{m.group(2)}"
+            if k:
+                kodlar.add(k)
+            else:
+                cozulmedi.append(ad)
+        if kodlar:
+            olay.append({"tarih": tarih, "degis": kodlar, "al": set(), "cik": set(), "kaynak": f"KAP {idx} (tablo)"})
+        if cozulmedi:
+            coz.append(f"KAP {idx} tablo: cozulemeyen ad {sorted(set(cozulmedi))}")
+    tablo = [o for o in olay if o.get("degis")]
+    olay = [o for o in olay if o.get("degis") or not any(
+        (o["al"] | o["cik"]) <= x["degis"] and abs((dt.date.fromisoformat(o["tarih"]) - dt.date.fromisoformat(x["tarih"])).days) <= 10
+        for x in tablo)]                                               # ayni olay hem metinde hem tabloda: tablo kalir
     tek = {}
     for o in olay:                                                     # ayni olay birden cok metinde: tekillestir
-        tek[(o["tarih"], tuple(sorted(o["al"])), tuple(sorted(o["cik"])))] = o
+        tek[(o["tarih"], tuple(sorted(o["al"])), tuple(sorted(o["cik"])), tuple(sorted(o.get("degis") or ())))] = o
     return sorted(tek.values(), key=lambda o: o["tarih"]), sorted(set(degis)), coz
 
 
@@ -419,7 +451,7 @@ def kur(degisiklik, capa_q, capa_uye, yedekler=None, olaylar=None, kesin=None, k
     Ileriye (capadan sonra) yalniz donemsel degisiklikler. Uyarilar ve yapilan cikarimlar raporlanir."""
     yedekler, olaylar, kesin, kod_degis = yedekler or {}, olaylar or [], kesin or [], kod_degis or []
     KUR_CIKARIM.clear()
-    kesin_kod = {c for o in kesin for c in o["cik"]}
+    kesin_kod = {c for o in kesin for c in (o["cik"] | (o.get("degis") or set()))}
     gecmis = set(capa_uye).union(*[a | c for a, c in degisiklik.values()]) if degisiklik else set(capa_uye)
     M, uyari, not_ = {capa_q: set(capa_uye)}, {}, {}
 
@@ -453,6 +485,12 @@ def kur(degisiklik, capa_q, capa_uye, yedekler=None, olaylar=None, kesin=None, k
                 if ceyrek_of(t) == p or (ceyrek_of(t) == q and t <= (ceyrek_bas(q) + dt.timedelta(days=7)).isoformat())]
         # (ceyrek basindaki kod degisikligi - or. YAZIC->AGHOL 02.01.2018 - donemsel tabloda yeni kodla gecer; geri alinir)
         for t, tur, x in sorted(adim, key=lambda z: z[0], reverse=True):
+            if tur == "olay" and x.get("degis"):
+                giren = {c for c in x["degis"] if c in prev}
+                cikan = x["degis"] - prev
+                prev = (prev - giren) | cikan
+                not_.setdefault(p, []).append(f"{t}: {','.join(sorted(cikan)) or '-'} cikti, {','.join(sorted(giren)) or '-'} girdi [{x['kaynak']}]")
+                continue
             if tur == "olay":
                 if x["al"] <= prev or not (x["al"] & prev):
                     prev = (prev - x["al"]) | x["cik"]
@@ -537,7 +575,7 @@ def md(s):
          f"Kapsanan donem: {s['ilk']} .. {s['son']} ({len(s['donemler'])} ceyrek). Ayristirilamayan duyuru: {len(s['hatalar'])}.",
          f"Son donem config/bist100_uyeler.txt ile: {s['config_karsilastirma']}",
          f"Bagimsiz teyit (KAP PDF ayristirmasi): {s.get('bagimsiz_teyit')}", "",
-         "Kesinlik: DUYURU = yalniz resmi duyurulardan; CIKARIM = ayni ceyregin resmi yedek sirasiyla donem ici degisim; "
+         "Kesinlik: DUYURU = yalniz resmi duyurular ve KAP metinlerinden (donemsel tablolar, donem ici tablolar, kod degisiklikleri); CIKARIM = ayni ceyregin resmi yedek sirasiyla donem ici degisim; "
          "YAKLASIK = yerine giren yedek baska ceyrekten secildi (dogrulanamadi).", "",
          "| Ceyrek | Boyut | Kesinlik | Alinan | Cikarilan | Kaynak | Donem ici (geri alinan) | Uyari |", "|---|---|---|---|---|---|---|---|"]
     for q in sorted(s["donemler"], reverse=True):
@@ -605,7 +643,7 @@ def main():
     bist_ol, bist_hata = bist_donem_ici_olaylar(duyurular)
     kesin, gorulen = [], set()
     for o in sorted(kap_ol + bist_ol, key=lambda o: (o["tarih"], o["kaynak"])):
-        k = (tuple(sorted(o["al"])), tuple(sorted(o["cik"])))
+        k = (tuple(sorted(o["al"])), tuple(sorted(o["cik"])), tuple(sorted(o.get("degis") or ())))
         if k in gorulen:                                               # ayni olay iki kaynakta: ilki (tarihce once) kalir
             continue
         gorulen.add(k)
@@ -620,7 +658,7 @@ def main():
     s = {"uretim_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M"), "capa": f"XU100 agirlik dosyasi veri tarihi {vt} -> {cq}",
          "ilk": min(M), "son": son, "hatalar": hatalar, "config_karsilastirma": kars,
          "donem_ici_baslik_olaylari": [list(o) for o in olaylar], "eslesmeyen_basliklar": eslesmeyen,
-         "kesin_donem_ici": [dict(o, al=sorted(o["al"]), cik=sorted(o["cik"])) for o in kesin],
+         "kesin_donem_ici": [dict(o, al=sorted(o["al"]), cik=sorted(o["cik"]), degis=sorted(o.get("degis") or [])) for o in kesin],
          "kod_degisiklikleri": [list(x) for x in kod_degis], "cozulemeyen_kap": cozulemeyen, "bist_donem_ici_hata": bist_hata,
          "donemler": {q: {"bas": ceyrek_bas(q).isoformat(), "boyut": len(v), "uyeler": sorted(v), "kaynak_id": kaynak.get(q),
                           "alinan_sayi": len(degisiklik[q][0]) if q in degisiklik else None,

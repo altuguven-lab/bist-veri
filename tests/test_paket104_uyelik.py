@@ -84,3 +84,15 @@ def test_kur_kesin_olay_ve_kod_degisikligi():
     assert "DGATE" in M["2026Q3"] and "SOKM" not in M["2026Q3"]
     assert "EFORC" in M["2026Q2"] and "EFOR" not in M["2026Q2"] and "EFORC" not in M["2026Q1"] and "OLD" in M["2026Q1"]
     assert not u and all(len(v) == 100 for v in M.values())
+
+
+def test_endeks_sirketlerinde_degisiklik_tablosu():
+    liste = {"tum": {"9": {"publishDate": "07.02.2018 17:22:34", "subject": "Endeks Şirketlerinde Değişiklik",
+                           "relatedStocks": "CRFSA, ENJSA, GOLTS, SKBNK"}},
+             "metinler": {"9": "Pay Adı Kapsamına Dahil Edildiği Endeks ... ENERJISA ENERJI XU100 14/02/2018 ENERJISA ENERJI XU050 "
+                               "14/02/2018 CARREFOURSA XTUMY 14/02/2018 CARREFOURSA XU100 14/02/2018 SEKERBANK XU030 14/02/2018"}}
+    ol, _, coz = b.kap_metin_olaylari(liste, {"ENJSA": "ENERJISA ENERJI", "CRFSA": "CARREFOURSA"})
+    assert len(ol) == 1 and ol[0]["degis"] == {"ENJSA", "CRFSA"} and ol[0]["tarih"] == "2018-02-14"
+    capa = {f"S{i:03d}" for i in range(99)} | {"ENJSA"}
+    M, u = b.kur({"2018Q2": (set(), set())}, "2018Q2", capa, {}, [], [dict(ol[0], tarih="2018-02-14")], [])
+    assert "CRFSA" in M["2018Q1"] and "ENJSA" not in M["2018Q1"] and len(M["2018Q1"]) == 100
