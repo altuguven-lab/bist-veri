@@ -8,9 +8,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 22 |
-| haber | OK | 42 |
+| haber | OK | 37 |
 | kurum_yayin_sayfalari | OK | 47 |
-| kuresel_gorunum | OK | 16 |
+| kuresel_gorunum | OK | 17 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -104,8 +104,8 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Küresel kurum görünümleri ve yayınları (son 14 gün; haber ◐, kurum sayfası ✅)
 
+- 2026-12-08 **HSBC**: [HSBC Private Bank Maintains Positive Outlook As 2027 Gets Closer - Wealth Briefing](https://news.google.com/rss/articles/CBMisgFBVV95cUxQTUw5NksyVW4tMzVSMEVrZ0l2MFFiY3JMZVRpUmhGeHFMZGtYNmttWUV2RzV2TDdYYXZKSy1PT2lweDJsTG1GY2oyMUxlajBTbWE1TXFUMnhWZHVibXRCeGtyLVVmYnBkRVh3VUEwaml4NkV6YWdwRUJyUzlVV1duV015aFV0bUd3akpVTHlnN1hTOS0zX0MzZU41UEI0MGRPaTNCMDlmU1ltRExyQ1F3Um5B?oc=5)
 - 2026-12-08 **UBS**: [UBS sees bearish 2027 energy outlook after US investor tour By Investing.com - Investing.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOSUo2VmVmRnNGNXVBNHNWUXd3dkI4S1pybndibWFhWU1mRk9VbUwwNGxBUjVHc1ROY21zTGY5OWVzSmdfMWp5NTQ0NURiSDd1ZzRod2pmOW9ROWZUQ3NScEc1OUJHQVNINm90UENtXzhhUndWaU1veHFZLTdMUEw3WWcyLTRmUE1wa3BxMzNLbWVKdDV3MnlROWs1RndReVJQc19LR3ZiYUdWcWJaU2MtVG1RN08xakNVUDdidVhB?oc=5)
-- 2026-12-08 **HSBC**: [HSBC Private Bank Maintains Positive Outlook As 2027 Gets Closer - Wealth Briefing Asia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM2gweFU2MGh2OHc3OXZIeTI0bzZ2U1J6MDEwazhLNXlReVVsYWxXRWlGZmpld01BdVNJZzNJYXBwMk1ZVjBrT1JFTnlUSWcwQzl0WUg1VGhLMzRpdnRXSFVPNHhQOExVWVlZWXhYRmtFT0ZFYm9UeERwVk14Q1V6VHh5cEY1NXFzRHF4N2pNNFJhTVpydDk3cDNzQ3lyQ1FOZU00NUFIUFNPZw?oc=5)
 - 2026-12-08 **Goldman Sachs**: [Goldman Sachs CFO upbeat on 2027 outlook, cites risks - marketscreener.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMDV3UUNnLWFVOGhvbjBKeVFoTXJnR3o2QlVEYWRFODRvd1hQTUVzai1uQnJabllWR2hiZHh3enFjOE9XM0E0bWhMYWdnUVdlWTJNZDA2MmEtM2NWdWIxelE1Xzd6Qi1GNTBOVmlOc0I2UU5fNVF2ZDhBaXExUGxGTnBwUE0wTXZzQU9UOXlsS3Vxa01TbnlsUnZMejdlUy03ZzV2cS05cTM?oc=5)
 - 2026-12-08 **Morgan Stanley**: [Morgan Stanley 2027 North America IT Hardware Outlook: Top Five Stock Picks for Position Upsizing, TD Synnex Tops the L… - 深潮TechFlow](https://news.google.com/rss/articles/CBMixwFBVV95cUxPUnlhTzltbi1QTklsdHBmeUNuZVN6Sm9INzZ0ZkVXSjJtUTdlWE5sdmhIcHhoNkYxMU5odlN2c2xyMzRDRENPaHRCWm1SVWUtN2xxZERJUWZ2cWZkbG1yb3pkUll3dGkzemtnR2dFY2pPZzJaQlZaZzdzRmRqOFpaazM5QmU3amZ2RzhIb2tYbXlzMnBhdjRIU2NvNVRzdVNMdWZrTjdTc1RmNTZMMkRBUWxidnFSbjZTbFZlRmQwanRNRGxwUEZV?oc=5)
 - 2026-12-08 **Barclays**: [Barclays cuts ADM stock price target to $80 on flat 2027 outlook - Investing.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbHNRZ2ItOHlsQlZmTEd6b1VPRzlmd3ZCVnpkVlBZWF84ckg4WmVSTU01djk4aG1VdzZSNFpIVGJFV2J3MGpiYldIRU5nQUhsNW4wb0ZMQ0Z2ZXRfZnlSQTZCbVZMbE9QRnZ4VmNkS0N2STJLSDljaUdOb3lFQ2JpZVhxTUI4bmRiVV9YVXpvblFBS1VkTWhnTjZvb2tWTXVxaWhBQzhNZU5oVl9HdjNnNWUxblpaLUc5X2VWSUhqRXk?oc=5)
