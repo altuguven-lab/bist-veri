@@ -73,6 +73,8 @@ def md(s):
     for q, v in sorted(s["ceyrek"].items(), reverse=True):
         L.append(f"| {q} | {v['uye']} | {v['fiyatli']} | {v['oran']} | {', '.join(v['fiyatsiz'][:12])} |")
     L += ["", f"Ozet: ortalama kapsama {s['ortalama_oran']}; en dusuk {s['en_dusuk']}.", "",
+          f"T5 teyit - ilk islem gununden once uye gorunen (kurulum hatasi adayi): {len(s['T5_ilk_fiyattan_once_uyelik'])} "
+          f"{s['T5_ilk_fiyattan_once_uyelik'][:30]}", "",
           "Yorum kurali: kapsama %95'in altindaki ceyreklerde geriye donuk sonuc 'hayatta kalma yanliligi azaltildi ama giderilmedi' diye yazilir."]
     return "\n".join(L) + "\n"
 
@@ -87,9 +89,14 @@ def main():
     tum = sorted({k for d in u.values() for k in d["uyeler"]})
     eski = sorted(set(tum) - set(u[son]["uyeler"]))
     fb = fallback()
+    # 09.12 (paket105): KAP kod degisiklikleri (eski -> yeni); Yahoo cogu zaman tum gecmisi YENI kodla verir
+    yeni_kod = {e: y for _, e, y, _ in json.load(open(UYELIK, encoding="utf-8")).get("kod_degisiklikleri") or []}
     seriler, kullanilan = {}, {}
     for k in tum:
-        s, kk = cek(k, fb.get(k))
+        hedef = k
+        while hedef in yeni_kod and yeni_kod[hedef] != hedef:          # zincirleme degisiklik (A->B->C)
+            hedef = yeni_kod[hedef]
+        s, kk = cek(hedef, fb.get(k) or (k if hedef != k else None))
         seriler[k] = s
         if kk and kk != k:
             kullanilan[k] = kk
@@ -100,9 +107,18 @@ def main():
     sk = {k: {"ilk": str(seriler[k].index[0].date()) if len(seriler[k]) else None,
               "son": str(seriler[k].index[-1].date()) if len(seriler[k]) else None,
               "son_uye_ceyrek": max(q for q, d in u.items() if k in d["uyeler"])} for k in eski}
+    # T5 (teyit): bir pay ilk islem gununden (ilk fiyat) once uye olamaz -> ihlal = uyelik kurulumunda hata adayi
+    ihlal = []
+    for q, d in sorted(u.items()):
+        son_gun = (pd.Timestamp(d["bas"]) + pd.offsets.QuarterEnd(0))
+        for k in d["uyeler"]:
+            sr = seriler.get(k)
+            if sr is not None and len(sr) and sr.index[0] > son_gun + pd.Timedelta(days=5):
+                ihlal.append(f"{q} {k} (ilk fiyat {sr.index[0].date()})")
     oranlar = [v["oran"] for v in c.values()]
     s = {"uretim_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M"), "eski_uye_sayisi": len(eski),
          "hic_fiyat_yok": hic, "eski_kod_kullanilan": kullanilan, "eski_uyeler": sk, "ceyrek": c,
+         "T5_ilk_fiyattan_once_uyelik": ihlal,
          "ortalama_oran": round(sum(oranlar) / len(oranlar), 3) if oranlar else None, "en_dusuk": min(oranlar) if oranlar else None}
     os.makedirs(CIKTI, exist_ok=True)
     json.dump(s, open(f"{CIKTI}/fiyat_kapsama.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
