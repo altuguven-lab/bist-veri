@@ -52,3 +52,13 @@ Dört birincil test tek aile sayılır. Eşik aile içi Bonferroni, tek yönlü 
 - **Bölünme:** Fiyatlar `bolunme_duzelt` ile (KAP doğrulamalı bedelsizler dahil) düzeltilir; bölünme günü hacmi A3'te olay sayılmaz.
 - **ATR:** Yüksek/düşük verisi kullanılmadığı için ATR kapanıştan kapanışa yaklaşıktır.
 - Değişiklik ancak ileri dönem başlamadan bu dosyada "Değişiklik n" başlığıyla yapılır.
+
+## Değişiklik 1 (09.12.2026, paket98 — ileri dönem başlamadan önce; tarihsel sonuç görüldükten sonra)
+
+Tarihsel ölçüm 09.12'de yapıldı (`data/aday_sinyaller/sonuc.md`, ön kayıt SHA-256 `f79b934189a52822…`). Dış örneklem hükümleri: **A1 KENAR_YOK**, **A3 TERS**, **A4 TARIHSEL_TEYIT**, A2 tarihsel ölçüm yok. Bu değişiklik hükümleri ve tarihsel tanımları değiştirmez; yalnız ileri dönemin uygulamasını yazar.
+
+1. **Kural 6:** A1 ve A3 ileri döneme alınmaz. A3'ün ters yönü (olağandışı hacim sonrası evrenin gerisinde kalma; t −2,40, global eşik 3,37'nin altında) yeni bir soru olarak ancak ayrı ön kayıtla açılabilir; bu aileye eklenmez.
+2. **İleri dönem başlangıcı:** 10.12.2026 (onay commit'i 09.12 11:03'ten sonraki ilk işlem günü). Uygulayan betik `aday_ileri.py`; hüküm 25 dönemde.
+3. **A4 ileri:** A1 kuralıyla kurulan portföy yalnız A4'ün taşıyıcısıdır; A1'in kendi getirisi hüküm konusu değildir. İleri hüküm adı GEÇTİ (tarihsel adı TARIHSEL_TEYIT idi); ölçüt ve eşik aynı.
+4. **A2 tanımı netleştirildi (ileri veri görülmeden):** Tablodaki "en küçük %20 − en büyük %20" fark portföyü açığa satış gerektirir; BIST'te uygulanabilir değil. Birincil ölçüt: **en küçük %20'lik dilim (eşit ağırlık, net %0,25) − BIST 100 eşit ağırlıklı**, A1 ile aynı yapı. Piyasa değeri: sinyal gününden **önce** yayımlanmış en son Borsa İstanbul endeks ağırlık dosyasındaki toplam pay sayısı × sinyal günü kapanışı. Bilinen sınır: dosyalar arasında bedelsiz olursa pay sayısı eski kalır; sıralama hatası olabilir.
+5. **Süreç notları:** Çerçeve değişikliği ve ön kayıt iki ayrı commit'te onaylandı (09.12 11:01 yükleme, 11:03 ön kayıt ONAYLANDI, 11:09 çerçeve ONAYLANDI); kayıt tarihi her ikisinde de 09.12. İlk tarihsel çalışma (09.12 08:12 UTC) TAVHL hacim verisi eksikliğinde kod hatasıyla sonuç yazmadan durdu; düzeltilen kodla aynı tanımlar bir kez çalıştırıldı (08:16 UTC). Sonuç görülmeden yapılan bu tekrar yeni deneme sayılmaz.

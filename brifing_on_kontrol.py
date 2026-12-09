@@ -559,6 +559,18 @@ def main():
           "ADAY → İZLE, diğerleri BİLGİ; SPK süzgecindeki sembolde her tür BİLGİ.", "",
           "## Hedef/fiyat oranı tuhaf kayıtlar (hedef olarak yazılmaz)", ""] + \
         ([f"- {t['sembol']} {t['kurum']} {t['tarih']}: hedef {t['hedef_tl']} / kapanış {t['kapanis']} = {t['oran']}" for t in resmi["hedef_fiyat_tuhaf"]["kayitlar"]] or ["- (yok)"])
+    # 09.12 (paket98): aday sinyal ailesi - golge ve ileri donem (ARASTIRMA_CERCEVESI kural 7c: yalniz bilgi)
+    ai, ag = oku("data/aday_sinyaller/ileri.json"), oku("data/aday_sinyaller/golge.json")
+    if ai or ag:
+        L += ["", "## Aday sinyaller (gölge; işlem kararı için kullanılmaz)", ""]
+        if ai:
+            for ad in ("A4", "A2"):
+                x = ai.get(ad) or {}
+                L.append(f"- {ad}: ileri dönem {x.get('donem', 0)}/25 dönem · hüküm {(x.get('hukum') or {}).get('hukum', 'bekliyor')}")
+        if ag and ag.get("hisseler"):
+            ilk = list(ag["hisseler"].items())[:5]
+            L.append(f"- {ag.get('kural')} stop mesafesi en geniş 5 hisse ({ag.get('uretim_tarihi')}): " +
+                     ", ".join(f"{k} %{v['stop_mesafe_yuzde']}" for k, v in ilk))
     if resmi.get("spk_bulten_ozetleri"):
         L += ["", "## SPK bültenleri (son 7 gün)", ""] + [f"- {b['bulten_no']}: {b['durum']} · karar türleri {b['karar_turleri']} · BIST100 geçen {b['bist100_gecen']}"
                                                          for b in resmi["spk_bulten_ozetleri"]]

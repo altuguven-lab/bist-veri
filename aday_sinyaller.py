@@ -330,8 +330,10 @@ def main():
     # Tarihsel test BIR KEZ yapilir (ayni on kayitla tekrar kosmak coklu test olur). Ayni sha ile sonuc varsa durur.
     try:
         eski = json.load(open(os.path.join(CIKTI, "sonuc.json"), encoding="utf-8"))
-        if eski.get("on_kayit_sha256") == sha256(ON_KAYIT) and eski.get("donemler"):
-            print("Tarihsel olcum bu on kayitla zaten yapildi; tekrar kosulmaz.")
+        # 09.12 (paket98): sha kosulu kaldirildi. On kayda ileri donem oncesi "Degisiklik" eklenince sha degisiyor ve
+        # tarihsel test yeniden kosulabilirdi. Tarihsel sonuc bir kez yazilir, bir daha hesaplanmaz.
+        if eski.get("donemler"):
+            print("Tarihsel olcum zaten yapildi (data/aday_sinyaller/sonuc.json); tekrar kosulmaz.")
             return 0
     except (OSError, ValueError):
         pass
