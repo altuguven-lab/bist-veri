@@ -8,7 +8,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 22 |
-| haber | OK | 38 |
+| haber | OK | 42 |
 | kurum_yayin_sayfalari | OK | 47 |
 | kuresel_gorunum | OK | 16 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
@@ -36,15 +36,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | 2026-12-02 | FROTO | Vakıf Yatırım (B) | 124.0 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
 | 2026-12-02 | TOASO | Gedik Yatırım (B) | 496.7 | Endekse Paralel Getiri | AYNI | ✅ (toplayıcı) |
 | 2026-12-02 | FROTO | Gedik Yatırım (B) | 166.4 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
-| 2026-12-01 | TUPRS | Deniz Yatırım (B) | 494.0 | AL | AYNI | ✅ (toplayıcı) |
-| 2026-12-01 | HALKB | İş Yatırım (A) | 46.0 | AL | YENI_KAYIT | ✅ (toplayıcı) |
-| 2026-12-01 | TUPRS | Tacirler Yatırım (B) | 481.0 | AL | AYNI | ✅ (toplayıcı) |
-| 2026-12-01 | TUPRS | Gedik Yatırım (B) | 501.0 | Endekse Paralel Getiri | AYNI | ✅ (toplayıcı) |
-| 2026-12-01 | YKBNK | İş Yatırım (A) | 48.0 | AL | AYNI | ✅ (toplayıcı) |
-| 2026-12-01 | GARAN | İş Yatırım (A) | 195.0 | AL | AYNI | ✅ (toplayıcı) |
-| 2026-12-01 | AKBNK | İş Yatırım (A) | 93.0 | AL | AYNI | ✅ (toplayıcı) |
-| 2026-12-01 | VAKBN | İş Yatırım (A) | 45.0 | AL | AYNI | ✅ (toplayıcı) |
-| 2026-12-01 | AEFES | Gedik Yatırım (B) | 21.63 | Endekse Paralel Getiri | ASAGI (27.2 → -20.5%) | ✅ (toplayıcı) |
 
 ## Diğer BIST100 hedef/tavsiye (son 7 gün)
 
@@ -56,13 +47,10 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | 2026-12-02 | KORDS | Deniz Yatırım (B) | 3.8 | TUT | ASAGI (4.81 → -21.0%) | ✅ (toplayıcı) |
 | 2026-12-02 | DOAS | Gedik Yatırım (B) | 257.9 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
 | 2026-12-02 | CIMSA | Yapı Kredi Yatırım (A) | 41.5 | AL | YENI_KAYIT | ✅ (toplayıcı) |
-| 2026-12-01 | ARCLK | Gedik Yatırım (B) | 135.9 | Endekse Paralel Getiri | AYNI | ✅ (toplayıcı) |
-| 2026-12-01 | ARCLK | Şeker Yatırım (-) | 111.0 | AL | AYNI | ✅ (toplayıcı) |
-| 2026-12-01 | ALBRK | İş Yatırım (A) | 11.74 | AL | AYNI | ✅ (toplayıcı) |
-| 2026-12-01 | TSKB | İş Yatırım (A) | 20.0 | AL | AYNI | ✅ (toplayıcı) |
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-08 [Uluslararası Piyasalar Kapanış Raporu – 08.12.2026](https://arastirma.isyatirim.com.tr/2026/12/09/uluslararasi-piyasalar-kapanis-raporu-08-12-2026-2/) (diger)
 - 2026-12-08 [İş Varant Raporu: İş Varant 08/12/2026](https://arastirma.isyatirim.com.tr/2026/12/08/is-varant-raporu-is-varant-08-12-2026/) (diger)
 - 2026-12-08 [ELÜS Günlük Bülteni 08/12/2026](https://arastirma.isyatirim.com.tr/2026/12/08/elus-gunluk-bulteni-08-12-2026/) (diger)
 - 2026-12-08 [İş Varant | İhraçlar 08.12.2026](https://arastirma.isyatirim.com.tr/2026/12/08/is-varant-ihraclar-08-12-2026/) (diger)
@@ -72,17 +60,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-08 [Günlük Yabancı Oranları 08/12/2026](https://arastirma.isyatirim.com.tr/2026/12/08/gunluk-yabanci-oranlari-08-12-2026/) (diger)
 - 2026-12-08 [Teknik Bülten 08/12/2026](https://arastirma.isyatirim.com.tr/2026/12/08/teknik-bulten-08-12-2026/) (diger)
 - 2026-12-08 [Günlük Açığa Satış Bilgileri 08/12/2026](https://arastirma.isyatirim.com.tr/2026/12/08/gunluk-aciga-satis-bilgileri-08-12-2026/) (diger)
-- 2026-12-07 [Uluslararası Piyasalar Kapanış Raporu – 07.12.2026](https://arastirma.isyatirim.com.tr/2026/12/08/uluslararasi-piyasalar-kapanis-raporu-07-12-2026/) (diger)
-- 2026-12-07 [İş Varant Raporu: İş Varant 07/12/2026](https://arastirma.isyatirim.com.tr/2026/12/07/is-varant-raporu-is-varant-07-12-2026/) (diger)
-- 2026-12-07 [CFTC FX Trader Raporu -7.12.2026](https://arastirma.isyatirim.com.tr/2026/12/07/cftc-fx-trader-raporu-7-12-2026/) (diger)
-- 2026-12-07 [ELÜS Günlük Bülteni 07/12/2026](https://arastirma.isyatirim.com.tr/2026/12/07/elus-gunluk-bulteni-07-12-2026/) (diger)
-- 2026-12-07 [FX Teknik Analiz Raporu 7/12/2026](https://arastirma.isyatirim.com.tr/2026/12/07/fx-teknik-analiz-raporu-7-12-2026/) (diger)
-- 2026-12-07 [Piyasalarda Bugün 07/12/2026](https://arastirma.isyatirim.com.tr/2026/12/07/piyasalarda-bugun-07-12-2026/) (diger)
-- 2026-12-07 [Sermaye Artırımları/Azaltımları ve Temettü Ödemeleri 07/12/2026](https://arastirma.isyatirim.com.tr/2026/12/07/sermaye-artirimlari-azaltimlari-ve-temettu-odemeleri-07-12-2026/) (diger)
-- 2026-12-07 [Pay Geri Alımları 07/12/2026](https://arastirma.isyatirim.com.tr/2026/12/07/pay-geri-alimlari-07-12-2026/) (diger)
-- 2026-12-07 [Teknik Bülten 07/12/2026](https://arastirma.isyatirim.com.tr/2026/12/07/teknik-bulten-07-12-2026/) (diger)
-- 2026-12-07 [Günlük Açığa Satış Bilgileri 07/12/2026](https://arastirma.isyatirim.com.tr/2026/12/07/gunluk-aciga-satis-bilgileri-07-12-2026/) (diger)
-- 2026-12-07 [Günlük Yabancı Oranları 07/12/2026](https://arastirma.isyatirim.com.tr/2026/12/07/gunluk-yabanci-oranlari-07-12-2026/) (diger)
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
@@ -157,6 +134,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Diğer kurum haberleri (son 7 gün, ◐)
 
+- 2026-12-08 QNB Yatırım: [QNB Türkiye 600 Milyon Dolarlık Sendikasyon Kredisi Sağladı - FintekWins](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNDQwVlByTDh3YXNSMHd0LU1VQm1SdS1OTHFzU1RBRU81Y1o5bnZXc3pPaGtJeTFTemVtQVNEYWdUTU50UGxhb2VLaWloN3pZY2pEMEN2ZWk4TFViazF5OTRIeU1oQ0Z6MmpEX1J2MTg5NXl4dkpOYWdlWVJyUW5Hejk3ZzFwY053Y21QdW5mWVE?oc=5)
 - 2026-12-06 : [Aselsan, Tüpraş, THY, BİM dahil 55 hissede beklentiler değişti: Hedef fiyatlar açıklandı - Ekonomim](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNT0pCUVlNclUtZEJJODUtWVNMOHNnTG9FX2JBX29zUWF1eWdYZWlyQUcxNVl2NWwwNnNtTWwxNDQ4cGE3a0VieW5qNzl0N2pEY1JJSGsxSHU1QkI1dE9zeW9xQUt3Q2lkTUVJSVMyYW5faDhaUW5VbmxpbVpkZnc4bVA0U0cwWGxmUzVyeU91TW9jbWRubngzZlhqQXlzb1QzblNkc1hfU3c3VTZfTV95ODVnOGxNTndfbXBRRlgweWxsb1RwWTVkNlBoMmk3U0FqQ3lnY0JuUnRSZDhEQ0E?oc=5)
 - 2026-12-06 : [Borsa İstanbul'da 55 hisse için yeni hedef fiyatlar açıklandı - Gazete Memur](https://news.google.com/rss/articles/CBMivwFBVV95cUxOYnNVT0tFZVM4NXIySk1UT3JYUnZqVXRlNnRBUzI0M1FQOWs5bXhxd01manRaN05XejFKZnBOaDFmNzJ1WjZiOTEzUEFHQmgyMmY0WVRKZkt6U0tlVkNrdEFpb3I3SW9YZUtaLVZKcTFJOERVeEk4dU94Ui1MLWUwazR4emNYOHJUYjdRSU5aWURUS09lLXVFSHVYVjUzaXVFN0JpLVhsZTJjRTJRYWxGZHo1X01yMDk5aHItbkVQVQ?oc=5)
 - 2026-12-06 : [ASELS, TUPRS, FROTO, THYAO ve PGSUS dahil 55 hisse için hedef fiyat açıklandı - Rota Borsa](https://news.google.com/rss/articles/CBMingFBVV95cUxNM2poQXNUVXNCR0NjTmpTWkxrUWo5UkhNZWlXOUktWWZxb0RxOVU4YzFCZFJLb1F6blRsS2J4QWd3cVpMOVJvMG5KNGtNOXpIN2QtZW5IV285ZDVfVHhKNDZQQXl5UEdTVXdjYXRsUmx1c0xBVGN6MDRJSXd6c3doUlR6YXdBMEtZS3B3UEtfSk5zekU2clpTODFuRUgxQQ?oc=5)
@@ -166,10 +144,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-04 QNB Yatırım: [QNB Türkiye CDP’den İkinci Kez Üç A Aldı - FintekWins](https://news.google.com/rss/articles/CBMidkFVX3lxTE1KcXJDYTZWaTg3TWhYajkzdFpORWV1WUVLU3FWSVduMUNQaFhjdjJpc19IQ2xDQXZFbS1lelhOeFBWaHhzQlhjR0tJbnJwSTVyTEh0RklhUWwyMVZqOGxLMTgtM1duUTFZQjNrcERsdTV5OHQ3WXc?oc=5)
 - 2026-12-03 Ak Yatırım: [Bloomberg: Türk hisseleri gelişmekte olan piyasaların en ucuzu oldu ancak yatırımcı ilgisi zayıf - Ekonomim](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZHY0Zl9KbW9PZ3h5LWVURDIyejRORmtOd3pLTzlyUE5UQW80azlYYjlXbTgyOVRvMko3VnQzT0l3aV81MXdzcXhCVHRmV0xiRnFxWVJWVFRMNVZ2dzR2M2U1ejlSWGxtbHdwWS1hbXZUdXVnUlpfaGhQalByaFRxN050ejl0OXJpTmhac2I2RFJmVGJSUEFUTkZGRXFXa0REanI2cEhuUkgyNTZnR1hpa041VEhQV3JVZ05CZC1kYmhqMnNiVVlSdjFPQnJudktTQ3BVM0wwdEZsNlB3X1JuaEZBaEZUSWhnOWJFdw?oc=5)
 - 2026-12-02 : [FROTO, TOASO Ve KORDS İçin Yeni Hedef Fiyatlar Açıklandı - Finans Hattı](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMHdZWmJCUVdaX2I1bGRCS25UdkxJRGxHblRza1htNDkwVHhQS2p0cllqZ0VxcktPLUwzam81czFqeTVHMzI1SUVYT1FPR0NWVWtCMGV3bkZKVnVRcUxzX2drdkU3anRzQy1lSXBCNEc2SURQbkZiYm95R1ZqM2NqTHVTZU5UWmYwZnc?oc=5)
-- 2026-12-01 : [TUPRS ve ARCLK dahil 11 hisse için hedef fiyat - Paratic Haber](https://news.google.com/rss/articles/CBMidkFVX3lxTE1jdjBaWV8xNG5FTUx6SmxrdnYzeFZJWlluVEdTMWpkQ0xfYzlscmxyMnQ5NzJGN0dNWGV6UExEWS1VbWwtOVdnaE1uZ09BaE1TRHFLdWI2TWxSUExfRUVva0JGVjJFbWc5d2Zpc0prTUlRdE1rVlE?oc=5)
-- 2026-12-01 QNB Yatırım: [QNB Türkiye İyilik Kermesi 5. Kez Düzenlendi - Banka Dünyası](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Wck1tTjlSd3Y4MV9YWWl0bUZEOFh3T2VMYWVvMGpwOVhkUm9hRGpnaGl4TTNJR0dYZUdMaWhCY2Q0Zmszc192V19BeGlEZU5RZmZ3YjZGN0MyTHlXTHdfVzA5NTAzQ2U3?oc=5)
-- 2026-12-01 : [TUPRS Ve AEFES İçin Yeni Hedef Fiyatlar Açıklandı - Finans Hattı](https://news.google.com/rss/articles/CBMif0FVX3lxTE5Xd0pVZ2oyVU9rMl9EYm50c0NaN3h0Y1R4bUNWRTltNk1nUHprQ0NCN2tvYVVCSG8yeGZ1NUs1eG5wZlJWQWxBWjk2d3JUWmNVSGxQUk5qNjBhTEV0WkE2MnNzeUJaT1ZaX21IMXZUR2tSalFwV0F0UmxXeDlnQUU?oc=5)
-- 2026-12-01 : [TUPRS için hedef fiyat 500 TL'yi geçti - Hisse.net](https://news.google.com/rss/articles/CBMigwFBVV95cUxQaWZhUE42NDFlLVktVkhvN1ZhblNJa3diZzZsNmhwXzJra2w3OXdfRkFLaXVhSTlid21jQ2pBaHYyRU92YzJKV1BiZ2tjaXgxc2daMEF2U2ZadWxOZU9UMVNXVFdWNHh0TlNTZi1Rc0taNjFxLXJoSGo1MjNfcG9TeDMxY9IBgwFBVV95cUxQaWZhUE42NDFlLVktVkhvN1ZhblNJa3diZzZsNmhwXzJra2w3OXdfRkFLaXVhSTlid21jQ2pBaHYyRU92YzJKV1BiZ2tjaXgxc2daMEF2U2ZadWxOZU9UMVNXVFdWNHh0TlNTZi1Rc0taNjFxLXJoSGo1MjNfcG9TeDMxYw?oc=5)
 
 Revizyon yönü yalnız bu arşivdeki önceki kayıtla karşılaştırmadır; arşiv 20.11.2026'da başladı.
 Gözlem amaçlıdır, tavsiye değildir.
