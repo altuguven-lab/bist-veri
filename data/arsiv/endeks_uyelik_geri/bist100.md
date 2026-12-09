@@ -1,6 +1,6 @@
 # BIST 100 gecmis uyelik (geriye kurulum)
 
-Uretim 2026-12-09T13:41 UTC. Kaynak: Borsa Istanbul donemsel degisiklik duyurulari; capa XU100 agirlik dosyasi veri tarihi 30/09/2026 -> 2026Q4.
+Uretim 2026-12-09T14:17 UTC. Kaynak: Borsa Istanbul donemsel degisiklik duyurulari; capa XU100 agirlik dosyasi veri tarihi 30/09/2026 -> 2026Q4.
 Donem ici degisiklikler: KAP/BIST metinlerinden kesin olaylar ve kod degisiklikleri islenir; kalanlar yedek sirasiyla cikarilir.
 
 Kapsanan donem: 2015Q3 .. 2026Q4 (46 ceyrek). Ayristirilamayan duyuru: 9.
