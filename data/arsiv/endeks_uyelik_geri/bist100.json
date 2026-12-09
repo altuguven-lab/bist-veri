@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-12-09T12:24",
+ "uretim_utc": "2026-12-09T12:55",
  "capa": "XU100 agirlik dosyasi veri tarihi 30/09/2026 -> 2026Q4",
  "ilk": "2015Q3",
  "son": "2026Q4",
@@ -31,6 +31,69 @@
    "PAHOL"
   ]
  },
+ "donem_ici_baslik_olaylari": [
+  [
+   "2024-11-28",
+   "OTTO",
+   "OTTO HOLDING paylarının Alt Pazar'a alınmasına bağlı olarak BIST Pay Endeksleri kapsamında"
+  ],
+  [
+   "2026-03-04",
+   "KUVVA",
+   "KUVVA GIDA paylarının Alt Pazar'a alınmasına bağlı olarak BIST Pay Endeksleri kapsamında y"
+  ],
+  [
+   "2026-06-03",
+   "TRILC",
+   "TURK ILAC SERUM Paylarının Yakın İzleme Pazarına Alınması ve Yedek Payların Belirlenmesi h"
+  ],
+  [
+   "2026-06-17",
+   "KONTR",
+   "KONTROLMATIK TEKNOLOJI Paylarının Yakın İzleme Pazarına Alınmasına Bağlı Olarak BIST Pay E"
+  ],
+  [
+   "2026-10-01",
+   "TERA",
+   "TERA YATIRIM MENKUL DEGERLER Paylarının Yakın İzleme Pazarına Alınmasına Bağlı Olarak BIST"
+  ],
+  [
+   "2026-10-20",
+   "RALYH",
+   "RAL YATIRIM HOLDING Paylarının Yakın İzleme Pazarına Alınmasına Bağlı Olarak BIST Pay Ende"
+  ],
+  [
+   "2026-10-30",
+   "TRHOL",
+   "TERA FINANSAL YAT. HOL. Paylarının Yakın İzleme Pazarına Alınmasına Bağlı Olarak BIST Pay "
+  ],
+  [
+   "2026-11-30",
+   "PRZMA",
+   "PRIZMA PRESS MATBAACILIK, SEKURO PLASTIK ve TUGCELIK Paylarının Yakın İzleme Pazarına Alın"
+  ],
+  [
+   "2026-11-30",
+   "SEKUR",
+   "PRIZMA PRESS MATBAACILIK, SEKURO PLASTIK ve TUGCELIK Paylarının Yakın İzleme Pazarına Alın"
+  ],
+  [
+   "2026-11-30",
+   "TUCLK",
+   "PRIZMA PRESS MATBAACILIK, SEKURO PLASTIK ve TUGCELIK Paylarının Yakın İzleme Pazarına Alın"
+  ]
+ ],
+ "eslesmeyen_basliklar": [
+  "2026-09-30 USAK SERAMIK",
+  "2026-09-09 ALVES KABLO",
+  "2026-07-31 BAREM AMBALAJ",
+  "2025-08-26 PIYASA ÖNCESI IŞLEM PLATFORMU NDA IŞLEM GÖREN PAYLARIN KAPSAMINDA BULUNDUĞU TÜM BIST PAY ENDEKSLERINDE YAPILACAK DEĞIŞIKLIKLER",
+  "2025-03-19 AKIN TEKSTIL",
+  "2025-02-06 YESIL GMYO",
+  "2024-10-14 EURO YATIRIM HOLDING",
+  "2024-10-07 UMPAS HOLDING",
+  "2024-08-21 MEGA POLIETILEN"
+ ],
  "donemler": {
   "2026Q4": {
    "bas": "2026-10-01",
@@ -140,7 +203,14 @@
    "kaynak_id": 15598,
    "alinan_sayi": 27,
    "cikarilan_sayi": 27,
-   "uyari": []
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "KLGYO",
+    "RYGYO",
+    "TMSN"
+   ],
+   "kesinlik": "DUYURU"
   },
   "2026Q3": {
    "bas": "2026-07-01",
@@ -250,7 +320,14 @@
    "kaynak_id": 15483,
    "alinan_sayi": 3,
    "cikarilan_sayi": 3,
-   "uyari": []
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "SMRTG",
+    "YEOTK",
+    "KZBGY"
+   ],
+   "kesinlik": "DUYURU"
   },
   "2026Q2": {
    "bas": "2026-04-01",
@@ -268,7 +345,6 @@
     "ASELS",
     "ASTOR",
     "BALSU",
-    "BERA",
     "BIMAS",
     "BRSAN",
     "BRYAT",
@@ -309,6 +385,7 @@
     "IZENR",
     "KCHOL",
     "KLRHO",
+    "KONTR",
     "KRDMD",
     "KTLEV",
     "KUYAS",
@@ -360,7 +437,16 @@
    "kaynak_id": 15391,
    "alinan_sayi": 5,
    "cikarilan_sayi": 5,
-   "uyari": []
+   "uyari": [],
+   "donem_ici": [
+    "2026-06-17: KONTR donem ici cikti, yerine BERA"
+   ],
+   "yedekler": [
+    "BERA",
+    "IEYHO",
+    "LINK"
+   ],
+   "kesinlik": "CIKARIM"
   },
   "2026Q1": {
    "bas": "2026-01-01",
@@ -378,7 +464,6 @@
     "ASELS",
     "ASTOR",
     "BALSU",
-    "BERA",
     "BIMAS",
     "BRSAN",
     "BRYAT",
@@ -419,6 +504,7 @@
     "KCAER",
     "KCHOL",
     "KLRHO",
+    "KONTR",
     "KRDMD",
     "KTLEV",
     "KUYAS",
@@ -470,7 +556,14 @@
    "kaynak_id": 15293,
    "alinan_sayi": 3,
    "cikarilan_sayi": 3,
-   "uyari": []
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "BERA",
+    "ESEN",
+    "BORLS"
+   ],
+   "kesinlik": "DUYURU"
   },
   "2025Q4": {
    "bas": "2025-10-01",
@@ -488,7 +581,6 @@
     "ASELS",
     "ASTOR",
     "BALSU",
-    "BERA",
     "BIMAS",
     "BINHO",
     "BRSAN",
@@ -530,6 +622,7 @@
     "ISMEN",
     "KCAER",
     "KCHOL",
+    "KONTR",
     "KRDMD",
     "KTLEV",
     "KUYAS",
@@ -580,13 +673,18 @@
    "kaynak_id": 15220,
    "alinan_sayi": 5,
    "cikarilan_sayi": 5,
-   "uyari": [
-    "cikarilan BERA M'de var"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "LILAK",
+    "ALFAS",
+    "SMRTG"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2025Q3": {
    "bas": "2025-07-01",
-   "boyut": 99,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AGHOL",
@@ -594,7 +692,6 @@
     "AKSA",
     "AKSEN",
     "ALARK",
-    "ALFAS",
     "ALTNY",
     "ANSGR",
     "ARCLK",
@@ -638,10 +735,12 @@
     "HALKB",
     "HEKTS",
     "IEYHO",
+    "IPEKE",
     "ISCTR",
     "ISMEN",
     "KCAER",
     "KCHOL",
+    "KONTR",
     "KRDMD",
     "KTLEV",
     "KUYAS",
@@ -691,10 +790,16 @@
    "kaynak_id": 15121,
    "alinan_sayi": 10,
    "cikarilan_sayi": 10,
-   "uyari": [
-    "alinan IPEKE M'de yok",
-    "boyut 99"
-   ]
+   "uyari": [],
+   "donem_ici": [
+    "cikarim: IPEKE donem ici cikti, yerine ALFAS (2025Q4 yedegi)"
+   ],
+   "yedekler": [
+    "GOLTS",
+    "GLYHO",
+    "TUKAS"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2025Q2": {
    "bas": "2025-04-01",
@@ -708,7 +813,6 @@
     "AKSA",
     "AKSEN",
     "ALARK",
-    "ALFAS",
     "ALTNY",
     "ANHYT",
     "ANSGR",
@@ -732,6 +836,7 @@
     "DOHOL",
     "ECILC",
     "EFOR",
+    "EFORC",
     "EGEEN",
     "EKGYO",
     "ENERY",
@@ -742,7 +847,6 @@
     "FROTO",
     "GARAN",
     "GESAN",
-    "GOLTS",
     "GRTHO",
     "GSRAY",
     "GUBRF",
@@ -754,6 +858,7 @@
     "KARSN",
     "KCAER",
     "KCHOL",
+    "KONTR",
     "KONYA",
     "KRDMD",
     "KTLEV",
@@ -804,13 +909,20 @@
    "kaynak_id": 14784,
    "alinan_sayi": 10,
    "cikarilan_sayi": 10,
-   "uyari": [
-    "alinan EFORC M'de yok"
-   ]
+   "uyari": [],
+   "donem_ici": [
+    "cikarim: EFORC donem ici cikti, yerine GOLTS (2025Q3 yedegi)"
+   ],
+   "yedekler": [
+    "IPEKE",
+    "ISGYO",
+    "AKCNS"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2025Q1": {
    "bas": "2025-01-01",
-   "boyut": 101,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AGHOL",
@@ -820,7 +932,6 @@
     "AKSA",
     "AKSEN",
     "ALARK",
-    "ALFAS",
     "ALTNY",
     "ANHYT",
     "ANSGR",
@@ -855,7 +966,6 @@
     "FROTO",
     "GARAN",
     "GESAN",
-    "GOLTS",
     "GUBRF",
     "HALKB",
     "HEKTS",
@@ -866,6 +976,7 @@
     "KCAER",
     "KCHOL",
     "KLSER",
+    "KONTR",
     "KONYA",
     "KRDMD",
     "LIDER",
@@ -917,13 +1028,18 @@
    "kaynak_id": 13287,
    "alinan_sayi": 11,
    "cikarilan_sayi": 11,
-   "uyari": [
-    "boyut 101"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "RYGYO",
+    "AHGAZ",
+    "AVPGY"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2024Q4": {
    "bas": "2024-10-01",
-   "boyut": 101,
+   "boyut": 100,
    "uyeler": [
     "ADEL",
     "AEFES",
@@ -935,7 +1051,6 @@
     "AKSA",
     "AKSEN",
     "ALARK",
-    "ALFAS",
     "ALTNY",
     "ANSGR",
     "ARCLK",
@@ -969,7 +1084,6 @@
     "FROTO",
     "GARAN",
     "GESAN",
-    "GOLTS",
     "GUBRF",
     "HALKB",
     "HEKTS",
@@ -979,6 +1093,7 @@
     "KCAER",
     "KCHOL",
     "KLSER",
+    "KONTR",
     "KONYA",
     "KRDMD",
     "KTLEV",
@@ -1030,13 +1145,18 @@
    "kaynak_id": 14707,
    "alinan_sayi": 10,
    "cikarilan_sayi": 10,
-   "uyari": [
-    "boyut 101"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "CVKMD",
+    "ENTRA",
+    "ANHYT"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2024Q3": {
    "bas": "2024-07-01",
-   "boyut": 101,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AGHOL",
@@ -1047,7 +1167,6 @@
     "AKSA",
     "AKSEN",
     "ALARK",
-    "ALFAS",
     "ARCLK",
     "ARDYZ",
     "ASELS",
@@ -1084,13 +1203,13 @@
     "HALKB",
     "HEKTS",
     "ISCTR",
-    "ISGYO",
     "ISMEN",
     "IZENR",
     "KAYSE",
     "KCAER",
     "KCHOL",
     "KLSER",
+    "KONTR",
     "KONYA",
     "KRDMD",
     "KTLEV",
@@ -1143,13 +1262,20 @@
    "kaynak_id": 14682,
    "alinan_sayi": 10,
    "cikarilan_sayi": 10,
-   "uyari": [
-    "boyut 101"
-   ]
+   "uyari": [],
+   "donem_ici": [
+    "cikarim: GOLTS donem ici cikti, yerine ISGYO (2025Q2 yedegi)"
+   ],
+   "yedekler": [
+    "AVPGY",
+    "ADEL",
+    "KARSN"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2024Q2": {
    "bas": "2024-04-01",
-   "boyut": 101,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AGROT",
@@ -1162,7 +1288,6 @@
     "AKSEN",
     "ALARK",
     "ALBRK",
-    "ALFAS",
     "ANSGR",
     "ARCLK",
     "ASELS",
@@ -1202,13 +1327,13 @@
     "HEKTS",
     "IPEKE",
     "ISCTR",
-    "ISGYO",
     "ISMEN",
     "IZENR",
     "KAYSE",
     "KCAER",
     "KCHOL",
     "KLSER",
+    "KONTR",
     "KONYA",
     "KRDMD",
     "MAVI",
@@ -1256,13 +1381,18 @@
    "kaynak_id": 13200,
    "alinan_sayi": 10,
    "cikarilan_sayi": 10,
-   "uyari": [
-    "boyut 101"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "ARDYZ",
+    "CEMAS",
+    "BINHO"
+   ],
+   "kesinlik": "DUYURU"
   },
   "2024Q1": {
    "bas": "2024-01-01",
-   "boyut": 101,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AGHOL",
@@ -1274,7 +1404,6 @@
     "AKSEN",
     "ALARK",
     "ALBRK",
-    "ALFAS",
     "ARCLK",
     "ASELS",
     "ASGYO",
@@ -1314,7 +1443,6 @@
     "IPEKE",
     "ISCTR",
     "ISDMR",
-    "ISGYO",
     "ISMEN",
     "IZENR",
     "IZMDC",
@@ -1324,6 +1452,7 @@
     "KCHOL",
     "KLSER",
     "KMPUR",
+    "KONTR",
     "KONYA",
     "KORDS",
     "KRDMD",
@@ -1369,13 +1498,18 @@
    "kaynak_id": 14627,
    "alinan_sayi": 8,
    "cikarilan_sayi": 8,
-   "uyari": [
-    "boyut 101"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "SAYAS",
+    "FENER",
+    "TURSG"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2023Q4": {
    "bas": "2023-10-01",
-   "boyut": 101,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AGHOL",
@@ -1388,7 +1522,6 @@
     "AKSEN",
     "ALARK",
     "ALBRK",
-    "ALFAS",
     "ARCLK",
     "ASELS",
     "ASTOR",
@@ -1427,7 +1560,6 @@
     "IPEKE",
     "ISCTR",
     "ISDMR",
-    "ISGYO",
     "ISMEN",
     "IZMDC",
     "KARSN",
@@ -1435,6 +1567,7 @@
     "KCAER",
     "KCHOL",
     "KMPUR",
+    "KONTR",
     "KONYA",
     "KORDS",
     "KRDMD",
@@ -1482,13 +1615,18 @@
    "kaynak_id": 13125,
    "alinan_sayi": 8,
    "cikarilan_sayi": 8,
-   "uyari": [
-    "boyut 101"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "BOBET",
+    "KOPOL",
+    "GSRAY"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2023Q3": {
    "bas": "2023-07-01",
-   "boyut": 101,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AGHOL",
@@ -1500,7 +1638,6 @@
     "AKSEN",
     "ALARK",
     "ALBRK",
-    "ALFAS",
     "ARCLK",
     "ASELS",
     "ASTOR",
@@ -1541,13 +1678,13 @@
     "IPEKE",
     "ISCTR",
     "ISDMR",
-    "ISGYO",
     "ISMEN",
     "IZMDC",
     "KARSN",
     "KCAER",
     "KCHOL",
     "KMPUR",
+    "KONTR",
     "KONYA",
     "KORDS",
     "KRDMD",
@@ -1595,13 +1732,18 @@
    "kaynak_id": 14545,
    "alinan_sayi": 9,
    "cikarilan_sayi": 9,
-   "uyari": [
-    "boyut 101"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "ERCB",
+    "FENER",
+    "GOZDE"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2023Q2": {
    "bas": "2023-04-01",
-   "boyut": 101,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AGHOL",
@@ -1638,7 +1780,6 @@
     "ERBOS",
     "EREGL",
     "EUREN",
-    "FENER",
     "FROTO",
     "GARAN",
     "GENIL",
@@ -1652,7 +1793,6 @@
     "IPEKE",
     "ISCTR",
     "ISDMR",
-    "ISGYO",
     "IZMDC",
     "KARSN",
     "KCAER",
@@ -1660,6 +1800,7 @@
     "KERVT",
     "KLRHO",
     "KMPUR",
+    "KONTR",
     "KONYA",
     "KORDS",
     "KRDMD",
@@ -1708,13 +1849,20 @@
    "kaynak_id": 14516,
    "alinan_sayi": 5,
    "cikarilan_sayi": 5,
-   "uyari": [
-    "boyut 101"
-   ]
+   "uyari": [],
+   "donem_ici": [
+    "cikarim: ALFAS donem ici cikti, yerine FENER (2023Q3 yedegi)"
+   ],
+   "yedekler": [
+    "ECZYT",
+    "QUAGR",
+    "GOZDE"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2023Q1": {
    "bas": "2023-01-01",
-   "boyut": 101,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AGHOL",
@@ -1765,7 +1913,6 @@
     "ISCTR",
     "ISDMR",
     "ISFIN",
-    "ISGYO",
     "JANTS",
     "KARSN",
     "KCAER",
@@ -1773,6 +1920,7 @@
     "KERVT",
     "KLRHO",
     "KMPUR",
+    "KONTR",
     "KORDS",
     "KRDMD",
     "KZBGY",
@@ -1809,7 +1957,6 @@
     "TTRAK",
     "TUKAS",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VESBE",
@@ -1821,13 +1968,20 @@
    "kaynak_id": 14476,
    "alinan_sayi": 11,
    "cikarilan_sayi": 11,
-   "uyari": [
-    "boyut 101"
-   ]
+   "uyari": [],
+   "donem_ici": [
+    "cikarim: FENER donem ici cikti, yerine TURSG (2024Q1 yedegi)"
+   ],
+   "yedekler": [
+    "BRSAN",
+    "POLHO",
+    "ECZYT"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2022Q4": {
    "bas": "2022-10-01",
-   "boyut": 101,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AGHOL",
@@ -1877,12 +2031,12 @@
     "ISCTR",
     "ISDMR",
     "ISFIN",
-    "ISGYO",
     "ISMEN",
     "JANTS",
     "KARSN",
     "KARTN",
     "KCHOL",
+    "KONTR",
     "KORDS",
     "KRDMD",
     "LOGO",
@@ -1922,7 +2076,6 @@
     "TTRAK",
     "TUKAS",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VESBE",
@@ -1934,13 +2087,18 @@
    "kaynak_id": 12960,
    "alinan_sayi": 8,
    "cikarilan_sayi": 8,
-   "uyari": [
-    "boyut 101"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "BRSAN",
+    "ECZYT",
+    "MAGEN"
+   ],
+   "kesinlik": "DUYURU"
   },
   "2022Q3": {
    "bas": "2022-07-01",
-   "boyut": 101,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AGHOL",
@@ -1992,11 +2150,11 @@
     "ISCTR",
     "ISDMR",
     "ISFIN",
-    "ISGYO",
     "ISMEN",
     "JANTS",
     "KARSN",
     "KCHOL",
+    "KONTR",
     "KORDS",
     "KRDMD",
     "LOGO",
@@ -2034,7 +2192,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VESBE",
@@ -2047,13 +2204,18 @@
    "kaynak_id": 14401,
    "alinan_sayi": 8,
    "cikarilan_sayi": 8,
-   "uyari": [
-    "boyut 101"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "TUKAS",
+    "OZKGY",
+    "AYGAZ"
+   ],
+   "kesinlik": "DUYURU"
   },
   "2022Q2": {
    "bas": "2022-04-01",
-   "boyut": 101,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AGHOL",
@@ -2104,12 +2266,12 @@
     "ISCTR",
     "ISDMR",
     "ISFIN",
-    "ISGYO",
     "ISMEN",
     "JANTS",
     "KARSN",
     "KARTN",
     "KCHOL",
+    "KONTR",
     "KORDS",
     "KRDMD",
     "KUTPO",
@@ -2148,7 +2310,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VESBE",
@@ -2160,14 +2321,18 @@
    "kaynak_id": 14347,
    "alinan_sayi": 10,
    "cikarilan_sayi": 10,
-   "uyari": [
-    "alinan KONTR M'de yok",
-    "boyut 101"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "TUKAS",
+    "KERVT",
+    "GOODY"
+   ],
+   "kesinlik": "DUYURU"
   },
   "2022Q1": {
    "bas": "2022-01-01",
-   "boyut": 102,
+   "boyut": 100,
    "uyeler": [
     "ADESE",
     "AEFES",
@@ -2218,7 +2383,6 @@
     "ISCTR",
     "ISDMR",
     "ISFIN",
-    "ISGYO",
     "ISMEN",
     "IZMDC",
     "KARSN",
@@ -2261,7 +2425,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VERUS",
@@ -2275,13 +2438,18 @@
    "kaynak_id": 12771,
    "alinan_sayi": 9,
    "cikarilan_sayi": 9,
-   "uyari": [
-    "boyut 102"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "GSDHO",
+    "KONTR",
+    "PENTA"
+   ],
+   "kesinlik": "DUYURU"
   },
   "2021Q4": {
    "bas": "2021-10-01",
-   "boyut": 102,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AGHOL",
@@ -2330,7 +2498,6 @@
     "ISCTR",
     "ISDMR",
     "ISFIN",
-    "ISGYO",
     "ISMEN",
     "IZMDC",
     "KARSN",
@@ -2375,7 +2542,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VERUS",
@@ -2389,13 +2555,18 @@
    "kaynak_id": 14213,
    "alinan_sayi": 17,
    "cikarilan_sayi": 17,
-   "uyari": [
-    "boyut 102"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "GWIND",
+    "CLEBI",
+    "KAREL"
+   ],
+   "kesinlik": "DUYURU"
   },
   "2021Q3": {
    "bas": "2021-07-01",
-   "boyut": 102,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AFYON",
@@ -2447,7 +2618,6 @@
     "IPEKE",
     "ISCTR",
     "ISFIN",
-    "ISGYO",
     "ISMEN",
     "JANTS",
     "KARSN",
@@ -2491,7 +2661,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VERUS",
@@ -2503,13 +2672,18 @@
    "kaynak_id": 12664,
    "alinan_sayi": 10,
    "cikarilan_sayi": 10,
-   "uyari": [
-    "boyut 102"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "SARKY",
+    "ARDYZ",
+    "TMSN"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2021Q2": {
    "bas": "2021-04-01",
-   "boyut": 102,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AKBNK",
@@ -2559,7 +2733,6 @@
     "IPEKE",
     "ISCTR",
     "ISFIN",
-    "ISGYO",
     "ISMEN",
     "JANTS",
     "KARSN",
@@ -2605,7 +2778,6 @@
     "TTRAK",
     "TUKAS",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VERUS",
@@ -2617,13 +2789,18 @@
    "kaynak_id": 14147,
    "alinan_sayi": 11,
    "cikarilan_sayi": 11,
-   "uyari": [
-    "boyut 102"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "ECZYT",
+    "ARDYZ",
+    "ENKAI"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2021Q1": {
    "bas": "2021-01-01",
-   "boyut": 102,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AGHOL",
@@ -2677,7 +2854,6 @@
     "ISCTR",
     "ISDMR",
     "ISFIN",
-    "ISGYO",
     "ISMEN",
     "KARSN",
     "KARTN",
@@ -2719,7 +2895,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VERUS",
@@ -2731,13 +2906,18 @@
    "kaynak_id": 14132,
    "alinan_sayi": 6,
    "cikarilan_sayi": 6,
-   "uyari": [
-    "boyut 102"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "ECZYT",
+    "PETUN",
+    "ARENA"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2020Q4": {
    "bas": "2020-10-01",
-   "boyut": 102,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AGHOL",
@@ -2791,7 +2971,6 @@
     "ISCTR",
     "ISDMR",
     "ISFIN",
-    "ISGYO",
     "ISMEN",
     "KAREL",
     "KARTN",
@@ -2834,7 +3013,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VESTL",
@@ -2845,13 +3023,18 @@
    "kaynak_id": 14118,
    "alinan_sayi": 6,
    "cikarilan_sayi": 6,
-   "uyari": [
-    "boyut 102"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "ECZYT",
+    "EGGUB",
+    "KONYA"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2020Q3": {
    "bas": "2020-07-01",
-   "boyut": 102,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AGHOL",
@@ -2868,6 +3051,7 @@
     "ARCLK",
     "ASELS",
     "AYGAZ",
+    "BAGFS",
     "BIMAS",
     "BIZIM",
     "BRISA",
@@ -2882,7 +3066,6 @@
     "DOCO",
     "DOHOL",
     "ECILC",
-    "ECZYT",
     "EFOR",
     "EGEEN",
     "EKGYO",
@@ -2903,7 +3086,6 @@
     "ISCTR",
     "ISDMR",
     "ISFIN",
-    "ISGYO",
     "ISMEN",
     "KAREL",
     "KARSN",
@@ -2948,7 +3130,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VESTL",
@@ -2959,15 +3140,20 @@
    "kaynak_id": 12559,
    "alinan_sayi": 4,
    "cikarilan_sayi": 4,
-   "uyari": [
-    "alinan BAGFS M'de yok",
-    "cikarilan ECZYT M'de var",
-    "boyut 102"
-   ]
+   "uyari": [],
+   "donem_ici": [
+    "cikarim: BAGFS donem ici cikti, yerine ECZYT"
+   ],
+   "yedekler": [
+    "AKSGY",
+    "SARKY",
+    "ECZYT"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2020Q2": {
    "bas": "2020-04-01",
-   "boyut": 102,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AGHOL",
@@ -3018,7 +3204,6 @@
     "ISCTR",
     "ISDMR",
     "ISFIN",
-    "ISGYO",
     "ISMEN",
     "KAREL",
     "KARSN",
@@ -3064,7 +3249,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VESTL",
@@ -3075,14 +3259,20 @@
    "kaynak_id": 12557,
    "alinan_sayi": 5,
    "cikarilan_sayi": 5,
-   "uyari": [
-    "boyut 102"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "SARKY",
+    "KONYA",
+    "AVISA"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2020Q1": {
    "bas": "2020-01-01",
-   "boyut": 102,
+   "boyut": 100,
    "uyeler": [
+    "ADANA",
     "AEFES",
     "AGHOL",
     "AKBNK",
@@ -3117,7 +3307,6 @@
     "EGEEN",
     "EKGYO",
     "ENJSA",
-    "ENKAI",
     "ERBOS",
     "EREGL",
     "FROTO",
@@ -3155,7 +3344,6 @@
     "PETKM",
     "PGSUS",
     "SAHOL",
-    "SARKY",
     "SASA",
     "SISE",
     "SKBNK",
@@ -3178,7 +3366,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VESTL",
@@ -3189,14 +3376,21 @@
    "kaynak_id": 11428,
    "alinan_sayi": 23,
    "cikarilan_sayi": 23,
-   "uyari": [
-    "alinan ADANA M'de yok",
-    "boyut 102"
-   ]
+   "uyari": [],
+   "donem_ici": [
+    "cikarim: ADANA donem ici cikti, yerine SARKY",
+    "cikarim: ISGYO donem ici cikti, yerine ENKAI (2021Q2 yedegi)"
+   ],
+   "yedekler": [
+    "BOLUC",
+    "SARKY",
+    "VKGYO"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2019Q4": {
    "bas": "2019-10-01",
-   "boyut": 103,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AFYON",
@@ -3227,7 +3421,6 @@
     "EGEEN",
     "EKGYO",
     "ENJSA",
-    "ENKAI",
     "EREGL",
     "FENER",
     "FROTO",
@@ -3239,6 +3432,7 @@
     "GSDHO",
     "GSRAY",
     "GUBRF",
+    "GUSGR",
     "HALKB",
     "HEKTS",
     "HLGYO",
@@ -3254,7 +3448,6 @@
     "KARSN",
     "KCHOL",
     "KERVT",
-    "KONYA",
     "KORDS",
     "KRDMD",
     "MAVI",
@@ -3271,7 +3464,6 @@
     "POLHO",
     "PRKME",
     "SAHOL",
-    "SARKY",
     "SASA",
     "SISE",
     "SKBNK",
@@ -3293,7 +3485,6 @@
     "TTRAK",
     "TUKAS",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VERUS",
@@ -3306,14 +3497,23 @@
    "alinan_sayi": 6,
    "cikarilan_sayi": 6,
    "uyari": [
-    "alinan GUSGR M'de yok",
-    "boyut 103",
     "ilk basliksiz tablo BIST 100 sayildi"
-   ]
+   ],
+   "donem_ici": [
+    "cikarim: GUSGR donem ici cikti, yerine KONYA (2020Q2 yedegi)"
+   ],
+   "yedekler": [
+    "IHEVA",
+    "KAREL",
+    "BANVT",
+    "KLMSN",
+    "TEKTU"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2019Q3": {
    "bas": "2019-07-01",
-   "boyut": 104,
+   "boyut": 100,
    "uyeler": [
     "ADESE",
     "AEFES",
@@ -3343,7 +3543,6 @@
     "EGEEN",
     "EKGYO",
     "ENJSA",
-    "ENKAI",
     "EREGL",
     "FENER",
     "FROTO",
@@ -3390,7 +3589,6 @@
     "POLHO",
     "PRKME",
     "SAHOL",
-    "SARKY",
     "SASA",
     "SISE",
     "SKBNK",
@@ -3400,7 +3598,6 @@
     "TCELL",
     "THYAO",
     "TKFEN",
-    "TMSN",
     "TOASO",
     "TRALT",
     "TRENJ",
@@ -3411,7 +3608,6 @@
     "TTRAK",
     "TUKAS",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VERUS",
@@ -3423,13 +3619,22 @@
    "kaynak_id": 11867,
    "alinan_sayi": 5,
    "cikarilan_sayi": 5,
-   "uyari": [
-    "boyut 104"
-   ]
+   "uyari": [],
+   "donem_ici": [
+    "cikarim: KONYA donem ici cikti, yerine TMSN (2021Q3 yedegi)"
+   ],
+   "yedekler": [
+    "VESBE",
+    "HLGYO",
+    "KLNMA",
+    "TEKTU",
+    "VKGYO"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2019Q2": {
    "bas": "2019-04-01",
-   "boyut": 104,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AFYON",
@@ -3456,7 +3661,6 @@
     "EGEEN",
     "EKGYO",
     "ENJSA",
-    "ENKAI",
     "EREGL",
     "FENER",
     "FROTO",
@@ -3505,7 +3709,6 @@
     "POLHO",
     "PRKME",
     "SAHOL",
-    "SARKY",
     "SASA",
     "SISE",
     "SKBNK",
@@ -3516,7 +3719,6 @@
     "TCELL",
     "THYAO",
     "TKFEN",
-    "TMSN",
     "TOASO",
     "TRALT",
     "TRENJ",
@@ -3527,7 +3729,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VERUS",
@@ -3539,13 +3740,20 @@
    "kaynak_id": 12070,
    "alinan_sayi": 4,
    "cikarilan_sayi": 4,
-   "uyari": [
-    "boyut 104"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "ADESE",
+    "ULUSE",
+    "KLNMA",
+    "AVOD",
+    "TEKTU"
+   ],
+   "kesinlik": "DUYURU"
   },
   "2019Q1": {
    "bas": "2019-01-01",
-   "boyut": 104,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AFYON",
@@ -3575,7 +3783,6 @@
     "EGEEN",
     "EKGYO",
     "ENJSA",
-    "ENKAI",
     "EREGL",
     "FENER",
     "FLAP",
@@ -3622,7 +3829,6 @@
     "POLHO",
     "PRKME",
     "SAHOL",
-    "SARKY",
     "SASA",
     "SISE",
     "SKBNK",
@@ -3633,7 +3839,6 @@
     "TCELL",
     "THYAO",
     "TKFEN",
-    "TMSN",
     "TOASO",
     "TRALT",
     "TRENJ",
@@ -3643,7 +3848,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VERUS",
@@ -3655,13 +3859,20 @@
    "kaynak_id": 12304,
    "alinan_sayi": 5,
    "cikarilan_sayi": 5,
-   "uyari": [
-    "boyut 104"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "TKNSA",
+    "DOCO",
+    "ULUSE",
+    "TRCAS",
+    "TEKTU"
+   ],
+   "kesinlik": "DUYURU"
   },
   "2018Q4": {
    "bas": "2018-10-01",
-   "boyut": 104,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AFYON",
@@ -3692,7 +3903,6 @@
     "EGEEN",
     "EKGYO",
     "ENJSA",
-    "ENKAI",
     "EREGL",
     "FENER",
     "FLAP",
@@ -3739,7 +3949,6 @@
     "POLHO",
     "PRKME",
     "SAHOL",
-    "SARKY",
     "SASA",
     "SISE",
     "SKBNK",
@@ -3750,7 +3959,6 @@
     "TCELL",
     "THYAO",
     "TKFEN",
-    "TMSN",
     "TOASO",
     "TRALT",
     "TRENJ",
@@ -3760,7 +3968,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VESTL",
@@ -3771,13 +3978,20 @@
    "kaynak_id": 12465,
    "alinan_sayi": 4,
    "cikarilan_sayi": 4,
-   "uyari": [
-    "boyut 104"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "INDES",
+    "TKNSA",
+    "AYGAZ",
+    "ADNAC",
+    "TEKTU"
+   ],
+   "kesinlik": "DUYURU"
   },
   "2018Q3": {
    "bas": "2018-07-01",
-   "boyut": 104,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AFYON",
@@ -3808,7 +4022,6 @@
     "EGEEN",
     "EKGYO",
     "ENJSA",
-    "ENKAI",
     "EREGL",
     "FENER",
     "FLAP",
@@ -3853,7 +4066,6 @@
     "PGSUS",
     "PRKME",
     "SAHOL",
-    "SARKY",
     "SASA",
     "SISE",
     "SKBNK",
@@ -3865,7 +4077,6 @@
     "TCELL",
     "THYAO",
     "TKFEN",
-    "TMSN",
     "TOASO",
     "TRALT",
     "TRCAS",
@@ -3876,7 +4087,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VESTL",
@@ -3887,13 +4097,20 @@
    "kaynak_id": 12512,
    "alinan_sayi": 6,
    "cikarilan_sayi": 6,
-   "uyari": [
-    "boyut 104"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "ITTFH",
+    "ASUZU",
+    "TEKTU",
+    "HEKTS",
+    "POLHO"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2018Q2": {
    "bas": "2018-04-01",
-   "boyut": 104,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AFYON",
@@ -3919,6 +4136,7 @@
     "CEMAS",
     "CEMTS",
     "DEVA",
+    "DGATE",
     "DGKLB",
     "DOAS",
     "DOHOL",
@@ -3927,7 +4145,6 @@
     "EGEEN",
     "EKGYO",
     "ENJSA",
-    "ENKAI",
     "EREGL",
     "FENER",
     "FLAP",
@@ -3949,7 +4166,6 @@
     "IPEKE",
     "ISCTR",
     "ISGYO",
-    "ITTFH",
     "KARSN",
     "KARTN",
     "KCHOL",
@@ -3967,7 +4183,6 @@
     "PGSUS",
     "PRKME",
     "SAHOL",
-    "SARKY",
     "SASA",
     "SISE",
     "SKBNK",
@@ -3980,7 +4195,6 @@
     "THYAO",
     "TKFEN",
     "TKNSA",
-    "TMSN",
     "TOASO",
     "TRALT",
     "TRCAS",
@@ -3991,7 +4205,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VESTL",
@@ -4003,14 +4216,22 @@
    "kaynak_id": 11443,
    "alinan_sayi": 5,
    "cikarilan_sayi": 5,
-   "uyari": [
-    "alinan DGATE M'de yok",
-    "boyut 104"
-   ]
+   "uyari": [],
+   "donem_ici": [
+    "cikarim: DGATE donem ici cikti, yerine ITTFH (2018Q3 yedegi)"
+   ],
+   "yedekler": [
+    "GEREL",
+    "ASUZU",
+    "KERVT",
+    "KLGYO",
+    "KAREL"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2018Q1": {
    "bas": "2018-01-01",
-   "boyut": 105,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AFYON",
@@ -4044,7 +4265,6 @@
     "EGEEN",
     "EKGYO",
     "ENJSA",
-    "ENKAI",
     "ERBOS",
     "EREGL",
     "FENER",
@@ -4067,7 +4287,6 @@
     "IPEKE",
     "ISCTR",
     "ISGYO",
-    "ITTFH",
     "KARSN",
     "KARTN",
     "KCHOL",
@@ -4085,7 +4304,6 @@
     "PGSUS",
     "PRKME",
     "SAHOL",
-    "SARKY",
     "SASA",
     "SISE",
     "SKBNK",
@@ -4098,7 +4316,6 @@
     "THYAO",
     "TKFEN",
     "TKNSA",
-    "TMSN",
     "TOASO",
     "TRALT",
     "TRCAS",
@@ -4109,7 +4326,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VESTL",
@@ -4121,13 +4337,20 @@
    "kaynak_id": 11466,
    "alinan_sayi": 7,
    "cikarilan_sayi": 7,
-   "uyari": [
-    "boyut 105"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "BSOKE",
+    "AVGYO",
+    "OZKGY",
+    "AKFGY",
+    "KATMR"
+   ],
+   "kesinlik": "DUYURU"
   },
   "2017Q4": {
    "bas": "2017-10-01",
-   "boyut": 105,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AFYON",
@@ -4161,7 +4384,6 @@
     "EGEEN",
     "EKGYO",
     "ENJSA",
-    "ENKAI",
     "ERBOS",
     "EREGL",
     "FENER",
@@ -4176,17 +4398,16 @@
     "GUBRF",
     "HALKB",
     "HLGYO",
-    "HURGZ",
     "ICBCT",
     "IHLAS",
     "IPEKE",
     "ISCTR",
     "ISGYO",
-    "ITTFH",
     "IZMDC",
     "KARSN",
     "KARTN",
     "KCHOL",
+    "KLGYO",
     "KONYA",
     "KORDS",
     "KRDMD",
@@ -4201,7 +4422,6 @@
     "PGSUS",
     "PRKME",
     "SAHOL",
-    "SARKY",
     "SASA",
     "SISE",
     "SKBNK",
@@ -4213,7 +4433,6 @@
     "THYAO",
     "TKFEN",
     "TKNSA",
-    "TMSN",
     "TOASO",
     "TRALT",
     "TRCAS",
@@ -4225,7 +4444,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VESTL",
@@ -4238,14 +4456,22 @@
    "kaynak_id": 11473,
    "alinan_sayi": 4,
    "cikarilan_sayi": 4,
-   "uyari": [
-    "alinan KLGYO M'de yok",
-    "boyut 105"
-   ]
+   "uyari": [],
+   "donem_ici": [
+    "cikarim: KLGYO donem ici cikti, yerine HURGZ"
+   ],
+   "yedekler": [
+    "HURGZ",
+    "SNGYO",
+    "BRSAN",
+    "KATMR",
+    "EGSER"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2017Q3": {
    "bas": "2017-07-01",
-   "boyut": 106,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AFYON",
@@ -4278,7 +4504,6 @@
     "EGEEN",
     "EKGYO",
     "ENJSA",
-    "ENKAI",
     "ERBOS",
     "EREGL",
     "FENER",
@@ -4293,12 +4518,10 @@
     "GUBRF",
     "HALKB",
     "HLGYO",
-    "HURGZ",
     "IHLAS",
     "IPEKE",
     "ISCTR",
     "ISGYO",
-    "ITTFH",
     "IZMDC",
     "KARSN",
     "KARTN",
@@ -4319,7 +4542,6 @@
     "PGSUS",
     "PRKME",
     "SAHOL",
-    "SARKY",
     "SASA",
     "SISE",
     "SODA",
@@ -4330,7 +4552,6 @@
     "THYAO",
     "TKFEN",
     "TKNSA",
-    "TMSN",
     "TOASO",
     "TRALT",
     "TRCAS",
@@ -4343,7 +4564,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VESBE",
@@ -4357,13 +4577,20 @@
    "kaynak_id": 11503,
    "alinan_sayi": 5,
    "cikarilan_sayi": 5,
-   "uyari": [
-    "boyut 106"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "AKGRT",
+    "KATMR",
+    "EGSER",
+    "MEPET",
+    "ANELE"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2017Q2": {
    "bas": "2017-04-01",
-   "boyut": 106,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AFYON",
@@ -4397,7 +4624,6 @@
     "EGEEN",
     "EKGYO",
     "ENJSA",
-    "ENKAI",
     "ERBOS",
     "EREGL",
     "FENER",
@@ -4412,12 +4638,10 @@
     "GUBRF",
     "HALKB",
     "HLGYO",
-    "HURGZ",
     "IHLAS",
     "IPEKE",
     "ISCTR",
     "ISGYO",
-    "ITTFH",
     "IZMDC",
     "KARSN",
     "KARTN",
@@ -4439,7 +4663,6 @@
     "POLHO",
     "PRKME",
     "SAHOL",
-    "SARKY",
     "SASA",
     "SELEC",
     "SISE",
@@ -4450,7 +4673,6 @@
     "TCELL",
     "THYAO",
     "TKFEN",
-    "TMSN",
     "TOASO",
     "TRALT",
     "TRENJ",
@@ -4462,7 +4684,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VESBE",
@@ -4475,13 +4696,20 @@
    "kaynak_id": 11492,
    "alinan_sayi": 5,
    "cikarilan_sayi": 5,
-   "uyari": [
-    "boyut 106"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "MRDIN",
+    "ALCTL",
+    "MEPET",
+    "AVTUR",
+    "AKCNS"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2017Q1": {
    "bas": "2017-01-01",
-   "boyut": 106,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AFYON",
@@ -4517,7 +4745,6 @@
     "EGEEN",
     "EKGYO",
     "ENJSA",
-    "ENKAI",
     "EREGL",
     "FENER",
     "FROTO",
@@ -4530,12 +4757,10 @@
     "GUBRF",
     "HALKB",
     "HLGYO",
-    "HURGZ",
     "IHLAS",
     "IPEKE",
     "ISCTR",
     "ISGYO",
-    "ITTFH",
     "IZMDC",
     "KARSN",
     "KARTN",
@@ -4557,7 +4782,6 @@
     "POLHO",
     "PRKME",
     "SAHOL",
-    "SARKY",
     "SELEC",
     "SISE",
     "SODA",
@@ -4567,7 +4791,6 @@
     "TCELL",
     "THYAO",
     "TKFEN",
-    "TMSN",
     "TOASO",
     "TRALT",
     "TRENJ",
@@ -4579,7 +4802,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VERUS",
@@ -4593,14 +4815,20 @@
    "kaynak_id": 11511,
    "alinan_sayi": 5,
    "cikarilan_sayi": 5,
-   "uyari": [
-    "cikarilan HURGZ M'de var",
-    "boyut 106"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "SASA",
+    "MRDIN",
+    "BANVT",
+    "ALCTL",
+    "BUCIM"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2016Q4": {
    "bas": "2016-10-01",
-   "boyut": 105,
+   "boyut": 100,
    "uyeler": [
     "AEFES",
     "AFYON",
@@ -4635,7 +4863,6 @@
     "EGEEN",
     "EKGYO",
     "ENJSA",
-    "ENKAI",
     "EREGL",
     "FENER",
     "FROTO",
@@ -4654,7 +4881,6 @@
     "IPEKE",
     "ISCTR",
     "ISGYO",
-    "ITTFH",
     "IZMDC",
     "KARSN",
     "KARTN",
@@ -4675,7 +4901,6 @@
     "PGSUS",
     "PRKME",
     "SAHOL",
-    "SARKY",
     "SISE",
     "SKBNK",
     "SODA",
@@ -4685,7 +4910,6 @@
     "TCELL",
     "THYAO",
     "TKFEN",
-    "TMSN",
     "TOASO",
     "TRALT",
     "TRCAS",
@@ -4698,7 +4922,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VESBE",
@@ -4711,13 +4934,20 @@
    "kaynak_id": 11532,
    "alinan_sayi": 2,
    "cikarilan_sayi": 2,
-   "uyari": [
-    "boyut 105"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "SASA",
+    "VERUS",
+    "POLHO",
+    "PARSN",
+    "SELEC"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2016Q3": {
    "bas": "2016-07-01",
-   "boyut": 105,
+   "boyut": 100,
    "uyeler": [
     "ADEL",
     "AEFES",
@@ -4753,7 +4983,6 @@
     "EGEEN",
     "EKGYO",
     "ENJSA",
-    "ENKAI",
     "EREGL",
     "FENER",
     "FROTO",
@@ -4770,7 +4999,6 @@
     "IPEKE",
     "ISCTR",
     "ISGYO",
-    "ITTFH",
     "IZMDC",
     "KARSN",
     "KARTN",
@@ -4791,7 +5019,6 @@
     "PGSUS",
     "PRKME",
     "SAHOL",
-    "SARKY",
     "SISE",
     "SKBNK",
     "SODA",
@@ -4802,7 +5029,6 @@
     "THYAO",
     "TKFEN",
     "TKNSA",
-    "TMSN",
     "TOASO",
     "TRALT",
     "TRCAS",
@@ -4815,7 +5041,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VESBE",
@@ -4828,13 +5053,20 @@
    "kaynak_id": 11564,
    "alinan_sayi": 3,
    "cikarilan_sayi": 3,
-   "uyari": [
-    "boyut 105"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [
+    "EGSER",
+    "ASLAN",
+    "INDES",
+    "YATAS",
+    "BMEKS"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2016Q2": {
    "bas": "2016-04-01",
-   "boyut": 105,
+   "boyut": 100,
    "uyeler": [
     "ADEL",
     "AEFES",
@@ -4851,6 +5083,7 @@
     "ANACM",
     "ARCLK",
     "ASELS",
+    "AYEN",
     "AYGAZ",
     "BAGFS",
     "BIMAS",
@@ -4871,7 +5104,6 @@
     "EGEEN",
     "EKGYO",
     "ENJSA",
-    "ENKAI",
     "EREGL",
     "FENER",
     "FROTO",
@@ -4889,7 +5121,6 @@
     "IPEKE",
     "ISCTR",
     "ISGYO",
-    "ITTFH",
     "IZMDC",
     "KARSN",
     "KARTN",
@@ -4905,12 +5136,10 @@
     "NETAS",
     "ODAS",
     "OTKAR",
-    "PARSN",
     "PETKM",
     "PGSUS",
     "PRKME",
     "SAHOL",
-    "SARKY",
     "SISE",
     "SKBNK",
     "SODA",
@@ -4921,7 +5150,6 @@
     "THYAO",
     "TKFEN",
     "TKNSA",
-    "TMSN",
     "TOASO",
     "TRALT",
     "TRENJ",
@@ -4932,7 +5160,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VESBE",
@@ -4945,14 +5172,22 @@
    "kaynak_id": 11596,
    "alinan_sayi": 2,
    "cikarilan_sayi": 2,
-   "uyari": [
-    "alinan AYEN M'de yok",
-    "boyut 105"
-   ]
+   "uyari": [],
+   "donem_ici": [
+    "cikarim: AYEN donem ici cikti, yerine PARSN (2016Q4 yedegi)"
+   ],
+   "yedekler": [
+    "EGSER",
+    "TSPOR",
+    "NUGYO",
+    "ASLAN",
+    "BRYAT"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2016Q1": {
    "bas": "2016-01-01",
-   "boyut": 106,
+   "boyut": 100,
    "uyeler": [
     "ADEL",
     "AEFES",
@@ -4963,7 +5198,6 @@
     "AKSEN",
     "ALARK",
     "ALBRK",
-    "ALCTL",
     "ALGYO",
     "ALKIM",
     "ANACM",
@@ -4989,7 +5223,6 @@
     "EGEEN",
     "EKGYO",
     "ENJSA",
-    "ENKAI",
     "EREGL",
     "FENER",
     "FROTO",
@@ -5007,7 +5240,6 @@
     "IPEKE",
     "ISCTR",
     "ISGYO",
-    "ITTFH",
     "IZMDC",
     "KARSN",
     "KARTN",
@@ -5029,7 +5261,6 @@
     "PRKME",
     "SAFGY",
     "SAHOL",
-    "SARKY",
     "SISE",
     "SNGYO",
     "SODA",
@@ -5040,7 +5271,6 @@
     "THYAO",
     "TKFEN",
     "TKNSA",
-    "TMSN",
     "TOASO",
     "TRALT",
     "TRENJ",
@@ -5051,7 +5281,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VESBE",
@@ -5064,13 +5293,22 @@
    "kaynak_id": 11669,
    "alinan_sayi": 3,
    "cikarilan_sayi": 3,
-   "uyari": [
-    "boyut 106"
-   ]
+   "uyari": [],
+   "donem_ici": [
+    "cikarim: PARSN donem ici cikti, yerine ALCTL (2017Q1 yedegi)"
+   ],
+   "yedekler": [
+    "ASLAN",
+    "NUGYO",
+    "BMEKS",
+    "BRYAT",
+    "ITTFH"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2015Q4": {
    "bas": "2015-10-01",
-   "boyut": 106,
+   "boyut": 100,
    "uyeler": [
     "ADEL",
     "AEFES",
@@ -5081,7 +5319,6 @@
     "AKSEN",
     "ALARK",
     "ALBRK",
-    "ALCTL",
     "ALGYO",
     "ALKIM",
     "ANACM",
@@ -5094,10 +5331,10 @@
     "BIZIM",
     "BJKAS",
     "BRISA",
-    "BRSAN",
     "CCOLA",
     "CIMSA",
     "CLEBI",
+    "CRFSA",
     "DEVA",
     "DOAS",
     "DOCO",
@@ -5108,7 +5345,6 @@
     "EGEEN",
     "EKGYO",
     "ENJSA",
-    "ENKAI",
     "ERBOS",
     "EREGL",
     "FENER",
@@ -5127,10 +5363,10 @@
     "IPEKE",
     "ISCTR",
     "ISGYO",
-    "ITTFH",
     "KARSN",
     "KARTN",
     "KCHOL",
+    "KIPA",
     "KONYA",
     "KORDS",
     "KRDMD",
@@ -5147,9 +5383,7 @@
     "PRKME",
     "SAFGY",
     "SAHOL",
-    "SARKY",
     "SISE",
-    "SNGYO",
     "SODA",
     "SOKM",
     "TATGD",
@@ -5158,7 +5392,6 @@
     "THYAO",
     "TKFEN",
     "TKNSA",
-    "TMSN",
     "TOASO",
     "TRALT",
     "TRENJ",
@@ -5169,7 +5402,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VESBE",
@@ -5182,15 +5414,23 @@
    "kaynak_id": 11751,
    "alinan_sayi": 4,
    "cikarilan_sayi": 4,
-   "uyari": [
-    "alinan CRFSA M'de yok",
-    "alinan KIPA M'de yok",
-    "boyut 106"
-   ]
+   "uyari": [],
+   "donem_ici": [
+    "cikarim: CRFSA donem ici cikti, yerine SNGYO (2017Q4 yedegi)",
+    "cikarim: KIPA donem ici cikti, yerine BRSAN (2017Q4 yedegi)"
+   ],
+   "yedekler": [
+    "IZMDC",
+    "BRYAT",
+    "BMEKS",
+    "ITTFH",
+    "AKCNS"
+   ],
+   "kesinlik": "YAKLASIK"
   },
   "2015Q3": {
    "bas": "2015-07-01",
-   "boyut": 108,
+   "boyut": 100,
    "uyeler": [
     "ADEL",
     "AEFES",
@@ -5201,7 +5441,6 @@
     "AKSEN",
     "ALARK",
     "ALBRK",
-    "ALCTL",
     "ALGYO",
     "ALKIM",
     "ANACM",
@@ -5214,7 +5453,6 @@
     "BIZIM",
     "BJKAS",
     "BRISA",
-    "BRSAN",
     "CCOLA",
     "CIMSA",
     "CLEBI",
@@ -5227,7 +5465,6 @@
     "EGEEN",
     "EKGYO",
     "ENJSA",
-    "ENKAI",
     "ERBOS",
     "EREGL",
     "FENER",
@@ -5247,7 +5484,6 @@
     "IPEKE",
     "ISCTR",
     "ISGYO",
-    "ITTFH",
     "KARSN",
     "KARTN",
     "KCHOL",
@@ -5266,10 +5502,8 @@
     "PRKME",
     "SAFGY",
     "SAHOL",
-    "SARKY",
     "SASA",
     "SISE",
-    "SNGYO",
     "SODA",
     "SOKM",
     "TATGD",
@@ -5279,7 +5513,6 @@
     "THYAO",
     "TKFEN",
     "TKNSA",
-    "TMSN",
     "TOASO",
     "TRALT",
     "TRCAS",
@@ -5291,7 +5524,6 @@
     "TTKOM",
     "TTRAK",
     "TUPRS",
-    "TURSG",
     "ULKER",
     "VAKBN",
     "VESBE",
@@ -5304,9 +5536,17 @@
    "kaynak_id": null,
    "alinan_sayi": null,
    "cikarilan_sayi": null,
-   "uyari": [
-    "boyut 108"
-   ]
+   "uyari": [],
+   "donem_ici": [],
+   "yedekler": [],
+   "kesinlik": "DUYURU"
   }
+ },
+ "bagimsiz_teyit": {
+  "kaynak": "KAP PDF (data/endeks_uyelik/donemsel.json)",
+  "karsilastirilan_ceyrek": 42,
+  "alinan_cikarilan_farkli": [],
+  "yedek_sirasi_farkli": [],
+  "gecti": true
  }
 }

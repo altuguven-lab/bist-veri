@@ -1,59 +1,62 @@
 # BIST 100 gecmis uyelik (geriye kurulum)
 
-Uretim 2026-12-09T12:24 UTC. Kaynak: Borsa Istanbul donemsel degisiklik duyurulari; capa XU100 agirlik dosyasi veri tarihi 30/09/2026 -> 2026Q4.
+Uretim 2026-12-09T12:55 UTC. Kaynak: Borsa Istanbul donemsel degisiklik duyurulari; capa XU100 agirlik dosyasi veri tarihi 30/09/2026 -> 2026Q4.
 Donem ici degisiklikler bu surumde islenmez; uyarilar onlari ve ayristirma hatalarini isaretler.
 
 Kapsanan donem: 2015Q3 .. 2026Q4 (46 ceyrek). Ayristirilamayan duyuru: 9.
 Son donem config/bist100_uyeler.txt ile: {'donem': '2026Q4', 'eksik': ['CLEBI', 'KONTR', 'TSPOR', 'TUREX', 'YEOTK'], 'fazla': ['ALARK', 'BERA', 'CVKMD', 'EUREN', 'PAHOL']}
+Bagimsiz teyit (KAP PDF ayristirmasi): {'kaynak': 'KAP PDF (data/endeks_uyelik/donemsel.json)', 'karsilastirilan_ceyrek': 42, 'alinan_cikarilan_farkli': [], 'yedek_sirasi_farkli': [], 'gecti': True}
 
-| Ceyrek | Boyut | Alinan | Cikarilan | Kaynak | Uyari |
-|---|---|---|---|---|---|
-| 2026Q4 | 100 | 27 | 27 | 15598 |  |
-| 2026Q3 | 100 | 3 | 3 | 15483 |  |
-| 2026Q2 | 100 | 5 | 5 | 15391 |  |
-| 2026Q1 | 100 | 3 | 3 | 15293 |  |
-| 2025Q4 | 100 | 5 | 5 | 15220 | cikarilan BERA M'de var |
-| 2025Q3 | 99 | 10 | 10 | 15121 | alinan IPEKE M'de yok; boyut 99 |
-| 2025Q2 | 100 | 10 | 10 | 14784 | alinan EFORC M'de yok |
-| 2025Q1 | 101 | 11 | 11 | 13287 | boyut 101 |
-| 2024Q4 | 101 | 10 | 10 | 14707 | boyut 101 |
-| 2024Q3 | 101 | 10 | 10 | 14682 | boyut 101 |
-| 2024Q2 | 101 | 10 | 10 | 13200 | boyut 101 |
-| 2024Q1 | 101 | 8 | 8 | 14627 | boyut 101 |
-| 2023Q4 | 101 | 8 | 8 | 13125 | boyut 101 |
-| 2023Q3 | 101 | 9 | 9 | 14545 | boyut 101 |
-| 2023Q2 | 101 | 5 | 5 | 14516 | boyut 101 |
-| 2023Q1 | 101 | 11 | 11 | 14476 | boyut 101 |
-| 2022Q4 | 101 | 8 | 8 | 12960 | boyut 101 |
-| 2022Q3 | 101 | 8 | 8 | 14401 | boyut 101 |
-| 2022Q2 | 101 | 10 | 10 | 14347 | alinan KONTR M'de yok; boyut 101 |
-| 2022Q1 | 102 | 9 | 9 | 12771 | boyut 102 |
-| 2021Q4 | 102 | 17 | 17 | 14213 | boyut 102 |
-| 2021Q3 | 102 | 10 | 10 | 12664 | boyut 102 |
-| 2021Q2 | 102 | 11 | 11 | 14147 | boyut 102 |
-| 2021Q1 | 102 | 6 | 6 | 14132 | boyut 102 |
-| 2020Q4 | 102 | 6 | 6 | 14118 | boyut 102 |
-| 2020Q3 | 102 | 4 | 4 | 12559 | alinan BAGFS M'de yok; cikarilan ECZYT M'de var; boyut 102 |
-| 2020Q2 | 102 | 5 | 5 | 12557 | boyut 102 |
-| 2020Q1 | 102 | 23 | 23 | 11428 | alinan ADANA M'de yok; boyut 102 |
-| 2019Q4 | 103 | 6 | 6 | 11632 | alinan GUSGR M'de yok; boyut 103; ilk basliksiz tablo BIST 100 sayildi |
-| 2019Q3 | 104 | 5 | 5 | 11867 | boyut 104 |
-| 2019Q2 | 104 | 4 | 4 | 12070 | boyut 104 |
-| 2019Q1 | 104 | 5 | 5 | 12304 | boyut 104 |
-| 2018Q4 | 104 | 4 | 4 | 12465 | boyut 104 |
-| 2018Q3 | 104 | 6 | 6 | 12512 | boyut 104 |
-| 2018Q2 | 104 | 5 | 5 | 11443 | alinan DGATE M'de yok; boyut 104 |
-| 2018Q1 | 105 | 7 | 7 | 11466 | boyut 105 |
-| 2017Q4 | 105 | 4 | 4 | 11473 | alinan KLGYO M'de yok; boyut 105 |
-| 2017Q3 | 106 | 5 | 5 | 11503 | boyut 106 |
-| 2017Q2 | 106 | 5 | 5 | 11492 | boyut 106 |
-| 2017Q1 | 106 | 5 | 5 | 11511 | cikarilan HURGZ M'de var; boyut 106 |
-| 2016Q4 | 105 | 2 | 2 | 11532 | boyut 105 |
-| 2016Q3 | 105 | 3 | 3 | 11564 | boyut 105 |
-| 2016Q2 | 105 | 2 | 2 | 11596 | alinan AYEN M'de yok; boyut 105 |
-| 2016Q1 | 106 | 3 | 3 | 11669 | boyut 106 |
-| 2015Q4 | 106 | 4 | 4 | 11751 | alinan CRFSA M'de yok; alinan KIPA M'de yok; boyut 106 |
-| 2015Q3 | 108 | None | None | None | boyut 108 |
+Kesinlik: DUYURU = yalniz resmi duyurulardan; CIKARIM = ayni ceyregin resmi yedek sirasiyla donem ici degisim; YAKLASIK = yerine giren yedek baska ceyrekten secildi (dogrulanamadi).
+
+| Ceyrek | Boyut | Kesinlik | Alinan | Cikarilan | Kaynak | Donem ici (geri alinan) | Uyari |
+|---|---|---|---|---|---|---|---|
+| 2026Q4 | 100 | DUYURU | 27 | 27 | 15598 |  |  |
+| 2026Q3 | 100 | DUYURU | 3 | 3 | 15483 |  |  |
+| 2026Q2 | 100 | CIKARIM | 5 | 5 | 15391 | 2026-06-17: KONTR donem ici cikti, yerine BERA |  |
+| 2026Q1 | 100 | DUYURU | 3 | 3 | 15293 |  |  |
+| 2025Q4 | 100 | YAKLASIK | 5 | 5 | 15220 |  |  |
+| 2025Q3 | 100 | YAKLASIK | 10 | 10 | 15121 | cikarim: IPEKE donem ici cikti, yerine ALFAS (2025Q4 yedegi) |  |
+| 2025Q2 | 100 | YAKLASIK | 10 | 10 | 14784 | cikarim: EFORC donem ici cikti, yerine GOLTS (2025Q3 yedegi) |  |
+| 2025Q1 | 100 | YAKLASIK | 11 | 11 | 13287 |  |  |
+| 2024Q4 | 100 | YAKLASIK | 10 | 10 | 14707 |  |  |
+| 2024Q3 | 100 | YAKLASIK | 10 | 10 | 14682 | cikarim: GOLTS donem ici cikti, yerine ISGYO (2025Q2 yedegi) |  |
+| 2024Q2 | 100 | DUYURU | 10 | 10 | 13200 |  |  |
+| 2024Q1 | 100 | YAKLASIK | 8 | 8 | 14627 |  |  |
+| 2023Q4 | 100 | YAKLASIK | 8 | 8 | 13125 |  |  |
+| 2023Q3 | 100 | YAKLASIK | 9 | 9 | 14545 |  |  |
+| 2023Q2 | 100 | YAKLASIK | 5 | 5 | 14516 | cikarim: ALFAS donem ici cikti, yerine FENER (2023Q3 yedegi) |  |
+| 2023Q1 | 100 | YAKLASIK | 11 | 11 | 14476 | cikarim: FENER donem ici cikti, yerine TURSG (2024Q1 yedegi) |  |
+| 2022Q4 | 100 | DUYURU | 8 | 8 | 12960 |  |  |
+| 2022Q3 | 100 | DUYURU | 8 | 8 | 14401 |  |  |
+| 2022Q2 | 100 | DUYURU | 10 | 10 | 14347 |  |  |
+| 2022Q1 | 100 | DUYURU | 9 | 9 | 12771 |  |  |
+| 2021Q4 | 100 | DUYURU | 17 | 17 | 14213 |  |  |
+| 2021Q3 | 100 | YAKLASIK | 10 | 10 | 12664 |  |  |
+| 2021Q2 | 100 | YAKLASIK | 11 | 11 | 14147 |  |  |
+| 2021Q1 | 100 | YAKLASIK | 6 | 6 | 14132 |  |  |
+| 2020Q4 | 100 | YAKLASIK | 6 | 6 | 14118 |  |  |
+| 2020Q3 | 100 | YAKLASIK | 4 | 4 | 12559 | cikarim: BAGFS donem ici cikti, yerine ECZYT |  |
+| 2020Q2 | 100 | YAKLASIK | 5 | 5 | 12557 |  |  |
+| 2020Q1 | 100 | YAKLASIK | 23 | 23 | 11428 | cikarim: ADANA donem ici cikti, yerine SARKY; cikarim: ISGYO donem ici cikti, yerine ENKAI (2021Q2 yedegi) |  |
+| 2019Q4 | 100 | YAKLASIK | 6 | 6 | 11632 | cikarim: GUSGR donem ici cikti, yerine KONYA (2020Q2 yedegi) | ilk basliksiz tablo BIST 100 sayildi |
+| 2019Q3 | 100 | YAKLASIK | 5 | 5 | 11867 | cikarim: KONYA donem ici cikti, yerine TMSN (2021Q3 yedegi) |  |
+| 2019Q2 | 100 | DUYURU | 4 | 4 | 12070 |  |  |
+| 2019Q1 | 100 | DUYURU | 5 | 5 | 12304 |  |  |
+| 2018Q4 | 100 | DUYURU | 4 | 4 | 12465 |  |  |
+| 2018Q3 | 100 | YAKLASIK | 6 | 6 | 12512 |  |  |
+| 2018Q2 | 100 | YAKLASIK | 5 | 5 | 11443 | cikarim: DGATE donem ici cikti, yerine ITTFH (2018Q3 yedegi) |  |
+| 2018Q1 | 100 | DUYURU | 7 | 7 | 11466 |  |  |
+| 2017Q4 | 100 | YAKLASIK | 4 | 4 | 11473 | cikarim: KLGYO donem ici cikti, yerine HURGZ |  |
+| 2017Q3 | 100 | YAKLASIK | 5 | 5 | 11503 |  |  |
+| 2017Q2 | 100 | YAKLASIK | 5 | 5 | 11492 |  |  |
+| 2017Q1 | 100 | YAKLASIK | 5 | 5 | 11511 |  |  |
+| 2016Q4 | 100 | YAKLASIK | 2 | 2 | 11532 |  |  |
+| 2016Q3 | 100 | YAKLASIK | 3 | 3 | 11564 |  |  |
+| 2016Q2 | 100 | YAKLASIK | 2 | 2 | 11596 | cikarim: AYEN donem ici cikti, yerine PARSN (2016Q4 yedegi) |  |
+| 2016Q1 | 100 | YAKLASIK | 3 | 3 | 11669 | cikarim: PARSN donem ici cikti, yerine ALCTL (2017Q1 yedegi) |  |
+| 2015Q4 | 100 | YAKLASIK | 4 | 4 | 11751 | cikarim: CRFSA donem ici cikti, yerine SNGYO (2017Q4 yedegi); cikarim: KIPA donem ici cikti, yerine BRSAN (2017Q4 yedegi) |  |
+| 2015Q3 | 100 | DUYURU | None | None | None |  |  |
 
 ## Ayristirilamayanlar
 
