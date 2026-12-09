@@ -182,8 +182,12 @@ def kiyasla(canli, golge, ilk_commit=None, semboller=None, tatiller=(), son_gun=
     KP = kapsama(canli, golge, semboller, tatiller, son_gun, istisnalar)
     ortak = KP["ortak"]
     if not ortak:
+        T0 = KP["semboller"]
         return {"durum": "ORTAK_SEANS_YOK", "canli_kayit": len(canli), "golge_kayit": len(golge),
-                "not": "Iki tarafta da GUNLUK_OZET olan (sembol, seans) yok; golge alarmlari kuruldu mu?"}
+                "kapsama_son_gun": KP["son_gun"], "kapsama_sembol": T0,
+                "kurulu": sorted(sm for sm, v in T0.items() if v["durum"] != "KURULMADI"),
+                "kurulmayan": sorted(sm for sm, v in T0.items() if v["durum"] == "KURULMADI"),
+                "not": "Henuz ortak tam seans yok (kurulum gunu sayilmaz; ilk tam seans kurulumun ertesi islem gunu)."}
     T = KP["semboller"]
     ilk_gun = min((v["ilk_tam_seans"] for v in T.values() if v["ilk_tam_seans"]), default=None)
     son_ortak = max(g for _, g in ortak)
@@ -315,7 +319,16 @@ def ilk_commitler(yol=GOLGE[0]):
 
 def md(s):
     if s["durum"] != "OLCULDU":
-        return f"# V163.2 - V163.3 golge kiyasi\n\nDurum: {s['durum']}. {s.get('not', '')}\n"
+        r = [f"# V163.2 - V163.3 golge kiyasi", "", f"Durum: {s['durum']}. {s.get('not', '')}"]
+        if s.get("kapsama_sembol") is not None:
+            r += ["", f"- Son tamamlanmis seans: {s.get('kapsama_son_gun')}",
+                  f"- Kurulu ({len(s['kurulu'])}): {', '.join(s['kurulu']) or '-'}",
+                  f"- Kurulmayan ({len(s['kurulmayan'])}): {', '.join(s['kurulmayan']) or '-'}", "",
+                  "| Sembol | ilk golge kaydi | ilk tam seans |", "|---|---|---|"]
+            for sm, v in s["kapsama_sembol"].items():
+                if v["durum"] != "KURULMADI":
+                    r.append(f"| {sm} | {v.get('ilk_kayit_gunu')} | {v['ilk_tam_seans']} |")
+        return "\n".join(r) + "\n"
     t = s["telemetri"]
     r = ["# V163.2 - V163.3 golge kiyasi", "",
          "Teknik tutarlilik; getiri ya da hukum degildir. Olcutler: GECIS_V163_3.md.",

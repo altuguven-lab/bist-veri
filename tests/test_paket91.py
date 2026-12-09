@@ -165,3 +165,11 @@ def test_teslim_iki_yonlu_ve_ozet_tekrari():
     assert s["telemetri"]["acil_gon"] == 1                                            # bir kez toplandi
     assert s["teslim_fazla_sayi"] == 1 and s["teslim_eksik_sayi"] == 0
     assert s["teslim_eksik"][0]["yon"] == "FAZLA"
+
+
+def test_ortak_seans_yokken_kapsama_gorunur():
+    golge = [_oz("2026-12-08", GS, sembol="AKBNK")]
+    s = gk.kiyasla([_oz("2026-12-08", sembol="AKBNK")], golge, semboller=["AKBNK", "GARAN"], son_gun="2026-12-08")
+    assert s["durum"] == "ORTAK_SEANS_YOK" and s["kurulu"] == ["AKBNK"] and s["kurulmayan"] == ["GARAN"]
+    assert s["kapsama_sembol"]["AKBNK"]["ilk_tam_seans"] == "2026-12-09"
+    assert "Kurulmayan (1): GARAN" in gk.md(s)
