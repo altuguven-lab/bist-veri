@@ -131,7 +131,10 @@ def main():
         L.append(f"- Plasebo {k}: gercek %{v['gercek_toplam_pct']} | medyan %{v['plasebo_medyan_pct']} (%5-%95 {v['plasebo_p5_pct']}/{v['plasebo_p95_pct']}) | p={v['p']}")
     for k in ("P5", "P6"):
         L.append(f"- {k}_tam - P3_tam gunluk fark: {sonuc[f'{k}_tam_eksi_P3_tam_gunluk']}")
-    L += ["", "Gozlem amaclidir, tavsiye degildir.", ""]
+    # 09.12 (paket99, Asama 2 V1): evren bugunun listesi ise hayatta kalma yanliligi notu
+    L += ["", "Hayatta kalma notu: bu testte evren, donem basindaki uyelikten degil bugunku listeden (config/universe.yml) "
+          "gelir; endeksten cikan ya da batan hisseler yoktur. Sonuc yukari yanli olabilir (Asama 2 bulgu V1).",
+          "", "Gozlem amaclidir, tavsiye degildir.", ""]
     open(f"{CIKTI}/sonuc.md", "w", encoding="utf-8").write("\n".join(L))
     print("\n".join(L))
 

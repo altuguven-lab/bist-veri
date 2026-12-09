@@ -959,6 +959,8 @@ _xbankReturn3 = not na(_xbankClose) and not na(_xbankClose[3]) and _xbankClose[3
      (_xbankClose - _xbankClose[3]) / _xbankClose[3] * 100 : 0.0
 _xbankStrong  = _xbankReturn3 > 1.5
 _xbankFire    = _xbankReturn3 > 2.5
+// 09.12 (paket99, Asama 2 PN1): DIKKAT - degisken adi "brent" ama okunan seri NYMEX:CL1! = WTI ham petrol vadelisidir (Brent degil).
+// Golge doneminde davranis DEGISTIRILMEDI (canli/golge kiyasi bozulmasin). V163.4'te TVC:UKOIL (Brent) ya da _wtiRawBase adi onerilir.
 _brentRawBase = request.security("NYMEX:CL1!", timeframe.period, close, ignore_invalid_symbol=true, lookahead=barmerge.lookahead_off)
 _brentRaw = _isBrentSensitive ? _brentRawBase : na
 _brentClose    = na(_brentRaw) ? na : _brentRaw

@@ -20,6 +20,7 @@ Sorun çalışmanın azlığı değil, sorulan sorudur: "Hangi teknik kalıp 3 g
 
 1. **Tek seferde en fazla iki açık soru.** Her soru ön kayıtla açılır, hükümle kapanır. Yeni soru, açık sorulardan biri kapanmadan açılmaz. (02.12 eki) Bu kuraldan önce açılmış ve takvimi işleyen ölçümler (H14, H16, H17) bu sayıya girmez; kendi ön kayıtlarıyla kapanır. Yeni soru yalnız bu belgedeki iki yuvadan biri boşalınca açılır.
    **(09.12 değişikliği — ONAYLANDI 09.12.2026)** P2 hüküm verene kadar üçüncü bir yuva açılır ve yalnız literatüre dayalı aday sinyal ailesine (`ON_KAYIT_ADAY_SINYALLER.md`) ayrılır. Aile tek soru sayılır; içindeki testler aile içi çoklu test düzeltmesiyle değerlendirilir. P2 hükmünden sonra yuva sayısı yeniden ikiye iner; açık kalan soru o tarihte hangi yuvadaysa orada kapanır.
+   **(09.12b değişikliği — ONAY BEKLİYOR)** P2 hüküm verene kadar dördüncü bir yuva açılır ve yalnız "Sıradaki aday sorular" 1. maddesine (makro/likidite rejimi P1'i iyileştirir mi?; `ON_KAYIT_LIKIDITE.md`) ayrılır. Gerekçe: Altuğ'un 09.12 kararı (likidite izleme ve ÇIKIŞ ailesi birlikte açılsın). İkinci yuva H10D'nin kapanmasıyla (08.12) boşaldığı için ÇIKIŞ ailesi bu değişikliğe gerek olmadan oraya girer. Likidite ölçümü kural 7'deki 09.12 istisnasının (c) ve (d) şartlarıyla gölge izlenir. P2 hükmünden sonra yuva sayısı ikiye iner; açık soru bulunduğu yuvada kapanır.
 2. **Ekonomik gerekçe zorunlu.** Ön kayıtta "bu kenar neden var ve neden hemen arbitrajla kapanmaz?" sorusu bir paragrafla cevaplanır. Cevapsız kalıp taraması yapılmaz.
 3. **Ufuk en az 10 işlem günü**, maliyet dahil (gidiş-dönüş %0,25), nakit getirisi kıyasın içinde.
 4. **Kontrol zorunlu:** plasebo (zaman kaydırma) ve eşleştirilmiş kontrol (benzer momentum/oynaklık). Plasebo gerçek sonuca yakınsa hüküm GEÇTİ olamaz.
@@ -57,7 +58,9 @@ Sorun çalışmanın azlığı değil, sorulan sorudur: "Hangi teknik kalıp 3 g
 | # | Soru | Ön kayıt | Hüküm ne zaman |
 |---|---|---|---|
 | 1 | Alarm sistemi (P2) ve faktör portföyü (P3) portföy düzeyinde P1'i ve kendi plasebosunu geçiyor mu? | `ON_KAYIT_PORTFOY_KIYAS.md` | Onaydan ≥ 120 işlem günü sonra |
-| 2 | H10c'nin kenarı zamanlama mı, hisse özelliği mi? | `ON_KAYIT_H10D.md` | Aşama 1 ilk çalışmada; Aşama 2 ≥ 60 rapor günü |
+| 2 | ~~H10c'nin kenarı zamanlama mı, hisse özelliği mi?~~ KAPANDI 08.12 (KENAR_YOK). Yuva: ÇIKIŞ ailesi (onaylanınca) | `ON_KAYIT_CIKIS.md` | Ön kayıtta |
+| 3 | Literatüre dayalı aday sinyaller (A4, A2 ileri) | `ON_KAYIT_ADAY_SINYALLER.md` | 25 dönem |
+| 4 | (09.12b, onaylanınca) Likidite rejimi P1'i iyileştirir mi? | `ON_KAYIT_LIKIDITE.md` | ≥ 120 işlem günü ve ≥ 10 SIKI gün |
 
 ## Sıradaki aday sorular (sırayla; açık soru kapanınca biri açılır)
 

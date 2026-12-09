@@ -9,6 +9,7 @@ import json
 import os
 import subprocess
 
+from collections import Counter
 import numpy as np
 import pandas as pd
 
@@ -124,9 +125,10 @@ def p1(xu, bas, son, gf, hedef):
     return pd.Series(nav, index=c.index[bas:son + 1])
 
 
-def p2(alarm, C, O, takvim, gf, bas, son, sektor, sadece_al=False, maruz=None):
+def p2(alarm, C, O, takvim, gf, bas, son, sektor, sadece_al=False, maruz=None, red=None):
     """Gunluk simulasyon. alarm: sembol, sinyal, taban_gun, zaman_utc, karar sutunlu DataFrame.
-    07.12 (paket85): maruz (liste) verilirse her gun kapanista hisse payi (1 - nakit / deger) eklenir; NAV DEGISMEZ."""
+    07.12 (paket85): maruz (liste) verilirse her gun kapanista hisse payi (1 - nakit / deger) eklenir; NAV DEGISMEZ.
+    09.12 (paket99, Asama 2 P5): red (liste) verilirse kapasite/sinir yuzunden YAPILAMAYAN girisler nedenleriyle eklenir; NAV DEGISMEZ."""
     faiz_kontrol(gf, bas, son)
     a = alarm[alarm["sembol"].isin(C.columns)].copy()
     if sadece_al:
@@ -155,18 +157,30 @@ def p2(alarm, C, O, takvim, gf, bas, son, sektor, sadece_al=False, maruz=None):
                                    for s, p in poz.items())
         for s, sinyal in bekleyen_giris:
             fiyat = O[s].iat[i]
-            if s in poz or not np.isfinite(fiyat) or fiyat <= 0 or len(poz) >= MAKS_POZ:
+            if s in poz or not np.isfinite(fiyat) or fiyat <= 0:
+                if red is not None and s not in poz:
+                    red.append("fiyat_yok")
+                continue
+            if len(poz) >= MAKS_POZ:
+                if red is not None:
+                    red.append("maks_pozisyon")
                 continue
             sek = sektor.get(s, "_" + s)
             if sum(sektor.get(x, "_" + x) == sek for x in poz) >= MAKS_SEKTOR:
+                if red is not None:
+                    red.append("sektor_siniri")
                 continue
             tutar = boyut(sinyal) * deger_acilis
             if sek in ("Banka", "Holding"):
                 bh = sum(p["adet"] * O[x].iat[i] for x, p in poz.items() if sektor.get(x) in ("Banka", "Holding")
                          and np.isfinite(O[x].iat[i]))
                 if (bh + tutar) / deger_acilis > BANKA_HOLDING + 1e-9:
+                    if red is not None:
+                        red.append("banka_holding_siniri")
                     continue
             if tutar * (1 + YON_MALIYET) > nakit:
+                if red is not None:
+                    red.append("nakit_yetersiz")
                 continue
             nakit -= tutar * (1 + YON_MALIYET)
             poz[s] = {"adet": tutar / fiyat, "fiyat": fiyat, "i": i, "sinyal": sinyal}
@@ -320,7 +334,8 @@ def nw_t(x, lag=10):
 
 def hukum(p2nav, p1nav, pl=None, islem_sayisi=None):
     if len(p2nav) - 1 < MIN_GUN_HUKUM:
-        return {"hukum": "BEKLIYOR", "gun": len(p2nav) - 1, "gerekli": MIN_GUN_HUKUM}
+        f0 = (p2nav.pct_change() - p1nav.pct_change()).dropna() * 100
+        return {"hukum": "BEKLIYOR", "gun": len(p2nav) - 1, "gerekli": MIN_GUN_HUKUM, "bilgi": guc_bilgisi(f0.values)}
     a, b = olcu(p2nav), olcu(p1nav)
     fark = (p2nav.pct_change() - p1nav.pct_change()).dropna() * 100
     t = nw_t(fark.values) or {}
@@ -330,7 +345,42 @@ def hukum(p2nav, p1nav, pl=None, islem_sayisi=None):
     k4 = bool(pl) and pl.get("p") is not None and pl["p"] < PLASEBO_P      # 02.12 (paket66): alarm secimi rastgeleden iyi mi
     not_ = "VERI YETERSIZ: 30'dan az islem" if islem_sayisi is not None and islem_sayisi < 30 else None
     return {"not": not_, "islem": islem_sayisi, "hukum": "KATKI_VAR" if (k1 and k2 and k3 and k4) else "KATKI_YOK",
-            "kosullar": {"getiri": k1, "dusus": k2, "t": k3, "plasebo": k4}, "gunluk_fark": t, "plasebo": pl}
+            "kosullar": {"getiri": k1, "dusus": k2, "t": k3, "plasebo": k4}, "gunluk_fark": t, "plasebo": pl,
+            "bilgi": guc_bilgisi(fark.values, t)}
+
+
+AILE_Z = 2.50            # 09.12 (paket99, Asama 2 P1/P2): 8 P2 varyanti icin aile ici Bonferroni esdegeri (tek yonlu %5)
+EKONOMIK_FARK_YILLIK = 5.0   # yillik puan; "fark yok" demek icin GA bu bandin icinde kalmali (bilgi tanimi, hukmu degistirmez)
+
+
+def guc_bilgisi(fark_pct, t=None, rng=None, blok=5, n_boot=2000):
+    """09.12 (paket99): BILGI satirlari - hukmu DEGISTIRMEZ (ON_KAYIT_PORTFOY_KIYAS onayli; esik T_ESIK 1,65 kalir).
+    - aile esigi z 2,50 ile karsilastirma
+    - en kucuk saptanabilir etki (MDE, %80 guc, tek yonlu %5): yillik puan ve yaklasik yillik Sharpe farki
+    - haftalik blok bootstrap %95 GA (yillik puan)
+    - olcum durumu: GA tamamen +-5 puan bandindaysa FARK_YOK, banddan tasiyorsa ve 0'i iceriyorsa OLCULEMEDI, 0'i dislarsa FARK_VAR."""
+    x = np.asarray(fark_pct, float)
+    x = x[np.isfinite(x)]
+    n = len(x)
+    if n < 2 * blok:
+        return {"durum": "VERI_YOK", "n": n}
+    sd = float(x.std(ddof=1))
+    mde = (1.645 + 0.842) * sd / np.sqrt(n) * 252
+    rng = rng or np.random.default_rng(20261209)
+    k = int(np.ceil(n / blok))
+    ort = [np.concatenate([x[j:j + blok] for j in rng.integers(0, n - blok + 1, k)])[:n].mean() * 252 for _ in range(n_boot)]
+    ga = [round(float(np.quantile(ort, 0.025)), 2), round(float(np.quantile(ort, 0.975)), 2)]
+    if ga[0] > 0 or ga[1] < 0:
+        durum = "FARK_VAR"
+    elif -EKONOMIK_FARK_YILLIK <= ga[0] and ga[1] <= EKONOMIK_FARK_YILLIK:
+        durum = "FARK_YOK"
+    else:
+        durum = "OLCULEMEDI"
+    tt = (t or {}).get("t")
+    return {"n_gun": n, "aile_esik_z": AILE_Z, "t": tt, "aile_esigini_gecer": bool(tt is not None and tt > AILE_Z),
+            "mde_yillik_puan": round(mde, 2), "mde_yillik_sharpe_yaklasik": round((1.645 + 0.842) * np.sqrt(252 / n), 2),
+            "blok_bootstrap_ga95_yillik_puan": ga, "olcum_durumu": durum,
+            "not": "Bilgi; hukum ON_KAYIT_PORTFOY_KIYAS kosullariyla verilir. OLCULEMEDI = guc yetersiz, 'fark yok' degildir."}
 
 
 def calistir(xu, C, O, alarm, kararlar, sektor, bas_tarih, son_tarih=None, plasebo_n=PLASEBO_SIM, secimler=None, ek=None, ayristir=False):
@@ -346,9 +396,11 @@ def calistir(xu, C, O, alarm, kararlar, sektor, bas_tarih, son_tarih=None, plase
         return None
     navs = {"P0": p0(xu, bas, son), "P1": p1(xu, bas, son, gf, hedef)}
     islemler = {}
-    pl = {}
+    pl, kapasite = {}, {}
     for ad, sadece in (("P2a", False), ("P2b", True)):
-        navs[ad], islemler[ad] = p2(alarm, C, O, takvim, gf, bas, son, sektor, sadece)
+        red = []
+        navs[ad], islemler[ad] = p2(alarm, C, O, takvim, gf, bas, son, sektor, sadece, red=red)
+        kapasite[ad] = {"yapilamayan_giris": len(red), "neden": dict(Counter(red))}
         if plasebo_n:
             pl[ad] = plasebo(alarm, C, O, takvim, gf, bas, son, sektor, navs[ad], sadece, n=plasebo_n)
     # 02.12 (paket66): P3 faktor portfoyu - yalniz donem icinde secim kaydi varsa (gecmis donemde kayit yok)
@@ -381,7 +433,7 @@ def calistir(xu, C, O, alarm, kararlar, sektor, bas_tarih, son_tarih=None, plase
             ayr = p2_ayristirma.ayristir(_s.modules[__name__], alarm, C, O, xu, takvim, gf, bas, son, sektor)
         except Exception as e:
             ayr = {"hata": f"{type(e).__name__}: {str(e)[:160]}"}
-    return {"hedef_vol": round(hedef, 4), "navs": navs, "islemler": islemler, "plasebo": pl, "ayristirma": ayr,
+    return {"hedef_vol": round(hedef, 4), "navs": navs, "islemler": islemler, "plasebo": pl, "ayristirma": ayr, "kapasite": kapasite,
             "olcu": {k: olcu(v, islem=islemler.get(k)) for k, v in navs.items()}}
 
 
@@ -432,7 +484,7 @@ def main():
         B = calistir(xu, C, O, alarm, kararlar, sektor, (pd.Timestamp(kt) + pd.Timedelta(days=1)).date().isoformat(),
                      secimler=secimler, ek=ek, ayristir=True)
     if B:
-        sonuc["asama_B"] = {"olcu": B["olcu"], "plasebo": B["plasebo"],
+        sonuc["asama_B"] = {"olcu": B["olcu"], "plasebo": B["plasebo"], "kapasite": B.get("kapasite"),
                             "hukum": {k: hukum(B["navs"][k], B["navs"]["P1"], B["plasebo"].get(k), None if k[:2] in ("P3", "P5", "P6", "P7", "P8") else len(B["islemler"][k])) for k in ("P2a", "P2b", "P3", "P3_E100", "P5", "P6", "P7", "P8") if k in B["navs"]}}
         pd.DataFrame(B["navs"]).to_csv(f"{CIKTI}/nav.csv")
         pd.concat([v.assign(portfoy=k) for k, v in B["islemler"].items() if len(v)] or [pd.DataFrame()]).to_csv(
@@ -469,6 +521,15 @@ def main():
     if B:
         L += ["## Hukum (Asama B)", ""] + [f"- {k}: **{v['hukum']}** {json.dumps({x: y for x, y in v.items() if x != 'hukum'}, ensure_ascii=False)}"
                                           for k, v in sonuc["asama_B"]["hukum"].items()]
+        # 09.12 (paket99): bilgi satirlari (hukmu degistirmez) - aile esigi, MDE, blok bootstrap GA, olculemedi/fark yok, kapasite
+        L += ["", "### Bilgi (hukmu degistirmez; 09.12 paket99)", ""]
+        for k, v in sonuc["asama_B"]["hukum"].items():
+            bi = v.get("bilgi") or {}
+            if bi.get("n_gun"):
+                L.append(f"- {k}: olcum {bi['olcum_durumu']} | t {bi.get('t')} (aile esigi z {bi['aile_esik_z']}: {'gecer' if bi['aile_esigini_gecer'] else 'gecmez'}) | "
+                         f"MDE yillik {bi['mde_yillik_puan']} puan (~Sharpe {bi['mde_yillik_sharpe_yaklasik']}) | blok bootstrap GA95 {bi['blok_bootstrap_ga95_yillik_puan']} puan")
+        for k, v in (sonuc["asama_B"].get("kapasite") or {}).items():
+            L.append(f"- {k} kapasite/sinir yuzunden yapilamayan giris: {v['yapilamayan_giris']} {v['neden']}")
     # 07.12 (paket85): P2 getiri ayristirmasi (KESIF; sonuc.json'daki hukum alanlarina girmez, ayri dosya)
     try:
         import p2_ayristirma

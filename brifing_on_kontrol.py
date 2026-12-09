@@ -217,6 +217,7 @@ def main():
         tazelik("Endeks/kur (Yahoo)", "data/endeks_intraday.json", lambda d: d["guncelleme_zamani_utc"], 18),
         tazelik("BIST resmi", "data/bist_resmi.json", lambda d: d["uretim_utc"], 26),
         tazelik("TL tahvil", "data/piyasa_gunluk.json", lambda d: d["son_guncelleme_utc"], 26),
+        tazelik("Likidite panosu (haftalik)", "data/likidite/pano.json", lambda d: d["uretim_utc"], 24 * 8),
         tazelik("Takvim (takvim.json)", "data/takvim.json", lambda d: d["guncelleme"] + "T12:00:00+03:00", 24 * 7),
     ]
     kg = oku("data/kuresel_gosterge.json") or {}
@@ -571,6 +572,17 @@ def main():
             ilk = list(ag["hisseler"].items())[:5]
             L.append(f"- {ag.get('kural')} stop mesafesi en geniş 5 hisse ({ag.get('uretim_tarihi')}): " +
                      ", ".join(f"{k} %{v['stop_mesafe_yuzde']}" for k, v in ilk))
+    # 09.12 (paket99): likidite panosu (ON_KAYIT_LIKIDITE; kural 7 istisnasi c: yalniz olcum)
+    lk = oku("data/likidite/pano.json")
+    if lk:
+        L += ["", "## Likidite (ölçüm; işlem kararı için kullanılmaz)", "",
+              f"- Hafta {lk.get('hafta')}: bileşik z {lk.get('z_bilesik')} → {lk.get('rejim')} (TR {lk.get('z_TR')}, küresel {lk.get('z_KURESEL')}; "
+              f"{lk.get('bilesen_sayisi')} bileşen) · üretim {lk.get('uretim_utc')} UTC"]
+        uc = sorted([b for b in lk.get("bilesenler") or [] if b.get("z") is not None], key=lambda b: abs(b["z"]), reverse=True)[:3]
+        if uc:
+            L.append("- En güçlü 3 bileşen (işaretli z): " + ", ".join(f"{b['kod']} {b['z']:+}" for b in uc))
+        if lk.get("hatalar"):
+            L.append(f"- Çekilemeyen: {', '.join(lk['hatalar'])} (◐ eksik bileşenle)")
     if resmi.get("spk_bulten_ozetleri"):
         L += ["", "## SPK bültenleri (son 7 gün)", ""] + [f"- {b['bulten_no']}: {b['durum']} · karar türleri {b['karar_turleri']} · BIST100 geçen {b['bist100_gecen']}"
                                                          for b in resmi["spk_bulten_ozetleri"]]

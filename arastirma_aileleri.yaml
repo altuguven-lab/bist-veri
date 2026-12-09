@@ -1,0 +1,45 @@
+# ARASTIRMA DEFTERI - aile tanimlari (04.12.2026, paket79)
+# arastirma_defteri.py her data/*/deneme_kaydi.json dosyasini OTOMATIK okur (hukum anahtarlari = deneme).
+# Bu dosya yalniz otomatik okunamayanlari tamamlar:
+#   ek_deneme : kayitta tek hukum gorunen ama icinde birden cok varyant/faktor degerlendirilen aileler (ust sinira tamamlar)
+#   elle      : deneme_kaydi.json'u olmayan aileler (portfoy arastirmalari, ileri donem olcumleri)
+# Kural: Ayni sinyalin parametre varyasyonlari ayni ailede sayilir; her varyant ayri deneme. Gecmis veride degerlendirilen her
+# kural/varyant "deneme"dir (kesif dahil). Ileri donem olcumu, hukum verilene kadar "bekleyen" olarak ayri sayilir.
+# Yeni ON_KAYIT_*.md eklenince buraya (ya da deneme_kaydi.json'a) girmezse CI kirmizi olur (arastirma_defteri.py --kontrol).
+
+aileler:
+  # --- deneme_kaydi.json'dan okunan ailelerin varyant tamamlamalari ---
+  - {id: H6, on_kayit: ON_KAYIT_H6.md, ek_deneme: 6, not: "5 tek faktor (momentum, dusuk oynaklik, deger, kalite, bilanco surprizi) + bilesik"}
+  - {id: H7, on_kayit: ON_KAYIT_H7.md, ek_deneme: 4, not: "kur, faiz, VIX, trend sinyalleri + bilesik bayrak"}
+  - {id: RISK, on_kayit: ON_KAYIT_RISK.md, ek_deneme: 14, not: "R1, R2, R3 (8 stop varyanti), R4 (4 filtre)"}
+  - {id: R3B, on_kayit: ON_KAYIT_R3B.md, ek_deneme: 8, not: "R3'un 8 varyanti fazla getiriyle yeniden olculdu"}
+  - {id: H4B, on_kayit: ON_KAYIT_H4B.md, ek_deneme: 2, not: "H4 ile ayni sinyal, ikinci deneme (iki calisma)"}
+  - {id: H5, on_kayit: ON_KAYIT_H5.md, bekleyen: 1, not: "ileri donem; ara raporlar hukum degil"}
+
+  # --- deneme_kaydi.json'u olmayan aileler ---
+  - {id: H6_CAPRAZ, on_kayit: ON_KAYIT_H6_CAPRAZ.md, deneme: 0, not: "yeni test degil; H6/F5'in bagimsiz kutuphaneyle tekrari"}
+  - {id: H4_GOLGE, on_kayit: ON_KAYIT_H4_GOLGE.md, bekleyen: 1, not: "H4 ileri donem golge"}
+  - {id: H6_GOLGE, on_kayit: ON_KAYIT_H6_GOLGE.md, bekleyen: 1, not: "H6 ileri donem golge"}
+  - {id: H12, on_kayit: ON_KAYIT_H12.md, bekleyen: 1}
+  - {id: H14, on_kayit: ON_KAYIT_H14.md, bekleyen: 1}
+  - {id: H16, on_kayit: ON_KAYIT_H16.md, bekleyen: 1}
+  - {id: H17, on_kayit: ON_KAYIT_H17.md, bekleyen: 1}
+  - {id: H10D, on_kayit: ON_KAYIT_H10D.md, bekleyen: 0, durum: KAPANDI, not: "08.12 KAPANDI: Asama 1 H10d ve H10e KENAR_YOK (data/h10d/sonuc.json); on kayit satir 55 geregi Asama 2 baslatilmaz. Duyarlilik (kesif) hukmu degistirmedi. Yuva bosaldi."}
+  - {id: PORTFOY_KIYAS, on_kayit: ON_KAYIT_PORTFOY_KIYAS.md, bekleyen: 4, not: "P1, P2, P2b, P3 ileri donem"}
+  - id: P3_TASARIM
+    on_kayit: ON_KAYIT_PORTFOY_KIYAS.md
+    deneme: 3
+    donem: "2021-2026 (02.12 verisi gorulerek)"
+    not: "P3 skoru momentumlu ve momentumsuz (2); hisse orani sabitleri (0,60 / 0,08) veri gorulerek secildi (1)"
+  - {id: GERIYE_P3, on_kayit: ON_KAYIT_GERIYE_P3.md, deneme: 3, donem: "2021-06..2026-11", not: "P3 E32, P3 E100, oran kurali XU030 (sabit liste; hayatta kalma yanlisi)"}
+  - {id: TEST_PORTFOYLERI, on_kayit: ON_KAYIT_TEST_PORTFOYLERI.md, deneme: 2, bekleyen: 4, donem: "2021-06..2026-11", not: "geriye P5, P6; ileri P5-P8"}
+  - {id: SAGLAMLIK, on_kayit: ON_KAYIT_SAGLAMLIK.md, deneme: 8, donem: "2021-06..2026-11", not: "P6 nokta-zaman, lik50, lik25, temettu, N5, N15, ceyreklik; P5 nokta-zaman"}
+  - {id: ASAMALI, on_kayit: ON_KAYIT_ASAMALI.md, deneme: 10, donem: "2016-06..2026-11", not: "P3_E30, P3_E100, oran sabit/oynaklik/prim, F1-F3, P6_lik25, gecikme91; asama 3 yeni deneme degil (ayni kurallar)"}
+  - {id: UYGULANABILIRLIK, on_kayit: ON_KAYIT_UYGULANABILIRLIK.md, deneme: 0, donem: "2016-06..2026-11", not: "yeni secim kurali degil; mevcut P6/P3 secimlerinin islenebilirligi ve kapasitesi"}
+  - {id: MANIPULASYON, on_kayit: ON_KAYIT_MANIPULASYON.md, deneme: 0, donem: "2016-06..2026-11", not: "yeni secim kurali degil; evren tanimina (fon krizi/SPK yaptirim) duyarlilik"}
+  # --- 07.12.2026 (paket83) ---
+  - {id: ORAN_GOLGE, on_kayit: ON_KAYIT_ORAN_GOLGE.md, bekleyen: 1, not: "yeni soru degil; ORAN_KURALI modelinin canli golge kapisi (>= 120 islem gunu); TASLAK, onay Altug'da"}
+  - {id: ADAY, on_kayit: ON_KAYIT_ADAY_SINYALLER.md, deneme: 3, bekleyen: 2, hukum: {A1: KENAR_YOK, A3: TERS, A4: TARIHSEL_TEYIT}, not: "09.12 tarihsel (2019-2026 dis orneklem): A1 ve A3 kapandi (kural 6). Ileri 10.12 basladi: A4 ATR stop ve A2 buyukluk, 25 donem (aday_ileri.py). Aile ici z 2,24; global z 3,37"}
+  - {id: CIKIS, on_kayit: ON_KAYIT_CIKIS.md, deneme: 0, not: "TASLAK (08.12: H10D yuvasi bosaldi, onay Altug da). Yeni kurallar + IRE kohortu (ACIL_CIK, POZ_AZALT, IC_STOP) ayri olculur"}
+  # --- 09.12.2026 (paket99) ---
+  - {id: LIKIDITE, on_kayit: ON_KAYIT_LIKIDITE.md, bekleyen: 1, not: "TASLAK (onay Altug da; kural 1 dorduncu yuva 09.12b). Bilesik likidite rejimi x P1 (L1): tarihsel 2016-07.. kesif bir kez + ileri >= 120 gun. 1 bilesik + 8 tekil bilesen (bilgi) = 9 deneme; sayi data/likidite/deneme_kaydi.json dan otomatik okunur (calismadan once 0)"}

@@ -182,7 +182,9 @@ def md(s, g):
     A4, A2 = s["A4"], s["A2"]
     L = ["# Aday sinyal ailesi - ileri donem ve golge", "",
          f"Ileri donem {ILERI_BAS} basladi · hukum {HUKUM_DONEM} donemde (250 islem gunu) · uretim {s['uretim_utc'][:16]} UTC", "",
-         "Salt olcum, tavsiye degildir. Ara bakis hukum degildir; erken durdurma yoktur.", "",
+         "Salt olcum, tavsiye degildir. Ara bakis hukum degildir; erken durdurma yoktur.",
+         "Evren notu (Asama 2 V1): A4 evreni 10.12 itibariyla sabit 32 hisse (ileri donemde hayatta kalma yanliligi yok; "
+         "ama sonuc bu buyuk hisselere ozgudur). A2 her donem o gun gecerli BIST 100 agirlik dosyasini kullanir.", "",
          "| Aday | Tamamlanan donem | Ara bakis | Hukum |", "|---|---|---|---|",
          f"| A4 ATR stop | {A4['donem']}/{HUKUM_DONEM} | {json.dumps(A4.get('ara'), ensure_ascii=False)[:160] if A4.get('ara') else '-'} | {(A4.get('hukum') or {}).get('hukum', 'bekliyor')} |",
          f"| A2 buyukluk | {A2['donem']}/{HUKUM_DONEM} | {json.dumps((A2.get('ara') or {}).get('fark'), ensure_ascii=False) if A2['donem'] else '-'} | {(A2.get('hukum') or {}).get('hukum', 'bekliyor')} |",

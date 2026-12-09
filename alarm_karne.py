@@ -23,7 +23,9 @@ YONTEM (veri gorulmeden yazildi = on kayit; degisiklik CHANGELOG'a islenir):
                 ortalamasi, hissenin kendisi haric; sektorde tek hisse varsa yok).
   Yon         : YON tablosu. yon_T = yon-ayarli BRUT goreli (YUKARI: goreli, ASAGI: -goreli).
                 net_T = yon_T - MALIYET_PCT (YUKARI turlerde; gidis-donus komisyon+kayma).
-                ASAGI turlerde (cikis/risk-off) net = yon_T (kacinilan goreli getiri; maliyet yok).
+                ASAGI turlerde (cikis/risk-off) net = yon_T - MALIYET_PCT/2 (kacinilan goreli getiri; satisin tek yon maliyeti).
+                09.12 (paket99, Asama 2 bulgu K1): onceden ASAGI turlerde maliyet yoktu; cikis da bir islemdir (satis + sonra
+                yeniden alis). Tek yon %0,125 dusulur. Bu tarihten once yazilan karne satirlari maliyetsizdi.
                 TERS hukmu BRUT yon_T ile verilir (yon yanlis mi?), KALITELI hukmu NET ile (maliyeti asiyor mu?).
   Tekillestirme: ayni sembol + ayni tur + ayni taban gunu = 1 olay (ilk alarm).
                 Ayni sembolde ayni gun P4 -> P3 zinciri turler arasinda ayrica "zincir_orani" ile raporlanir.
@@ -338,14 +340,15 @@ def olaylari_kur(alarmlar, fiyatlar, xu):
             if ri_af is None or rx is None or yon == "BELIRSIZ":
                 r[f"af_net_T{h}"] = None
             else:
-                r[f"af_net_T{h}"] = round(ri_af - rx - MALIYET_PCT, 3) if yon == "YUKARI" else round(-(ri_af - rx), 3)
+                r[f"af_net_T{h}"] = round(ri_af - rx - MALIYET_PCT, 3) if yon == "YUKARI" else round(-(ri_af - rx) - MALIYET_PCT / 2, 3)
             if rel is None or yon == "BELIRSIZ":
                 r[f"yon_T{h}"] = r[f"net_T{h}"] = None
             elif yon == "YUKARI":
                 r[f"yon_T{h}"] = round(rel, 3)
                 r[f"net_T{h}"] = round(rel - MALIYET_PCT, 3)
             else:
-                r[f"yon_T{h}"] = r[f"net_T{h}"] = round(-rel, 3)
+                r[f"yon_T{h}"] = round(-rel, 3)
+                r[f"net_T{h}"] = round(-rel - MALIYET_PCT / 2, 3)          # 09.12 (paket99) K1: cikis tek yon maliyeti
         olaylar.append(r)
     return olaylar, uyusmazlik
 
@@ -402,6 +405,11 @@ def karne(olaylar):
         hacimli = [o for o in alt if _rv(o) is not None and _rv(o) >= 1]
         hacimsiz = [o for o in alt if _rv(o) is not None and _rv(o) < 1]
         r["hacim_kirilimi"] = {"relvol>=1": ozetle(hacimli, "net_T3", 3), "relvol<1": ozetle(hacimsiz, "net_T3", 3)}
+        # 09.12 (paket99, Asama 2 H3): surum kirilimi (bilgi) - farkli Pine surumlerinin olaylari ayni turde karisiyor
+        sk = defaultdict(list)
+        for o in alt:
+            sk[str(o.get("schemaVersion") or "bilinmiyor")[:6]].append(o)
+        r["surum_kirilimi"] = {k: ozetle(v, "net_T3", 3) for k, v in sorted(sk.items()) if len(v) >= 5}
         kay = [o["giris_kaymasi_pct"] for o in alt if o.get("giris_kaymasi_pct") is not None]
         r["giris_kaymasi_ort_pct"] = round(sum(kay) / len(kay), 3) if kay else None
         sonuc[tur] = r
@@ -448,8 +456,13 @@ def hukum(r, anl, anl_yon, tur):
         anlamli = any(t is not None and t > 1.96 and anl.get((tur, h)) for h, t in ((3, t3), (5, t5)))
         rejim_ok = all((v["net_T3"].get("ort") or 0) > 0 for v in r["rejim_donem"].values()
                        if v["net_T3"].get("n", 0) >= REJIM_MIN_N)
+        # 09.12 (paket99, Asama 2 bulgu K2): ARASTIRMA_CERCEVESI kural 3 (ufuk >= 10 islem gunu). KALITELI (-> AKSIYON) icin
+        # net T+10 ortalamasi da > 0 olmali; T+10 yoksa ya da <= 0 ise en fazla ADAY. Test ufku (T+3/T+5) degismedi.
+        o10 = (r.get("net_T10") or {}).get("ort")
+        if anlamli and rejim_ok and (o10 is None or o10 <= 0):
+            return "ADAY", f"net T+3 {o3}, T+5 {o5} anlamli; ama net T+10 {o10} (kural 3: >= 10 gun ufukta > 0 olmali)"
         if anlamli and rejim_ok:
-            return "KALITELI", f"net T+3 {o3}, T+5 {o5}; anlamli ve rejimlerde tutarli"
+            return "KALITELI", f"net T+3 {o3}, T+5 {o5}, T+10 {o10}; anlamli ve rejimlerde tutarli"
         return "ADAY", f"net T+3 {o3}, T+5 {o5}; " + ("anlamli degil" if not anlamli else "rejimlerde isaret tutarsiz")
     return "KENAR_YOK", f"net T+3 {o3} (t_kume {t3}), T+5 {o5} (t_kume {t5})"
 
@@ -551,6 +564,21 @@ H14_CIKIS = ["ACIL_CIK", "POZ_AZALT", "IC_STOP"]
 H14_MIN_GUN, H14_T, H14_P = 10, 2.6, 0.01
 
 
+def t_dagilim_p(t, df):
+    """09.12 (paket99): Student t (df serbestlik) icin tek yonlu ust kuyruk p = P(T > |t|). Az kumede (G ~ 11) normal kritik
+    degerler fazla iyimserdir (t(10) %5 iki yonlu ~ 2,23; %1 tek yonlu ~ 2,76). Sayisal integral; scipy gerekmez."""
+    import math
+    if df is None or df < 1 or t is None:
+        return None
+    x = abs(float(t))
+    c = math.exp(math.lgamma((df + 1) / 2) - math.lgamma(df / 2)) / math.sqrt(df * math.pi)
+    f = lambda u: c * (1 + u * u / df) ** (-(df + 1) / 2)          # noqa: E731
+    n, ust = 4000, x + 200.0
+    h = (ust - x) / n
+    toplam = f(x) + f(ust) + sum((4 if i % 2 else 2) * f(x + i * h) for i in range(1, n))
+    return round(min(0.5, max(0.0, toplam * h / 3)), 4)
+
+
 def h14_ara_bakis(olaylar, fiyatlar, xu, sim=2000):
     import numpy as np
     v163 = [o for o in olaylar if str(o.get("schemaVersion") or "").startswith("v163") and o["taban_gun"] >= V163_BASLANGIC]
@@ -582,7 +610,10 @@ def h14_ara_bakis(olaylar, fiyatlar, xu, sim=2000):
         sonuc[ad] = {"olay": len(alt), "farkli_gun": gun,
                      "ort": None if oz is None else round(oz["ort"], 3), "t_kume": None if not oz or oz["t"] is None else round(oz["t"], 2),
                      "plasebo_ort": None if pv is None else pv["plasebo_ort"], "plasebo_p": None if pv is None else pv["p_tek_yonlu"],
-                     "durum": karar(oz, pv, gun)}
+                     "durum": karar(oz, pv, gun),
+                     # 09.12 (paket99, Asama 2 H1): kume sayisi G ve t(G-1) ile tek yonlu p - BILGI, karar kurali degismez.
+                     "G": None if oz is None else oz.get("G"),
+                     "p_t_G1_tek_yonlu": None if not oz or oz.get("t") is None or not oz.get("G") else t_dagilim_p(oz["t"], oz["G"] - 1)}
     # H14b: ayni gunlerde P3_SKOR_AL - P3_HACIM_BEKLE farki, gun ici etiket permutasyonu
     a = [o for o in v163 if o["sinyal"] in ("P3_SKOR_AL", "P3_HACIM_BEKLE") and o.get("yon_T3") is not None]
     gunler = sorted({o["taban_gun"] for o in a if o["sinyal"] == "P3_SKOR_AL"} & {o["taban_gun"] for o in a if o["sinyal"] == "P3_HACIM_BEKLE"})
