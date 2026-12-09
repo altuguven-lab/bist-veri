@@ -1,6 +1,6 @@
 # Ön kayıt: Likidite rejimi ile P1 hisse oranı (L1)
 
-**Durum:** TASLAK — 09.12.2026, paket99. Onay için bu satır `**Durum:** ONAYLANDI` yapılıp `main`'e commit edilir. O commit'in tarihi kayıt tarihidir; ileri dönem ertesi gün başlar. Aynı commit'te `ARASTIRMA_CERCEVESI.md` 09.12b değişikliği (kural 1, dördüncü yuva) onaylanmış olmalı.
+**Durum:** ONAYLANDI — 09.12.2026, paket99. Onay için bu satır `**Durum:** ONAYLANDI` yapılıp `main`'e commit edilir. O commit'in tarihi kayıt tarihidir; ileri dönem ertesi gün başlar. Aynı commit'te `ARASTIRMA_CERCEVESI.md` 09.12b değişikliği (kural 1, dördüncü yuva) onaylanmış olmalı.
 **Uygulayan betikler:** `likidite_pano.py` (haftalık ölçüm), `likidite_test.py` (tarihsel keşif ve ileri hüküm). Betik bu dosyanın SHA-256'sını sonuca yazar.
 **Aile:** LIKIDITE (`config/arastirma_aileleri.yaml`). Salt ölçümdür, yatırım tavsiyesi değildir. Pine'a dokunmaz, emir üretmez.
 
