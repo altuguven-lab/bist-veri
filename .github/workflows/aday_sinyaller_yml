@@ -1,0 +1,41 @@
+# ADAY SINYAL AILESI (A1-A4) - TARIHSEL OLCUM, BIR KEZ. SALT OLCUM, Pine'a dokunmaz, TAVSIYE DEGILDIR.
+# Kurallar ON_KAYIT_ADAY_SINYALLER.md'de. Betik on kayit ONAYLANDI degilse ya da ayni on kayitla sonuc varsa calismaz.
+# Elle tetiklenir (Actions > Aday Sinyaller > Run workflow); Altug onay commit'inden sonra bir kez calistirir.
+name: Aday Sinyaller
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: h-testleri
+  cancel-in-progress: false
+jobs:
+  olc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install yfinance==0.2.66 pandas numpy PyYAML==6.0.2
+      - name: Calistir
+        env:
+          TCMB_EVDS_API_KEY: ${{ secrets.TCMB_EVDS_API_KEY }}
+        run: python aday_sinyaller.py
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "h-test-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/aday_sinyaller 2>/dev/null || true
+          git diff --staged --quiet && exit 0
+          git commit -m "Aday sinyaller tarihsel olcum $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
+          for i in 1 2 3 4 5; do
+            if git push; then exit 0; fi
+            sleep $(( (RANDOM % 8) + 3 ))
+            git pull --rebase origin main
+          done
+          exit 1
