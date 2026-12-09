@@ -13,13 +13,18 @@ concurrency:
 jobs:
   kur:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
       - run: pip install yfinance==0.2.66 pandas numpy PyYAML==6.0.2
+      - name: KAP ek metinler (kod degisikligi, donem ici; 09.12 paket105)
+        continue-on-error: true
+        env:
+          MAX_METIN: "400"
+        run: python kap_endeks_metin_ek.py
       - run: python bist100_uyelik_geri.py
       - name: config/bist100_uyeler.txt uret ve teyit et (09.12 paket104)
         run: python bist100_config_uret.py
@@ -31,7 +36,7 @@ jobs:
         run: |
           git config user.name "uyelik-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/arsiv/bist_duyuru data/arsiv/endeks_uyelik_geri config/bist100_uyeler.txt 2>/dev/null || true
+          git add data/arsiv/bist_duyuru data/arsiv/endeks_uyelik_geri config/bist100_uyeler.txt data/endeks_kap/liste.json 2>/dev/null || true
           git diff --staged --quiet && exit 0
           git commit -m "BIST 100 gecmis uyelik (geriye kurulum) [skip ci]"
           # 09.12 (paket104): ayni anda iki kosu olursa cakisma -> bu kosunun (yeni) ciktisi korunur
