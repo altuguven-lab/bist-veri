@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-09 13:45
+# Kurum taramasi - 2026-12-09 15:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -81,6 +81,8 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Izleme listesi eslesmeleri
 
+- 09.12.2026 11:59:52 BİRLEŞİK İPOTEK FİNANSMANI A.Ş. - [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)](https://www.kap.org.tr/tr/Bildirim/1709178) eslesen: Fair Finansman
+- 09.12.2026 11:55:55 BİRLEŞİK İPOTEK FİNANSMANI A.Ş. - [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)](https://www.kap.org.tr/tr/Bildirim/1709174) eslesen: Fair Finansman
 - 09.12.2026 10:55:13 BİRLEŞİK İPOTEK FİNANSMANI A.Ş. - [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)](https://www.kap.org.tr/tr/Bildirim/1709095) eslesen: Fair Finansman
 - 09.12.2026 10:46:03 BİRLEŞİK İPOTEK FİNANSMANI A.Ş. - [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)](https://www.kap.org.tr/tr/Bildirim/1709090) eslesen: Fair Finansman
 - 09.12.2026 10:44:07 BİRLEŞİK İPOTEK FİNANSMANI A.Ş. - [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)](https://www.kap.org.tr/tr/Bildirim/1709088) eslesen: Fair Finansman
@@ -99,16 +101,14 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 04.12.2026 20:50:42 TUKAŞ GIDA SANAYİ VE TİCARET A.Ş. - [Payların Geri Alınmasına İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1707031) eslesen: TUKAS
 - 04.12.2026 18:23:49 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1706962) eslesen: DSTKF
 - 04.12.2026 14:31:25 IŞIKLAR ENERJİ VE YAPI HOLDİNG A.Ş. - [Genel Kurul İşlemlerine İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1706715) eslesen: IEYHO
-- 04.12.2026 11:38:28 İSTANBUL TAKAS VE SAKLAMA BANKASI A - [Temerrüt İşlemi](https://www.kap.org.tr/tr/Bildirim/1706569) eslesen: OZATD
-- 03.12.2026 18:18:12 TUKAŞ GIDA SANAYİ VE TİCARET A.Ş. - [Payların Geri Alınmasına İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1706270) eslesen: TUKAS
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
 - ANELE: 12-02: 5, 12-03: 1, 12-04: 1, 12-07: 3, 12-08: 2, 12-09: 1
 - DSTKF: 12-02: 2, 12-03: 1, 12-04: 4, 12-07: 7, 12-08: 5
 - IEYHO: 12-02: 1, 12-03: 2, 12-04: 2, 12-07: 3, 12-08: 1
-- KTLEV: 12-02: 1, 12-03: 1, 12-04: 1, 12-07: 3, 12-08: 1
-- ODINE: 12-03: 1, 12-04: 2, 12-07: 1, 12-08: 2
+- KTLEV: 12-02: 1, 12-03: 1, 12-04: 1, 12-07: 3, 12-08: 1, 12-09: 1
+- ODINE: 12-03: 1, 12-04: 2, 12-07: 1, 12-08: 2, 12-09: 1
 - OZATD: 12-02: 6, 12-03: 4, 12-04: 3, 12-07: 5, 12-08: 1, 12-09: 1
 - SELEC: 12-03: 1, 12-07: 1
 - TEHOL: 12-02: 1, 12-03: 2, 12-04: 1, 12-07: 3, 12-08: 1, 12-09: 3
