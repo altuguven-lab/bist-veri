@@ -1,6 +1,6 @@
 # Ön kayıt: Aday sinyal ailesi A1–A4 (TASLAK — 09.12.2026, paket97)
 
-**Durum:** TASLAK. Altuğ'un ONAYLANDI commit'iyle açılır; o commit'in tarihi kayıt tarihidir. Aynı commit'te `ARASTIRMA_CERCEVESI.md` kural 1 ve 7 değişikliği (09.12) de onaylanmış olmalı.
+**Durum:** ONAYLANDI. Altuğ'un ONAYLANDI commit'iyle açılır; o commit'in tarihi kayıt tarihidir. Aynı commit'te `ARASTIRMA_CERCEVESI.md` kural 1 ve 7 değişikliği (09.12) de onaylanmış olmalı.
 **Dayanak:** Literatür incelemesi Aşama 1 (09.12): BIST'te 1988–2018 verisinde orta vadeli momentum anlamlı değil, kısa vadeli ters dönüş anlamlı; hacim ve stop kurallarının değeri koşullu. Altuğ'un 09.12 kararı: yeni sinyal adayları P2 hükmüne bırakılmaz.
 **Uygulayan betik:** `aday_sinyaller.py` (sha256 onay commit'inde bu dosyaya yazılır). Salt ölçümdür, yatırım tavsiyesi değildir.
 
