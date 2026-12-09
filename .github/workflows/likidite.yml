@@ -34,6 +34,11 @@ jobs:
         env:
           TCMB_EVDS_API_KEY: ${{ secrets.TCMB_EVDS_API_KEY }}
         run: python likidite_test.py
+      - name: Toparlanma betimlemesi (bir kez; 09.12 paket101)
+        continue-on-error: true
+        env:
+          TCMB_EVDS_API_KEY: ${{ secrets.TCMB_EVDS_API_KEY }}
+        run: python toparlanma_betimleme.py
       - name: Commit
         if: always()
         run: |
