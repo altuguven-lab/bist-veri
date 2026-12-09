@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-12-09T12:55",
+ "uretim_utc": "2026-12-09T13:41",
  "capa": "XU100 agirlik dosyasi veri tarihi 30/09/2026 -> 2026Q4",
  "ilk": "2015Q3",
  "son": "2026Q4",
@@ -16,20 +16,8 @@
  ],
  "config_karsilastirma": {
   "donem": "2026Q4",
-  "eksik": [
-   "CLEBI",
-   "KONTR",
-   "TSPOR",
-   "TUREX",
-   "YEOTK"
-  ],
-  "fazla": [
-   "ALARK",
-   "BERA",
-   "CVKMD",
-   "EUREN",
-   "PAHOL"
-  ]
+  "eksik": [],
+  "fazla": []
  },
  "donem_ici_baslik_olaylari": [
   [
@@ -94,6 +82,243 @@
   "2024-10-07 UMPAS HOLDING",
   "2024-08-21 MEGA POLIETILEN"
  ],
+ "kesin_donem_ici": [
+  {
+   "tarih": "2017-10-20",
+   "al": [
+    "HURGZ"
+   ],
+   "cik": [
+    "NTTUR"
+   ],
+   "kaynak": "KAP 636019"
+  },
+  {
+   "tarih": "2018-05-24",
+   "al": [
+    "SOKM"
+   ],
+   "cik": [
+    "DGATE"
+   ],
+   "kaynak": "KAP 685251"
+  },
+  {
+   "tarih": "2018-09-03",
+   "al": [
+    "ITTFH"
+   ],
+   "cik": [
+    "KIPA"
+   ],
+   "kaynak": "KAP 705870"
+  },
+  {
+   "tarih": "2020-05-21",
+   "al": [
+    "SARKY"
+   ],
+   "cik": [
+    "ADANA"
+   ],
+   "kaynak": "KAP 845949"
+  },
+  {
+   "tarih": "2021-06-16",
+   "al": [
+    "ECZYT"
+   ],
+   "cik": [
+    "BAGFS"
+   ],
+   "kaynak": "KAP 942442"
+  },
+  {
+   "tarih": "2026-06-18",
+   "al": [
+    "BERA"
+   ],
+   "cik": [
+    "KONTR"
+   ],
+   "kaynak": "KAP 1618229"
+  }
+ ],
+ "kod_degisiklikleri": [
+  [
+   "2017-12-29",
+   "YAZIC",
+   "ise",
+   "KAP 647642"
+  ],
+  [
+   "2018-01-02",
+   "YAZIC",
+   "AGHOL",
+   "KAP 648074"
+  ],
+  [
+   "2018-03-05",
+   "EGLYO",
+   "ise",
+   "KAP 665527"
+  ],
+  [
+   "2018-03-27",
+   "BISAS",
+   "ise",
+   "KAP 670675"
+  ],
+  [
+   "2018-04-12",
+   "FFKRL",
+   "ise",
+   "KAP 676270"
+  ],
+  [
+   "2018-04-24",
+   "COMDO",
+   "ise",
+   "KAP 678779"
+  ],
+  [
+   "2018-05-15",
+   "ECBYO",
+   "ise",
+   "KAP 683633"
+  ],
+  [
+   "2018-05-15",
+   "ECBYO",
+   "ise",
+   "KAP 683644"
+  ],
+  [
+   "2018-05-23",
+   "GDKGS",
+   "ise",
+   "KAP 685558"
+  ],
+  [
+   "2018-06-01",
+   "MTRYO",
+   "ise",
+   "KAP 686452"
+  ],
+  [
+   "2020-07-20",
+   "AKGUV",
+   "AKYHO",
+   "KAP 860262"
+  ],
+  [
+   "2020-09-21",
+   "GYHOL",
+   "INVEO",
+   "KAP 875625"
+  ],
+  [
+   "2020-11-25",
+   "BMELK",
+   "PAMEL",
+   "KAP 889763"
+  ],
+  [
+   "2021-04-01",
+   "DERAS",
+   "DERHL",
+   "KAP 922072"
+  ],
+  [
+   "2023-06-01",
+   "ARMDA",
+   "INGRM",
+   "KAP 1154361"
+  ],
+  [
+   "2023-07-03",
+   "RHEAG",
+   "ICUGS",
+   "KAP 1156367"
+  ],
+  [
+   "2023-11-01",
+   "ITTFH",
+   "LRSHO",
+   "KAP 1206894"
+  ],
+  [
+   "2024-03-01",
+   "IDEAS",
+   "SKYLP",
+   "KAP 1249118"
+  ],
+  [
+   "2024-09-05",
+   "GRTRK",
+   "GRTHO",
+   "KAP 1330140"
+  ],
+  [
+   "2025-05-02",
+   "KARYE",
+   "A1YEN",
+   "KAP 1432083"
+  ],
+  [
+   "2025-10-01",
+   "SELGD",
+   "DUNYH",
+   "KAP 1494364"
+  ],
+  [
+   "2025-11-03",
+   "EFORC",
+   "EFOR",
+   "KAP 1509816"
+  ],
+  [
+   "2026-09-01",
+   "MARKA",
+   "USHOL",
+   "KAP 1656124"
+  ]
+ ],
+ "cozulemeyen_kap": [
+  "KAP 1549959 kod degisikligi SNKRN: yeni kod bulunamadi (adaylar ['GATE', 'GATEG', 'GROUP', 'MEDYA'])",
+  "KAP 1513469 kod degisikligi KOZAL: yeni kod bulunamadi (adaylar ['ALTIN', 'KOZA', 'TRALT', 'TURK'])",
+  "KAP 1513460 kod degisikligi KOZAA: yeni kod bulunamadi (adaylar ['KOZA', 'METAL', 'TRMET'])",
+  "KAP 1513457 kod degisikligi IPEKE: yeni kod bulunamadi (adaylar ['DOGAL', 'ENERJI', 'TRENJ'])",
+  "KAP 1505458 kod degisikligi DOBUR: yeni kod bulunamadi (adaylar ['BIG', 'BIGTK', 'BURDA', 'MEDYA'])",
+  "KAP 1487303 kod degisikligi METUR: yeni kod bulunamadi (adaylar ['BLUME', 'KIMYA', 'METAL'])",
+  "KAP 1473243 kod degisikligi DAGHL: yeni kod bulunamadi (adaylar ['HOL', 'TERA', 'TRHOL', 'YAT'])",
+  "KAP 1470592 kod degisikligi PEHOL: yeni kod bulunamadi (adaylar ['TEHOL', 'TERA'])",
+  "KAP 1444017 kod degisikligi KERVT: yeni kod bulunamadi (adaylar ['BESLER', 'BESLR', 'GIDA'])",
+  "KAP 1415134 kod degisikligi ALMAD: yeni kod bulunamadi (adaylar ['RUZY', 'RUZYE'])",
+  "KAP 1361562 kod degisikligi QNBFL: yeni kod bulunamadi (adaylar ['QNB', 'QNBFK'])",
+  "KAP 1348131 kod degisikligi QNBFB: yeni kod bulunamadi (adaylar ['BANK', 'QNB', 'QNBTR'])",
+  "KAP 1332463 kod degisikligi TETMT: yeni kod bulunamadi (adaylar ['ENERJI', 'LYDIA', 'LYDYE', 'YESIL'])",
+  "KAP 1319290 kod degisikligi MIPAZ: yeni kod bulunamadi (adaylar ['LYDHO', 'LYDIA'])",
+  "KAP 1309316 kod degisikligi UZERB: yeni kod bulunamadi (adaylar ['BOYA', 'INNOSA', 'INTEK'])",
+  "KAP 1291286 kod degisikligi PEGYO: yeni kod bulunamadi (adaylar ['PEHOL', 'PERA'])",
+  "KAP 1067116 kod degisikligi TIRE: yeni kod bulunamadi (adaylar ['MNDTR', 'MONDI', 'STARS', 'TURKEY'])",
+  "KAP 1065502 kod degisikligi UTPYA: yeni kod bulunamadi (adaylar ['ENERJI', 'ZEDUR'])",
+  "KAP 1059086 kod degisikligi SERVE: yeni kod bulunamadi (adaylar ['GIDA', 'KUVVA'])",
+  "KAP 1016619 kod degisikligi IZTAR: yeni kod bulunamadi (adaylar ['GIDA', 'IZINV', 'TARIM'])",
+  "KAP 986414 kod degisikligi DGKLB: yeni kod bulunamadi (adaylar ['DGNMO', 'GRUBU'])",
+  "KAP 982111 kod degisikligi TACTR: yeni kod bulunamadi (adaylar ['LIST', 'OTTO', 'WATCH'])",
+  "KAP 973205 kod degisikligi MAGEN: yeni kod bulunamadi (adaylar ['MAREN', 'STARS'])",
+  "KAP 971304 kod degisikligi TKURU: yeni kod bulunamadi (adaylar ['GIDA', 'KURU', 'TAZE', 'TETMT'])",
+  "KAP 950837 kod degisikligi AVISA: yeni kod bulunamadi (adaylar ['AGESA', 'HAYAT'])",
+  "KAP 942458 kod degisikligi YKGYO: yeni kod bulunamadi (adaylar ['GMYO', 'KGYO', 'KORAY', 'YAPI'])",
+  "KAP 942266 kod degisikligi OLMIP: yeni kod bulunamadi (adaylar ['MONDI', 'OLMK'])",
+  "KAP 871827 kod degisikligi GUSGR: yeni kod bulunamadi (adaylar [])",
+  "KAP 869743 kod degisikligi ALYAG: yeni kod bulunamadi (adaylar [])",
+  "KAP 719604 kod degisikligi MCTAS: yeni kod bulunamadi (adaylar [])",
+  "KAP 657342 kod degisikligi QNBFB: yeni kod bulunamadi (adaylar ['FINBN', 'QNB'])",
+  "KAP 655156 kod degisikligi FINBN: yeni kod bulunamadi (adaylar ['QNB', 'QNBFB'])"
+ ],
+ "bist_donem_ici_hata": [],
  "donemler": {
   "2026Q4": {
    "bas": "2026-10-01",
@@ -439,14 +664,14 @@
    "cikarilan_sayi": 5,
    "uyari": [],
    "donem_ici": [
-    "2026-06-17: KONTR donem ici cikti, yerine BERA"
+    "2026-06-18: KONTR cikti, BERA girdi [KAP 1618229]"
    ],
    "yedekler": [
     "BERA",
     "IEYHO",
     "LINK"
    ],
-   "kesinlik": "CIKARIM"
+   "kesinlik": "DUYURU"
   },
   "2026Q1": {
    "bas": "2026-01-01",
@@ -597,7 +822,7 @@
     "DOHOL",
     "DSTKF",
     "ECILC",
-    "EFOR",
+    "EFORC",
     "EGEEN",
     "EKGYO",
     "ENERY",
@@ -674,7 +899,9 @@
    "alinan_sayi": 5,
    "cikarilan_sayi": 5,
    "uyari": [],
-   "donem_ici": [],
+   "donem_ici": [
+    "2025-11-03: kod EFORC->EFOR [KAP 1509816]"
+   ],
    "yedekler": [
     "LILAK",
     "ALFAS",
@@ -714,7 +941,7 @@
     "DOAS",
     "DOHOL",
     "DSTKF",
-    "EFOR",
+    "EFORC",
     "EGEEN",
     "EKGYO",
     "ENERY",
@@ -835,7 +1062,6 @@
     "DOAS",
     "DOHOL",
     "ECILC",
-    "EFOR",
     "EFORC",
     "EGEEN",
     "EKGYO",
@@ -847,6 +1073,7 @@
     "FROTO",
     "GARAN",
     "GESAN",
+    "GOLTS",
     "GRTHO",
     "GSRAY",
     "GUBRF",
@@ -910,15 +1137,13 @@
    "alinan_sayi": 10,
    "cikarilan_sayi": 10,
    "uyari": [],
-   "donem_ici": [
-    "cikarim: EFORC donem ici cikti, yerine GOLTS (2025Q3 yedegi)"
-   ],
+   "donem_ici": [],
    "yedekler": [
     "IPEKE",
     "ISGYO",
     "AKCNS"
    ],
-   "kesinlik": "YAKLASIK"
+   "kesinlik": "DUYURU"
   },
   "2025Q1": {
    "bas": "2025-01-01",
@@ -954,7 +1179,6 @@
     "DOAS",
     "DOHOL",
     "ECILC",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENERY",
@@ -966,6 +1190,7 @@
     "FROTO",
     "GARAN",
     "GESAN",
+    "GOLTS",
     "GUBRF",
     "HALKB",
     "HEKTS",
@@ -1035,7 +1260,7 @@
     "AHGAZ",
     "AVPGY"
    ],
-   "kesinlik": "YAKLASIK"
+   "kesinlik": "DUYURU"
   },
   "2024Q4": {
    "bas": "2024-10-01",
@@ -1072,7 +1297,6 @@
     "DOAS",
     "DOHOL",
     "ECILC",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENERY",
@@ -1084,6 +1308,7 @@
     "FROTO",
     "GARAN",
     "GESAN",
+    "GOLTS",
     "GUBRF",
     "HALKB",
     "HEKTS",
@@ -1152,7 +1377,7 @@
     "ENTRA",
     "ANHYT"
    ],
-   "kesinlik": "YAKLASIK"
+   "kesinlik": "DUYURU"
   },
   "2024Q3": {
    "bas": "2024-07-01",
@@ -1186,7 +1411,6 @@
     "DOHOL",
     "ECILC",
     "ECZYT",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENERY",
@@ -1203,6 +1427,7 @@
     "HALKB",
     "HEKTS",
     "ISCTR",
+    "ISGYO",
     "ISMEN",
     "IZENR",
     "KAYSE",
@@ -1263,15 +1488,13 @@
    "alinan_sayi": 10,
    "cikarilan_sayi": 10,
    "uyari": [],
-   "donem_ici": [
-    "cikarim: GOLTS donem ici cikti, yerine ISGYO (2025Q2 yedegi)"
-   ],
+   "donem_ici": [],
    "yedekler": [
     "AVPGY",
     "ADEL",
     "KARSN"
    ],
-   "kesinlik": "YAKLASIK"
+   "kesinlik": "DUYURU"
   },
   "2024Q2": {
    "bas": "2024-04-01",
@@ -1309,7 +1532,6 @@
     "DOHOL",
     "ECILC",
     "ECZYT",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENERY",
@@ -1327,6 +1549,7 @@
     "HEKTS",
     "IPEKE",
     "ISCTR",
+    "ISGYO",
     "ISMEN",
     "IZENR",
     "KAYSE",
@@ -1424,7 +1647,6 @@
     "DOHOL",
     "ECILC",
     "ECZYT",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENERY",
@@ -1443,6 +1665,7 @@
     "IPEKE",
     "ISCTR",
     "ISDMR",
+    "ISGYO",
     "ISMEN",
     "IZENR",
     "IZMDC",
@@ -1539,7 +1762,6 @@
     "DOHOL",
     "ECILC",
     "ECZYT",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -1560,6 +1782,7 @@
     "IPEKE",
     "ISCTR",
     "ISDMR",
+    "ISGYO",
     "ISMEN",
     "IZMDC",
     "KARSN",
@@ -1658,7 +1881,6 @@
     "DOHOL",
     "ECILC",
     "ECZYT",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -1678,6 +1900,7 @@
     "IPEKE",
     "ISCTR",
     "ISDMR",
+    "ISGYO",
     "ISMEN",
     "IZMDC",
     "KARSN",
@@ -1772,7 +1995,6 @@
     "DOAS",
     "DOHOL",
     "ECILC",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -1793,6 +2015,7 @@
     "IPEKE",
     "ISCTR",
     "ISDMR",
+    "ISGYO",
     "IZMDC",
     "KARSN",
     "KCAER",
@@ -1891,7 +2114,6 @@
     "DOAS",
     "DOHOL",
     "ECILC",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -1913,6 +2135,7 @@
     "ISCTR",
     "ISDMR",
     "ISFIN",
+    "ISGYO",
     "JANTS",
     "KARSN",
     "KCAER",
@@ -2009,7 +2232,6 @@
     "DOAS",
     "DOHOL",
     "ECILC",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -2031,6 +2253,7 @@
     "ISCTR",
     "ISDMR",
     "ISFIN",
+    "ISGYO",
     "ISMEN",
     "JANTS",
     "KARSN",
@@ -2127,7 +2350,6 @@
     "DOAS",
     "DOHOL",
     "ECILC",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -2150,6 +2372,7 @@
     "ISCTR",
     "ISDMR",
     "ISFIN",
+    "ISGYO",
     "ISMEN",
     "JANTS",
     "KARSN",
@@ -2243,7 +2466,6 @@
     "DOAS",
     "DOHOL",
     "ECILC",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -2266,6 +2488,7 @@
     "ISCTR",
     "ISDMR",
     "ISFIN",
+    "ISGYO",
     "ISMEN",
     "JANTS",
     "KARSN",
@@ -2361,7 +2584,6 @@
     "DOAS",
     "DOHOL",
     "ECILC",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -2383,6 +2605,7 @@
     "ISCTR",
     "ISDMR",
     "ISFIN",
+    "ISGYO",
     "ISMEN",
     "IZMDC",
     "KARSN",
@@ -2478,7 +2701,6 @@
     "DOAS",
     "DOHOL",
     "ECILC",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -2498,6 +2720,7 @@
     "ISCTR",
     "ISDMR",
     "ISFIN",
+    "ISGYO",
     "ISMEN",
     "IZMDC",
     "KARSN",
@@ -2593,7 +2816,6 @@
     "DOHOL",
     "ECILC",
     "ECZYT",
-    "EFOR",
     "EGEEN",
     "EGGUB",
     "EKGYO",
@@ -2618,6 +2840,7 @@
     "IPEKE",
     "ISCTR",
     "ISFIN",
+    "ISGYO",
     "ISMEN",
     "JANTS",
     "KARSN",
@@ -2679,7 +2902,7 @@
     "ARDYZ",
     "TMSN"
    ],
-   "kesinlik": "YAKLASIK"
+   "kesinlik": "DUYURU"
   },
   "2021Q2": {
    "bas": "2021-04-01",
@@ -2696,6 +2919,7 @@
     "ALKIM",
     "ARCLK",
     "ASELS",
+    "BAGFS",
     "BERA",
     "BIMAS",
     "BRISA",
@@ -2709,8 +2933,6 @@
     "DOAS",
     "DOHOL",
     "ECILC",
-    "ECZYT",
-    "EFOR",
     "EGEEN",
     "EGGUB",
     "EKGYO",
@@ -2733,6 +2955,7 @@
     "IPEKE",
     "ISCTR",
     "ISFIN",
+    "ISGYO",
     "ISMEN",
     "JANTS",
     "KARSN",
@@ -2790,7 +3013,9 @@
    "alinan_sayi": 11,
    "cikarilan_sayi": 11,
    "uyari": [],
-   "donem_ici": [],
+   "donem_ici": [
+    "2021-06-16: BAGFS cikti, ECZYT girdi [KAP 942442]"
+   ],
    "yedekler": [
     "ECZYT",
     "ARDYZ",
@@ -2818,6 +3043,7 @@
     "ARCLK",
     "ASELS",
     "AYGAZ",
+    "BAGFS",
     "BERA",
     "BIMAS",
     "BIZIM",
@@ -2831,8 +3057,6 @@
     "DOAS",
     "DOHOL",
     "ECILC",
-    "ECZYT",
-    "EFOR",
     "EGEEN",
     "EGGUB",
     "EKGYO",
@@ -2854,6 +3078,7 @@
     "ISCTR",
     "ISDMR",
     "ISFIN",
+    "ISGYO",
     "ISMEN",
     "KARSN",
     "KARTN",
@@ -2936,6 +3161,7 @@
     "ARDYZ",
     "ASELS",
     "AYGAZ",
+    "BAGFS",
     "BIMAS",
     "BIZIM",
     "BRISA",
@@ -2950,8 +3176,6 @@
     "DOCO",
     "DOHOL",
     "ECILC",
-    "ECZYT",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -2971,6 +3195,7 @@
     "ISCTR",
     "ISDMR",
     "ISFIN",
+    "ISGYO",
     "ISMEN",
     "KAREL",
     "KARTN",
@@ -3066,7 +3291,6 @@
     "DOCO",
     "DOHOL",
     "ECILC",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -3086,6 +3310,7 @@
     "ISCTR",
     "ISDMR",
     "ISFIN",
+    "ISGYO",
     "ISMEN",
     "KAREL",
     "KARSN",
@@ -3141,9 +3366,7 @@
    "alinan_sayi": 4,
    "cikarilan_sayi": 4,
    "uyari": [],
-   "donem_ici": [
-    "cikarim: BAGFS donem ici cikti, yerine ECZYT"
-   ],
+   "donem_ici": [],
    "yedekler": [
     "AKSGY",
     "SARKY",
@@ -3155,6 +3378,7 @@
    "bas": "2020-04-01",
    "boyut": 100,
    "uyeler": [
+    "ADANA",
     "AEFES",
     "AGHOL",
     "AKBNK",
@@ -3185,7 +3409,6 @@
     "DOHOL",
     "ECILC",
     "ECZYT",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -3204,6 +3427,7 @@
     "ISCTR",
     "ISDMR",
     "ISFIN",
+    "ISGYO",
     "ISMEN",
     "KAREL",
     "KARSN",
@@ -3226,7 +3450,6 @@
     "PGSUS",
     "RYGYO",
     "SAHOL",
-    "SARKY",
     "SASA",
     "SELEC",
     "SISE",
@@ -3260,7 +3483,9 @@
    "alinan_sayi": 5,
    "cikarilan_sayi": 5,
    "uyari": [],
-   "donem_ici": [],
+   "donem_ici": [
+    "2020-05-21: ADANA cikti, SARKY girdi [KAP 845949]"
+   ],
    "yedekler": [
     "SARKY",
     "KONYA",
@@ -3303,10 +3528,10 @@
     "DOHOL",
     "ECILC",
     "ECZYT",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
+    "ENKAI",
     "ERBOS",
     "EREGL",
     "FROTO",
@@ -3377,10 +3602,7 @@
    "alinan_sayi": 23,
    "cikarilan_sayi": 23,
    "uyari": [],
-   "donem_ici": [
-    "cikarim: ADANA donem ici cikti, yerine SARKY",
-    "cikarim: ISGYO donem ici cikti, yerine ENKAI (2021Q2 yedegi)"
-   ],
+   "donem_ici": [],
    "yedekler": [
     "BOLUC",
     "SARKY",
@@ -3417,10 +3639,10 @@
     "DOAS",
     "DOHOL",
     "ECILC",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
+    "ENKAI",
     "EREGL",
     "FENER",
     "FROTO",
@@ -3539,7 +3761,6 @@
     "DGKLB",
     "DOHOL",
     "ECILC",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -3598,6 +3819,7 @@
     "TCELL",
     "THYAO",
     "TKFEN",
+    "TMSN",
     "TOASO",
     "TRALT",
     "TRENJ",
@@ -3621,7 +3843,7 @@
    "cikarilan_sayi": 5,
    "uyari": [],
    "donem_ici": [
-    "cikarim: KONYA donem ici cikti, yerine TMSN (2021Q3 yedegi)"
+    "cikarim: KONYA donem ici cikti, yerine ENKAI (2021Q2 yedegi)"
    ],
    "yedekler": [
     "VESBE",
@@ -3657,7 +3879,6 @@
     "DGKLB",
     "DOHOL",
     "ECILC",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -3719,6 +3940,7 @@
     "TCELL",
     "THYAO",
     "TKFEN",
+    "TMSN",
     "TOASO",
     "TRALT",
     "TRENJ",
@@ -3779,7 +4001,6 @@
     "DOHOL",
     "ECILC",
     "ECZYT",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -3839,6 +4060,7 @@
     "TCELL",
     "THYAO",
     "TKFEN",
+    "TMSN",
     "TOASO",
     "TRALT",
     "TRENJ",
@@ -3899,7 +4121,6 @@
     "DOHOL",
     "ECILC",
     "ECZYT",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -3959,6 +4180,7 @@
     "TCELL",
     "THYAO",
     "TKFEN",
+    "TMSN",
     "TOASO",
     "TRALT",
     "TRENJ",
@@ -3987,7 +4209,7 @@
     "ADNAC",
     "TEKTU"
    ],
-   "kesinlik": "DUYURU"
+   "kesinlik": "YAKLASIK"
   },
   "2018Q3": {
    "bas": "2018-07-01",
@@ -4018,7 +4240,6 @@
     "DOAS",
     "DOHOL",
     "ECILC",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -4046,10 +4267,10 @@
     "ISDMR",
     "ISFIN",
     "ISGYO",
-    "ITTFH",
     "KARSN",
     "KARTN",
     "KCHOL",
+    "KIPA",
     "KORDS",
     "KRDMD",
     "MAVI",
@@ -4077,6 +4298,7 @@
     "TCELL",
     "THYAO",
     "TKFEN",
+    "TMSN",
     "TOASO",
     "TRALT",
     "TRCAS",
@@ -4098,7 +4320,9 @@
    "alinan_sayi": 6,
    "cikarilan_sayi": 6,
    "uyari": [],
-   "donem_ici": [],
+   "donem_ici": [
+    "2018-09-03: KIPA cikti, ITTFH girdi [KAP 705870]"
+   ],
    "yedekler": [
     "ITTFH",
     "ASUZU",
@@ -4141,7 +4365,6 @@
     "DOAS",
     "DOHOL",
     "ECILC",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -4169,6 +4392,7 @@
     "KARSN",
     "KARTN",
     "KCHOL",
+    "KIPA",
     "KORDS",
     "KRDMD",
     "MAVI",
@@ -4188,13 +4412,13 @@
     "SKBNK",
     "SNGYO",
     "SODA",
-    "SOKM",
     "TATGD",
     "TAVHL",
     "TCELL",
     "THYAO",
     "TKFEN",
     "TKNSA",
+    "TMSN",
     "TOASO",
     "TRALT",
     "TRCAS",
@@ -4218,7 +4442,7 @@
    "cikarilan_sayi": 5,
    "uyari": [],
    "donem_ici": [
-    "cikarim: DGATE donem ici cikti, yerine ITTFH (2018Q3 yedegi)"
+    "2018-05-24: DGATE cikti, SOKM girdi [KAP 685251]"
    ],
    "yedekler": [
     "GEREL",
@@ -4261,7 +4485,6 @@
     "DOAS",
     "DOHOL",
     "ECILC",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -4290,6 +4513,7 @@
     "KARSN",
     "KARTN",
     "KCHOL",
+    "KIPA",
     "KORDS",
     "KRDMD",
     "MAVI",
@@ -4309,13 +4533,13 @@
     "SKBNK",
     "SNGYO",
     "SODA",
-    "SOKM",
     "TATGD",
     "TAVHL",
     "TCELL",
     "THYAO",
     "TKFEN",
     "TKNSA",
+    "TMSN",
     "TOASO",
     "TRALT",
     "TRCAS",
@@ -4346,7 +4570,7 @@
     "AKFGY",
     "KATMR"
    ],
-   "kesinlik": "DUYURU"
+   "kesinlik": "YAKLASIK"
   },
   "2017Q4": {
    "bas": "2017-10-01",
@@ -4380,7 +4604,6 @@
     "DOAS",
     "DOHOL",
     "ECILC",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -4407,6 +4630,7 @@
     "KARSN",
     "KARTN",
     "KCHOL",
+    "KIPA",
     "KLGYO",
     "KONYA",
     "KORDS",
@@ -4416,6 +4640,7 @@
     "MGROS",
     "MPARK",
     "NETAS",
+    "NTTUR",
     "ODAS",
     "OTKAR",
     "PETKM",
@@ -4426,13 +4651,12 @@
     "SISE",
     "SKBNK",
     "SODA",
-    "SOKM",
     "TATGD",
     "TAVHL",
     "TCELL",
     "THYAO",
     "TKFEN",
-    "TKNSA",
+    "TMSN",
     "TOASO",
     "TRALT",
     "TRCAS",
@@ -4458,7 +4682,8 @@
    "cikarilan_sayi": 4,
    "uyari": [],
    "donem_ici": [
-    "cikarim: KLGYO donem ici cikti, yerine HURGZ"
+    "2017-10-20: NTTUR cikti, HURGZ girdi [KAP 636019]",
+    "cikarim: KLGYO donem ici cikti, yerine TKNSA (2018Q4 yedegi)"
    ],
    "yedekler": [
     "HURGZ",
@@ -4486,7 +4711,6 @@
     "ANACM",
     "ARCLK",
     "ASELS",
-    "AYGAZ",
     "BAGFS",
     "BANVT",
     "BIMAS",
@@ -4500,7 +4724,6 @@
     "DOAS",
     "DOHOL",
     "ECILC",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -4526,6 +4749,7 @@
     "KARSN",
     "KARTN",
     "KCHOL",
+    "KIPA",
     "KONYA",
     "KORDS",
     "KRDMD",
@@ -4536,6 +4760,7 @@
     "MGROS",
     "MPARK",
     "NETAS",
+    "NTTUR",
     "ODAS",
     "OTKAR",
     "PETKM",
@@ -4545,13 +4770,13 @@
     "SASA",
     "SISE",
     "SODA",
-    "SOKM",
     "TATGD",
     "TAVHL",
     "TCELL",
     "THYAO",
     "TKFEN",
     "TKNSA",
+    "TMSN",
     "TOASO",
     "TRALT",
     "TRCAS",
@@ -4578,7 +4803,9 @@
    "alinan_sayi": 5,
    "cikarilan_sayi": 5,
    "uyari": [],
-   "donem_ici": [],
+   "donem_ici": [
+    "cikarim: TKNSA donem ici cikti, yerine AYGAZ (2018Q4 yedegi)"
+   ],
    "yedekler": [
     "AKGRT",
     "KATMR",
@@ -4605,7 +4832,6 @@
     "ANACM",
     "ARCLK",
     "ASELS",
-    "AYGAZ",
     "BAGFS",
     "BANVT",
     "BIMAS",
@@ -4620,7 +4846,6 @@
     "DOCO",
     "DOHOL",
     "ECILC",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -4646,6 +4871,7 @@
     "KARSN",
     "KARTN",
     "KCHOL",
+    "KIPA",
     "KONYA",
     "KORDS",
     "KRDMD",
@@ -4655,6 +4881,7 @@
     "MGROS",
     "MPARK",
     "NETAS",
+    "NTTUR",
     "NUGYO",
     "ODAS",
     "OTKAR",
@@ -4667,12 +4894,12 @@
     "SELEC",
     "SISE",
     "SODA",
-    "SOKM",
     "TATGD",
     "TAVHL",
     "TCELL",
     "THYAO",
     "TKFEN",
+    "TMSN",
     "TOASO",
     "TRALT",
     "TRENJ",
@@ -4724,7 +4951,6 @@
     "ANACM",
     "ARCLK",
     "ASELS",
-    "AYGAZ",
     "BAGFS",
     "BIMAS",
     "BIZIM",
@@ -4741,7 +4967,6 @@
     "DOHOL",
     "ECILC",
     "ECZYT",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -4765,6 +4990,7 @@
     "KARSN",
     "KARTN",
     "KCHOL",
+    "KIPA",
     "KONYA",
     "KORDS",
     "KRDMD",
@@ -4774,6 +5000,7 @@
     "MGROS",
     "MPARK",
     "NETAS",
+    "NTTUR",
     "NUGYO",
     "ODAS",
     "OTKAR",
@@ -4785,12 +5012,12 @@
     "SELEC",
     "SISE",
     "SODA",
-    "SOKM",
     "TATGD",
     "TAVHL",
     "TCELL",
     "THYAO",
     "TKFEN",
+    "TMSN",
     "TOASO",
     "TRALT",
     "TRENJ",
@@ -4843,7 +5070,6 @@
     "ANACM",
     "ARCLK",
     "ASELS",
-    "AYGAZ",
     "BAGFS",
     "BIMAS",
     "BIZIM",
@@ -4859,7 +5085,6 @@
     "DOHOL",
     "ECILC",
     "ECZYT",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -4885,6 +5110,7 @@
     "KARSN",
     "KARTN",
     "KCHOL",
+    "KIPA",
     "KONYA",
     "KORDS",
     "KRDMD",
@@ -4894,6 +5120,7 @@
     "MGROS",
     "MPARK",
     "NETAS",
+    "NTTUR",
     "NUGYO",
     "ODAS",
     "OTKAR",
@@ -4904,12 +5131,12 @@
     "SISE",
     "SKBNK",
     "SODA",
-    "SOKM",
     "TATGD",
     "TAVHL",
     "TCELL",
     "THYAO",
     "TKFEN",
+    "TMSN",
     "TOASO",
     "TRALT",
     "TRCAS",
@@ -4963,7 +5190,6 @@
     "ANACM",
     "ARCLK",
     "ASELS",
-    "AYGAZ",
     "BAGFS",
     "BIMAS",
     "BIZIM",
@@ -4979,7 +5205,6 @@
     "DOHOL",
     "ECILC",
     "ECZYT",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -5003,6 +5228,7 @@
     "KARSN",
     "KARTN",
     "KCHOL",
+    "KIPA",
     "KONYA",
     "KORDS",
     "KRDMD",
@@ -5012,6 +5238,7 @@
     "MGROS",
     "MPARK",
     "NETAS",
+    "NTTUR",
     "NUGYO",
     "ODAS",
     "OTKAR",
@@ -5022,13 +5249,13 @@
     "SISE",
     "SKBNK",
     "SODA",
-    "SOKM",
     "TATGD",
     "TAVHL",
     "TCELL",
     "THYAO",
     "TKFEN",
     "TKNSA",
+    "TMSN",
     "TOASO",
     "TRALT",
     "TRCAS",
@@ -5084,7 +5311,6 @@
     "ARCLK",
     "ASELS",
     "AYEN",
-    "AYGAZ",
     "BAGFS",
     "BIMAS",
     "BIZIM",
@@ -5100,7 +5326,6 @@
     "DOHOL",
     "ECILC",
     "ECZYT",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -5125,6 +5350,7 @@
     "KARSN",
     "KARTN",
     "KCHOL",
+    "KIPA",
     "KONYA",
     "KORDS",
     "KRDMD",
@@ -5134,6 +5360,7 @@
     "MGROS",
     "MPARK",
     "NETAS",
+    "NTTUR",
     "ODAS",
     "OTKAR",
     "PETKM",
@@ -5143,13 +5370,13 @@
     "SISE",
     "SKBNK",
     "SODA",
-    "SOKM",
     "TATGD",
     "TAVHL",
     "TCELL",
     "THYAO",
     "TKFEN",
     "TKNSA",
+    "TMSN",
     "TOASO",
     "TRALT",
     "TRENJ",
@@ -5203,7 +5430,6 @@
     "ANACM",
     "ARCLK",
     "ASELS",
-    "AYGAZ",
     "BAGFS",
     "BIMAS",
     "BIZIM",
@@ -5219,7 +5445,6 @@
     "DOHOL",
     "ECILC",
     "ECZYT",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -5244,6 +5469,7 @@
     "KARSN",
     "KARTN",
     "KCHOL",
+    "KIPA",
     "KONYA",
     "KORDS",
     "KRDMD",
@@ -5253,6 +5479,7 @@
     "MGROS",
     "MPARK",
     "NETAS",
+    "NTTUR",
     "ODAS",
     "OTKAR",
     "PARSN",
@@ -5264,13 +5491,13 @@
     "SISE",
     "SNGYO",
     "SODA",
-    "SOKM",
     "TATGD",
     "TAVHL",
     "TCELL",
     "THYAO",
     "TKFEN",
     "TKNSA",
+    "TMSN",
     "TOASO",
     "TRALT",
     "TRENJ",
@@ -5325,12 +5552,12 @@
     "ARCLK",
     "ASELS",
     "AVISA",
-    "AYGAZ",
     "BAGFS",
     "BIMAS",
     "BIZIM",
     "BJKAS",
     "BRISA",
+    "BRSAN",
     "CCOLA",
     "CIMSA",
     "CLEBI",
@@ -5341,7 +5568,6 @@
     "DOHOL",
     "ECILC",
     "ECZYT",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -5376,6 +5602,7 @@
     "MPARK",
     "NETAS",
     "NTHOL",
+    "NTTUR",
     "ODAS",
     "OTKAR",
     "PETKM",
@@ -5385,13 +5612,13 @@
     "SAHOL",
     "SISE",
     "SODA",
-    "SOKM",
     "TATGD",
     "TAVHL",
     "TCELL",
     "THYAO",
     "TKFEN",
     "TKNSA",
+    "TMSN",
     "TOASO",
     "TRALT",
     "TRENJ",
@@ -5416,8 +5643,7 @@
    "cikarilan_sayi": 4,
    "uyari": [],
    "donem_ici": [
-    "cikarim: CRFSA donem ici cikti, yerine SNGYO (2017Q4 yedegi)",
-    "cikarim: KIPA donem ici cikti, yerine BRSAN (2017Q4 yedegi)"
+    "cikarim: CRFSA donem ici cikti, yerine SNGYO (2017Q4 yedegi)"
    ],
    "yedekler": [
     "IZMDC",
@@ -5447,12 +5673,12 @@
     "ARCLK",
     "ASELS",
     "AVISA",
-    "AYGAZ",
     "BAGFS",
     "BIMAS",
     "BIZIM",
     "BJKAS",
     "BRISA",
+    "BRSAN",
     "CCOLA",
     "CIMSA",
     "CLEBI",
@@ -5461,7 +5687,6 @@
     "DOHOL",
     "ECILC",
     "ECZYT",
-    "EFOR",
     "EGEEN",
     "EKGYO",
     "ENJSA",
@@ -5495,6 +5720,7 @@
     "MGROS",
     "MPARK",
     "NETAS",
+    "NTTUR",
     "ODAS",
     "OTKAR",
     "PETKM",
@@ -5505,7 +5731,6 @@
     "SASA",
     "SISE",
     "SODA",
-    "SOKM",
     "TATGD",
     "TAVHL",
     "TCELL",
@@ -5513,6 +5738,7 @@
     "THYAO",
     "TKFEN",
     "TKNSA",
+    "TMSN",
     "TOASO",
     "TRALT",
     "TRCAS",
