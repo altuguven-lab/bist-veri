@@ -1,0 +1,74 @@
+# PAKET83 OLCUMLERI (07.12.2026) - SALT OLCUM/GOSTERIM, emir uretmez, TAVSIYE DEGILDIR.
+#  1) alarm_etiket.py       : karne hukmune gore AKSIYON/IZLE/BILGI + SPK suzgeci sembolleri -> data/alarm_etiket.json
+#                             (Cloudflare kopru bu dosyayi 30 dakikada bir okuyup Telegram metnine etiket ekler)
+#  2) alarm_zamanlama.py    : tetikleme zamanlamasi teshisi (15 dk bar arsivi) -> data/alarm_zamanlama/
+#  3) oran_golge.py         : oran kurali ileri golge (ON_KAYIT_ORAN_GOLGE.md ONAYLANDI degilse yalniz "onay bekliyor" yazar)
+#  3b) aday_ileri.py      : aday sinyal ailesi ileri donem (A4, A2) + golge ATR stop (09.12 paket98)
+#  3c) cikis_ailesi.py    : ON_KAYIT_CIKIS IRE kohortu (09.12 paket100); ONAYLANDI degilse hicbir sey yapmaz
+#  4) fiyat_duzeltme_kontrol.py (Cumartesi ya da elle): KAP bedelsizleri <-> Yahoo serisi; KAP PDF orani -> bedelsiz_ek.json
+# Alarm Karnesi bittikten sonra calisir (workflow_run); schedule yedektir. Yalniz kendi ciktilarina yazar.
+name: Paket83 Olcum
+on:
+  workflow_run:
+    workflows: ["Alarm Karnesi"]
+    types: [completed]
+  schedule:
+    - cron: "10 17 * * 1-5"
+    - cron: "10 8 * * 6"
+  workflow_dispatch:
+    inputs:
+      fiyat_kontrol:
+        description: "Fiyat duzeltme kontrolunu de calistir (1/0)"
+        default: "1"
+permissions:
+  contents: write
+concurrency:
+  group: paket83-olcum
+  cancel-in-progress: false
+jobs:
+  olc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements/base.txt pypdf pdfplumber
+      - name: Alarm etiketi
+        run: python alarm_etiket.py
+      - name: Tetikleme zamanlamasi teshisi
+        run: python alarm_zamanlama.py
+      - name: Oran kurali ileri golge
+        run: python oran_golge.py
+      - name: Aday sinyaller ileri donem ve golge (09.12 paket98)
+        continue-on-error: true
+        run: python aday_ileri.py
+      - name: Cikis ailesi (yalniz onayliysa)
+        continue-on-error: true
+        run: python cikis_ailesi.py
+      - name: Fiyat duzeltme kontrolu (Cumartesi ya da elle)
+        if: github.event_name == 'workflow_dispatch' && inputs.fiyat_kontrol == '1' || github.event.schedule == '10 8 * * 6'
+        env:
+          FIYAT_SAGLAYICI: yfinance
+          KAP_PDF: "1"
+        run: python fiyat_duzeltme_kontrol.py
+      - name: Commit (yalniz kendi ciktilari)
+        if: always()
+        run: |
+          git config user.name "paket83-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/alarm_etiket.json data/alarm_etiket.md data/alarm_zamanlama data/oran_golge data/fiyat_kontrol 2>/dev/null || true
+          git add data/golge/kiyas.json data/golge/kiyas.md 2>/dev/null || true
+          git add data/cikis 2>/dev/null || true   # 09.12 paket100
+          git add data/aday_sinyaller/ileri.json data/aday_sinyaller/ileri.md data/aday_sinyaller/golge.json 2>/dev/null || true   # 08.12 paket92: yalniz rapor; ham golge arsivini kopru yazar
+          git diff --staged --quiet && exit 0
+          git commit -m "Paket83 olcum $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
+          for i in 1 2 3 4 5; do
+            if git push; then exit 0; fi
+            sleep $(( (RANDOM % 8) + 3 ))
+            git pull --rebase origin main
+          done
+          exit 1

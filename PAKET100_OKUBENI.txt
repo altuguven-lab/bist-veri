@@ -1,0 +1,12 @@
+PAKET100 (09.12.2026) - Cikis ailesi (IRE kohortu) olcum betigi. Salt olcum, tavsiye degildir.
+
+YUKLEME: zip'i ac; "config" ve "tests" KLASORLERINI (icindeki dosyalari degil) Add file > Upload files ekranina surukle.
+  Kok: cikis_ailesi.py, ON_KAYIT_CIKIS.md
+  config/arastirma_aileleri.yaml   (CIKIS satiri: deneme sayisi artik sonuc dosyasindan otomatik)
+  tests/test_paket100_cikis.py
+WORKFLOW (web editor): .github/workflows/paket83_olcum.yml <- paket83_olcum_yml.txt icerigini tamamen yapistir
+  (yeni adim: "Cikis ailesi (yalniz onayliysa)" + git add data/cikis).
+
+ONAY (yukleme ve workflow commit'inden SONRA, ayri commit):
+  ON_KAYIT_CIKIS.md 4. satir: "**Durum:** TASLAK. Onay icin ..." -> basini "**Durum:** ONAYLANDI." yap.
+  Commit: "ONAYLANDI: ON_KAYIT_CIKIS (IRE kohortu)". Ileri donem ertesi gun baslar.

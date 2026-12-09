@@ -40,6 +40,6 @@ aileler:
   # --- 07.12.2026 (paket83) ---
   - {id: ORAN_GOLGE, on_kayit: ON_KAYIT_ORAN_GOLGE.md, bekleyen: 1, not: "yeni soru degil; ORAN_KURALI modelinin canli golge kapisi (>= 120 islem gunu); TASLAK, onay Altug'da"}
   - {id: ADAY, on_kayit: ON_KAYIT_ADAY_SINYALLER.md, deneme: 3, bekleyen: 2, hukum: {A1: KENAR_YOK, A3: TERS, A4: TARIHSEL_TEYIT}, not: "09.12 tarihsel (2019-2026 dis orneklem): A1 ve A3 kapandi (kural 6). Ileri 10.12 basladi: A4 ATR stop ve A2 buyukluk, 25 donem (aday_ileri.py). Aile ici z 2,24; global z 3,37"}
-  - {id: CIKIS, on_kayit: ON_KAYIT_CIKIS.md, deneme: 0, not: "TASLAK (08.12: H10D yuvasi bosaldi, onay Altug da). Yeni kurallar + IRE kohortu (ACIL_CIK, POZ_AZALT, IC_STOP) ayri olculur"}
+  - {id: CIKIS, on_kayit: ON_KAYIT_CIKIS.md, bekleyen: 3, not: "TASLAK (yuva 2; onay Altug da). 09.12 paket100: cikis_ailesi.py yazildi; IRE kohortu 3 deneme, hukumler data/cikis/deneme_kaydi.json dan otomatik. Yeni kurallar + IRE kohortu (ACIL_CIK, POZ_AZALT, IC_STOP) ayri olculur"}
   # --- 09.12.2026 (paket99) ---
   - {id: LIKIDITE, on_kayit: ON_KAYIT_LIKIDITE.md, bekleyen: 1, not: "TASLAK (onay Altug da; kural 1 dorduncu yuva 09.12b). Bilesik likidite rejimi x P1 (L1): tarihsel 2016-07.. kesif bir kez + ileri >= 120 gun. 1 bilesik + 8 tekil bilesen (bilgi) = 9 deneme; sayi data/likidite/deneme_kaydi.json dan otomatik okunur (calismadan once 0)"}

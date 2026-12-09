@@ -1,8 +1,8 @@
 # ÖN KAYIT: Satış/çıkış ailesi (TASLAK — yuva bekliyor)
 
 **Kayıt tarihi:** Bu satırın ONAYLANDI olarak `main`'e commit edildiği commit'in tarihi. Taslak 07.12.2026'da yazıldı (paket83).
-**Uygulayan betik:** henüz yok (onaydan önce yazılır; taslak yalnız ölçüt seçimini sabitler).
-**Durum:** TASLAK. `ARASTIRMA_CERCEVESI.md` kural 1 gereği iki açık soru yuvası doluyken (PORTFOY_KIYAS, H10D) açılmaz. Yuva boşalınca Altuğ onaylar; onay commit'inin tarihi kayıt tarihidir.
+**Uygulayan betik:** `cikis_ailesi.py` (09.12 paket100; onaydan önce yazıldı). Betik bu dosyanın SHA-256'sını sonuca yazar.
+**Durum:** TASLAK. Onay için bu satırın başı `**Durum:** ONAYLANDI.` yapılıp `main`'e commit edilir. `ARASTIRMA_CERCEVESI.md` kural 1 gereği iki açık soru yuvası doluyken (PORTFOY_KIYAS, H10D) açılmaz. Yuva boşalınca Altuğ onaylar; onay commit'inin tarihi kayıt tarihidir.
 **08.12 (paket91):** H10D kapandı (Aşama 1 H10d ve H10e KENAR_YOK; ön kayıt satır 55). Yuva boştur; bu taslak Altuğ'un ONAYLANDI commit'iyle açılabilir. Aşağıya "IRE kohortu" bölümü eklendi (onaydan önce, ileri veri görülmeden).
 
 Bu belge salt ölçüm tasarımıdır. Yatırım tavsiyesi değildir. Pine koduna dokunmaz.
@@ -93,3 +93,20 @@ Bu bölüm yeni kural değildir; canlıda zaten gönderilen üç çıkış alarm
 - **Alan uyarısı:** `stop0` IC_STOP olayında simüle dolum fiyatıdır; fiyat olarak kullanılmaz. Fiyat yalnız intraday15 arşivinden alınır.
 - **Öldürme:** TERS ya da KENAR_YOK alan alarm, AKSIYON etiketinde "çıkış" olarak kullanılmaz (kural 6); model kartında "devreden çıkarıldı" yazılır.
 - **Uygulayan betik:** `cikis_ailesi.py` (onaydan sonra, ilk ileri olaydan önce yazılır; sha256 bu dosyaya bağlanır).
+
+## Uygulama ayrıntıları (09.12.2026, paket100; onaydan önce, ileri veri görülmeden)
+
+Bu bölüm yukarıdaki kuralları değiştirmez; betiğin belirsiz kalan yerlerde ne yaptığını sabitler.
+
+- **Kapsam bu onayda:** yalnız IRE kohortu (ACIL_CIK, POZ_AZALT, IC_STOP; 3 deneme). "Kapsam" bölümündeki yeni kurallar (tez bozulması, zaman stopu, göreli güç) somut tanım içermediği için bu onaya girmez; ayrı bir ek ile, kendi deneme sayısıyla açılır.
+- **İşlem yapılabilir bar:** hacmi sıfırdan büyük 15 dk bar. Saatler TR, bar başlangıcıdır. "Karar anından sonra açılan" = başlangıcı karar dakikasından büyük ilk bar.
+- **Hafta sonu ya da tatilde gelen alarm:** sonraki ilk işlem gününün ilk barı (plaseboda da aynı: seans başı).
+- **Olay barı (iyimser giriş için):** `eventId` içindeki bar zamanı; yoksa karar anının 15 dakikalık dilimi.
+- **Günün tamamlanması:** TR 18:30'dan önce o günün arşivi kullanılmaz.
+- **Nakit getirisi:** politika faizi (`geriye_p3.faiz_kararlari`), karar ertesi gün yürürlükte, takvim günü / 365, günlük bileşik.
+- **Plasebo p:** her olayın kendi plasebo değerlerinden rastgele biri seçilir ve olaylar arası ortalama alınır; bu 10.000 kez tekrarlanır (tohum 91). p = (plasebo ortalaması ≥ gerçek ortalama sayısı + 1) / 10.001.
+- **Hafta blok bootstrap:** ISO haftaları yerine konarak yeniden örneklenir; %95 aralığın alt sınırı GEÇTİ şartındaki "alt sınır"dır.
+- **Plasebo verisi eksikse:** olayın plasebo günlerinden birinin ya da olay gününün 15 dk verisi yoksa olay bayraklanır ve olay ile bütün plasebo günleri ertesi seans açılışından ölçülür.
+- **G kohortu:** `data/portfoy.json` açık pozisyonlarında giriş tarihi alarmdan önce olan; ya da kapanan pozisyonlarda giriş tarihi bilinen, giriş ≤ alarm < çıkış olan sembol. Giriş tarihi yoksa olay G'ye girmez.
+- **Sektör ölçütü (ikincil):** resmi sektör haritasında (`sektor_resmi.py`) aynı sektördeki diğer payların 15 dk arşivindeki eş ağırlıklı getirisi; en az 3 pay yoksa boş.
+- **Ek raporlar (Aşama 2):** çarpıklık, olay değerlerinin zaman sıralı kümülatif toplamındaki en büyük geri çekilme, en kötü olay, sürüm kırılımı, `poz_kaynak` dağılımı.
