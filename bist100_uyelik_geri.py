@@ -83,6 +83,14 @@ def ceyrek_bul(d):
     return None
 
 
+SIRA_AD = {1: "birinci", 2: "ikinci", 3: "ucuncu", 4: "dorduncu"}
+
+
+def aday_sluglar(q):
+    return [f"{q[:4]}-yili-{SIRA_AD[int(q[-1])]}-uc-aylik-donemi-icin-bist-pay-endeksleri-kapsaminda-yer-alacak-paylar-belirlenmistir",
+            "bist-pay-endeksleri-donemsel-degisiklikleri"]
+
+
 def ceyrek_bas(q):
     y, n = int(q[:4]), int(q[-1])
     return dt.date(y, 3 * (n - 1) + 1, 1)
@@ -99,64 +107,100 @@ def sonraki(q):
 
 
 # ------------------------------------------------------------------ duyuru ayristirma
-class Tablolar(HTMLParser):
-    """Sayfadaki metin ve tablolari sirayla toplar: [('metin', str) | ('tablo', [[hucre,...],...])]."""
+class Satirlar(HTMLParser):
+    """Belgeyi sirali olaylara cevirir: ('metin', str) tablo disi metin; ('satir', [hucre...]) her <tr> (ic ice tablolar dahil).
+    colspan kadar bos hucre eklenir (sutun konumu korunur)."""
 
     def __init__(self):
         super().__init__()
-        self.olay, self.tablo, self.satir, self.hucre, self.derin = [], None, None, None, 0
+        self.olay, self.yigin, self.hucre, self.kapsam = [], [], None, 1
 
     def handle_starttag(self, tag, attrs):
-        if tag == "table":
-            self.derin += 1
-            if self.derin == 1:
-                self.tablo = []
-        elif tag == "tr" and self.tablo is not None:
-            self.satir = []
-        elif tag in ("td", "th") and self.satir is not None:
+        if tag == "tr":
+            self.yigin.append([])
+        elif tag in ("td", "th") and self.yigin:
             self.hucre = []
+            try:
+                self.kapsam = max(1, int(dict(attrs).get("colspan") or 1))
+            except ValueError:
+                self.kapsam = 1
 
     def handle_endtag(self, tag):
-        if tag in ("td", "th") and self.hucre is not None and self.satir is not None:
-            self.satir.append(" ".join("".join(self.hucre).split()))
+        if tag in ("td", "th") and self.hucre is not None and self.yigin:
+            self.yigin[-1].append(" ".join("".join(self.hucre).split()))
+            self.yigin[-1].extend([""] * (self.kapsam - 1))
             self.hucre = None
-        elif tag == "tr" and self.satir is not None and self.tablo is not None:
-            self.tablo.append(self.satir)
-            self.satir = None
-        elif tag == "table":
-            self.derin -= 1
-            if self.derin == 0 and self.tablo is not None:
-                self.olay.append(("tablo", self.tablo))
-                self.tablo = None
+        elif tag == "tr" and self.yigin:
+            r = self.yigin.pop()
+            if any(r):
+                self.olay.append(("satir", r))
 
     def handle_data(self, data):
         if self.hucre is not None:
+            if _baslik(data):                              # hucre icindeki endeks basligi (ic ice tablo duzeni, 2021-22)
+                self.olay.append(("metin", " ".join(data.split())))
+                return
             self.hucre.append(data)
-        elif self.tablo is None and data.strip():
+        elif not self.yigin and data.strip():
             self.olay.append(("metin", " ".join(data.split())))
 
 
+BASLIK = re.compile(r"^BIST[ A-Z0-9ÇĞİÖŞÜ]*ENDEKS[İI]$")
+
+
+def _baslik(x):
+    x = " ".join(x.upper().replace("İ", "I").split())
+    return x if BASLIK.match(x) else None
+
+
 def bist100_degisiklik(html):
-    """(alinan, cikarilan, yedek) kumeleri ya da None. Basligi tam 'BIST 100 ENDEKSİ' olan tablo."""
-    p = Tablolar()
+    """(alinan, cikarilan, yedek) kumeleri ya da None. 'BIST 100 ENDEKSI' basligi (tablo disi metin ya da tablo satiri)
+    altindaki satirlar; kodlar baslik satirindaki ALINACAK/CIKARILACAK/YEDEK sutun konumlarina gore gruplanir."""
+    p = Satirlar()
     p.feed(html)
-    son_baslik = ""
+    aktif, konum, bulundu, donem_metni, ilk_baslik_gorulmedi = None, None, False, False, True
+    al, cik, yed = set(), set(), set()
     for tur, x in p.olay:
-        if tur == "metin":
-            if "ENDEKS" in x.upper():
-                son_baslik = x.upper().replace("İ", "I")
+        hucreler = [x] if tur == "metin" else x
+        dolu = [h for h in hucreler if h]
+        if tur == "metin" and "DÖNEMİ DEĞİŞİKLİKLERİ" in x.upper().replace("i", "İ"):
+            donem_metni = True
+        b = _baslik(dolu[0]) if len(dolu) == 1 else None
+        if b and b != "BIST PAY ENDEKSLERI":
+            if bulundu and aktif == "BIST 100 ENDEKSI" and b != aktif:
+                break                                                  # BIST 100 bolumu bitti
+            aktif, konum, ilk_baslik_gorulmedi = b, None, False
             continue
-        if re.fullmatch(r"BIST 100 ENDEKSI", son_baslik.strip()):
-            al, cik, yed = set(), set(), set()
-            for satir in x:
-                hucreler = [h for h in satir]
-                if any("ALINACAK" in h.upper() for h in hucreler):
-                    continue
-                for j, grup in ((1, al), (4, cik), (7, yed)):
-                    if j < len(hucreler) and KOD.match(hucreler[j] or ""):
-                        grup.add(hucreler[j])
-            return al, cik, yed
-    return None
+        if tur != "satir":
+            continue
+        if any("ALINACAK" in h.upper() for h in x):
+            if bulundu and aktif == "BIST 100 ENDEKSI":
+                break                          # ic ice duzende sonraki endeksin basligi yok; ikinci baslik satiri = yeni bolum
+            # 2019-2020 duzeni: ilk tablo basliksiz ve giris metni "BIST 100, BIST 50 ve BIST 30" sirasini veriyor -> BIST 100 varsayilir
+            if aktif is None and ilk_baslik_gorulmedi and donem_metni:
+                aktif = "BIST 100 ENDEKSI"
+                VARSAYIM.append("ilk basliksiz tablo BIST 100 sayildi")
+            konum = [k for k, h in enumerate(x) if any(w in h.upper() for w in ("ALINACAK", "IKARILACAK", "YEDEK"))]
+            continue
+        if aktif != "BIST 100 ENDEKSI" or not konum or len(konum) < 2:
+            continue
+        if konum == list(range(len(konum))) and len(x) >= 3 * len(konum):
+            konum = [3 * n for n in range(len(konum))]                 # colspan'siz baslik satiri: her grup 3 sutun
+        onceki_dolu = None
+        for k, h in enumerate(x):
+            if h and re.fullmatch(r"[A-Z0-9]+(?:\.[A-Z0-9]+)+\.?", h):
+                h = h.replace(".", "")                                   # "A.V.O.D" -> AVOD (2019Q3)
+            if h and KOD.match(h) and not h.isdigit() and onceki_dolu is not None and re.fullmatch(r"\d+\.?", onceki_dolu):
+                g = max((n for n, kk in enumerate(konum) if kk <= k), default=None)
+                if g is not None and g < 3:
+                    (al, cik, yed)[g].add(h)
+                    bulundu = True
+            if h:
+                onceki_dolu = h
+    return (al, cik, yed) if bulundu else None
+
+
+VARSAYIM = []
 
 
 def capa(kok="data/arsiv/endeks_agirlik"):
@@ -240,24 +284,30 @@ def main():
         q = ceyrek_bul(d)
         if q:
             ceyrekler[q] = d                                           # ayni ceyrege birden cok duyuru: en son tarihli
-    degisiklik, kaynak, hatalar = {}, {}, []
+    degisiklik, kaynak, hatalar, varsayim = {}, {}, [], {}
     for q, d in sorted(ceyrekler.items()):
         adaylar = []
         m = re.search(r"/duyuru/(\d+)/", d["url"])
         if "borsaistanbul.com" in d["url"] and m:
             adaylar.append((int(m.group(1)), d["url"].replace("http://", "https://")))
         for i in BIST_ADAY.get(q, []):
-            adaylar.append((i, f"https://www.borsaistanbul.com/duyuru/{i}"))
+            for slug in aday_sluglar(q):                                 # slugsuz adres 404 veriyor (09.12 ilk kosu)
+                adaylar.append((i, f"https://www.borsaistanbul.com/duyuru/{i}/{slug}"))
         sonuc = None
-        for i, u in adaylar:
-            h, e = indir(u, f"duyuru_{i}")
+        denemeler = []
+        for n, (i, u) in enumerate(adaylar):
+            h, e = indir(u, f"duyuru_{i}" if n == 0 and "borsaistanbul.com" in d["url"] else f"duyuru_{i}_{u.rsplit('/', 1)[-1][:12]}")
+            denemeler.append(f"{i}:{'ok' if h else e}")
             if h:
+                VARSAYIM.clear()
                 sonuc = bist100_degisiklik(h)
+                if sonuc and VARSAYIM:
+                    varsayim[q] = list(VARSAYIM)
                 if sonuc:
                     kaynak[q] = i
                     break
         if not sonuc:
-            hatalar.append(f"{q} ({d['tarih']}, {d['url'][:80]}): BIST 100 tablosu bulunamadi")
+            hatalar.append(f"{q} ({d['tarih']}, {d['url'][:80]}): BIST 100 tablosu bulunamadi [{', '.join(denemeler)}]")
             continue
         degisiklik[q] = (sonuc[0], sonuc[1])
     (vt, ds), cu = capa()
@@ -276,7 +326,8 @@ def main():
          "ilk": min(M), "son": son, "hatalar": hatalar, "config_karsilastirma": kars,
          "donemler": {q: {"bas": ceyrek_bas(q).isoformat(), "boyut": len(v), "uyeler": sorted(v), "kaynak_id": kaynak.get(q),
                           "alinan_sayi": len(degisiklik[q][0]) if q in degisiklik else None,
-                          "cikarilan_sayi": len(degisiklik[q][1]) if q in degisiklik else None, "uyari": uyari.get(q, [])}
+                          "cikarilan_sayi": len(degisiklik[q][1]) if q in degisiklik else None,
+                          "uyari": uyari.get(q, []) + varsayim.get(q, [])}
                       for q, v in M.items()}}
     os.makedirs(CIKTI, exist_ok=True)
     json.dump(s, open(f"{CIKTI}/bist100.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)

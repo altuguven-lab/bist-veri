@@ -46,3 +46,20 @@ def test_kur_geri_ve_ileri():
     assert not u
     M2, u2 = b.kur({"2026Q4": ({"YOK"}, set())}, "2026Q4", capa)
     assert any("alinan YOK" in x for x in u2["2026Q4"])
+
+
+def test_ic_ice_ve_basliksiz_duzenler():
+    ic_ice = """<p>BIST PAY ENDEKSLERİ 01/04/2022-30/06/2022 DÖNEMİ DEĞİŞİKLİKLERİ</p><table><tr><td>BIST 100 ENDEKSİ<table>
+    <tr><td>ALINACAK PAYLAR</td><td>ÇIKARILACAK PAYLAR</td><td>YEDEK PAYLAR</td></tr>
+    <tr><td>1</td><td>ARASE</td><td>DOGU ARAS</td><td>1</td><td>ADESE</td><td>ADESE</td><td>1</td><td>TUKAS</td><td>TUKAS</td></tr>
+    <tr><td>ALINACAK PAYLAR</td><td>ÇIKARILACAK PAYLAR</td><td>YEDEK PAYLAR</td></tr>
+    <tr><td>1</td><td>EGEEN</td><td>EGE</td><td>1</td><td>BRYAT</td><td>BORUSAN</td><td>1</td><td>DOAS</td><td>DOGUS</td></tr></table></td></tr></table>"""
+    al, cik, yed = b.bist100_degisiklik(ic_ice)
+    assert al == {"ARASE"} and cik == {"ADESE"} and yed == {"TUKAS"}
+    basliksiz = """<p>01/10/2019 - 31/12/2019 DÖNEMİ DEĞİŞİKLİKLERİ</p><table>
+    <tr><td>ALINACAK PAYLAR</td><td>ÇIKARILACAK PAYLAR</td><td>YEDEK PAYLAR</td></tr>
+    <tr><td>1.</td><td>A.V.O.D</td><td>AVOD GIDA</td><td>1.</td><td>GENTS</td><td>GENTAS</td><td>1.</td><td>IHEVA</td><td>IHLAS</td></tr></table>
+    <p>BIST 50 ENDEKSİ</p><table><tr><td>ALINACAK PAYLAR</td></tr><tr><td>1.</td><td>KORDS</td><td>K</td></tr></table>"""
+    b.VARSAYIM.clear()
+    al, cik, _ = b.bist100_degisiklik(basliksiz)
+    assert al == {"AVOD"} and cik == {"GENTS"} and b.VARSAYIM
