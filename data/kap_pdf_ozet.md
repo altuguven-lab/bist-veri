@@ -1,11 +1,14 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-09 09:03 TR · durum OK · seçilen 27 · yeni 0 · hata 0
+Üretim: 2026-12-09 12:57 TR · durum OK · seçilen 30 · yeni 3 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 09.12.2026 09:35:15 | KRDMA,KRDMB,KRDMD | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1709020) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 09.12.2026 09:09:18 | ISMEN,IYM | [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1709008) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 09.12.2026 09:05:59 | TCELL | [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1709006) | brut_kar_payi_tl=4, baz_fiyat_tl=77,55, tur=kar_payi · TCELL.E Pay Başına Brüt Temettü: 4 TL Teorik Fiyat: 77,55 TL (Teorik fiyat, fiyat adımına yuvarlanmamıştır.) BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu | OK |
 | 08.12.2026 19:40:09 | HEKTS | [Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bi](https://www.kap.org.tr/tr/Bildirim/1708956) | tur=bedelli_sermaye_artirimi · Tahsisli sermaye artırımı kapsamında Şirketimiz esas sözleşmesinin "Sermaye" başlıklı 7. maddesinin tadil edilmesi için uygun görüş alınmak üzere 23.10.2026 tarihinde Sermaye Piyasası Kurul | OK |
 | 08.12.2026 18:14:12 | TRENJ | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708868) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 08.12.2026 18:10:54 | GARAN,TGB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708860) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
@@ -63,6 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 01.12.2026 19:31:14 | ZOREN | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1704884) | Uluslararası derecelendirme kuruluşu Fitch Ratings tarafından yapılan son değerlendirme sonucunda, Zorlu Enerji Elektrik Üretim A.Ş.'nin IDR notu kupon ödemesinin ertelenmesine yönelik Eurobond sahipleriyle yürütülen muv | OK |
 | 01.12.2026 19:04:54 | KCHOL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704870) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 01.12.2026 18:52:30 | KCHOL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704852) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 01.12.2026 18:30:01 | GWIND | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704834) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 01.12.2026 18:15:15 | ARCLK | [Finansal Duran Varlık Satışı](https://www.kap.org.tr/tr/Bildirim/1704817) | tur=birlesme_bolunme · 21 Nisan 2026 tarihli özel durum açıklamamızda, Şirketimizin sahibi olduğu Arçelik Hitachi Home Appliances B.V.'nin (" Arçelik Hitachi") sermayesinin %60'ını temsil eden payların, Arçelik Hitachi'n | OK |
-| 01.12.2026 17:32:06 | KRDMA,KRDMB,KRDMD,CATES | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704681) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
