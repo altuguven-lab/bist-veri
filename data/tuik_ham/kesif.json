@@ -1,10 +1,13 @@
 {
- "tarih": "2026-12-09T00:52:44.984438+00:00",
+ "tarih": "2026-12-09T05:22:28.817810+00:00",
  "kesif": [
   {
    "url": "https://veriportali.tuik.gov.tr/",
-   "durum": "HATA",
-   "hata": "The read operation timed out"
+   "durum": 200,
+   "son_url": "https://veriportali.tuik.gov.tr/",
+   "tur": "text/html",
+   "boyut": 3692,
+   "baglantilar": []
   },
   {
    "url": "https://data.tuik.gov.tr/",
@@ -16,7 +19,7 @@
    "durum": 200,
    "son_url": "https://www.tuik.gov.tr/",
    "tur": "text/html",
-   "boyut": 432177,
+   "boyut": 432133,
    "baglantilar": [
     {
      "url": "https://www.tuik.gov.tr/Kurumsal/Haber_Bulteni_Hazirlama_El_Kitabi",
@@ -82,9 +85,9 @@
    "json_adresleri": [
     "https://veriportali.tuik.gov.tr/config.json",
     "https://giris.tuik.gov.tr/realms/web/.well-known/openid-configuration",
-    "https://veriportali.tuik.gov.tr/api/tr/indicators",
+    "https://veriportali.tuik.gov.tr/api/tr/data/autocomplete?text=",
     "https://veriportali.tuik.gov.tr/api/tr/press/latest",
-    "https://veriportali.tuik.gov.tr/api/tr/data/autocomplete?text="
+    "https://veriportali.tuik.gov.tr/api/tr/indicators"
    ],
    "olay": 26
   },
