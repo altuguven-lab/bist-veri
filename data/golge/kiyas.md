@@ -1,3 +1,42 @@
 # V163.2 - V163.3 golge kiyasi
 
-Durum: ORTAK_SEANS_YOK. Iki tarafta da GUNLUK_OZET olan (sembol, seans) yok; golge alarmlari kuruldu mu?
+Durum: ORTAK_SEANS_YOK. Henuz ortak tam seans yok (kurulum gunu sayilmaz; ilk tam seans kurulumun ertesi islem gunu).
+
+- Son tamamlanmis seans: 2026-12-08
+- Kurulu (32): AEFES, AKBNK, ALARK, ASELS, ASTOR, BIMAS, EKGYO, ENJSA, ENKAI, EREGL, FROTO, GARAN, HALKB, ISCTR, KCHOL, MGROS, OTKAR, PETKM, PGSUS, SAHOL, SISE, TAVHL, TCELL, THYAO, TOASO, TRALT, TRMET, TTKOM, TUPRS, ULKER, VAKBN, YKBNK
+- Kurulmayan (0): -
+
+| Sembol | ilk golge kaydi | ilk tam seans |
+|---|---|---|
+| AEFES | 2026-12-09 | 2026-12-10 |
+| AKBNK | 2026-12-08 | 2026-12-09 |
+| ALARK | 2026-12-09 | 2026-12-10 |
+| ASELS | 2026-12-08 | 2026-12-09 |
+| ASTOR | 2026-12-09 | 2026-12-10 |
+| BIMAS | 2026-12-08 | 2026-12-09 |
+| EKGYO | 2026-12-09 | 2026-12-10 |
+| ENJSA | 2026-12-09 | 2026-12-10 |
+| ENKAI | 2026-12-09 | 2026-12-10 |
+| EREGL | 2026-12-09 | 2026-12-10 |
+| FROTO | 2026-12-09 | 2026-12-10 |
+| GARAN | 2026-12-09 | 2026-12-10 |
+| HALKB | 2026-12-09 | 2026-12-10 |
+| ISCTR | 2026-12-09 | 2026-12-10 |
+| KCHOL | 2026-12-08 | 2026-12-09 |
+| MGROS | 2026-12-09 | 2026-12-10 |
+| OTKAR | 2026-12-09 | 2026-12-10 |
+| PETKM | 2026-12-09 | 2026-12-10 |
+| PGSUS | 2026-12-09 | 2026-12-10 |
+| SAHOL | 2026-12-09 | 2026-12-10 |
+| SISE | 2026-12-09 | 2026-12-10 |
+| TAVHL | 2026-12-09 | 2026-12-10 |
+| TCELL | 2026-12-09 | 2026-12-10 |
+| THYAO | 2026-12-08 | 2026-12-09 |
+| TOASO | 2026-12-09 | 2026-12-10 |
+| TRALT | 2026-12-09 | 2026-12-10 |
+| TRMET | 2026-12-09 | 2026-12-10 |
+| TTKOM | 2026-12-09 | 2026-12-10 |
+| TUPRS | 2026-12-09 | 2026-12-10 |
+| ULKER | 2026-12-09 | 2026-12-10 |
+| VAKBN | 2026-12-09 | 2026-12-10 |
+| YKBNK | 2026-12-08 | 2026-12-09 |
