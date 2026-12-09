@@ -153,13 +153,13 @@ def _baslik(x):
     return x if BASLIK.match(x) else None
 
 
-def bist100_degisiklik(html):
-    """(alinan, cikarilan, yedek) kumeleri ya da None. 'BIST 100 ENDEKSI' basligi (tablo disi metin ya da tablo satiri)
-    altindaki satirlar; kodlar baslik satirindaki ALINACAK/CIKARILACAK/YEDEK sutun konumlarina gore gruplanir."""
+def bist100_ayrinti(html):
+    """{'al': set, 'cik': set, 'yedek': [sirali], 'adlar': {kod: ad}} ya da None. 'BIST 100 ENDEKSI' basligi (tablo disi metin
+    ya da tablo satiri) altindaki satirlar; kodlar baslik satirindaki ALINACAK/CIKARILACAK/YEDEK sutun etiketlerine gore gruplanir."""
     p = Satirlar()
     p.feed(html)
     aktif, konum, bulundu, donem_metni, ilk_baslik_gorulmedi = None, None, False, False, True
-    al, cik, yed = set(), set(), set()
+    al, cik, yed, adlar = set(), set(), [], {}
     for tur, x in p.olay:
         hucreler = [x] if tur == "metin" else x
         dolu = [h for h in hucreler if h]
@@ -173,34 +173,53 @@ def bist100_degisiklik(html):
             continue
         if tur != "satir":
             continue
-        if any("ALINACAK" in h.upper() for h in x):
+        if any("ALINACAK" in h.upper() or "IKARILACAK" in h.upper() for h in x):
             if bulundu and aktif == "BIST 100 ENDEKSI":
                 break                          # ic ice duzende sonraki endeksin basligi yok; ikinci baslik satiri = yeni bolum
             # 2019-2020 duzeni: ilk tablo basliksiz ve giris metni "BIST 100, BIST 50 ve BIST 30" sirasini veriyor -> BIST 100 varsayilir
             if aktif is None and ilk_baslik_gorulmedi and donem_metni:
                 aktif = "BIST 100 ENDEKSI"
                 VARSAYIM.append("ilk basliksiz tablo BIST 100 sayildi")
-            konum = [k for k, h in enumerate(x) if any(w in h.upper() for w in ("ALINACAK", "IKARILACAK", "YEDEK"))]
+            konum = [(k, 0 if "ALINACAK" in h.upper() else 1 if "IKARILACAK" in h.upper() else 2)
+                     for k, h in enumerate(x) if any(w in h.upper() for w in ("ALINACAK", "IKARILACAK", "YEDEK"))]
             continue
-        if aktif != "BIST 100 ENDEKSI" or not konum or len(konum) < 2:
+        if aktif != "BIST 100 ENDEKSI" or not konum:
             continue
-        if konum == list(range(len(konum))) and len(x) >= 3 * len(konum):
-            konum = [3 * n for n in range(len(konum))]                 # colspan'siz baslik satiri: her grup 3 sutun
-        onceki_dolu = None
+        kon = konum
+        if [k for k, _ in kon] == list(range(len(kon))) and len(x) >= 3 * len(kon):
+            kon = [(3 * n, g) for n, (_, g) in enumerate(kon)]           # colspan'siz baslik satiri: her grup 3 sutun
+        onceki_dolu, son_kod = None, None
         for k, h in enumerate(x):
             if h and re.fullmatch(r"[A-Z0-9]+(?:\.[A-Z0-9]+)+\.?", h):
                 h = h.replace(".", "")                                   # "A.V.O.D" -> AVOD (2019Q3)
             if h and KOD.match(h) and not h.isdigit() and onceki_dolu is not None and re.fullmatch(r"\d+\.?", onceki_dolu):
-                g = max((n for n, kk in enumerate(konum) if kk <= k), default=None)
-                if g is not None and g < 3:
-                    (al, cik, yed)[g].add(h)
+                g = max(((kk, gg) for kk, gg in kon if kk <= k), default=(None, None))[1]
+                if g is not None:
+                    if g == 2:
+                        if h not in yed:
+                            yed.append(h)
+                    else:
+                        (al, cik)[g].add(h)
                     bulundu = True
+                    son_kod = h
+                    onceki_dolu = h
+                    continue
+            if h and son_kod and not re.fullmatch(r"\d+\.?", h):
+                adlar.setdefault(son_kod, h)                            # kodun ardindaki ilk dolu hucre = sirket adi
+                son_kod = None
             if h:
                 onceki_dolu = h
-    return (al, cik, yed) if bulundu else None
+    return {"al": al, "cik": cik, "yedek": yed, "adlar": adlar} if bulundu else None
+
+
+def bist100_degisiklik(html):
+    """Geri uyumluluk: (alinan, cikarilan, yedek kumesi) ya da None."""
+    a = bist100_ayrinti(html)
+    return (a["al"], a["cik"], set(a["yedek"])) if a else None
 
 
 VARSAYIM = []
+CAPA_ADLAR = {}
 
 
 def capa(kok="data/arsiv/endeks_agirlik"):
@@ -208,10 +227,12 @@ def capa(kok="data/arsiv/endeks_agirlik"):
     dosyalar = sorted(glob.glob(f"{kok}/*.csv.gz"))
     if not dosyalar:
         return None, set()
-    ham = gzip.open(dosyalar[0]).read().decode("utf-8-sig", errors="replace")
+    ham = gzip.open(dosyalar[-1]).read().decode("utf-8-sig", errors="replace")   # 09.12 paket104: en YENI dosya capa
     satir = list(csv.reader(io.StringIO(ham), delimiter=";"))
     uy, tarih, sonrasi = set(), None, False
     for s in satir[1:]:
+        if len(s) > 10 and s[9].strip():
+            CAPA_ADLAR.setdefault(s[9].split(".")[0].strip(), s[10].strip())
         if len(s) > 9 and s[1].strip() == "XU100":
             uy.add(s[9].split(".")[0].strip())
             if not tarih and s[0].strip():
@@ -220,17 +241,90 @@ def capa(kok="data/arsiv/endeks_agirlik"):
     return (tarih, sonrasi), uy
 
 
-def kur(degisiklik, capa_q, capa_uye):
-    """degisiklik: {q: (alinan, cikarilan)}. capa_q donemi M = capa_uye. Geriye ve ileriye kurar; uyarilar."""
-    M, uyari = {capa_q: set(capa_uye)}, {}
+def _norm(ad):
+    ad = ad.upper().replace("İ", "I").replace("&#039;", "'")
+    return " ".join(re.sub(r"[^A-Z0-9ÇĞÖŞÜ ]", " ", ad).split())
+
+
+CIKIS_BASLIK = ("Yakın İzleme", "Alt Pazar", "Kapalılık", "Piyasa Öncesi", "Pay Endeksleri Kapsamından Çıkarılması",
+                "Pay Endeksleri kapsamından çıkarılması")
+
+
+def donem_ici_olaylar(duyurular, adlar):
+    """Liste basliklarindan BIST pay endekslerinden CIKIS olaylari: [(tarih, kod, baslik)]. Sirket adi -> kod: duyuru
+    tablolarindaki ve agirlik dosyasindaki adlar (normalize; bas eslesmesi). Eslesmeyen baslik raporlanir."""
+    ters = {_norm(v): k for k, v in adlar.items() if v}
+    out, eslesmeyen = [], []
+    for d in duyurular:
+        if "Dönem İçi" not in d["tur"] or d["tarih"] < "2015-07-01":
+            continue
+        bas = d["baslik"].replace("&#039;", "'")
+        if not any(w.lower() in bas.lower() for w in CIKIS_BASLIK):
+            continue
+        if any(w in bas for w in ("Kurumsal Yönetim", "Katılım", "Temettü", "Sürdürülebilirlik", "Holding ve Yatırım")):
+            continue
+        m = re.split(r"\s+(?:[Pp]aylarının|'(?:in|ın|nin|nın|un|ün))\b", bas)
+        parcalar = [_norm(x) for x in re.split(r",| ve ", m[0]) if x.strip()]
+        for ad in parcalar:
+            kod = ters.get(ad) or next((k for n, k in ters.items() if n.startswith(ad) or ad.startswith(n)), None)
+            if kod:
+                out.append((d["tarih"], kod, bas[:90]))
+            else:
+                eslesmeyen.append(f"{d['tarih']} {ad}")
+    return sorted(out), eslesmeyen
+
+
+def ceyrek_of(tarih):
+    t = dt.date.fromisoformat(tarih)
+    return f"{t.year}Q{(t.month - 1) // 3 + 1}"
+
+
+def kur(degisiklik, capa_q, capa_uye, yedekler=None, olaylar=None):
+    """degisiklik: {q: (alinan, cikarilan)}; M[q] = q basindaki (donemsel degisiklik SONRASI) uyeler; capa_q icin M = capa_uye.
+    Geriye: M_son(q-1) = M[q] - alinan(q) + cikarilan(q); sonra (q-1) icindeki donem ici olaylar geri alinir.
+    Donem ici olaylar (09.12 paket104):
+      (a) baslik olaylari: bir BIST 100 payi donem icinde cikti (yakin izleme vb.) -> geri alirken pay eklenir, yerine giren
+          (o ceyregin ilk siradaki, M'de bulunan yedegi) cikarilir.
+      (b) cikarim: q'da alinan pay M[q]'da yoksa donem icinde cikmistir -> pay eklenir, q'nun ilk M'deki yedegi cikarilir.
+    Ileriye (capadan sonra) yalniz donemsel degisiklikler. Uyarilar ve yapilan cikarimlar raporlanir."""
+    yedekler, olaylar = yedekler or {}, olaylar or []
+    KUR_CIKARIM.clear()
+    gecmis = set(capa_uye).union(*[a | c for a, c in degisiklik.values()]) if degisiklik else set(capa_uye)
+    M, uyari, not_ = {capa_q: set(capa_uye)}, {}, {}
+
+    def yedek_sec(q, kume, haric):
+        return next((y for y in yedekler.get(q, []) if y in kume and y not in haric), None)
+
     q = capa_q
     while q in degisiklik:
         al, cik = degisiklik[q]
-        u = [f"alinan {s} M'de yok" for s in sorted(al - M[q])] + [f"cikarilan {s} M'de var" for s in sorted(cik & M[q])]
-        if u:
-            uyari.setdefault(q, []).extend(u)
-        M[onceki(q)] = (M[q] - al) | cik
-        q = onceki(q)
+        cur = set(M[q])
+        for a in sorted(al - cur):                                       # (b) cikarim
+            y, yq = yedek_sec(q, cur, al), q
+            sq = q
+            while not y and sq < capa_q:                                 # cikis sonraki bir ceyrekte olmus olabilir
+                sq = sonraki(sq)
+                y, yq = yedek_sec(sq, cur, al), sq
+            if y:
+                cur = (cur - {y}) | {a}
+                not_.setdefault(q, []).append(f"cikarim: {a} donem ici cikti, yerine {y}" + ("" if yq == q else f" ({yq} yedegi)"))
+                KUR_CIKARIM.append((q, yq, a, y))
+            else:
+                uyari.setdefault(q, []).append(f"alinan {a} M'de yok (yedek bulunamadi)")
+        M[q] = cur
+        for c in sorted(cik & cur):
+            uyari.setdefault(q, []).append(f"cikarilan {c} M'de var")
+        p = onceki(q)
+        prev = (cur - al) | cik
+        for t, kod, bas in sorted([o for o in olaylar if ceyrek_of(o[0]) == p], reverse=True):   # (a) baslik olaylari
+            if kod in gecmis and kod not in prev:
+                y = yedek_sec(p, prev, set())
+                if y:
+                    prev = (prev - {y}) | {kod}
+                    not_.setdefault(p, []).append(f"{t}: {kod} donem ici cikti, yerine {y}")
+                    KUR_CIKARIM.append((p, p, kod, y))
+        M[p] = prev
+        q = p
     q = capa_q
     while sonraki(q) in degisiklik:
         al, cik = degisiklik[sonraki(q)]
@@ -242,7 +336,22 @@ def kur(degisiklik, capa_q, capa_uye):
     for k, v in M.items():
         if len(v) != 100:
             uyari.setdefault(k, []).append(f"boyut {len(v)}")
+    KUR_NOT.clear()
+    KUR_NOT.update(not_)
     return M, uyari
+
+
+KUR_NOT = {}
+KUR_CIKARIM = []        # (ceyrek, yedegin geldigi ceyrek, cikan, yerine giren)
+
+
+def kesinlik(q):
+    """Ceyregin uyeligi donem ici cikarimdan etkileniyor mu: cikarim penceresi [olay ceyregi, yedek ceyregi] q'yu kapsiyorsa
+    ve yedek baska bir ceyrekten geldiyse 'YAKLASIK'; ayni ceyregin yedegiyse 'CIKARIM'; hic yoksa 'DUYURU'."""
+    etk = [(a, b) for a, b, _, _ in KUR_CIKARIM if a <= q <= b]
+    if not etk:
+        return "DUYURU"
+    return "YAKLASIK" if any(a != b for a, b in etk) else "CIKARIM"
 
 
 def capa_ceyregi(veri_tarihi, duzeltme_sonrasi=False):
@@ -257,17 +366,34 @@ def capa_ceyregi(veri_tarihi, duzeltme_sonrasi=False):
     return sonraki(q) if duzeltme_sonrasi and ceyrek_sonu else q
 
 
+def kap_pdf_karsilastir(degisiklik, yedekler, yol="data/endeks_uyelik/donemsel.json"):
+    """Bagimsiz teyit: 02.11'de KAP PDF'lerinden ayri bir ayristiriciyla cikarilan donemsel degisikliklerle karsilastirma."""
+    try:
+        d = json.load(open(yol, encoding="utf-8"))
+    except Exception:                                                  # noqa: BLE001
+        return {"durum": "KAP PDF kaydi yok"}
+    kap = {ceyrek_of(x["donem_bas"]): x["XU100"] for x in d.get("duyurular") or [] if x.get("XU100")}
+    ortak = sorted(set(kap) & set(degisiklik))
+    fark = [q for q in ortak if degisiklik[q][0] != set(kap[q]["al"]) or degisiklik[q][1] != set(kap[q]["cik"])]
+    yedek = [q for q in ortak if yedekler.get(q) != kap[q].get("yedek")]
+    return {"kaynak": "KAP PDF (data/endeks_uyelik/donemsel.json)", "karsilastirilan_ceyrek": len(ortak),
+            "alinan_cikarilan_farkli": fark, "yedek_sirasi_farkli": yedek, "gecti": bool(ortak) and not fark}
+
+
 def md(s):
     L = ["# BIST 100 gecmis uyelik (geriye kurulum)", "",
          f"Uretim {s['uretim_utc']} UTC. Kaynak: Borsa Istanbul donemsel degisiklik duyurulari; capa {s['capa']}.",
          "Donem ici degisiklikler bu surumde islenmez; uyarilar onlari ve ayristirma hatalarini isaretler.", "",
          f"Kapsanan donem: {s['ilk']} .. {s['son']} ({len(s['donemler'])} ceyrek). Ayristirilamayan duyuru: {len(s['hatalar'])}.",
-         f"Son donem config/bist100_uyeler.txt ile: {s['config_karsilastirma']}", "",
-         "| Ceyrek | Boyut | Alinan | Cikarilan | Kaynak | Uyari |", "|---|---|---|---|---|---|"]
+         f"Son donem config/bist100_uyeler.txt ile: {s['config_karsilastirma']}",
+         f"Bagimsiz teyit (KAP PDF ayristirmasi): {s.get('bagimsiz_teyit')}", "",
+         "Kesinlik: DUYURU = yalniz resmi duyurulardan; CIKARIM = ayni ceyregin resmi yedek sirasiyla donem ici degisim; "
+         "YAKLASIK = yerine giren yedek baska ceyrekten secildi (dogrulanamadi).", "",
+         "| Ceyrek | Boyut | Kesinlik | Alinan | Cikarilan | Kaynak | Donem ici (geri alinan) | Uyari |", "|---|---|---|---|---|---|---|---|"]
     for q in sorted(s["donemler"], reverse=True):
         d = s["donemler"][q]
-        L.append(f"| {q} | {d['boyut']} | {d.get('alinan_sayi', '')} | {d.get('cikarilan_sayi', '')} | {d.get('kaynak_id', '')} | "
-                 f"{'; '.join(d.get('uyari', []))[:120]} |")
+        L.append(f"| {q} | {d['boyut']} | {d.get('kesinlik', '')} | {d.get('alinan_sayi', '')} | {d.get('cikarilan_sayi', '')} | {d.get('kaynak_id', '')} | "
+                 f"{'; '.join(d.get('donem_ici', []))[:140]} | {'; '.join(d.get('uyari', []))[:120]} |")
     if s["hatalar"]:
         L += ["", "## Ayristirilamayanlar", ""] + [f"- {h}" for h in s["hatalar"]]
     return "\n".join(L) + "\n"
@@ -284,7 +410,7 @@ def main():
         q = ceyrek_bul(d)
         if q:
             ceyrekler[q] = d                                           # ayni ceyrege birden cok duyuru: en son tarihli
-    degisiklik, kaynak, hatalar, varsayim = {}, {}, [], {}
+    degisiklik, kaynak, hatalar, varsayim, yedekler, adlar = {}, {}, [], {}, {}, {}
     for q, d in sorted(ceyrekler.items()):
         adaylar = []
         m = re.search(r"/duyuru/(\d+)/", d["url"])
@@ -300,7 +426,7 @@ def main():
             denemeler.append(f"{i}:{'ok' if h else e}")
             if h:
                 VARSAYIM.clear()
-                sonuc = bist100_degisiklik(h)
+                sonuc = bist100_ayrinti(h)
                 if sonuc and VARSAYIM:
                     varsayim[q] = list(VARSAYIM)
                 if sonuc:
@@ -309,13 +435,19 @@ def main():
         if not sonuc:
             hatalar.append(f"{q} ({d['tarih']}, {d['url'][:80]}): BIST 100 tablosu bulunamadi [{', '.join(denemeler)}]")
             continue
-        degisiklik[q] = (sonuc[0], sonuc[1])
+        degisiklik[q] = (sonuc["al"], sonuc["cik"])
+        yedekler[q] = sonuc["yedek"]
+        for k, v in sonuc["adlar"].items():
+            adlar.setdefault(k, v)
     (vt, ds), cu = capa()
     cq = capa_ceyregi(vt, ds)
     if not cu or not cq:
         print("Capa (endeks agirlik arsivi) okunamadi")
         return 1
-    M, uyari = kur(degisiklik, cq, cu)
+    for k, v in CAPA_ADLAR.items():
+        adlar.setdefault(k, v)
+    olaylar, eslesmeyen = donem_ici_olaylar(duyurular, adlar)
+    M, uyari = kur(degisiklik, cq, cu, yedekler, olaylar)
     try:
         cfg = {l.strip() for l in open("config/bist100_uyeler.txt", encoding="utf-8") if l.strip() and not l.startswith("#")}
     except FileNotFoundError:
@@ -324,11 +456,14 @@ def main():
     kars = {"donem": son, "eksik": sorted(cfg - M[son]), "fazla": sorted(M[son] - cfg)} if cfg else "config yok"
     s = {"uretim_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M"), "capa": f"XU100 agirlik dosyasi veri tarihi {vt} -> {cq}",
          "ilk": min(M), "son": son, "hatalar": hatalar, "config_karsilastirma": kars,
+         "donem_ici_baslik_olaylari": [list(o) for o in olaylar], "eslesmeyen_basliklar": eslesmeyen,
          "donemler": {q: {"bas": ceyrek_bas(q).isoformat(), "boyut": len(v), "uyeler": sorted(v), "kaynak_id": kaynak.get(q),
                           "alinan_sayi": len(degisiklik[q][0]) if q in degisiklik else None,
                           "cikarilan_sayi": len(degisiklik[q][1]) if q in degisiklik else None,
-                          "uyari": uyari.get(q, []) + varsayim.get(q, [])}
+                          "uyari": uyari.get(q, []) + varsayim.get(q, []), "donem_ici": KUR_NOT.get(q, []),
+                          "yedekler": yedekler.get(q, []), "kesinlik": kesinlik(q)}
                       for q, v in M.items()}}
+    s["bagimsiz_teyit"] = kap_pdf_karsilastir(degisiklik, yedekler)
     os.makedirs(CIKTI, exist_ok=True)
     json.dump(s, open(f"{CIKTI}/bist100.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     open(f"{CIKTI}/bist100.md", "w", encoding="utf-8").write(md(s))
