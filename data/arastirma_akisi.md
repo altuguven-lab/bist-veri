@@ -8,8 +8,8 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 26 |
-| haber | OK | 38 |
-| kurum_yayin_sayfalari | OK | 47 |
+| haber | OK | 35 |
+| kurum_yayin_sayfalari | OK | 46 |
 | kuresel_gorunum | OK | 16 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
@@ -54,6 +54,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-09 [İş Varant Raporu: İş Varant 09/12/2026](https://arastirma.isyatirim.com.tr/2026/12/09/is-varant-raporu-is-varant-09-12-2026/) (diger)
 - 2026-12-09 [FX Teknik Analiz Raporu 9/12/2026](https://arastirma.isyatirim.com.tr/2026/12/09/fx-teknik-analiz-raporu-9-12-2026/) (diger)
 - 2026-12-09 [ELÜS Günlük Bülteni 09/12/2026](https://arastirma.isyatirim.com.tr/2026/12/09/elus-gunluk-bulteni-09-12-2026/) (diger)
 - 2026-12-09 [Piyasalarda Bugün 09/12/2026](https://arastirma.isyatirim.com.tr/2026/12/09/piyasalarda-bugun-09-12-2026/) (diger)
@@ -75,6 +76,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
+- 2026-12-09 **Fitch**: [Fitch, Borsa İstanbul'da işlem gören dev şirketin kredi notunu düşürdü - Ekonomim](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdmRtZlc3LXRyUTVHSTQ5RXpueHEtRUNYSGhpNTVhay1lVUJSU1ZyOEFIS05wQ2x2cGJsaUxiYmxLeG1WWGxnS0F2Q0pNSTY4TVNMNmhMY0d5OTdxUDVJNWNJc18tZFFyX0RfUlE2STJXOGh6QUhJbU1VWFQwYUxQUTcxZFpEMFNnUWdlTS1lSXdBQTRHWEhadDZ0MnQ1ZVpCcl9nS0NPcC1oZ19ySEpzVmlYT2lQWEhQV1N3Y09zb1hNMVBJalh4bQ?oc=5)
+- 2026-12-09 **Fitch**: [Fitch Borsa İstanbul'un dev holdinginin notunu indirdi - CNBC-e](https://news.google.com/rss/articles/CBMikgFBVV95cUxQa0pGSFZJNk5wQXdJMW1YMnA2VGhfRkZqVTlobzRUNGtFcE1zd0lWWEhienJDYmtjNV9aMG5iNjBLOTBpYUtpUkZsNjZpdjJrcnZRWkNJaTFDRGw5TzBINDh2RTVORV9iY1J2WUgwNjNKcS0xVDZiTVhSTU5FMDZ3VFhkOFhmRWc2cU5VdUVIM3NSQQ?oc=5)
+- 2026-12-09 **Fitch**: [Fitch, Şişecam’ın notunu düşürdü: Temettü için 2027 uyarısı - Paratic Haber](https://news.google.com/rss/articles/CBMigwFBVV95cUxPdnY3VEZwVGtYSDdjOUhjME1kdjB4R0NHaDlQU0xzYzhFcy1OVnFZOC02M0xRdkg0VVcyd3NwQktEQzk2T2lSRGVqaUdRSEtxcW51Ym1Pa2czRlVxUmxJdVVHU2tqWlRfLWw4dVpuMWxWUDh1b3M2dVZfMC1sOWVaNV85aw?oc=5)
 - 2026-12-08 **Fitch**: [Fitch: Türkiye ile sınırın açılması ve TRIPP, Ermenistan ekonomisine katkı sağlayabilir - Ermeni haber ajansı](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDMnhSZVJMeXV2MGlIcy03M2FDalUwbnhuYXFUTmdsRkpDUUdBSDRVT0l1UVZNWXVEaDZjM19vYlVnTFpTLVFOcm5IWlpBeVE?oc=5)
 - 2026-12-08 **Fitch**: [Fitch'ten Türk enerji şirketlerine uyarı: Borçluluk, kur riski ve likidite baskısı öne çıkıyor - Foreks.com](https://news.google.com/rss/articles/CBMigwJBVV95cUxNZWU4OFd6V1hWbC1LN1djOXZ5MWgzbGRhUE1MS2g0THFSaEJaNjMydlpoTHJ1Vy1yR0JweVVjdkZOTzBoTUJqdWFPd2V6OG9ZYkY5SFlKUF9aQWtUOWZsYkcyZ3FZSWlGOXpOLVdESHhFNXIwbkJ4RXpLZFp1NkV0U0Jzbng1S2Y2SWxBWFdINDc2Y0QtcDlBSVNCdndaNkZ5VlpPVlYzY09EU2pxM0o0SUxWQ0tqRFdkT2U3Uy00TG01cHpMWU96MXNtSzkxZko4LW53TUdjVFZjQURHLXpTNFc3OUF6eG5HU29MeENZd3BMTVJiY3d2RGpmSGJIa2N6aUg4?oc=5)
 - 2026-12-08 **Fitch**: [Fitch'ten Türk enerji şirketleri için borçluluk uyarısı: 3 şirketin kredi notu mercek altında - CNBC-e](https://news.google.com/rss/articles/CBMixgFBVV95cUxOeW9nUUdVWWdOOWQ5SzVabVZnNWVkMzlobTdqU3k1bmRXTnJwcmR1R3Y2XzBUQWotNW1YQWtKQzdBaEpXNkg5eEJOTnJLZzdKcGJ5UUVvV1lGNVRlZ2NJcVA2b0U3ZERkNU1HY01aOHFLT3hHSmoyQ2hhNjgyY29HUjJiRDlXNm5Rb1RUMlkzNHJaRkxXQVBhYng0dm9Wak5yODUwSjhJZlBNSjdrYXI1aVA1UXlJNFFSVTlZMjFUUE5xODZBenc?oc=5)
@@ -97,9 +101,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-05 **Morgan Stanley**: [Morgan Stanley: TCMB ilk faiz indirimini Mart 2027'ye bıraktı - Ekonomim](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd1V1RzExYmZLSkR6QnR3Q05meHhibUE2Uld1WTlPcEV5MDBoRWV4eTF3Tm5kX21hYngzaG96R0NNdlFPY1BJeDN3SWZWZDBwZVA2dFd0WVdmX0U1bEhDTWh5M2tzZmIxNkU4dEtoaHhuTG94c2xJUkFXeE1DNGJ3SDRURV9CdFJCQlQyYTZwZy1kLVQ4eXBJZlByd0NTZjRxZU13MWxiZ0tuUQ?oc=5)
 - 2026-12-05 **Bank of America**: [» BofA’ya göre dolar 3 ay sonra kaç lira olacak? - 10Haber](https://news.google.com/rss/articles/CBMihwFBVV95cUxOQzNhWXZ0Q3N0Y0p3QTBoWVgtLVEzNXlxYjRFdjRRQmUzSW1oV3FkLUphek40Um1VNlNOUXRkRkNPSHpwVmFOamNDYTdWTHFtdkpEV1ZTVEs1Um1FR29Kb2EzREd2N21PSFFqNlJfWWhxbGp2X0JPdksxcmc5Z2sxTkw3M0NodTA?oc=5)
 - 2026-12-04 **Bank of America**: [BofA üç aylık dolar/TL forward işleminde 53,50'yi hedefledi - Türkiye İş Dünyası Haberleri](https://news.google.com/rss/articles/CBMipgFBVV95cUxNd3kyby1qQkwzQkUyWWc1WFgyTEZLc1hKdHhSOFZ0NElnTUl2aF95UkduUnhscmtfckY5eFRhX3ZOZ01SeUwtalp4Vzc3ZjE2Y29MV3BWRTZhWnJSXzJEZ2tTVW1aRXV1aHhWM0lNXzB4ejdnYUFlNEdTWlByeGVyRDRBYVJHWTA4eEZ4OFQwYWk1T0ludkViV054M010N2pfcHcwQ2p3?oc=5)
-- 2026-12-04 **Fitch**: [Fitch, Türk bankacılık sektörünün 2027 görünümünü “nötr”e çekti - EKOTÜRK](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUk5CUDlGSm9OUjlmVXNfeUwzTHdIMjFGUmxyakhOdGZxRjk0WS1qVEFtZTlERkdyVUNSX0xlMk5QRmhOWWxsQUNTYWIzSlBWT2xkRjVIcklEck5qb0V4TnNwN24wRXhfWTNCYmdQTGtua1BPbkZrUk5uS0xTSlNVWHdscFZFaXFHMVI5VjFNY0NLQVdoZGNsa0ln?oc=5)
-- 2026-12-04 **Morgan Stanley**: [Morgan Stanley TCMB faiz indiriminde rotayı Mart 2027’ye çevirdi - Bölge Gündemi](https://news.google.com/rss/articles/CBMisgFBVV95cUxPTEpjNllrUE5EMktQMnZKdFJkMmtGa3NUMWk2bzVaTFMzaUpTVnhqSlB2Y2gycmJIVnI2dDI4UUNvNWhfdkw4dW9pcmFsVDQtV0tFNUxkU1NNQjN1VHdLWVlYTHBMMEFPNDFrZnhLR3lYd0JaZ3kzQzdqZXdlUWZrVmthUXRjdS1xYk5WQ1dOX01GeXhjYnJNblI3aWlWNl9fTTc0M2N5Z2tCbkJySlNvYlJ3?oc=5)
-- 2026-12-04 **Bank of America**: [Bank of America'nın Üç Aylık Türk Lirası Stratejisi Belli Oldu - Dosya Haber](https://news.google.com/rss/articles/CBMiowFBVV95cUxOZXhscUtGTTlDS2ZCQnQ5LWxTSUZpclJKcGt1T0JkLVF1WjVEdnZ0cUxaU1o0T3hHN0NVenlUNzBpRDRKRG9vRjRoUGJGOTVpa0lDTFRuM3BlaU83Z01XNkZzQzNaLU52dFcxR2RSYkttMXFhc1NtbURib1dwV2VqY2dYblZjWVg1LTNJMmdIdjN5elV3T0VPMFNCWl90TXJFZjdR?oc=5)
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
