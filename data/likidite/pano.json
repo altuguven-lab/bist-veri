@@ -1,0 +1,181 @@
+{
+ "uretim_utc": "2026-12-09T09:06",
+ "hafta": "2026-12-04",
+ "z_bilesik": -1.08,
+ "z_TR": -1.13,
+ "z_KURESEL": -1.0,
+ "rejim": "SIKI",
+ "bilesen_sayisi": 8,
+ "bilesenler": [
+  {
+   "kod": "TR_FONLAMA_MALIYETI",
+   "ad": "TCMB ag. ort. fonlama maliyeti (AOFM) 13 hafta degisimi",
+   "grup": "TR",
+   "kaynak": "TP.APIFON4",
+   "yayim_gecikmesi_gun": 1,
+   "son_deger": 2.0,
+   "z": -0.31,
+   "z_tarih": "2026-12-04"
+  },
+  {
+   "kod": "TR_SISTEM_LIKIDITESI",
+   "ad": "Gun basi toplam likidite / M3",
+   "grup": "TR",
+   "kaynak": "oran",
+   "yayim_gecikmesi_gun": 1,
+   "son_deger": 0.005,
+   "z": -1.1,
+   "z_tarih": "2026-12-04"
+  },
+  {
+   "kod": "TR_M3",
+   "ad": "M3 para arzi 13 hafta % degisimi",
+   "grup": "TR",
+   "kaynak": "TP.HPBITABLO1.18",
+   "yayim_gecikmesi_gun": 13,
+   "son_deger": 1.93,
+   "z": -3.0,
+   "z_tarih": "2026-12-04"
+  },
+  {
+   "kod": "TR_YABANCI_HISSE",
+   "ad": "Yabanci hisse net alimi, 4 hafta toplami (mn USD)",
+   "grup": "TR",
+   "kaynak": "TP.MKNETHAR.M7",
+   "yayim_gecikmesi_gun": 8,
+   "son_deger": 499.29,
+   "z": 0.64,
+   "z_tarih": "2026-12-04"
+  },
+  {
+   "kod": "TR_REZERV",
+   "ad": "TCMB brut rezerv 4 hafta degisimi (mn USD)",
+   "grup": "TR",
+   "kaynak": "TP.AB.TOPLAM",
+   "yayim_gecikmesi_gun": 8,
+   "son_deger": -20218.758,
+   "z": -1.87,
+   "z_tarih": "2026-12-04"
+  },
+  {
+   "kod": "KU_FED_NET_LIKIDITE",
+   "ad": "Fed net likidite (WALCL - WTREGEN - RRPONTSYD) 13 hafta degisimi (mlr USD)",
+   "grup": "KURESEL",
+   "kaynak": "fed_net",
+   "yayim_gecikmesi_gun": 2,
+   "son_deger": 5235.218,
+   "z": 0.14,
+   "z_tarih": "2026-12-04"
+  },
+  {
+   "kod": "KU_DOLAR",
+   "ad": "DXY 4 hafta % degisimi",
+   "grup": "KURESEL",
+   "kaynak": "DX-Y.NYB",
+   "yayim_gecikmesi_gun": 1,
+   "son_deger": 3.437,
+   "z": -2.08,
+   "z_tarih": "2026-12-04"
+  },
+  {
+   "kod": "KU_ABD10Y",
+   "ad": "ABD 10 yillik faiz 4 hafta degisimi (puan)",
+   "grup": "KURESEL",
+   "kaynak": "^TNX",
+   "yayim_gecikmesi_gun": 1,
+   "son_deger": 0.239,
+   "z": -1.07,
+   "z_tarih": "2026-12-04"
+  }
+ ],
+ "bilgi_serileri": {
+  "TP.APIFON3": {
+   "ad": "TCMB net fonlama (bin TL)",
+   "son_tarih": "2026-12-08",
+   "son": 276321.71,
+   "4_hafta_once": -414037.02
+  },
+  "TP.APIFON2.TOP": {
+   "ad": "Sterilizasyon (bin TL)",
+   "son_tarih": "2026-12-08",
+   "son": 707159.29,
+   "4_hafta_once": 1414037.02
+  },
+  "TP.PPIBSM": {
+   "ad": "Bankalar serbest mevduati (bin TL)",
+   "son_tarih": "2026-12-09",
+   "son": 2116273.1,
+   "4_hafta_once": 2195733.1
+  },
+  "TP.HPBITABLO1.11": {
+   "ad": "M2 (bin TL)",
+   "son_tarih": "2026-11-27",
+   "son": 29879144962.62,
+   "4_hafta_once": 29864804122.6
+  }
+ },
+ "hatalar": [],
+ "son_12_hafta": [
+  {
+   "hafta": "2026-09-18",
+   "z": 0.02,
+   "rejim": "NOTR"
+  },
+  {
+   "hafta": "2026-09-25",
+   "z": -0.28,
+   "rejim": "NOTR"
+  },
+  {
+   "hafta": "2026-10-02",
+   "z": -0.58,
+   "rejim": "SIKI"
+  },
+  {
+   "hafta": "2026-10-09",
+   "z": -0.52,
+   "rejim": "SIKI"
+  },
+  {
+   "hafta": "2026-10-16",
+   "z": -0.21,
+   "rejim": "NOTR"
+  },
+  {
+   "hafta": "2026-10-23",
+   "z": 0.07,
+   "rejim": "NOTR"
+  },
+  {
+   "hafta": "2026-10-30",
+   "z": 0.22,
+   "rejim": "NOTR"
+  },
+  {
+   "hafta": "2026-11-06",
+   "z": 0.07,
+   "rejim": "NOTR"
+  },
+  {
+   "hafta": "2026-11-13",
+   "z": -0.12,
+   "rejim": "NOTR"
+  },
+  {
+   "hafta": "2026-11-20",
+   "z": -0.32,
+   "rejim": "NOTR"
+  },
+  {
+   "hafta": "2026-11-27",
+   "z": -0.26,
+   "rejim": "NOTR"
+  },
+  {
+   "hafta": "2026-12-04",
+   "z": -1.08,
+   "rejim": "SIKI"
+  }
+ ],
+ "not": "Salt olcum, tavsiye degildir. Rejimin getiriye katkisi ON_KAYIT_LIKIDITE.md ile ileri donemde olculur; o hukum gelene kadar islem karari icin kullanilmaz."
+}
