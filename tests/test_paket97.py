@@ -91,3 +91,9 @@ def test_cvar_ve_bootstrap():
 
 def test_defter_esik():
     assert ad.duzeltilmis_esik(130) == 3.36 and ad.duzeltilmis_esik(4) == 2.24
+
+
+def test_a3_hacmi_eksik_sembol_hata_vermez():
+    C, O, V = _panel(n_gun=300, n_s=3)
+    V = V.drop(columns=["S1"])
+    a.a3_olaylari(C, O, V, "2018-03-01", "2018-12-31")

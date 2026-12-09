@@ -148,7 +148,7 @@ def a3_olaylari(C, O, V, bas, son):
     evren_ret = {}
     olay, son_olay = [], {}
     for t in range(i0, i1):
-        for s in C.columns:
+        for s in C.columns.intersection(V.columns):
             v, oh, rr, sg = V[s].iloc[t], ort_hacim[s].iloc[t], r[s].iloc[t], sigma[s].iloc[t]
             if not all(np.isfinite([v, oh, rr, sg])) or oh <= 0:
                 continue
@@ -259,7 +259,8 @@ def veri():
             V[s] = v
         except Exception as e:
             hata[s] = f"hacim: {str(e)[:80]}"
-    V = pd.DataFrame(V).reindex(C.index)
+    # 09.12 duzeltme: hacmi cekilemeyen sembol (09.12 calismasinda TAVHL) KeyError veriyordu; sutun NaN olur, A3'e girmez
+    V = pd.DataFrame(V).reindex(index=C.index, columns=C.columns)
     return C, O, V, hata
 
 
