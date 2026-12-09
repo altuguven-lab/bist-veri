@@ -1,7 +1,9 @@
-# BIST 100 GECMIS UYELIK (09.12.2026, paket102; Asama 2 V1) - SALT VERI, elle. Borsa Istanbul donemsel duyurularindan
+# BIST 100 GECMIS UYELIK (09.12.2026, paket102/104; Asama 2 V1) - SALT VERI; Pazartesi otomatik + elle. Borsa Istanbul donemsel duyurularindan
 # BIST 100 uyeligini ceyrek ceyrek geriye kurar. robots.txt'e uyar, istekler arasi 3 sn; ham sayfalar onbellege alinir.
 name: BIST100 Uyelik Geri
 on:
+  schedule:
+    - cron: "17 5 * * 1"     # Pazartesi 08:17 TR: yeni ceyrek agirlik dosyasi / duyuru gelmisse config yenilenir
   workflow_dispatch:
 permissions:
   contents: write
@@ -19,12 +21,17 @@ jobs:
           python-version: "3.11"
       - run: pip install yfinance==0.2.66 pandas numpy PyYAML==6.0.2
       - run: python bist100_uyelik_geri.py
+      - name: config/bist100_uyeler.txt uret ve teyit et (09.12 paket104)
+        run: python bist100_config_uret.py
+      - name: Eski uyelerin fiyat kapsami (09.12 paket104)
+        continue-on-error: true
+        run: python eski_uye_fiyat_kapsama.py
       - name: Commit
         if: always()
         run: |
           git config user.name "uyelik-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/arsiv/bist_duyuru data/arsiv/endeks_uyelik_geri 2>/dev/null || true
+          git add data/arsiv/bist_duyuru data/arsiv/endeks_uyelik_geri config/bist100_uyeler.txt 2>/dev/null || true
           git diff --staged --quiet && exit 0
           git commit -m "BIST 100 gecmis uyelik (geriye kurulum) [skip ci]"
           # 09.12 (paket104): ayni anda iki kosu olursa cakisma -> bu kosunun (yeni) ciktisi korunur
