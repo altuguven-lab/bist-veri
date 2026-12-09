@@ -1,11 +1,17 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-09 18:57 TR · durum OK · seçilen 32 · yeni 3 · hata 0
+Üretim: 2026-12-09 23:34 TR · durum OK · seçilen 38 · yeni 6 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 09.12.2026 18:31:31 | TTKOM | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1709524) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 09.12.2026 18:31:07 | TTKOM | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1709523) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 09.12.2026 18:21:43 | SISE | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1709513) | tur=derecelendirme · Uluslararası Kredi Derecelendirme kuruluşu Fitch Ratings, 9/12/2026 tarihli yıllık değerlendirmesi sonucunda Şirketimiz'in uzun vadeli yabancı ve yerel para cinsinden kredi notlarını "B"den "B-"ye in | OK |
+| 09.12.2026 18:15:06 | AGHOL | [Ortaklık Aleyhine Dava Açılması veya Davaya İlişki](https://www.kap.org.tr/tr/Bildirim/1709506) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
+| 09.12.2026 18:13:53 | GARAN,TGB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1709502) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 09.12.2026 18:13:47 | MAVI | [Geleceğe Dönük Değerlendirmeler](https://www.kap.org.tr/tr/Bildirim/1709501) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 09.12.2026 17:30:27 | AHGAZ | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1709450) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 09.12.2026 17:30:13 | ENERY | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1709449) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 09.12.2026 15:53:59 | TCKRC | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1709328) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
@@ -60,9 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 02.12.2026 20:20:10 | EKGYO,HLGYO,VKGYO,ZRGYO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1705709) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 02.12.2026 19:12:07 | KTLEV,EKGYO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1705665) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 02.12.2026 18:49:45 | DOAS,DGGYO | [Ortaklık Aleyhine Dava Açılması veya Davaya İlişki](https://www.kap.org.tr/tr/Bildirim/1705652) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
-| 02.12.2026 18:44:08 | YKB,YKBNK,GPO,KCP,YKR,YKYAT | [Finansal Duran Varlık Satışı](https://www.kap.org.tr/tr/Bildirim/1705648) |  | OK |
-| 02.12.2026 17:29:36 | TTKOM | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1705538) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 02.12.2026 16:47:07 |  | [Hak Kullanımı](https://www.kap.org.tr/tr/Bildirim/1705409) | - Hak Kullanımı | OK |
-| 02.12.2026 09:35:12 | ISATR,ISBTR,ISCTR,ISKUR,TIB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704937) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 02.12.2026 09:03:09 | AKSEN,GSIPD,IHAAS,PKART,SAHOL,TRALT | [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1704916) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
-| 01.12.2026 21:08:36 | KORDS | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1704891) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
