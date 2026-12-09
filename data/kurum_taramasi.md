@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-09 23:45
+# Kurum taramasi - 2026-12-10 01:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -9,8 +9,8 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-08 | 2 |
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-08 | 2 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 2 |
-| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-04 | 2 |
-| KAP arsivi | **OK** | 2026-12-09 | 60 kurum bildirimi |
+| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-04 | 1 |
+| KAP arsivi | **OK** | 2026-12-09 | 51 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -34,7 +34,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 ## bist (son 7 gun)
 
 - 2026-12-04 [04 Aralık 2026 Borsa Yatırım Fonu İşlemlerinden Emir İptali, Miktar Azaltımı, Fiyat Kötüleştirme Ücretlerinin Alınmamasına Devam Edilmesi](https://www.borsaistanbul.com/duyuru/15655/borsa-yatirim-fonu-islemlerinden-emir-iptali-miktar-azaltimi-fiyat-kotulestirme-ucretlerinin-alinmamasina-devam-edilmesi)
-- 2026-12-02 [02 Aralık 2026 BIST Geri Alım Endeksi Dönemsel Değişiklikleri](https://www.borsaistanbul.com/duyuru/15652/bist-geri-alim-endeksi-donemsel-degisiklikleri)
 
 ## KAP: kurum bildirimleri (SPK, BIST, Takasbank, MKK, KAP)
 
@@ -81,6 +80,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Izleme listesi eslesmeleri
 
+- 09.12.2026 21:57:35 SELÇUK ECZA DEPOSU TİCARET VE SANAY - [İhraç Tavanına İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1709601) eslesen: SELEC
 - 09.12.2026 18:01:45 KAMUYU AYDINLATMA PLATFORMU - [Finansal Rapor Ek Süre Taleplerine İlişkin SPK Değerlendirmesi](https://www.kap.org.tr/tr/Bildirim/1709489) eslesen: PEKGY
 - 09.12.2026 11:59:52 BİRLEŞİK İPOTEK FİNANSMANI A.Ş. - [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)](https://www.kap.org.tr/tr/Bildirim/1709178) eslesen: Fair Finansman
 - 09.12.2026 11:55:55 BİRLEŞİK İPOTEK FİNANSMANI A.Ş. - [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)](https://www.kap.org.tr/tr/Bildirim/1709174) eslesen: Fair Finansman
@@ -100,23 +100,20 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 07.12.2026 12:24:13 İSTANBUL TAKAS VE SAKLAMA BANKASI A - [Temerrüt İşlemi](https://www.kap.org.tr/tr/Bildirim/1707298) eslesen: OZATD
 - 05.12.2026 13:01:37 IŞIKLAR ENERJİ VE YAPI HOLDİNG A.Ş. - [Genel Kurul İşlemlerine İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1707050) eslesen: IEYHO
 - 04.12.2026 20:50:42 TUKAŞ GIDA SANAYİ VE TİCARET A.Ş. - [Payların Geri Alınmasına İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1707031) eslesen: TUKAS
-- 04.12.2026 18:23:49 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1706962) eslesen: DSTKF
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
-- ANELE: 12-02: 5, 12-03: 1, 12-04: 1, 12-07: 3, 12-08: 2, 12-09: 1
-- DSTKF: 12-02: 2, 12-03: 1, 12-04: 4, 12-07: 7, 12-08: 5, 12-09: 1
-- IEYHO: 12-02: 1, 12-03: 2, 12-04: 2, 12-07: 3, 12-08: 1
-- KTLEV: 12-02: 1, 12-03: 1, 12-04: 1, 12-07: 3, 12-08: 1, 12-09: 1
+- ANELE: 12-03: 1, 12-04: 1, 12-07: 3, 12-08: 2, 12-09: 1
+- DSTKF: 12-03: 1, 12-04: 4, 12-07: 7, 12-08: 5, 12-09: 1
+- IEYHO: 12-03: 2, 12-04: 2, 12-07: 3, 12-08: 1
+- KTLEV: 12-03: 1, 12-04: 1, 12-07: 3, 12-08: 1, 12-09: 1
 - ODINE: 12-03: 1, 12-04: 2, 12-07: 1, 12-08: 2, 12-09: 1
-- OZATD: 12-02: 6, 12-03: 4, 12-04: 3, 12-07: 5, 12-08: 1, 12-09: 1
+- OZATD: 12-03: 4, 12-04: 3, 12-07: 5, 12-08: 1, 12-09: 1
 - SELEC: 12-03: 1, 12-07: 1
-- TEHOL: 12-02: 1, 12-03: 2, 12-04: 1, 12-07: 3, 12-08: 1, 12-09: 3
+- TEHOL: 12-03: 2, 12-04: 1, 12-07: 3, 12-08: 1, 12-09: 3
 
 ## Takvim (bugun-1 .. +14 gun)
 
-- 2026-12-08 16:30 ABD dis ticaret (Ekim, BEA) (teyitli)
-- 2026-12-08 saat ? HMB ihaleleri: 4 yil TLREF'e endeksli (itfa 11.09.2030) ve 8 yil sabit kuponlu (itfa 27.09.2034); valor 09.12 (teyitli)
 - 2026-12-09 21:00 Fed FOMC faiz karari (teyitli)
 - 2026-12-09 22:00 Fed FOMC karari (toplanti 8-9.12; basin toplantisi 22:30) (teyitli)
 - 2026-12-10 14:00 TCMB PPK faiz karari (TEYITSIZ)
@@ -125,9 +122,12 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 2026-12-17 16:30 ABD Philadelphia Fed imalat endeksi (Aralik) (teyitli)
 - 2026-12-17 16:30 ABD haftalik issizlik basvurulari (kurala gore)
 - 2026-12-17 saat ? TCMB PPK toplanti ozeti (teyitli)
+- 2026-12-24 16:30 ABD haftalik issizlik basvurulari (kurala gore)
+- UYARI: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
 
 ## Kontrol edilemeyenler
 
 - takvim: 2026-12-10 TCMB PPK faiz karari - birincil kaynakla teyit edilmedi
+- takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
 
 Gozlem amaclidir, tavsiye degildir.
