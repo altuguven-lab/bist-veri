@@ -583,11 +583,37 @@ export async function tazelikUyari(env, zamanMs) {
   return `uyari: son ${son}`;
 }
 
+// 09.12 (paket102, PN4): KV kuyrugu takilirsa (GitHub'a yazilamiyor) Telegram'a GUNDE BIR KEZ uyari. Disaridan adres/anahtar
+// gerektirmez (GitHub Secret KOPRU_URL'nin yerine). Seans saatlerinde 30 dakikada bir (KV list kotasi: gunde ~51 islem).
+export const KUYRUK_ESIK_DK = 20;
+export async function kuyrukUyari(env, zamanMs) {
+  const d = new Date(zamanMs);
+  const h = d.getUTCHours(), m = d.getUTCMinutes(), g = d.getUTCDay();
+  if (m % 30 !== 0 || h < 7 || h > 15 || g === 0 || g === 6 || !env.TELEGRAM_TOKEN || !env.TELEGRAM_CHAT) return null;
+  const durum = await kuyrukDurumu(env, zamanMs);
+  const bugun = trTarih(zamanMs);
+  const adlar = { ev: "canli sinyal", gv: "golge sinyal", pg: "piyasa gunluk" };
+  const out = [];
+  for (const [k, v] of Object.entries(durum.kuyruk)) {
+    if (v.en_eski_dk === null || v.en_eski_dk <= KUYRUK_ESIK_DK) continue;
+    const kv = `uyari:kuyruk:${k}:${bugun}`;
+    if (await env.OLAYLAR.get(kv)) continue;
+    await env.OLAYLAR.put(kv, "1", { expirationTtl: 2 * 24 * 3600 });
+    await fetch(`https://api.telegram.org/bot${env.TELEGRAM_TOKEN}/sendMessage`, {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ chat_id: env.TELEGRAM_CHAT, text: `HAT UYARISI | ${adlar[k]}: ${v.bekleyen} kayit kopruda bekliyor, ` +
+        `en eskisi ${v.en_eski_dk} dk. Kayitlar kaybolmadi (KV'de 7 gun) ama GitHub'a yazilamiyor: GitHub belirteci/izni kontrol edilmeli.` }),
+    }).catch(() => null);
+    out.push(k);
+  }
+  return out;
+}
+
 export default {
   fetch: (request, env, ctx) => kabul(request, env, ctx),
   // iki aktarma birbirinden bagimsiz: biri hata verirse digeri yine calisir
   // aktarmalar ve zamanli tetik birbirinden bagimsiz: biri hata verirse digerleri yine calisir
   scheduled: (event, env, ctx) => ctx.waitUntil(Promise.allSettled([
     aktar(env), aktar(env, new Date(), "gv:", GOLGE_PATH, GOLGE_ARSIV), piyasaAktar(env), zamanliTetik(env, event.scheduledTime), etiketTazele(env, event.scheduledTime),
-    tazelikUyari(env, event.scheduledTime)])),
+    tazelikUyari(env, event.scheduledTime), kuyrukUyari(env, event.scheduledTime)])),
 };

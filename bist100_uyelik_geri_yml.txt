@@ -1,0 +1,31 @@
+# BIST 100 GECMIS UYELIK (09.12.2026, paket102; Asama 2 V1) - SALT VERI, elle. Borsa Istanbul donemsel duyurularindan
+# BIST 100 uyeligini ceyrek ceyrek geriye kurar. robots.txt'e uyar, istekler arasi 3 sn; ham sayfalar onbellege alinir.
+name: BIST100 Uyelik Geri
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: bist100-geri
+  cancel-in-progress: false
+jobs:
+  kur:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install yfinance==0.2.66 pandas numpy PyYAML==6.0.2
+      - run: python bist100_uyelik_geri.py
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "uyelik-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/arsiv/bist_duyuru data/arsiv/endeks_uyelik_geri 2>/dev/null || true
+          git diff --staged --quiet && exit 0
+          git commit -m "BIST 100 gecmis uyelik (geriye kurulum) [skip ci]"
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 5; done
+          exit 1
