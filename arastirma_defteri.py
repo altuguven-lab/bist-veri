@@ -130,6 +130,13 @@ def senaryolar(kok="."):
     return {k: toplam_deneme(kok, k) for k in ("alt", "merkez", "ust")}
 
 
+def duzeltilmis_esik(n, alfa=0.05):
+    """09.12 (paket97; literatur incelemesi Asama 1): toplam deneme sayisina gore tek yonlu Bonferroni-esdeger z.
+    BILGI satiri; hukumler on kayitlarindaki esikle verilir, bu esik onlari degistirmez."""
+    from statistics import NormalDist
+    return round(NormalDist().inv_cdf(1 - alfa / max(1, n)), 2) if n else None
+
+
 def kontrol(kok="."):
     A = aileler(kok)
     bagli = {a.get("on_kayit") for a in A.values()}
@@ -146,11 +153,14 @@ def main():
     top, bek = sum(a["deneme"] for a in A.values()), sum(a["bekleyen"] for a in A.values())
     os.makedirs(CIKTI, exist_ok=True)
     sen = senaryolar()
-    json.dump({"toplam_deneme": top, "senaryolar": sen, "bekleyen_ileri_donem": bek, "aileler": list(A.values())},
+    esik = {k: duzeltilmis_esik(v) for k, v in sen.items()}
+    json.dump({"toplam_deneme": top, "senaryolar": sen, "duzeltilmis_esik_z": esik, "bekleyen_ileri_donem": bek, "aileler": list(A.values())},
               open(f"{CIKTI}/defter.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=str)
     L = ["# Arastirma defteri (deneme gunlugu)", "",
          f"Gecmis veride degerlendirilen toplam deneme: **{top}** (alt sinir). Senaryolar: alt {sen['alt']}, merkez {sen['merkez']} "
          f"(eski kesiflerdeki parametre izgaralari sayildi), ust {sen['ust']} (merkez x 2). Hukmu bekleyen ileri donem olcumu: {bek}.", "",
+         f"Coklu test bilgisi (aile bazli %5, tek yonlu Bonferroni-esdeger z): alt {esik['alt']}, merkez {esik['merkez']}, ust {esik['ust']}. "
+         "Bir hukmun t'si bu esigin altindaysa 'deneme sayisina gore sansla aciklanabilir' notu duser; hukum degismez.", "",
          "| Aile | On kayit | Deneme | Bekleyen | Son hukum | Not |", "|---|---|---|---|---|---|"]
     for a in sorted(A.values(), key=lambda x: x["id"]):
         h = json.dumps(a.get("hukum"), ensure_ascii=False) if isinstance(a.get("hukum"), dict) else (a.get("hukum") or "")

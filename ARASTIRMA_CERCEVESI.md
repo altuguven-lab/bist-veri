@@ -19,12 +19,19 @@ Sorun çalışmanın azlığı değil, sorulan sorudur: "Hangi teknik kalıp 3 g
 ## Kurallar
 
 1. **Tek seferde en fazla iki açık soru.** Her soru ön kayıtla açılır, hükümle kapanır. Yeni soru, açık sorulardan biri kapanmadan açılmaz. (02.12 eki) Bu kuraldan önce açılmış ve takvimi işleyen ölçümler (H14, H16, H17) bu sayıya girmez; kendi ön kayıtlarıyla kapanır. Yeni soru yalnız bu belgedeki iki yuvadan biri boşalınca açılır.
+   **(09.12 değişikliği, Altuğ onayıyla yürürlüğe girer)** P2 hüküm verene kadar üçüncü bir yuva açılır ve yalnız literatüre dayalı aday sinyal ailesine (`ON_KAYIT_ADAY_SINYALLER.md`) ayrılır. Aile tek soru sayılır; içindeki testler aile içi çoklu test düzeltmesiyle değerlendirilir. P2 hükmünden sonra yuva sayısı yeniden ikiye iner; açık kalan soru o tarihte hangi yuvadaysa orada kapanır.
 2. **Ekonomik gerekçe zorunlu.** Ön kayıtta "bu kenar neden var ve neden hemen arbitrajla kapanmaz?" sorusu bir paragrafla cevaplanır. Cevapsız kalıp taraması yapılmaz.
 3. **Ufuk en az 10 işlem günü**, maliyet dahil (gidiş-dönüş %0,25), nakit getirisi kıyasın içinde.
 4. **Kontrol zorunlu:** plasebo (zaman kaydırma) ve eşleştirilmiş kontrol (benzer momentum/oynaklık). Plasebo gerçek sonuca yakınsa hüküm GEÇTİ olamaz.
 5. **Geçmiş veri keşiftir, ileri dönem hükümdür.** Daha önce görülmüş veride çıkan her sonuç ileri dönemde (ön kayıtta yazılı süre) doğrulanmadan kullanılmaz.
 6. **Öldürme kuralı:** İleri dönemde KENAR_YOK alan fikir kapatılır; aynı fikrin parametre değiştirilmiş hali yeni soru sayılmaz, açılmaz.
 7. **Dondurma:** Portföy kıyası (P2) hüküm verene kadar yeni alarm türü, yeni Pine sinyali ve yeni brifing altyapısı eklenmez. Hata düzeltmeleri ve veri bakımı serbesttir.
+   **(09.12 değişikliği, Altuğ onayıyla yürürlüğe girer)** İstisna: yayımlanmış literatürde ekonomik gerekçesi olan aday sinyaller P2'yi beklemeden ön kayıtla test edilebilir. Koşullar:
+   - (a) Ön kayıt ve kural 2–4 (gerekçe, en az 10 seans ufuk, maliyet, plasebo ve kontrol) eksiksiz.
+   - (b) Tarihsel test yalnız literatür bulgusunun **dışındaki** dönemde yapılır ve en fazla TARIHSEL_TEYIT verir (kural 5 korunur: geçmiş veri hüküm değildir).
+   - (c) TARIHSEL_TEYIT alan aday yalnız **gölge** izlenir: Python'da hesaplanır, brifingde "aday (gölge)" etiketiyle görünür; Telegram'a gitmez, AKSIYON etiketi almaz, Pine'a canlı sinyal olarak girmez.
+   - (d) Canlı kullanım (bildirim, AKSIYON adayı, Pine'da canlı sinyal) yalnız ileri dönem GEÇTİ hükmüyle ve P2 ile birlikte değerlendirilir.
+   - (e) Her hükmün yanında defterin toplam deneme sayısına göre düzeltilmiş eşik bilgi olarak yazılır.
 8. **Giriş alarmları "yalnız bilgi" statüsündedir.** İşlem kararı için kullanılmaları portföy kıyasının KATKI_VAR hükmüne bağlıdır.
 9. **Gerçek sonuç ölçülür (02.12 eki: elle giriş yok).** Kaynak, TradeMaster'dan aylık indirilen hesap ekstresidir (CSV ya da PDF; Altuğ indirir, otomatik aracı kurum girişi yapılmaz). Gerçekleşen işlemler ve aylık getiri bir betikle çıkarılır, nakit (politika faizi) ve P1 ile karşılaştırılır. `data/portfoy.json` ekstreden üretilir, elle doldurulmaz. Ekstre hesap numarası ve kişisel bilgi içerdiği için herkese açık depoya ham hâliyle konmaz; yalnız işlem tarihi, sembol, yön, adet, fiyat ve tutar çıkarılır.
 
