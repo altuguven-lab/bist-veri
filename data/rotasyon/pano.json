@@ -1,242 +1,417 @@
 {
- "uretim_utc": "2026-12-10T06:59",
- "veri_gunu": "2026-12-09",
+ "uretim_utc": "2026-12-10T07:16",
+ "veri_gunu": "2026-12-10",
  "ceyrek": "2026Q4",
  "fiyatli_uye": 100,
  "sektor_harita_tarihi": "30/09/2026",
  "sektorler": [
   {
-   "n": 5,
-   "HP": -0.3,
-   "sektor": "Gida Icecek",
-   "dilim": null,
-   "dilim_once": "orta"
-  },
-  {
-   "n": 15,
-   "HP": 0.76,
-   "sektor": "Holding ve Yatirim",
-   "dilim": null,
-   "dilim_once": "alt"
-  },
-  {
-   "n": 11,
-   "HP": -0.78,
-   "sektor": "Elektrik",
-   "dilim": null,
-   "dilim_once": "ust"
-  },
-  {
-   "n": 8,
-   "HP": -0.41,
-   "sektor": "Banka",
-   "dilim": null,
-   "dilim_once": "ust"
-  },
-  {
-   "n": 5,
-   "HP": -0.22,
-   "sektor": "Tas Toprak",
-   "dilim": null,
-   "dilim_once": "ust"
-  },
-  {
-   "n": 9,
-   "HP": -0.55,
-   "sektor": "Kimya Petrol Plastik",
-   "dilim": null,
-   "dilim_once": "alt"
-  },
-  {
    "n": 2,
-   "HP": 1.31,
-   "sektor": "Teknoloji (alt sektor yok)",
+   "RS5": -0.47,
+   "RS20": 7.91,
+   "RS60": 3.1,
+   "HP": -0.04,
+   "sektor": "Insaat",
    "dilim": null,
-   "dilim_once": null
-  },
-  {
-   "n": 3,
-   "HP": 0.13,
-   "sektor": "Sigorta",
-   "dilim": null,
-   "dilim_once": "alt"
-  },
-  {
-   "n": 10,
-   "HP": -0.07,
-   "sektor": "Metal Esya Makina",
-   "dilim": null,
-   "dilim_once": "orta"
-  },
-  {
-   "n": 4,
-   "HP": 0.82,
-   "sektor": "Perakende Ticaret",
-   "dilim": null,
-   "dilim_once": "orta"
+   "dilim_once": null,
+   "teyit": "hacimsiz"
   },
   {
    "n": 6,
-   "HP": 0.05,
+   "RS5": 3.27,
+   "RS20": 7.2,
+   "RS60": 10.36,
+   "HP": 0.11,
    "sektor": "Metal Ana",
+   "dilim": "ust",
+   "dilim_once": "orta",
+   "teyit": "hacimle teyitli"
+  },
+  {
+   "n": 2,
+   "RS5": 4.82,
+   "RS20": 7.02,
+   "RS60": 2.25,
+   "HP": 1.67,
+   "sektor": "Teknoloji (alt sektor yok)",
    "dilim": null,
-   "dilim_once": "orta"
+   "dilim_once": null,
+   "teyit": "hacimle teyitli"
   },
   {
    "n": 4,
-   "HP": -0.63,
+   "RS5": 2.81,
+   "RS20": 5.64,
+   "RS60": -0.15,
+   "HP": -0.54,
    "sektor": "Madencilik",
-   "dilim": null,
-   "dilim_once": "alt"
-  },
-  {
-   "n": 1,
-   "HP": 0.04,
-   "sektor": "Toptan Ticaret",
-   "dilim": null,
-   "dilim_once": null
-  },
-  {
-   "n": 3,
-   "HP": -0.47,
-   "sektor": "GYO",
-   "dilim": null,
-   "dilim_once": "ust"
+   "dilim": "ust",
+   "dilim_once": "alt",
+   "teyit": "hacimsiz"
   },
   {
    "n": 2,
-   "HP": 0.01,
-   "sektor": "Insaat",
-   "dilim": null,
-   "dilim_once": null
-  },
-  {
-   "n": 1,
-   "HP": -0.1,
-   "sektor": "Spor",
-   "dilim": null,
-   "dilim_once": null
-  },
-  {
-   "n": 4,
-   "HP": 1.04,
-   "sektor": "Ulastirma",
-   "dilim": null,
-   "dilim_once": "ust"
-  },
-  {
-   "n": 1,
-   "HP": -0.06,
-   "sektor": "Araci Kurumlar",
-   "dilim": null,
-   "dilim_once": null
-  },
-  {
-   "n": 1,
-   "HP": -0.04,
-   "sektor": "Tekstil Deri",
-   "dilim": null,
-   "dilim_once": null
-  },
-  {
-   "n": 2,
+   "RS5": 3.03,
+   "RS20": 4.5,
+   "RS60": 13.16,
    "HP": -0.04,
    "sektor": "Hizmetler (alt sektor yok)",
    "dilim": null,
-   "dilim_once": null
+   "dilim_once": null,
+   "teyit": "hacimsiz"
+  },
+  {
+   "n": 4,
+   "RS5": 0.73,
+   "RS20": 1.48,
+   "RS60": 14.23,
+   "HP": 0.78,
+   "sektor": "Ulastirma",
+   "dilim": "ust",
+   "dilim_once": "ust",
+   "teyit": "hacimle teyitli"
+  },
+  {
+   "n": 11,
+   "RS5": -0.61,
+   "RS20": 1.33,
+   "RS60": 4.41,
+   "HP": -0.74,
+   "sektor": "Elektrik",
+   "dilim": "ust",
+   "dilim_once": "ust",
+   "teyit": "hacimsiz"
+  },
+  {
+   "n": 10,
+   "RS5": 0.53,
+   "RS20": 1.22,
+   "RS60": -7.72,
+   "HP": -0.02,
+   "sektor": "Metal Esya Makina",
+   "dilim": "ust",
+   "dilim_once": "orta",
+   "teyit": "hacimsiz"
+  },
+  {
+   "n": 9,
+   "RS5": -0.12,
+   "RS20": 1.03,
+   "RS60": -9.1,
+   "HP": -0.63,
+   "sektor": "Kimya Petrol Plastik",
+   "dilim": "orta",
+   "dilim_once": "alt",
+   "teyit": "hacimsiz"
   },
   {
    "n": 1,
+   "RS5": 3.39,
+   "RS20": 0.07,
+   "RS60": -4.73,
    "HP": -0.03,
    "sektor": "Turizm",
    "dilim": null,
-   "dilim_once": null
+   "dilim_once": null,
+   "teyit": "hacimsiz"
+  },
+  {
+   "n": 5,
+   "RS5": 1.8,
+   "RS20": -0.44,
+   "RS60": 2.46,
+   "HP": -0.22,
+   "sektor": "Tas Toprak",
+   "dilim": "orta",
+   "dilim_once": "ust",
+   "teyit": "hacimle teyitli"
+  },
+  {
+   "n": 1,
+   "RS5": 2.18,
+   "RS20": -0.8,
+   "RS60": -6.06,
+   "HP": -0.05,
+   "sektor": "Araci Kurumlar",
+   "dilim": null,
+   "dilim_once": null,
+   "teyit": "hacimle teyitli"
+  },
+  {
+   "n": 15,
+   "RS5": -1.17,
+   "RS20": -0.96,
+   "RS60": -4.09,
+   "HP": 0.41,
+   "sektor": "Holding ve Yatirim",
+   "dilim": "orta",
+   "dilim_once": "alt",
+   "teyit": "hacimsiz"
+  },
+  {
+   "n": 5,
+   "RS5": -1.41,
+   "RS20": -1.94,
+   "RS60": 1.64,
+   "HP": -0.27,
+   "sektor": "Gida Icecek",
+   "dilim": "orta",
+   "dilim_once": "orta",
+   "teyit": "hacimle teyitli"
+  },
+  {
+   "n": 1,
+   "RS5": -0.59,
+   "RS20": -2.48,
+   "RS60": -15.33,
+   "HP": -0.04,
+   "sektor": "Tekstil Deri",
+   "dilim": null,
+   "dilim_once": null,
+   "teyit": "hacimle teyitli"
+  },
+  {
+   "n": 4,
+   "RS5": 0.33,
+   "RS20": -4.04,
+   "RS60": -0.31,
+   "HP": 0.84,
+   "sektor": "Perakende Ticaret",
+   "dilim": "alt",
+   "dilim_once": "orta",
+   "teyit": "hacimsiz"
+  },
+  {
+   "n": 1,
+   "RS5": -2.53,
+   "RS20": -4.15,
+   "RS60": -12.18,
+   "HP": 0.04,
+   "sektor": "Toptan Ticaret",
+   "dilim": null,
+   "dilim_once": null,
+   "teyit": "hacimsiz"
+  },
+  {
+   "n": 3,
+   "RS5": 1.11,
+   "RS20": -4.58,
+   "RS60": 2.71,
+   "HP": -0.45,
+   "sektor": "GYO",
+   "dilim": "alt",
+   "dilim_once": "ust",
+   "teyit": "hacimle teyitli"
+  },
+  {
+   "n": 3,
+   "RS5": -0.7,
+   "RS20": -4.98,
+   "RS60": -15.28,
+   "HP": 0.13,
+   "sektor": "Sigorta",
+   "dilim": "alt",
+   "dilim_once": "alt",
+   "teyit": "hacimsiz"
+  },
+  {
+   "n": 8,
+   "RS5": -2.58,
+   "RS20": -5.83,
+   "RS60": 10.4,
+   "HP": -0.35,
+   "sektor": "Banka",
+   "dilim": "alt",
+   "dilim_once": "ust",
+   "teyit": "hacimle teyitli"
   },
   {
    "n": 2,
-   "HP": -0.49,
+   "RS5": -5.96,
+   "RS20": -7.04,
+   "RS60": 2.22,
+   "HP": -0.47,
    "sektor": "Iletisim",
    "dilim": null,
-   "dilim_once": null
+   "dilim_once": null,
+   "teyit": "hacimle teyitli"
+  },
+  {
+   "n": 1,
+   "RS5": -3.05,
+   "RS20": -7.36,
+   "RS60": -14.42,
+   "HP": -0.1,
+   "sektor": "Spor",
+   "dilim": null,
+   "dilim_once": null,
+   "teyit": "hacimle teyitli"
   }
  ],
  "gecis": {
-  "yukselen": [],
-  "dusen": []
+  "yukselen": [
+   "Madencilik"
+  ],
+  "dusen": [
+   "GYO",
+   "Banka"
+  ]
  },
  "hisse": {
-  "rs_ust": [],
-  "rs_alt": [],
+  "rs_ust": [
+   [
+    "TOASO",
+    23.8
+   ],
+   [
+    "ENERY",
+    19.19
+   ],
+   [
+    "CWENE",
+    15.05
+   ],
+   [
+    "BRSAN",
+    14.43
+   ],
+   [
+    "AHGAZ",
+    13.69
+   ],
+   [
+    "ASELS",
+    12.74
+   ],
+   [
+    "CCOLA",
+    11.76
+   ],
+   [
+    "KATMR",
+    11.3
+   ],
+   [
+    "GLRMK",
+    10.95
+   ],
+   [
+    "GUBRF",
+    10.59
+   ]
+  ],
+  "rs_alt": [
+   [
+    "ODAS",
+    -14.11
+   ],
+   [
+    "BINHO",
+    -13.33
+   ],
+   [
+    "SOKM",
+    -12.29
+   ],
+   [
+    "ZOREN",
+    -10.46
+   ],
+   [
+    "EKGYO",
+    -9.96
+   ],
+   [
+    "AKBNK",
+    -8.52
+   ],
+   [
+    "TSKB",
+    -8.51
+   ],
+   [
+    "ULKER",
+    -8.3
+   ],
+   [
+    "OBAMS",
+    -8.15
+   ],
+   [
+    "TURSG",
+    -8.02
+   ]
+  ],
   "hp_ust": [
    [
     "ASELS",
-    1.44
+    1.79
    ],
    [
     "KCHOL",
-    1.04
-   ],
-   [
-    "GARAN",
-    0.83
-   ],
-   [
-    "THYAO",
     0.79
    ],
    [
     "YKBNK",
-    0.76
-   ],
-   [
-    "BIMAS",
     0.75
    ],
    [
-    "SAHOL",
-    0.59
+    "GARAN",
+    0.75
+   ],
+   [
+    "BIMAS",
+    0.73
    ],
    [
     "EREGL",
-    0.56
+    0.57
    ],
    [
-    "PGSUS",
-    0.42
+    "THYAO",
+    0.55
+   ],
+   [
+    "SAHOL",
+    0.55
    ],
    [
     "TOASO",
-    0.41
+    0.4
+   ],
+   [
+    "PGSUS",
+    0.39
    ]
   ],
   "hp_alt": [
    [
     "AKBNK",
-    -1.02
-   ],
-   [
-    "TRALT",
-    -0.64
+    -0.97
    ],
    [
     "HALKB",
     -0.62
    ],
    [
-    "KRDMD",
-    -0.53
+    "TRALT",
+    -0.57
    ],
    [
     "SISE",
-    -0.53
+    -0.54
+   ],
+   [
+    "KRDMD",
+    -0.52
    ],
    [
     "EKGYO",
-    -0.48
+    -0.47
    ],
    [
     "PETKM",
-    -0.46
+    -0.47
    ],
    [
     "GUBRF",
@@ -244,7 +419,7 @@
    ],
    [
     "TCELL",
-    -0.29
+    -0.27
    ],
    [
     "TKFEN",
@@ -263,155 +438,7 @@
    447.7
   ]
  },
- "yabanci_pay": {
-  "rapor_sayisi": 20,
-  "ilk": "2026-11-12",
-  "son": "2026-12-09",
-  "son_surekli_artan": [
-   [
-    "GMTAS",
-    9
-   ],
-   [
-    "NUHCM",
-    7
-   ],
-   [
-    "HALKB",
-    6
-   ],
-   [
-    "TKFEN",
-    6
-   ],
-   [
-    "ENERY",
-    6
-   ]
-  ],
-  "bist100_gorunme": [
-   [
-    "THYAO",
-    {
-     "artan": 0,
-     "surekli": 9,
-     "azalan": 0
-    }
-   ],
-   [
-    "AKSEN",
-    {
-     "artan": 0,
-     "surekli": 4,
-     "azalan": 0
-    }
-   ],
-   [
-    "ALTNY",
-    {
-     "artan": 0,
-     "surekli": 3,
-     "azalan": 0
-    }
-   ],
-   [
-    "ISCTR",
-    {
-     "artan": 0,
-     "surekli": 3,
-     "azalan": 0
-    }
-   ],
-   [
-    "AKCNS",
-    {
-     "artan": 0,
-     "surekli": 2,
-     "azalan": 0
-    }
-   ],
-   [
-    "ENERY",
-    {
-     "artan": 0,
-     "surekli": 2,
-     "azalan": 0
-    }
-   ],
-   [
-    "HALKB",
-    {
-     "artan": 0,
-     "surekli": 2,
-     "azalan": 0
-    }
-   ],
-   [
-    "MPARK",
-    {
-     "artan": 0,
-     "surekli": 2,
-     "azalan": 0
-    }
-   ],
-   [
-    "SNGYO",
-    {
-     "artan": 0,
-     "surekli": 2,
-     "azalan": 0
-    }
-   ],
-   [
-    "BRSAN",
-    {
-     "artan": 1,
-     "surekli": 0,
-     "azalan": 0
-    }
-   ],
-   [
-    "GLYHO",
-    {
-     "artan": 0,
-     "surekli": 1,
-     "azalan": 0
-    }
-   ],
-   [
-    "KRDMD",
-    {
-     "artan": 0,
-     "surekli": 1,
-     "azalan": 0
-    }
-   ],
-   [
-    "MAVI",
-    {
-     "artan": 1,
-     "surekli": 0,
-     "azalan": 0
-    }
-   ],
-   [
-    "OBAMS",
-    {
-     "artan": 1,
-     "surekli": 0,
-     "azalan": 0
-    }
-   ],
-   [
-    "TCKRC",
-    {
-     "artan": 1,
-     "surekli": 0,
-     "azalan": 0
-    }
-   ]
-  ]
- },
+ "yabanci_pay": null,
  "fiyatsiz": [],
  "durum": "OLCUM"
 }
