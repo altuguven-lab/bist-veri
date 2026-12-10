@@ -1,11 +1,14 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-09 23:34 TR · durum OK · seçilen 38 · yeni 6 · hata 0
+Üretim: 2026-12-10 09:03 TR · durum OK · seçilen 26 · yeni 3 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 09.12.2026 21:53:38 | TOASO | [Geleceğe Dönük Değerlendirmeler](https://www.kap.org.tr/tr/Bildirim/1709599) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 09.12.2026 21:53:12 | TOASO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1709598) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 09.12.2026 21:52:48 | TOASO | [Yeni İş İlişkisi](https://www.kap.org.tr/tr/Bildirim/1709597) | Şirketimiz ile Stellantis Europe S.p.A. arasında iki SUV segmenti modelinin çoklu enerji platformunda Türkiye'de üretim ve dağıtım hakkının Tofaş'a verilmesine ve üretilen araçlar ile bunlara ilişkin yedek parçaların sat | OK |
 | 09.12.2026 18:31:31 | TTKOM | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1709524) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 09.12.2026 18:31:07 | TTKOM | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1709523) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 09.12.2026 18:21:43 | SISE | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1709513) | tur=derecelendirme · Uluslararası Kredi Derecelendirme kuruluşu Fitch Ratings, 9/12/2026 tarihli yıllık değerlendirmesi sonucunda Şirketimiz'in uzun vadeli yabancı ve yerel para cinsinden kredi notlarını "B"den "B-"ye in | OK |
@@ -63,6 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 02.12.2026 20:31:57 | ZRGYO,EKGYO | [Maddi Duran Varlık Alımı](https://www.kap.org.tr/tr/Bildirim/1705721) | Şirketimizin gayrimenkul portföyünü gelişim potansiyeli yüksek bölgelerde çeşitlendirme ve büyük ölçekli karma kullanımlı proje geliştirme stratejisi doğrultusunda; Şirketimiz Yönetim Kurulunun kararı ile İstanbul ili, B | OK |
 | 02.12.2026 20:24:58 | VKGYO,EKGYO | [Maddi Duran Varlık Alımı](https://www.kap.org.tr/tr/Bildirim/1705719) | Şirketimiz Yönetim Kurulu Kararı doğrultusunda, İstanbul ili, Başakşehir ilçesi, Mahmutbey Mahallesi, 2501 ada 17, 18, 21, 22 ve 23 parseller ile 2505 ada 6 parselde kayıtlı, toplam 195.736,34 m² yüzölçümlü, Emlak Konut  | OK |
 | 02.12.2026 20:20:52 | HLGYO,EKGYO | [Maddi Duran Varlık Alımı](https://www.kap.org.tr/tr/Bildirim/1705718) | Şirketimiz Yönetim Kurulu Kararı doğrultusunda, İstanbul ili, Başakşehir ilçesi, Mahmutbey Mahallesi, 2501 ada 17, 18, 21, 22 ve 23 parseller ile 2505 ada 6 parselde kayıtlı, toplam 195.736,34 m² yüzölçümlü, Emlak Konut  | OK |
-| 02.12.2026 20:20:10 | EKGYO,HLGYO,VKGYO,ZRGYO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1705709) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 02.12.2026 19:12:07 | KTLEV,EKGYO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1705665) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 02.12.2026 18:49:45 | DOAS,DGGYO | [Ortaklık Aleyhine Dava Açılması veya Davaya İlişki](https://www.kap.org.tr/tr/Bildirim/1705652) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
