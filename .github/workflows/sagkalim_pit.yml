@@ -1,0 +1,27 @@
+# HAYATTA KALMA DUYARLILIGI - NOKTA-ZAMAN BIST 100 (10.12.2026, paket107) - SALT OLCUM, elle. Yahoo fiyatlari (~260 pay).
+name: Sagkalim PIT
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  olc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install yfinance==0.2.66 pandas numpy PyYAML==6.0.2
+      - run: python sagkalim_pit_duyarlilik.py
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "sagkalim-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/sagkalim_pit 2>/dev/null || true
+          git diff --staged --quiet && exit 0
+          git commit -m "Sagkalim PIT duyarliligi [skip ci]"
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && exit 0; sleep 5; done
+          exit 1
