@@ -94,6 +94,18 @@ def pdf_ayristir(metin, yedek_donem=None):
     return donem, out
 
 
+def java_sargi_coz(v):
+    """10.12d: KAP /api/file/download PDF'i Java serilestirilmis byte[] icinde dondurur (AC ED 00 05 75 72 ... "[B" ...
+    4 bayt uzunluk + PDF). Sargi varsa icteki PDF baytlari dondurulur; yoksa veri aynen doner."""
+    if not v.startswith(b"\xac\xed\x00\x05"):
+        return v
+    i = v.find(b"%PDF")
+    if i < 4:
+        return v
+    n = int.from_bytes(v[i - 4:i], "big")
+    return v[i:i + n] if 0 < n <= len(v) - i else v[i:]
+
+
 def yedek_donem(yayim):
     y, m = yayim.year, yayim.month - 1
     return (y - 1, 12) if m == 0 else (y, m)
@@ -146,6 +158,7 @@ def aylik_veri(liste):
             sonuc = None
             for u in ekler:
                 v, tur, ad = ekt.getir(u)
+                v = java_sargi_coz(v)
                 if not v.startswith(b"%PDF"):
                     if len(tani) < 3:
                         tani.append({"idx": idx, "pdf": False, "tur": tur[:60], "bayt": len(v), "imza": v[:8].hex()})
