@@ -10,19 +10,22 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 | PPK Kararlari | OK | 21 |
 | Baskanin Konusmalari | OK | 30 |
 | Veri Yayimlama Takvimi | OK | 20 |
-| Duyuru metinleri | OK | 39 |
+| Duyuru metinleri | OK | 40 |
 
 ## Son 7 gün yayımlananlar
 
+- 2026-12-10 14:30 [Veriler] [Uluslararası Rezervler ve Döviz Likiditesi (Kasım 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/odemeler+dengesi+ve+ilgili+istatistikler/uluslararasi+rezervler+ve+doviz+likiditesi)
+- 2026-12-10 14:30 [Veriler] [Menkul Kıymet İstatistikleri](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/parasal+ve+finansal+istatistikler/menkul+kiymet+istatistikleri)
+- 2026-12-10 14:30 [Veriler] [Haftalık Para ve Banka İstatistikleri](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/parasal+ve+finansal+istatistikler/haftalik+para+ve+banka+istatistikleri)
+- 2026-12-10 14:00 [Basin Duyurulari] [Faiz Oranlarına İlişkin Basın Duyurusu (2026-53)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/basin/2026/duy2026-53)
 - 2026-12-04 18:00 [Yayinlar] [Aylık Fiyat Gelişmeleri (Kasım 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/568ed898-3ec0-4bc7-9f13-a900f983750b/Afiyatkasim26.pdf?MOD=AJPERES)
 - 2026-12-04 14:30 [Veriler] [Reel Efektif Döviz Kuru (Kasım 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/doviz+kurlari/reel+efektif+doviz+kuruu)
 - 2026-12-03 17:00 [Veriler] [Haftalık Akım Faiz ve Kâr Payı İstatistikleri](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/faiz+istatistikleri/haftalik)
-- 2026-12-03 14:30 [Veriler] [Menkul Kıymet İstatistikleri](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/parasal+ve+finansal+istatistikler/menkul+kiymet+istatistikleri)
-- 2026-12-03 14:30 [Veriler] [Haftalık Para ve Banka İstatistikleri](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/parasal+ve+finansal+istatistikler/haftalik+para+ve+banka+istatistikleri)
 
 ## Basın duyuruları ve PPK: birincil metinden alanlar (data/tcmb_duyuru.json, data/tcmb_ppk.json)
 
-- Son PPK kararı (2026-10-22, 2026-45): politika faizi %36.0 (indirim)
+- 2026-12-10 2026-53 [Faiz Oranlarına İlişkin Basın Duyurusu (2026-53)](https://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/basin/2026/duy2026-53) · OK · metindeki oranlar: %36; %39; %34.5; %5 · PPK: politika faizi %36 (sabit)
+- Son PPK kararı (2026-12-10, 2026-53): politika faizi %36.0 (sabit)
 
 ## Önümüzdeki 14 gün (Veri Yayımlama Takvimi)
 
