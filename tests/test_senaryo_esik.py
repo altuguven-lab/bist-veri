@@ -34,6 +34,24 @@ def test_yakin_ve_ardisik_kirilma():
     assert r["d"] == "normal"  # son hafta disinda kirilma var
 
 
+def test_issue_yalniz_kirmizi_tetik():
+    satirlar = [
+        {"id": "s", "durum": "TETIK", "seviye": "sari"},
+        {"id": "k", "durum": "TETIK", "seviye": "kirmizi"},
+        {"id": "y", "durum": "YAKIN", "seviye": "kirmizi"},
+    ]
+    assert [s["id"] for s in sek.issue_adaylari(satirlar)] == ["k"]
+
+
+def test_issue_tokensiz_ag_cagrisi_yapmaz(monkeypatch):
+    monkeypatch.setattr(sek, "TOKEN", None)
+    cagri = []
+    monkeypatch.setattr(sek, "github_api", lambda *a, **k: cagri.append(a))
+    sek.issue_ac(CFG, [{"id": "k", "durum": "TETIK", "seviye": "kirmizi", "senaryo": "p", "seri": "BRENT",
+                        "deger": 101.0, "esik": 100, "yon": "ust", "tarih": "x", "gerekce": ""}])
+    assert cagri == []
+
+
 def test_config_yuklenir_ve_alanlar_tam():
     import yaml
     with open(sek.CONFIG, encoding="utf-8") as f:

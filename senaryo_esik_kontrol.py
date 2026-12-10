@@ -8,13 +8,24 @@ Girdi: data/endeks_intraday.json (Brent, ABD 10Y, DXY, VIX, S&P vadeli, ons alti
 Cikti: data/senaryo_esik_durumu.json, data/senaryo_esik_durumu.md
 Ag erisimi yok; yalniz depodaki dosyalari okur. Eksik seri hata degil, "veri yok" olarak raporlanir.
 Esik asimi islem karari degildir; senaryo kartina not dusulmesi icin isarettir. Olasilik verilmez.
+
+--issue: yalniz KIRMIZI seviyede TETIK olan esikler icin GitHub issue acar (etiket risk-esigi).
+  Ayni esik icin acik issue varsa yenisi acilmaz (portfoy_risk_kontrol.py ile ayni mekanizma).
+  Sari esikler ve YAKIN durumlari yalniz raporda gorunur (alarm yukunu sinirlamak icin).
+  GITHUB_TOKEN yoksa issue adimi sessizce atlanir.
 """
 import datetime as dt
 import json
 import os
 import sys
+import urllib.request
 
 import yaml
+
+TOKEN = os.environ.get("GITHUB_TOKEN")
+REPO = os.environ.get("GITHUB_REPOSITORY", "altuguven-lab/bist-veri")
+ISSUE_ETIKET = "risk-esigi"
+ISSUE_ON_EK = "🔴 SENARYO ESIGI"
 
 KOK = os.path.dirname(os.path.abspath(__file__))
 CONFIG = os.path.join(KOK, "config", "senaryo_esikleri.yml")
@@ -120,6 +131,60 @@ def md_yaz(cfg, satirlar, uretim):
     return "\n".join(L)
 
 
+def github_api(yol, method="GET", veri=None):
+    """portfoy_risk_kontrol.py / saglik_kontrol.py ile ayni mekanizma."""
+    if not TOKEN:
+        return None
+    req = urllib.request.Request(
+        f"https://api.github.com{yol}", method=method,
+        headers={"Authorization": f"Bearer {TOKEN}", "Accept": "application/vnd.github+json",
+                 "User-Agent": "bist-senaryo-esigi"},
+        data=json.dumps(veri).encode() if veri else None,
+    )
+    try:
+        with urllib.request.urlopen(req) as r:
+            return json.load(r)
+    except Exception as e:  # ag/izin hatasi raporu bozmasin
+        print(f"UYARI: GitHub API {yol} -> {e}", file=sys.stderr)
+        return None
+
+
+def issue_basligi(s):
+    return f"{ISSUE_ON_EK}: {s['id']} - {s['seri']} {s['deger']:g} (esik {s['esik']})"
+
+
+def issue_adaylari(satirlar):
+    """Issue acilacak satirlar: yalniz kirmizi seviyede TETIK."""
+    return [s for s in satirlar if s["durum"] == "TETIK" and s["seviye"] == "kirmizi"]
+
+
+def issue_ac(cfg, satirlar):
+    adaylar = issue_adaylari(satirlar)
+    if not adaylar:
+        print("Issue: kirmizi tetik yok")
+        return
+    if not TOKEN:
+        print("Issue: GITHUB_TOKEN yok, atlandi")
+        return
+    acik = github_api(f"/repos/{REPO}/issues?state=open&labels={ISSUE_ETIKET}&per_page=100") or []
+    acik_basliklar = [i.get("title", "") for i in acik]
+    ad = {k: v["ad"] for k, v in cfg["senaryolar"].items()}
+    for s in adaylar:
+        on_ek = f"{ISSUE_ON_EK}: {s['id']} - "
+        if any(b.startswith(on_ek) for b in acik_basliklar):
+            print(f"Issue atlandi (acik var): {s['id']}")
+            continue
+        govde = (f"**Senaryo:** {ad.get(s['senaryo'], s['senaryo'])}\n\n"
+                 f"**Gosterge:** {s['seri']} = {s['deger']:g} ({s['tarih']}), esik {s['esik']} ({s['yon']})\n\n"
+                 f"**Gerekce:** {s['gerekce']}\n\n"
+                 "Ayrinti: `data/senaryo_esik_durumu.md`. Esikler: `config/senaryo_esikleri.yml`.\n\n"
+                 "Senaryo kartina not dusulmesi ve komite gundemi icin isarettir; islem karari degildir. "
+                 "Gosterge esigin altina donunce issue elle kapatilir.\n\nSalt olcum, tavsiye degildir.")
+        r = github_api(f"/repos/{REPO}/issues", "POST",
+                       {"title": issue_basligi(s), "body": govde, "labels": [ISSUE_ETIKET]})
+        print(f"ISSUE ACILDI: {s['id']}" if r else f"ISSUE ACILAMADI: {s['id']}")
+
+
 def main():
     with open(CONFIG, encoding="utf-8") as f:
         cfg = yaml.safe_load(f)
@@ -136,6 +201,8 @@ def main():
         f.write(md_yaz(cfg, satirlar, uretim))
     for s in satirlar:
         print(f"{s['durum']:8} {s['id']:14} {s['deger']} (esik {s['esik']})")
+    if "--issue" in sys.argv[1:]:
+        issue_ac(cfg, satirlar)
 
 
 if __name__ == "__main__":

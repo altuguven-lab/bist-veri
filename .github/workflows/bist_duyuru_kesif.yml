@@ -4,6 +4,11 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+# 10.12.2026 (PR #35): bist100_uyelik_geri.yml ile ayni klasoru (data/arsiv/bist_duyuru) yaziyor;
+# wf_denetim "kesin cakisma" verdi. Ayni concurrency grubuna alindi.
+concurrency:
+  group: bist100-geri
+  cancel-in-progress: false
 jobs:
   kesif:
     runs-on: ubuntu-latest
