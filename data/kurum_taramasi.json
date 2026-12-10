@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2026-12-10T14:45:39.102534+00:00",
- "uretim_tr": "2026-12-10 17:45",
+ "uretim_utc": "2026-12-10T16:45:50.170276+00:00",
+ "uretim_tr": "2026-12-10 19:45",
  "pencere_gun": 7,
  "not": "Salt veri toplama; tavsiye degildir. Brifing bu dosyayi kurum_kumesi.json ile birlikte okur. Durumu OK olmayan kaynak icin 'yok' denmez.",
  "kaynaklar": [
@@ -10,7 +10,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-08",
-   "kontrol_tr": "2026-12-10 17:45",
+   "kontrol_tr": "2026-12-10 19:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-08",
@@ -102,7 +102,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-08",
-   "kontrol_tr": "2026-12-10 17:45",
+   "kontrol_tr": "2026-12-10 19:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-08",
@@ -136,7 +136,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-07",
-   "kontrol_tr": "2026-12-10 17:45",
+   "kontrol_tr": "2026-12-10 19:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-07",
@@ -156,7 +156,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-04",
-   "kontrol_tr": "2026-12-10 17:45",
+   "kontrol_tr": "2026-12-10 19:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-04",
@@ -170,6 +170,17 @@
   "arsiv_son_gun": "2026-12-10",
   "arsiv_durum": "OK",
   "kurum_bildirimleri": [
+   {
+    "gun": "2026-12-10",
+    "zaman": "10.12.2026 18:23:17",
+    "kurum": "BORSA İSTANBUL A.Ş.",
+    "konu": "BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu",
+    "ozet": "Pay Piyasasında Volatilite Bazlı Tedbir Sistemi",
+    "kod": "",
+    "ilgili": "FZLGY",
+    "kritik": true,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710130"
+   },
    {
     "gun": "2026-12-10",
     "zaman": "10.12.2026 17:39:50",
@@ -880,11 +891,11 @@
   "tasfiye_tedbir_diger": [],
   "rutin_sayim": {
    "Pay Alım Satım Bildirimi": 106,
+   "Borçlanma Araçlarının / Kira Sertifikalarının İşlem Görmeye Başlaması": 6,
    "Takasbank Ödünç Pay Piyasası Günlük Bülten": 6,
    "Takasbank Para Piyasası Günlük Bülten": 6,
    "Borçlanma Araçları, Yatırım Fonları ve Varant İtfa/Kupon/Getiri/ Nakdi Uzlaşı Ödeme İşlemleri": 6,
    "Hak Kullanımı": 6,
-   "Borçlanma Araçlarının / Kira Sertifikalarının İşlem Görmeye Başlaması": 5,
    "Pay Mali Hak Kullanım İşlemi - Nakit Ödeme": 2,
    "Varantların veya Sertifikaların İşlem Görmeye Başlaması": 1
   }
@@ -893,6 +904,34 @@
   "terim_sayisi": 20,
   "kod_sayisi": 13,
   "eslesmeler": [
+   {
+    "gun": "2026-12-10",
+    "zaman": "10.12.2026 19:17:35",
+    "kurum": "BİRLEŞİK İPOTEK FİNANSMANI A.Ş.",
+    "konu": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
+    "ozet": "TMKŞ Fair Finansman İkinci Varlık Finansmanı Fonu VDMK Kupon Oranı Bildirimi",
+    "kod": "TMKS",
+    "ilgili": "FAIRF",
+    "kritik": false,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710162",
+    "eslesen": [
+     "Fair Finansman"
+    ]
+   },
+   {
+    "gun": "2026-12-10",
+    "zaman": "10.12.2026 19:14:58",
+    "kurum": "ANEL ELEKTRİK PROJE TAAHHÜT VE TİCARET A.Ş.",
+    "konu": "TTK'nın 376. Maddesi Kapsamında Yapılan İşlemler",
+    "ozet": "TTK 376 Bilançosu hakkında",
+    "kod": "ANELE",
+    "ilgili": "",
+    "kritik": false,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710159",
+    "eslesen": [
+     "ANELE"
+    ]
+   },
    {
     "gun": "2026-12-10",
     "zaman": "10.12.2026 09:32:59",
@@ -1358,7 +1397,7 @@
     "2026-12-07": 3,
     "2026-12-08": 2,
     "2026-12-09": 1,
-    "2026-12-10": 15
+    "2026-12-10": 17
    },
    "DSTKF": {
     "2026-12-03": 1,
@@ -1397,7 +1436,7 @@
     "2026-12-07": 5,
     "2026-12-08": 1,
     "2026-12-09": 1,
-    "2026-12-10": 3
+    "2026-12-10": 4
    },
    "SELEC": {
     "2026-12-03": 1,
