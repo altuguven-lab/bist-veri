@@ -66,7 +66,7 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add data/alarm_etiket.json data/alarm_etiket.md data/alarm_zamanlama data/oran_golge data/fiyat_kontrol 2>/dev/null || true
           git add data/golge/kiyas.json data/golge/kiyas.md 2>/dev/null || true
-          git add data/cikis data/cikis_ek1 2>/dev/null || true   # 09.12 paket100/101
+          for y in data/cikis data/cikis_ek1; do [ -e "$y" ] && git add "$y"; done; true   # 10.12 paket110: ayri ayri; eksik dizin digerini engellemesin
           git add data/aday_sinyaller/ileri.json data/aday_sinyaller/ileri.md data/aday_sinyaller/golge.json 2>/dev/null || true   # 08.12 paket92: yalniz rapor; ham golge arsivini kopru yazar
           git diff --staged --quiet && exit 0
           git commit -m "Paket83 olcum $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
