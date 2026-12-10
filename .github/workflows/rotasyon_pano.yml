@@ -1,0 +1,36 @@
+# ROTASYON OLCUM PANOSU + IS YATIRIM ERISIM KESFI (10.12.2026, paket108) - SALT OLCUM, hukum/sinyal yok, brifinge bagli degil.
+name: Rotasyon pano
+on:
+  schedule:
+    - cron: "13 16 * * 5"   # Cuma 19:13 TSI, seans kapanisi sonrasi
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: rotasyon-pano
+  cancel-in-progress: false
+jobs:
+  olc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install yfinance==0.2.66 pandas numpy pdfplumber==0.11.4 pypdf==5.1.0
+      - name: Is Yatirim erisim kesfi
+        continue-on-error: true
+        run: python isyatirim_erisim_kesif.py
+      - name: Rotasyon panosu
+        run: python rotasyon_pano.py
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "rotasyon-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/rotasyon 2>/dev/null || true
+          git diff --staged --quiet && exit 0
+          git commit -m "Rotasyon pano $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && exit 0; sleep 5; done
+          exit 1
