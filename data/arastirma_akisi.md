@@ -7,8 +7,8 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | Kaynak | Durum | Adet |
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
-| hedeffiyat | OK | 20 |
-| haber | OK | 33 |
+| hedeffiyat | OK | 31 |
+| haber | OK | 34 |
 | kurum_yayin_sayfalari | OK | 46 |
 | kuresel_gorunum | OK | 14 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
@@ -19,6 +19,14 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 | Tarih | Sembol | Kurum (kademe) | Hedef TL | Tavsiye | Revizyon | Kaynak |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | AEFES | J. P. Morgan (-) | 33.0 | Endeks Üstü Getiri | YUKARI (17.8 → 85.4%) | ✅ (toplayıcı) |
+| 2026-12-10 | ULKER | J. P. Morgan (-) | 121.0 | TUT | ASAGI (145.0 → -16.6%) | ✅ (toplayıcı) |
+| 2026-12-10 | THYAO | J. P. Morgan (-) | 585.0 | Endeks Üstü Getiri | YUKARI (547.5 → 6.8%) | ✅ (toplayıcı) |
+| 2026-12-10 | MGROS | J. P. Morgan (-) | 1030.0 | Endeks Üstü Getiri | YUKARI (914.0 → 12.7%) | ✅ (toplayıcı) |
+| 2026-12-10 | KCHOL | J. P. Morgan (-) | 300.0 | Endeks Üstü Getiri | ASAGI (333.0 → -9.9%) | ✅ (toplayıcı) |
+| 2026-12-10 | FROTO | J. P. Morgan (-) | 100.0 | Endeks Üstü Getiri | ASAGI (226.8 → -55.9%) | ✅ (toplayıcı) |
+| 2026-12-10 | TOASO | J. P. Morgan (-) | 494.0 | Endeks Üstü Getiri | YUKARI (327.6 → 50.8%) | ✅ (toplayıcı) |
+| 2026-12-10 | BIMAS | J. P. Morgan (-) | 694.0 | Endeks Üstü Getiri | YUKARI (457.0 → 51.9%) | ✅ (toplayıcı) |
 | 2026-12-09 | PGSUS | Vakıf Yatırım (B) | 220.0 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
 | 2026-12-09 | TAVHL | Vakıf Yatırım (B) | 427.0 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
 | 2026-12-09 | THYAO | Vakıf Yatırım (B) | 450.0 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
@@ -40,6 +48,15 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 | Tarih | Sembol | Kurum (kademe) | Hedef TL | Tavsiye | Revizyon | Kaynak |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | MAVI | İş Yatırım (A) | 57.0 | AL | ASAGI (67.0 → -14.9%) | ✅ |
+| 2026-12-10 | MAVI | Tacirler Yatırım (B) | 54.0 | AL | ASAGI (60.8 → -11.2%) | ✅ (toplayıcı) |
+| 2026-12-10 | MAVI | ÜNLÜ & Co (A-) | 55.0 | AL | ASAGI (65.0 → -15.4%) | ✅ (toplayıcı) |
+| 2026-12-10 | MAVI | Deniz Yatırım (B) | 63.0 | AL | AYNI | ✅ (toplayıcı) |
+| 2026-12-10 | MAVI | Yapı Kredi Yatırım (A) | 55.0 | AL | AYNI | ✅ (toplayıcı) |
+| 2026-12-10 | CCOLA | J. P. Morgan (-) | 137.0 | Endeks Üstü Getiri | YUKARI (101.0 → 35.6%) | ✅ (toplayıcı) |
+| 2026-12-10 | ARCLK | J. P. Morgan (-) | 110.0 | Endeks Üstü Getiri | ASAGI (216.0 → -49.1%) | ✅ (toplayıcı) |
+| 2026-12-10 | SOKM | J. P. Morgan (-) | 81.0 | TUT | YUKARI (77.0 → 5.2%) | ✅ (toplayıcı) |
+| 2026-12-10 | MAVI | Gedik Yatırım (B) | 63.2 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
 | 2026-12-10 | MAVI | KuveytTürk Yatırım (-) | 52.0 | AL | AYNI | ✅ (toplayıcı) |
 | 2026-12-09 | TTRAK | Deniz Yatırım (B) | 564.0 | TUT | AYNI | ✅ (toplayıcı) |
 | 2026-12-04 | TSKB | Phillip Capital (B) | 18.4 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
@@ -48,6 +65,12 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-10 [FX Teknik Analiz Raporu 10/12/2026](https://arastirma.isyatirim.com.tr/2026/12/10/fx-teknik-analiz-raporu-10-12-2026/) (diger)
+- 2026-12-10 [ELÜS Günlük Bülteni 10/12/2026](https://arastirma.isyatirim.com.tr/2026/12/10/elus-gunluk-bulteni-10-12-2026/) (diger)
+- 2026-12-10 [Piyasalarda Bugün 10/12/2026](https://arastirma.isyatirim.com.tr/2026/12/10/piyasalarda-bugun-10-12-2026/) (diger)
+- 2026-12-10 [MAVI.IS: Mavi Giyim 3Ç 2026 Kar Analizi](https://arastirma.isyatirim.com.tr/2026/12/10/mavi-is-mavi-giyim-3c-2026-kar-analizi/) (diger)
+- 2026-12-10 [Sermaye Artırımları/Azaltımları ve Temettü Ödemeleri 10/12/2026](https://arastirma.isyatirim.com.tr/2026/12/10/sermaye-artirimlari-azaltimlari-ve-temettu-odemeleri-10-12-2026/) (diger)
+- 2026-12-10 [Pay Geri Alımları 10/12/2026](https://arastirma.isyatirim.com.tr/2026/12/10/pay-geri-alimlari-10-12-2026/) (diger)
 - 2026-12-10 [Günlük Yabancı Oranları 10/12/2026](https://arastirma.isyatirim.com.tr/2026/12/10/gunluk-yabanci-oranlari-10-12-2026/) (diger)
 - 2026-12-10 [Teknik Bülten 10/12/2026](https://arastirma.isyatirim.com.tr/2026/12/10/teknik-bulten-10-12-2026/) (diger)
 - 2026-12-10 [Günlük Açığa Satış Bilgileri 10/12/2026](https://arastirma.isyatirim.com.tr/2026/12/10/gunluk-aciga-satis-bilgileri-10-12-2026/) (diger)
@@ -64,6 +87,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
+- 2026-12-10 **JPMorgan**: [JPMorgan Borsa İstanbul’da 11 hisse için hedef fiyatını açıkladı - Ekonomim](https://news.google.com/rss/articles/CBMiugFBVV95cUxQc053ampJZmhiMmFtdFh6OXZaU0FMdml0TVZpYVRoeThSY05Ya1lKNlI2bWFmQ3c5SHM0X2l4anByeDA2TGlibGw0akJRcHNtU2V4Ri1LUFdad3RIWTBGSENvSFlFMkJ3NmM2RnhTY3BLUE1BR3NaUFZDWGJuazR2ZXA3YjIxUnBLNkJTdFk0Qkp6YnRUeHBuVm43QlhVYzdxVFRRaVBOSDNFSy1UcHM2dGVhb0liMjVGdkE?oc=5)
+- 2026-12-10 **JPMorgan**: [JPMorgan Borsa İstanbul’da 11 hisse için hedef fiyat ve tavsiyelerini açıkladı - Borsa Gundem](https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ0lHd0daaVA3SWFlNnVNazdPUUVMd3VaOUMtcS1PV1o2d3JrVDZjaHNYZWN4NFkxZDFTMkVXX2lHdGkxWUVacmZzUmd0TmIydUo2aExaNmlJckd2WmFYcFlGeU8zTEE4SmtpaU96NHJlRldJSTE1YVlrVVpuTE44ci1ObTBnd2NjWmdSRkJTTWtYQmQyYi1TdThENU1Zc3BSVFVaVmdtc1B4cXJ1?oc=5)
+- 2026-12-10 **Fitch**: [Fitch, Şişecam'ın 2027 beklentilerini açıkladı - Manşet Haber](https://news.google.com/rss/articles/CBMiggFBVV95cUxQUkFITGNBTHNMdU1weGJWbnZ3THZuOWRQX0JjQllDR1dLb2xsMWszZWdxeTBKTXo4RTR0eklzYmtoTF9HU29BYmw5NjVwYlJjaUlyM0lEUFk1dGxKYjBiNFV2TzBlaTVlNl9TNU5KeC1ac25NMXlpeFljOXhUbXl1a1pn?oc=5)
 - 2026-12-09 **Fitch**: [Fitch, Şişecam’ın kredi notunu düşürdü - EKOTÜRK](https://news.google.com/rss/articles/CBMidEFVX3lxTE10THVjU0ZTU1JlN2x2cjVRZ2x2Z2RfOWRxeXN0dlZhbzlhZkZDWWJiQWhnWVduUTRXejNPb3VvVXEzZEw0T1BRWURPdVlybDRVTnFNOVRtU3NKVko4TWNLSjFNbFl2Z1A2XzhkSVl3d09zeS1U?oc=5)
 - 2026-12-09 **Bank of America**: [BofA’dan Türk Hava Yolları’nda (THYAO) 463 milyon TL’lik satış - Paratic Haber](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSXZENXc4SzkzbzdCSGtsN0tHZjJBajZDQ2g2SGlSNWEtU2ZuOWNYVE5rbHFaUFNPRVRVU0ZsZDkzeVJSSDJPTmE3OGJfLWR0eW03ZjIxM193Sk9vNG9jTU5jSXQxUU81Zm5PNjdhT05HREhDSUozVlNNSG84RWtxU3NYNzU?oc=5)
 - 2026-12-09 **Fitch**: [Fitch Ratings: Şişecam (SISE) Kredi Notunu Güncelledi - Finans Hattı](https://news.google.com/rss/articles/CBMickFVX3lxTE5VUlRBYVlVZmFnSXFtODhRTU1KOUM1VjBFUldXMTRrVDV2aDBOOGhsOExaTFNOUGlsckFIUG9oa0tvTUUyQWFJVUUwWjZybmdmV3hKdF9wQjZGWDcwTEM5aGhIVHpLQlhKdjBnMUZnbXZWQQ?oc=5)
@@ -86,9 +112,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-07 **Goldman Sachs**: [Goldman Sachs'tan Türkiye raporu: Faiz ve cari fazla tahmini - CNBC-e](https://news.google.com/rss/articles/CBMinAFBVV95cUxPLWJqU0F6cHE0dFFEbWRnY2tLTHJBcEVabk9wSG1FU2hmV0JSem9zb2dLZzNsVmFCOWVrQVZsLV92NDhiSmlNVFdSaEY4aDl3dHg2Mk9qWTdpblF5RzBiVzhiMGs3ME5Qd3VyTXlUTThMNUJOci04OHZvYTFqQ0NFMi0yWkhXWEI5WWc3Nkx2VlBXcmNaa1JQeFVEWmU?oc=5)
 - 2026-12-06 **Bank of America**: [BofA, TL için kısa pozisyon açtı, ABD’de 1,2 milyar dolarlık ceza davası sürüyor - Borsatek](https://news.google.com/rss/articles/CBMicEFVX3lxTE1QMnVGYmlPd2hJNEtJd0VTU25GVmtkZFBCRmk3R1p1U09BQTV0VEJmTUpSRzJqODhNUjNEY2dVZXVFU3hmR1RjOUQ4X09RSDRDZDhZcnV3X2ktb1kzOVlKQi1PZHRPTTZlYWFIRmR6Xy0?oc=5)
 - 2026-12-06 **Morgan Stanley**: [Morgan Stanley TCMB İçin Mart 2027'yi İşaret Etti - www.flashistanbul.com.tr](https://news.google.com/rss/articles/CBMisAFBVV95cUxPNVhZMC1BZXRnenVsQUZrVjdrUTNYYVE0WDlscTlJMHplb21EWVNnYWZ2V2dINXVvLUxFLUZwWnp0YmhlcjVfLWowWVJJQU1WZlNScWYzN0UtRGlQNEg3Y0U0RGh2VmdzVTNUUFdoTWJBMlQ1YTdLNlpSWWJWYmdtSFQzU21neEpXR3N4VjFIZzgzSW1OY3BsVUE0ZmpRZTFPSUVjenBJblNSM2JRdmw0Qg?oc=5)
-- 2026-12-06 **HSBC**: [SASA Hisselerinde HSBC Satışları Ve Güncel Durum - Finans Hattı](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRFNHZzNyNldoMHpKbzZ4Q3pHazZ3SGc3YjFIVG52cXBUb19OaWVQRkFqZERyMUpnZ3NwMHNsLV9lSWRuZW42bFJyNlA5R1VnVjBWUWtFcWRGNHMwRFJ2Mll1NWllSVg4b0otQURHdkRNMDhRVFVES3pHRy1JeFg0UWJn?oc=5)
-- 2026-12-06 **HSBC**: [Sasa Polyester (SASA) hisselerinde HSBC üzerinden yüklü satış - Rota Borsa](https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ1lXVjhzamxkUUpwbW95cE5pbzdQbG85S0FTdVhPZlNjeHFnTzBGNzhLT2oyYk9Pb1c3YjFYazVScmxUN0VkOE9ieXZlUWc2OE9lOWJsZmtQS2dJdzJhZjJSMV9xSWpqTEZXbXdwTkN0aVk2Y1pXYkg3SXlqc2JuZVJzTHNhRWdtdEtzMw?oc=5)
-- 2026-12-06 **Deutsche Bank**: [Deutsche Bank'ın En Çok Aldığı BIST Hisseleri - Güncel Liste - Finans Hattı](https://news.google.com/rss/articles/CBMiggFBVV95cUxOUnJpemJzOVFkY3BQVTRTMjNWOGI4UXhXb21vMVBoZFI3VmZiYUxQSVlvSDEyRDk0a25kNzdKLXl3S1AybGdSeWtFY1p2RmpvbUJNOWZHcjN5cnJtdFBHWUM5cUJJNzZLaXozTEFDdTNiNGFtaF9BYWJMUFNxNWRPd2pR?oc=5)
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
