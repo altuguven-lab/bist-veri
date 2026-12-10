@@ -36,7 +36,7 @@ jobs:
         run: |
           git config user.name "uyelik-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/arsiv/bist_duyuru data/arsiv/endeks_uyelik_geri config/bist100_uyeler.txt data/endeks_kap/liste.json 2>/dev/null || true
+          for y in data/arsiv/bist_duyuru/ham data/arsiv/endeks_uyelik_geri config/bist100_uyeler.txt data/endeks_kap/liste.json; do [ -e "$y" ] && git add "$y"; done; true   # 10.12 paket110
           git diff --staged --quiet && exit 0
           git commit -m "BIST 100 gecmis uyelik (geriye kurulum) [skip ci]"
           # 09.12 (paket104): ayni anda iki kosu olursa cakisma -> bu kosunun (yeni) ciktisi korunur
