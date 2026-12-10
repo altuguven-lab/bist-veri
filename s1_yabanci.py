@@ -1,0 +1,460 @@
+#!/usr/bin/env python3
+"""
+S1 - YABANCI AKIMI ADAYLARI (10.12.2026, paket109). ON KAYIT: ON_KAYIT_S1_YABANCI.md (ONAYLANDI degilse calismaz).
+ADAY ailesi (yuva 3, kural 7 09.12 istisnasi): tarihsel en fazla TARIHSEL_TEYIT, gecerse yalniz golge. TAVSIYE DEGILDIR.
+
+Kollar (parametreler ON KAYITTA sabit):
+  S1A  aylik: Borsa Istanbul'un KAP'a yukledigi "Yabanci Yatirimci Islemleri" PDF'i (pay bazinda alis/satis ABD$).
+       Skor = (alis$ - satis$) / (alis$ + satis$). Giris: KAP yayim gununden SONRAKI ilk seans kapanisi.
+       Evren: giris gunu ceyreginin gercek BIST 100 uyeleri; yabanci brut islemi evrenin alt %10'unda olanlar dislanir.
+       Q5 (en yuksek %20) - evren esit agirlik - %0,25. h=10 birincil, h=20 ikincil. Ek kol: Q5 ve veri ayi getirisi <= medyan.
+  S1H  haftalik: TCMB EVDS TP.MKNETHAR.M7 (yurt disi yerlesiklerin haftalik hisse net alimi, toplam; yayim gecikmesi 8 gun).
+       Her pay icin akim duyarliligi beta: haftalik (pay - evren EW) getirisi ~ z(akim), son 104 hafta, yalniz bilinen haftalar.
+       Her 10 seansta bir: bilinen son akim z > +0,5 ise beta Q5, z < -0,5 ise beta Q1 alinir; arada pozisyon yok. h=10, %0,25.
+Kontroller: plasebo (S1A: skorlar aylar arasinda karistirilir, 100 permutasyon; S1H: akim serisi dairesel kaydirilir, 50 kaydirma;
+  her biri tam yeniden hesap, tohum 20261210)
+  ve eslesmis kontrol (ayni sektor, en yakin 21g getiri + 63g oynaklik). Nakit: EVDS TP.APIFON4 (bilgi).
+VERI POLITIKASI (10.12): BIST telif metni yazili izin olmadan "kopya edilemez, uygulamaya konulamaz, dagitilamaz". Bu nedenle
+  ham PDF diske/depoya YAZILMAZ (yalniz bellekte ayristirilir); pay bazinda deger, secilen pay listesi ve skor DEPOYA YAZILMAZ.
+  Depoya yalniz toplu istatistik (donem ortalamasi, t, plasebo p, hukum) ve donem bazinda tek sayi (portfoy fazla getirisi) yazilir.
+  Altug BIST'ten yazili izin alirsa ya da depo ozele alinirsa S1_PAY_YAZ=1 ile pay bazinda cikti acilir.
+Tarihsel kesif BIR KEZ yapilir (data/s1_yabanci/tarihsel.json varsa tekrar edilmez). Ileri donem: ON KAYIT onay tarihinden sonraki yayimlar.
+"""
+import datetime as dt
+import io
+import json
+import os
+import re
+import sys
+import time
+
+import numpy as np
+import pandas as pd
+
+import endeks_kap_topla as ekt
+from sagkalim_pit_duyarlilik import fiyatlar, uyelik_maskesi, yeni_kod_haritasi
+
+ON_KAYIT = "ON_KAYIT_S1_YABANCI.md"
+UYELIK = "data/arsiv/endeks_uyelik_geri/bist100.json"
+HARITA = "data/arsiv/endeks_agirlik/sektor_resmi/harita.json"
+KAP_LISTE = "data/endeks_kap/liste.json"
+CIKTI = "data/s1_yabanci"
+KONU = "Yabancı Yatırımcı İşlemleri"
+MALIYET = 0.25
+H_BIRINCIL, H_IKINCIL = 10, 20
+DILIM, BRUT_ALT = 0.20, 0.10
+HAFTA_BETA, Z_ESIK, AKIM_GECIKME = 104, 0.5, 8
+PERM_A, KAYDIR_H, TOHUM = 100, 50, 20261210
+ILERI_MIN = {"S1A": 12, "S1H": 24}
+AYLAR = {"OCAK": 1, "ŞUBAT": 2, "SUBAT": 2, "MART": 3, "NİSAN": 4, "NISAN": 4, "MAYIS": 5, "HAZİRAN": 6, "HAZIRAN": 6,
+         "TEMMUZ": 7, "AĞUSTOS": 8, "AGUSTOS": 8, "EYLÜL": 9, "EYLUL": 9, "EKİM": 10, "EKIM": 10, "KASIM": 11, "ARALIK": 12}
+PAY_YAZ = os.environ.get("S1_PAY_YAZ") == "1"
+
+
+# ---------------------------------------------------------------- ON KAYIT
+def onay_tarihi(yol=ON_KAYIT):
+    if not os.path.exists(yol):
+        return None
+    m = re.search(r"ONAYLANDI\s+(\d{2})\.(\d{2})\.(\d{4})", open(yol, encoding="utf-8").read())
+    return dt.date(int(m.group(3)), int(m.group(2)), int(m.group(1))) if m else None
+
+
+# ---------------------------------------------------------------- S1A veri (KAP PDF, bellekte)
+def tr_sayi(s):
+    return float(s.replace(".", "").replace(",", "."))
+
+
+def pdf_ayristir(metin):
+    """Donus: (yil, ay), {kod: (alis_usd, satis_usd)}. Satir: KOD.E <ad> 6 sayi (nominal/TL/$ alis, nominal/TL/$ satis)."""
+    m = re.search(r"(\d{4})\s+YILI\s+([A-ZÇĞİÖŞÜ]+)\s+AYI", metin.upper().replace("İ", "İ"))
+    donem = (int(m.group(1)), AYLAR.get(m.group(2))) if m and AYLAR.get(m.group(2)) else None
+    out = {}
+    for satir in metin.splitlines():
+        t = satir.split()
+        if len(t) < 8 or not re.fullmatch(r"[A-ZÇĞİÖŞÜ0-9]{3,6}\.E", t[0]):
+            continue
+        son = t[-6:]
+        if not all(re.fullmatch(r"\d{1,3}(?:\.\d{3})*(?:,\d+)?|\d+(?:,\d+)?", x) for x in son):
+            continue
+        out[t[0][:-2]] = (tr_sayi(son[2]), tr_sayi(son[5]))
+    return donem, out
+
+
+def bildirimler():
+    """KAP listesi (depodaki liste.json + son 120 gun guncellemesi, bellekte). Donus: [(yayim datetime, idx)]."""
+    d = json.load(open(KAP_LISTE, encoding="utf-8"))
+    oid = d.get("oid")
+    tum = dict(d.get("tum", {}))
+    try:
+        ekt.robots()
+        g = {"tum": tum, "hatalar": [], "son_tarama": (dt.date.today() - dt.timedelta(days=120)).isoformat()}
+        if oid:
+            ekt.listele(oid, g)
+    except Exception as e:                                             # noqa: BLE001
+        print(f"UYARI: KAP guncellemesi yapilamadi ({type(e).__name__})", file=sys.stderr)
+    out = []
+    for idx, b in tum.items():
+        if (b.get("subject") or "").strip() == KONU and "BORSA" in (b.get("kapTitle") or "").upper():
+            try:
+                out.append((dt.datetime.strptime(b["publishDate"], "%d.%m.%Y %H:%M:%S"), int(idx)))
+            except (KeyError, ValueError, TypeError):
+                continue
+    return sorted(out)
+
+
+def aylik_veri(liste):
+    """Her bildirim: sayfa -> ekler -> Turkce PDF bellekte -> ayristir. Ayni donem icin SON yayim gecerli degil, ILK yayim (PIT)."""
+    import pdfplumber
+    veri, hata = {}, []
+    onb = onbellek_oku()
+    for yayim, idx in liste:
+        if str(idx) in onb:                                            # GitHub Actions onbellegi (depoya yazilmaz)
+            d, tablo = onb[str(idx)]
+            if d and tuple(d) not in veri:
+                veri[tuple(d)] = {"yayim": yayim, "idx": idx, "tablo": {k: tuple(v) for k, v in tablo.items()}}
+            continue
+        try:
+            s = ekt.getir(f"{ekt.KOK}/tr/Bildirim/{idx}")[0].decode("utf-8", errors="replace")
+            ekler = sorted(set(re.findall(r'href="(https://www\.kap\.org\.tr/tr/api/file/download/[0-9a-f]+)"', s)))
+            sonuc = None
+            for u in ekler:
+                v, tur, ad = ekt.getir(u)
+                if not v.startswith(b"%PDF"):
+                    continue
+                with pdfplumber.open(io.BytesIO(v)) as pdf:
+                    metin = "\n".join((p.extract_text() or "") for p in pdf.pages)
+                donem, tablo = pdf_ayristir(metin)                      # Ingilizce ek "YILI ... AYI" basligi tasimaz
+                time.sleep(ekt.BEKLE)
+                if donem and len(tablo) >= 50:
+                    sonuc = (donem, tablo)
+                    break
+            if sonuc:
+                onb[str(idx)] = [list(sonuc[0]), sonuc[1]]
+            if sonuc and sonuc[0] not in veri:
+                veri[sonuc[0]] = {"yayim": yayim, "idx": idx, "tablo": sonuc[1]}
+            elif not sonuc:
+                hata.append(f"{idx}: ayrismadi")
+        except Exception as e:                                         # noqa: BLE001
+            hata.append(f"{idx}: {type(e).__name__} {str(e)[:60]}")
+        time.sleep(ekt.BEKLE)
+    onbellek_yaz(onb)
+    return veri, hata
+
+
+ONBELLEK = ".s1_onbellek/aylik.json"     # yalniz actions/cache ile saklanir; is akisi bu klasoru commit etmez
+
+
+def onbellek_oku():
+    try:
+        return json.load(open(ONBELLEK, encoding="utf-8"))
+    except Exception:                                                  # noqa: BLE001
+        return {}
+
+
+def onbellek_yaz(onb):
+    os.makedirs(os.path.dirname(ONBELLEK), exist_ok=True)
+    json.dump(onb, open(ONBELLEK, "w", encoding="utf-8"))
+
+
+# ---------------------------------------------------------------- ortak
+def sonraki_seans(gunler, tarih):
+    i = int(np.searchsorted(gunler, pd.Timestamp(tarih), side="right"))
+    return i if i < len(gunler) else None
+
+
+def eslesmis_kontrol(P, i, secilen, aday, sektor):
+    """Her secilen pay icin ayni sektordeki secilmemis en yakin (21g getiri, 63g oynaklik) pay. Donus: kontrol listesi."""
+    if i < 64:
+        return []
+    r21 = P.iloc[i] / P.iloc[i - 21] - 1
+    vol = P.iloc[i - 63:i + 1].pct_change(fill_method=None).std()
+    zr, zv = (r21 - r21[aday].mean()) / (r21[aday].std() or 1), (vol - vol[aday].mean()) / (vol[aday].std() or 1)
+    havuz = [k for k in aday if k not in secilen]
+    out = []
+    for k in secilen:
+        ad = [h for h in havuz if sektor.get(h) == sektor.get(k)] or havuz
+        ad = [h for h in ad if np.isfinite(zr.get(h, np.nan)) and np.isfinite(zv.get(h, np.nan))]
+        if ad and np.isfinite(zr.get(k, np.nan)):
+            out.append(min(ad, key=lambda h: (zr[h] - zr[k]) ** 2 + (zv[h] - zv[k]) ** 2))
+    return out
+
+
+def ileri_getiri(P, i, h, kodlar):
+    if i + h >= len(P) or not kodlar:
+        return pd.Series(dtype=float)
+    return (P.iloc[i + h][kodlar] / P.iloc[i][kodlar] - 1).dropna()
+
+
+def ozet(x, maliyetli=True):
+    x = np.asarray([v for v in x if v is not None and np.isfinite(v)])
+    if len(x) < 3:
+        return {"n": int(len(x))}
+    sd = x.std(ddof=1)
+    o = {"n": int(len(x)), "ort_pct": round(float(x.mean()), 3), "t": round(float(x.mean() / (sd / np.sqrt(len(x)))), 2) if sd > 0 else None,
+         "isabet": round(float((x > 0).mean()), 3)}
+    if maliyetli and sd > 0:
+        o["brut_t"] = round(float((x.mean() + MALIYET) / (sd / np.sqrt(len(x)))), 2)
+    return o
+
+
+def hukum(o, plasebo_p, kontrol_ort):
+    t = o.get("t")
+    if t is None or o.get("n", 0) < 12:
+        return "VERI_YETERSIZ"
+    # TERS maliyet ONCESI getiriyle olculur (maliyet tek basina negatif t uretir; 10.12 sahte veri denemesinde goruldu)
+    ob = o.get("brut_t")
+    if ob is not None and ob <= -2.0:
+        return "TERS"
+    if t >= 2.0 and plasebo_p is not None and plasebo_p < 0.05 and kontrol_ort is not None and kontrol_ort > 0:
+        return "TARIHSEL_TEYIT"
+    return "KENAR_YOK"
+
+
+# ---------------------------------------------------------------- S1A test
+def s1a_donemler(P, maske, aylik, sektor, puan_kaynak=None):
+    """Donus: donem kayitlari (tarih, fazla h10/h20 %, sessiz kol %, kontrol farki %). puan_kaynak: plasebo icin skor eslemesi."""
+    gun = P.index
+    kayit = []
+    anahtarlar = sorted(aylik)
+    for j, donem in enumerate(anahtarlar):
+        a = aylik[donem]
+        i = sonraki_seans(gun, a["yayim"].date())
+        if i is None or i + H_BIRINCIL >= len(P):
+            continue
+        tablo = aylik[puan_kaynak[j]]["tablo"] if puan_kaynak else a["tablo"]
+        uy = [k for k in maske.columns if maske.iloc[i][k] and np.isfinite(P.iloc[i][k])]
+        sk = {k: (b - s) / (b + s) for k, (b, s) in tablo.items() if k in uy and (b + s) > 0}
+        if len(sk) < 30:
+            continue
+        brut = pd.Series({k: sum(tablo[k]) for k in sk})
+        tut = brut[brut > brut.quantile(BRUT_ALT)].index
+        skor = pd.Series(sk)[tut].sort_values(ascending=False)
+        n = max(1, int(round(len(skor) * DILIM)))
+        q5 = skor.index[:n].tolist()
+        ev = list(skor.index)
+        r = {"tarih": str(gun[i].date())}
+        for h in (H_BIRINCIL, H_IKINCIL):
+            fs, fe = ileri_getiri(P, i, h, q5), ileri_getiri(P, i, h, ev)
+            r[f"h{h}"] = float((fs.mean() - fe.mean()) * 100 - MALIYET) if len(fs) and len(fe) else None
+        # sessiz kol: veri ayi getirisi (ay basi -> ay sonu) <= medyan
+        y, m = donem
+        ab, ason = pd.Timestamp(y, m, 1), pd.Timestamp(y, m, 1) + pd.offsets.MonthEnd(0)
+        ib, ie = int(np.searchsorted(gun, ab)), int(np.searchsorted(gun, ason, side="right")) - 1
+        if 0 < ib < ie < i:
+            ag = (P.iloc[ie][ev] / P.iloc[ib - 1][ev] - 1).dropna()
+            ses = [k for k in q5 if k in ag.index and ag[k] <= ag.median()]
+            fs, fe = ileri_getiri(P, i, H_BIRINCIL, ses), ileri_getiri(P, i, H_BIRINCIL, ev)
+            r["sessiz"] = float((fs.mean() - fe.mean()) * 100 - MALIYET) if len(fs) >= 2 and len(fe) else None
+        kon = eslesmis_kontrol(P, i, q5, ev, sektor)
+        fs, fk = ileri_getiri(P, i, H_BIRINCIL, q5), ileri_getiri(P, i, H_BIRINCIL, kon)
+        r["kontrol"] = float((fs.mean() - fk.mean()) * 100) if len(fs) and len(fk) else None
+        if PAY_YAZ:
+            r["q5"] = q5
+        kayit.append(r)
+    return kayit
+
+
+def s1a_plasebo(P, maske, aylik, sektor, gercek):
+    rng = np.random.default_rng(TOHUM)
+    n = len(aylik)
+    if n < 6 or gercek is None:
+        return None
+    say, top = 0, 0
+    for _ in range(PERM_A):
+        perm = rng.permutation(n).tolist()
+        if all(perm[j] == j for j in range(n)):
+            continue
+        k = s1a_donemler(P, maske, aylik, sektor, puan_kaynak=[sorted(aylik)[p] for p in perm])
+        x = [r["h10"] for r in k if r.get("h10") is not None]
+        if x:
+            top += 1
+            say += float(np.mean(x)) >= gercek
+    return round(say / top, 3) if top else None
+
+
+# ---------------------------------------------------------------- S1H test
+def akim_serisi():
+    anahtar = os.environ.get("TCMB_EVDS_API_KEY")
+    if not anahtar:
+        return None
+    from likidite_pano import evds_seri
+    s = evds_seri("TP.MKNETHAR.M7", anahtar, bas=dt.date(2014, 1, 1))
+    return s if len(s) else None
+
+
+def s1h_donemler(P, maske, akim, sektor, kaydir=0):
+    gun = P.index
+    Rw = P.resample("W-FRI").last().pct_change(fill_method=None)
+    Mw = maske.resample("W-FRI").last().astype(bool)
+    ew = Rw.where(Mw).mean(axis=1)
+    fazla = Rw.sub(ew, axis=0)
+    a = akim.copy()
+    if kaydir:
+        a = pd.Series(np.roll(a.values, kaydir), index=a.index)
+    a_w = a.resample("W-FRI").sum(min_count=1)
+    kayit = []
+    i = 120
+    while i + H_BIRINCIL < len(P):
+        t = gun[i]
+        bilinen = a_w[a_w.index + pd.Timedelta(days=AKIM_GECIKME) <= t].dropna()
+        if len(bilinen) >= HAFTA_BETA + 52:
+            z_ser = (bilinen - bilinen.rolling(156, min_periods=104).mean()) / bilinen.rolling(156, min_periods=104).std()
+            z = z_ser.iloc[-1]
+            if np.isfinite(z) and abs(z) > Z_ESIK:
+                hafta = bilinen.index[-HAFTA_BETA:]
+                x = ((bilinen - bilinen.mean()) / bilinen.std()).reindex(hafta)
+                uy = [k for k in maske.columns if maske.iloc[i][k] and np.isfinite(P.iloc[i][k])]
+                Y = fazla.reindex(hafta)[uy]
+                ok = Y.notna().sum() >= 52
+                Y = Y.loc[:, ok]
+                xv = x.values
+                beta = {k: float(np.polyfit(xv[Y[k].notna().values], Y[k].dropna().values, 1)[0]) for k in Y.columns}
+                b = pd.Series(beta).sort_values(ascending=(z < 0))
+                if len(b) >= 30:
+                    n = max(1, int(round(len(b) * DILIM)))
+                    sec, ev = b.index[:n].tolist(), list(b.index)
+                    fs, fe = ileri_getiri(P, i, H_BIRINCIL, sec), ileri_getiri(P, i, H_BIRINCIL, ev)
+                    r = {"tarih": str(t.date()), "z": round(float(z), 2),
+                         "h10": float((fs.mean() - fe.mean()) * 100 - MALIYET) if len(fs) and len(fe) else None}
+                    kon = eslesmis_kontrol(P, i, sec, ev, sektor)
+                    fk = ileri_getiri(P, i, H_BIRINCIL, kon)
+                    r["kontrol"] = float((fs.mean() - fk.mean()) * 100) if len(fs) and len(fk) else None
+                    kayit.append(r)
+        i += H_BIRINCIL
+    return kayit
+
+
+def s1h_plasebo(P, maske, akim, sektor, gercek):
+    if gercek is None:
+        return None
+    rng = np.random.default_rng(TOHUM + 1)
+    n = len(akim)
+    say, top = 0, 0
+    for _ in range(KAYDIR_H):
+        k = s1h_donemler(P, maske, akim, sektor, kaydir=int(rng.integers(26, n - 26)))
+        x = [r["h10"] for r in k if r.get("h10") is not None]
+        if x:
+            top += 1
+            say += float(np.mean(x)) >= gercek
+    return round(say / top, 3) if top else None
+
+
+# ---------------------------------------------------------------- ana akis
+def bolum(kayit, alan, ayrim):
+    eski = [r[alan] for r in kayit if r.get(alan) is not None and r["tarih"] < ayrim]
+    yeni = [r[alan] for r in kayit if r.get(alan) is not None and r["tarih"] >= ayrim]
+    return {"tum": ozet(eski + yeni), "2024_oncesi": ozet(eski), "2024_sonrasi": ozet(yeni)}
+
+
+def main():
+    onay = onay_tarihi()
+    if not onay:
+        print("S1: ON_KAYIT_S1_YABANCI.md ONAYLANDI degil; calismadi.")
+        return 0
+    os.makedirs(CIKTI, exist_ok=True)
+    u = json.load(open(UYELIK, encoding="utf-8"))
+    donemler = {q: d for q, d in u["donemler"].items() if d["bas"] >= "2017-01-01"}
+    kmap = yeni_kod_haritasi(u.get("kod_degisiklikleri") or [])
+    sektor_h = json.load(open(HARITA, encoding="utf-8"))["harita"]
+    sektor = {k: sektor_h.get(kmap.get(k, k), sektor_h.get(k, {})).get("sektor", "Bilinmiyor") for k in
+              {k for d in donemler.values() for k in d["uyeler"]}}
+    kodlar = set(sektor)
+    P, _ = fiyatlar(kodlar, kmap, bas="2017-01-01")
+    maske = uyelik_maskesi(P.index, donemler, P.columns)
+    s = {"uretim_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M"), "onay": str(onay),
+         "veri_politikasi": "toplu istatistik; pay bazinda deger yazilmaz" if not PAY_YAZ else "S1_PAY_YAZ=1"}
+    # S1A
+    liste = bildirimler()
+    aylik, hata = aylik_veri(liste)
+    s["S1A_veri"] = {"bildirim": len(liste), "ayristirilan_ay": len(aylik), "hata": hata[:20],
+                     "ilk": "-".join(map(str, min(aylik))) if aylik else None, "son": "-".join(map(str, max(aylik))) if aylik else None,
+                     "gecikme_is_gunu": gecikme_ozet(aylik)}
+    kA = s1a_donemler(P, maske, aylik, sektor)
+    # S1H
+    akim = akim_serisi()
+    kH = s1h_donemler(P, maske, akim, sektor) if akim is not None else []
+    s["S1H_veri"] = {"akim_hafta": int(len(akim)) if akim is not None else 0}
+    sinir = pd.Timestamp(onay)
+    tarihsel_yol = f"{CIKTI}/tarihsel.json"
+    if not os.path.exists(tarihsel_yol):
+        tA = [r for r in kA if pd.Timestamp(r["tarih"]) < sinir]
+        tH = [r for r in kH if pd.Timestamp(r["tarih"]) < sinir]
+        gA = ozet([r["h10"] for r in tA if r.get("h10") is not None]).get("ort_pct")
+        gH = ozet([r["h10"] for r in tH if r.get("h10") is not None]).get("ort_pct")
+        pA = s1a_plasebo(P, maske, {k: v for k, v in aylik.items() if v["yayim"] < sinir.to_pydatetime()}, sektor, gA)
+        pH = s1h_plasebo(P, maske, akim, sektor, gH) if akim is not None else None
+        t = {"uretim_utc": s["uretim_utc"]}
+        for ad, kay, p in (("S1A", tA, pA), ("S1H", tH, pH)):
+            o = bolum(kay, "h10", "2024-01-01")
+            ko = ozet([r["kontrol"] for r in kay if r.get("kontrol") is not None], maliyetli=False)
+            t[ad] = {"h10": o, "kontrol_farki": ko, "plasebo_p": p, "hukum": hukum(o["tum"], p, ko.get("ort_pct"))}
+        t["S1A"]["h20"] = bolum(tA, "h20", "2024-01-01")
+        t["S1A"]["h20"]["hukum"] = hukum(t["S1A"]["h20"]["tum"], pA, t["S1A"]["kontrol_farki"].get("ort_pct"))
+        t["S1A"]["sessiz"] = bolum(tA, "sessiz", "2024-01-01")
+        t["S1A"]["sessiz"]["hukum"] = hukum(t["S1A"]["sessiz"]["tum"], pA, t["S1A"]["kontrol_farki"].get("ort_pct"))
+        t["donem_sayi"] = {"S1A": [{"tarih": r["tarih"], "h10": round(r["h10"], 3) if r.get("h10") is not None else None} for r in tA],
+                           "S1H": [{"tarih": r["tarih"], "h10": round(r["h10"], 3) if r.get("h10") is not None else None, "z": r["z"]} for r in tH]}
+        json.dump(t, open(tarihsel_yol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    t = json.load(open(tarihsel_yol, encoding="utf-8"))
+    iA = [r for r in kA if pd.Timestamp(r["tarih"]) >= sinir]
+    iH = [r for r in kH if pd.Timestamp(r["tarih"]) >= sinir]
+    s["ileri"] = {}
+    for ad, kay in (("S1A", iA), ("S1H", iH)):
+        o = ozet([r["h10"] for r in kay if r.get("h10") is not None])
+        ko = ozet([r["kontrol"] for r in kay if r.get("kontrol") is not None], maliyetli=False)
+        hk = "BEKLEYEN_HUKUM" if o.get("n", 0) < ILERI_MIN[ad] else ("GECTI" if (o.get("t") or 0) >= 2 and (ko.get("ort_pct") or 0) > 0
+                                                                      else ("TERS" if (o.get("brut_t") or 0) <= -2 else "KENAR_YOK"))
+        s["ileri"][ad] = {"h10": o, "kontrol_farki": ko, "gereken_donem": ILERI_MIN[ad], "hukum": hk,
+                          "donemler": [{"tarih": r["tarih"], "h10": None if r.get("h10") is None else round(r["h10"], 3)} for r in kay]}
+    s["nakit_10_seans"] = nakit_bilgi()
+    json.dump(s, open(f"{CIKTI}/sonuc.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=str)
+    open(f"{CIKTI}/sonuc.md", "w", encoding="utf-8").write(md(s, t))
+    hk = {"S1A_H10": t["S1A"]["hukum"], "S1A_H20": t["S1A"]["h20"]["hukum"], "S1A_SESSIZ": t["S1A"]["sessiz"]["hukum"],
+          "S1H_H10": t["S1H"]["hukum"]}
+    hk = {k: ("BEKLEYEN_HUKUM" if v == "VERI_YETERSIZ" else v) for k, v in hk.items()}
+    json.dump({"on_kayit": ON_KAYIT, "denemeler": [{"hukum": hk, "ileri": {k: v["hukum"] for k, v in s["ileri"].items()},
+                                                     "guncelleme_utc": s["uretim_utc"]}]},
+              open(f"{CIKTI}/deneme_kaydi.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"S1: tarihsel {hk} | ileri {[(k, v['hukum'], v['h10'].get('n')) for k, v in s['ileri'].items()]} | aylar {len(aylik)}")
+    return 0
+
+
+def gecikme_ozet(aylik):
+    g = []
+    for (y, m), a in aylik.items():
+        ay_sonu = (pd.Timestamp(y, m, 1) + pd.offsets.MonthEnd(0)).date()
+        g.append(int(np.busday_count(ay_sonu + dt.timedelta(days=1), a["yayim"].date())) + 1)
+    return {"medyan": float(np.median(g)), "min": int(min(g)), "max": int(max(g))} if g else None
+
+
+def nakit_bilgi():
+    try:
+        from aday_sinyaller import nakit_10_seans
+        return nakit_10_seans("2018-01-01", str(dt.date.today()))
+    except Exception:                                                  # noqa: BLE001
+        return None
+
+
+def md(s, t):
+    def sat(ad, o, h):
+        x = o["tum"]
+        return (f"| {ad} | {x.get('n')} | {x.get('ort_pct')} | {x.get('t')} | {o['2024_oncesi'].get('ort_pct')} / {o['2024_sonrasi'].get('ort_pct')} | {h} |")
+    L = ["# S1 - yabanci akimi adaylari (ADAY ailesi, golge)", "",
+         f"Uretim {s['uretim_utc']} UTC | on kayit onayi {s['onay']} | veri politikasi: {s['veri_politikasi']}. Hukum bilgi; tavsiye degildir.", "",
+         f"S1A veri: {s['S1A_veri']['bildirim']} KAP bildirimi, {s['S1A_veri']['ayristirilan_ay']} ay ({s['S1A_veri']['ilk']}..{s['S1A_veri']['son']}), "
+         f"yayim gecikmesi (is gunu) {s['S1A_veri']['gecikme_is_gunu']}. S1H: {s['S1H_veri']['akim_hafta']} hafta EVDS akim.", "",
+         "## Tarihsel kesif (bir kez; en fazla TARIHSEL_TEYIT)", "",
+         "| Kol | n donem | Ort. fazla % (maliyet sonrasi) | t | 2024 oncesi / sonrasi | Hukum |", "|---|---|---|---|---|---|",
+         sat("S1A h10", t["S1A"]["h10"], t["S1A"]["hukum"]), sat("S1A h20", t["S1A"]["h20"], t["S1A"]["h20"]["hukum"]),
+         sat("S1A sessiz", t["S1A"]["sessiz"], t["S1A"]["sessiz"]["hukum"]), sat("S1H h10", t["S1H"]["h10"], t["S1H"]["hukum"]), "",
+         f"Plasebo p: S1A {t['S1A']['plasebo_p']}, S1H {t['S1H']['plasebo_p']} | eslesmis kontrol farki: S1A {t['S1A']['kontrol_farki'].get('ort_pct')}, "
+         f"S1H {t['S1H']['kontrol_farki'].get('ort_pct')} | nakit (10 seans, bilgi): {s.get('nakit_10_seans')}", "",
+         "## Ileri donem (hukum burada)", ""]
+    for ad, o in s["ileri"].items():
+        L.append(f"- {ad}: {o['h10'].get('n', 0)}/{o['gereken_donem']} donem, ort {o['h10'].get('ort_pct')}, t {o['h10'].get('t')} -> {o['hukum']}")
+    L += ["", "Pay bazinda veri ve secilen paylar BIST telif sartlari nedeniyle bu dosyada yoktur.", "", "Gozlem amaclidir, tavsiye degildir."]
+    return "\n".join(L) + "\n"
+
+
+if __name__ == "__main__":
+    sys.exit(main())

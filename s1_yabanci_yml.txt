@@ -1,0 +1,41 @@
+# S1 YABANCI AKIMI ADAYLARI (10.12.2026, paket109) - ON_KAYIT_S1_YABANCI.md ONAYLANDI degilse betik hicbir sey yapmaz.
+# Haftalik: Cuma 19:31 TSI. KAP'ta yeni "Yabanci Yatirimci Islemleri" bildirimi ve EVDS haftalik akim burada islenir.
+# Veri politikasi: ham PDF ve pay bazinda deger depoya yazilmaz; ayristirilmis tablolar yalniz actions/cache'te (.s1_onbellek).
+name: S1 yabanci
+on:
+  schedule:
+    - cron: "31 16 * * 5"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: s1-yabanci
+  cancel-in-progress: false
+jobs:
+  olc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/cache@v4
+        with:
+          path: .s1_onbellek
+          key: s1-onbellek-${{ github.run_id }}
+          restore-keys: s1-onbellek-
+      - run: pip install yfinance==0.2.66 pandas numpy PyYAML==6.0.2 pdfplumber==0.11.4
+      - run: python s1_yabanci.py
+        env:
+          TCMB_EVDS_API_KEY: ${{ secrets.TCMB_EVDS_API_KEY }}
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "s1-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/s1_yabanci 2>/dev/null || true
+          git diff --staged --quiet && exit 0
+          git commit -m "S1 yabanci $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && exit 0; sleep 5; done
+          exit 1
