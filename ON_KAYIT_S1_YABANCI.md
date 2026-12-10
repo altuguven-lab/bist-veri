@@ -1,6 +1,6 @@
 # ÖN KAYIT — S1: Yabancı akımı adayları (ADAY ailesi, yuva 3)
 
-**Durum: TASLAK** — Altuğ onaylayınca bu satır `ONAYLANDI GG.AA.YYYY` olarak değiştirilip commit edilir. Betik (`s1_yabanci.py`) onay satırı yoksa hiçbir şey hesaplamaz. İleri dönem onay gününden sonraki yayımlarla başlar.
+**Durum: ONAYLANDI 10.12.2026** — Altuğ onaylayınca bu satır `ONAYLANDI GG.AA.YYYY` olarak değiştirilip commit edilir. Betik (`s1_yabanci.py`) onay satırı yoksa hiçbir şey hesaplamaz. İleri dönem onay gününden sonraki yayımlarla başlar.
 
 Hazırlayan: Claude, 10.12.2026 (paket109). Gözlem amaçlıdır, tavsiye değildir.
 
