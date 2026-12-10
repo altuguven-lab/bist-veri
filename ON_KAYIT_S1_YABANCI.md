@@ -61,3 +61,4 @@ Onaydan sonra tanımlar, eşikler ve ufuklar değiştirilmez. Hata düzeltmesi y
   - **3 ayrı deneme** sayılır (S1A_TAM_H10, S1A_TAM_H20, S1A_TAM_SESSIZ); ilk S1A sonucu defterde kalır;
   - ileri dönem kararı bu bloğa göre verilir: üç alt koldan biri TARIHSEL_TEYIT alırsa S1A ileri dönemde gölge izlenir, aksi halde kapalı kalır;
   - ilk sonucun görülmüş olması bir yanlılık kaynağıdır; bu nedenle S1A_TAM yalnız TARIHSEL_TEYIT verebilir, ileri dönem 12 ay şartı değişmez.
+- **10.12.2026 (paket109f):** `s1a_tam` koşusu (run 48552836485) ayrıştırıcı düzelmeden, aynı 70 ayla çalıştı; sonuçlar S1A ile birebir aynı çıktı, yeni bilgi yok. Bu blok `S1A_TAM_gecersiz` olarak saklanır; defterde 3 deneme olarak sayılmaya devam eder (temkinli sayım). Ayrıştırıcı düzeltildi (virgüllü binlik ayırıcı, ada yapışık ilk sayı). Tamamlama koşusu artık yalnız okunan ay ≥ 100 ise çalışır; tanım, eşik ve kurallar 10.12e notundaki gibidir.

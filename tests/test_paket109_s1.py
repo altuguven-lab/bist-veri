@@ -92,3 +92,11 @@ def test_e_eksiz_kod_satiri():
     d, t = S.pdf_ayristir("2022 YILI OCAK AYINDA\nAKBNK AKBANK T.A.Ş. 1.272 84.840 1.721.224.041 1.307 87.149 1.768.331.659\n"
                           "TOPLAM 1.000 2.000 3.000 4.000 5.000 6.000")
     assert d == (2022, 1) and set(t) == {"AKBNK"}
+
+
+def test_virgul_binlik_ve_yapisik_ad():
+    d, t = S.pdf_ayristir("2021 YILI KASIM AYINDA\n"
+                          "BIMAS.E BİM BİRLEŞİK MAĞAZALAR A.Ş. 12,345,678 1,234,567,890 123,456,789 23,456,789 2,345,678,901 234,567,890\n"
+                          "ADESE.E ADESE ALIŞVERİŞ TİCARET A.Ş1.1,234,567 12,345,678 1,234,567 12,345,678 23,456,789 2,345,678")
+    assert t["BIMAS"] == (123456789.0, 234567890.0)
+    assert t["ADESE"] == (1234567.0, 2345678.0)

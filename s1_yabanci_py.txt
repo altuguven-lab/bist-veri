@@ -50,8 +50,9 @@ AYLAR = {"OCAK": 1, "ŞUBAT": 2, "SUBAT": 2, "MART": 3, "NİSAN": 4, "NISAN": 4,
          "TEMMUZ": 7, "AĞUSTOS": 8, "AGUSTOS": 8, "EYLÜL": 9, "EYLUL": 9, "EKİM": 10, "EKIM": 10, "KASIM": 11, "ARALIK": 12}
 PAY_YAZ = os.environ.get("S1_PAY_YAZ") == "1"
 DISLA = {"TOPLAM", "DIGER", "DİĞER", "VARANT", "YILDIZ", "PAZAR", "ANA", "ALT", "YAKIN", "BYF", "STOCK", "TOTAL", "OTHER"}
-AYRISTIRICI_SURUM = 2      # onbellek bu surumle isaretlenir; surum degisince yeniden ayristirilir
+AYRISTIRICI_SURUM = 3      # onbellek bu surumle isaretlenir; surum degisince yeniden ayristirilir
 S1A_TAM = os.environ.get("S1A_TAM") == "1"
+TAM_MIN_AY = 100            # tamamlama kosusu yalniz okunan ay >= 100 ise (118 bildirimin buyuk kismi)
 
 
 # ---------------------------------------------------------------- ON KAYIT
@@ -64,6 +65,9 @@ def onay_tarihi(yol=ON_KAYIT):
 
 # ---------------------------------------------------------------- S1A veri (KAP PDF, bellekte)
 def tr_sayi(s):
+    """10.12f: binlik ayirici donemine gore "." (TR) ya da "," (2016-09 ve 2021-11 sonrasi PDF'ler). Uc haneli gruplar ayiricidir."""
+    if re.fullmatch(r"\d{1,3}(?:[.,]\d{3})+", s):
+        return float(re.sub(r"[.,]", "", s))
     return float(s.replace(".", "").replace(",", "."))
 
 
@@ -87,13 +91,12 @@ def pdf_ayristir(metin, yedek_donem=None):
             kod = t[0]                                    # 10.12e: 2021 sonu sonrasi PDF'lerde ".E" eki yok (varsayim; tani ile teyit)
         if not kod or len(t) < 7:
             continue
-        sayi = [x for x in t if re.fullmatch(r"\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?", x)]
-        if len(sayi) < 6:
+        sayi = [x for x in t if re.fullmatch(r"\d{1,3}(?:[.,]\d{3})+|\d+(?:,\d+)?", x)]
+        if len(sayi) < 4:                                  # sondan: alis$ = -4, satis$ = -1 (ilk sayi ada yapisik olabilir)
             continue
-        son = sayi[-6:]
-        out[kod] = (tr_sayi(son[2]), tr_sayi(son[5]))
+        out[kod] = (tr_sayi(sayi[-4]), tr_sayi(sayi[-1]))
     if len(out) < 50:                                    # satir sonlari kaybolmussa: tum metinde KOD.E + 6 sayi kalibi
-        N = r"(\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?)"
+        N = r"(\d{1,3}(?:[.,]\d{3})+|\d+(?:,\d+)?)"
         for m in re.finditer(r"([A-ZÇĞİÖŞÜ0-9]{3,6})\s*\.E\s+[^\d]{0,80}?" + r"\s+".join([N] * 6), metin):
             out.setdefault(m.group(1), (tr_sayi(m.group(4)), tr_sayi(m.group(7))))
     return donem, out
@@ -429,7 +432,7 @@ def main():
     # S1A
     liste = bildirimler()
     aylik, hata = aylik_veri(liste)
-    s["S1A_veri"] = {"bildirim": len(liste), "ayristirilan_ay": len(aylik), "hata": hata[:20], "hata_sayi": len(hata), "tani": TANI, "eksik_satir_aylar": EKSIK,
+    s["S1A_veri"] = {"bildirim": len(liste), "ayristirilan_ay": len(aylik), "hata": hata[:20], "hata_sayi": len(hata), "tani": TANI, "eksik_satir_aylar": EKSIK, "satir_sayisi": satir_ozet(aylik),
                      "ilk": "-".join(map(str, min(aylik))) if aylik else None, "son": "-".join(map(str, max(aylik))) if aylik else None,
                      "gecikme_is_gunu": gecikme_ozet(aylik)}
     kA = s1a_donemler(P, maske, aylik, sektor)
@@ -474,7 +477,17 @@ def main():
         t["donem_sayi"]["S1A"] = [{"tarih": r["tarih"], "h10": round(r["h10"], 3) if r.get("h10") is not None else None} for r in tA]
         t["S1A_duzeltme"] = f"{s['uretim_utc']}: ilk calismada KAP ek adresi bulunamadi (0 ay); S1A tarihsel bir kez hesaplandi"
         json.dump(t, open(tarihsel_yol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    if S1A_TAM and "S1A_TAM" not in t and aylik:
+    eski = t.get("S1A_TAM")
+    if eski and not eski.get("tamamlandi") and eski.get("ay_sayisi", 0) <= t.get("S1A_ay_sayisi_ilk", 70):
+        # 10.12f: ilk S1A_TAM kosusu ayristirici duzelmeden (ayni 70 ay) calisti; S1A ile birebir ayni, yeni bilgi yok -> gecersiz.
+        t["S1A_TAM_gecersiz"] = eski
+        t.pop("S1A_TAM")
+        json.dump(t, open(tarihsel_yol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if S1A_TAM and "S1A_TAM" in t:
+        print("S1A_TAM zaten hesaplandi; tekrar edilmez.")
+    if S1A_TAM and "S1A_TAM" not in t and aylik and len(aylik) < TAM_MIN_AY:
+        print(f"S1A_TAM calismadi: okunan ay {len(aylik)} < {TAM_MIN_AY} (once normal kosu ile ay sayisini dogrula).")
+    if S1A_TAM and "S1A_TAM" not in t and aylik and len(aylik) >= TAM_MIN_AY:
         # 10.12e: veri tamamlama kosusu (ON KAYIT notu). Ilk S1A sonucu (KENAR_YOK, eksik veri) GORULDU; bu kosu AYRI
         # 3 deneme olarak sayilir, tanim/esik ayni, BIR KEZ. Ileri donem karari bu bloga gore verilir.
         tA = [r for r in kA if pd.Timestamp(r["tarih"]) < sinir]
@@ -483,7 +496,7 @@ def main():
         o = bolum(tA, "h10", "2024-01-01")
         ko = ozet([r["kontrol"] for r in tA if r.get("kontrol") is not None], maliyetli=False)
         b2 = {"h10": o, "kontrol_farki": ko, "plasebo_p": pA, "hukum": hukum(o["tum"], pA, ko.get("ort_pct")),
-              "ay_sayisi": len(aylik), "uretim_utc": s["uretim_utc"]}
+              "ay_sayisi": len(aylik), "uretim_utc": s["uretim_utc"], "tamamlandi": True}
         for alan in ("h20", "sessiz"):
             b2[alan] = bolum(tA, alan, "2024-01-01")
             b2[alan]["hukum"] = hukum(b2[alan]["tum"], pA, ko.get("ort_pct"))
@@ -516,6 +529,16 @@ def main():
               open(f"{CIKTI}/deneme_kaydi.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"S1: tarihsel {hk} | ileri {[(k, v['hukum'], v['h10'].get('n')) for k, v in s['ileri'].items()]} | aylar {len(aylik)}")
     return 0
+
+
+def satir_ozet(aylik):
+    """Ay basina okunan pay sayisi (yalniz sayim). Medyanin %80'inden az okunan aylar listelenir."""
+    if not aylik:
+        return None
+    n = {f"{y}-{m:02d}": len(a["tablo"]) for (y, m), a in aylik.items()}
+    med = float(np.median(list(n.values())))
+    return {"min": min(n.values()), "medyan": med, "max": max(n.values()),
+            "dusuk_aylar": sorted(f"{k}:{v}" for k, v in n.items() if v < 0.8 * med)}
 
 
 def gecikme_ozet(aylik):
