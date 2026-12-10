@@ -1,11 +1,12 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-10 09:03 TR · durum OK · seçilen 26 · yeni 3 · hata 0
+Üretim: 2026-12-10 12:57 TR · durum OK · seçilen 27 · yeni 1 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 10.12.2026 09:53:09 | PAHOL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1709639) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 09.12.2026 21:53:38 | TOASO | [Geleceğe Dönük Değerlendirmeler](https://www.kap.org.tr/tr/Bildirim/1709599) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 09.12.2026 21:53:12 | TOASO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1709598) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 09.12.2026 21:52:48 | TOASO | [Yeni İş İlişkisi](https://www.kap.org.tr/tr/Bildirim/1709597) | Şirketimiz ile Stellantis Europe S.p.A. arasında iki SUV segmenti modelinin çoklu enerji platformunda Türkiye'de üretim ve dağıtım hakkının Tofaş'a verilmesine ve üretilen araçlar ile bunlara ilişkin yedek parçaların sat | OK |
@@ -65,4 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 02.12.2026 20:40:14 | OYAKC | [Kar Payı Dağıtım İşlemlerine İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1705722) | tur=bedelsiz_sermaye_artirimi · Kar Payı Dağıtım İşlemlerine İlişkin Bildirim Şirketimizin 2 Aralık 2026 tarihinde yapılan Olağanüstü Genel Kurul Toplantısı'nda Şirketimiz sermayesini temsil eden hisse senedi sahiplerine | OK |
 | 02.12.2026 20:31:57 | ZRGYO,EKGYO | [Maddi Duran Varlık Alımı](https://www.kap.org.tr/tr/Bildirim/1705721) | Şirketimizin gayrimenkul portföyünü gelişim potansiyeli yüksek bölgelerde çeşitlendirme ve büyük ölçekli karma kullanımlı proje geliştirme stratejisi doğrultusunda; Şirketimiz Yönetim Kurulunun kararı ile İstanbul ili, B | OK |
 | 02.12.2026 20:24:58 | VKGYO,EKGYO | [Maddi Duran Varlık Alımı](https://www.kap.org.tr/tr/Bildirim/1705719) | Şirketimiz Yönetim Kurulu Kararı doğrultusunda, İstanbul ili, Başakşehir ilçesi, Mahmutbey Mahallesi, 2501 ada 17, 18, 21, 22 ve 23 parseller ile 2505 ada 6 parselde kayıtlı, toplam 195.736,34 m² yüzölçümlü, Emlak Konut  | OK |
-| 02.12.2026 20:20:52 | HLGYO,EKGYO | [Maddi Duran Varlık Alımı](https://www.kap.org.tr/tr/Bildirim/1705718) | Şirketimiz Yönetim Kurulu Kararı doğrultusunda, İstanbul ili, Başakşehir ilçesi, Mahmutbey Mahallesi, 2501 ada 17, 18, 21, 22 ve 23 parseller ile 2505 ada 6 parselde kayıtlı, toplam 195.736,34 m² yüzölçümlü, Emlak Konut  | OK |
