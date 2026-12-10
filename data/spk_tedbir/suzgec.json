@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-12-10T16:45:50.216820+00:00",
+ "uretim_utc": "2026-12-10T18:45:52.680135+00:00",
  "tarih": "2026-12-10",
  "yaptirimli_90g": {
   "ALKLC": [
@@ -168,6 +168,23 @@
     "sure_kaynak": "varsayilan_ampirik",
     "maddeler": [
      "107/1"
+    ]
+   }
+  ],
+  "EGEGY": [
+   {
+    "bulten": "2026/90",
+    "tarih": "2026-12-10",
+    "tur": "islem_yasagi+tedbir",
+    "gerekce": [
+     "islem_bazli_manipulasyon"
+    ],
+    "sure_ay": 6,
+    "sure_kaynak": "bulten",
+    "maddeler": [
+     "104",
+     "107/1",
+     "128/1-a"
     ]
    }
   ],
@@ -854,6 +871,7 @@
   "DESPC",
   "DSTKF",
   "EDATA",
+  "EGEGY",
   "EPLAS",
   "ESEN",
   "EUKYO",
@@ -919,7 +937,7 @@
   }
  ],
  "sure_kapsama": {
-  "sure_okundu": 224,
+  "sure_okundu": 225,
   "sure_tasimayan_tur": 285,
   "tedbir_suresiz": 45,
   "diger_suresiz": 45

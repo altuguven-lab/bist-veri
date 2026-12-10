@@ -16,6 +16,7 @@
 - DESPC: 2026/46 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay
 - DSTKF: 2026/59 suc_duyurusu [islem_bazli_manipulasyon]
 - EDATA: 2026/80 suc_duyurusu [islem_bazli_manipulasyon]; 2026/80 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay (varsayilan)
+- EGEGY: 2026/90 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay
 - EPLAS: 2026/88 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay
 - ESEN: 2026/87 suc_duyurusu [diger]
 - EUKYO: 2026/84 idari_para_cezasi+suc_duyurusu+tedbir [islem_bazli_manipulasyon] 6 ay
@@ -52,8 +53,8 @@
 - VSNMD: 2026/70 suc_duyurusu [islem_bazli_manipulasyon]; 2026/70 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay (varsayilan)
 
 ## Pay satis bilgi formu (14 gun): -
-## Gercek para suzgeci (haric): 48 kod; yalniz uyari (gerekce agir degil): -
-## Sure kapsamasi (arsiv): {'sure_okundu': 224, 'sure_tasimayan_tur': 285, 'tedbir_suresiz': 45, 'diger_suresiz': 45} - suresi okunamayan tedbire 6 ay uygulanir
+## Gercek para suzgeci (haric): 49 kod; yalniz uyari (gerekce agir degil): -
+## Sure kapsamasi (arsiv): {'sure_okundu': 225, 'sure_tasimayan_tur': 285, 'tedbir_suresiz': 45, 'diger_suresiz': 45} - suresi okunamayan tedbire 6 ay uygulanir
 
 ## Son secimlerde uyari
 

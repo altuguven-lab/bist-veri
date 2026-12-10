@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2026-12-10T16:45:50.170276+00:00",
- "uretim_tr": "2026-12-10 19:45",
+ "uretim_utc": "2026-12-10T18:45:52.592476+00:00",
+ "uretim_tr": "2026-12-10 21:45",
  "pencere_gun": 7,
  "not": "Salt veri toplama; tavsiye degildir. Brifing bu dosyayi kurum_kumesi.json ile birlikte okur. Durumu OK olmayan kaynak icin 'yok' denmez.",
  "kaynaklar": [
@@ -9,9 +9,15 @@
    "url": "https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri",
    "durum": "OK",
    "hata": null,
-   "en_son_kayit": "2026-12-08",
-   "kontrol_tr": "2026-12-10 19:45",
+   "en_son_kayit": "2026-12-10",
+   "kontrol_tr": "2026-12-10 21:45",
    "son_7_gun": [
+    {
+     "tarih": "2026-12-10",
+     "baslik": "Bülten No : 2026/90 Yayımlanma : 10 Aralık 2026 Perşembe",
+     "url": "https://spk.gov.tr/data/6b1ae1258f95db15987e3afa/2026-90.pdf",
+     "bulten_no": "2026/90"
+    },
     {
      "tarih": "2026-12-08",
      "baslik": "Bülten No : 2026/89 Yayımlanma : 08 Aralık 2026 Salı",
@@ -27,24 +33,83 @@
    ],
    "son_bulten_ozet": {
     "durum": "OK",
-    "bulten_no": "2026/89",
-    "sayfa_karakter": 7406,
-    "sayfa_sayisi": 3,
+    "bulten_no": "2026/90",
+    "sayfa_karakter": 1774,
+    "sayfa_sayisi": 1,
     "metin_yetersiz": false,
     "karar_turleri": {
-     "ilke_karari": 5,
-     "halka_arz_onayi": 2
+     "islem_yasagi": 2,
+     "tedbir": 3,
+     "suc_duyurusu": 1,
+     "idari_para_cezasi": 1
     },
-    "karar_kodlari": {},
+    "karar_kodlari": {
+     "islem_yasagi+tedbir": [
+      "EGEGY"
+     ]
+    },
     "bist100_gecen": [],
-    "gecen_kodlar": [],
+    "gecen_kodlar": [
+     "EGEGY"
+    ],
     "pay_satis_kodlari": [],
-    "kod_gerekce": {},
+    "kod_gerekce": {
+     "EGEGY": {
+      "gerekce": [
+       "islem_bazli_manipulasyon"
+      ],
+      "sure_ay": 6,
+      "maddeler": [
+       "104",
+       "107/1",
+       "128/1-a"
+      ]
+     }
+    },
     "not": "Sayimlar metinde gecen ifadelerdir; karar ayrintisi icin PDF okunmalidir. Bultende adi gecmek ilgili sirket hakkinda hukum degildir.",
-    "tarih": "2026-12-08",
-    "pdf": "https://spk.gov.tr/data/6b184c3d8f95db33a42eca8c/2026-89.pdf"
+    "tarih": "2026-12-10",
+    "pdf": "https://spk.gov.tr/data/6b1ae1258f95db15987e3afa/2026-90.pdf"
    },
    "bulten_ozetleri": {
+    "2026/90": {
+     "durum": "OK",
+     "bulten_no": "2026/90",
+     "sayfa_karakter": 1774,
+     "sayfa_sayisi": 1,
+     "metin_yetersiz": false,
+     "karar_turleri": {
+      "islem_yasagi": 2,
+      "tedbir": 3,
+      "suc_duyurusu": 1,
+      "idari_para_cezasi": 1
+     },
+     "karar_kodlari": {
+      "islem_yasagi+tedbir": [
+       "EGEGY"
+      ]
+     },
+     "bist100_gecen": [],
+     "gecen_kodlar": [
+      "EGEGY"
+     ],
+     "pay_satis_kodlari": [],
+     "kod_gerekce": {
+      "EGEGY": {
+       "gerekce": [
+        "islem_bazli_manipulasyon"
+       ],
+       "sure_ay": 6,
+       "maddeler": [
+        "104",
+        "107/1",
+        "128/1-a"
+       ]
+      }
+     },
+     "not": "Sayimlar metinde gecen ifadelerdir; karar ayrintisi icin PDF okunmalidir. Bultende adi gecmek ilgili sirket hakkinda hukum degildir.",
+     "tarih": "2026-12-10",
+     "pdf": "https://spk.gov.tr/data/6b1ae1258f95db15987e3afa/2026-90.pdf"
+    },
     "2026/89": {
      "durum": "OK",
      "bulten_no": "2026/89",
@@ -102,7 +167,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-08",
-   "kontrol_tr": "2026-12-10 19:45",
+   "kontrol_tr": "2026-12-10 21:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-08",
@@ -136,7 +201,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-07",
-   "kontrol_tr": "2026-12-10 19:45",
+   "kontrol_tr": "2026-12-10 21:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-07",
@@ -156,7 +221,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-04",
-   "kontrol_tr": "2026-12-10 19:45",
+   "kontrol_tr": "2026-12-10 21:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-04",
@@ -888,7 +953,74 @@
     "url": "https://www.kap.org.tr/tr/Bildirim/1706858"
    }
   ],
-  "tasfiye_tedbir_diger": [],
+  "tasfiye_tedbir_diger": [
+   {
+    "gun": "2026-12-10",
+    "zaman": "10.12.2026 19:41:22",
+    "kurum": "VERUSATURK GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
+    "konu": "Özel Durum Açıklaması (Genel)",
+    "ozet": "Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi",
+    "kod": "VERTU",
+    "ilgili": "",
+    "kritik": true,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710177"
+   },
+   {
+    "gun": "2026-12-10",
+    "zaman": "10.12.2026 19:40:53",
+    "kurum": "VERUSA HOLDİNG A.Ş.",
+    "konu": "Özel Durum Açıklaması (Genel)",
+    "ozet": "Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi",
+    "kod": "VERUS",
+    "ilgili": "",
+    "kritik": true,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710175"
+   },
+   {
+    "gun": "2026-12-10",
+    "zaman": "10.12.2026 19:38:36",
+    "kurum": "PAMEL YENİLENEBİLİR ELEKTRİK ÜRETİM A.Ş.",
+    "konu": "Özel Durum Açıklaması (Genel)",
+    "ozet": "Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi",
+    "kod": "PAMEL",
+    "ilgili": "",
+    "kritik": true,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710173"
+   },
+   {
+    "gun": "2026-12-10",
+    "zaman": "10.12.2026 19:38:05",
+    "kurum": "INVESTCO HOLDİNG A.Ş.",
+    "konu": "Özel Durum Açıklaması (Genel)",
+    "ozet": "Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi",
+    "kod": "INVES",
+    "ilgili": "",
+    "kritik": true,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710171"
+   },
+   {
+    "gun": "2026-12-10",
+    "zaman": "10.12.2026 19:37:33",
+    "kurum": "İNNOSA TEKNOLOJİ A.Ş.",
+    "konu": "Özel Durum Açıklaması (Genel)",
+    "ozet": "Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi",
+    "kod": "INTEK",
+    "ilgili": "",
+    "kritik": true,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710169"
+   },
+   {
+    "gun": "2026-12-10",
+    "zaman": "10.12.2026 19:37:00",
+    "kurum": "ACISELSAN ACIPAYAM SELÜLOZ SANAYİ VE TİCARET A.Ş.",
+    "konu": "Özel Durum Açıklaması (Genel)",
+    "ozet": "Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi",
+    "kod": "ACSEL",
+    "ilgili": "",
+    "kritik": true,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710167"
+   }
+  ],
   "rutin_sayim": {
    "Pay Alım Satım Bildirimi": 106,
    "Borçlanma Araçlarının / Kira Sertifikalarının İşlem Görmeye Başlaması": 6,
@@ -904,6 +1036,90 @@
   "terim_sayisi": 20,
   "kod_sayisi": 13,
   "eslesmeler": [
+   {
+    "gun": "2026-12-10",
+    "zaman": "10.12.2026 19:41:22",
+    "kurum": "VERUSATURK GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
+    "konu": "Özel Durum Açıklaması (Genel)",
+    "ozet": "Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi",
+    "kod": "VERTU",
+    "ilgili": "",
+    "kritik": true,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710177",
+    "eslesen": [
+     "kayyım"
+    ]
+   },
+   {
+    "gun": "2026-12-10",
+    "zaman": "10.12.2026 19:40:53",
+    "kurum": "VERUSA HOLDİNG A.Ş.",
+    "konu": "Özel Durum Açıklaması (Genel)",
+    "ozet": "Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi",
+    "kod": "VERUS",
+    "ilgili": "",
+    "kritik": true,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710175",
+    "eslesen": [
+     "kayyım"
+    ]
+   },
+   {
+    "gun": "2026-12-10",
+    "zaman": "10.12.2026 19:38:36",
+    "kurum": "PAMEL YENİLENEBİLİR ELEKTRİK ÜRETİM A.Ş.",
+    "konu": "Özel Durum Açıklaması (Genel)",
+    "ozet": "Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi",
+    "kod": "PAMEL",
+    "ilgili": "",
+    "kritik": true,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710173",
+    "eslesen": [
+     "kayyım"
+    ]
+   },
+   {
+    "gun": "2026-12-10",
+    "zaman": "10.12.2026 19:38:05",
+    "kurum": "INVESTCO HOLDİNG A.Ş.",
+    "konu": "Özel Durum Açıklaması (Genel)",
+    "ozet": "Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi",
+    "kod": "INVES",
+    "ilgili": "",
+    "kritik": true,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710171",
+    "eslesen": [
+     "kayyım"
+    ]
+   },
+   {
+    "gun": "2026-12-10",
+    "zaman": "10.12.2026 19:37:33",
+    "kurum": "İNNOSA TEKNOLOJİ A.Ş.",
+    "konu": "Özel Durum Açıklaması (Genel)",
+    "ozet": "Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi",
+    "kod": "INTEK",
+    "ilgili": "",
+    "kritik": true,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710169",
+    "eslesen": [
+     "kayyım"
+    ]
+   },
+   {
+    "gun": "2026-12-10",
+    "zaman": "10.12.2026 19:37:00",
+    "kurum": "ACISELSAN ACIPAYAM SELÜLOZ SANAYİ VE TİCARET A.Ş.",
+    "konu": "Özel Durum Açıklaması (Genel)",
+    "ozet": "Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi",
+    "kod": "ACSEL",
+    "ilgili": "",
+    "kritik": true,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710167",
+    "eslesen": [
+     "kayyım"
+    ]
+   },
    {
     "gun": "2026-12-10",
     "zaman": "10.12.2026 19:17:35",
