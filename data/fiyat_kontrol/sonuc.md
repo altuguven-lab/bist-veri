@@ -1,8 +1,8 @@
 # Fiyat duzeltme kontrolu (KAP bedelsiz bildirimleri <-> fiyat serisi)
 
-Saglayici: yfinance · KAP bedelsiz dagitim bildirimi (BIST100 evreni): 51 · sayim: {'PENCERE_DISI': 1, 'YAHOO_DUZELTMIS': 44, 'ESIK_KACIRIR': 3, 'IZ_YOK': 3}
+Saglayici: yfinance · KAP bedelsiz dagitim bildirimi (BIST100 evreni): 52 · sayim: {'PENCERE_DISI': 1, 'YAHOO_DUZELTMIS': 45, 'ESIK_KACIRIR': 3, 'IZ_YOK': 3}
 
-Resmi kapanis capraz kontrolu: {'durum': 'OK', 'veri_tarihi': '2026-09-30', 'karsilastirilan': 33, 'fark_gt_1pct': {}, 'medyan_mutlak_fark_pct': 0.0}
+Resmi kapanis capraz kontrolu: {'durum': 'OK', 'veri_tarihi': '2026-09-30', 'karsilastirilan': 36, 'fark_gt_1pct': {}, 'medyan_mutlak_fark_pct': 0.0}
 
 ## Esigin kacirdigi olasi bedelsizler
 
