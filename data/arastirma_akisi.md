@@ -8,9 +8,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 19 |
-| haber | OK | 39 |
+| haber | OK | 36 |
 | kurum_yayin_sayfalari | OK | 46 |
-| kuresel_gorunum | OK | 17 |
+| kuresel_gorunum | OK | 15 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -60,6 +60,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
+- 2026-12-09 **Fitch**: [Fitch, Şişecam’ın kredi notunu düşürdü - EKOTÜRK](https://news.google.com/rss/articles/CBMidEFVX3lxTE10THVjU0ZTU1JlN2x2cjVRZ2x2Z2RfOWRxeXN0dlZhbzlhZkZDWWJiQWhnWVduUTRXejNPb3VvVXEzZEw0T1BRWURPdVlybDRVTnFNOVRtU3NKVko4TWNLSjFNbFl2Z1A2XzhkSVl3d09zeS1U?oc=5)
 - 2026-12-09 **Bank of America**: [BofA’dan Türk Hava Yolları’nda (THYAO) 463 milyon TL’lik satış - Paratic Haber](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSXZENXc4SzkzbzdCSGtsN0tHZjJBajZDQ2g2SGlSNWEtU2ZuOWNYVE5rbHFaUFNPRVRVU0ZsZDkzeVJSSDJPTmE3OGJfLWR0eW03ZjIxM193Sk9vNG9jTU5jSXQxUU81Zm5PNjdhT05HREhDSUozVlNNSG84RWtxU3NYNzU?oc=5)
 - 2026-12-09 **Fitch**: [Fitch Ratings: Şişecam (SISE) Kredi Notunu Güncelledi - Finans Hattı](https://news.google.com/rss/articles/CBMickFVX3lxTE5VUlRBYVlVZmFnSXFtODhRTU1KOUM1VjBFUldXMTRrVDV2aDBOOGhsOExaTFNOUGlsckFIUG9oa0tvTUUyQWFJVUUwWjZybmdmV3hKdF9wQjZGWDcwTEM5aGhIVHpLQlhKdjBnMUZnbXZWQQ?oc=5)
 - 2026-12-09 **Fitch**: [Fitch, Borsa İstanbul'da işlem gören dev şirketin kredi notunu düşürdü - Ekonomim](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdmRtZlc3LXRyUTVHSTQ5RXpueHEtRUNYSGhpNTVhay1lVUJSU1ZyOEFIS05wQ2x2cGJsaUxiYmxLeG1WWGxnS0F2Q0pNSTY4TVNMNmhMY0d5OTdxUDVJNWNJc18tZFFyX0RfUlE2STJXOGh6QUhJbU1VWFQwYUxQUTcxZFpEMFNnUWdlTS1lSXdBQTRHWEhadDZ0MnQ1ZVpCcl9nS0NPcC1oZ19ySEpzVmlYT2lQWEhQV1N3Y09zb1hNMVBJalh4bQ?oc=5)
@@ -84,7 +85,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-06 **HSBC**: [SASA Hisselerinde HSBC Satışları Ve Güncel Durum - Finans Hattı](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRFNHZzNyNldoMHpKbzZ4Q3pHazZ3SGc3YjFIVG52cXBUb19OaWVQRkFqZERyMUpnZ3NwMHNsLV9lSWRuZW42bFJyNlA5R1VnVjBWUWtFcWRGNHMwRFJ2Mll1NWllSVg4b0otQURHdkRNMDhRVFVES3pHRy1JeFg0UWJn?oc=5)
 - 2026-12-06 **HSBC**: [Sasa Polyester (SASA) hisselerinde HSBC üzerinden yüklü satış - Rota Borsa](https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ1lXVjhzamxkUUpwbW95cE5pbzdQbG85S0FTdVhPZlNjeHFnTzBGNzhLT2oyYk9Pb1c3YjFYazVScmxUN0VkOE9ieXZlUWc2OE9lOWJsZmtQS2dJdzJhZjJSMV9xSWpqTEZXbXdwTkN0aVk2Y1pXYkg3SXlqc2JuZVJzTHNhRWdtdEtzMw?oc=5)
 - 2026-12-06 **Deutsche Bank**: [Deutsche Bank'ın En Çok Aldığı BIST Hisseleri - Güncel Liste - Finans Hattı](https://news.google.com/rss/articles/CBMiggFBVV95cUxOUnJpemJzOVFkY3BQVTRTMjNWOGI4UXhXb21vMVBoZFI3VmZiYUxQSVlvSDEyRDk0a25kNzdKLXl3S1AybGdSeWtFY1p2RmpvbUJNOWZHcjN5cnJtdFBHWUM5cUJJNzZLaXozTEFDdTNiNGFtaF9BYWJMUFNxNWRPd2pR?oc=5)
-- 2026-12-05 **Fitch**: [Fitch: Türkiye sınırının açılması Ermenistan ekonomisini güçlendirebilir - Operativ Məlumat Mərkəzi](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT3VIb0dHY0Uwa255SXBZTjdYSHV1QkVSNVNEbjZ1dFRIczFjdjlOS2JrWEJEMGxBaFl1emZMU2JmaU1lNzAxTjZtckZyZ2FJd0w4YlRSZXpybTJ6VzFhNzM2dl9IRndUTi1zelcxcGNtVEhvLUViRTlIN2FGS3Q4UUprYVZiMmVZbUtQYmhxRGxiZHVzSzBFVVhPSTBnU3VYZ25DSzdDOU9JUk0?oc=5)
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
