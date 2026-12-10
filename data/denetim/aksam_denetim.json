@@ -1,9 +1,9 @@
 {
- "uretim_utc": "2026-12-09T18:08:55.327493+00:00",
- "uretim_tr": "2026-12-09 21:08",
+ "uretim_utc": "2026-12-10T06:28:38.151664+00:00",
+ "uretim_tr": "2026-12-10 09:28",
  "denetlenen_gun": "2026-12-09",
  "not": "Yalniz okur. Salt veri, tavsiye degildir.",
- "calisma_sayisi": 174,
+ "calisma_sayisi": 187,
  "cf_slotlari": [
   {
    "slot_utc": "05:00",
@@ -655,19 +655,22 @@
  "schedule_ve_workflow_run": {
   "Aksam Denetimi (schedule)": 2,
   "Alarm Karnesi (schedule)": 1,
-  "Arastirma Akisi (schedule)": 2,
-  "Açığa Satış Topla (schedule)": 1,
+  "Arastirma Akisi (schedule)": 3,
+  "Açığa Satış Topla (schedule)": 2,
   "BIST Resmi Veri (schedule)": 1,
+  "Bilanco Takvimi (schedule)": 1,
   "Dusuk Teyit x Yuksek Hareket Gozlem (schedule)": 1,
   "H12 P4 Hacimli (schedule)": 1,
   "H5 Alarm Filtresi (schedule)": 1,
   "Haber Akisi Guncelle (schedule)": 2,
   "IP8 gunluk sinyal arsivi (schedule)": 1,
+  "KAP Bildirim Guncelle (schedule)": 1,
   "KAP Finansal Rapor Tarihleri (schedule)": 1,
+  "KAP PDF Ozet (schedule)": 1,
   "Konsensus Topla (schedule)": 1,
   "Kopru Sessizlik Izleyici (schedule)": 2,
   "Kuresel Gosterge (schedule)": 1,
-  "Kurum Taramasi (schedule)": 2,
+  "Kurum Taramasi (schedule)": 3,
   "Makro Akim Reel (schedule)": 1,
   "Makro Guncel Durum (workflow_run)": 3,
   "Paket83 Olcum (schedule)": 1,
@@ -679,14 +682,14 @@
   "TV Arsiv Birlestir (schedule)": 1,
   "VIOP Hisse Vadeli Özet (schedule)": 1,
   "Veri Arsivi Gunluk (schedule)": 1,
-  "Veri Arsivi Haber (schedule)": 2
+  "Veri Arsivi Haber (schedule)": 3
  },
  "kopru_commitleri": {
   "pipedream_tv_sinyal": 0,
   "cloudflare_tv_sinyal": 31,
   "cloudflare_kayit": 148,
   "piyasa_gunluk_cf": 1,
-  "toplam_commit": 239
+  "toplam_commit": 253
  },
  "gunluk_ozet_kapsama": {
   "durum": "TAM",
@@ -753,11 +756,76 @@
  },
  "hazirlik": {
   "bayat_ya_da_yok": [],
-  "acik_celiskiler": [],
+  "acik_celiskiler": [
+   {
+    "konu": "XU500 2026-12-09 resmi degisim",
+    "a": "borsaistanbul.com %3.5543641988e-05",
+    "b": "Yahoo yok",
+    "karar": "Kaynak onceki kapanisi tekrar vermis olabilir; resmi degisim yazilmaz, ertesi gunun resmi kaydiyla kontrol edilir.",
+    "durum": "acik"
+   },
+   {
+    "konu": "XU100 2026-12-09 resmi degisim",
+    "a": "borsaistanbul.com %-1.9700023215e-05",
+    "b": "Yahoo %1.42 (son 10816.8398)",
+    "karar": "Kaynak onceki kapanisi tekrar vermis olabilir; resmi degisim yazilmaz, ertesi gunun resmi kaydiyla kontrol edilir.",
+    "durum": "acik"
+   },
+   {
+    "konu": "XU030 2026-12-09 resmi degisim",
+    "a": "borsaistanbul.com %-1.5506754575e-05",
+    "b": "Yahoo %1.64 (son 13635.0703)",
+    "karar": "Kaynak onceki kapanisi tekrar vermis olabilir; resmi degisim yazilmaz, ertesi gunun resmi kaydiyla kontrol edilir.",
+    "durum": "acik"
+   },
+   {
+    "konu": "XK100 2026-12-09 resmi degisim",
+    "a": "borsaistanbul.com %9.491860932e-06",
+    "b": "Yahoo yok",
+    "karar": "Kaynak onceki kapanisi tekrar vermis olabilir; resmi degisim yazilmaz, ertesi gunun resmi kaydiyla kontrol edilir.",
+    "durum": "acik"
+   },
+   {
+    "konu": "XUTUM 2026-12-09 resmi degisim",
+    "a": "borsaistanbul.com %3.3869737566e-05",
+    "b": "Yahoo yok",
+    "karar": "Kaynak onceki kapanisi tekrar vermis olabilir; resmi degisim yazilmaz, ertesi gunun resmi kaydiyla kontrol edilir.",
+    "durum": "acik"
+   },
+   {
+    "konu": "XTUMY 2026-12-09 resmi degisim",
+    "a": "borsaistanbul.com %-8.441863717e-06",
+    "b": "Yahoo yok",
+    "karar": "Kaynak onceki kapanisi tekrar vermis olabilir; resmi degisim yazilmaz, ertesi gunun resmi kaydiyla kontrol edilir.",
+    "durum": "acik"
+   },
+   {
+    "konu": "XLBNK 2026-12-09 resmi degisim",
+    "a": "borsaistanbul.com %-3.1947181078e-05",
+    "b": "Yahoo yok",
+    "karar": "Kaynak onceki kapanisi tekrar vermis olabilir; resmi degisim yazilmaz, ertesi gunun resmi kaydiyla kontrol edilir.",
+    "durum": "acik"
+   },
+   {
+    "konu": "XBLSM 2026-12-09 resmi degisim",
+    "a": "borsaistanbul.com %2.8731867212e-05",
+    "b": "Yahoo yok",
+    "karar": "Kaynak onceki kapanisi tekrar vermis olabilir; resmi degisim yazilmaz, ertesi gunun resmi kaydiyla kontrol edilir.",
+    "durum": "acik"
+   }
+  ],
   "erisilemeyen": [
    {
     "kaynak": "kurum_taramasi/kontrol_edilemeyen",
     "neden": "takvim: 2026-12-10 TCMB PPK faiz karari - birincil kaynakla teyit edilmedi"
+   },
+   {
+    "kaynak": "kurum_taramasi/kontrol_edilemeyen",
+    "neden": "takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)"
+   },
+   {
+    "kaynak": "TÜİK takvimi (Actions)",
+    "neden": "durum KESIF (ayristirici kesif asamasinda)"
    }
   ],
   "hedef_fiyat_tuhaf": [
@@ -770,26 +838,6 @@
     "kapanis_tarihi": "2026-12-09",
     "oran": 2.4,
     "link": "https://hedeffiyat.com.tr/hedef-fiyat/do%C4%9Fu%C5%9F-otomotiv-servis-ve-ticaret-a%C5%9F-hedef-fiyat-2026-12075"
-   },
-   {
-    "sembol": "DOAS",
-    "kurum": "Gedik Yatırım",
-    "tarih": "2026-12-02",
-    "hedef_tl": 257.9,
-    "kapanis": 106.1,
-    "kapanis_tarihi": "2026-12-09",
-    "oran": 2.43,
-    "link": "https://hedeffiyat.com.tr/hedef-fiyat/do%C4%9Fu%C5%9F-otomotiv-servis-ve-ticaret-a%C5%9F-hedef-fiyat-2026-12108"
-   },
-   {
-    "sembol": "FROTO",
-    "kurum": "Gedik Yatırım",
-    "tarih": "2026-12-02",
-    "hedef_tl": 166.4,
-    "kapanis": 63.3,
-    "kapanis_tarihi": "2026-12-09",
-    "oran": 2.63,
-    "link": "https://hedeffiyat.com.tr/hedef-fiyat/ford-otomotiv-sanayi-a%C5%9F-hedef-fiyat-2026-11533"
    }
   ],
   "bilanco_son_tarihi_gecmis": []

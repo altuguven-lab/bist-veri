@@ -1,4 +1,4 @@
-# Akşam denetimi — 2026-12-09 (üretim 2026-12-09 21:08 TR)
+# Akşam denetimi — 2026-12-09 (üretim 2026-12-10 09:28 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
@@ -26,7 +26,7 @@ Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir
 - 11:12 Aday Sinyaller (workflow_dispatch): olc / Calistir [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48258761929)
 - 09:05 Risk ve Saglik Paketi (repository_dispatch): saglik / Saglik kontrolu [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48240907275)
 
-Bilgi: schedule / workflow_run çalışmaları: Aksam Denetimi (schedule) 2, Alarm Karnesi (schedule) 1, Arastirma Akisi (schedule) 2, Açığa Satış Topla (schedule) 1, BIST Resmi Veri (schedule) 1, Dusuk Teyit x Yuksek Hareket Gozlem (schedule) 1, H12 P4 Hacimli (schedule) 1, H5 Alarm Filtresi (schedule) 1, Haber Akisi Guncelle (schedule) 2, IP8 gunluk sinyal arsivi (schedule) 1, KAP Finansal Rapor Tarihleri (schedule) 1, Konsensus Topla (schedule) 1, Kopru Sessizlik Izleyici (schedule) 2, Kuresel Gosterge (schedule) 1, Kurum Taramasi (schedule) 2, Makro Akim Reel (schedule) 1, Makro Guncel Durum (workflow_run) 3, Paket83 Olcum (schedule) 1, Paket83 Olcum (workflow_run) 2, SQZ Skoru (VIOP Sikisma Radari) (schedule) 1, Seans Kapanisi Paketi (schedule) 1, TCMB EVDS Veri (workflow_run) 2, TCMB Yayin Takibi (schedule) 2, TV Arsiv Birlestir (schedule) 1, VIOP Hisse Vadeli Özet (schedule) 1, Veri Arsivi Gunluk (schedule) 1, Veri Arsivi Haber (schedule) 2
+Bilgi: schedule / workflow_run çalışmaları: Aksam Denetimi (schedule) 2, Alarm Karnesi (schedule) 1, Arastirma Akisi (schedule) 3, Açığa Satış Topla (schedule) 2, BIST Resmi Veri (schedule) 1, Bilanco Takvimi (schedule) 1, Dusuk Teyit x Yuksek Hareket Gozlem (schedule) 1, H12 P4 Hacimli (schedule) 1, H5 Alarm Filtresi (schedule) 1, Haber Akisi Guncelle (schedule) 2, IP8 gunluk sinyal arsivi (schedule) 1, KAP Bildirim Guncelle (schedule) 1, KAP Finansal Rapor Tarihleri (schedule) 1, KAP PDF Ozet (schedule) 1, Konsensus Topla (schedule) 1, Kopru Sessizlik Izleyici (schedule) 2, Kuresel Gosterge (schedule) 1, Kurum Taramasi (schedule) 3, Makro Akim Reel (schedule) 1, Makro Guncel Durum (workflow_run) 3, Paket83 Olcum (schedule) 1, Paket83 Olcum (workflow_run) 2, SQZ Skoru (VIOP Sikisma Radari) (schedule) 1, Seans Kapanisi Paketi (schedule) 1, TCMB EVDS Veri (workflow_run) 2, TCMB Yayin Takibi (schedule) 2, TV Arsiv Birlestir (schedule) 1, VIOP Hisse Vadeli Özet (schedule) 1, Veri Arsivi Gunluk (schedule) 1, Veri Arsivi Haber (schedule) 3
 
 ## (c) Köprü ve alarmlar
 
@@ -38,9 +38,17 @@ Bilgi: schedule / workflow_run çalışmaları: Aksam Denetimi (schedule) 2, Ala
 ## (d) Veri tazeliği ve tutarlılık (brifing_on_kontrol.py, akşam)
 
 - Bayat dosya yok.
+- Açık çelişki: XU500 2026-12-09 resmi degisim: borsaistanbul.com %3.5543641988e-05 ↔ Yahoo yok
+- Açık çelişki: XU100 2026-12-09 resmi degisim: borsaistanbul.com %-1.9700023215e-05 ↔ Yahoo %1.42 (son 10816.8398)
+- Açık çelişki: XU030 2026-12-09 resmi degisim: borsaistanbul.com %-1.5506754575e-05 ↔ Yahoo %1.64 (son 13635.0703)
+- Açık çelişki: XK100 2026-12-09 resmi degisim: borsaistanbul.com %9.491860932e-06 ↔ Yahoo yok
+- Açık çelişki: XUTUM 2026-12-09 resmi degisim: borsaistanbul.com %3.3869737566e-05 ↔ Yahoo yok
+- Açık çelişki: XTUMY 2026-12-09 resmi degisim: borsaistanbul.com %-8.441863717e-06 ↔ Yahoo yok
+- Açık çelişki: XLBNK 2026-12-09 resmi degisim: borsaistanbul.com %-3.1947181078e-05 ↔ Yahoo yok
+- Açık çelişki: XBLSM 2026-12-09 resmi degisim: borsaistanbul.com %2.8731867212e-05 ↔ Yahoo yok
 - Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: 2026-12-10 TCMB PPK faiz karari - birincil kaynakla teyit edilmedi
+- Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
+- Erişilemeyen: TÜİK takvimi (Actions): durum KESIF (ayristirici kesif asamasinda)
 - Hedef/fiyat oranı tuhaf: DOAS Deniz Yatırım 2026-12-03 (oran 2.4)
-- Hedef/fiyat oranı tuhaf: DOAS Gedik Yatırım 2026-12-02 (oran 2.43)
-- Hedef/fiyat oranı tuhaf: FROTO Gedik Yatırım 2026-12-02 (oran 2.63)
 
 Gözlem amaçlıdır, tavsiye değildir.
