@@ -20197,7 +20197,10 @@
       "p3_htf": 2,
       "p3_yari_boyut": 0,
       "p3_entry_score": 65,
-      "seans_fazi": "OGLE"
+      "seans_fazi": "OGLE",
+      "getiri_t1_pct": -1.849,
+      "piyasa_t1_pct": -0.253,
+      "getiri_rel_t1_pct": -1.596
     },
     {
       "sembol": "ASELS",
@@ -20218,7 +20221,10 @@
       "p3_htf": 1,
       "p3_yari_boyut": 0,
       "p3_entry_score": 15,
-      "seans_fazi": "OGLE"
+      "seans_fazi": "OGLE",
+      "getiri_t1_pct": -0.674,
+      "piyasa_t1_pct": -0.253,
+      "getiri_rel_t1_pct": -0.421
     },
     {
       "sembol": "TUPRS",
@@ -20239,7 +20245,10 @@
       "p3_htf": 1,
       "p3_yari_boyut": 0,
       "p3_entry_score": 50,
-      "seans_fazi": "ACILIS"
+      "seans_fazi": "ACILIS",
+      "getiri_t1_pct": -3.226,
+      "piyasa_t1_pct": -0.253,
+      "getiri_rel_t1_pct": -2.973
     },
     {
       "sembol": "TOASO",
@@ -20601,35 +20610,35 @@
     }
   ],
   "tip_ozet": {
-    "POZ_AZALT": {
+    "P3_RADAR": {
       "t1": {
-        "n": 14,
-        "ort_getiri_pct": 0.892,
-        "dogrulanan_pct": 50.0,
+        "n": 239,
+        "ort_getiri_pct": -0.616,
+        "dogrulanan_pct": 38.5,
         "gun_ozet": {
-          "n_gun": 5,
-          "gun_ort_pct": 1.787,
-          "gun_std_pct": 2.744
+          "n_gun": 60,
+          "gun_ort_pct": -0.745,
+          "gun_std_pct": 1.936
         }
       },
       "t2": {
-        "n": 14,
-        "ort_getiri_pct": 0.134,
-        "dogrulanan_pct": 57.1,
+        "n": 239,
+        "ort_getiri_pct": -1.176,
+        "dogrulanan_pct": 33.9,
         "gun_ozet": {
-          "n_gun": 5,
-          "gun_ort_pct": 0.923,
-          "gun_std_pct": 2.348
+          "n_gun": 60,
+          "gun_ort_pct": -1.156,
+          "gun_std_pct": 2.985
         }
       },
       "t3": {
-        "n": 14,
-        "ort_getiri_pct": 1.565,
-        "dogrulanan_pct": 50.0,
+        "n": 239,
+        "ort_getiri_pct": -1.524,
+        "dogrulanan_pct": 31.0,
         "gun_ozet": {
-          "n_gun": 5,
-          "gun_ort_pct": 2.046,
-          "gun_std_pct": 3.638
+          "n_gun": 60,
+          "gun_ort_pct": -1.563,
+          "gun_std_pct": 3.393
         }
       }
     },
@@ -20662,70 +20671,6 @@
           "n_gun": 2,
           "gun_ort_pct": 0.774,
           "gun_std_pct": 0.865
-        }
-      }
-    },
-    "P3_SKOR_AL": {
-      "t1": {
-        "n": 326,
-        "ort_getiri_pct": -0.276,
-        "dogrulanan_pct": 42.9,
-        "gun_ozet": {
-          "n_gun": 50,
-          "gun_ort_pct": -0.348,
-          "gun_std_pct": 2.119
-        }
-      },
-      "t2": {
-        "n": 326,
-        "ort_getiri_pct": -0.254,
-        "dogrulanan_pct": 39.0,
-        "gun_ozet": {
-          "n_gun": 50,
-          "gun_ort_pct": -0.575,
-          "gun_std_pct": 3.129
-        }
-      },
-      "t3": {
-        "n": 326,
-        "ort_getiri_pct": -0.48,
-        "dogrulanan_pct": 41.4,
-        "gun_ozet": {
-          "n_gun": 50,
-          "gun_ort_pct": -0.998,
-          "gun_std_pct": 3.886
-        }
-      }
-    },
-    "P2_DIP_DONUS": {
-      "t1": {
-        "n": 31,
-        "ort_getiri_pct": -0.764,
-        "dogrulanan_pct": 25.8,
-        "gun_ozet": {
-          "n_gun": 22,
-          "gun_ort_pct": -0.932,
-          "gun_std_pct": 2.596
-        }
-      },
-      "t2": {
-        "n": 31,
-        "ort_getiri_pct": -0.516,
-        "dogrulanan_pct": 22.6,
-        "gun_ozet": {
-          "n_gun": 22,
-          "gun_ort_pct": -0.74,
-          "gun_std_pct": 3.399
-        }
-      },
-      "t3": {
-        "n": 31,
-        "ort_getiri_pct": -0.669,
-        "dogrulanan_pct": 22.6,
-        "gun_ozet": {
-          "n_gun": 22,
-          "gun_ort_pct": -1.372,
-          "gun_std_pct": 5.018
         }
       }
     },
@@ -20793,72 +20738,136 @@
         }
       }
     },
-    "P3_RADAR": {
+    "POZ_AZALT": {
       "t1": {
-        "n": 239,
-        "ort_getiri_pct": -0.616,
-        "dogrulanan_pct": 38.5,
+        "n": 14,
+        "ort_getiri_pct": 0.892,
+        "dogrulanan_pct": 50.0,
         "gun_ozet": {
-          "n_gun": 60,
-          "gun_ort_pct": -0.745,
-          "gun_std_pct": 1.936
+          "n_gun": 5,
+          "gun_ort_pct": 1.787,
+          "gun_std_pct": 2.744
         }
       },
       "t2": {
-        "n": 239,
-        "ort_getiri_pct": -1.176,
-        "dogrulanan_pct": 33.9,
+        "n": 14,
+        "ort_getiri_pct": 0.134,
+        "dogrulanan_pct": 57.1,
         "gun_ozet": {
-          "n_gun": 60,
-          "gun_ort_pct": -1.156,
-          "gun_std_pct": 2.985
+          "n_gun": 5,
+          "gun_ort_pct": 0.923,
+          "gun_std_pct": 2.348
         }
       },
       "t3": {
-        "n": 239,
-        "ort_getiri_pct": -1.524,
-        "dogrulanan_pct": 31.0,
+        "n": 14,
+        "ort_getiri_pct": 1.565,
+        "dogrulanan_pct": 50.0,
         "gun_ozet": {
-          "n_gun": 60,
-          "gun_ort_pct": -1.563,
-          "gun_std_pct": 3.393
+          "n_gun": 5,
+          "gun_ort_pct": 2.046,
+          "gun_std_pct": 3.638
+        }
+      }
+    },
+    "P3_SKOR_AL": {
+      "t1": {
+        "n": 326,
+        "ort_getiri_pct": -0.276,
+        "dogrulanan_pct": 42.9,
+        "gun_ozet": {
+          "n_gun": 50,
+          "gun_ort_pct": -0.348,
+          "gun_std_pct": 2.119
+        }
+      },
+      "t2": {
+        "n": 326,
+        "ort_getiri_pct": -0.254,
+        "dogrulanan_pct": 39.0,
+        "gun_ozet": {
+          "n_gun": 50,
+          "gun_ort_pct": -0.575,
+          "gun_std_pct": 3.129
+        }
+      },
+      "t3": {
+        "n": 326,
+        "ort_getiri_pct": -0.48,
+        "dogrulanan_pct": 41.4,
+        "gun_ozet": {
+          "n_gun": 50,
+          "gun_ort_pct": -0.998,
+          "gun_std_pct": 3.886
+        }
+      }
+    },
+    "P2_DIP_DONUS": {
+      "t1": {
+        "n": 31,
+        "ort_getiri_pct": -0.764,
+        "dogrulanan_pct": 25.8,
+        "gun_ozet": {
+          "n_gun": 22,
+          "gun_ort_pct": -0.932,
+          "gun_std_pct": 2.596
+        }
+      },
+      "t2": {
+        "n": 31,
+        "ort_getiri_pct": -0.516,
+        "dogrulanan_pct": 22.6,
+        "gun_ozet": {
+          "n_gun": 22,
+          "gun_ort_pct": -0.74,
+          "gun_std_pct": 3.399
+        }
+      },
+      "t3": {
+        "n": 31,
+        "ort_getiri_pct": -0.669,
+        "dogrulanan_pct": 22.6,
+        "gun_ozet": {
+          "n_gun": 22,
+          "gun_ort_pct": -1.372,
+          "gun_std_pct": 5.018
         }
       }
     }
   },
-  "son_guncelleme_utc": "2026-12-09T15:21:35.311351+00:00",
+  "son_guncelleme_utc": "2026-12-10T05:48:45.990801+00:00",
   "toplam_kayit": 790,
   "dogrulanmis_kayit": 769,
   "tip_ozet_goreli": {
-    "POZ_AZALT": {
+    "P3_RADAR": {
       "t1": {
-        "n": 14,
-        "ort_getiri_pct": 0.81,
-        "dogrulanan_pct": 50.0,
+        "n": 239,
+        "ort_getiri_pct": -0.404,
+        "dogrulanan_pct": 41.4,
         "gun_ozet": {
-          "n_gun": 5,
-          "gun_ort_pct": 1.708,
-          "gun_std_pct": 2.593
+          "n_gun": 60,
+          "gun_ort_pct": -0.433,
+          "gun_std_pct": 1.51
         }
       },
       "t2": {
-        "n": 14,
-        "ort_getiri_pct": -0.243,
-        "dogrulanan_pct": 57.1,
+        "n": 239,
+        "ort_getiri_pct": -0.517,
+        "dogrulanan_pct": 37.7,
         "gun_ozet": {
-          "n_gun": 5,
-          "gun_ort_pct": 0.724,
-          "gun_std_pct": 2.604
+          "n_gun": 60,
+          "gun_ort_pct": -0.486,
+          "gun_std_pct": 1.988
         }
       },
       "t3": {
-        "n": 14,
-        "ort_getiri_pct": 0.361,
-        "dogrulanan_pct": 57.1,
+        "n": 237,
+        "ort_getiri_pct": -0.429,
+        "dogrulanan_pct": 41.8,
         "gun_ozet": {
-          "n_gun": 5,
-          "gun_ort_pct": 1.066,
-          "gun_std_pct": 3.262
+          "n_gun": 58,
+          "gun_ort_pct": -0.564,
+          "gun_std_pct": 2.385
         }
       }
     },
@@ -20891,70 +20900,6 @@
           "n_gun": 2,
           "gun_ort_pct": -0.085,
           "gun_std_pct": 0.676
-        }
-      }
-    },
-    "P3_SKOR_AL": {
-      "t1": {
-        "n": 326,
-        "ort_getiri_pct": -0.192,
-        "dogrulanan_pct": 44.2,
-        "gun_ozet": {
-          "n_gun": 50,
-          "gun_ort_pct": -0.289,
-          "gun_std_pct": 1.591
-        }
-      },
-      "t2": {
-        "n": 326,
-        "ort_getiri_pct": -0.238,
-        "dogrulanan_pct": 42.0,
-        "gun_ozet": {
-          "n_gun": 50,
-          "gun_ort_pct": -0.352,
-          "gun_std_pct": 1.958
-        }
-      },
-      "t3": {
-        "n": 324,
-        "ort_getiri_pct": -0.353,
-        "dogrulanan_pct": 42.9,
-        "gun_ozet": {
-          "n_gun": 49,
-          "gun_ort_pct": -0.581,
-          "gun_std_pct": 2.592
-        }
-      }
-    },
-    "P2_DIP_DONUS": {
-      "t1": {
-        "n": 31,
-        "ort_getiri_pct": -0.528,
-        "dogrulanan_pct": 29.0,
-        "gun_ozet": {
-          "n_gun": 22,
-          "gun_ort_pct": -0.519,
-          "gun_std_pct": 1.754
-        }
-      },
-      "t2": {
-        "n": 31,
-        "ort_getiri_pct": 0.222,
-        "dogrulanan_pct": 32.3,
-        "gun_ozet": {
-          "n_gun": 22,
-          "gun_ort_pct": 0.085,
-          "gun_std_pct": 3.377
-        }
-      },
-      "t3": {
-        "n": 30,
-        "ort_getiri_pct": 0.507,
-        "dogrulanan_pct": 36.7,
-        "gun_ozet": {
-          "n_gun": 21,
-          "gun_ort_pct": -0.265,
-          "gun_std_pct": 4.548
         }
       }
     },
@@ -21022,35 +20967,99 @@
         }
       }
     },
-    "P3_RADAR": {
+    "POZ_AZALT": {
       "t1": {
-        "n": 239,
-        "ort_getiri_pct": -0.404,
-        "dogrulanan_pct": 41.4,
+        "n": 14,
+        "ort_getiri_pct": 0.81,
+        "dogrulanan_pct": 50.0,
         "gun_ozet": {
-          "n_gun": 60,
-          "gun_ort_pct": -0.433,
-          "gun_std_pct": 1.51
+          "n_gun": 5,
+          "gun_ort_pct": 1.708,
+          "gun_std_pct": 2.593
         }
       },
       "t2": {
-        "n": 239,
-        "ort_getiri_pct": -0.517,
-        "dogrulanan_pct": 37.7,
+        "n": 14,
+        "ort_getiri_pct": -0.243,
+        "dogrulanan_pct": 57.1,
         "gun_ozet": {
-          "n_gun": 60,
-          "gun_ort_pct": -0.486,
-          "gun_std_pct": 1.988
+          "n_gun": 5,
+          "gun_ort_pct": 0.724,
+          "gun_std_pct": 2.604
         }
       },
       "t3": {
-        "n": 237,
-        "ort_getiri_pct": -0.429,
-        "dogrulanan_pct": 41.8,
+        "n": 14,
+        "ort_getiri_pct": 0.361,
+        "dogrulanan_pct": 57.1,
         "gun_ozet": {
-          "n_gun": 58,
-          "gun_ort_pct": -0.564,
-          "gun_std_pct": 2.385
+          "n_gun": 5,
+          "gun_ort_pct": 1.066,
+          "gun_std_pct": 3.262
+        }
+      }
+    },
+    "P3_SKOR_AL": {
+      "t1": {
+        "n": 326,
+        "ort_getiri_pct": -0.192,
+        "dogrulanan_pct": 44.2,
+        "gun_ozet": {
+          "n_gun": 50,
+          "gun_ort_pct": -0.289,
+          "gun_std_pct": 1.591
+        }
+      },
+      "t2": {
+        "n": 326,
+        "ort_getiri_pct": -0.238,
+        "dogrulanan_pct": 42.0,
+        "gun_ozet": {
+          "n_gun": 50,
+          "gun_ort_pct": -0.352,
+          "gun_std_pct": 1.958
+        }
+      },
+      "t3": {
+        "n": 324,
+        "ort_getiri_pct": -0.353,
+        "dogrulanan_pct": 42.9,
+        "gun_ozet": {
+          "n_gun": 49,
+          "gun_ort_pct": -0.581,
+          "gun_std_pct": 2.592
+        }
+      }
+    },
+    "P2_DIP_DONUS": {
+      "t1": {
+        "n": 31,
+        "ort_getiri_pct": -0.528,
+        "dogrulanan_pct": 29.0,
+        "gun_ozet": {
+          "n_gun": 22,
+          "gun_ort_pct": -0.519,
+          "gun_std_pct": 1.754
+        }
+      },
+      "t2": {
+        "n": 31,
+        "ort_getiri_pct": 0.222,
+        "dogrulanan_pct": 32.3,
+        "gun_ozet": {
+          "n_gun": 22,
+          "gun_ort_pct": 0.085,
+          "gun_std_pct": 3.377
+        }
+      },
+      "t3": {
+        "n": 30,
+        "ort_getiri_pct": 0.507,
+        "dogrulanan_pct": 36.7,
+        "gun_ozet": {
+          "n_gun": 21,
+          "gun_ort_pct": -0.265,
+          "gun_std_pct": 4.548
         }
       }
     }
@@ -21071,17 +21080,17 @@
     "donusturen_sinyal": "DONUSTU ise, hangi AL_SINYALLERI turune donustu."
   },
   "izleme_donusum_ozet": {
-    "P2_ADAY": {
-      "karar_verilmis": 118,
-      "donusen": 75,
-      "donusum_orani_pct": 63.6,
-      "ort_donusum_gun": 0.6
-    },
     "P3_RADAR": {
       "karar_verilmis": 239,
       "donusen": 153,
       "donusum_orani_pct": 64.0,
       "ort_donusum_gun": 1.0
+    },
+    "P2_ADAY": {
+      "karar_verilmis": 118,
+      "donusen": 75,
+      "donusum_orani_pct": 63.6,
+      "ort_donusum_gun": 0.6
     }
   }
 }
