@@ -34,7 +34,11 @@ CIKTI = "data/rotasyon"
 RS_N = (5, 20, 60)
 HP_YAKIN, HP_ONCE = 20, 60
 GECIS_HAFTA = 4
+# 10.12: Is Yatirim sayfasi "acik iznimiz olmaksizin ... kismen veya tamamen cogaltilamaz" diyor; Altug karar verene kadar
+# bu kaynaktan turetilen liste herkese acik panoya yazilmaz.
+YABANCI_PAY_ACIK = os.environ.get("YABANCI_PAY_ACIK") == "1"
 HAFTA_SAYI = 52
+ESIK_DOLU = 0.80          # son gun secimi: uyelerin en az %80i fiyatli
 DAR = 3                      # bu sayidan az uyeli sektor "dar" isaretlenir
 
 
@@ -208,6 +212,15 @@ def main():
         return 1
     V = V.reindex(P.index)
     maske = uyelik_maskesi(P.index, donemler, P.columns)
+    # 10.12 duzeltme: Yahoo son gunu eksik/kismi verebilir (ilk calismada son satirda RS hep bos cikti).
+    # Son gun = uyelerin en az %80'inin fiyati olan son gun; aradaki tek tuk bosluklar en fazla 3 gun ileri doldurulur.
+    dolu = (P.notna() & maske).sum(axis=1) / maske.sum(axis=1).replace(0, np.nan)
+    gecerli = np.where(dolu.values >= ESIK_DOLU)[0]
+    if not len(gecerli):
+        print("Rotasyon: yeterli fiyatli gun yok")
+        return 1
+    son = int(gecerli[-1])
+    P, V, maske = P.iloc[:son + 1].ffill(limit=3), V.iloc[:son + 1], maske.iloc[:son + 1]
     i_son = len(P) - 1
     sat, hisse = sektor_olcumleri(P, V, maske, sektor, i_son)
     cuma = [j for j in range(len(P)) if j == i_son or P.index[j].weekday() == 4]
@@ -246,7 +259,7 @@ def main():
          "ceyrek": q, "fiyatli_uye": int(maske.iloc[i_son].sum()), "sektor_harita_tarihi": h.get("veri_tarihi"),
          "sektorler": tablo, "gecis": gecis,
          "hisse": {"rs_ust": ilk("RS20", False), "rs_alt": ilk("RS20", True), "hp_ust": ilk("HP", False), "hp_alt": ilk("HP", True)},
-         "yabanci_toplam": yabanci_toplam(), "yabanci_pay": yabanci_pay(uyeler),
+         "yabanci_toplam": yabanci_toplam(), "yabanci_pay": yabanci_pay(uyeler) if YABANCI_PAY_ACIK else None,
          "fiyatsiz": sorted(kodlar - set(P.columns)), "durum": "OLCUM"}
     os.makedirs(CIKTI, exist_ok=True)
     json.dump(s, open(f"{CIKTI}/pano.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)

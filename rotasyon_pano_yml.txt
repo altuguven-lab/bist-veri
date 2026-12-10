@@ -1,4 +1,4 @@
-# ROTASYON OLCUM PANOSU + IS YATIRIM ERISIM KESFI (10.12.2026, paket108) - SALT OLCUM, hukum/sinyal yok, brifinge bagli degil.
+# ROTASYON OLCUM PANOSU (10.12.2026, paket108; 10.12b: Is Yatirim kesfi kosudan cikarildi - kullanim sartlari) - SALT OLCUM, hukum/sinyal yok, brifinge bagli degil.
 name: Rotasyon pano
 on:
   schedule:
@@ -18,10 +18,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install yfinance==0.2.66 pandas numpy pdfplumber==0.11.4 pypdf==5.1.0
-      - name: Is Yatirim erisim kesfi
-        continue-on-error: true
-        run: python isyatirim_erisim_kesif.py
+      - run: pip install yfinance==0.2.66 pandas numpy
       - name: Rotasyon panosu
         run: python rotasyon_pano.py
       - name: Commit

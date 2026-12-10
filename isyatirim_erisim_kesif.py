@@ -113,7 +113,9 @@ def main():
         return yaz(s)
     bag = baglantilar(sayfa, rapor)
     pdfler = [u for u, _ in bag if re.search(r"\.pdf(\?|$)", u, re.I)]
-    pdfler += [u for u in re.findall(r'["\'](https?://[^"\']+\.pdf)["\']', sayfa, re.I) if u not in pdfler]
+    pdfler = [u for u in pdfler if not any(w in urllib.parse.unquote(u).lower() for w in ("kullanım", "kullanim", "gizlilik", "kişisel", "kvkk"))]
+    pdfler += [u for u in re.findall(r'["\'](https?://[^"\']+\.pdf)["\']', sayfa, re.I) if u not in pdfler
+               and not any(w in urllib.parse.unquote(u).lower() for w in ("kullanım", "kullanim", "gizlilik", "kişisel", "kvkk"))]
     s["pdf_adaylari"] = pdfler[:5]
     sart = [(u, m) for u, m in bag if any(w in (m + " " + u).lower() for w in SART_KELIME)]
     s["sart_sayfalari"] = [u for u, _ in sart][:5]

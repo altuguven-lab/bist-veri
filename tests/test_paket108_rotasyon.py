@@ -73,3 +73,22 @@ def test_kesif_robots_yasakta_istek_yok(monkeypatch, tmp_path):
     K.main()
     s = json.load(open(tmp_path / "c" / "isyatirim_kesif.json"))
     assert s["durum"] == "ROBOTS_YASAK" and s["sartlar"] == "INSAN_OKUMALI"
+
+
+def test_son_gun_eksikse_onceki_tam_gun_secilir(monkeypatch, tmp_path):
+    import datetime as dt
+    u = json.load(open(R.UYELIK))
+
+    def sahte(kodlar, harita, bas):
+        g = pd.bdate_range(bas, dt.date.today())
+        rng = np.random.default_rng(3)
+        P = pd.DataFrame({k: 100 * np.exp(np.cumsum(rng.normal(0, 0.02, len(g)))) for k in sorted(kodlar)}, index=g)
+        P.iloc[-1, 1:] = np.nan                                     # son gun yalniz tek payin fiyati var
+        V = pd.DataFrame({k: rng.uniform(1e6, 1e7, len(g)) for k in sorted(kodlar)}, index=g)
+        return P, V
+    monkeypatch.setattr(R, "fiyat_hacim", sahte)
+    monkeypatch.setattr(R, "CIKTI", str(tmp_path))
+    assert R.main() == 0
+    s = json.load(open(tmp_path / "pano.json"))
+    assert all(r.get("RS20") is not None for r in s["sektorler"])
+    assert s["yabanci_pay"] is None                                # sartlar netlesene kadar kapali
