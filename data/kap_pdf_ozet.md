@@ -1,6 +1,6 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-10 12:57 TR · durum OK · seçilen 27 · yeni 1 · hata 0
+Üretim: 2026-12-10 18:57 TR · durum OK · seçilen 27 · yeni 0 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
