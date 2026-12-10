@@ -1,9 +1,9 @@
-# SPK suzgeci ve duzenleme takvimi (2026-12-09)
+# SPK suzgeci ve duzenleme takvimi (2026-12-10)
 
 ## Takvim
 
-- 2026-12-31 (22 gun): Kredili islemlerde ozkaynak oraninin esnek uygulanmasi seans sonunda sona erer (yeni karar yoksa) - etki: Uzatilmazsa Ocak basinda teminat tamamlama satislari; kaldiracli alimin yogun oldugu kucuk hisseler [teyit: birincil]
-- 2027-01-31 (53 gun): Yatirim fonlarinda portfoy ve yatirim sinirlamalarina nihai ve tam uyum (kademeli uyum yok) - etki: Fonlarin yogunlastigi hisselerde Ocak sonuna kadar satis baskisi olasiligi [teyit: birincil]
+- 2026-12-31 (21 gun): Kredili islemlerde ozkaynak oraninin esnek uygulanmasi seans sonunda sona erer (yeni karar yoksa) - etki: Uzatilmazsa Ocak basinda teminat tamamlama satislari; kaldiracli alimin yogun oldugu kucuk hisseler [teyit: birincil]
+- 2027-01-31 (52 gun): Yatirim fonlarinda portfoy ve yatirim sinirlamalarina nihai ve tam uyum (kademeli uyum yok) - etki: Fonlarin yogunlastigi hisselerde Ocak sonuna kadar satis baskisi olasiligi [teyit: birincil]
 
 ## SPK yaptirim bolumlerinde gecen (90 gun ya da tedbir suresi)
 
@@ -13,7 +13,6 @@
 - BAYRK: 2026/52 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay
 - BIGEN: 2026/86 suc_duyurusu [diger]
 - BTCIM: 2026/83 idari_para_cezasi+suc_duyurusu+tedbir [islem_bazli_manipulasyon] 6 ay
-- DERHL: 2026/37 islem_yasagi+tedbir [bilgi_bazli_manipulasyon] 6 ay (varsayilan)
 - DESPC: 2026/46 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay
 - DSTKF: 2026/59 suc_duyurusu [islem_bazli_manipulasyon]
 - EDATA: 2026/80 suc_duyurusu [islem_bazli_manipulasyon]; 2026/80 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay (varsayilan)
@@ -53,7 +52,7 @@
 - VSNMD: 2026/70 suc_duyurusu [islem_bazli_manipulasyon]; 2026/70 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay (varsayilan)
 
 ## Pay satis bilgi formu (14 gun): -
-## Gercek para suzgeci (haric): 49 kod; yalniz uyari (gerekce agir degil): -
+## Gercek para suzgeci (haric): 48 kod; yalniz uyari (gerekce agir degil): -
 ## Sure kapsamasi (arsiv): {'sure_okundu': 224, 'sure_tasimayan_tur': 285, 'tedbir_suresiz': 45, 'diger_suresiz': 45} - suresi okunamayan tedbire 6 ay uygulanir
 
 ## Son secimlerde uyari
