@@ -56,3 +56,8 @@ Onaydan sonra tanımlar, eşikler ve ufuklar değiştirilmez. Hata düzeltmesi y
 - **10.12.2026 (paket109b, hata düzeltmesi):** İlk çalışmada (run 48500601271) KAP sayfası ek adresini `www`'siz verdiği için 118 bildirimin hiçbirinde PDF bulunamadı; S1A tarihsel keşfi **veri almadan** boş kaldı (sonuç görülmedi). Düzeltmeden sonra S1A tarihsel keşfi bir kez hesaplanır; S1H tarihsel sonucu (n 48, KENAR_YOK) görüldüğü için değiştirilmez. Tanım, eşik ve ufuk değişmedi.
 - **10.12.2026:** Tarihsel hükmü KENAR_YOK/TERS olan kol, 09.12 A1/A3 emsaliyle (kural 6) ileri dönemde izlenmez (`KAPANDI_TARIHSEL`). S1H bu nedenle kapandı. S1A'da üç alt koldan hiçbiri TARIHSEL_TEYIT almazsa S1A da kapanır.
 - **Sınır:** EVDS `TP.MKNETHAR.M7` bu çalışmada 325 hafta döndü; beta için gereken 156 hafta nedeniyle S1H'nin tarihsel dönemi kısa kaldı (48 dönem).
+- **10.12.2026 (paket109e, veri tamamlama — sonuç görülmeden önce yazıldı):** S1A tarihsel keşfi (run 48543952881) 118 bildirimin yalnız 70'ini okuyabildi. 2021-12 ile 2024 arası bildirimler ayrışmadı (büyük olasılıkla ".E" eki kalktı) ve bazı aylarda satırların bir kısmı kayıp. Bu eksik veriyle çıkan hüküm KENAR_YOK'tur ve **görülmüştür**. Ayrıştırıcı düzeltildikten sonra, Altuğ iş akışını `s1a_tam` seçeneğiyle başlatırsa **bir kez** `S1A_TAM` bloğu hesaplanır:
+  - tanım, eşik, ufuk, plasebo ve kontrol aynıdır;
+  - **3 ayrı deneme** sayılır (S1A_TAM_H10, S1A_TAM_H20, S1A_TAM_SESSIZ); ilk S1A sonucu defterde kalır;
+  - ileri dönem kararı bu bloğa göre verilir: üç alt koldan biri TARIHSEL_TEYIT alırsa S1A ileri dönemde gölge izlenir, aksi halde kapalı kalır;
+  - ilk sonucun görülmüş olması bir yanlılık kaynağıdır; bu nedenle S1A_TAM yalnız TARIHSEL_TEYIT verebilir, ileri dönem 12 ay şartı değişmez.

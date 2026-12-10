@@ -80,3 +80,15 @@ def test_onaysiz_calismaz(monkeypatch, tmp_path):
     monkeypatch.setattr(S, "ON_KAYIT", str(tmp_path / "yok.md"))
     monkeypatch.setattr(S, "onay_tarihi", lambda yol=None: None)
     assert S.main() == 0
+
+
+def test_java_sargi_coz():
+    pdf = b"%PDF-1.4 icerik %%EOF"
+    sar = b"\xac\xed\x00\x05ur\x00\x02[B\xac\xf3\x17\xf8\x06\x08T\xe0\x02\x00\x00xp" + len(pdf).to_bytes(4, "big") + pdf
+    assert S.java_sargi_coz(sar) == pdf
+
+
+def test_e_eksiz_kod_satiri():
+    d, t = S.pdf_ayristir("2022 YILI OCAK AYINDA\nAKBNK AKBANK T.A.Ş. 1.272 84.840 1.721.224.041 1.307 87.149 1.768.331.659\n"
+                          "TOPLAM 1.000 2.000 3.000 4.000 5.000 6.000")
+    assert d == (2022, 1) and set(t) == {"AKBNK"}

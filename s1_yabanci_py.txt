@@ -49,6 +49,9 @@ ILERI_MIN = {"S1A": 12, "S1H": 24}
 AYLAR = {"OCAK": 1, "ŞUBAT": 2, "SUBAT": 2, "MART": 3, "NİSAN": 4, "NISAN": 4, "MAYIS": 5, "HAZİRAN": 6, "HAZIRAN": 6,
          "TEMMUZ": 7, "AĞUSTOS": 8, "AGUSTOS": 8, "EYLÜL": 9, "EYLUL": 9, "EKİM": 10, "EKIM": 10, "KASIM": 11, "ARALIK": 12}
 PAY_YAZ = os.environ.get("S1_PAY_YAZ") == "1"
+DISLA = {"TOPLAM", "DIGER", "DİĞER", "VARANT", "YILDIZ", "PAZAR", "ANA", "ALT", "YAKIN", "BYF", "STOCK", "TOTAL", "OTHER"}
+AYRISTIRICI_SURUM = 2      # onbellek bu surumle isaretlenir; surum degisince yeniden ayristirilir
+S1A_TAM = os.environ.get("S1A_TAM") == "1"
 
 
 # ---------------------------------------------------------------- ON KAYIT
@@ -64,20 +67,53 @@ def tr_sayi(s):
     return float(s.replace(".", "").replace(",", "."))
 
 
-def pdf_ayristir(metin):
-    """Donus: (yil, ay), {kod: (alis_usd, satis_usd)}. Satir: KOD.E <ad> 6 sayi (nominal/TL/$ alis, nominal/TL/$ satis)."""
-    m = re.search(r"(\d{4})\s+YILI\s+([A-ZÇĞİÖŞÜ]+)\s+AYI", metin.upper().replace("İ", "İ"))
-    donem = (int(m.group(1)), AYLAR.get(m.group(2))) if m and AYLAR.get(m.group(2)) else None
+def pdf_ayristir(metin, yedek_donem=None):
+    """Donus: (yil, ay), {kod: (alis_usd, satis_usd)}. Satir: KOD.E <ad> 6 sayi (nominal/TL/$ alis, nominal/TL/$ satis).
+    10.12c: donem basligi bulunamazsa yedek_donem (KAP yayim ayindan bir onceki ay) kullanilir; kod jetonu satirin
+    herhangi bir yerinde olabilir ve 'KOD .E' bicimi de kabul edilir."""
+    ust = metin.upper()
+    m = re.search(r"(\d{4})\s*YILI\s*([A-ZÇĞİÖŞÜI ]+?)\s*AYI", ust)
+    donem = None
+    if m:
+        ay = AYLAR.get(m.group(2).replace(" ", ""))
+        donem = (int(m.group(1)), ay) if ay else None
+    donem = donem or yedek_donem
     out = {}
     for satir in metin.splitlines():
+        satir = re.sub(r"\s+\.E\b", ".E", satir)
         t = satir.split()
-        if len(t) < 8 or not re.fullmatch(r"[A-ZÇĞİÖŞÜ0-9]{3,6}\.E", t[0]):
+        kod = next((x[:-2] for x in t if re.fullmatch(r"[A-ZÇĞİÖŞÜ0-9]{3,6}\.E", x)), None)
+        if not kod and t and re.fullmatch(r"[A-ZÇĞİÖŞÜ][A-ZÇĞİÖŞÜ0-9]{3,5}", t[0]) and t[0] not in DISLA:
+            kod = t[0]                                    # 10.12e: 2021 sonu sonrasi PDF'lerde ".E" eki yok (varsayim; tani ile teyit)
+        if not kod or len(t) < 7:
             continue
-        son = t[-6:]
-        if not all(re.fullmatch(r"\d{1,3}(?:\.\d{3})*(?:,\d+)?|\d+(?:,\d+)?", x) for x in son):
+        sayi = [x for x in t if re.fullmatch(r"\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?", x)]
+        if len(sayi) < 6:
             continue
-        out[t[0][:-2]] = (tr_sayi(son[2]), tr_sayi(son[5]))
+        son = sayi[-6:]
+        out[kod] = (tr_sayi(son[2]), tr_sayi(son[5]))
+    if len(out) < 50:                                    # satir sonlari kaybolmussa: tum metinde KOD.E + 6 sayi kalibi
+        N = r"(\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?)"
+        for m in re.finditer(r"([A-ZÇĞİÖŞÜ0-9]{3,6})\s*\.E\s+[^\d]{0,80}?" + r"\s+".join([N] * 6), metin):
+            out.setdefault(m.group(1), (tr_sayi(m.group(4)), tr_sayi(m.group(7))))
     return donem, out
+
+
+def java_sargi_coz(v):
+    """10.12d: KAP /api/file/download PDF'i Java serilestirilmis byte[] icinde dondurur (AC ED 00 05 75 72 ... "[B" ...
+    4 bayt uzunluk + PDF). Sargi varsa icteki PDF baytlari dondurulur; yoksa veri aynen doner."""
+    if not v.startswith(b"\xac\xed\x00\x05"):
+        return v
+    i = v.find(b"%PDF")
+    if i < 4:
+        return v
+    n = int.from_bytes(v[i - 4:i], "big")
+    return v[i:i + n] if 0 < n <= len(v) - i else v[i:]
+
+
+def yedek_donem(yayim):
+    y, m = yayim.year, yayim.month - 1
+    return (y - 1, 12) if m == 0 else (y, m)
 
 
 def bildirimler():
@@ -106,9 +142,12 @@ def aylik_veri(liste):
     """Her bildirim: sayfa -> ekler -> Turkce PDF bellekte -> ayristir. Ayni donem icin SON yayim gecerli degil, ILK yayim (PIT)."""
     import pdfplumber
     veri, hata = {}, []
+    tani = TANI
     onb = onbellek_oku()
+    if onb.get("_surum") != AYRISTIRICI_SURUM:
+        onb = {}
     for yayim, idx in liste:
-        if str(idx) in onb:                                            # GitHub Actions onbellegi (depoya yazilmaz)
+        if str(idx) in onb and onb.get("_surum") == AYRISTIRICI_SURUM:                                            # GitHub Actions onbellegi (depoya yazilmaz)
             d, tablo = onb[str(idx)]
             if d and tuple(d) not in veri:
                 veri[tuple(d)] = {"yayim": yayim, "idx": idx, "tablo": {k: tuple(v) for k, v in tablo.items()}}
@@ -126,12 +165,26 @@ def aylik_veri(liste):
             sonuc = None
             for u in ekler:
                 v, tur, ad = ekt.getir(u)
+                v = java_sargi_coz(v)
                 if not v.startswith(b"%PDF"):
+                    if len(tani) < 3:
+                        tani.append({"idx": idx, "pdf": False, "tur": tur[:60], "bayt": len(v), "imza": v[:8].hex()})
                     continue
                 with pdfplumber.open(io.BytesIO(v)) as pdf:
                     metin = "\n".join((p.extract_text() or "") for p in pdf.pages)
-                donem, tablo = pdf_ayristir(metin)                      # Ingilizce ek "YILI ... AYI" basligi tasimaz
+                ing = "FOREIGN" in metin.upper()[:600] and "YABANCI" not in metin.upper()[:600]
+                donem, tablo = pdf_ayristir(metin, None if ing else yedek_donem(yayim))
                 time.sleep(ekt.BEKLE)
+                e_say = len(re.findall(r"\.E\b", metin))
+                basarisiz = not (donem and len(tablo) >= 50)
+                if not ing and (len(tani) < 3 or (basarisiz and sum(1 for x in tani if x.get("basarisiz")) < 4)):
+                    ornek = next((l for l in metin.splitlines() if len(re.findall(r"\d", l)) > 20), "")
+                    tani.append({"idx": idx, "pdf": True, "basarisiz": basarisiz, "metin_uzunluk": len(metin), "donem": donem,
+                                 "E_jeton": e_say, "satir": len(tablo),
+                                 "baslik": re.sub(r"\d", "#", " ".join(metin.split()[:12]))[:120],
+                                 "ornek_satir_maskeli": re.sub(r"\d", "#", ornek)[:160]})
+                if not ing and not basarisiz and e_say and len(tablo) < 0.8 * e_say:
+                    EKSIK.append(f"{donem[0]}-{donem[1]}: {len(tablo)}/{e_say}")
                 if donem and len(tablo) >= 50:
                     sonuc = (donem, tablo)
                     break
@@ -144,10 +197,13 @@ def aylik_veri(liste):
         except Exception as e:                                         # noqa: BLE001
             hata.append(f"{idx}: {type(e).__name__} {str(e)[:60]}")
         time.sleep(ekt.BEKLE)
+    onb["_surum"] = AYRISTIRICI_SURUM
     onbellek_yaz(onb)
     return veri, hata
 
 
+EKSIK = []                               # satirlarinin %80inden azi okunan aylar (sayim)
+TANI = []                                # ilk hatalarin tanisi (veri icermez: boyut, sayim, rakamlari # yapilmis baslik)
 ONBELLEK = ".s1_onbellek/aylik.json"     # yalniz actions/cache ile saklanir; is akisi bu klasoru commit etmez
 
 
@@ -373,7 +429,7 @@ def main():
     # S1A
     liste = bildirimler()
     aylik, hata = aylik_veri(liste)
-    s["S1A_veri"] = {"bildirim": len(liste), "ayristirilan_ay": len(aylik), "hata": hata[:20],
+    s["S1A_veri"] = {"bildirim": len(liste), "ayristirilan_ay": len(aylik), "hata": hata[:20], "hata_sayi": len(hata), "tani": TANI, "eksik_satir_aylar": EKSIK,
                      "ilk": "-".join(map(str, min(aylik))) if aylik else None, "son": "-".join(map(str, max(aylik))) if aylik else None,
                      "gecikme_is_gunu": gecikme_ozet(aylik)}
     kA = s1a_donemler(P, maske, aylik, sektor)
@@ -418,13 +474,29 @@ def main():
         t["donem_sayi"]["S1A"] = [{"tarih": r["tarih"], "h10": round(r["h10"], 3) if r.get("h10") is not None else None} for r in tA]
         t["S1A_duzeltme"] = f"{s['uretim_utc']}: ilk calismada KAP ek adresi bulunamadi (0 ay); S1A tarihsel bir kez hesaplandi"
         json.dump(t, open(tarihsel_yol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if S1A_TAM and "S1A_TAM" not in t and aylik:
+        # 10.12e: veri tamamlama kosusu (ON KAYIT notu). Ilk S1A sonucu (KENAR_YOK, eksik veri) GORULDU; bu kosu AYRI
+        # 3 deneme olarak sayilir, tanim/esik ayni, BIR KEZ. Ileri donem karari bu bloga gore verilir.
+        tA = [r for r in kA if pd.Timestamp(r["tarih"]) < sinir]
+        gA = ozet([r["h10"] for r in tA if r.get("h10") is not None]).get("ort_pct")
+        pA = s1a_plasebo(P, maske, {k: v for k, v in aylik.items() if v["yayim"] < sinir.to_pydatetime()}, sektor, gA)
+        o = bolum(tA, "h10", "2024-01-01")
+        ko = ozet([r["kontrol"] for r in tA if r.get("kontrol") is not None], maliyetli=False)
+        b2 = {"h10": o, "kontrol_farki": ko, "plasebo_p": pA, "hukum": hukum(o["tum"], pA, ko.get("ort_pct")),
+              "ay_sayisi": len(aylik), "uretim_utc": s["uretim_utc"]}
+        for alan in ("h20", "sessiz"):
+            b2[alan] = bolum(tA, alan, "2024-01-01")
+            b2[alan]["hukum"] = hukum(b2[alan]["tum"], pA, ko.get("ort_pct"))
+        t["S1A_TAM"] = b2
+        json.dump(t, open(tarihsel_yol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     iA = [r for r in kA if pd.Timestamp(r["tarih"]) >= sinir]
     iH = [r for r in kH if pd.Timestamp(r["tarih"]) >= sinir]
     s["ileri"] = {}
     for ad, kay in (("S1A", iA), ("S1H", iH)):
         o = ozet([r["h10"] for r in kay if r.get("h10") is not None])
         ko = ozet([r["kontrol"] for r in kay if r.get("kontrol") is not None], maliyetli=False)
-        tar = [t[ad]["hukum"]] + ([t[ad]["h20"]["hukum"], t[ad]["sessiz"]["hukum"]] if ad == "S1A" else [])
+        kb = t["S1A_TAM"] if (ad == "S1A" and "S1A_TAM" in t) else t[ad]
+        tar = [kb["hukum"]] + ([kb["h20"]["hukum"], kb["sessiz"]["hukum"]] if ad == "S1A" else [])
         kapali = all(h in ("KENAR_YOK", "TERS") for h in tar)     # kural 6 emsali (09.12 A1/A3): tarihsel kenar yoksa kapanir
         hk = "KAPANDI_TARIHSEL" if kapali else "BEKLEYEN_HUKUM" if o.get("n", 0) < ILERI_MIN[ad] else ("GECTI" if (o.get("t") or 0) >= 2 and (ko.get("ort_pct") or 0) > 0
                                                                       else ("TERS" if (o.get("brut_t") or 0) <= -2 else "KENAR_YOK"))
@@ -435,6 +507,9 @@ def main():
     open(f"{CIKTI}/sonuc.md", "w", encoding="utf-8").write(md(s, t))
     hk = {"S1A_H10": t["S1A"]["hukum"], "S1A_H20": t["S1A"]["h20"]["hukum"], "S1A_SESSIZ": t["S1A"]["sessiz"]["hukum"],
           "S1H_H10": t["S1H"]["hukum"]}
+    if "S1A_TAM" in t:
+        hk.update({"S1A_TAM_H10": t["S1A_TAM"]["hukum"], "S1A_TAM_H20": t["S1A_TAM"]["h20"]["hukum"],
+                   "S1A_TAM_SESSIZ": t["S1A_TAM"]["sessiz"]["hukum"]})
     hk = {k: ("BEKLEYEN_HUKUM" if v == "VERI_YETERSIZ" else v) for k, v in hk.items()}
     json.dump({"on_kayit": ON_KAYIT, "denemeler": [{"hukum": hk, "ileri": {k: v["hukum"] for k, v in s["ileri"].items()},
                                                      "guncelleme_utc": s["uretim_utc"]}]},
@@ -470,7 +545,11 @@ def md(s, t):
          "## Tarihsel kesif (bir kez; en fazla TARIHSEL_TEYIT)", "",
          "| Kol | n donem | Ort. fazla % (maliyet sonrasi) | t | 2024 oncesi / sonrasi | Hukum |", "|---|---|---|---|---|---|",
          sat("S1A h10", t["S1A"]["h10"], t["S1A"]["hukum"]), sat("S1A h20", t["S1A"]["h20"], t["S1A"]["h20"]["hukum"]),
-         sat("S1A sessiz", t["S1A"]["sessiz"], t["S1A"]["sessiz"]["hukum"]), sat("S1H h10", t["S1H"]["h10"], t["S1H"]["hukum"]), "",
+         sat("S1A sessiz", t["S1A"]["sessiz"], t["S1A"]["sessiz"]["hukum"]), sat("S1H h10", t["S1H"]["h10"], t["S1H"]["hukum"])] + (
+        [sat("S1A_TAM h10", t["S1A_TAM"]["h10"], t["S1A_TAM"]["hukum"]), sat("S1A_TAM h20", t["S1A_TAM"]["h20"], t["S1A_TAM"]["h20"]["hukum"]),
+         sat("S1A_TAM sessiz", t["S1A_TAM"]["sessiz"], t["S1A_TAM"]["sessiz"]["hukum"]),
+         f"S1A_TAM: {t['S1A_TAM']['ay_sayisi']} ay, plasebo p {t['S1A_TAM']['plasebo_p']}, kontrol farki {t['S1A_TAM']['kontrol_farki'].get('ort_pct')}"]
+        if "S1A_TAM" in t else []) + ["",
          f"Plasebo p: S1A {t['S1A']['plasebo_p']}, S1H {t['S1H']['plasebo_p']} | eslesmis kontrol farki: S1A {t['S1A']['kontrol_farki'].get('ort_pct')}, "
          f"S1H {t['S1H']['kontrol_farki'].get('ort_pct')} | nakit (10 seans, bilgi): {s.get('nakit_10_seans')}", "",
          "## Ileri donem (hukum burada)", ""]
