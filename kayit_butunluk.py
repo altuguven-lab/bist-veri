@@ -41,6 +41,18 @@ def yalniz_ekleme(eski, yeni):
     return all(json.dumps(a, sort_keys=True) == json.dumps(b, sort_keys=True) for a, b in zip(eski, yeni))
 
 
+def istisnalar(yol_cfg="config/kayit_butunluk_istisna.json"):
+    """10.12 (paket111, Altug onayi): nedeni yazili, bilinen gecmis ihlaller (tek tek commit). Yeni ihlal yine hata verir;
+    istisna dosyasi kapsamindaki dosyalar listede ve raporda ayrica gosterilir."""
+    try:
+        return {(x["yol"], x["commit"][:8]) for x in json.load(open(yol_cfg, encoding="utf-8"))["istisnalar"]}
+    except Exception:                                                  # noqa: BLE001
+        return set()
+
+
+ISTISNA = istisnalar()
+
+
 def dosya_kontrol(yol, alan):
     """07.12 (paket86): bir surum okunamiyorsa (dosya silinmis ya da JSON bozuk) ve daha once gecerli bir surum varsa IHLAL.
     (Onceden bu surumler sessizce atlaniyordu; silme/bozma kontrolden kaciyordu.)"""
@@ -54,7 +66,7 @@ def dosya_kontrol(yol, alan):
             continue
         if alan is None and onceki is not None and onceki != L:
             hatalar.append(f"{yol}: {h[:8]} commit'inde degistirilmis (kurul dosyasi sabit olmali)")
-        elif alan is not None and not yalniz_ekleme(onceki, L):
+        elif alan is not None and not yalniz_ekleme(onceki, L) and (yol, h[:8]) not in ISTISNA:
             hatalar.append(f"{yol}: {h[:8]} commit'inde eski kayit silinmis/degistirilmis")
         onceki = L
     return len(hashler), hatalar
@@ -72,7 +84,7 @@ def main():
             n, h = dosya_kontrol(yol, alan)
             toplam += n
             hatalar += h
-    print(f"Kayit butunlugu: {toplam} surum incelendi; ihlal: {len(hatalar)}")
+    print(f"Kayit butunlugu: {toplam} surum incelendi; ihlal: {len(hatalar)} | bilinen istisna (config/kayit_butunluk_istisna.json): {len(ISTISNA)}")
     for x in hatalar:
         print(" -", x)
     return 1 if hatalar else 0

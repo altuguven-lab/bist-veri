@@ -530,6 +530,9 @@ def main():
                    "S1A_TAM_SESSIZ": t["S1A_TAM"]["sessiz"]["hukum"]})
     hk = {k: ("BEKLIYOR" if v == "VERI_YETERSIZ" else v) for k, v in hk.items()}
     from arastirma_defteri import deneme_ekle                      # 10.12 paket110: yalniz ekleme (kayit butunlugu)
+    if "S1A_TAM_gecersiz" in t:                                    # 10.12 paket111: gecersiz kosu deneme sayilmaya devam eder
+        g = t["S1A_TAM_gecersiz"]
+        hk.update({"S1A_TAM1_H10": g["hukum"], "S1A_TAM1_H20": g["h20"]["hukum"], "S1A_TAM1_SESSIZ": g["sessiz"]["hukum"]})
     hk.update({f"{k}_ileri": ("BEKLIYOR" if v["hukum"] == "BEKLEYEN_HUKUM" else v["hukum"]) for k, v in s["ileri"].items()
                if v["hukum"] != "KAPANDI_TARIHSEL"})                    # kapanan kol ileri deneme sayilmaz
     deneme_ekle(f"{CIKTI}/deneme_kaydi.json", ON_KAYIT, hk, guncelleme_utc=s["uretim_utc"])
