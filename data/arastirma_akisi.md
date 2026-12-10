@@ -7,10 +7,10 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | Kaynak | Durum | Adet |
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
-| hedeffiyat | OK | 19 |
-| haber | OK | 36 |
+| hedeffiyat | OK | 20 |
+| haber | OK | 33 |
 | kurum_yayin_sayfalari | OK | 46 |
-| kuresel_gorunum | OK | 15 |
+| kuresel_gorunum | OK | 14 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -40,6 +40,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 | Tarih | Sembol | Kurum (kademe) | Hedef TL | Tavsiye | Revizyon | Kaynak |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | MAVI | KuveytTürk Yatırım (-) | 52.0 | AL | AYNI | ✅ (toplayıcı) |
 | 2026-12-09 | TTRAK | Deniz Yatırım (B) | 564.0 | TUT | AYNI | ✅ (toplayıcı) |
 | 2026-12-04 | TSKB | Phillip Capital (B) | 18.4 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
 | 2026-12-03 | ARCLK | Yapı Kredi Yatırım (A) | 110.0 | AL | AYNI | ✅ (toplayıcı) |
@@ -47,6 +48,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-10 [Günlük Yabancı Oranları 10/12/2026](https://arastirma.isyatirim.com.tr/2026/12/10/gunluk-yabanci-oranlari-10-12-2026/) (diger)
+- 2026-12-10 [Teknik Bülten 10/12/2026](https://arastirma.isyatirim.com.tr/2026/12/10/teknik-bulten-10-12-2026/) (diger)
+- 2026-12-10 [Günlük Açığa Satış Bilgileri 10/12/2026](https://arastirma.isyatirim.com.tr/2026/12/10/gunluk-aciga-satis-bilgileri-10-12-2026/) (diger)
 - 2026-12-09 [Uluslararası Piyasalar Kapanış Raporu – 09.12.2026](https://arastirma.isyatirim.com.tr/2026/12/10/uluslararasi-piyasalar-kapanis-raporu-09-12-2026/) (diger)
 - 2026-12-09 [İş Varant Raporu: İş Varant 09/12/2026](https://arastirma.isyatirim.com.tr/2026/12/09/is-varant-raporu-is-varant-09-12-2026/) (diger)
 - 2026-12-09 [FX Teknik Analiz Raporu 9/12/2026](https://arastirma.isyatirim.com.tr/2026/12/09/fx-teknik-analiz-raporu-9-12-2026/) (diger)
