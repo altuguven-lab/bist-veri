@@ -50,7 +50,7 @@ AYLAR = {"OCAK": 1, "ŞUBAT": 2, "SUBAT": 2, "MART": 3, "NİSAN": 4, "NISAN": 4,
          "TEMMUZ": 7, "AĞUSTOS": 8, "AGUSTOS": 8, "EYLÜL": 9, "EYLUL": 9, "EKİM": 10, "EKIM": 10, "KASIM": 11, "ARALIK": 12}
 PAY_YAZ = os.environ.get("S1_PAY_YAZ") == "1"
 DISLA = {"TOPLAM", "DIGER", "DİĞER", "VARANT", "YILDIZ", "PAZAR", "ANA", "ALT", "YAKIN", "BYF", "STOCK", "TOTAL", "OTHER"}
-AYRISTIRICI_SURUM = 3      # onbellek bu surumle isaretlenir; surum degisince yeniden ayristirilir
+AYRISTIRICI_SURUM = 4      # onbellek bu surumle isaretlenir; surum degisince yeniden ayristirilir
 S1A_TAM = os.environ.get("S1A_TAM") == "1"
 TAM_MIN_AY = 100            # tamamlama kosusu yalniz okunan ay >= 100 ise (118 bildirimin buyuk kismi)
 
@@ -151,9 +151,10 @@ def aylik_veri(liste):
         onb = {}
     for yayim, idx in liste:
         if str(idx) in onb and onb.get("_surum") == AYRISTIRICI_SURUM:                                            # GitHub Actions onbellegi (depoya yazilmaz)
-            d, tablo = onb[str(idx)]
+            d, tablo = onb[str(idx)][:2]
+            meta = onb[str(idx)][2] if len(onb[str(idx)]) > 2 else {}
             if d and tuple(d) not in veri:
-                veri[tuple(d)] = {"yayim": yayim, "idx": idx, "tablo": {k: tuple(v) for k, v in tablo.items()}}
+                veri[tuple(d)] = {"yayim": yayim, "idx": idx, "tablo": {k: tuple(v) for k, v in tablo.items()}, "meta": meta}
             continue
         try:
             s = ekt.getir(f"{ekt.KOK}/tr/Bildirim/{idx}")[0].decode("utf-8", errors="replace")
@@ -189,12 +190,12 @@ def aylik_veri(liste):
                 if not ing and not basarisiz and e_say and len(tablo) < 0.8 * e_say:
                     EKSIK.append(f"{donem[0]}-{donem[1]}: {len(tablo)}/{e_say}")
                 if donem and len(tablo) >= 50:
-                    sonuc = (donem, tablo)
+                    sonuc = (donem, tablo, mutabakat(metin, tablo))
                     break
             if sonuc:
-                onb[str(idx)] = [list(sonuc[0]), sonuc[1]]
+                onb[str(idx)] = [list(sonuc[0]), sonuc[1], sonuc[2]]
             if sonuc and sonuc[0] not in veri:
-                veri[sonuc[0]] = {"yayim": yayim, "idx": idx, "tablo": sonuc[1]}
+                veri[sonuc[0]] = {"yayim": yayim, "idx": idx, "tablo": sonuc[1], "meta": sonuc[2]}
             elif not sonuc:
                 hata.append(f"{idx}: pdf_ayrismadi ({len(ekler)} ek)")
         except Exception as e:                                         # noqa: BLE001
@@ -432,7 +433,7 @@ def main():
     # S1A
     liste = bildirimler()
     aylik, hata = aylik_veri(liste)
-    s["S1A_veri"] = {"bildirim": len(liste), "ayristirilan_ay": len(aylik), "hata": hata[:20], "hata_sayi": len(hata), "tani": TANI, "eksik_satir_aylar": EKSIK, "satir_sayisi": satir_ozet(aylik),
+    s["S1A_veri"] = {"bildirim": len(liste), "ayristirilan_ay": len(aylik), "hata": hata[:20], "hata_sayi": len(hata), "tani": TANI, "eksik_satir_aylar": EKSIK, "satir_sayisi": satir_ozet(aylik), "mutabakat": mutabakat_ozet(aylik),
                      "ilk": "-".join(map(str, min(aylik))) if aylik else None, "son": "-".join(map(str, max(aylik))) if aylik else None,
                      "gecikme_is_gunu": gecikme_ozet(aylik)}
     kA = s1a_donemler(P, maske, aylik, sektor)
@@ -485,9 +486,13 @@ def main():
         json.dump(t, open(tarihsel_yol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if S1A_TAM and "S1A_TAM" in t:
         print("S1A_TAM zaten hesaplandi; tekrar edilmez.")
-    if S1A_TAM and "S1A_TAM" not in t and aylik and len(aylik) < TAM_MIN_AY:
-        print(f"S1A_TAM calismadi: okunan ay {len(aylik)} < {TAM_MIN_AY} (once normal kosu ile ay sayisini dogrula).")
-    if S1A_TAM and "S1A_TAM" not in t and aylik and len(aylik) >= TAM_MIN_AY:
+    mz = mutabakat_ozet(aylik) or {}
+    tam_hazir = (len(aylik) >= TAM_MIN_AY and (mz.get("oran_medyan") or 0) >= 0.90 and len(mz.get("sapan_aylar") or []) <= 5
+                 and mz.get("mutabakatli_ay", 0) >= TAM_MIN_AY)
+    if S1A_TAM and "S1A_TAM" not in t and aylik and not tam_hazir:
+        print(f"S1A_TAM calismadi: ay {len(aylik)} (>= {TAM_MIN_AY}), mutabakat medyan {mz.get('oran_medyan')} (>= 0,90), "
+              f"sapan ay {len(mz.get('sapan_aylar') or [])} (<= 5) kosullari saglanmali.")
+    if S1A_TAM and "S1A_TAM" not in t and aylik and tam_hazir:
         # 10.12e: veri tamamlama kosusu (ON KAYIT notu). Ilk S1A sonucu (KENAR_YOK, eksik veri) GORULDU; bu kosu AYRI
         # 3 deneme olarak sayilir, tanim/esik ayni, BIR KEZ. Ileri donem karari bu bloga gore verilir.
         tA = [r for r in kA if pd.Timestamp(r["tarih"]) < sinir]
@@ -523,12 +528,49 @@ def main():
     if "S1A_TAM" in t:
         hk.update({"S1A_TAM_H10": t["S1A_TAM"]["hukum"], "S1A_TAM_H20": t["S1A_TAM"]["h20"]["hukum"],
                    "S1A_TAM_SESSIZ": t["S1A_TAM"]["sessiz"]["hukum"]})
-    hk = {k: ("BEKLEYEN_HUKUM" if v == "VERI_YETERSIZ" else v) for k, v in hk.items()}
-    json.dump({"on_kayit": ON_KAYIT, "denemeler": [{"hukum": hk, "ileri": {k: v["hukum"] for k, v in s["ileri"].items()},
-                                                     "guncelleme_utc": s["uretim_utc"]}]},
-              open(f"{CIKTI}/deneme_kaydi.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    hk = {k: ("BEKLIYOR" if v == "VERI_YETERSIZ" else v) for k, v in hk.items()}
+    from arastirma_defteri import deneme_ekle                      # 10.12 paket110: yalniz ekleme (kayit butunlugu)
+    hk.update({f"{k}_ileri": ("BEKLIYOR" if v["hukum"] == "BEKLEYEN_HUKUM" else v["hukum"]) for k, v in s["ileri"].items()
+               if v["hukum"] != "KAPANDI_TARIHSEL"})                    # kapanan kol ileri deneme sayilmaz
+    deneme_ekle(f"{CIKTI}/deneme_kaydi.json", ON_KAYIT, hk, guncelleme_utc=s["uretim_utc"])
     print(f"S1: tarihsel {hk} | ileri {[(k, v['hukum'], v['h10'].get('n')) for k, v in s['ileri'].items()]} | aylar {len(aylik)}")
     return 0
+
+
+def mutabakat(metin, tablo):
+    """10.12 (paket110): PDF'in kendi TOPLAM satirlariyla mutabakat (yalniz oran). Genel toplam = TOPLAM satirlarindaki en buyuk
+    alis$ (BYF/varant dahil genel toplam). Oran = okunan paylarin alis$ toplami / genel toplam; payin disinda kalan BYF/varant
+    nedeniyle 1'den biraz kucuk beklenir. Ayrica binlik ayirici bicimi (nokta/virgul) kaydedilir."""
+    top = []
+    for satir in metin.splitlines():
+        t = satir.split()
+        if t and t[0].upper().startswith("TOPLAM"):
+            sayi = [x for x in t if re.fullmatch(r"\d{1,3}(?:[.,]\d{3})+|\d+(?:,\d+)?", x)]
+            if len(sayi) >= 4:
+                top.append((tr_sayi(sayi[-4]), tr_sayi(sayi[-1])))
+    bicim = "virgul" if len(re.findall(r"\d,\d{3}\b", metin)) > len(re.findall(r"\d\.\d{3}\b", metin)) else "nokta"
+    if not top:
+        return {"bicim": bicim, "oran_alis": None, "oran_satis": None}
+    ga, gs = max(a for a, _ in top), max(b for _, b in top)
+    sa, ss = sum(a for a, _ in tablo.values()), sum(b for _, b in tablo.values())
+    return {"bicim": bicim, "oran_alis": round(sa / ga, 4) if ga else None, "oran_satis": round(ss / gs, 4) if gs else None}
+
+
+def mutabakat_ozet(aylik):
+    """Ay bazinda mutabakat ve bicim donemlerine gore okuma basarisi (yalniz oran/sayim; pay bazinda veri yok)."""
+    if not aylik:
+        return None
+    m = {f"{y}-{mm:02d}": a.get("meta") or {} for (y, mm), a in aylik.items()}
+    oran = {k: v.get("oran_alis") for k, v in m.items() if v.get("oran_alis") is not None}
+    bicim = {}
+    for k, v in m.items():
+        b = v.get("bicim", "bilinmiyor")
+        bicim.setdefault(b, {"ay": 0, "ilk": k, "son": k})
+        bicim[b]["ay"] += 1
+        bicim[b]["ilk"], bicim[b]["son"] = min(bicim[b]["ilk"], k), max(bicim[b]["son"], k)
+    return {"mutabakatli_ay": len(oran), "oran_min": min(oran.values()) if oran else None,
+            "oran_medyan": float(np.median(list(oran.values()))) if oran else None,
+            "sapan_aylar": sorted(f"{k}:{v}" for k, v in oran.items() if v < 0.90 or v > 1.01), "bicim_donemleri": bicim}
 
 
 def satir_ozet(aylik):

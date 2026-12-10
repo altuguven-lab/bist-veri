@@ -45,6 +45,37 @@ def kayit_say(denemeler):
     return n, son
 
 
+def deneme_ekle(yol, on_kayit, hukum, **ek):
+    """10.12 (paket110): deneme_kaydi.json'a YALNIZ EKLEME (kayit_butunluk.py kurali).
+    Daha once kesin hukumle kaydedilmis anahtarlar tekrar yazilmaz (deneme iki kez sayilmasin); yalniz yeni anahtarlar ve
+    onceden bekleyen statudeki anahtarlarin yeni hukumleri yeni bir kayit olarak eklenir. Yeni bir sey yoksa dosyaya dokunulmaz.
+    Donus: eklenen anahtarlar sozlugu (bos ise yazilmadi)."""
+    try:
+        d = json.load(open(yol, encoding="utf-8"))
+    except Exception:                                                  # noqa: BLE001
+        d = {"on_kayit": on_kayit, "denemeler": []}
+    d.setdefault("denemeler", [])
+    kesin = {}
+    for x in d["denemeler"]:
+        h = x.get("hukum")
+        if isinstance(h, dict):
+            for k, v in h.items():
+                if v not in BEKLEYEN_HUKUM:
+                    kesin[k] = v
+    yeni = {k: v for k, v in hukum.items() if k not in kesin and v is not None}
+    yeni_kesin = {k: v for k, v in yeni.items() if v not in BEKLEYEN_HUKUM}
+    onceki_bekleyen = {k: v for x in d["denemeler"] if isinstance(x.get("hukum"), dict) for k, v in x["hukum"].items()
+                       if v in BEKLEYEN_HUKUM}
+    # bekleyen anahtar ayni bekleyen statude kaldiysa yazma
+    yeni = {k: v for k, v in yeni.items() if k in yeni_kesin or onceki_bekleyen.get(k) != v}
+    if not yeni:
+        return {}
+    d["denemeler"].append(dict({"hukum": yeni}, **ek))
+    os.makedirs(os.path.dirname(yol) or ".", exist_ok=True)
+    json.dump(d, open(yol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return yeni
+
+
 def aileler(kok="."):
     out = {}
     for f in sorted(glob.glob(os.path.join(kok, "data/*/deneme_kaydi.json"))):

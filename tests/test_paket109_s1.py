@@ -100,3 +100,11 @@ def test_virgul_binlik_ve_yapisik_ad():
                           "ADESE.E ADESE ALIŞVERİŞ TİCARET A.Ş1.1,234,567 12,345,678 1,234,567 12,345,678 23,456,789 2,345,678")
     assert t["BIMAS"] == (123456789.0, 234567890.0)
     assert t["ADESE"] == (1234567.0, 2345678.0)
+
+
+def test_mutabakat():
+    metin = ("2021 YILI KASIM AYINDA\nAAAA.E A 1 2 100,000 1 2 50,000\nBBBB.E B 1 2 300,000 1 2 150,000\n"
+             "TOPLAM 1 2 400,000 1 2 200,000\nTOPLAM 1 2 410,000 1 2 205,000")
+    d, t = S.pdf_ayristir(metin)
+    m = S.mutabakat(metin, t)
+    assert m["bicim"] == "virgul" and abs(m["oran_alis"] - 400000 / 410000) < 1e-3

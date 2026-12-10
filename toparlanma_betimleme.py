@@ -46,7 +46,8 @@ def pencere_ozeti(c, navs, agir, dip_t, n):
     j = min(i + n, len(c) - 1)
     if j <= i:
         return None
-    sat = {"gun": j - i, "XU030_pct": round((c.iat[j] / c.iat[i] - 1) * 100, 2)}
+    # 10.12 (paket110): pencere son bara kirpilmissa tamamlanmamis olarak isaretlenir (tam +20/+60 ile karistirilmasin)
+    sat = {"gun": j - i, "hedef": n, "tamamlandi": (j - i) >= n, "XU030_pct": round((c.iat[j] / c.iat[i] - 1) * 100, 2)}
     for ad, nav in navs.items():
         if dip_t in nav.index and c.index[j] in nav.index:
             sat[f"{ad}_pct"] = round((nav[c.index[j]] / nav[dip_t] - 1) * 100, 2)
@@ -62,7 +63,7 @@ def md(s):
         L.append(f"## Zirve {d['zirve']} → dip {d['dip']} (dusus %{d['dusus_pct']})")
         for n, p in d["pencereler"].items():
             if p:
-                L.append(f"- +{n} g: XU030 %{p['XU030_pct']} | P0 %{p.get('P0_pct')} | P1 %{p.get('P1_pct')} (ort. hisse {p.get('P1_ort_hisse')}) "
+                L.append(f"- +{n} g ({p['gun']}/{p.get('hedef', n)} seans{'' if p.get('tamamlandi', True) else ', TAMAMLANMADI'}): XU030 %{p['XU030_pct']} | P0 %{p.get('P0_pct')} | P1 %{p.get('P1_pct')} (ort. hisse {p.get('P1_ort_hisse')}) "
                          f"| L1 %{p.get('L1_pct')} (ort. hisse {p.get('L1_ort_hisse')})")
         L.append("")
     return "\n".join(L + ["Gozlem amaclidir, tavsiye degildir."]) + "\n"
