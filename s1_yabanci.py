@@ -64,20 +64,39 @@ def tr_sayi(s):
     return float(s.replace(".", "").replace(",", "."))
 
 
-def pdf_ayristir(metin):
-    """Donus: (yil, ay), {kod: (alis_usd, satis_usd)}. Satir: KOD.E <ad> 6 sayi (nominal/TL/$ alis, nominal/TL/$ satis)."""
-    m = re.search(r"(\d{4})\s+YILI\s+([A-ZÇĞİÖŞÜ]+)\s+AYI", metin.upper().replace("İ", "İ"))
-    donem = (int(m.group(1)), AYLAR.get(m.group(2))) if m and AYLAR.get(m.group(2)) else None
+def pdf_ayristir(metin, yedek_donem=None):
+    """Donus: (yil, ay), {kod: (alis_usd, satis_usd)}. Satir: KOD.E <ad> 6 sayi (nominal/TL/$ alis, nominal/TL/$ satis).
+    10.12c: donem basligi bulunamazsa yedek_donem (KAP yayim ayindan bir onceki ay) kullanilir; kod jetonu satirin
+    herhangi bir yerinde olabilir ve 'KOD .E' bicimi de kabul edilir."""
+    ust = metin.upper()
+    m = re.search(r"(\d{4})\s*YILI\s*([A-ZÇĞİÖŞÜI ]+?)\s*AYI", ust)
+    donem = None
+    if m:
+        ay = AYLAR.get(m.group(2).replace(" ", ""))
+        donem = (int(m.group(1)), ay) if ay else None
+    donem = donem or yedek_donem
     out = {}
     for satir in metin.splitlines():
+        satir = re.sub(r"\s+\.E\b", ".E", satir)
         t = satir.split()
-        if len(t) < 8 or not re.fullmatch(r"[A-ZÇĞİÖŞÜ0-9]{3,6}\.E", t[0]):
+        kod = next((x[:-2] for x in t if re.fullmatch(r"[A-ZÇĞİÖŞÜ0-9]{3,6}\.E", x)), None)
+        if not kod or len(t) < 7:
             continue
-        son = t[-6:]
-        if not all(re.fullmatch(r"\d{1,3}(?:\.\d{3})*(?:,\d+)?|\d+(?:,\d+)?", x) for x in son):
+        sayi = [x for x in t if re.fullmatch(r"\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?", x)]
+        if len(sayi) < 6:
             continue
-        out[t[0][:-2]] = (tr_sayi(son[2]), tr_sayi(son[5]))
+        son = sayi[-6:]
+        out[kod] = (tr_sayi(son[2]), tr_sayi(son[5]))
+    if len(out) < 50:                                    # satir sonlari kaybolmussa: tum metinde KOD.E + 6 sayi kalibi
+        N = r"(\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?)"
+        for m in re.finditer(r"([A-ZÇĞİÖŞÜ0-9]{3,6})\s*\.E\s+[^\d]{0,80}?" + r"\s+".join([N] * 6), metin):
+            out.setdefault(m.group(1), (tr_sayi(m.group(4)), tr_sayi(m.group(7))))
     return donem, out
+
+
+def yedek_donem(yayim):
+    y, m = yayim.year, yayim.month - 1
+    return (y - 1, 12) if m == 0 else (y, m)
 
 
 def bildirimler():
@@ -106,6 +125,7 @@ def aylik_veri(liste):
     """Her bildirim: sayfa -> ekler -> Turkce PDF bellekte -> ayristir. Ayni donem icin SON yayim gecerli degil, ILK yayim (PIT)."""
     import pdfplumber
     veri, hata = {}, []
+    tani = TANI
     onb = onbellek_oku()
     for yayim, idx in liste:
         if str(idx) in onb:                                            # GitHub Actions onbellegi (depoya yazilmaz)
@@ -127,11 +147,18 @@ def aylik_veri(liste):
             for u in ekler:
                 v, tur, ad = ekt.getir(u)
                 if not v.startswith(b"%PDF"):
+                    if len(tani) < 3:
+                        tani.append({"idx": idx, "pdf": False, "tur": tur[:60], "bayt": len(v), "imza": v[:8].hex()})
                     continue
                 with pdfplumber.open(io.BytesIO(v)) as pdf:
                     metin = "\n".join((p.extract_text() or "") for p in pdf.pages)
-                donem, tablo = pdf_ayristir(metin)                      # Ingilizce ek "YILI ... AYI" basligi tasimaz
+                ing = "FOREIGN" in metin.upper()[:600] and "YABANCI" not in metin.upper()[:600]
+                donem, tablo = pdf_ayristir(metin, None if ing else yedek_donem(yayim))
                 time.sleep(ekt.BEKLE)
+                if len(tani) < 3:
+                    tani.append({"idx": idx, "pdf": True, "metin_uzunluk": len(metin), "ing": ing, "donem": donem,
+                                 "E_jeton": len(re.findall(r"\.E\b", metin)), "satir": len(tablo),
+                                 "baslik": re.sub(r"\d", "#", " ".join(metin.split()[:12]))[:120]})
                 if donem and len(tablo) >= 50:
                     sonuc = (donem, tablo)
                     break
@@ -148,6 +175,7 @@ def aylik_veri(liste):
     return veri, hata
 
 
+TANI = []                                # ilk hatalarin tanisi (veri icermez: boyut, sayim, rakamlari # yapilmis baslik)
 ONBELLEK = ".s1_onbellek/aylik.json"     # yalniz actions/cache ile saklanir; is akisi bu klasoru commit etmez
 
 
@@ -373,7 +401,7 @@ def main():
     # S1A
     liste = bildirimler()
     aylik, hata = aylik_veri(liste)
-    s["S1A_veri"] = {"bildirim": len(liste), "ayristirilan_ay": len(aylik), "hata": hata[:20],
+    s["S1A_veri"] = {"bildirim": len(liste), "ayristirilan_ay": len(aylik), "hata": hata[:20], "tani": TANI,
                      "ilk": "-".join(map(str, min(aylik))) if aylik else None, "son": "-".join(map(str, max(aylik))) if aylik else None,
                      "gecikme_is_gunu": gecikme_ozet(aylik)}
     kA = s1a_donemler(P, maske, aylik, sektor)
