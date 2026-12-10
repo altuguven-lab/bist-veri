@@ -1,11 +1,10 @@
-# Akşam denetimi — 2026-12-10 (üretim 2026-12-10 19:57 TR)
+# Akşam denetimi — 2026-12-10 (üretim 2026-12-10 22:57 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
-## (a) Cloudflare zamanlı tetikleri: {'BEKLIYOR': 2, 'CALISIYOR': 1, 'HATA': 1, 'OK': 40}
+## (a) Cloudflare zamanlı tetikleri: {'HATA': 1, 'OK': 43}
 
 - 09:10 h6_golge_tetikle → H6 Golge Izleme: **HATA** (failure, 09:11) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48485289831)
-- 19:56 aksam_denetim_tetikle → Aksam Denetimi: **CALISIYOR** (in_progress, 19:57) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48599129078)
 
 ## (b) Başarısız çalışmalar (21)
 
@@ -31,7 +30,7 @@ Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir
 - 09:11 H6 Golge Izleme (repository_dispatch): golge / H6 golge [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48485289831)
 - 00:42 H6 Golge Izleme (schedule): golge / H6 golge [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48412110806)
 
-Bilgi: schedule / workflow_run çalışmaları: Aksam Denetimi (schedule) 1, Alarm Karnesi (schedule) 1, Arastirma Akisi (schedule) 2, Açığa Satış Topla (schedule) 1, BIST Resmi Veri (schedule) 1, BIST Veri Guncelleme (schedule) 1, Dusuk Teyit x Yuksek Hareket Gozlem (schedule) 1, Gunluk Gozlem Cetveli (schedule) 1, H12 P4 Hacimli (schedule) 1, H5 Alarm Filtresi (schedule) 1, H6 Golge Izleme (schedule) 1, Haber Akisi Guncelle (schedule) 1, IP8 gunluk sinyal arsivi (schedule) 1, KAP Finansal Rapor Tarihleri (schedule) 1, Konsensus Topla (schedule) 1, Kopru Nabiz (schedule) 1, Kopru Sessizlik Izleyici (schedule) 3, Kuresel Gosterge (schedule) 3, Kurum Taramasi (schedule) 2, Makro Akim Reel (schedule) 1, Makro Guncel Durum (workflow_run) 4, Paket83 Olcum (schedule) 1, Paket83 Olcum (workflow_run) 2, Risk ve Saglik Paketi (schedule) 1, SQZ Skoru (VIOP Sikisma Radari) (schedule) 1, Sabah Veri Paketi (schedule) 1, Seans Kapanisi Paketi (schedule) 1, TCMB EVDS Veri (schedule) 1, TCMB EVDS Veri (workflow_run) 2, TCMB Yayin Takibi (schedule) 3, TV Arsiv Birlestir (schedule) 1, VIOP Hisse Vadeli Özet (schedule) 2, Veri Arsivi Gunluk (schedule) 1, Veri Arsivi Haber (schedule) 2, Yabanci Oran Arsiv (schedule) 1
+Bilgi: schedule / workflow_run çalışmaları: Aksam Denetimi (schedule) 2, Alarm Karnesi (schedule) 1, Arastirma Akisi (schedule) 2, Açığa Satış Topla (schedule) 1, BIST Resmi Veri (schedule) 1, BIST Veri Guncelleme (schedule) 1, Dusuk Teyit x Yuksek Hareket Gozlem (schedule) 1, Gunluk Gozlem Cetveli (schedule) 1, H12 P4 Hacimli (schedule) 1, H5 Alarm Filtresi (schedule) 1, H6 Golge Izleme (schedule) 1, Haber Akisi Guncelle (schedule) 1, IP8 gunluk sinyal arsivi (schedule) 1, KAP Finansal Rapor Tarihleri (schedule) 1, Konsensus Topla (schedule) 1, Kopru Nabiz (schedule) 1, Kopru Sessizlik Izleyici (schedule) 3, Kuresel Gosterge (schedule) 3, Kurum Taramasi (schedule) 2, Makro Akim Reel (schedule) 1, Makro Guncel Durum (workflow_run) 4, Paket83 Olcum (schedule) 1, Paket83 Olcum (workflow_run) 2, Risk ve Saglik Paketi (schedule) 1, SQZ Skoru (VIOP Sikisma Radari) (schedule) 1, Sabah Veri Paketi (schedule) 1, Seans Kapanisi Paketi (schedule) 1, TCMB EVDS Veri (schedule) 1, TCMB EVDS Veri (workflow_run) 2, TCMB Yayin Takibi (schedule) 3, TV Arsiv Birlestir (schedule) 1, VIOP Hisse Vadeli Özet (schedule) 2, Veri Arsivi Gunluk (schedule) 1, Veri Arsivi Haber (schedule) 2, Yabanci Oran Arsiv (schedule) 1
 
 ## (c) Köprü ve alarmlar
 
@@ -43,7 +42,7 @@ Bilgi: schedule / workflow_run çalışmaları: Aksam Denetimi (schedule) 1, Ala
 ## (d) Veri tazeliği ve tutarlılık (brifing_on_kontrol.py, akşam)
 
 - Bayat/yok: Takvim (takvim.json) (son 2026-12-01 12:00)
-- Açık çelişki: MAVI hedef (İş Yatırım): 57.0 TL (2026-12-10), 57.14 TL (2026-12-10) ↔ ayni kurum, 7 gun
+- Açık çelişki: MAVI hedef (İş Yatırım): 57.14 TL (2026-12-10), 57.0 TL (2026-12-10) ↔ ayni kurum, 7 gun
 - Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: 2026-12-10 TCMB PPK faiz karari - birincil kaynakla teyit edilmedi
 - Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
 - Hedef/fiyat oranı tuhaf: MAVI Ziraat Yatırım 2026-12-10 (oran 2.43)

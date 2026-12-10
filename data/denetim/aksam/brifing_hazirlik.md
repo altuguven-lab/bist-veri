@@ -1,10 +1,10 @@
-# Brifing hazırlık (2026-12-10 19:57 TR)
+# Brifing hazırlık (2026-12-10 22:57 TR)
 
 Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Açık maddeler (Teyitsiz listesinin başlangıcı)
 
-- MAVI hedef (İş Yatırım): 57.0 TL (2026-12-10), 57.14 TL (2026-12-10) ↔ ayni kurum, 7 gun
+- MAVI hedef (İş Yatırım): 57.14 TL (2026-12-10), 57.0 TL (2026-12-10) ↔ ayni kurum, 7 gun
 - kurum_taramasi/kontrol_edilemeyen: takvim: 2026-12-10 TCMB PPK faiz karari - birincil kaynakla teyit edilmedi
 - kurum_taramasi/kontrol_edilemeyen: takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
 - Bayat dosya: Takvim (takvim.json) (son uretim 2026-12-01 12:00)
@@ -13,31 +13,31 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 | Konu | A | B | Karar | Durum |
 |---|---|---|---|---|
-| MAVI hedef (İş Yatırım) | 57.0 TL (2026-12-10), 57.14 TL (2026-12-10) | ayni kurum, 7 gun | Tarihler farkliysa revizyon (sonuncusu esas); ayni gunse kaynak farki - kurumun raporuna bakilir. | acik |
+| MAVI hedef (İş Yatırım) | 57.14 TL (2026-12-10), 57.0 TL (2026-12-10) | ayni kurum, 7 gun | Tarihler farkliysa revizyon (sonuncusu esas); ayni gunse kaynak farki - kurumun raporuna bakilir. | acik |
 
 ## Dosya tazeliği
 
 | Kaynak | Üretim (TR) | Yaş (sa) | İzin (sa) | Durum |
 |---|---|---|---|---|
-| TCMB yayin akisi | 2026-12-10 17:21 | 2.6 | 8 | GUNCEL |
-| TCMB duyuru metinleri | 2026-12-10 17:21 | 2.6 | 8 | GUNCEL |
-| TCMB PPK karar gecmisi | 2026-12-10 17:21 | 2.6 | 8 | GUNCEL |
-| TCMB EVDS (kur, politika faizi) | 2026-12-10 16:18 | 3.6 | 26 | GUNCEL |
-| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2026-12-10 19:45 | 0.2 | 26 | GUNCEL |
-| KAP PDF ozetleri | 2026-12-10 18:57 | 1.0 | 26 | GUNCEL |
-| Arastirma akisi | 2026-12-10 18:51 | 1.1 | 26 | GUNCEL |
-| Kurum kumesi | 2026-12-10 19:45 | 0.2 | 26 | GUNCEL |
-| TUIK takvimi | 2026-12-10 17:22 | 2.6 | 26 | GUNCEL |
-| TUIK bultenleri | 2026-12-10 17:24 | 2.6 | 26 | GUNCEL |
-| TCMB faiz tablolari | 2026-12-10 17:24 | 2.6 | 26 | GUNCEL |
-| Endeks/kur (Yahoo) | 2026-12-10 18:35 | 1.4 | 18 | GUNCEL |
-| BIST resmi | 2026-12-10 19:31 | 0.4 | 26 | GUNCEL |
-| TL tahvil | 2026-12-10 18:12 | 1.7 | 26 | GUNCEL |
-| Likidite panosu (haftalik) | 2026-12-09 14:08 | 29.8 | 192 | GUNCEL |
-| Takvim (takvim.json) | 2026-12-01 12:00 | 224.0 | 216 | BAYAT |
-| Kuresel asya | 2026-12-10 08:21 | 11.6 | 26 | GUNCEL |
-| Kuresel avrupa | 2026-12-10 12:21 | 7.6 | 26 | GUNCEL |
-| Kuresel amerika | 2026-12-10 17:51 | 2.1 | 26 | GUNCEL |
+| TCMB yayin akisi | 2026-12-10 17:21 | 5.6 | 8 | GUNCEL |
+| TCMB duyuru metinleri | 2026-12-10 17:21 | 5.6 | 8 | GUNCEL |
+| TCMB PPK karar gecmisi | 2026-12-10 17:21 | 5.6 | 8 | GUNCEL |
+| TCMB EVDS (kur, politika faizi) | 2026-12-10 16:18 | 6.7 | 26 | GUNCEL |
+| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2026-12-10 21:45 | 1.2 | 26 | GUNCEL |
+| KAP PDF ozetleri | 2026-12-10 18:57 | 4.0 | 26 | GUNCEL |
+| Arastirma akisi | 2026-12-10 18:51 | 4.1 | 26 | GUNCEL |
+| Kurum kumesi | 2026-12-10 21:45 | 1.2 | 26 | GUNCEL |
+| TUIK takvimi | 2026-12-10 17:22 | 5.6 | 26 | GUNCEL |
+| TUIK bultenleri | 2026-12-10 17:24 | 5.6 | 26 | GUNCEL |
+| TCMB faiz tablolari | 2026-12-10 17:24 | 5.6 | 26 | GUNCEL |
+| Endeks/kur (Yahoo) | 2026-12-10 18:35 | 4.4 | 18 | GUNCEL |
+| BIST resmi | 2026-12-10 19:31 | 3.4 | 26 | GUNCEL |
+| TL tahvil | 2026-12-10 18:12 | 4.7 | 26 | GUNCEL |
+| Likidite panosu (haftalik) | 2026-12-09 14:08 | 32.8 | 192 | GUNCEL |
+| Takvim (takvim.json) | 2026-12-01 12:00 | 227.0 | 216 | BAYAT |
+| Kuresel asya | 2026-12-10 08:21 | 14.6 | 26 | GUNCEL |
+| Kuresel avrupa | 2026-12-10 12:21 | 10.6 | 26 | GUNCEL |
+| Kuresel amerika | 2026-12-10 17:51 | 5.1 | 26 | GUNCEL |
 
 ## TCMB duyuruları (son 7 gün)
 
@@ -95,6 +95,7 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## SPK bültenleri (son 7 gün)
 
+- 2026/90: OK · karar türleri {'islem_yasagi': 2, 'tedbir': 3, 'suc_duyurusu': 1, 'idari_para_cezasi': 1} · BIST100 geçen []
 - 2026/89: OK · karar türleri {'ilke_karari': 5, 'halka_arz_onayi': 2} · BIST100 geçen []
 - 2026/88: OK · karar türleri {'islem_yasagi': 4, 'tedbir': 4, 'suc_duyurusu': 1, 'idari_para_cezasi': 1, 'tasfiye': 1, 'ilke_karari': 2, 'halka_arz_onayi': 3} · BIST100 geçen []
 
@@ -102,8 +103,8 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 - 2026-12-31 (21 gün): Kredili islemlerde ozkaynak oraninin esnek uygulanmasi seans sonunda sona erer (yeni karar yoksa) · etki: Uzatilmazsa Ocak basinda teminat tamamlama satislari; kaldiracli alimin yogun oldugu kucuk hisseler · teyit: birincil
 - 2027-01-31 (52 gün): Yatirim fonlarinda portfoy ve yatirim sinirlamalarina nihai ve tam uyum (kademeli uyum yok) · etki: Fonlarin yogunlastigi hisselerde Ocak sonuna kadar satis baskisi olasiligi · teyit: birincil
-- SPK yaptırım bölümlerinde geçen (90 gün ya da tedbir süresi): ALKLC, ANELE, BARMA, BAYRK, BIGEN, BTCIM, DESPC, DSTKF, EDATA, EPLAS, ESEN, EUKYO, GESAN, GOZDE, GRTHO, GSDDE, GUNDG, HKTM, IEYHO, ISVEA, IZFAS, KARCL, KONYA, KTLEV, KUYAS, MANAS, ODINE, OZATD, PASEU, PEKGY, SELEC, SKBNK, SKYLP, SMRVA, SVGYO, TATEN, TEHOL, TERA, TMPOL, TRALT, TRHOL, TUKAS, VSNMD
-- Gerçek para süzgecinde hariç (manipülasyon/bilgi suistimali gerekçeli ya da suç duyurusu): ALKLC, ANELE, BARMA, BAYRK, BIGEN, BTCIM, DESPC, DSTKF, EDATA, EPLAS, ESEN, EUKYO, GESAN, GOZDE, GRTHO, GSDDE, GUNDG, HKTM, IEYHO, ISVEA, IZFAS, KARCL, KONYA, KTLEV, KUYAS, MANAS, ODINE, OZATD, PASEU, PEKGY, SELEC, SKBNK, SKYLP, SMRVA, SVGYO, TATEN, TEHOL, TERA, TMPOL, TRALT, TRHOL, TUKAS, VSNMD
+- SPK yaptırım bölümlerinde geçen (90 gün ya da tedbir süresi): ALKLC, ANELE, BARMA, BAYRK, BIGEN, BTCIM, DESPC, DSTKF, EDATA, EGEGY, EPLAS, ESEN, EUKYO, GESAN, GOZDE, GRTHO, GSDDE, GUNDG, HKTM, IEYHO, ISVEA, IZFAS, KARCL, KONYA, KTLEV, KUYAS, MANAS, ODINE, OZATD, PASEU, PEKGY, SELEC, SKBNK, SKYLP, SMRVA, SVGYO, TATEN, TEHOL, TERA, TMPOL, TRALT, TRHOL, TUKAS, VSNMD
+- Gerçek para süzgecinde hariç (manipülasyon/bilgi suistimali gerekçeli ya da suç duyurusu): ALKLC, ANELE, BARMA, BAYRK, BIGEN, BTCIM, DESPC, DSTKF, EDATA, EGEGY, EPLAS, ESEN, EUKYO, GESAN, GOZDE, GRTHO, GSDDE, GUNDG, HKTM, IEYHO, ISVEA, IZFAS, KARCL, KONYA, KTLEV, KUYAS, MANAS, ODINE, OZATD, PASEU, PEKGY, SELEC, SKBNK, SKYLP, SMRVA, SVGYO, TATEN, TEHOL, TERA, TMPOL, TRALT, TRHOL, TUKAS, VSNMD
 - Pay satış bilgi formu (14 gün): -
 - Son seçimlerde uyarı: -
 
