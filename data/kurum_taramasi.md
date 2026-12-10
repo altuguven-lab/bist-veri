@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-10 23:45
+# Kurum taramasi - 2026-12-11 01:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -6,19 +6,17 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 | Kaynak | Durum | En son kayit | Son 7 gun |
 |---|---|---|---|
-| [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-10 | 3 |
+| [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-10 | 2 |
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-08 | 2 |
-| [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 2 |
+| [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 1 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-04 | 1 |
-| KAP arsivi | **OK** | 2026-12-10 | 62 kurum bildirimi |
+| KAP arsivi | **OK** | 2026-12-10 | 54 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
 - 2026-12-10 [Bülten No : 2026/90 Yayımlanma : 10 Aralık 2026 Perşembe](https://spk.gov.tr/data/6b1ae1258f95db15987e3afa/2026-90.pdf)
 - 2026-12-08 [Bülten No : 2026/89 Yayımlanma : 08 Aralık 2026 Salı](https://spk.gov.tr/data/6b184c3d8f95db33a42eca8c/2026-89.pdf)
-- 2026-12-03 [Bülten No : 2026/88 Yayımlanma : 03 Aralık 2026 Perşembe](https://spk.gov.tr/data/6b11d6298f95db283010139d/2026-88.pdf)
 - Bulten 2026/89 (2026-12-08): karar turleri {'ilke_karari': 5, 'halka_arz_onayi': 2}; gecen kodlar -
-- Bulten 2026/88 (2026-12-03): karar turleri {'islem_yasagi': 4, 'tedbir': 4, 'suc_duyurusu': 1, 'idari_para_cezasi': 1, 'tasfiye': 1, 'ilke_karari': 2, 'halka_arz_onayi': 3}; gecen kodlar EPLAS, HKTM
 - Son bulten 2026/90: karar turleri {'islem_yasagi': 2, 'tedbir': 3, 'suc_duyurusu': 1, 'idari_para_cezasi': 1}; gecen kodlar EGEGY
   - Karar turune gore kodlar: islem_yasagi+tedbir: EGEGY
 
@@ -32,7 +30,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 ## tspb (son 7 gun)
 
 - 2026-12-07 [Sermaye Piyasasında Gündem’in Aralık Sayısı Yayımlandı Birliğimiz tarafından aylık hazırlanan Sermaye Piyasasında Gündem Dergisi’nin Aralık 2026 sayısına buradan ulaşabilirsiniz. 7 Aralık 2026 Devamı](https://tspb.org.tr/bilgi/sermaye-piyasasinda-gundemin-aralik-sayisi-yayimlandi-3/)
-- 2026-12-03 [2026/09 Dönemine Ait Aracı Kurum ve Portföy Yönetim Şirketleri Verileri Yayımlandı. Birliğimiz tarafından derlenen aracı kurumların ve portföy yönetim şirketlerinin 2026 yılı üçüncü çeyreğine ait finansal tabloları ve fa](https://tspb.org.tr/bilgi/2026-09-donemine-ait-araci-kurum-ve-portfoy-yonetim-sirketleri-verileri-yayimlandi/)
 
 ## bist (son 7 gun)
 
@@ -115,19 +112,17 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
-- ANELE: 12-03: 1, 12-04: 1, 12-07: 3, 12-08: 2, 12-09: 1, 12-10: 17
-- DSTKF: 12-03: 1, 12-04: 4, 12-07: 7, 12-08: 5, 12-09: 1, 12-10: 7
-- IEYHO: 12-03: 2, 12-04: 2, 12-07: 3, 12-08: 1, 12-10: 3
-- KTLEV: 12-03: 1, 12-04: 1, 12-07: 3, 12-08: 1, 12-09: 1, 12-10: 8
-- ODINE: 12-03: 1, 12-04: 2, 12-07: 1, 12-08: 2, 12-09: 1, 12-10: 6
-- OZATD: 12-03: 4, 12-04: 3, 12-07: 5, 12-08: 1, 12-09: 1, 12-10: 4
-- SELEC: 12-03: 1, 12-07: 1, 12-10: 1
-- TEHOL: 12-03: 2, 12-04: 1, 12-07: 3, 12-08: 1, 12-09: 3, 12-10: 3
+- ANELE: 12-04: 1, 12-07: 3, 12-08: 2, 12-09: 1, 12-10: 17
+- DSTKF: 12-04: 4, 12-07: 7, 12-08: 5, 12-09: 1, 12-10: 7
+- IEYHO: 12-04: 2, 12-07: 3, 12-08: 1, 12-10: 3
+- KTLEV: 12-04: 1, 12-07: 3, 12-08: 1, 12-09: 1, 12-10: 8
+- ODINE: 12-04: 2, 12-07: 1, 12-08: 2, 12-09: 1, 12-10: 6
+- OZATD: 12-04: 3, 12-07: 5, 12-08: 1, 12-09: 1, 12-10: 4
+- SELEC: 12-07: 1, 12-10: 1
+- TEHOL: 12-04: 1, 12-07: 3, 12-08: 1, 12-09: 3, 12-10: 3
 
 ## Takvim (bugun-1 .. +14 gun)
 
-- 2026-12-09 21:00 Fed FOMC faiz karari (teyitli)
-- 2026-12-09 22:00 Fed FOMC karari (toplanti 8-9.12; basin toplantisi 22:30) (teyitli)
 - 2026-12-10 14:00 TCMB PPK faiz karari (TEYITSIZ)
 - 2026-12-10 16:30 ABD TUFE (Kasim) (teyitli)
 - 2026-12-10 16:30 ABD haftalik issizlik basvurulari (kurala gore)
