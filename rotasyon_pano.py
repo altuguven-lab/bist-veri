@@ -38,6 +38,7 @@ GECIS_HAFTA = 4
 # bu kaynaktan turetilen liste herkese acik panoya yazilmaz.
 YABANCI_PAY_ACIK = os.environ.get("YABANCI_PAY_ACIK") == "1"
 HAFTA_SAYI = 52
+KAPANIS_UTC_DK = 15 * 60 + 45   # 18:45 TSI; bundan once bugunku satir atilir
 ESIK_DOLU = 0.80          # son gun secimi: uyelerin en az %80i fiyatli
 DAR = 3                      # bu sayidan az uyeli sektor "dar" isaretlenir
 
@@ -211,6 +212,9 @@ def main():
         print("Rotasyon: fiyat yok")
         return 1
     V = V.reindex(P.index)
+    simdi = dt.datetime.now(dt.timezone.utc)
+    if len(P) and P.index[-1].date() == simdi.date() and simdi.hour * 60 + simdi.minute < KAPANIS_UTC_DK:
+        P, V = P.iloc[:-1], V.iloc[:-1]                                # seans suruyor: yarim gun kullanilmaz (10.12b)
     maske = uyelik_maskesi(P.index, donemler, P.columns)
     # 10.12 duzeltme: Yahoo son gunu eksik/kismi verebilir (ilk calismada son satirda RS hep bos cikti).
     # Son gun = uyelerin en az %80'inin fiyati olan son gun; aradaki tek tuk bosluklar en fazla 3 gun ileri doldurulur.
