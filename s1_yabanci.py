@@ -115,7 +115,14 @@ def aylik_veri(liste):
             continue
         try:
             s = ekt.getir(f"{ekt.KOK}/tr/Bildirim/{idx}")[0].decode("utf-8", errors="replace")
-            ekler = sorted(set(re.findall(r'href="(https://www\.kap\.org\.tr/tr/api/file/download/[0-9a-f]+)"', s)))
+            # 10.12b: KAP sayfasi ek adresini www'siz verir (https://kap.org.tr/tr/api/file/download/<id>); ilk calismada
+            # yalniz www kalibi arandigi icin 118 bildirimin hicbirinde ek bulunamadi. Her bicim kabul edilir.
+            kimlik = list(dict.fromkeys(re.findall(r'/tr/api/file/download/([0-9a-f]{32})', s)))
+            ekler = [f"{ekt.KOK}/tr/api/file/download/{k}" for k in kimlik]
+            if not ekler:
+                hata.append(f"{idx}: ek_yok")
+                time.sleep(ekt.BEKLE)
+                continue
             sonuc = None
             for u in ekler:
                 v, tur, ad = ekt.getir(u)
@@ -133,7 +140,7 @@ def aylik_veri(liste):
             if sonuc and sonuc[0] not in veri:
                 veri[sonuc[0]] = {"yayim": yayim, "idx": idx, "tablo": sonuc[1]}
             elif not sonuc:
-                hata.append(f"{idx}: ayrismadi")
+                hata.append(f"{idx}: pdf_ayrismadi ({len(ekler)} ek)")
         except Exception as e:                                         # noqa: BLE001
             hata.append(f"{idx}: {type(e).__name__} {str(e)[:60]}")
         time.sleep(ekt.BEKLE)
@@ -396,13 +403,30 @@ def main():
                            "S1H": [{"tarih": r["tarih"], "h10": round(r["h10"], 3) if r.get("h10") is not None else None, "z": r["z"]} for r in tH]}
         json.dump(t, open(tarihsel_yol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     t = json.load(open(tarihsel_yol, encoding="utf-8"))
+    if t["S1A"]["h10"]["tum"].get("n", 0) == 0 and aylik and "S1A_duzeltme" not in t:
+        # 10.12b veri hatasi duzeltmesi (ON KAYIT notu): ilk calismada S1A hic veri almadi, sonuc GORULMEDI. Yalniz S1A bir kez
+        # hesaplanir; S1H tarihsel sonucu (gorulmus) DEGISTIRILMEZ.
+        tA = [r for r in kA if pd.Timestamp(r["tarih"]) < sinir]
+        gA = ozet([r["h10"] for r in tA if r.get("h10") is not None]).get("ort_pct")
+        pA = s1a_plasebo(P, maske, {k: v for k, v in aylik.items() if v["yayim"] < sinir.to_pydatetime()}, sektor, gA)
+        o = bolum(tA, "h10", "2024-01-01")
+        ko = ozet([r["kontrol"] for r in tA if r.get("kontrol") is not None], maliyetli=False)
+        t["S1A"] = {"h10": o, "kontrol_farki": ko, "plasebo_p": pA, "hukum": hukum(o["tum"], pA, ko.get("ort_pct"))}
+        for alan in ("h20", "sessiz"):
+            t["S1A"][alan] = bolum(tA, alan, "2024-01-01")
+            t["S1A"][alan]["hukum"] = hukum(t["S1A"][alan]["tum"], pA, ko.get("ort_pct"))
+        t["donem_sayi"]["S1A"] = [{"tarih": r["tarih"], "h10": round(r["h10"], 3) if r.get("h10") is not None else None} for r in tA]
+        t["S1A_duzeltme"] = f"{s['uretim_utc']}: ilk calismada KAP ek adresi bulunamadi (0 ay); S1A tarihsel bir kez hesaplandi"
+        json.dump(t, open(tarihsel_yol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     iA = [r for r in kA if pd.Timestamp(r["tarih"]) >= sinir]
     iH = [r for r in kH if pd.Timestamp(r["tarih"]) >= sinir]
     s["ileri"] = {}
     for ad, kay in (("S1A", iA), ("S1H", iH)):
         o = ozet([r["h10"] for r in kay if r.get("h10") is not None])
         ko = ozet([r["kontrol"] for r in kay if r.get("kontrol") is not None], maliyetli=False)
-        hk = "BEKLEYEN_HUKUM" if o.get("n", 0) < ILERI_MIN[ad] else ("GECTI" if (o.get("t") or 0) >= 2 and (ko.get("ort_pct") or 0) > 0
+        tar = [t[ad]["hukum"]] + ([t[ad]["h20"]["hukum"], t[ad]["sessiz"]["hukum"]] if ad == "S1A" else [])
+        kapali = all(h in ("KENAR_YOK", "TERS") for h in tar)     # kural 6 emsali (09.12 A1/A3): tarihsel kenar yoksa kapanir
+        hk = "KAPANDI_TARIHSEL" if kapali else "BEKLEYEN_HUKUM" if o.get("n", 0) < ILERI_MIN[ad] else ("GECTI" if (o.get("t") or 0) >= 2 and (ko.get("ort_pct") or 0) > 0
                                                                       else ("TERS" if (o.get("brut_t") or 0) <= -2 else "KENAR_YOK"))
         s["ileri"][ad] = {"h10": o, "kontrol_farki": ko, "gereken_donem": ILERI_MIN[ad], "hukum": hk,
                           "donemler": [{"tarih": r["tarih"], "h10": None if r.get("h10") is None else round(r["h10"], 3)} for r in kay]}

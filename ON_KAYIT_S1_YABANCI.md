@@ -51,3 +51,8 @@ Hazırlayan: Claude, 10.12.2026 (paket109). Gözlem amaçlıdır, tavsiye değil
 
 ## 8. Değiştirilemezlik
 Onaydan sonra tanımlar, eşikler ve ufuklar değiştirilmez. Hata düzeltmesi yapılırsa bu dosyaya tarihli not düşülür ve tarihsel keşif yeniden çalıştırılmaz.
+
+## Notlar
+- **10.12.2026 (paket109b, hata düzeltmesi):** İlk çalışmada (run 48500601271) KAP sayfası ek adresini `www`'siz verdiği için 118 bildirimin hiçbirinde PDF bulunamadı; S1A tarihsel keşfi **veri almadan** boş kaldı (sonuç görülmedi). Düzeltmeden sonra S1A tarihsel keşfi bir kez hesaplanır; S1H tarihsel sonucu (n 48, KENAR_YOK) görüldüğü için değiştirilmez. Tanım, eşik ve ufuk değişmedi.
+- **10.12.2026:** Tarihsel hükmü KENAR_YOK/TERS olan kol, 09.12 A1/A3 emsaliyle (kural 6) ileri dönemde izlenmez (`KAPANDI_TARIHSEL`). S1H bu nedenle kapandı. S1A'da üç alt koldan hiçbiri TARIHSEL_TEYIT almazsa S1A da kapanır.
+- **Sınır:** EVDS `TP.MKNETHAR.M7` bu çalışmada 325 hafta döndü; beta için gereken 156 hafta nedeniyle S1H'nin tarihsel dönemi kısa kaldı (48 dönem).
