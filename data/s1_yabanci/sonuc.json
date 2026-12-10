@@ -1,61 +1,80 @@
 {
- "uretim_utc": "2026-12-10T10:46",
+ "uretim_utc": "2026-12-10T12:18",
  "onay": "2026-12-10",
  "veri_politikasi": "toplu istatistik; pay bazinda deger yazilmaz",
  "S1A_veri": {
   "bildirim": 118,
-  "ayristirilan_ay": 0,
+  "ayristirilan_ay": 70,
   "hata": [
-   "556482: pdf_ayrismadi (2 ek)",
-   "559525: pdf_ayrismadi (2 ek)",
-   "566338: pdf_ayrismadi (2 ek)",
-   "570904: pdf_ayrismadi (2 ek)",
-   "576951: pdf_ayrismadi (2 ek)",
-   "584982: pdf_ayrismadi (2 ek)",
-   "591168: pdf_ayrismadi (2 ek)",
-   "598159: pdf_ayrismadi (2 ek)",
-   "604905: pdf_ayrismadi (2 ek)",
-   "610817: pdf_ayrismadi (2 ek)",
-   "614903: pdf_ayrismadi (2 ek)",
-   "622926: pdf_ayrismadi (2 ek)",
-   "628511: pdf_ayrismadi (2 ek)",
-   "632532: pdf_ayrismadi (2 ek)",
-   "639244: pdf_ayrismadi (2 ek)",
-   "643917: pdf_ayrismadi (2 ek)",
-   "649441: pdf_ayrismadi (2 ek)",
-   "658246: pdf_ayrismadi (2 ek)",
-   "665854: pdf_ayrismadi (2 ek)",
-   "673472: pdf_ayrismadi (2 ek)"
+   "981987: pdf_ayrismadi (2 ek)",
+   "989206: pdf_ayrismadi (2 ek)",
+   "1000584: pdf_ayrismadi (2 ek)",
+   "1008657: pdf_ayrismadi (2 ek)",
+   "1019248: pdf_ayrismadi (2 ek)",
+   "1036591: pdf_ayrismadi (2 ek)",
+   "1042120: pdf_ayrismadi (2 ek)",
+   "1054004: pdf_ayrismadi (2 ek)",
+   "1061024: pdf_ayrismadi (2 ek)",
+   "1068860: pdf_ayrismadi (2 ek)",
+   "1079293: pdf_ayrismadi (2 ek)",
+   "1086204: pdf_ayrismadi (2 ek)",
+   "1099739: pdf_ayrismadi (2 ek)",
+   "1122199: pdf_ayrismadi (2 ek)",
+   "1132756: pdf_ayrismadi (2 ek)",
+   "1148014: pdf_ayrismadi (2 ek)",
+   "1157954: pdf_ayrismadi (2 ek)",
+   "1166271: pdf_ayrismadi (2 ek)",
+   "1181617: pdf_ayrismadi (2 ek)",
+   "1193252: pdf_ayrismadi (2 ek)"
   ],
   "tani": [
    {
     "idx": 556482,
-    "pdf": false,
-    "tur": "application/pdf",
-    "bayt": 671445,
-    "imza": "aced000575720002"
+    "pdf": true,
+    "metin_uzunluk": 60727,
+    "ing": true,
+    "donem": null,
+    "E_jeton": 338,
+    "satir": 335,
+    "baslik": "TRANSACTIONS REALIZED ON BEHALF AND ACCOUNT OF FOREIGN BANKS/BROKERAGE HOUSES OR INDIVIDUALS"
    },
    {
     "idx": 556482,
-    "pdf": false,
-    "tur": "application/pdf",
-    "bayt": 728933,
-    "imza": "aced000575720002"
+    "pdf": true,
+    "metin_uzunluk": 60838,
+    "ing": false,
+    "donem": [
+     2016,
+     8
+    ],
+    "E_jeton": 338,
+    "satir": 335,
+    "baslik": "#### YILI AĞUSTOS AYINDA YABANCI BANKA/ARACI KURUM VEYA ŞAHIS NAM VE HESABINA"
    },
    {
     "idx": 559525,
-    "pdf": false,
-    "tur": "application/pdf",
-    "bayt": 693035,
-    "imza": "aced000575720002"
+    "pdf": true,
+    "metin_uzunluk": 57713,
+    "ing": false,
+    "donem": [
+     2016,
+     9
+    ],
+    "E_jeton": 325,
+    "satir": 162,
+    "baslik": "#### YILI EYLÜL AYINDA YABANCI BANKA/ARACI KURUM VEYA ŞAHIS NAM VE HESABINA"
    }
   ],
-  "ilk": null,
-  "son": null,
-  "gecikme_is_gunu": null
+  "ilk": "2016-8",
+  "son": "2026-11",
+  "gecikme_is_gunu": {
+   "medyan": 4.0,
+   "min": 2,
+   "max": 16
+  }
  },
  "S1H_veri": {
-  "akim_hafta": 325
+  "akim_hafta": 326
  },
  "ileri": {
   "S1A": {
@@ -66,7 +85,7 @@
     "n": 0
    },
    "gereken_donem": 12,
-   "hukum": "BEKLEYEN_HUKUM",
+   "hukum": "KAPANDI_TARIHSEL",
    "donemler": []
   },
   "S1H": {
