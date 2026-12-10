@@ -1,33 +1,12 @@
 {
- "uretim_utc": "2026-12-10T13:37",
+ "uretim_utc": "2026-12-10T13:58",
  "onay": "2026-12-10",
  "veri_politikasi": "toplu istatistik; pay bazinda deger yazilmaz",
  "S1A_veri": {
   "bildirim": 118,
-  "ayristirilan_ay": 70,
-  "hata": [
-   "981987: pdf_ayrismadi (2 ek)",
-   "989206: pdf_ayrismadi (2 ek)",
-   "1000584: pdf_ayrismadi (2 ek)",
-   "1008657: pdf_ayrismadi (2 ek)",
-   "1019248: pdf_ayrismadi (2 ek)",
-   "1036591: pdf_ayrismadi (2 ek)",
-   "1042120: pdf_ayrismadi (2 ek)",
-   "1054004: pdf_ayrismadi (2 ek)",
-   "1061024: pdf_ayrismadi (2 ek)",
-   "1068860: pdf_ayrismadi (2 ek)",
-   "1079293: pdf_ayrismadi (2 ek)",
-   "1086204: pdf_ayrismadi (2 ek)",
-   "1099739: pdf_ayrismadi (2 ek)",
-   "1122199: pdf_ayrismadi (2 ek)",
-   "1132756: pdf_ayrismadi (2 ek)",
-   "1148014: pdf_ayrismadi (2 ek)",
-   "1157954: pdf_ayrismadi (2 ek)",
-   "1166271: pdf_ayrismadi (2 ek)",
-   "1181617: pdf_ayrismadi (2 ek)",
-   "1193252: pdf_ayrismadi (2 ek)"
-  ],
-  "hata_sayi": 48,
+  "ayristirilan_ay": 118,
+  "hata": [],
+  "hata_sayi": 0,
   "tani": [
    {
     "idx": 556482,
@@ -53,7 +32,7 @@
      9
     ],
     "E_jeton": 325,
-    "satir": 162,
+    "satir": 325,
     "baslik": "#### YILI EYLÜL AYINDA YABANCI BANKA/ARACI KURUM VEYA ŞAHIS NAM VE HESABINA",
     "ornek_satir_maskeli": "ADANA.E ADANA ÇİMENTO (A) ##,### ###,### ###,### ###,### #,###,### ###,###"
    },
@@ -70,69 +49,26 @@
     "satir": 347,
     "baslik": "#### YILI EKİM AYINDA YABANCI BANKA/ARACI KURUM VEYA ŞAHIS NAM VE HESABINA",
     "ornek_satir_maskeli": "ADANA.E ADANA ÇİMENTO (A) ##.### ###.### ###.### ###.### #.###.### ###.###"
-   },
-   {
-    "idx": 981987,
-    "pdf": true,
-    "basarisiz": true,
-    "metin_uzunluk": 48157,
-    "donem": [
-     2021,
-     11
-    ],
-    "E_jeton": 443,
-    "satir": 48,
-    "baslik": "#### YILI KASIM AYINDA YABANCI BANKA/ARACI KURUM VEYA ŞAHIS NAM VE HESABINA",
-    "ornek_satir_maskeli": "BIMAS.E BİM BİRLEŞİK MAĞAZALAR A.Ş. ##,###,### #,###,###,### ###,###,### ##,###,### #,###,###,### ###,###,###"
-   },
-   {
-    "idx": 989206,
-    "pdf": true,
-    "basarisiz": true,
-    "metin_uzunluk": 49015,
-    "donem": [
-     2021,
-     12
-    ],
-    "E_jeton": 448,
-    "satir": 46,
-    "baslik": "#### YILI ARALIK AYINDA YABANCI BANKA/ARACI KURUM VEYA ŞAHIS NAM VE HESABINA",
-    "ornek_satir_maskeli": "AEFES.E ANADOLU EFES BİRACILIK VE MALT SANAYİİ A##.Ş,#. ##,### #,###,###,### ##,###,### ##,###,### #,###,###,### ##,###,###"
-   },
-   {
-    "idx": 1000584,
-    "pdf": true,
-    "basarisiz": true,
-    "metin_uzunluk": 48379,
-    "donem": [
-     2022,
-     1
-    ],
-    "E_jeton": 449,
-    "satir": 47,
-    "baslik": "#### YILI OCAK AYINDA YABANCI BANKA/ARACI KURUM VEYA ŞAHIS NAM VE HESABINA",
-    "ornek_satir_maskeli": "ADESE.E ADESE ALIŞVERİŞ MERKEZLERİ TİCARET A.Ş#.#,###,### ##,###,### #,###,### ##,###,### ##,###,### #,###,###"
-   },
-   {
-    "idx": 1008657,
-    "pdf": true,
-    "basarisiz": true,
-    "metin_uzunluk": 47946,
-    "donem": [
-     2022,
-     2
-    ],
-    "E_jeton": 447,
-    "satir": 45,
-    "baslik": "#### YILI ŞUBAT AYINDA YABANCI BANKA/ARACI KURUM VEYA ŞAHIS NAM VE HESABINA",
-    "ornek_satir_maskeli": "ADESE.E ADESE ALIŞVERİŞ MERKEZLERİ TİCARET A.Ş#.#,###,### ##,###,### #,###,### ##,###,### ##,###,### #,###,###"
    }
   ],
   "eksik_satir_aylar": [],
+  "satir_sayisi": {
+   "min": 325,
+   "medyan": 435.0,
+   "max": 624,
+   "dusuk_aylar": [
+    "2016-08:335",
+    "2016-09:325",
+    "2016-10:347",
+    "2016-11:339",
+    "2017-04:345",
+    "2018-09:346"
+   ]
+  },
   "ilk": "2016-8",
   "son": "2026-11",
   "gecikme_is_gunu": {
-   "medyan": 4.0,
+   "medyan": 5.0,
    "min": 2,
    "max": 16
   }
