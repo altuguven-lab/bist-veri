@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-10 15:45
+# Kurum taramasi - 2026-12-10 17:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -10,7 +10,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-08 | 2 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 2 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-04 | 1 |
-| KAP arsivi | **OK** | 2026-12-10 | 56 kurum bildirimi |
+| KAP arsivi | **OK** | 2026-12-10 | 59 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -37,6 +37,9 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## KAP: kurum bildirimleri (SPK, BIST, Takasbank, MKK, KAP)
 
+- **[KRITIK]** 10.12.2026 17:39:50 BORSA İSTANBUL A.Ş. - [İşlem İptali](https://www.kap.org.tr/tr/Bildirim/1710065) BAP İşlem İptali
+- 10.12.2026 17:32:44 MERKEZİ KAYIT KURULUŞU A.Ş. - [Merkezi Kayıt Kuruluşu A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710055) Gerçekleşmeyen İtfa/Kupon/Getiri Ödemesi
+- 10.12.2026 16:51:52 MERKEZİ KAYIT KURULUŞU A.Ş. - [Borsada İşlem Gören Tipe Dönüşüm Duyurusu](https://www.kap.org.tr/tr/Bildirim/1709998) DÖNÜŞÜM
 - 10.12.2026 09:32:59 KAMUYU AYDINLATMA PLATFORMU - [Finansal Rapor Ek Süre Taleplerine İlişkin SPK Değerlendirmesi](https://www.kap.org.tr/tr/Bildirim/1709635) Finansal Rapor Ek Süre Taleplerine İlişkin SPK Değerlendirmesi
 - 10.12.2026 09:21:12 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1709631) Yeni Açılan Yeni Pay Alma Hakkı
 - 10.12.2026 09:18:46 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1709629) Hak Kullanımı
@@ -74,9 +77,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 07.12.2026 09:07:45 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1707082) Hak Kullanımı
 - 07.12.2026 09:03:18 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1707073) Yatırım Fonlarına İlişkin Rehberin 9.8. maddesi gereğince yapılan açıklama
 - 07.12.2026 08:55:05 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1707072) Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama
-- **[KRITIK]** 04.12.2026 18:23:49 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1706962) Pay Piyasasında Volatilite Bazlı Tedbir Sistemi
-- **[KRITIK]** 04.12.2026 18:22:21 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1706959) Pay Piyasasında Volatilite Bazlı Tedbir Sistemi
-- 04.12.2026 17:54:48 MERKEZİ KAYIT KURULUŞU A.Ş. - [Merkezi Kayıt Kuruluşu A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1706928) Gerçekleşmeyen İtfa/Kupon/Getiri Ödemesi
 
 ## Izleme listesi eslesmeleri
 
@@ -103,14 +103,14 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
-- ANELE: 12-03: 1, 12-04: 1, 12-07: 3, 12-08: 2, 12-09: 1, 12-10: 1
-- DSTKF: 12-03: 1, 12-04: 4, 12-07: 7, 12-08: 5, 12-09: 1, 12-10: 2
-- IEYHO: 12-03: 2, 12-04: 2, 12-07: 3, 12-08: 1, 12-10: 1
-- KTLEV: 12-03: 1, 12-04: 1, 12-07: 3, 12-08: 1, 12-09: 1, 12-10: 3
-- ODINE: 12-03: 1, 12-04: 2, 12-07: 1, 12-08: 2, 12-09: 1, 12-10: 3
-- OZATD: 12-03: 4, 12-04: 3, 12-07: 5, 12-08: 1, 12-09: 1, 12-10: 1
+- ANELE: 12-03: 1, 12-04: 1, 12-07: 3, 12-08: 2, 12-09: 1, 12-10: 15
+- DSTKF: 12-03: 1, 12-04: 4, 12-07: 7, 12-08: 5, 12-09: 1, 12-10: 7
+- IEYHO: 12-03: 2, 12-04: 2, 12-07: 3, 12-08: 1, 12-10: 3
+- KTLEV: 12-03: 1, 12-04: 1, 12-07: 3, 12-08: 1, 12-09: 1, 12-10: 8
+- ODINE: 12-03: 1, 12-04: 2, 12-07: 1, 12-08: 2, 12-09: 1, 12-10: 6
+- OZATD: 12-03: 4, 12-04: 3, 12-07: 5, 12-08: 1, 12-09: 1, 12-10: 3
 - SELEC: 12-03: 1, 12-07: 1, 12-10: 1
-- TEHOL: 12-03: 2, 12-04: 1, 12-07: 3, 12-08: 1, 12-09: 3
+- TEHOL: 12-03: 2, 12-04: 1, 12-07: 3, 12-08: 1, 12-09: 3, 12-10: 3
 
 ## Takvim (bugun-1 .. +14 gun)
 

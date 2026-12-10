@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2026-12-10T12:45:37.094629+00:00",
- "uretim_tr": "2026-12-10 15:45",
+ "uretim_utc": "2026-12-10T14:45:39.102534+00:00",
+ "uretim_tr": "2026-12-10 17:45",
  "pencere_gun": 7,
  "not": "Salt veri toplama; tavsiye degildir. Brifing bu dosyayi kurum_kumesi.json ile birlikte okur. Durumu OK olmayan kaynak icin 'yok' denmez.",
  "kaynaklar": [
@@ -10,7 +10,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-08",
-   "kontrol_tr": "2026-12-10 15:45",
+   "kontrol_tr": "2026-12-10 17:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-08",
@@ -102,7 +102,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-08",
-   "kontrol_tr": "2026-12-10 15:45",
+   "kontrol_tr": "2026-12-10 17:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-08",
@@ -136,7 +136,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-07",
-   "kontrol_tr": "2026-12-10 15:45",
+   "kontrol_tr": "2026-12-10 17:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-07",
@@ -156,7 +156,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-04",
-   "kontrol_tr": "2026-12-10 15:45",
+   "kontrol_tr": "2026-12-10 17:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-04",
@@ -170,6 +170,39 @@
   "arsiv_son_gun": "2026-12-10",
   "arsiv_durum": "OK",
   "kurum_bildirimleri": [
+   {
+    "gun": "2026-12-10",
+    "zaman": "10.12.2026 17:39:50",
+    "kurum": "BORSA İSTANBUL A.Ş.",
+    "konu": "İşlem İptali",
+    "ozet": "BAP İşlem İptali",
+    "kod": "",
+    "ilgili": "",
+    "kritik": true,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710065"
+   },
+   {
+    "gun": "2026-12-10",
+    "zaman": "10.12.2026 17:32:44",
+    "kurum": "MERKEZİ KAYIT KURULUŞU A.Ş.",
+    "konu": "Merkezi Kayıt Kuruluşu A.Ş. Duyurusu",
+    "ozet": "Gerçekleşmeyen İtfa/Kupon/Getiri Ödemesi",
+    "kod": "",
+    "ilgili": "BLSMD",
+    "kritik": false,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1710055"
+   },
+   {
+    "gun": "2026-12-10",
+    "zaman": "10.12.2026 16:51:52",
+    "kurum": "MERKEZİ KAYIT KURULUŞU A.Ş.",
+    "konu": "Borsada İşlem Gören Tipe Dönüşüm Duyurusu",
+    "ozet": "DÖNÜŞÜM",
+    "kod": "",
+    "ilgili": "AYES, BERA, MERIT, YBTAS",
+    "kritik": false,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1709998"
+   },
    {
     "gun": "2026-12-10",
     "zaman": "10.12.2026 09:32:59",
@@ -846,12 +879,12 @@
   ],
   "tasfiye_tedbir_diger": [],
   "rutin_sayim": {
-   "Pay Alım Satım Bildirimi": 104,
+   "Pay Alım Satım Bildirimi": 106,
+   "Takasbank Ödünç Pay Piyasası Günlük Bülten": 6,
+   "Takasbank Para Piyasası Günlük Bülten": 6,
+   "Borçlanma Araçları, Yatırım Fonları ve Varant İtfa/Kupon/Getiri/ Nakdi Uzlaşı Ödeme İşlemleri": 6,
+   "Hak Kullanımı": 6,
    "Borçlanma Araçlarının / Kira Sertifikalarının İşlem Görmeye Başlaması": 5,
-   "Takasbank Ödünç Pay Piyasası Günlük Bülten": 5,
-   "Borçlanma Araçları, Yatırım Fonları ve Varant İtfa/Kupon/Getiri/ Nakdi Uzlaşı Ödeme İşlemleri": 5,
-   "Hak Kullanımı": 5,
-   "Takasbank Para Piyasası Günlük Bülten": 5,
    "Pay Mali Hak Kullanım İşlemi - Nakit Ödeme": 2,
    "Varantların veya Sertifikaların İşlem Görmeye Başlaması": 1
   }
@@ -1325,7 +1358,7 @@
     "2026-12-07": 3,
     "2026-12-08": 2,
     "2026-12-09": 1,
-    "2026-12-10": 1
+    "2026-12-10": 15
    },
    "DSTKF": {
     "2026-12-03": 1,
@@ -1333,14 +1366,14 @@
     "2026-12-07": 7,
     "2026-12-08": 5,
     "2026-12-09": 1,
-    "2026-12-10": 2
+    "2026-12-10": 7
    },
    "IEYHO": {
     "2026-12-03": 2,
     "2026-12-04": 2,
     "2026-12-07": 3,
     "2026-12-08": 1,
-    "2026-12-10": 1
+    "2026-12-10": 3
    },
    "KTLEV": {
     "2026-12-03": 1,
@@ -1348,7 +1381,7 @@
     "2026-12-07": 3,
     "2026-12-08": 1,
     "2026-12-09": 1,
-    "2026-12-10": 3
+    "2026-12-10": 8
    },
    "ODINE": {
     "2026-12-03": 1,
@@ -1356,7 +1389,7 @@
     "2026-12-07": 1,
     "2026-12-08": 2,
     "2026-12-09": 1,
-    "2026-12-10": 3
+    "2026-12-10": 6
    },
    "OZATD": {
     "2026-12-03": 4,
@@ -1364,7 +1397,7 @@
     "2026-12-07": 5,
     "2026-12-08": 1,
     "2026-12-09": 1,
-    "2026-12-10": 1
+    "2026-12-10": 3
    },
    "SELEC": {
     "2026-12-03": 1,
@@ -1376,7 +1409,8 @@
     "2026-12-04": 1,
     "2026-12-07": 3,
     "2026-12-08": 1,
-    "2026-12-09": 3
+    "2026-12-09": 3,
+    "2026-12-10": 3
    }
   },
   "not": "Eslesme yalniz KAP arsivinde gecen ifadedir; ilgili sirket hakkinda hukum degildir."
