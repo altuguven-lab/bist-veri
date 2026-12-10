@@ -1,6 +1,6 @@
 # S1 - yabanci akimi adaylari (ADAY ailesi, golge)
 
-Uretim 2026-12-10T08:02 UTC | on kayit onayi 2026-12-10 | veri politikasi: toplu istatistik; pay bazinda deger yazilmaz. Hukum bilgi; tavsiye degildir.
+Uretim 2026-12-10T09:13 UTC | on kayit onayi 2026-12-10 | veri politikasi: toplu istatistik; pay bazinda deger yazilmaz. Hukum bilgi; tavsiye degildir.
 
 S1A veri: 118 KAP bildirimi, 0 ay (None..None), yayim gecikmesi (is gunu) None. S1H: 325 hafta EVDS akim.
 
@@ -18,7 +18,7 @@ Plasebo p: S1A None, S1H 0.08 | eslesmis kontrol farki: S1A None, S1H -0.1 | nak
 ## Ileri donem (hukum burada)
 
 - S1A: 0/12 donem, ort None, t None -> BEKLEYEN_HUKUM
-- S1H: 0/24 donem, ort None, t None -> BEKLEYEN_HUKUM
+- S1H: 0/24 donem, ort None, t None -> KAPANDI_TARIHSEL
 
 Pay bazinda veri ve secilen paylar BIST telif sartlari nedeniyle bu dosyada yoktur.
 
