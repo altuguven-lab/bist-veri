@@ -1,8 +1,8 @@
 {
- "uretim_utc": "2026-12-10T14:37",
+ "uretim_utc": "2026-12-10T16:43",
  "on_kayit_sha": "0529bca3f6bf2195d71d9bfa9b3b4fb0bfc3b52ed03ae164875799076664a84f",
  "baslangic": "2026-12-10",
- "gecen_gun": 0,
+ "gecen_gun": 1,
  "alarmlar": {
   "ACIL_CIK": {
    "hukum": "ARA_RAPOR",
@@ -80,7 +80,7 @@
   },
   "IC_STOP": {
    "hukum": "ARA_RAPOR",
-   "olay": 0,
+   "olay": 5,
    "olgun": 0,
    "farkli_seans": 0,
    "bayrakli_oran": 0.0,
@@ -112,7 +112,10 @@
     "isaret": null,
     "etiket_sarti_10_olay": false
    },
-   "poz_kaynak": {},
+   "poz_kaynak": {
+    "NONE": 3,
+    "RESEARCH": 2
+   },
    "surum_kirilimi": {}
   }
  },
