@@ -1,6 +1,6 @@
 # Ön kayıt: Günlük aday tablosu — gölge ölçüm (ADAY_TABLOSU)
 
-**Durum: TASLAK 11.12.2026** — Altuğ "TASLAK 11.12.2026" ifadesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Betik (`aday_tablosu.py`) onaysız çalışmaz. Onayla birlikte `ARASTIRMA_CERCEVESI.md`'deki **Ek 11.12-Y** (yuva) ve isteğe bağlı **Ek 11.12-B** (brifing) maddelerinden seçilenler de onaylanmış olur.
+**Durum: ONAYLANDI 11.12.2026** — Altuğ "TASLAK 11.12.2026" ifadesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Betik (`aday_tablosu.py`) onaysız çalışmaz. Onayla birlikte `ARASTIRMA_CERCEVESI.md`'deki **Ek 11.12-Y** (yuva) ve isteğe bağlı **Ek 11.12-B** (brifing) maddelerinden seçilenler de onaylanmış olur.
 
 Hazırlayan: Claude, 11.12.2026 (paket124). Dayanak: dış kurul önerisi (11.12, "sıralamayı gölgede ölçün"). Gözlem amaçlıdır, tavsiye değildir.
 
