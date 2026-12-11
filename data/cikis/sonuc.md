@@ -1,6 +1,6 @@
 # Cikis ailesi - IRE kohortu
 
-Uretim 2026-12-11T08:32 UTC | on kayit sha `0529bca3f6bf2195` | ileri baslangic 2026-12-10 | gecen islem gunu 1. Salt olcum, tavsiye degildir.
+Uretim 2026-12-11T16:43 UTC | on kayit sha `0529bca3f6bf2195` | ileri baslangic 2026-12-10 | gecen islem gunu 2. Salt olcum, tavsiye degildir.
 Karar ani = kopru kabul zamani (bildirimin kullaniciya ulastigi anin vekili; Telegram teslimi ve gorulmesi olculmez).
 Deger = nakit getirisi - hisse getirisi - %0,125 (T+10, %); pozitif = cikis ise yaradi. POZ_AZALT x 0,5.
 
@@ -8,7 +8,7 @@ Deger = nakit getirisi - hisse getirisi - %0,125 (T+10, %); pozitif = cikis ise 
 |---|---|---|---|---|---|---|---|---|---|---|
 | ACIL_CIK | **ARA_RAPOR** | 0 / 0 | 0 | None | None | None | None | None | None | 0.0 |
 | POZ_AZALT | **ARA_RAPOR** | 0 / 0 | 0 | None | None | None | None | None | None | 0.0 |
-| IC_STOP | **ARA_RAPOR** | 5 / 0 | 0 | None | None | None | None | None | None | 0.0 |
+| IC_STOP | **ARA_RAPOR** | 9 / 0 | 0 | None | None | None | None | None | None | 0.0 |
 
 Hukum: >= 60 olgun olay ve >= 30 seans ya da 250 islem gunu. Ara rapor hukum degildir; erken durdurma yok.
 
@@ -19,8 +19,8 @@ Hukum: >= 60 olgun olay ve >= 30 seans ya da 250 islem gunu. Ara rapor hukum deg
 - POZ_AZALT:  | carpiklik None | kumulatif azami dusus None | en kotu None
   - G kohortu: {'olay': 0, 'ort_d10': None, 'isaret': None, 'etiket_sarti_10_olay': False} | poz_kaynak: {} | surum: {}
 - IC_STOP:  | carpiklik None | kumulatif azami dusus None | en kotu None
-  - G kohortu: {'olay': 0, 'ort_d10': None, 'isaret': None, 'etiket_sarti_10_olay': False} | poz_kaynak: {'NONE': 3, 'RESEARCH': 2} | surum: {}
+  - G kohortu: {'olay': 0, 'ort_d10': None, 'isaret': None, 'etiket_sarti_10_olay': False} | poz_kaynak: {'NONE': 5, 'RESEARCH': 4} | surum: {}
 
-Defter: toplam deneme 154; global esik z 3.41 (aile esigi kural 10'a gore ayrica)
+Defter: toplam deneme 155; global esik z 3.41 (aile esigi kural 10'a gore ayrica)
 
 Gozlem amaclidir, tavsiye degildir.
