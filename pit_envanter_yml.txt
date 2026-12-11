@@ -1,0 +1,31 @@
+# PIT ENVANTERI (11.12.2026, paket115) - salt denetim; hukum degistirmez. Haftalik + elle.
+name: PIT envanteri
+on:
+  schedule:
+    - cron: "23 17 * * 0"   # Pazar 20:23 TSI
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: pit-envanter
+  cancel-in-progress: false
+jobs:
+  denetle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install PyYAML==6.0.2
+      - run: python pit_envanter.py
+      - name: Commit
+        run: |
+          git config user.name "pit-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/pit_envanter
+          git diff --staged --quiet && exit 0
+          git commit -m "PIT envanteri $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && exit 0; sleep 5; done
+          exit 1

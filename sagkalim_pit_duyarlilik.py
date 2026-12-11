@@ -123,6 +123,11 @@ def md(s):
     L = ["# Hayatta kalma yanliligi duyarliligi (nokta-zaman BIST 100)", "",
          f"Uretim {s['uretim_utc']} UTC | donem {s['donem'][0]} .. {s['donem'][1]}. Bilgi; hukum degildir, tavsiye degildir.", "",
          f"Fiyat kapsamasi: PIT uye-gunlerin %{s['kapsama']['PIT']}'inde, BUGUN listesinin %{s['kapsama']['BUGUN']}'inde fiyat var.", "",
+         # 11.12 (paket115; dis inceleme): eksik fiyat ve cikan pay varsayimi sonucla birlikte yazilir
+         f"Fiyati bulunamayan eski uyeler ({len(s.get('fiyatsiz_kod') or [])}): {', '.join(s.get('fiyatsiz_kod') or []) or '-'}. "
+         "VARSAYIM: bu paylar ilgili donemlerde evrenden CIKARILDI; son islem/endeksten cikis getirisi (genelde negatif) VARSAYILMADI. "
+         "Bu yuzden PIT sonucu da hafif yukari yanli olabilir; asagidaki prim, iki evrenin GOZLENEN farkidir, saf yanlilik tahmini degildir "
+         "(ceyrek ici uyelik degisimleri ve sembol gecmisi/birlesme kaynakli bosluklar da farka karisir).", "",
          "| Olcum | Evren | n donem | Ort. donem fazla % | t | Yillik % | Ort. evren |", "|---|---|---|---|---|---|---|"]
     for k in ("A1", "M"):
         for ev in ("PIT", "BUGUN"):
