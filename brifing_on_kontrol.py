@@ -18,6 +18,7 @@ Cikti:     brifing_hazirlik.json, brifing_hazirlik.md
 """
 import argparse
 import datetime as dt
+import glob
 import json
 import os
 import re
@@ -583,6 +584,30 @@ def main():
             L.append("- En güçlü 3 bileşen (işaretli z): " + ", ".join(f"{b['kod']} {b['z']:+}" for b in uc))
         if lk.get("hatalar"):
             L.append(f"- Çekilemeyen: {', '.join(lk['hatalar'])} (◐ eksik bileşenle)")
+    # 11.12 (paket125; Ek 11.12-B ONAYLANDI): aday tablosu brifinge girer, KANIT YOK uyarisiyla (Altug talimati: kanit gelene kadar
+    # her brifingde kanitin olmadigi acikca yazilir). Hukum GECTI olmadikca baslik ve uyari degismez.
+    at = oku("data/aday_tablosu/sonuc.json")
+    if at:
+        oz = at.get("ozet") or {}
+        gunler = sorted(glob.glob("data/aday_tablosu/gunluk/*.json"))
+        son = oku(gunler[-1]) if gunler else None
+        kanit = oz.get("hukum") == "GECTI"
+        L += ["", "## Aday tablosu (gölge, ölçümde; işlem önerisi değildir)", "",
+              (f"- Hüküm GEÇTİ ({oz.get('olculen_gun')} gün). İşlem yetkisi yine kural 11'e (P2, V163.3) bağlı." if kanit else
+               f"- **KANIT YOK:** bu liste henüz doğrulanmadı ({oz.get('olculen_gun', 0)}/{oz.get('gereken_gun', 60)} gün ölçüldü, hüküm "
+               f"{oz.get('hukum', 'BEKLIYOR')}). Yalnız inceleme sırası; alım/satım gerekçesi olarak kullanılamaz.")]
+        if son:
+            try:
+                from aday_tablosu import onay_tarihi
+                ot = onay_tarihi()
+            except Exception:                                          # noqa: BLE001
+                ot = None
+            onc = " (onay öncesi seans; hükme girmez)" if ot and son.get("gun", "") < ot else ""
+            L += [f"- {son.get('gun')}{onc} (veri kesimi {son.get('veri_kesimi')}): ARAŞTIR {', '.join(son.get('arastir') or []) or '(boş)'} · "
+                  f"İZLE {', '.join((son.get('izle') or [])[:8]) or '-'}"]
+            cel = [r["kod"] for r in son.get("satirlar", []) if r.get("C") and r.get("skor", 0) >= 2]
+            if cel:
+                L.append(f"- Çelişkili (güçlü görünen ama aynı gün risk/çıkış sinyali olan): {', '.join(cel)}")
     if resmi.get("spk_bulten_ozetleri"):
         L += ["", "## SPK bültenleri (son 7 gün)", ""] + [f"- {b['bulten_no']}: {b['durum']} · karar türleri {b['karar_turleri']} · BIST100 geçen {b['bist100_gecen']}"
                                                          for b in resmi["spk_bulten_ozetleri"]]

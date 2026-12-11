@@ -43,3 +43,6 @@ Sistemin mevcut katmanlarını (fiyat göreli gücü, temel/bilanço sepetleri, 
 - A bileşeni canlı V163.2 akışıdır; V163.3'e geçilirse geçiş tarihi buraya not edilir.
 - Eşleşmiş kontrol sektör haritası tek tarihlidir.
 - Aynı hisse ardışık günlerde aday olabilir; gözlemler örtüşür. t bu yüzden iyimser olabilir; hüküm için ayrıca **örtüşmeyen alt örneklem** (her 10. gün) bilgi olarak raporlanır.
+
+## Notlar
+- **11.12.2026 (paket125):** İlk koşu (run 48794522144) onay günü öğleden sonra çalıştığı için son tamamlanmış seans olan **10.12**'yi kaydetti. Bu kayıt onaydan önceki seansa aittir; değişmez kayıtta kalır ama **hükme girmez**. İleri dönem 11.12 seansıyla başlar. Tanım değişmedi.

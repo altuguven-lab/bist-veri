@@ -153,11 +153,17 @@ def eslesmis(kod, gun, seri, uyeler, sektor, haric):
     return min(aday, key=lambda k: abs(np.log(adv(k) / a))) if aday else None
 
 
-def olc(kayitlar, seri, uyeler_gun, sektor, rng=None):
+def onay_tarihi(yol=None):
+    m = re.search(r"ONAYLANDI\s+(\d{2})\.(\d{2})\.(\d{4})", open(yol or ON_KAYIT, encoding="utf-8").read()) if os.path.exists(yol or ON_KAYIT) else None
+    return f"{m.group(3)}-{m.group(2)}-{m.group(1)}" if m else None
+
+
+def olc(kayitlar, seri, uyeler_gun, sektor, rng=None, bas=None):
+    """bas: ileri donem baslangici (onay gunu). Onaydan ONCEKI seans kayitlari hukme girmez (ilk kosu 10.12'yi yazdi)."""
     gunler = list(seri)
     satir = []
     for gun, k in sorted(kayitlar.items()):
-        if gun not in seri or not k.get("arastir"):
+        if gun not in seri or not k.get("arastir") or (bas and gun < bas):
             continue
         i = gunler.index(gun)
         if i + H >= len(gunler):
@@ -229,14 +235,14 @@ def main():
                 t["uretim_utc"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M")
                 json.dump(t, open(yol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     kayit = {os.path.basename(f)[:10]: json.load(open(f, encoding="utf-8")) for f in sorted(glob.glob(f"{CIKTI}/gunluk/*.json"))}
-    s = olc(kayit, seri, uyeler_gun, sektor)
+    s = olc(kayit, seri, uyeler_gun, sektor, bas=onay_tarihi())
     x = np.array([r["fark_pct"] for r in s])
     ort = float(x.mean()) if len(x) else None
     t_ = float(x.mean() / (x.std(ddof=1) / np.sqrt(len(x)))) if len(x) > 2 and x.std(ddof=1) > 0 else None
     p = plasebo(s, kayit, seri, uyeler_gun, sektor, ort) if len(s) >= 10 else None
     hk = "BEKLIYOR" if len(s) < MIN_GUN_HUKUM else ("GECTI" if (t_ or 0) >= 2 and p is not None and p < 0.05 else
                                                    "TERS" if (t_ or 0) <= -2 else "KENAR_YOK")
-    bos = sum(1 for k in kayit.values() if not k.get("arastir"))
+    bos = sum(1 for g, k in kayit.items() if not k.get("arastir") and g >= (onay_tarihi() or ""))
     alt = np.array([r["fark_pct"] for r in s[::H]])                  # ortusmeyen alt orneklem (bilgi)
     alt_t = float(alt.mean() / (alt.std(ddof=1) / np.sqrt(len(alt)))) if len(alt) > 2 and alt.std(ddof=1) > 0 else None
     ozet = {"uretim_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M"), "kayit_gunu": len(kayit), "bos_liste_gunu": bos,
