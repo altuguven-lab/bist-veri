@@ -7,10 +7,10 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | Kaynak | Durum | Adet |
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
-| hedeffiyat | OK | 34 |
+| hedeffiyat | OK | 30 |
 | haber | OK | 48 |
 | kurum_yayin_sayfalari | OK | 46 |
-| kuresel_gorunum | OK | 18 |
+| kuresel_gorunum | OK | 21 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -68,6 +68,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-11 [Uluslararası Piyasalar Kapanış Raporu – 11.12.2026](https://arastirma.isyatirim.com.tr/2026/12/12/uluslararasi-piyasalar-kapanis-raporu-11-12-2026-2/) (diger)
 - 2026-12-11 [İş Varant Raporu: İş Varant 11/12/2026](https://arastirma.isyatirim.com.tr/2026/12/11/is-varant-raporu-is-varant-11-12-2026/) (diger)
 - 2026-12-11 [Eurotahvil Piyasasında Neler Oluyor 11/12/2026](https://arastirma.isyatirim.com.tr/2026/12/11/eurotahvil-piyasasinda-neler-oluyor-11-12-2026/) (diger)
 - 2026-12-11 [FX Teknik Analiz Raporu 11/12/2026](https://arastirma.isyatirim.com.tr/2026/12/11/fx-teknik-analiz-raporu-11-12-2026/) (diger)
@@ -87,14 +88,15 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-10 [Sermaye Artırımları/Azaltımları ve Temettü Ödemeleri 10/12/2026](https://arastirma.isyatirim.com.tr/2026/12/10/sermaye-artirimlari-azaltimlari-ve-temettu-odemeleri-10-12-2026/) (diger)
 - 2026-12-10 [Pay Geri Alımları 10/12/2026](https://arastirma.isyatirim.com.tr/2026/12/10/pay-geri-alimlari-10-12-2026/) (diger)
 - 2026-12-10 [Günlük Yabancı Oranları 10/12/2026](https://arastirma.isyatirim.com.tr/2026/12/10/gunluk-yabanci-oranlari-10-12-2026/) (diger)
-- 2026-12-10 [Teknik Bülten 10/12/2026](https://arastirma.isyatirim.com.tr/2026/12/10/teknik-bulten-10-12-2026/) (diger)
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
+- 2026-12-11 **HSBC**: [HSBC İşlem Hacmi: TÜPRAŞ Zirvede, YKBNK Satışta - Finans Hattı](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLTRGVl9VWDdfMzZrcEJsMWhxeEVEYWlZci1xLV82NjRYWnNWRFBGNmFHVkFUUV96NVBCc2xsaC1ITHdoMHJPOGNWM2JQNDN1NXhLeGRacHhzNGhMc3lSUnFXOHEwcWdnSkkzMndMYjlSSGZaVXIyd2JGREJ3RDN4ZVdsQk5QaTB4MTVz?oc=5)
+- 2026-12-11 **Citi**: [Citi, Türkiye’nin cari açığının 2027’ye kadar genişleyeceğini öngörüyor - Investing.com Türkiye](https://news.google.com/rss/articles/CBMivgFBVV95cUxQYUxTS2xUOXpqR29MbGxYVE0zaEpyLTZ2TlI4ekpNX2pNVF9NbVpiZzcyOXZWZTU1YUducjNGeXlGdTdQdWpqT2FCbkcwZFRmRWxQeHVKVkVGOHZmQ3VQeHp3T1hSWXdUSnNpekdWc0hzeHBueGYzbXVSX29zdE84d3JJMHQ4TmZyeEl0SGN3R0ZpQnRKYVNDbzM4bTNvbkg3VXp1a1VFUENHOG52TmhzbG16SndmTzVWMXl4eE5B?oc=5)
+- 2026-12-11 **Fitch**: [Kredi derecelendirme kuruluşu Fitch, yapay zeka altyapısının büyütülmesi için büyük oranda borçlanmanın hızla yayılmasının mali piyasalarda zarar riskini artırdığına dikkat çekti. 🔗 https://www.fortun](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tTk1HQzlRVW8zOEJvWFRyelVnZmc4VDRWLWVVZ3FnSTE4d3R5V2pZQnZwc0lDdXA3eUFfbFBZd1VPaTBkbndnSWlKNWdteUNabHc?oc=5)
 - 2026-12-11 **Morgan Stanley**: [Morgan Stanley’den Türkiye için faiz ve kur mesajı: İki şart öne çıktı - Borsa Gundem](https://news.google.com/rss/articles/CBMioAFBVV95cUxNaTBEVEdHTmg5MXktN2xxU2ZickltczU4QVB3TDhENWcxWlFLcl9iN1Bid1VOLU91aXMzTXhkclBkVG1vUUNJVUY3R3RKRk1BQU03TlpQYkV2UThYRzQzTkdLclF2TUk1c2drZ0FQaGhydjYyNTNSRUVSWk1fR3hWa1RkMl80MXd0Z0lVODV4cmFnbjU3Sk1oUmxOcFhiRXhj?oc=5)
 - 2026-12-11 **Morgan Stanley**: [Morgan Stanley: TCMB kur politikasında değişikliğe gidebilir - Doviz.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVDBGaW9oZmt6LXR4R2hQN1lvdksxcVE4bkRrN0hYWEUwenJkV1RkcHVCLUJLc0d3azlFWEdRTGh4SzF3TkozVDVEZzBsXzV4TEE0VHhodGN4b2JkcXhBN2E2VWR2SmN4UTF2UFN0aTRzM1ZnaDROQVBtdjVxRWZMMnBxSml0YkhfRjJ1Y1lDZS1nbUJKRl9XbjN4R3IzalYtODJvUDNORlVIU3fSAbMBQVVfeXFMUDNJOVpSYl9LRjl5dl9rTUdneExGWDRTVTNnTkpjTmVhLWhNOXVUekNkeUxMT0pFb0xUTWFUOEtNV2hianhhOU1ndk5pdHNkM2VFUHBoWG54U2hUZFRxQkJBV05ZNW1NMXRxSXQyVEFJbzBqRld3elJsQndzNlBoaFp6d2RwRFpwanAyOUVpS0JoQlhzV0RCUUF4dW1sQ1dESGNvZEFlaDYwaTEyNEMyOEhLNU0?oc=5)
 - 2026-12-11 **Morgan Stanley**: [Morgan Stanley, 2 yıllık TL tahvillerini tercih ediyor - Gazete Oksijen](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZTVYZGQ5NDBNdmRiWkx4RHV5S2NTYUpJWXZ0aVE5LWNTM3RYbjY2T2ZkWjRjclUtMEZJdV92Q2FUSDlRRHdjUlpkVTQxdDNPY2d6dGM5ZTc0MHB6d0hPdVVGZnh2R0g0eFhQUlU2ZG1jNTlTbnJPUGZKUGJIaWFBWGdNTVZIVVRVZ0o4VTl3LVllNExZOGM3d1lR?oc=5)
-- 2026-12-11 **Fitch**: [Kredi derecelendirme kuruluşu Fitch, yapay zeka altyapısının büyütülmesi için büyük oranda borçlanmanın hızla yayılmasının mali piyasalarda zarar riskini artırdığına dikkat çekti. 🔗 https://www.fortun](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tTk1HQzlRVW8zOEJvWFRyelVnZmc4VDRWLWVVZ3FnSTE4d3R5V2pZQnZwc0lDdXA3eUFfbFBZd1VPaTBkbndnSWlKNWdteUNabHc?oc=5)
 - 2026-12-11 **Fitch**: [Fitch, Türkiye için büyüme tahminlerini düşürdü - Doviz.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSFVqeURqWHQzb013a2wzYzdEUmtKcU1vUGI1cXRIZzZkRUZsMlhacmpveV9QYWd3QjRLbGVVMGtuTHlHOTkxRFYxN3pDcEZwdGM1OVhkTHM1OC1WX2loeDVJMWVsWXhJbTU3aVVkNVdjaUVSNUhpMzhNM1JHd3BkTVRDMkd2SWZ3N1FCTE5wbkQ0Vm1XM29HNzh30gGiAUFVX3lxTFBjT1lQY01rMzdLQ2JYN3p3My1hak9vdEJfUHVWMV9zeUNZNnFIV0d6M2hXUGRoT3kzZFo4blBTRWh6dVB3OWVBX3FIXzl2cWZXbHFxOU1KZ2ZZQUpCUGNOSDJwV3lXSXhUTFBBdlhZVXhjODJ3dE16dzNHNlFUSGJxYWdtMnJYbEVpelo5X1dEVmlsbDZycVc1Wm9KS24zcG15QQ?oc=5)
 - 2026-12-11 **Fitch**: [Merkez Bankası faizi sabit tuttu, Fitch Türkiye’nin büyüme tahminini düşürdü - Bugün Kıbrıs](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcFJieWpOYTBRMkZ2dWNwOVpLSnlfOHlYRjNzcG9xdndVa1FQVzBQelFELWxNNUpPUUdsb09YR1dCa1VnblgxNHR3d1M1UXVLclhQeGFoMnUtWG5lU1RYd19qSFNfdUo1V0JHWGJXNGJEZXFWQjNIZG1neERremFqbkdKdG9mQ05XZ2xSanNUS0R0ckVLS3d2UTd3anNYQ0dF?oc=5)
 - 2026-12-11 **Morgan Stanley**: [Morgan Stanley ve MUFG'den Türkiye için faiz indirimi değerlendirmesi: Ocak ayı için ne bekleniyor? - CNBC-e](https://news.google.com/rss/articles/CBMizwFBVV95cUxNb0JvOTQ4OUM2RFAwS1dFVVYwcFljeEdURXlYSGhXcUFrbW5ZQU5GVi10SEFrWHU3TGpIdF82Z0ctUUJGY0NaTHFRMTE5MkJPeUdvMFNaQzVPUWh4ci1vVUpNbm4zMkNUaHlQZlRYUFpXOXRTVlVEOHhxS2Rsc1JaVEZCcUUwRHBaWUplV203VUlWVkN6ZWFTYzM4U1RWN0lhMDdXemc2d2QwRXdIU2Rrdld0LWdZNlozY0s2NmRONXBuX2lWLTNTc2U0QXM5a0E?oc=5)
@@ -114,8 +116,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-10 **JPMorgan**: [JPMorgan'dan Türkiye için 2027 asgari ücret tahmini - Platin Dergisi](https://news.google.com/rss/articles/CBMimwFBVV95cUxPODFqZm5wbnRpT0t3MndhclFsaTJFZ0ZTVF9RaGp0V3NLSmVVLWZObGtMb3NxY1ZZSjdPZEltd1RvLUxPdWl5Ql9Uck5RTzFZZWRVcWlBQVhnLXA3Vzg2WWpIUnB6S0tYRW9DQUE2NEQ1ZWE4elBWS2oxR1hORkUzN0lXMkxfLVBHQWNqNHJ5a2NMNHdQdEIzbGdDYw?oc=5)
 - 2026-12-10 **JPMorgan**: [JPMorgan'dan THY'ye Yükseltilen Hedef Fiyat: 585 TL - Finans Hattı](https://news.google.com/rss/articles/CBMiggFBVV95cUxQTzlGR2dvV194WTBZVGJrSFFXdFpDNUM3aGtNVExzdE9uZjczUlh6dUdSQW8xcXozT1paY3J2cW1yeUJvOEJVcFVIVl9CMEZQb3ZXaUhDSTJsN2pBVENuaUlvYnhQWVpwUnVPSWNnYXEzN3NiaGVna1hBazBZQks4WXhR?oc=5)
 - 2026-12-10 **JPMorgan**: [JPMorgan, Türk tüketiminde 2027’nin son çeyreğinde toparlanma bekliyor - EKOTÜRK](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkJ6MGxfd0E1YXZHV1o0VEFwbVZoUGtRV2FPUVZhbXVxQjExVFZ1eVVGY0NKOXJxSUJPX3ZrQ3RLWlVIbjZDN0h5NEhUVWRYcFVJZTNRZkFMRVo2cnFlT052R1UtYnNsVTZTTUpzbG9FVjlWQXU4cGNzSEZvSmFxY285d0xYLXp0ekxaWXdzZzBuVXhkRlZXTV9xOXplMzQ?oc=5)
-- 2026-12-10 **JPMorgan**: [JPMorgan’dan 2027 Türkiye öngörüsü: Asgari ücret, faiz ve büyüme tahminini açıkladı - Ekonomim](https://news.google.com/rss/articles/CBMixgFBVV95cUxNMXd2bi1JdUFJQkNvZ2xJS3k4WW9tWjdsTzRUcGVFemFTeG00MUJZRERGNTZmQS10OXpYQVZYQ0d0VTVibkJLQTBwQk9Lcl9sRHJlRGVsTGNIZ19Kakp3NGl2cHdYTlpLVXV4ampySmJJYVpGZ1JiLTdTdG1lSHdPb0ZnLV9IMVBVdE11WU1TeEc0RTVmc01iWG9XMHhXU2ZmQUlQbDV5TThvdWV6eTluSDJXNnAxUDZULVRkMXNNOTVTZDBzX1E?oc=5)
-- 2026-12-10 **Fitch**: [[Son Dakika] Fitch, Şişecam’ın kredi notunu ’B’den ’B-’ye indirdi - Investing.com Türkiye](https://news.google.com/rss/articles/CBMiswFBVV95cUxPcjJ1WUl6Q2hBWEU5RTdwcU5jdEVyRzRvTnJZcjU2WnA2MzR6TV82VW1LejFYbWR5djIzVVkzTGJSZi05X0tFNzlJeWtRZ05QVVoyalZ5Y1d1YnJzN3J6VEJHY0w4eHhib2U3N2haRTJ4N2g2UFlNTDlmaFZ4aVpZc3dsaHk4MjV5TnMtek43V0dNeWdYRDM0MFg0YnJNYkEyOXdnMldCZTEwN3NtMzIyd0Uzdw?oc=5)
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
@@ -129,9 +129,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Küresel kurum görünümleri ve yayınları (son 14 gün; haber ◐, kurum sayfası ✅)
 
+- 2026-12-11 **Goldman Sachs**: [Goldman Sachs 2027 Outlook Ties Selloff to AI Worries, Not the Fed - BeInCrypto](https://news.google.com/rss/articles/CBMiakFVX3lxTE1iVUNwZlFJajB6OFBwZG41NEdmdnI0ODdnYmVMcFgxUGs0bkZkcGhOeFByd0dRM09QZnlhM2FKX1dmdGhvQ0UtcmZvanIzZnFHYXNSTHVxS3o5SlNWWGZkLUdRRVhfeWlaYkE?oc=5)
 - 2026-12-11 **JPMorgan**: [JPMorgan Leaves Bitcoin Out of Its 2027 Outlook, Weeks After Tipping It to Beat Gold - BeInCrypto](https://news.google.com/rss/articles/CBMiakFVX3lxTE1xdEp2SjlvX0lrNG9KRW5PN2pzNF9zajRRMjFDTW9OaFdtZzNhanQ4akNiV295ZEdteW1CbU54a01qY3ZFbThEcFUzSnNBVmFtRDNKZzd3Xy1nTUVGM0dIa29EQVFlaEdVaEE?oc=5)
 - 2026-12-11 **ING**: [ING'den 2027 Türkiye tahmini: Büyüme hızlanacak, enflasyon yüzde 26'nın üzerinde kalacak - Foreks.com](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSWpnWkxRQTVjc1NucENpTUJfaVRKTlR5OXh4RTdvZnkwX2pFT2M1QWFaclRVb3RuVnFHVW9LWlZ4Nnk3eWV6ZlJvWEVsVDZRa2V4YUptdUZqazFDVk56NlRpVWJpOEdRY2ZVTU9tRS1HQ0RLLTVoMGpkMGp4Qk4yd3E1SXdFaDNqdGpCWVFaYWNjTnZOeVdJOW9IU21qV1ktNzVtem1kaWFvX2RWSGUtUGcyUjBnSnJQQUM4OC1fMEhxcHBMdllIcUtWS3ZhTFlteEs1TndfY1FnLUtfQUkyVmlYcERpTDI2T3MxeWlNX3AzOVExZllWNnNEaw?oc=5)
-- 2026-12-11 **Goldman Sachs**: [Goldman Sachs 2027 Outlook Ties Selloff to AI Worries, Not the Fed - Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDI0RXZyUV9SRlNiTWo4cUwwN1RCcC1IckZ0bkNjWVFyVzB3a1M2RTBKU3M4bDVkMDV2akFpQ0dPSm4wclpJWnhydTE1REdPUDR6Ync1S3pKR1JPUkhEeXIzaUVpUk1VSEw5OWxfX28zZlcxQzdIUEM1a3hKX3NoaWJ4MmNwZWcyZFl0elRTNXo0cm1mLWIzV3RSTTM?oc=5)
 - 2026-12-10 **UBS**: [Jabil poised to beat first-quarter estimates and raise 2027 outlook, UBS says - Proactive financial news](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNemRRVkI1S0lTZFdCcmM0T1hhY3RkYnMtQ1JCMjBKSWV0T1hSQ254RmR0b28yNlE4TEFSY0FLTWtMZFM0T2pKQW9ZQ2dxUWpPWjEyRGRDOTExZERhR3hjM0FFM0d5Nl8xUnR2Q05vOEtjamRGcVN2Vml6NXUwMzZ2V1VPeHlXUmNKbS1aUzVoUUZ5T0hTOXQxZ3dBN1FDTFAzN2Z1cTFuckM3WDI0eGh5aVg3dEJhRGxvdmE4M25QU1BMZ0x4d2Fqb21QZDdzMHo3MkhIVmxxTEF3X2RWUXMtOQ?oc=5)
 - 2026-12-10 **Barclays**: [Barclays 2027 outlook: 3.2% growth and AI risks | CEO Magazine Poland - CEO Magazyn](https://news.google.com/rss/articles/CBMiekFVX3lxTE1yYWdvLVowRFJ0ajhYSzhEX295YzE0MVZWV2VwVDh2alpLcEtkNll5UG92VFVhUlBuWFNMYXg5VmExXzJqc3NoTzhpZEhLbGNIT2dDNkc5WTRjQzlPNVlzLWhNTkczQkM2YkpNUzRnbnJZaU9WZEtEc3ZB?oc=5)
 - 2026-12-10 **Invesco**: [Invesco 2027 outlook favours stocks beyond the US - CEO Magazyn](https://news.google.com/rss/articles/CBMigwFBVV95cUxPMnVyWWtXQnRJbmJhUnc2Tkd4cFR5X1BHZXdqUHB0enNTYU4tWFg3ZHgxYVJUOHdYekFzOXlTMEowUFlrTEZ0ek41elM2LVNNVEVLTjhlVkNaam9rRmVxYjRvdF9vWGtpdWJ1YWx5N2NyUzdQTkJoNVFIVjJJS2dja044Zw?oc=5)
