@@ -282,6 +282,16 @@ def kurulum_listesi(yol="config/golge_kurulum.yml"):
         return None
 
 
+def kurulum_notlari(yol="config/golge_kurulum.yml"):
+    """11.12 (paket123): manuel_poz_test ve bilinen_olaylar (bilgi; olcutleri degistirmez)."""
+    try:
+        import yaml
+        y = yaml.safe_load(open(yol, encoding="utf-8")) or {}
+        return y.get("manuel_poz_test") or [], y.get("bilinen_olaylar") or []
+    except Exception:                                                  # noqa: BLE001
+        return [], []
+
+
 def istisnalar(yol="config/golge_kurulum.yml"):
     """config istisnalar: [{sembol, gun, gerekce}] - gerekcesi bos olan sayilmaz."""
     try:
@@ -335,6 +345,8 @@ def md(s):
          "Kapsam: iki surumun da GUNLUK_OZET gonderdigi (sembol, seans) ciftleri.", "",
          f"- Golge ilk gun {s['golge_ilk_gun']}, son ortak seans {s['son_ortak_seans']}",
          f"- Kurulum listesi {s['beklenen_sembol']} sembol (config/golge_kurulum.yml); kurulmayan: {', '.join(s['kurulmayan']) or '-'}",
+         f"- Test amacli manuel pozisyon (golge, T6 bu sembollerde yorumlanmaz): {', '.join(x['sembol'] + ' (' + str(x.get('bas')) + ')' for x in kurulum_notlari()[0]) or '-'}",
+         f"- Aciklanmis golge eksikleri (T1'i kapatmaz): {'; '.join(x['sembol'] + ' ' + ','.join(x.get('gunler', [])) + ': ' + x.get('neden', '') for x in kurulum_notlari()[1]) or '-'}",
          f"- Ilk tam seanstan son tamamlanmis seans {s['kapsama_son_gun']} gunune: {s['kapsama_toplam']}; sembol basina en az {s['sembol_basina_ortak_seans_min']} ortak tam seans (T1)",
          f"- Bar: canli {s['bar_canli']}, golge {s['bar_golge']}, ortak {s['bar_ortak']}; ayni sinyal seti orani {s['ortak_ayni_set_orani']} (T6, bilgi)",
          f"- Ek alan eksik: {s['ek_alan_eksik']} (T3)",
