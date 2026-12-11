@@ -8,6 +8,11 @@ on:
   schedule:
     - cron: "40 15 * * 5"
   workflow_dispatch:
+    inputs:
+      toparlanma_yeniden:
+        description: "Toparlanma betimlemesini yeniden uret (onceki surum saklanir)"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -38,6 +43,7 @@ jobs:
         continue-on-error: true
         env:
           TCMB_EVDS_API_KEY: ${{ secrets.TCMB_EVDS_API_KEY }}
+          TOPARLANMA_YENIDEN: ${{ inputs.toparlanma_yeniden && '1' || '' }}
         run: python toparlanma_betimleme.py
       - name: Commit
         if: always()
