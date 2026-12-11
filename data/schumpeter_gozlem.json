@@ -1,5 +1,5 @@
 {
- "olusturma_utc": "2026-12-06T15:20:36.596374Z",
+ "olusturma_utc": "2026-12-11T17:33:42.690838Z",
  "on_kayit_surumu": 2,
  "on_kayit_tarihi": "2026-10-11",
  "h1": {
@@ -15,8 +15,8 @@
      "2026-11-05",
      "2026-11-23"
     ],
-    "taban_ort_t5_pct": 0.212,
-    "taban_ort_t10_pct": 0.488
+    "taban_ort_t5_pct": 0.179,
+    "taban_ort_t10_pct": 0.386
    },
    "HAVACILIK": {
     "uye_sayisi": 3,
@@ -28,8 +28,8 @@
      "2026-11-03",
      "2026-12-04"
     ],
-    "taban_ort_t5_pct": -0.096,
-    "taban_ort_t10_pct": -0.216
+    "taban_ort_t5_pct": -0.085,
+    "taban_ort_t10_pct": -0.204
    },
    "SINAI": {
     "uye_sayisi": 3,
@@ -41,8 +41,8 @@
      "2026-11-19",
      "2026-12-03"
     ],
-    "taban_ort_t5_pct": 0.23,
-    "taban_ort_t10_pct": 0.415
+    "taban_ort_t5_pct": 0.227,
+    "taban_ort_t10_pct": 0.446
    },
    "ENERJI": {
     "uye_sayisi": 4,
@@ -54,8 +54,8 @@
      "2026-10-27",
      "2026-11-26"
     ],
-    "taban_ort_t5_pct": 0.701,
-    "taban_ort_t10_pct": 1.368
+    "taban_ort_t5_pct": 0.667,
+    "taban_ort_t10_pct": 1.356
    },
    "OTOMOTIV": {
     "uye_sayisi": 3,
@@ -67,16 +67,16 @@
      "2026-10-26",
      "2026-11-11"
     ],
-    "taban_ort_t5_pct": -0.299,
-    "taban_ort_t10_pct": -0.685
+    "taban_ort_t5_pct": -0.294,
+    "taban_ort_t10_pct": -0.669
    }
   },
   "guncel": {
    "BANKACILIK": {
-    "tarih": "2026-12-04",
-    "breadth_simdi": 0.17,
-    "breadth_5g_once": 0.0,
-    "sektor_rs5_pct": -1.15,
+    "tarih": "2026-12-11",
+    "breadth_simdi": 0.5,
+    "breadth_5g_once": 0.17,
+    "sektor_rs5_pct": -0.68,
     "durum": "NORMAL",
     "uyeler": [
      "AKBNK",
@@ -88,11 +88,11 @@
     ]
    },
    "HAVACILIK": {
-    "tarih": "2026-12-04",
-    "breadth_simdi": 0.67,
-    "breadth_5g_once": 0.33,
-    "sektor_rs5_pct": 0.38,
-    "durum": "YAYILIYOR",
+    "tarih": "2026-12-11",
+    "breadth_simdi": 1.0,
+    "breadth_5g_once": 0.67,
+    "sektor_rs5_pct": 5.37,
+    "durum": "GUCLU-YAYILMIS",
     "uyeler": [
      "THYAO",
      "PGSUS",
@@ -100,11 +100,11 @@
     ]
    },
    "SINAI": {
-    "tarih": "2026-12-04",
+    "tarih": "2026-12-11",
     "breadth_simdi": 0.33,
-    "breadth_5g_once": 0.67,
-    "sektor_rs5_pct": 1.26,
-    "durum": "DAGILIYOR",
+    "breadth_5g_once": 0.33,
+    "sektor_rs5_pct": -1.44,
+    "durum": "NORMAL",
     "uyeler": [
      "EREGL",
      "SISE",
@@ -112,11 +112,11 @@
     ]
    },
    "ENERJI": {
-    "tarih": "2026-12-04",
-    "breadth_simdi": 0.75,
+    "tarih": "2026-12-11",
+    "breadth_simdi": 0.0,
     "breadth_5g_once": 0.75,
-    "sektor_rs5_pct": 0.23,
-    "durum": "GUCLU-YAYILMIS",
+    "sektor_rs5_pct": -4.07,
+    "durum": "DAGILIYOR",
     "uyeler": [
      "TUPRS",
      "PETKM",
@@ -125,11 +125,11 @@
     ]
    },
    "OTOMOTIV": {
-    "tarih": "2026-12-04",
-    "breadth_simdi": 0.0,
-    "breadth_5g_once": 0.67,
-    "sektor_rs5_pct": -1.29,
-    "durum": "DAGILIYOR",
+    "tarih": "2026-12-11",
+    "breadth_simdi": 0.33,
+    "breadth_5g_once": 0.0,
+    "sektor_rs5_pct": 0.32,
+    "durum": "NORMAL",
     "uyeler": [
      "FROTO",
      "TOASO",
@@ -141,73 +141,53 @@
    "t5_kesif": {
     "n_olay": 86,
     "olay_ort_pct": -0.326,
-    "taban_ort_pct": 0.15,
-    "fark_ort_pct": -0.453,
-    "t": -1.32,
-    "p": 0.1879,
+    "taban_ort_pct": 0.139,
+    "fark_ort_pct": -0.443,
+    "t": -1.29,
+    "p": 0.1977,
     "verdikt": "KESIFSEL (verdikt yok)"
    },
    "t5_teyit": {
-    "n_olay": 11,
-    "olay_ort_pct": 0.929,
-    "taban_ort_pct": 0.15,
-    "fark_ort_pct": 0.774,
-    "t": 0.54,
-    "p": 0.5902,
+    "n_olay": 13,
+    "olay_ort_pct": 1.219,
+    "taban_ort_pct": 0.139,
+    "fark_ort_pct": 1.088,
+    "t": 0.86,
+    "p": 0.3878,
     "verdikt": "ORNEK YETERSIZ"
    },
    "t10_kesif": {
     "n_olay": 87,
     "olay_ort_pct": 0.277,
-    "taban_ort_pct": 0.274,
-    "fark_ort_pct": 0.049,
-    "t": 0.09,
-    "p": 0.9274,
+    "taban_ort_pct": 0.263,
+    "fark_ort_pct": 0.058,
+    "t": 0.11,
+    "p": 0.9152,
     "verdikt": "KESIFSEL (verdikt yok)"
    },
    "t10_teyit": {
-    "n_olay": 9,
-    "olay_ort_pct": 2.418,
-    "taban_ort_pct": 0.274,
-    "fark_ort_pct": 2.265,
-    "t": 1.12,
-    "p": 0.2641,
+    "n_olay": 11,
+    "olay_ort_pct": 1.26,
+    "taban_ort_pct": 0.263,
+    "fark_ort_pct": 0.985,
+    "t": 0.52,
+    "p": 0.6041,
     "verdikt": "ORNEK YETERSIZ"
    }
   }
  },
  "h2": {
-  "defter_kayit": 167,
-  "yenilik_kayit": 14,
+  "defter_kayit": 184,
+  "yenilik_kayit": 17,
   "defter_ilk_tarih": "2026-08-25",
   "son20g_sektor_sayac": {
-   "BANKACILIK": 2
+   "BANKACILIK": 1,
+   "ILETISIM": 1,
+   "OTOMOTIV": 1,
+   "SINAI": 1
   },
-  "esik_ustu_sektorler": [
-   "BANKACILIK"
-  ],
+  "esik_ustu_sektorler": [],
   "son_yenilik_olaylari": [
-   {
-    "tarih": "2026-10-08",
-    "sembol": "EKGYO",
-    "sektor": "GYO",
-    "ozet": "Umman Sultanlığı Konut ve Kentsel Planlama Bakanlığı ile Mutabakat Zaptı İmzalanması",
-    "yenilik": true
-   },
-   {
-    "tarih": "2026-10-16",
-    "sembol": "THYAO",
-    "sektor": "HAVACILIK",
-    "ozet": "CFM International ile LEAP-1B Motor Mutabakat Zaptı",
-    "yenilik": true
-   },
-   {
-    "tarih": "2026-10-19",
-    "sembol": "EKGYO",
-    "sektor": "GYO",
-    "ozet": "Ankara Yenimahalle Macunköy Sözleşme İmzalanması",
-    "yenilik": true
-   },
    {
     "tarih": "2026-10-21",
     "sembol": "SISE",
@@ -242,6 +222,27 @@
     "sektor": "BANKACILIK",
     "ozet": "Avrupa İmar ve Kalkınma Bankası ile İmzalanan Kredi Sözleşmeleri Hk.",
     "yenilik": true
+   },
+   {
+    "tarih": "2026-12-09",
+    "sembol": "TTKOM",
+    "sektor": "ILETISIM",
+    "ozet": "26 Ekim 2026 Tarihli Kulüp Kredisi Anlaşması / İki Yeni Banka Eklenmesi",
+    "yenilik": true
+   },
+   {
+    "tarih": "2026-12-09",
+    "sembol": "TOASO",
+    "sektor": "OTOMOTIV",
+    "ozet": "Stellantis Grubu ile Koç Topluluğu arasındaki Çerçeve Sözleşmenin Tadil Edilmesi",
+    "yenilik": true
+   },
+   {
+    "tarih": "2026-12-10",
+    "sembol": "SISE",
+    "sektor": "SINAI",
+    "ozet": "Toplu İş Sözleşmesi Görüşmeleri Hakkında",
+    "yenilik": true
    }
   ],
   "test": {
@@ -264,34 +265,34 @@
   }
  },
  "viop_teyit": {
-  "tarih": "2026-12-04",
+  "tarih": "2026-12-10",
   "sektorler": {
    "BANKACILIK": {
     "viop_uye": 6,
-    "yeni_long": 0,
-    "yeni_short": 4
+    "yeni_long": 1,
+    "yeni_short": 1
    },
    "HAVACILIK": {
     "viop_uye": 3,
-    "yeni_long": 0,
-    "yeni_short": 2
+    "yeni_long": 3,
+    "yeni_short": 0
    },
    "SINAI": {
     "viop_uye": 3,
     "yeni_long": 1,
-    "yeni_short": 1
+    "yeni_short": 0
    },
    "ENERJI": {
     "viop_uye": 4,
-    "yeni_long": 3,
+    "yeni_long": 1,
     "yeni_short": 1
    },
    "OTOMOTIV": {
     "viop_uye": 2,
     "yeni_long": 1,
-    "yeni_short": 0
+    "yeni_short": 1
    }
   }
  },
- "kap_yeni_kayit": 0
+ "kap_yeni_kayit": 17
 }
