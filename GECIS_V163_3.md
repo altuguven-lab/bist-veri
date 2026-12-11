@@ -36,7 +36,7 @@ P2 ön kaydı (`ON_KAYIT_PORTFOY_KIYAS.md`, Aşama B) hükmü en az 120 işlem g
 
 | # | Ölçüt | Eşik |
 |---|---|---|
-| T1 | Kapsama | Listedeki her sembolde ≥ 8 "ikisi var" tam seans; "gölge eksik" = 0; kurulmamış sembol = 0; **açıklanmamış "ikisi eksik" = 0**. "İkisi eksik" gün tam seans sayılmaz ve **birikimli kayıtta kalır**. Yeni tam seanslar 8 seans hedefine katkı verir ama eski açığı kapatmaz. Açığı **yalnız** `config/golge_kurulum.yml` `istisnalar` listesine gerekçesiyle yazılmış istisna kapatır. Gerekçe yazılamıyorsa geçiş yapılmaz. "Canlı eksik" raporlanır (canlı/TradingView sorunu) |
+| T1 | Kapsama | Listedeki her sembolde ≥ 8 "ikisi var" tam seans; **açıklanmamış** "gölge eksik" = 0 (11.12.2026 değişikliği); kurulmamış sembol = 0; **açıklanmamış "ikisi eksik" = 0**. "İkisi eksik" gün tam seans sayılmaz ve **birikimli kayıtta kalır**. Yeni tam seanslar 8 seans hedefine katkı verir ama eski açığı kapatmaz. Açığı **yalnız** `config/golge_kurulum.yml` `istisnalar` listesine gerekçesiyle yazılmış istisna kapatır. Gerekçe yazılamıyorsa geçiş yapılmaz. "Canlı eksik" raporlanır (canlı/TradingView sorunu) |
 | T2 | Derleme ve çalışma | Derleme hatası yok; `request.security` ≤ 40; çalışma zamanı hatası yok; TradingView senaryo denetimi (aşağıda) tamam |
 | T3 | Ek alan bütünlüğü | Ortak seanslardaki gölge kayıtlarında `bar_kapanis_utc`, `stop0`, `rejim0`, `pozsebep0`, `risk_tel` eksik = 0; telemetrisiz GUNLUK_OZET = 0 |
 | T4a | Gerçek pozisyonda risk kaybı | `gercek_kayip` toplamı = 0 **ve** `gercek_bekleyen` toplamı = 0. Gerçek pozisyon bilgisi olayın başladığı barda saklanır, söndüğü barda değil. "Bekleyen" seans sonunda hâlâ bildirilmemiş olaydır |
@@ -62,3 +62,6 @@ Getiri bu ölçütlerde **yoktur**. Gölge dönemindeki getiri farkı hiçbir ka
 - **Sürüm etiketi:** Her kayıt `schemaVersion` taşır. Karne, H14, P2 ve çıkış ailesi raporları sürüm ayrımlı tabloyu ek olarak verir. Hükümler ön kayıtlarında yazdığı gibi havuzlanmış veriyle verilir.
 - **Karne rejim alanı:** `rejim0` olan kayıtlarda karne karar barı rejimini kullanır, olmayanlarda eski `rejim` alanını.
 - **Geri dönüş:** Canlıda T3 ya da T4 bozulursa V163.2'ye dönülür. Dönüş tarihi ve gerekçe bu dosyaya eklenir.
+
+## Değişiklik (11.12.2026) — açıklanmış gölge eksiği
+PGSUS gölge alarmı 10.12'de durdu, 11.12 15:55 TSI'de yeniden kuruldu. Altuğ'un kararı (seçenek a): sayım sıfırlanmaz; 10.12 ve 11.12 `config/golge_kurulum.yml` `istisnalar` listesine gerekçesiyle yazıldı. T1'deki "gölge eksik = 0" ölçütü "açıklanmamış gölge eksik = 0" olarak okunur; istisna yalnız gerekçesi yazılı (sembol, gün) çiftini açıklar. İstisna günü **tam seans sayılmaz**, 8 seans hedefine katkı vermez; ham "gölge eksik" sayısı raporda görünmeye devam eder.

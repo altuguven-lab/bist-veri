@@ -173,3 +173,14 @@ def test_ortak_seans_yokken_kapsama_gorunur():
     assert s["durum"] == "ORTAK_SEANS_YOK" and s["kurulu"] == ["AKBNK"] and s["kurulmayan"] == ["GARAN"]
     assert s["kapsama_sembol"]["AKBNK"]["ilk_tam_seans"] == "2026-12-09"
     assert "Kurulmayan (1): GARAN" in gk.md(s)
+
+
+def test_istisna_golge_eksigi_aciklar():
+    canli = [{"sembol": "PGSUS", "sinyal": "GUNLUK_OZET", "zaman_utc": f"2026-12-{d}T15:10:00Z"} for d in ("09", "10", "11")]
+    golge = [{"sembol": "PGSUS", "sinyal": "GUNLUK_OZET", "zaman_utc": f"2026-12-{d}T15:10:00Z"} for d in ("08", "09")]
+    kp = gk.kapsama(canli, golge, ["PGSUS"], son_gun="2026-12-11")
+    v = kp["semboller"]["PGSUS"]
+    assert v["golge_eksik"] == 2 and v["golge_eksik_aciklanmamis"] == 2
+    kp = gk.kapsama(canli, golge, ["PGSUS"], son_gun="2026-12-11", istisnalar={("PGSUS", "2026-12-10"), ("PGSUS", "2026-12-11")})
+    v = kp["semboller"]["PGSUS"]
+    assert v["golge_eksik"] == 2 and v["golge_eksik_aciklanmamis"] == 0 and v["ikisi_var"] == 1

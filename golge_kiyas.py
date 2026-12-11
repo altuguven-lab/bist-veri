@@ -153,10 +153,11 @@ def kapsama(canli, golge, semboller, tatiller=(), son_gun=None, istisnalar=()):
     for sm in semboller:
         if sm not in ilk_kayit:
             tablo[sm] = {"durum": "KURULMADI", "ilk_tam_seans": None, "ikisi_var": 0, "canli_eksik": 0, "golge_eksik": 0, "ikisi_eksik": 0,
-                         "ikisi_eksik_aciklanmamis": 0}
+                         "ikisi_eksik_aciklanmamis": 0, "golge_eksik_aciklanmamis": 0}
             continue
         ilk = sonraki_islem_gunu(ilk_kayit[sm], tatiller)
-        say = {"ikisi_var": 0, "canli_eksik": 0, "golge_eksik": 0, "ikisi_eksik": 0, "ikisi_eksik_aciklanmamis": 0}
+        say = {"ikisi_var": 0, "canli_eksik": 0, "golge_eksik": 0, "ikisi_eksik": 0, "ikisi_eksik_aciklanmamis": 0,
+               "golge_eksik_aciklanmamis": 0}
         eksikler = []
         for g in islem_gunleri(ilk, son, tatiller) if ilk <= son else []:
             c, o = (sm, g) in Sc, (sm, g) in Sg
@@ -164,6 +165,8 @@ def kapsama(canli, golge, semboller, tatiller=(), son_gun=None, istisnalar=()):
             say[k_] += 1
             if k_ == "ikisi_eksik" and (sm, g) not in istisnalar:
                 say["ikisi_eksik_aciklanmamis"] += 1
+            if k_ == "golge_eksik" and (sm, g) not in istisnalar:      # 11.12: istisna golge eksik gunu de aciklar
+                say["golge_eksik_aciklanmamis"] += 1
             if c and o:
                 ortak.add((sm, g))
             else:
@@ -191,7 +194,8 @@ def kiyasla(canli, golge, ilk_commit=None, semboller=None, tatiller=(), son_gun=
     T = KP["semboller"]
     ilk_gun = min((v["ilk_tam_seans"] for v in T.values() if v["ilk_tam_seans"]), default=None)
     son_ortak = max(g for _, g in ortak)
-    toplam = {k_: sum(v[k_] for v in T.values()) for k_ in ("ikisi_var", "canli_eksik", "golge_eksik", "ikisi_eksik", "ikisi_eksik_aciklanmamis")}
+    toplam = {k_: sum(v[k_] for v in T.values()) for k_ in ("ikisi_var", "canli_eksik", "golge_eksik", "ikisi_eksik", "ikisi_eksik_aciklanmamis",
+                                         "golge_eksik_aciklanmamis")}
     ck = [k for k in canli if (k.get("sembol"), _gun(k)) in ortak and k.get("sinyal") != "GUNLUK_OZET"]
     gk_ = [k for k in golge if (k.get("sembol"), _gun(k)) in ortak and k.get("sinyal") != "GUNLUK_OZET"]
     C, G = bar_setleri(ck), bar_setleri(gk_)
@@ -346,7 +350,7 @@ def md(s):
          f"- Golge ilk gun {s['golge_ilk_gun']}, son ortak seans {s['son_ortak_seans']}",
          f"- Kurulum listesi {s['beklenen_sembol']} sembol (config/golge_kurulum.yml); kurulmayan: {', '.join(s['kurulmayan']) or '-'}",
          f"- Test amacli manuel pozisyon (golge, T6 bu sembollerde yorumlanmaz): {', '.join(x['sembol'] + ' (' + str(x.get('bas')) + ')' for x in kurulum_notlari()[0]) or '-'}",
-         f"- Aciklanmis golge eksikleri (T1'i kapatmaz): {'; '.join(x['sembol'] + ' ' + ','.join(x.get('gunler', [])) + ': ' + x.get('neden', '') for x in kurulum_notlari()[1]) or '-'}",
+         f"- Bilinen olaylar: {'; '.join(x['sembol'] + ' ' + ','.join(x.get('gunler', [])) + ': ' + x.get('neden', '') for x in kurulum_notlari()[1]) or '-'}",
          f"- Ilk tam seanstan son tamamlanmis seans {s['kapsama_son_gun']} gunune: {s['kapsama_toplam']}; sembol basina en az {s['sembol_basina_ortak_seans_min']} ortak tam seans (T1)",
          f"- Bar: canli {s['bar_canli']}, golge {s['bar_golge']}, ortak {s['bar_ortak']}; ayni sinyal seti orani {s['ortak_ayni_set_orani']} (T6, bilgi)",
          f"- Ek alan eksik: {s['ek_alan_eksik']} (T3)",
@@ -357,9 +361,9 @@ def md(s):
          f"- Teyitli risk baslangicindan (bar kapanisi) alarm barina medyan: {s['risk_gecikme_dk_medyan']} dk ({s['risk_gecikme_olculen']} olay)",
          f"- Bar kapanisi -> kopru kabul medyan {s['gecikme_medyan_sn']} sn ({s['kopru_gecikme_olculen']} kayit) (T5a)",
          f"- Kopru -> GitHub kalici yazim medyan {s['kalici_yazim_medyan_sn']} sn; eslesen {s['kalici_yazim_eslesen']} / beklenen {s['kalici_yazim_beklenen']} (T5b)", "",
-         "| Sembol | ilk tam seans | ikisi var | canli eksik | golge eksik | ikisi eksik (aciklanmamis) |", "|---|---|---|---|---|---|"]
+         "| Sembol | ilk tam seans | ikisi var | canli eksik | golge eksik (aciklanmamis) | ikisi eksik (aciklanmamis) |", "|---|---|---|---|---|---|"]
     for sm, v in s["kapsama_sembol"].items():
-        r.append(f"| {sm} | {v['ilk_tam_seans'] or 'KURULMADI'} | {v['ikisi_var']} | {v['canli_eksik']} | {v['golge_eksik']} | "
+        r.append(f"| {sm} | {v['ilk_tam_seans'] or 'KURULMADI'} | {v['ikisi_var']} | {v['canli_eksik']} | {v['golge_eksik']} ({v.get('golge_eksik_aciklanmamis', 0)}) | "
                  f"{v['ikisi_eksik']} ({v['ikisi_eksik_aciklanmamis']}) |")
     r += ["",
          "| Risk alarmi (bilgi) | canli | golge | yalniz golge | yalniz canli |", "|---|---|---|---|---|"]

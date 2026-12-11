@@ -8,7 +8,11 @@ semboller: [AEFES, AKBNK, ALARK, ASELS, ASTOR, BIMAS, EKGYO, ENJSA, ENKAI, EREGL
             OTKAR, PETKM, PGSUS, SAHOL, SISE, TAVHL, TCELL, THYAO, TOASO, TRALT, TRMET, TTKOM, TUPRS, ULKER, VAKBN, YKBNK]
 # paket94: "ikisi eksik" (canli ve golge ayni seansta susmus) gunleri T1'de sayilmaz. Gecis karari icin her biri ya burada
 # gerekcesiyle aciklanir ya da yerine yeni tam seans beklenir. Bicim: - {sembol: GARAN, gun: "2026-12-15", gerekce: "..."}
-istisnalar: []
+# 11.12.2026: Altug karari (secenek a) - PGSUS golge alarm kesintisi istisna sayilir, sayima devam edilir.
+# Istisna yalniz listelenen (sembol, gun) icin "golge eksik"/"ikisi eksik" acigini kapatir; 8 tam seans hedefine katki VERMEZ.
+istisnalar:
+  - {sembol: PGSUS, gun: "2026-12-10", gerekce: "Golge alarmi TradingView'da durmustu (son kayit 09.12 15:10 UTC); 11.12 15:55 TSI yeniden kuruldu. Altug karari 11.12 (a)"}
+  - {sembol: PGSUS, gun: "2026-12-11", gerekce: "Ayni kesinti; alarm seans icinde 15:55 TSI'de yeniden baslatildi, seans tam degil. Altug karari 11.12 (a)"}
 # 11.12.2026 (paket123): risk kabul senaryosu icin GOLGE gostergede "Portfoyde Pozisyon Var" (manuel_poz=1) acilan semboller.
 # Bu sembollerde golge, canlidan farkli olarak risk alarmi (ACIL_CIK/POZ_AZALT) uretebilir; T6 (ayni sinyal seti orani) bu
 # semboller icin yorumlanmaz. Telegram/karne etkilenmez. Kapatildiginda bitis tarihi yazilir.
@@ -16,6 +20,6 @@ manuel_poz_test:
   - {sembol: ASTOR, bas: "2026-12-11", gerekce: "risk kabul senaryosu (gercek pozisyonda ACIL_CIK cooldown, POZ tasinma); oynaklik en yuksek"}
   - {sembol: TRMET, bas: "2026-12-11", gerekce: "risk kabul senaryosu"}
   - {sembol: TRALT, bas: "2026-12-11", gerekce: "risk kabul senaryosu"}
-# 11.12.2026: aciklanmis golge eksikleri (bilgi). T1 "golge eksik = 0" olcutunu KAPATMAZ; gecis karari kurula aittir.
+# 11.12.2026: bilinen olaylar (bilgi). T1 acigini kapatan istisnalar yukaridaki 'istisnalar' listesidir.
 bilinen_olaylar:
   - {sembol: PGSUS, gunler: ["2026-12-10", "2026-12-11"], neden: "TradingView'da PGSUS golge alarmi durmustu (son kayit 09.12 15:10 UTC GUNLUK_OZET); Altug 11.12 ~15:55 TSI yeniden baslatti", kaynak: "Altug, TradingView alarm paneli"}
