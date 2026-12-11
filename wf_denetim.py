@@ -32,15 +32,41 @@ def yollar(metin):
             if not p or p.startswith("-") or "$" in p or p in (".", "*") or p[0].isdigit() or ">" in p:
                 continue
             out.add(p.rstrip("/"))
+    # 11.12 (paket117): `for y in A B C; do [ -e "$y" ] && git add "$y"; done` kalibi (dar yol yazimi) da okunur;
+    # onceki surum "$y" degiskenini atladigi icin bu kalibi kullanan is akislarini KORMUS sayiyordu.
+    for m in re.finditer(r"for\s+(\w+)\s+in\s+([^;\n]+);\s*do[^\n]*?git add\s+\"?\$\{?\1\}?\"?", yorumsuz(metin)):
+        for p in m.group(2).split():
+            p = p.strip("'\"")
+            if p and not p.startswith("-") and "$" not in p:
+                out.add(p.rstrip("/"))
+    # 11.12 (paket117): ortak yayin adimi `bash yayinla.sh "mesaj" yol1 yol2 ...`
+    for m in re.finditer(r"bash\s+yayinla\.sh\s+(\"[^\"]*\"|'[^']*'|\S+)\s+([^\n;&|]+)", yorumsuz(metin)):
+        for p in m.group(2).split():
+            p = p.strip("'\"")
+            if p and not p.startswith("-") and "$" not in p:
+                out.add(p.rstrip("/"))
     return out
 
 
 def kapsar(a, b):
-    """Iki yol ayni dosyaya dokunabilir mi (esit ya da biri digerinin klasoru; basit glob)."""
-    if "*" in a or "*" in b:
-        ka, kb = a.split("*")[0].rstrip("/"), b.split("*")[0].rstrip("/")
-        return ka.startswith(kb) or kb.startswith(ka)
-    return a == b or a.startswith(b + "/") or b.startswith(a + "/")
+    """Iki yol ayni dosyaya dokunabilir mi (esit ya da biri digerinin klasoru; glob fnmatch ile).
+    11.12 (paket117): eski surum glob'u yalniz on ek olarak karsilastiriyordu (data/ma*_tarama.json ~ data/makro_*.json
+    gibi yanlis 'olasi' cakismalar)."""
+    import fnmatch
+    if "*" not in a and "*" not in b:
+        return a == b or a.startswith(b + "/") or b.startswith(a + "/")
+    if fnmatch.fnmatch(b, a) or fnmatch.fnmatch(a, b):
+        return True
+    for g, x in ((a, b), (b, a)):
+        if "*" in g and "*" not in x:
+            sabit = g.split("*")[0]
+            k = sabit.rsplit("/", 1)[0] if "/" in sabit else ""
+            if x == k or k.startswith(x + "/"):                   # x, glob'un klasorunu ya da bir ustunu kapsiyor
+                return True
+            if x.startswith(k + "/"):                              # x glob klasorunun icinde bir alt klasor/dosya
+                ilk = k + "/" + x[len(k) + 1:].split("/")[0]
+                return fnmatch.fnmatch(ilk, g)
+    return False
 
 
 def oku(yol):

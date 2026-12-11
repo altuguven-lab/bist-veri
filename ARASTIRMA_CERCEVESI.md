@@ -88,6 +88,7 @@ Sorun çalışmanın azlığı değil, sorulan sorudur: "Hangi teknik kalıp 3 g
   - Açılış ölçütü: 30 gün içinde bir push çakışması ya da `wf_denetim.py` kesin çakışması olursa geçiş başlar.
   - Yeni iş akışları için kural: tek klasöre ve yalnız kendi çıktılarına yazar, ortak dosyaya yazan iş aynı concurrency grubunda olur.
   - **(11.12 durum notu)** Açılış ölçütü 10.12'de tetiklendi: `wf_denetim.py` 1 kesin çakışma (`data/arsiv/bist_duyuru`, iki iş akışı). Çakışma paket110'da yazıcıları alt klasörlere ayırıp ortak gruba alarak giderildi; bugün kesin çakışma 0. Kural gereği tek yayıncıya geçişin başlayıp başlamayacağı Altuğ'un kararıdır.
+  - **(11.12 karar — Altuğ: aşamalı geçiş)** 1) Denetimin "olası çakışma" bulduğu 28 çift giderildi: geniş `git add data/<klasör>` satırları yalnız betiğin yazdığı dosyalara daraltıldı (12 iş akışı); gerçekten aynı dosyayı yazan iki iş akışı (`data/endeks_kap/liste.json`) aynı gruba alındı; denetimin glob ve döngü okuması düzeltildi. Sonuç: kesin 0, olası 0. 2) Yeni iş akışları commit için ortak `yayinla.sh` adımını dar yollarla kullanır. 3) **Tam geçiş tetikleyicisi:** gerçek bir push reddi (5 denemede başarısız) ya da yeni bir kesin çakışma.
 - **Sonuç meta verisi zorunlu:** Canlı ileri kayıtlarda (P3, P5–P8, portföy kıyası, H10d) ve yeni araştırmalarda zorunlu. Hükmü verilmiş eski H testleri yeniden çalıştırılmadıkça değiştirilmez.
 
 ## Sadeleştirme (02.12 durumu)
