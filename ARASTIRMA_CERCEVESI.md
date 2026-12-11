@@ -68,9 +68,9 @@ Sorun çalışmanın azlığı değil, sorulan sorudur: "Hangi teknik kalıp 3 g
 | 3 | Literatüre dayalı aday sinyaller (A4, A2 ileri) | `ON_KAYIT_ADAY_SINYALLER.md` | 25 dönem |
 | 4 | (09.12b, onaylanınca) Likidite rejimi P1'i iyileştirir mi? | `ON_KAYIT_LIKIDITE.md` | ≥ 120 işlem günü ve ≥ 10 SIKI gün |
 
-**Ek 11.12-Y (TASLAK; `ON_KAYIT_ADAY_TABLOSU.md` onayıyla yürürlüğe girer):** Yuva 5 — **Günlük aday tablosu (gölge ölçüm)**. Yalnız ileri dönem; sinyal, alarm, Telegram, AKSIYON ve Pine üretmez; mevcut katmanları birleştirip ölçer. Kural 1'in yuva sınırına bu ek ile bir istisna yapılır; yuva 5 kapanınca (hüküm ya da kural 6) yeniden açılmaz, sıradaki soru mevcut kurala göre bekler.
+**Ek 11.12-Y (ONAYLANDI; `ON_KAYIT_ADAY_TABLOSU.md` onayıyla yürürlüğe girer):** Yuva 5 — **Günlük aday tablosu (gölge ölçüm)**. Yalnız ileri dönem; sinyal, alarm, Telegram, AKSIYON ve Pine üretmez; mevcut katmanları birleştirip ölçer. Kural 1'in yuva sınırına bu ek ile bir istisna yapılır; yuva 5 kapanınca (hüküm ya da kural 6) yeniden açılmaz, sıradaki soru mevcut kurala göre bekler.
 
-**Ek 11.12-B (TASLAK, İSTEĞE BAĞLI; Altuğ ayrıca "Ek 11.12-B ONAYLANDI" yazarsa yürürlüğe girer):** Kural 7'ye istisna — ADAY_TABLOSU'nun ARAŞTIR / İZLE satırları brifinge **"aday tablosu (gölge, ölçümde; işlem önerisi değildir)"** başlığıyla girebilir. Onaylanmazsa tablo yalnız depoda (`data/aday_tablosu/sonuc.md`) durur ve hüküm GEÇTİ olana kadar brifinge girmez.
+**Ek 11.12-B (ONAYLANDI, İSTEĞE BAĞLI; Altuğ ayrıca "Ek 11.12-B ONAYLANDI" yazarsa yürürlüğe girer):** Kural 7'ye istisna — ADAY_TABLOSU'nun ARAŞTIR / İZLE satırları brifinge **"aday tablosu (gölge, ölçümde; işlem önerisi değildir)"** başlığıyla girebilir. Onaylanmazsa tablo yalnız depoda (`data/aday_tablosu/sonuc.md`) durur ve hüküm GEÇTİ olana kadar brifinge girmez.
 
 ## Sıradaki aday sorular (sırayla; açık soru kapanınca biri açılır)
 
