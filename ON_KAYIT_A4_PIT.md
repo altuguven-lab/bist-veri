@@ -1,6 +1,6 @@
 # Ön kayıt: A4'ün nokta-zaman yeniden ölçümü (A4_PIT)
 
-**Durum: TASLAK 11.12.2026** — Altuğ "TASLAK 11.12.2026" ifadesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Betik (`a4_pit.py`) onaysız çalışmaz.
+**Durum: ONAYLANDI 11.12.2026** — Altuğ "TASLAK 11.12.2026" ifadesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Betik (`a4_pit.py`) onaysız çalışmaz.
 
 Hazırlayan: Claude, 11.12.2026 (paket121). Dayanak: Kurul 11.12 değerlendirmesi (P1) ve kural 13. Gözlem amaçlıdır, tavsiye değildir.
 
