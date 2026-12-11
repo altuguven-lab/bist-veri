@@ -1,0 +1,10 @@
+# Kopru oz testi (risk olayi: kopru -> arsiv bacagi)
+
+Uretim 2026-12-11T16:47 UTC | ilk test gunu 2026-12-11 | 1/1 gun TAM
+
+| Gun | Durum | Eksik olay | T4b fark | Olay | Kabul gecikmesi (sn, en cok) |
+|---|---|---|---|---|---|
+| 2026-12-11 | TAM | - | - | 3 | 57.0 |
+
+Kapsam: kopru kabulu (kayitlariKur), KV, GitHub yazimi ve teslim uzlasmasi. TradingView/Pine bacagi kapsam disidir.
+Kayitlar canli/golge dosyalarina, Telegram'a ve karneye girmez.
