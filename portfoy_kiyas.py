@@ -433,7 +433,15 @@ def calistir(xu, C, O, alarm, kararlar, sektor, bas_tarih, son_tarih=None, plase
             ayr = p2_ayristirma.ayristir(_s.modules[__name__], alarm, C, O, xu, takvim, gf, bas, son, sektor)
         except Exception as e:
             ayr = {"hata": f"{type(e).__name__}: {str(e)[:160]}"}
+    kt_tablo = None
+    try:                             # 11.12 (paket113): karar tablosu (bilgi; hukme girmez)
+        import sys as _s
+        import p2_karar_tablosu
+        kt_tablo = p2_karar_tablosu.tablo(_s.modules[__name__], alarm, C, O, xu, takvim, gf, bas, son, sektor)
+    except Exception as e:           # noqa: BLE001
+        kt_tablo = {"hata": f"{type(e).__name__}: {str(e)[:160]}"}
     return {"hedef_vol": round(hedef, 4), "navs": navs, "islemler": islemler, "plasebo": pl, "ayristirma": ayr, "kapasite": kapasite,
+            "karar_tablosu": kt_tablo,
             "olcu": {k: olcu(v, islem=islemler.get(k)) for k, v in navs.items()}}
 
 
@@ -460,7 +468,7 @@ def main():
                                     eksik=sm.eksik_orani(C))
     A = calistir(xu, C, O, alarm, kararlar, sektor, ASAMA_A_BAS, kt, ayristir=True)
     sonuc["asama_A"] = {"bas": ASAMA_A_BAS, "son": kt, "hedef_vol": A and A["hedef_vol"], "olcu": A and A["olcu"],
-                        "plasebo": A and A["plasebo"],
+                        "plasebo": A and A["plasebo"], "karar_tablosu": A and A.get("karar_tablosu"),
                         "not": "Betimleyici; hukum verilmez (alarm karnesi bu donemi gordu)."}
     B = None
     ek = []
@@ -484,13 +492,14 @@ def main():
         B = calistir(xu, C, O, alarm, kararlar, sektor, (pd.Timestamp(kt) + pd.Timedelta(days=1)).date().isoformat(),
                      secimler=secimler, ek=ek, ayristir=True)
     if B:
-        sonuc["asama_B"] = {"olcu": B["olcu"], "plasebo": B["plasebo"], "kapasite": B.get("kapasite"),
+        sonuc["asama_B"] = {"olcu": B["olcu"], "plasebo": B["plasebo"], "kapasite": B.get("kapasite"), "karar_tablosu": B.get("karar_tablosu"),
                             "hukum": {k: hukum(B["navs"][k], B["navs"]["P1"], B["plasebo"].get(k), None if k[:2] in ("P3", "P5", "P6", "P7", "P8") else len(B["islemler"][k])) for k in ("P2a", "P2b", "P3", "P3_E100", "P5", "P6", "P7", "P8") if k in B["navs"]}}
         pd.DataFrame(B["navs"]).to_csv(f"{CIKTI}/nav.csv")
         pd.concat([v.assign(portfoy=k) for k, v in B["islemler"].items() if len(v)] or [pd.DataFrame()]).to_csv(
             f"{CIKTI}/islemler.csv", index=False)
     else:
-        sonuc["asama_B"] = {"hukum": "BASLAMADI", "not": "kayit tarihi yok ya da ileri donemde islem gunu yok"}
+        sonuc["asama_B"] = {"hukum": "BASLAMADI", "not": "kayit tarihi yok ya da ileri donemde islem gunu yok",
+                            "olgun_seans": 0, "gereken_seans": MIN_GUN_HUKUM, "kayit_tarihi": kt}
         if A:
             pd.DataFrame(A["navs"]).to_csv(f"{CIKTI}/nav.csv")
     json.dump(sonuc, open(f"{CIKTI}/sonuc.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=str)
@@ -506,7 +515,8 @@ def main():
     for ad, X in (("Asama A (gecmis, betimleyici)", A), ("Asama B (ileri, baglayici)", B)):
         L += [f"## {ad}", ""]
         if not X:
-            L += ["- (yok)", ""]
+            L += ([f"- Ileri donem kayit tarihi {kt}; olgun seans 0/{MIN_GUN_HUKUM} (fiyat verisi henuz ileri gune ulasmadi)", ""]
+                  if X is B and kt else ["- (yok)", ""])
             continue
         L += ["| Portfoy | Gun | Toplam % | Yillik % | Vol % | Maks dusus % | CVaR5 % | Getiri/vol | Islem | Isabet % |",
               "|---|---|---|---|---|---|---|---|---|---|"]
@@ -518,6 +528,12 @@ def main():
             L.append(f"- Plasebo {k}: gercek %{v['gercek_toplam_pct']} | plasebo medyan %{v['plasebo_medyan_pct']} "
                      f"(%5-%95: {v['plasebo_p5_pct']} / {v['plasebo_p95_pct']}) | p={v['p']} (n={v['n']})")
         L.append("")
+        kt_x = X.get("karar_tablosu")
+        if kt_x and "hata" not in kt_x:
+            import p2_karar_tablosu
+            L += p2_karar_tablosu.md(kt_x)
+        elif kt_x:
+            L += [f"- Karar tablosu hesaplanamadi: {kt_x['hata']}", ""]
     if B:
         L += ["## Hukum (Asama B)", ""] + [f"- {k}: **{v['hukum']}** {json.dumps({x: y for x, y in v.items() if x != 'hukum'}, ensure_ascii=False)}"
                                           for k, v in sonuc["asama_B"]["hukum"].items()]
