@@ -1,6 +1,6 @@
 # TÜİK haber bültenleri
 
-Üretim: 2026-12-11 08:23 TR · liste: OK · içerik: OK
+Üretim: 2026-12-11 10:14 TR · liste: BOS · içerik: OK
 
 Kaynak: www.tuik.gov.tr ana sayfa bülten listesi ve veriportali.tuik.gov.tr bülten sayfaları (birincil). Salt veri, tavsiye değildir.
 
@@ -12,5 +12,10 @@ Kaynak: www.tuik.gov.tr ana sayfa bülten listesi ve veriportali.tuik.gov.tr bü
 | [İnşaat Maliyet Endeksi](https://veriportali.tuik.gov.tr/tr/press/58207) | Ekim 2026 | 1,84 | 31,91 |  |  | OK |
 | [Sağlık Harcamaları İstatistikleri](https://veriportali.tuik.gov.tr/tr/press/58148) | 2025 |  |  |  |  | ATLANDI |
 | [Türkiye Spor Kültürü Araştırması](https://veriportali.tuik.gov.tr/tr/press/62068) | 2025 |  |  |  |  | ATLANDI |
+
+## Notlar
+
+- Ana sayfa acildi ama bulten karuseli ayristirilamadi (sayfa yapisi degismis olabilir).
+- Liste okunamadi; 2026-12-11T05:23:44.435188+00:00 tarihli son basarili liste gosteriliyor.
 
 Gözlem amaçlıdır, tavsiye değildir.

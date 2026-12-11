@@ -1,5 +1,5 @@
 {
- "tarih": "2026-12-11T05:22:00.483174+00:00",
+ "tarih": "2026-12-11T07:12:20.388763+00:00",
  "kesif": [
   {
    "url": "https://veriportali.tuik.gov.tr/",
@@ -17,31 +17,10 @@
   {
    "url": "https://www.tuik.gov.tr/",
    "durum": 200,
-   "son_url": "https://www.tuik.gov.tr/",
+   "son_url": "https://www.tuik.gov.tr/Direct",
    "tur": "text/html",
-   "boyut": 432037,
-   "baglantilar": [
-    {
-     "url": "https://www.tuik.gov.tr/Kurumsal/Haber_Bulteni_Hazirlama_El_Kitabi",
-     "yazi": "Haber B&#xFC;lteni Haz&#x131;rlama El Kitab&#x131;"
-    },
-    {
-     "url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
-     "yazi": "VER&#x130; YAYIMLAMA TAKV&#x130;M&#x130;"
-    },
-    {
-     "url": "https://www.tuik.gov.tr/Kurumsal/Haber_Bulteni_Hazirlama_El_Kitabi",
-     "yazi": "Haber B&#xFC;lteni Haz&#x131;rlama El Kitab&#x131;"
-    },
-    {
-     "url": "https://biruni.tuik.gov.tr/yayin/views/visitorPages/index.zul",
-     "yazi": "T&#xDC;&#x130;K Yay&#x131;nlar"
-    },
-    {
-     "url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
-     "yazi": "VER&#x130; YAYIMLAMA TAKV&#x130;M&#x130;"
-    }
-   ]
+   "boyut": 5463,
+   "baglantilar": []
   },
   {
    "url": "https://data.tuik.gov.tr/Takvim",
@@ -68,25 +47,17 @@
    "baglantilar": []
   },
   {
-   "url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
-   "durum": 200,
-   "son_url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
-   "tur": "text/html",
-   "boyut": 2897,
-   "baglantilar": []
-  },
-  {
    "url": "https://data.tuik.gov.tr/Takvim",
    "yontem": "playwright",
    "durum": "ACILDI",
    "son_url": "https://veriportali.tuik.gov.tr/Takvim",
-   "metin_karakter": 1856,
+   "metin_karakter": 1810,
    "json_yanit": 5,
    "json_adresleri": [
     "https://veriportali.tuik.gov.tr/config.json",
     "https://giris.tuik.gov.tr/realms/web/.well-known/openid-configuration",
-    "https://veriportali.tuik.gov.tr/api/tr/indicators",
     "https://veriportali.tuik.gov.tr/api/tr/data/autocomplete?text=",
+    "https://veriportali.tuik.gov.tr/api/tr/indicators",
     "https://veriportali.tuik.gov.tr/api/tr/press/latest"
    ],
    "olay": 23
@@ -108,12 +79,12 @@
    "yontem": "playwright",
    "durum": "ACILDI",
    "son_url": "https://takvim.tuik.gov.tr/Home/Index",
-   "metin_karakter": 4604,
+   "metin_karakter": 4573,
    "json_yanit": 5,
    "json_adresleri": [
     "https://takvim.tuik.gov.tr/Home/BilgilendirmeDuyurular?value=1",
-    "https://takvim.tuik.gov.tr/Home/BilgilendirmeDuyurular?value=0",
     "https://takvim.tuik.gov.tr/Home/GetPopUp",
+    "https://takvim.tuik.gov.tr/Home/BilgilendirmeDuyurular?value=0",
     "https://takvim.tuik.gov.tr/Home/GetGostergeler",
     "https://takvim.tuik.gov.tr/Home/GetTuketiciFiyatEndeksiGrafik"
    ],
