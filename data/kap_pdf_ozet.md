@@ -1,11 +1,13 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-11 09:03 TR · durum OK · seçilen 26 · yeni 0 · hata 0
+Üretim: 2026-12-11 12:57 TR · durum OK · seçilen 28 · yeni 2 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 11.12.2026 10:00:09 | AKSEN | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710228) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 11.12.2026 08:51:08 | ZOREN | [Birleşme İşlemlerine İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1710214) | tur=birlesme_bolunme · Şirketimizin 10.12.2026 tarihli Yönetim Kurulu toplantısında; 1. Şirketimizin, Türk Ticaret Kanunu'nun 136 ve devamı maddeleri, Kurumlar Vergisi Kanunu'nun 18, 19 ve 20. maddeleri, Sermaye Piyasası | OK |
 | 10.12.2026 21:13:31 | HEKTS | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710193) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 10.12.2026 20:53:32 | BRSAN | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710188) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 10.12.2026 20:25:22 | ASTOR | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710183) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
@@ -64,5 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 04.12.2026 17:00:44 | OYAKC,SUMAS | [Hak Kullanımı](https://www.kap.org.tr/tr/Bildirim/1706849) | BORSA İSTANBUL A.Ş. [kişi] KAP'ta yayınlanma tarihi ve saati: 04.12.2026 16:59:38 https://www.kap.org.tr/tr/Bildirim/1706849 Yapılan Açıklama Düzeltme mi ? [kişi], SUMAS 07.12.2026 tarihinden itibaren hak kullanımı işlem | OK |
 | 04.12.2026 11:23:23 | TCKRC | [Yeni İş İlişkisi](https://www.kap.org.tr/tr/Bildirim/1706558) | Şirketimiz ile Bulgaristan'da mukim bir firma arasında, yol güvenlik sistemlerinin teslimine ilişkin KDV hariç toplam 28.770.000 EUR bedelli sözleşme imzalanmıştır. Söz konusu sözleşme, daha önce değerlendirme sürecinin  | OK |
 | 03.12.2026 18:41:13 | TTKOM | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1706295) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 03.12.2026 18:37:19 | VESTL | [Finansal Duran Varlık Satışı](https://www.kap.org.tr/tr/Bildirim/1706294) | tur=varlik_alim_satim · 03.11.2026 tarihinde yapılan açıklamamızda Türkiye'nin Otomobili Girişim Grubu Sanayi ve Ticaret A.Ş. ("Togg")'un sermayesinin %23'ünü temsil eden ve Şirketimizin sahibi olduğu 1.665.550.520 adet  | OK |
-| 03.12.2026 18:33:06 | AGHOL | [Finansal Duran Varlık Satışı](https://www.kap.org.tr/tr/Bildirim/1706291) | tur=varlik_alim_satim · 03.11.2026 tarihinde yapılan KAP açıklamamızda Türkiye'nin Otomobili Girişim Grubu Sanayi ve Ticaret A.Ş. ("Togg")'un sermayesinin %23'ünü temsil eden ve Şirketimizin sahibi olduğu 1.665.550.520 a | OK |
