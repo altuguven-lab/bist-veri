@@ -14,7 +14,8 @@ import sys
 
 KAPSAM = [("data/faktor_portfoy/secim_gecmisi*.json", "kayitlar"), ("data/test_portfoyleri/secim_gecmisi_*.json", "kayitlar"),
           ("data/*/deneme_kaydi.json", "denemeler"), ("data/test_portfoyleri/kurul/*.json", None),
-          ("data/oran_golge/hukumler.json", "hukumler")]          # 07.12 (paket84): oran golge hukumleri degismez
+          ("data/oran_golge/hukumler.json", "hukumler"),          # 07.12 (paket84): oran golge hukumleri degismez
+          ("data/aday_tablosu/gunluk/*.json", None)]              # 11.12 (paket126): gunluk aday kaydi ilk committen sonra degismez, silinmez
 
 
 def git(*a):

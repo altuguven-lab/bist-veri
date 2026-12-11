@@ -603,7 +603,9 @@ def main():
             except Exception:                                          # noqa: BLE001
                 ot = None
             onc = " (onay öncesi seans; hükme girmez)" if ot and son.get("gun", "") < ot else ""
-            L += [f"- {son.get('gun')}{onc} (veri kesimi {son.get('veri_kesimi')}): ARAŞTIR {', '.join(son.get('arastir') or []) or '(boş)'} · "
+            if son.get("durum") == "VERI_EKSIK":
+                L.append(f"- {son.get('gun')}: **VERİ EKSİK** ({'; '.join(son.get('eksik') or [])}); bu gün liste yayımlanmaz ve hükme girmez.")
+            L += [] if son.get("durum") == "VERI_EKSIK" else [f"- {son.get('gun')}{onc} (veri kesimi {son.get('veri_kesimi')}): ARAŞTIR {', '.join(son.get('arastir') or []) or '(boş)'} · "
                   f"İZLE {', '.join((son.get('izle') or [])[:8]) or '-'}"]
             cel = [r["kod"] for r in son.get("satirlar", []) if r.get("C") and r.get("skor", 0) >= 2]
             if cel:

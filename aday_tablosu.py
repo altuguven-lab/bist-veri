@@ -1,26 +1,28 @@
 #!/usr/bin/env python3
 """
-GUNLUK ADAY TABLOSU - GOLGE OLCUM (11.12.2026, paket124; dis kurul onerisi). ON KAYIT: ON_KAYIT_ADAY_TABLOSU.md
-(ONAYLANDI degilse calismaz). SALT OLCUM: emir, Telegram, AKSIYON, Pine yok. Brifinge baglanmasi ayri karara bagli (kural 7).
-TAVSIYE DEGILDIR.
+GUNLUK ADAY TABLOSU - GOLGE OLCUM (11.12.2026, paket124; 11.12b paket126 dis kurul duzeltmeleri, ileri veri GORULMEDEN).
+ON KAYIT: ON_KAYIT_ADAY_TABLOSU.md (+ Degisiklik 1). SALT OLCUM: emir, Telegram, AKSIYON, Pine yok. TAVSIYE DEGILDIR.
 
-Her is gunu kapanistan sonra, o gunun BIST 100 uyeleri icin uc BAGIMSIZ bilesen (ayni fiyat hareketinden turetilen olculer TEK oy):
-  F (fiyat)  : 20 seanslik getiri, evren esit agirlikli getirisine gore ust %20'de (RS20; RS, KGS, kirilim ayri oy SAYILMAZ)
-  T (temel)  : P3 faktor sepetinde (data/faktor_portfoy/secim.json "secilen") YA DA H6 son dondurulmus G1/G2 listesinde
-  A (alarm)  : o gun canli V163 akisinda giris karari (ADAY AL / AL / TEYITLI AL / ERKEN AL)
-  C (celiski): o gun canli akista risk/cikis sinyali (IC_STOP, ACIL_CIK, POZ_AZALT, CIK) -> ARASTIR olamaz
-  SPK        : data/spk_tedbir/suzgec.json gercek_para_haric listesinde -> ELENDI
-Durum: ARASTIR = F+T+A >= 2 ve C yok ve SPK temiz; ilk 3 (skor, sonra RS20). IZLE = skor >= 2 ama C var ya da ilk 3 disi.
-       ELENDI = digerleri (neden kodlu). Bos aday listesi gecerli ciktidir.
-Kayit: data/aday_tablosu/gunluk/<gun>.json DEGISMEZ (varsa yeniden yazilmaz). Fiyat: data/arsiv/gunluk (BIST resmi gunluk arsivi).
-Olcum (T+10): ARASTIR adaylarinin gun d kapanisindan d+10 kapanisina getirisi - maliyet %0,25 - ESLESMIS KONTROL
-       (ayni sektor, aday olmayan, 20 gunluk ortalama TL hacmi en yakin uye). Ayrica en kotu ara getiri (olumsuz hareket).
-Plasebo: her gun aday sayisi kadar rastgele uye (1000 tekrar, tohum 20261211); p = plasebo ortalamasi >= gercek orani.
-Hukum: ON_KAYIT'ta.
+Her is gunu, o gunun BIST 100 uyeleri icin uc bilesen (ayni fiyat hareketinden turetilen olculer TEK oy):
+  F (fiyat)  : 20 seanslik getiri, evren esit agirlikli getirisine gore ust %20'de
+  T (temel)  : P3 faktor sepetinde YA DA H6 dondurulmus G1/G2 listesinde - yalniz o gun BILINEN surum (nokta-zaman)
+  A (alarm)  : o seansta canli V163 akisinda GIRIS TURU sinyal (portfoy_kiyas.GIRIS) ve karar AL/ADAY AL/ERKEN AL.
+               Seans eventId'deki bar zamanindan alinir; TASIMA, SEKTOR_ROTASYONU, GUNLUK_OZET, IC_STOP vb. A vermez.
+  C (celiski): o seansta canli akista ACIL_CIK, POZ_AZALT, IC_STOP ya da CIK -> ARASTIR olamaz
+  SPK        : o gunun SPK suzgeci "gercek para haric" listesinde -> ELENDI
+Durum: ARASTIR = F+T+A >= 2, C yok, SPK temiz; ilk 3 (skor, sonra RS20). IZLE = skor >= 2 ama C var ya da ilk 3 disi.
+       ELENDI = digerleri (neden kodlu). Bos liste gecerli ciktidir. Kritik kaynak eksik/uyumsuzsa gun VERI_EKSIK (ayri sayilir).
+Kayit: data/aday_tablosu/gunluk/<gun>.json DEGISMEZ (CI: kayit_butunluk.py). Tum evren satiri, kaynak tarihleri ve parmak izleri.
+Olcum (bagliyici, Degisiklik 1): GERCEKLESEBILIR - aday ve eslesmis kontrol d+1 ACILIS -> d+10 KAPANIS (10 seans), - %0,25.
+       Bilgi: kapanistan kapanisa (d -> d+10) "tahmin kalitesi". Eslesmis kontrol: ayni sektor, aday olmayan, uygun, 20 gunluk
+       ortalama TL hacmi en yakin uye. T+10 fiyati olmayanlar iki tarafta ayni kuralla dislanir ve sayilir.
+Belirsizlik: Newey-West t (gecikme 9, ortusen 10 seanslik pencereler), gun bloklu bootstrap %95. Plasebo: ayni uygun havuzdan
+       ayni sayida rastgele (SPK ve celiski vetolari uygulanmis), ayni dislama kurali; 1000 tekrar, tohum 20261211.
 """
 import datetime as dt
 import glob
 import gzip
+import hashlib
 import json
 import os
 import re
@@ -32,12 +34,18 @@ ON_KAYIT = "ON_KAYIT_ADAY_TABLOSU.md"
 UYELIK = "data/arsiv/endeks_uyelik_geri/bist100.json"
 ARSIV = "data/arsiv/gunluk"
 HARITA = "data/arsiv/endeks_agirlik/sektor_resmi/harita.json"
+CANLI = ["data/tv_alerts_latest.json"]
+CANLI_AY = "data/arsiv/tv_alerts_{ay}.json"
+P3_YOL, H6_YOL, SPK_YOL = "data/faktor_portfoy/secim.json", "data/h6/golge.json", "data/spk_tedbir/suzgec.json"
 CIKTI = "data/aday_tablosu"
-GIRIS = {"ADAY AL", "AL", "TEYITLI AL", "ERKEN AL"}
-RISK = {"IC_STOP", "ACIL_CIK", "POZ_AZALT", "CIK"}
+GIRIS_TUR = {"P1_KALITELI_AL", "P1_AL", "P2_ERKEN_AL", "P2_DIP_DONUS", "P2_DESTEK_DONUS", "P2_ADAY", "P3_SKOR_AL"}   # = portfoy_kiyas.GIRIS
+AL_KARAR = {"AL", "ADAY AL", "ERKEN AL", "TEYITLI AL"}
+RISK = {"ACIL_CIK", "POZ_AZALT", "IC_STOP", "CIK"}
 RS_GUN, H, MALIYET, ILK_N, DILIM = 20, 10, 0.25, 3, 0.20
-SIM, TOHUM = 1000, 20261211
+SIM, TOHUM, BOOT = 1000, 20261211, 2000
 MIN_GUN_HUKUM = 60
+MIN_OZET_KAPSAMA = 20          # canli GUNLUK_OZET gonderen sembol sayisi (32 kurulu); altinda alarm verisi eksik sayilir
+SPK_MAKS_GECIKME_GUN = 3       # SPK snapshot'i seanstan bu kadar takvim gunu sonrasina kadar kabul (daha gec = ileriye bakis)
 
 
 def onayli(yol=None):
@@ -45,68 +53,118 @@ def onayli(yol=None):
     return os.path.exists(yol) and re.search(r"ONAYLANDI\s+\d{2}\.\d{2}\.\d{4}", open(yol, encoding="utf-8").read()) is not None
 
 
+def onay_tarihi(yol=None):
+    yol = yol or ON_KAYIT
+    m = re.search(r"ONAYLANDI\s+(\d{2})\.(\d{2})\.(\d{4})", open(yol, encoding="utf-8").read()) if os.path.exists(yol) else None
+    return f"{m.group(3)}-{m.group(2)}-{m.group(1)}" if m else None
+
+
 def ceyrek(g):
     return f"{g[:4]}Q{(int(g[5:7]) - 1) // 3 + 1}"
 
 
+def iz(yol):
+    try:
+        return hashlib.sha256(open(yol, "rb").read()).hexdigest()[:12]
+    except Exception:                                                  # noqa: BLE001
+        return None
+
+
 def gunluk_seri(son_n=None):
-    """{gun: {kod: (kapanis, hacim)}} - BIST resmi gunluk arsiv (acilis, yuksek, dusuk, kapanis, hacim)."""
+    """{gun: {kod: (acilis, kapanis, hacim)}} - BIST resmi gunluk arsiv."""
     out = {}
     for f in sorted(glob.glob(f"{ARSIV}/*/*/*.json.gz"))[-(son_n or 10 ** 6):]:
         try:
             d = json.load(gzip.open(f))
-            out[d.get("tarih") or "-".join(f.split("/")[-3:]).replace(".json.gz", "")] = \
-                {k: (float(v[3]), float(v[4])) for k, v in d["veri"].items() if v and v[3]}
+            gun = d.get("tarih") or "-".join(f.split("/")[-3:]).replace(".json.gz", "")
+            out[gun] = {k: (float(v[0] or 0), float(v[3]), float(v[4] or 0)) for k, v in d["veri"].items() if v and v[3]}
         except Exception:                                              # noqa: BLE001
             continue
     return dict(sorted(out.items()))
 
 
-def canli_gun(gun, yollar=("data/tv_alerts_latest.json",)):
-    giris, risk = set(), set()
+def seans(x):
+    """Kaydin seansi: eventId'deki bar zamani (son alan), yoksa bar_kapanis_utc, yoksa zaman_utc."""
+    e = str(x.get("eventId") or "")
+    m = re.search(r"(\d{4}-\d{2}-\d{2})T\d{2}:\d{2}", e.split("|")[-1]) if "|" in e else None
+    if m:
+        return m.group(1)
+    return str(x.get("bar_kapanis_utc") or x.get("zaman_utc") or "")[:10]
+
+
+def canli_kayitlar(gun):
+    yollar = CANLI + [CANLI_AY.format(ay=gun[:7].replace("-", "_"))]
+    out, var = {}, []
     for y in yollar:
         try:
-            for x in json.load(open(y, encoding="utf-8")).get("sinyal_gecmisi", []):
-                if str(x.get("zaman_utc", ""))[:10] != gun:
-                    continue
-                if x.get("sinyal") in RISK:
-                    risk.add(x.get("sembol"))
-                elif x.get("karar") in GIRIS:
-                    giris.add(x.get("sembol"))
+            d = json.load(open(y, encoding="utf-8"))
+            var.append(y)
         except Exception:                                              # noqa: BLE001
             continue
-    return giris, risk
+        for x in d.get("sinyal_gecmisi") or d.get("sinyaller") or []:
+            if seans(x) == gun and not re.search(r"golge|test", str(x.get("schemaVersion", "")), re.I):
+                out[x.get("eventId") or json.dumps(x, sort_keys=True)] = x
+    return list(out.values()), var
 
 
-def temel_kume():
-    t = set()
+def alarm_bilesenleri(kayit):
+    giris = {x.get("sembol") for x in kayit if x.get("sinyal") in GIRIS_TUR and x.get("karar") in AL_KARAR}
+    risk = {x.get("sembol") for x in kayit if x.get("sinyal") in RISK}
+    ozet = {x.get("sembol") for x in kayit if x.get("sinyal") == "GUNLUK_OZET"}
+    return giris, risk, ozet
+
+
+def temel_kume(gun):
+    """Yalniz o gun BILINEN temel listeler. Donus: (kume, kaynak bilgisi, eksik nedenleri)."""
+    t, bilgi, eksik = set(), {}, []
     try:
-        t |= set(json.load(open("data/faktor_portfoy/secim.json", encoding="utf-8")).get("secilen") or [])
+        p3 = json.load(open(P3_YOL, encoding="utf-8"))
+        uret = str(p3.get("uretim_utc", ""))[:10]
+        bilgi["P3"] = {"uretim": uret, "fiyat_tarihi": p3.get("fiyat_tarihi"), "iz": iz(P3_YOL)}
+        if uret and uret <= gun:
+            t |= set(p3.get("secilen") or [])
+        else:
+            eksik.append(f"P3 secimi seanstan sonra uretilmis ({uret})")
     except Exception:                                                  # noqa: BLE001
-        pass
+        eksik.append("P3 okunamadi")
     try:
-        h = json.load(open("data/h6/golge.json", encoding="utf-8"))
-        a = h["aylar"][sorted(h["aylar"])[-1]]
-        t |= set(a.get("G1") or []) | set(a.get("G2") or [])
+        h = json.load(open(H6_YOL, encoding="utf-8"))
+        aylar = [a for a in sorted(h["aylar"]) if str(h["aylar"][a].get("dondurma_utc", ""))[:10] <= gun]
+        if aylar:
+            a = h["aylar"][aylar[-1]]
+            t |= set(a.get("G1") or []) | set(a.get("G2") or [])
+            bilgi["H6"] = {"ay": aylar[-1], "dondurma": str(a.get("dondurma_utc", ""))[:16], "iz": iz(H6_YOL)}
+        else:
+            eksik.append("H6: seans gunu bilinen dondurulmus liste yok")
     except Exception:                                                  # noqa: BLE001
-        pass
-    return t
+        eksik.append("H6 okunamadi")
+    return t, bilgi, eksik
 
 
-def spk_haric():
+def spk_haric(gun):
     try:
-        return set(json.load(open("data/spk_tedbir/suzgec.json", encoding="utf-8")).get("gercek_para_haric") or [])
+        d = json.load(open(SPK_YOL, encoding="utf-8"))
     except Exception:                                                  # noqa: BLE001
-        return set()
+        return set(), {}, ["SPK suzgeci okunamadi"]
+    tarih = str(d.get("tarih") or d.get("uretim_utc", ""))[:10]
+    bilgi = {"tarih": tarih, "iz": iz(SPK_YOL)}
+    try:
+        fark = (dt.date.fromisoformat(tarih) - dt.date.fromisoformat(gun)).days
+    except ValueError:
+        return set(), bilgi, ["SPK suzgec tarihi okunamadi"]
+    if fark > SPK_MAKS_GECIKME_GUN:
+        return set(), bilgi, [f"SPK snapshot seanstan {fark} gun sonra (ileriye bakis)"]
+    if fark < -7:
+        return set(), bilgi, [f"SPK snapshot bayat ({-fark} gun)"]
+    return set(d.get("gercek_para_haric") or []), bilgi, []
 
 
 def tablo(gun, seri, uyeler, temel, giris, risk, spk):
     gunler = list(seri)
     if gun not in seri or gunler.index(gun) < RS_GUN:
         return None
-    once = seri[gunler[gunler.index(gun) - RS_GUN]]
-    bugun = seri[gun]
-    rs = {k: bugun[k][0] / once[k][0] - 1 for k in uyeler if k in bugun and k in once and once[k][0] > 0}
+    once, bugun = seri[gunler[gunler.index(gun) - RS_GUN]], seri[gun]
+    rs = {k: bugun[k][1] / once[k][1] - 1 for k in uyeler if k in bugun and k in once and once[k][1] > 0}
     if len(rs) < 30:
         return None
     ev = float(np.mean(list(rs.values())))
@@ -116,77 +174,119 @@ def tablo(gun, seri, uyeler, temel, giris, risk, spk):
     for k in sira:
         F, T, A, C = int(k in ust), int(k in temel), int(k in giris), int(k in risk)
         skor = F + T + A
-        neden = []
-        if k in spk:
-            neden.append("SPK")
-        if skor < 2:
-            neden.append("SKOR<2")
-        if C:
-            neden.append("CELISKI")
+        neden = (["SPK"] if k in spk else []) + (["SKOR<2"] if skor < 2 else []) + (["CELISKI"] if C else [])
         satir.append({"kod": k, "F": F, "T": T, "A": A, "C": C, "skor": skor, "rs20_puan": round((rs[k] - ev) * 100, 2),
-                      "neden": neden})
-    uygun = [r for r in satir if not r["neden"]]
-    uygun.sort(key=lambda r: (-r["skor"], -r["rs20_puan"]))
-    arastir = {r["kod"] for r in uygun[:ILK_N]}
+                      "neden": neden, "kombinasyon": "+".join(b for b, v in (("F", F), ("T", T), ("A", A)) if v) or "-"})
+    uygun = sorted([r for r in satir if not r["neden"]], key=lambda r: (-r["skor"], -r["rs20_puan"]))
+    arastir = [r["kod"] for r in uygun[:ILK_N]]
     for r in satir:
         r["durum"] = "ARASTIR" if r["kod"] in arastir else ("IZLE" if r["skor"] >= 2 and "SPK" not in r["neden"] else "ELENDI")
         if r["durum"] == "IZLE" and not r["neden"]:
             r["neden"] = ["ILK3_DISI"]
-    return {"gun": gun, "veri_kesimi": gun, "uye": len(rs), "arastir": [r["kod"] for r in uygun[:ILK_N]],
-            "izle": [r["kod"] for r in satir if r["durum"] == "IZLE"],
-            "satirlar": [r for r in satir if r["durum"] != "ELENDI" or r["skor"] >= 2 or r["C"]]}
+    return {"gun": gun, "veri_kesimi": gun, "uye": len(rs), "fiyatsiz_uye": sorted(set(uyeler) - set(rs)), "arastir": arastir,
+            "izle": [r["kod"] for r in satir if r["durum"] == "IZLE"], "satirlar": satir}     # TUM evren saklanir
 
 
-def eslesmis(kod, gun, seri, uyeler, sektor, haric):
-    gunler = list(seri)
-    i = gunler.index(gun)
-    pencere = gunler[max(0, i - 19):i + 1]
+def uygun_havuz(k):
+    """Plasebo ve kontrol icin o gun uygun (SPK ve celiski vetosu yok) uyeler."""
+    return [r["kod"] for r in k.get("satirlar", []) if "SPK" not in r["neden"] and not r.get("C")]
 
-    def adv(k):
-        x = [seri[g][k][0] * seri[g][k][1] for g in pencere if k in seri[g]]
-        return float(np.mean(x)) if x else None
-    a = adv(kod)
+
+_ADV = {}
+
+
+def adv_gun(seri, gunler, i):
+    """i gunu icin tum uyelerin 20 gunluk ortalama TL hacmi (onbellekli; plasebo hizi icin)."""
+    a = (id(seri), i)
+    if a not in _ADV:
+        top = {}
+        for g in gunler[max(0, i - 19):i + 1]:
+            for k, v in seri[g].items():
+                top.setdefault(k, []).append(v[1] * v[2])
+        _ADV[a] = {k: float(np.mean(x)) for k, x in top.items() if np.mean(x) > 0}
+    return _ADV[a]
+
+
+def adv(seri, gunler, i, kod):
+    return adv_gun(seri, gunler, i).get(kod)
+
+
+def eslesmis(kod, i, seri, gunler, havuz, sektor, haric):
+    d = adv_gun(seri, gunler, i)
+    a = d.get(kod)
     if a is None:
         return None
-    aday = [k for k in uyeler if k not in haric and sektor.get(k) == sektor.get(kod) and adv(k)] or \
-           [k for k in uyeler if k not in haric and adv(k)]
-    return min(aday, key=lambda k: abs(np.log(adv(k) / a))) if aday else None
+    adaylar = [k for k in havuz if k not in haric and k in d]
+    ayni = [k for k in adaylar if sektor.get(k) == sektor.get(kod)] or adaylar
+    return min(ayni, key=lambda k: abs(np.log(d[k] / a))) if ayni else None
 
 
-def onay_tarihi(yol=None):
-    m = re.search(r"ONAYLANDI\s+(\d{2})\.(\d{2})\.(\d{4})", open(yol or ON_KAYIT, encoding="utf-8").read()) if os.path.exists(yol or ON_KAYIT) else None
-    return f"{m.group(3)}-{m.group(2)}-{m.group(1)}" if m else None
+def getiri(seri, gunler, i, kod, gercek):
+    """gercek: d+1 acilis -> d+10 kapanis; degilse d kapanis -> d+10 kapanis. Fiyat yoksa None."""
+    son = gunler[i + H]
+    if kod not in seri[son]:
+        return None
+    if gercek:
+        g1 = gunler[i + 1]
+        if kod not in seri[g1] or seri[g1][kod][0] <= 0:
+            return None
+        return seri[son][kod][1] / seri[g1][kod][0] - 1
+    return seri[son][kod][1] / seri[gunler[i]][kod][1] - 1 if kod in seri[gunler[i]] else None
 
 
-def olc(kayitlar, seri, uyeler_gun, sektor, rng=None, bas=None):
-    """bas: ileri donem baslangici (onay gunu). Onaydan ONCEKI seans kayitlari hukme girmez (ilk kosu 10.12'yi yazdi)."""
+def gun_farki(secim, i, seri, gunler, havuz, sektor, gercek):
+    f, dislanan = [], 0
+    for kod in secim:
+        kon = eslesmis(kod, i, seri, gunler, havuz, sektor, set(secim))
+        r = getiri(seri, gunler, i, kod, gercek)
+        rk = getiri(seri, gunler, i, kon, gercek) if kon else None
+        if r is None or rk is None:
+            dislanan += 1
+            continue
+        f.append((r - rk) * 100 - MALIYET)
+    return f, dislanan
+
+
+def olc(kayitlar, seri, sektor, bas=None):
     gunler = list(seri)
     satir = []
     for gun, k in sorted(kayitlar.items()):
-        if gun not in seri or not k.get("arastir") or (bas and gun < bas):
+        if gun not in seri or k.get("durum") == "VERI_EKSIK" or not k.get("arastir") or (bas and gun < bas):
             continue
         i = gunler.index(gun)
         if i + H >= len(gunler):
             continue
-        son = gunler[i + H]
-        uy = uyeler_gun(gun)
-        farklar, kotu = [], []
-        for kod in k["arastir"]:
-            kon = eslesmis(kod, gun, seri, uy, sektor, set(k["arastir"]))
-            if not kon or kod not in seri[son] or kon not in seri[son]:
-                continue
-            r = seri[son][kod][0] / seri[gun][kod][0] - 1
-            rk = seri[son][kon][0] / seri[gun][kon][0] - 1
-            farklar.append((r - rk) * 100 - MALIYET)
-            yol = [seri[g][kod][0] / seri[gun][kod][0] - 1 for g in gunler[i + 1:i + H + 1] if kod in seri[g]]
-            kotu.append(min(yol) * 100 if yol else None)
-        if farklar:
-            satir.append({"gun": gun, "fark_pct": float(np.mean(farklar)), "aday": len(farklar),
-                          "en_kotu_ara_pct": float(np.nanmin([x for x in kotu if x is not None])) if any(x is not None for x in kotu) else None})
+        havuz = uygun_havuz(k)
+        fg, dg = gun_farki(k["arastir"], i, seri, gunler, havuz, sektor, True)
+        fk, _ = gun_farki(k["arastir"], i, seri, gunler, havuz, sektor, False)
+        if fg:
+            kmb = {r["kod"]: r["kombinasyon"] for r in k["satirlar"] if r["kod"] in k["arastir"]}
+            satir.append({"gun": gun, "fark_pct": float(np.mean(fg)), "kapanis_fark_pct": float(np.mean(fk)) if fk else None,
+                          "aday": len(fg), "dislanan_t10": dg, "kodlar": k["arastir"], "kombinasyon": kmb})
     return satir
 
 
-def plasebo(satir, kayitlar, seri, uyeler_gun, sektor, gercek, n=SIM):
+def nw_t(x, lag=H - 1):
+    x = np.asarray(x, dtype=float)
+    n = len(x)
+    if n < lag + 5:
+        return None
+    e = x - x.mean()
+    var = (e @ e) / n + sum(2 * (1 - l / (lag + 1)) * (e[l:] @ e[:-l]) / n for l in range(1, lag + 1))
+    return float(x.mean() / np.sqrt(var / n)) if var > 0 else None
+
+
+def blok_bootstrap(x, blok=H, n=BOOT):
+    x = np.asarray(x, dtype=float)
+    if len(x) < 2 * blok:
+        return None
+    rng = np.random.default_rng(TOHUM + 7)
+    k = int(np.ceil(len(x) / blok))
+    ort = [np.mean(np.concatenate([x[s:s + blok] for s in rng.integers(0, len(x) - blok + 1, k)])[:len(x)]) for _ in range(n)]
+    return [round(float(np.percentile(ort, 2.5)), 3), round(float(np.percentile(ort, 97.5)), 3)]
+
+
+def plasebo(satir, kayitlar, seri, sektor, gercek, n=SIM):
     if not satir or gercek is None:
         return None
     rng = np.random.default_rng(TOHUM)
@@ -195,20 +295,69 @@ def plasebo(satir, kayitlar, seri, uyeler_gun, sektor, gercek, n=SIM):
     for _ in range(n):
         top = []
         for s in satir:
-            gun = s["gun"]
-            i = gunler.index(gun)
-            son = gunler[i + H]
-            uy = [k for k in uyeler_gun(gun) if k in seri[gun] and k in seri[son]]
-            sec = list(rng.choice(uy, size=min(s["aday"], len(uy)), replace=False))
-            fk = []
-            for kod in sec:
-                kon = eslesmis(kod, gun, seri, uy, sektor, set(sec))
-                if kon and kon in seri[son]:
-                    fk.append((seri[son][kod][0] / seri[gun][kod][0] - seri[son][kon][0] / seri[gun][kon][0]) * 100 - MALIYET)
-            if fk:
-                top.append(np.mean(fk))
+            i = gunler.index(s["gun"])
+            havuz = uygun_havuz(kayitlar[s["gun"]])
+            sec = list(rng.choice(havuz, size=min(len(s["kodlar"]), len(havuz)), replace=False))
+            f, _ = gun_farki(sec, i, seri, gunler, havuz, sektor, True)
+            if f:
+                top.append(np.mean(f))
         say += float(np.mean(top)) >= gercek if top else 0
     return round(say / n, 4)
+
+
+def tekrar_orani(satir):
+    son, tekrar, toplam = {}, 0, 0
+    for j, s in enumerate(satir):
+        for kod in s["kodlar"]:
+            toplam += 1
+            if kod in son and j - son[kod] < H:
+                tekrar += 1
+            son[kod] = j
+    return round(tekrar / toplam, 3) if toplam else None
+
+
+def kayit_kur(gun, seri, uyeler):
+    kayit_alarm, kaynaklar = canli_kayitlar(gun)
+    giris, risk, ozet = alarm_bilesenleri(kayit_alarm)
+    temel, tbilgi, teksik = temel_kume(gun)
+    spk, sbilgi, seksik = spk_haric(gun)
+    eksik = teksik + seksik
+    if len(ozet) < MIN_OZET_KAPSAMA:
+        eksik.append(f"canli alarm kapsamasi dusuk: {len(ozet)} sembol GUNLUK_OZET (< {MIN_OZET_KAPSAMA})")
+    t = tablo(gun, seri, uyeler, temel, giris, risk, spk)
+    if t is None:
+        eksik.append("fiyat verisi yetersiz")
+        t = {"gun": gun, "veri_kesimi": gun, "arastir": [], "izle": [], "satirlar": []}
+    fyol = f"{ARSIV}/{gun[:4]}/{gun[5:7]}/{gun[8:]}.json.gz"
+    t.update({"durum": "VERI_EKSIK" if eksik else "TAMAM", "eksik": eksik,
+              "kaynak": {"fiyat": {"gun": gun, "dosya": fyol, "iz": iz(fyol)},
+                         "alarm": {"dosyalar": kaynaklar, "iz": {y: iz(y) for y in kaynaklar}, "kayit": len(kayit_alarm),
+                                   "ozet_sembol": len(ozet), "giris_turleri": sorted(GIRIS_TUR)},
+                         "temel": tbilgi, "spk": sbilgi, "uyelik_iz": iz(UYELIK)}})
+    if eksik:
+        t["arastir_veri_eksik_olmasaydi"] = t.pop("arastir")          # bilgi; hukme girmez
+        t["arastir"] = []
+    return t
+
+
+def ozet_kur(kayit, s, bas, p, simdi):
+    x = [r["fark_pct"] for r in s]
+    ort = float(np.mean(x)) if x else None
+    t_ = nw_t(x)
+    hk = "BEKLIYOR" if len(s) < MIN_GUN_HUKUM else ("GECTI" if ort > 0 and (t_ or 0) >= 2 and p is not None and p < 0.05 else
+                                                   "TERS" if (t_ or 0) <= -2 else "KENAR_YOK")
+    ileri = {g: k for g, k in kayit.items() if not bas or g >= bas}
+    kmb = sorted({kb for r in s for kb in r["kombinasyon"].values()})
+    kf = [r["kapanis_fark_pct"] for r in s if r["kapanis_fark_pct"] is not None]
+    return {"uretim_utc": simdi.strftime("%Y-%m-%dT%H:%M"), "kayit_gunu": len(ileri),
+            "veri_eksik_gunu": sum(k.get("durum") == "VERI_EKSIK" for k in ileri.values()),
+            "temiz_bos_liste_gunu": sum(k.get("durum") != "VERI_EKSIK" and not k.get("arastir") for k in ileri.values()),
+            "olculen_gun": len(s), "gereken_gun": MIN_GUN_HUKUM, "olcum": "gerceklesebilir (d+1 acilis -> d+10 kapanis)",
+            "ort_fark_pct": round(ort, 3) if ort is not None else None, "nw_t": round(t_, 2) if t_ is not None else None,
+            "bootstrap95": blok_bootstrap(x), "plasebo_p": p, "hukum": hk,
+            "bilgi_kapanis_kapanis_ort_pct": round(float(np.mean(kf)), 3) if kf else None,
+            "t10_dislanan": sum(r["dislanan_t10"] for r in s), "tekrar_orani": tekrar_orani(s),
+            "kombinasyon": {kb: round(float(np.mean([r["fark_pct"] for r in s if kb in r["kombinasyon"].values()])), 3) for kb in kmb}}
 
 
 def main():
@@ -217,57 +366,47 @@ def main():
         return 0
     u = json.load(open(UYELIK, encoding="utf-8"))
     sektor = {k: v["sektor"] for k, v in json.load(open(HARITA, encoding="utf-8"))["harita"].items()}
-
-    def uyeler_gun(g):
-        return u["donemler"].get(ceyrek(g), {}).get("uyeler", [])
     seri = gunluk_seri(son_n=260)
     os.makedirs(f"{CIKTI}/gunluk", exist_ok=True)
     simdi = dt.datetime.now(dt.timezone.utc)
-    # yalniz TAMAMLANMIS seans: bugunun arsivi 15:30 UTC (18:30 TSI) oncesi gun ici olabilir
     tamam = [g for g in seri if g < simdi.date().isoformat() or simdi.hour * 60 + simdi.minute >= 15 * 60 + 30]
     gun = max(tamam) if tamam else None
     if gun:
         yol = f"{CIKTI}/gunluk/{gun}.json"
         if not os.path.exists(yol):                                    # DEGISMEZ: bir gun bir kez yazilir
-            giris, risk = canli_gun(gun)
-            t = tablo(gun, seri, uyeler_gun(gun), temel_kume(), giris, risk, spk_haric())
-            if t:
-                t["uretim_utc"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M")
-                json.dump(t, open(yol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            t = kayit_kur(gun, seri, u["donemler"].get(ceyrek(gun), {}).get("uyeler", []))
+            t["uretim_utc"] = simdi.strftime("%Y-%m-%dT%H:%M")
+            json.dump(t, open(yol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     kayit = {os.path.basename(f)[:10]: json.load(open(f, encoding="utf-8")) for f in sorted(glob.glob(f"{CIKTI}/gunluk/*.json"))}
-    s = olc(kayit, seri, uyeler_gun, sektor, bas=onay_tarihi())
-    x = np.array([r["fark_pct"] for r in s])
-    ort = float(x.mean()) if len(x) else None
-    t_ = float(x.mean() / (x.std(ddof=1) / np.sqrt(len(x)))) if len(x) > 2 and x.std(ddof=1) > 0 else None
-    p = plasebo(s, kayit, seri, uyeler_gun, sektor, ort) if len(s) >= 10 else None
-    hk = "BEKLIYOR" if len(s) < MIN_GUN_HUKUM else ("GECTI" if (t_ or 0) >= 2 and p is not None and p < 0.05 else
-                                                   "TERS" if (t_ or 0) <= -2 else "KENAR_YOK")
-    bos = sum(1 for g, k in kayit.items() if not k.get("arastir") and g >= (onay_tarihi() or ""))
-    alt = np.array([r["fark_pct"] for r in s[::H]])                  # ortusmeyen alt orneklem (bilgi)
-    alt_t = float(alt.mean() / (alt.std(ddof=1) / np.sqrt(len(alt)))) if len(alt) > 2 and alt.std(ddof=1) > 0 else None
-    ozet = {"uretim_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M"), "kayit_gunu": len(kayit), "bos_liste_gunu": bos,
-            "olculen_gun": len(s), "gereken_gun": MIN_GUN_HUKUM, "ort_fark_pct": round(ort, 3) if ort is not None else None,
-            "t": round(t_, 2) if t_ is not None else None, "plasebo_p": p, "hukum": hk,
-            "ortusmeyen_n": int(len(alt)), "ortusmeyen_t": round(alt_t, 2) if alt_t is not None else None,
-            "en_kotu_ara_medyan_pct": round(float(np.median([r["en_kotu_ara_pct"] for r in s if r["en_kotu_ara_pct"] is not None])), 2) if s else None}
+    bas = onay_tarihi()
+    s = olc(kayit, seri, sektor, bas=bas)
+    ort = float(np.mean([r["fark_pct"] for r in s])) if s else None
+    p = plasebo(s, kayit, seri, sektor, ort) if len(s) >= 10 else None
+    ozet = ozet_kur(kayit, s, bas, p, simdi)
+    hk = ozet["hukum"]
     json.dump({"ozet": ozet, "olcum": s}, open(f"{CIKTI}/sonuc.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     son = kayit.get(gun) if gun else None
     L = ["# Gunluk aday tablosu (golge olcum; tavsiye degildir)", "",
-         f"Uretim {ozet['uretim_utc']} UTC | kayit {len(kayit)} gun (bos liste {bos}) | olculen {len(s)}/{MIN_GUN_HUKUM} | "
-         f"ort. fark {ozet['ort_fark_pct']} | t {ozet['t']} | plasebo p {p} | **{hk}**", ""]
+         f"Uretim {ozet['uretim_utc']} UTC | ileri kayit {ozet['kayit_gunu']} gun (veri eksik {ozet['veri_eksik_gunu']}, temiz bos liste "
+         f"{ozet['temiz_bos_liste_gunu']}) | olculen {len(s)}/{MIN_GUN_HUKUM} | ort. fark {ozet['ort_fark_pct']} | NW t {ozet['nw_t']} | "
+         f"bootstrap {ozet['bootstrap95']} | plasebo p {p} | **{hk}**", "",
+         f"Bagliyici olcum: {ozet['olcum']}. Bilgi: kapanistan kapanisa {ozet['bilgi_kapanis_kapanis_ort_pct']}; kombinasyon kirilimi "
+         f"{ozet['kombinasyon'] or '-'}; tekrar orani {ozet['tekrar_orani']}; T+10 fiyati olmadigi icin dislanan {ozet['t10_dislanan']}.", ""]
     if son:
-        L += [f"## {son['gun']} (veri kesimi {son['veri_kesimi']}, {son['uye']} uye)", "",
-              f"- ARASTIR: {', '.join(son['arastir']) or '(bos)'}", f"- IZLE: {', '.join(son['izle']) or '-'}", "",
+        onc = " (onay oncesi seans; hukme girmez)" if bas and son["gun"] < bas else ""
+        L += [f"## {son['gun']}{onc} - durum {son.get('durum', '-')}", ""]
+        if son.get("eksik"):
+            L += [f"- VERI_EKSIK: {'; '.join(son['eksik'])} (bu gun hukme girmez)"]
+        L += [f"- ARASTIR: {', '.join(son.get('arastir') or []) or '(bos)'}", f"- IZLE: {', '.join(son.get('izle') or []) or '-'}", "",
               "| Kod | Durum | F | T | A | Celiski | Skor | RS20 (puan) | Neden |", "|---|---|---|---|---|---|---|---|---|"]
-        for r in sorted(son["satirlar"], key=lambda r: ({"ARASTIR": 0, "IZLE": 1, "ELENDI": 2}[r["durum"]], -r["skor"], -r["rs20_puan"]))[:25]:
+        for r in sorted(son.get("satirlar", []), key=lambda r: ({"ARASTIR": 0, "IZLE": 1, "ELENDI": 2}[r["durum"]], -r["skor"], -r["rs20_puan"]))[:20]:
             L.append(f"| {r['kod']} | {r['durum']} | {r['F']} | {r['T']} | {r['A']} | {r['C']} | {r['skor']} | {r['rs20_puan']} | {', '.join(r['neden']) or '-'} |")
-    L += ["", "F: 20 seanslik goreli guc ust %20 (fiyat turevleri tek oy). T: P3 sepeti ya da H6 G1/G2. A: canli giris karari. "
-          "Celiski: ayni gun risk/cikis sinyali. ARASTIR bir alim onerisi DEGILDIR; T+10'da eslesmis kontrolle olculur.", "",
-          "Gozlem amaclidir, tavsiye degildir."]
+    L += ["", "F: 20 seanslik goreli guc ust %20. T: o gun bilinen P3 sepeti ya da H6 G1/G2. A: canli GIRIS turu sinyal + AL karari. "
+          "Celiski: ayni seans risk/cikis sinyali. Tum evren JSON kaydinda. ARASTIR bir alim onerisi DEGILDIR.", "", "Gozlem amaclidir, tavsiye degildir."]
     open(f"{CIKTI}/sonuc.md", "w", encoding="utf-8").write("\n".join(L) + "\n")
     from arastirma_defteri import deneme_ekle, evren_bilgisi
     deneme_ekle(f"{CIKTI}/deneme_kaydi.json", ON_KAYIT, {"ADAY_TABLOSU": hk}, guncelleme_utc=ozet["uretim_utc"], **evren_bilgisi("ILERI"))
-    print(f"Aday tablosu: {gun} ARASTIR {son.get('arastir') if son else None} | {hk} ({len(s)}/{MIN_GUN_HUKUM})")
+    print(f"Aday tablosu: {gun} {son.get('durum') if son else '-'} ARASTIR {son.get('arastir') if son else None} | {hk} ({len(s)}/{MIN_GUN_HUKUM})")
     return 0
 
 
