@@ -91,6 +91,11 @@ def main():
             devir = 1.0 if not eski else len(set(liste) - eski) / len(liste)
             mal = 0.0 if g == "G3" else MALIYET * devir
             perf[g] = {"brut": round(brut, 3), "net_ew": round(brut - mal - ew, 3), "devir": round(devir, 2)}
+        # 11.12 (paket120; kurul): karsilastirilabilir ust-alt farki. Bilgi; hukum kurallarina girmez.
+        if "G2" in perf and "G3" in perf:
+            g3_mal = MALIYET * perf["G3"]["devir"]
+            perf["G2_G3_brut"] = round(perf["G2"]["brut"] - perf["G3"]["brut"], 3)
+            perf["G2_G3_net_ayni_maliyet"] = round((perf["G2"]["brut"] - MALIYET * perf["G2"]["devir"]) - (perf["G3"]["brut"] - g3_mal), 3)
         k["performans"] = perf
         onceki = {g: k.get(g) for g in ("G1", "G2", "G3")}
     # hukum
@@ -112,14 +117,15 @@ def main():
     L = ["# H6 Golge Izleme", "", f"Guncelleme {kayit['guncelleme_utc'][:16]} UTC | on kayit `{(kayit['on_kayit_sha256'] or '-')[:16]}`",
          "", "Salt olcum, tavsiye degildir. G1 bilesik ust %20, G2 bilanco surprizi ust %20, G3 bilanco surprizi alt %20.",
          "Degerler: evren esit agirlikli ortalamasina gore aylik net (G3'te maliyet yok).", "",
-         f"## Hukum: {kayit['hukum']}", "", "| Olusum | Bitis | G1 net | G2 net | G3 net | Evren ort |", "|---|---|---|---|---|---|"]
+         f"## Hukum: {kayit['hukum']}", "",
+         "| Olusum | Bitis | G1 net | G2 net | G3 net | Evren ort | G2-G3 brut | G2-G3 net (ayni maliyet) |", "|---|---|---|---|---|---|---|---|"]
     for a in ay_sirasi:
         pf = kayit["aylar"][a].get("performans")
         if not pf:
-            L.append(f"| {kayit['aylar'][a]['olusum']} | (bekliyor) | - | - | - | - |")
+            L.append(f"| {kayit['aylar'][a]['olusum']} | (bekliyor) | - | - | - | - | - | - |")
         else:
             L.append(f"| {kayit['aylar'][a]['olusum']} | {pf['bitis']} | {pf.get('G1',{}).get('net_ew')} | {pf.get('G2',{}).get('net_ew')} | "
-                     f"{pf.get('G3',{}).get('net_ew')} | {pf['evren_ort']} |")
+                     f"{pf.get('G3',{}).get('net_ew')} | {pf['evren_ort']} | {pf.get('G2_G3_brut')} | {pf.get('G2_G3_net_ayni_maliyet')} |")
     if ay_sirasi:
         s = kayit["aylar"][ay_sirasi[-1]]
         L += ["", f"## Son dondurulan liste ({s['olusum']})", f"- G1 bilesik: {', '.join(s['G1'])}",

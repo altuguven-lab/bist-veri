@@ -189,8 +189,8 @@ def main():
     os.makedirs(CIKTI, exist_ok=True)
     json.dump(s, open(f"{CIKTI}/sonuc.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     open(f"{CIKTI}/sonuc.md", "w", encoding="utf-8").write(md(s))
-    from arastirma_defteri import deneme_ekle                      # 10.12 paket110: yalniz ekleme (kayit butunlugu)
-    deneme_ekle(f"{CIKTI}/deneme_kaydi.json", None, {"SAGKALIM_E": "BILGI", "SAGKALIM_M": "BILGI"}, guncelleme_utc=s["uretim_utc"])
+    from arastirma_defteri import deneme_ekle, evren_bilgisi                      # 10.12 paket110: yalniz ekleme (kayit butunlugu)
+    deneme_ekle(f"{CIKTI}/deneme_kaydi.json", None, {"SAGKALIM_E": "BILGI", "SAGKALIM_M": "BILGI"}, guncelleme_utc=s["uretim_utc"], **evren_bilgisi("PIT"))
     print(f"Sagkalim PIT: prim {s['E']['prim_yillik']} | fark A1 {s['fark']['A1']} M {s['fark']['M']} | kapsama {s['kapsama']}")
     return 0
 

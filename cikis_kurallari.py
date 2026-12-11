@@ -241,9 +241,9 @@ def main():
         w = csv.DictWriter(fh, fieldnames=["kural", "portfoy", "sembol", "gun", "durum", "d10", "f3", "f10", "f20"], extrasaction="ignore")
         w.writeheader()
         w.writerows(olaylar)
-    from arastirma_defteri import deneme_ekle                      # 10.12 paket110: yalniz ekleme (kayit butunlugu)
+    from arastirma_defteri import deneme_ekle, evren_bilgisi                      # 10.12 paket110: yalniz ekleme (kayit butunlugu)
     deneme_ekle(f"{CIKTI}/deneme_kaydi.json", ON_KAYIT, {f"EK1_{k}": v["hukum"] for k, v in s["kurallar"].items()},
-                sha=sha, guncelleme_utc=s["uretim_utc"])
+                sha=sha, guncelleme_utc=s["uretim_utc"], **evren_bilgisi("ILERI"))
     print("Cikis EK-1: " + " | ".join(f"{k} {v['hukum']} ({v['olgun']} olgun)" for k, v in s["kurallar"].items()))
     return 0
 

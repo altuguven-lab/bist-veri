@@ -39,3 +39,20 @@ def test_p1e_tam_nakit_faiz_kadar():
     gf = pd.Series(0.001, index=g)
     n = T._p1e(xu, [0.0] * 11, gf, 0, 10, 0.00125)
     assert abs(n.iat[-1] - 1.001 ** 10) < 1e-12
+
+
+def test_p1e_maliyet_gerceklesen_agirliktan():
+    import p2_ayristirma as A
+    g = pd.bdate_range("2026-01-01", periods=4)
+    xu = pd.Series([100.0, 150.0, 150.0, 150.0], index=g)          # ilk gun +%50: hedef sabitken agirlik kayar
+    gf = pd.Series(0.0, index=g)
+    m = [0.5, 0.5, 0.5, 0.5]
+    n0 = A.esit_maruziyet(xu, gf, m, 0, 3, 0.0)
+    n1 = A.esit_maruziyet(xu, gf, m, 0, 3, 0.01)
+    # ilk gun: h=0 (baslangic nakit) -> hedef 0.5'e gecis maliyeti; ikinci gun kayma (0.6 -> 0.5) maliyeti
+    assert n1[-1] < n0[-1]
+    eski = [1.0]
+    r = xu.pct_change().values
+    for i in range(1, 4):
+        eski.append(eski[-1] * (1 + m[i - 1] * r[i] + (1 - m[i - 1]) * gf.iat[i - 1]))
+    assert abs(n0[-1] - eski[-1]) < 1e-12                            # maliyetsiz = eski gunluk dengeli formul

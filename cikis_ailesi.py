@@ -545,8 +545,8 @@ def main():
         w.writeheader()
         w.writerows(olaylar)
     hk = {f"IRE_{k}": v["hukum"] for k, v in s["alarmlar"].items()}
-    from arastirma_defteri import deneme_ekle                      # 10.12 paket110: yalniz ekleme (kayit butunlugu)
-    deneme_ekle(f"{CIKTI}/deneme_kaydi.json", ON_KAYIT, hk, sha=sha, guncelleme_utc=s["uretim_utc"])
+    from arastirma_defteri import deneme_ekle, evren_bilgisi                      # 10.12 paket110: yalniz ekleme (kayit butunlugu)
+    deneme_ekle(f"{CIKTI}/deneme_kaydi.json", ON_KAYIT, hk, sha=sha, guncelleme_utc=s["uretim_utc"], **evren_bilgisi("ILERI"))
     print("Cikis ailesi: " + " | ".join(f"{k} {v['hukum']} ({v['olgun']} olgun)" for k, v in s["alarmlar"].items()))
     return 0
 

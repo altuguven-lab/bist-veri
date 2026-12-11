@@ -17,12 +17,22 @@ AYR_N = 200
 AYR_TOHUM = 20261207
 
 
-def esit_maruziyet(xu_close, gf, m, bas, son):
+def esit_maruziyet(xu_close, gf, m, bas, son, yon_maliyet=0.0):
+    """TEK HESAP MOTORU (11.12 paket120; kurul P1): esit maruziyetli XU030 (P1e).
+    Hisse ve nakit bakiyeleri AYRI tasinir. Her gun once (t-1 kapanisinda) hedef agirliga
+    (P2'nin bir onceki gun kapanis maruziyeti m_(t-1)) dengelenir, sonra bakiyeler kendi getirisiyle buyur (agirlik kayar); maliyet = yon_maliyet x |hedef - GERCEKLESEN agirlik| x deger.
+    yon_maliyet = 0 iken eski gunluk dengeli formulle aynidir (maliyetsiz)."""
     r = xu_close.pct_change().values
+    h, n = 0.0, 1.0
     nav = [1.0]
     for i in range(bas + 1, son + 1):
-        w = m[i - bas - 1]
-        nav.append(nav[-1] * (1 + w * r[i] + (1 - w) * gf.iat[i - 1]))
+        top = h + n                                   # (i-1) kapanisi; agirlik onceki gunden bu yana kaymis olabilir
+        hedef = m[i - bas - 1]
+        top -= yon_maliyet * abs(hedef - (h / top if top else 0.0)) * top
+        h, n = hedef * top, (1 - hedef) * top
+        h *= 1 + r[i]
+        n *= 1 + gf.iat[i - 1]
+        nav.append(h + n)
     return np.array(nav)
 
 

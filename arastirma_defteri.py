@@ -45,6 +45,18 @@ def kayit_say(denemeler):
     return n, son
 
 
+def evren_bilgisi(tur, uyelik_dosyasi="data/arsiv/endeks_uyelik_geri/bist100.json", veri_kesim_tarihi=None):
+    """11.12 (paket120; kurul P1, kural 13): deneme kaydina yazilacak evren kimligi.
+    tur: PIT | ENDEKS | ILERI (her gun o gunun listesiyle ileri olcum; tanim geregi nokta-zaman) | BUGUNKU_LISTE | SABIT_EVREN. PIT ise uyelik dosyasinin sha256'si (ilk 16) yazilir."""
+    import datetime as _dt
+    import hashlib
+    sha = None
+    if tur == "PIT" and uyelik_dosyasi and os.path.exists(uyelik_dosyasi):
+        sha = hashlib.sha256(open(uyelik_dosyasi, "rb").read()).hexdigest()[:16]
+    return {"evren_turu": tur, "uyelik_dosyasi": uyelik_dosyasi if tur == "PIT" else None, "uyelik_dosyasi_sha": sha,
+            "veri_kesim_tarihi": veri_kesim_tarihi or _dt.date.today().isoformat()}
+
+
 def deneme_ekle(yol, on_kayit, hukum, **ek):
     """10.12 (paket110): deneme_kaydi.json'a YALNIZ EKLEME (kayit_butunluk.py kurali).
     Daha once kesin hukumle kaydedilmis anahtarlar tekrar yazilmaz (deneme iki kez sayilmasin); yalniz yeni anahtarlar ve
@@ -70,7 +82,9 @@ def deneme_ekle(yol, on_kayit, hukum, **ek):
     yeni = {k: v for k, v in yeni.items() if k in yeni_kesin or onceki_bekleyen.get(k) != v}
     if not yeni:
         return {}
-    d["denemeler"].append(dict({"hukum": yeni}, **ek))
+    import hashlib
+    kimlik = hashlib.sha256(json.dumps([yol, sorted(yeni.items()), ek.get("guncelleme_utc")], default=str).encode()).hexdigest()[:12]
+    d["denemeler"].append(dict({"hukum": yeni, "deneme_id": kimlik}, **ek))
     os.makedirs(os.path.dirname(yol) or ".", exist_ok=True)
     json.dump(d, open(yol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return yeni

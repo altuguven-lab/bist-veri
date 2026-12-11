@@ -19,9 +19,10 @@ OLUMLU = {"GECTI", "TARIHSEL_TEYIT", "KATKI_VAR", "ZAYIF", "GECTI_ZAYIF"}
 CIKTI = "data/pit_envanter"
 YURURLUK = None
 try:
-    MEVCUT = set(json.load(open("config/kural13_mevcut.json", encoding="utf-8"))["klasorler"])
+    _m = json.load(open("config/kural13_mevcut.json", encoding="utf-8"))
+    MEVCUT, MEVCUT_SAYI = set(_m["klasorler"]), _m.get("kayit_sayisi", {})
 except Exception:                                                      # noqa: BLE001
-    MEVCUT = set()
+    MEVCUT, MEVCUT_SAYI = set(), {}
 EK_AILELER = [   # 11.12: yaml ile sayilan aileler (deneme_kaydi.json yok); olumlu tarihsel sonuc elle yazilir, kaynak gosterilir
     {"klasor": "aday_sinyaller (ADAY)", "betikler": ["aday_sinyaller.py"], "deneme": None,
      "olumlu": {"A4": "risk adayi (kuyruk kaybi iyilesmesi; data/aday_sinyaller)"},
@@ -117,9 +118,18 @@ def main():
         olumlu = {k: v for k, v in h.items() if v in OLUMLU}
         ilk = ilk_commit_tarihi(yol)
         # 11.12b: Actions sig klonda (fetch-depth 1) ilk commit tarihi son commit'i gosterir -> yururlukteki klasor listesi esas
-        k13 = bool(YURURLUK and klasor not in MEVCUT and evren not in ("PIT", "ENDEKS"))
+        # 11.12 (paket120; kurul P1): muafiyet KAYIT duzeyinde. Yururlukteki kayit sayisindan sonraki her kayit evren_turu
+        # PIT/ENDEKS tasimali (betik metninden siniflama tek basina kanit degil). Yeni klasorde tum kayitlar tabidir.
+        try:
+            kayitlar = json.load(open(yol, encoding="utf-8")).get("denemeler", [])
+        except Exception:                                              # noqa: BLE001
+            kayitlar = []
+        yeni_kayit = kayitlar[MEVCUT_SAYI.get(klasor, 0):] if YURURLUK else []
+        k13_kayit = [x.get("deneme_id") or f"#{i}" for i, x in enumerate(yeni_kayit, MEVCUT_SAYI.get(klasor, 0))
+                     if x.get("evren_turu") not in ("PIT", "ENDEKS", "ILERI")]
+        k13 = bool(k13_kayit)
         satir.append({"klasor": klasor, "betikler": yz, "evren": evren, "deneme": n_def, "olumlu": olumlu, "ilk_kayit": ilk,
-                      "kural13": k13,
+                      "kural13": k13, "kural13_kayitlar": k13_kayit,
                       "isaret": bool(olumlu) and evren not in ("PIT", "ENDEKS")})
     # deneme_kaydi.json'u olmayan (defterde yaml ile sayilan) ama tarihsel olumlu sonucu olan aileler: elle eklenir
     for ek in EK_AILELER:
@@ -140,7 +150,7 @@ def main():
     L = ["# PIT envanteri (salt denetim; hukum degistirmez)", "",
          f"{s['klasor_sayisi']} deneme klasoru; o tarihteki gercek uyelerle (PIT) calisan: {s['pit']}; yalniz endeks: {s['endeks']}. "
          "Olumlu tarihsel hukmu PIT disi evrenle alinanlar ISARETLI.",
-         f"Kural 13 yururluk: {YURURLUK or 'TASLAK (yururlukte degil)'} | yururlukten sonra acilip PIT disi evren kullanan: "
+         f"Kural 13 yururluk: {YURURLUK or 'TASLAK (yururlukte degil)'} | yururlukten sonra eklenip evren_turu PIT/ENDEKS/ILERI olmayan kayit: "
          f"{', '.join(s['kural13_ihlal']) or '-'}", "",
          "| Klasor | Evren | Deneme | Olumlu hukum | Isaret | Betik |", "|---|---|---|---|---|---|"]
     for r in satir:

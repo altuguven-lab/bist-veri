@@ -71,9 +71,14 @@ def md(s):
 
 def main():
     yol = f"{CIKTI}/toparlanma.json"
-    if os.path.exists(yol):
-        print("toparlanma.json var; yeniden calismaz.")
+    # 11.12 (paket120; kurul): izlenebilir yeniden uretim. Betimleme (hukum yok); TOPARLANMA_YENIDEN=1 ile yeniden uretilir,
+    # onceki surum toparlanma_onceki_<zaman>.json olarak saklanir (uzerine yazilmaz).
+    if os.path.exists(yol) and os.environ.get("TOPARLANMA_YENIDEN") != "1":
+        print("toparlanma.json var; yeniden calismaz (TOPARLANMA_YENIDEN=1 ile yeniden uretilir).")
         return 0
+    if os.path.exists(yol):
+        import shutil
+        shutil.copy(yol, f"{CIKTI}/toparlanma_onceki_{dt.datetime.now(dt.timezone.utc):%Y%m%dT%H%M}.json")
     anahtar = os.environ.get("TCMB_EVDS_API_KEY")
     if not anahtar:
         print("HATA: TCMB_EVDS_API_KEY yok", file=sys.stderr)

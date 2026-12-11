@@ -304,8 +304,8 @@ def main():
     hk.update({f"tekil_{k}": "BILGI" for k in (s.get("tekil_bilgi") or {})})       # kural 10: tekil bilesenler de deneme sayilir
     if s["ileri"].get("hukum"):
         hk["L1_ileri"] = s["ileri"]["hukum"]
-    from arastirma_defteri import deneme_ekle                      # 10.12 paket110: yalniz ekleme (kayit butunlugu)
-    deneme_ekle(os.path.join(CIKTI, "deneme_kaydi.json"), ON_KAYIT, hk, sha=sha, guncelleme_utc=s["uretim_utc"])
+    from arastirma_defteri import deneme_ekle, evren_bilgisi                      # 10.12 paket110: yalniz ekleme (kayit butunlugu)
+    deneme_ekle(os.path.join(CIKTI, "deneme_kaydi.json"), ON_KAYIT, hk, sha=sha, guncelleme_utc=s["uretim_utc"], **evren_bilgisi("ENDEKS"))
     print(f"Likidite L1: tarihsel {hk['L1_tarihsel']} | ileri {s['ileri'].get('hukum', s['ileri'].get('durum'))}")
     return 0
 

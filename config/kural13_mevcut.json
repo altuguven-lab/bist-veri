@@ -1,5 +1,5 @@
 {
- "aciklama": "Kural 13 yururluk gunu (11.12.2026) itibariyla mevcut deneme klasorleri; bunlar kural 13 isaretinden muaf (gecmis). Actions sig klon kullandigi icin ilk commit tarihi guvenilir degil.",
+ "aciklama": "Kural 13 yururluk gunu (11.12.2026) itibariyla deneme kayitlari. Muafiyet KAYIT duzeyindedir: her klasorde ilk 'kayit_sayisi' kayit muaftir; sonradan eklenen her kayit (eski klasor dahil) kural 13'e tabidir ve evren_turu PIT ya da ENDEKS tasimalidir (11.12 paket120, kurul P1). 'anahtarlar' bilgi amaclidir.",
  "tarih": "2026-12-11",
  "klasorler": [
   "cikis",
@@ -22,5 +22,115 @@
   "risk_r3c",
   "s1_yabanci",
   "sagkalim_pit"
- ]
+ ],
+ "anahtarlar": {
+  "cikis": [
+   "IRE_ACIL_CIK",
+   "IRE_IC_STOP",
+   "IRE_POZ_AZALT"
+  ],
+  "h10": [
+   "H10a",
+   "H10b",
+   "H10c"
+  ],
+  "h10d": [],
+  "h11": [],
+  "h12": [],
+  "h4": [],
+  "h4b": [],
+  "h5": [],
+  "h6": [],
+  "h7": [],
+  "h8": [
+   "E1_bedelsiz_oncesi",
+   "E2_bedelsiz_sonrasi",
+   "E3_temettu_oncesi",
+   "T1_ay_donumu",
+   "T2_tatil_oncesi",
+   "T3_kasim_nisan",
+   "T4_pazartesi",
+   "X1_temettu_verimi",
+   "X2_1ay_donus",
+   "X3_52h_zirve",
+   "X4_momentum_6_1",
+   "X5_kucuk_buyukluk",
+   "X6_likidite_primi",
+   "X7_dusuk_beta",
+   "X8_sektor_momentum"
+  ],
+  "h9": [
+   "H9a",
+   "H9b",
+   "H9c"
+  ],
+  "h_testleri": [
+   "H1",
+   "H2",
+   "H3"
+  ],
+  "likidite": [
+   "L1_tarihsel",
+   "tekil_KU_ABD10Y",
+   "tekil_KU_DOLAR",
+   "tekil_KU_FED_NET_LIKIDITE",
+   "tekil_TR_FONLAMA_MALIYETI",
+   "tekil_TR_M3",
+   "tekil_TR_REZERV",
+   "tekil_TR_SISTEM_LIKIDITESI",
+   "tekil_TR_YABANCI_HISSE"
+  ],
+  "portfoy_kiyas": [
+   "asama_B"
+  ],
+  "risk": [
+   "R1",
+   "R2",
+   "R3",
+   "R4_F1",
+   "R4_F2",
+   "R4_F3",
+   "R4_F4"
+  ],
+  "risk_r3b": [],
+  "risk_r3c": [],
+  "s1_yabanci": [
+   "S1A_H10",
+   "S1A_H20",
+   "S1A_SESSIZ",
+   "S1A_TAM1_H10",
+   "S1A_TAM1_H20",
+   "S1A_TAM1_SESSIZ",
+   "S1A_TAM_H10",
+   "S1A_TAM_H20",
+   "S1A_TAM_SESSIZ",
+   "S1H_H10"
+  ],
+  "sagkalim_pit": [
+   "SAGKALIM_E",
+   "SAGKALIM_M"
+  ]
+ },
+ "kayit_sayisi": {
+  "cikis": 1,
+  "h10": 1,
+  "h10d": 1,
+  "h11": 1,
+  "h12": 1,
+  "h4": 1,
+  "h4b": 2,
+  "h5": 45,
+  "h6": 1,
+  "h7": 1,
+  "h8": 1,
+  "h9": 1,
+  "h_testleri": 1,
+  "likidite": 1,
+  "portfoy_kiyas": 2,
+  "risk": 1,
+  "risk_r3b": 1,
+  "risk_r3c": 1,
+  "s1_yabanci": 3,
+  "sagkalim_pit": 1
+ }
 }

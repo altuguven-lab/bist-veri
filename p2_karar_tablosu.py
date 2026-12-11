@@ -17,18 +17,10 @@ import pandas as pd
 
 
 def _p1e(xu_close, maruz, gf, bas, son, yon_maliyet):
-    """Esit maruziyetli XU030: w_t = P2'nin t-1 kapanis maruziyeti."""
-    c = xu_close
-    deger, w, nav = 1.0, 0.0, []
-    for j, i in enumerate(range(bas, son + 1)):
-        if j > 0:
-            r = c.iat[i] / c.iat[i - 1] - 1
-            deger *= 1 + w * r + (1 - w) * gf.iat[i - 1]
-        hedef = maruz[j] if j < len(maruz) else w
-        deger *= 1 - yon_maliyet * abs(hedef - w)
-        w = hedef
-        nav.append(deger)
-    return pd.Series(nav, index=c.index[bas:son + 1])
+    """11.12 (paket120): tek motor p2_ayristirma.esit_maruziyet (ayri bakiye, gerceklesen agirliktan maliyet)."""
+    import p2_ayristirma
+    nav = p2_ayristirma.esit_maruziyet(xu_close, gf, list(maruz), bas, son, yon_maliyet)
+    return pd.Series(nav, index=xu_close.index[bas:son + 1])
 
 
 def _toplam(nav):
@@ -44,7 +36,8 @@ def tablo(pk, alarm, C, O, xu, takvim, gf, bas, son, sektor):
         nav, isl = pk.p2(alarm, C, O, takvim, gf, bas, son, sektor, sadece, maruz=maruz)
         m = np.asarray(maruz, dtype=float)
         nakit_katki = float(sum((1 - m[j - 1]) * gf.iat[bas + j - 1] for j in range(1, len(m)))) * 100 if len(m) > 1 else 0.0
-        p1e = _p1e(xu["Close"], list(m), gf, bas, son, baz)
+        p1e = _p1e(xu["Close"].reindex(takvim), list(m), gf, bas, son, baz)
+        p1e0 = _p1e(xu["Close"].reindex(takvim), list(m), gf, bas, son, 0.0)
         maliyet = {}
         try:
             for et, k in (("sifir", 0.0), ("baz", baz), ("iki_kat", 2 * baz)):
@@ -52,7 +45,7 @@ def tablo(pk, alarm, C, O, xu, takvim, gf, bas, son, sektor):
                 n2, _ = pk.p2(alarm, C, O, takvim, gf, bas, son, sektor, sadece)
                 maliyet[et] = _toplam(n2)
             pk.YON_MALIYET = 2 * baz
-            p1e2 = _p1e(xu["Close"], list(m), gf, bas, son, 2 * baz)
+            p1e2 = _p1e(xu["Close"].reindex(takvim), list(m), gf, bas, son, 2 * baz)
         finally:
             pk.YON_MALIYET = baz
         olgun = len(nav) - 1
@@ -64,7 +57,10 @@ def tablo(pk, alarm, C, O, xu, takvim, gf, bas, son, sektor):
             "toplam_pct": _toplam(nav),
             "nakit_katkisi_puan": round(nakit_katki, 3),
             "hisse_katkisi_puan_yaklasik": round(_toplam(nav) - nakit_katki, 3),
-            "P1e_esit_maruziyet_toplam_pct": _toplam(p1e),
+            "P1e_maliyetsiz_toplam_pct": _toplam(p1e0),
+            "P1e_maliyetli_toplam_pct": _toplam(p1e),
+            "P1e_esit_maruziyet_toplam_pct": _toplam(p1e),          # geriye uyum (maliyetli)
+            "nakit_toplam_pct": round((float(np.prod(1 + gf.iloc[bas:son].values)) - 1) * 100, 3),
             "fark_P1e_puan": round(_toplam(nav) - _toplam(p1e), 3),
             "maliyet_duyarliligi_toplam_pct": maliyet,
             "maliyet_etkisi_baz_puan": round(maliyet["sifir"] - maliyet["baz"], 3),
@@ -74,15 +70,19 @@ def tablo(pk, alarm, C, O, xu, takvim, gf, bas, son, sektor):
 
 
 def md(kt, ad="Karar tablosu (bilgi; hukmu degistirmez)", gecmis=False):
+    """11.12 (paket120; kurul P1): ayni tarihlerde nakit / P1e maliyetsiz / P1e maliyetli; seans ve islem sayisi onde,
+    kucuk orneklemde yilliklandirma YOK."""
     L = [f"### {ad}", "",
-         "| Portfoy | Olgun seans | Islem | Ort. hisse maruziyeti % | Toplam % | Nakit katkisi (puan) | Hisse katkisi (puan, yaklasik) | "
-         "Esit maruziyetli XU030 % | Fark (puan) | Maliyet etkisi (puan) | 2x maliyetle fark (puan) |",
+         "| Portfoy | Olgun seans | Islem | Ort. hisse payi % | P2 toplam % | Nakit % | P1e maliyetsiz % | P1e maliyetli % | "
+         "P2 - P1e maliyetli (puan) | P2 maliyet etkisi (puan) | 2x maliyetle P2 - P1e (puan) |",
          "|---|---|---|---|---|---|---|---|---|---|---|"]
     for k, v in (kt or {}).items():
         ol = "- (gecmis; hukum yok)" if gecmis else f"{v['olgun_seans']}/{v['gereken_seans']}"
-        L.append(f"| {k} | {ol} | {v['islem']} | {v['ort_hisse_maruziyeti_pct']} | {v['toplam_pct']} | "
-                 f"{v['nakit_katkisi_puan']} | {v['hisse_katkisi_puan_yaklasik']} | {v['P1e_esit_maruziyet_toplam_pct']} | {v['fark_P1e_puan']} | "
-                 f"{v['maliyet_etkisi_baz_puan']} | {v['fark_P1e_iki_kat_maliyet_puan']} |")
-    L += ["", "Esit maruziyetli XU030: her gun P2'nin bir onceki gunku hisse payi kadar XU030, kalani nakit (TCMB politika faizi). "
-          "2x maliyet: tek yon %0,25 (kayma/komisyon temkini). Nakit katkisi toplamsal yaklasiktir.", ""]
+        L.append(f"| {k} | {ol} | {v['islem']} | {v['ort_hisse_maruziyeti_pct']} | {v['toplam_pct']} | {v.get('nakit_toplam_pct')} | "
+                 f"{v.get('P1e_maliyetsiz_toplam_pct')} | {v.get('P1e_maliyetli_toplam_pct', v.get('P1e_esit_maruziyet_toplam_pct'))} | "
+                 f"{v['fark_P1e_puan']} | {v['maliyet_etkisi_baz_puan']} | {v['fark_P1e_iki_kat_maliyet_puan']} |")
+    L += ["", "P1e: her gun P2'nin bir onceki gun kapanis hisse payi kadar XU030, kalani nakit (TCMB politika faizi). Tek hesap motoru "
+          "(p2_ayristirma.esit_maruziyet): hisse ve nakit bakiyeleri ayri tasinir; maliyet, GERCEKLESEN agirliktan hedefe olan fark uzerinden. "
+          "Maliyetli = tek yon %0,125; 2x = %0,25. Nakit katkisi (sonuc.json) toplamsal yaklasiktir. Toplamlar ayni tarih araligi icindir; "
+          "kucuk orneklemde yilliklandirilmaz.", ""]
     return L

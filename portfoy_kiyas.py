@@ -27,6 +27,7 @@ CIKIS = {"IC_STOP", "ACIL_CIK", "STOP_KIRILDI", "POZ_AZALT"}
 AL_KARAR = {"AL", "ADAY AL", "ERKEN AL"}
 MAKS_POZ, MAKS_SEKTOR, BANKA_HOLDING = 5, 2, 0.40
 ZAMAN_STOPU = 10
+KISA_ORNEK = 60      # 11.12 paket120: bundan kisa ornekte yilliklandirilmis olculer raporda gosterilmez (bilgi)
 MIN_GUN_HUKUM = 120
 T_ESIK = 1.65
 # 02.12 (paket66): plasebo portfoy. Ayni gun, ayni sayida ve ayni turde giris; sembol evrenden rastgele.
@@ -506,6 +507,7 @@ def main():
     kyol = f"{CIKTI}/deneme_kaydi.json"
     kayit = json.load(open(kyol, encoding="utf-8")) if os.path.exists(kyol) else {"denemeler": []}
     kayit["denemeler"].append({"zaman_utc": sonuc["uretim_utc"], "on_kayit_sha256": sha, "git_sha": sonuc["git_sha"],
+                               "evren_turu": "ILERI",          # 11.12 paket120: kural 13 kayit duzeyi (Asama B ileri olcum)
                                "asama_B": {k: v.get("hukum") for k, v in (sonuc["asama_B"].get("hukum") or {}).items()}
                                if isinstance(sonuc["asama_B"].get("hukum"), dict) else sonuc["asama_B"].get("hukum")})
     json.dump(kayit, open(kyol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -518,11 +520,15 @@ def main():
             L += ([f"- Ileri donem kayit tarihi {kt}; olgun seans 0/{MIN_GUN_HUKUM} (fiyat verisi henuz ileri gune ulasmadi)", ""]
                   if X is B and kt else ["- (yok)", ""])
             continue
-        L += ["| Portfoy | Gun | Toplam % | Yillik % | Vol % | Maks dusus % | CVaR5 % | Getiri/vol | Islem | Isabet % |",
+        # 11.12 (paket120; kurul P1): seans ve islem sayisi onde; KISA_ORNEK seanstan az ornekte yilliklandirilmis olculer gosterilmez
+        L += ["| Portfoy | Seans | Islem | Toplam % | Maks dusus % | Yillik % | Vol % | CVaR5 % | Getiri/vol | Isabet % |",
               "|---|---|---|---|---|---|---|---|---|---|"]
         for k, o in X["olcu"].items():
-            L.append(f"| {k} | {o.get('gun')} | {o.get('toplam_pct')} | {o.get('yillik_pct')} | {o.get('yillik_vol_pct')} | "
-                     f"{o.get('maks_dusus_pct')} | {o.get('cvar5_pct')} | {o.get('getiri_vol')} | {o.get('islem', '-')} | {o.get('isabet_pct', '-')} |")
+            kisa = (o.get("gun") or 0) < KISA_ORNEK
+            yz = (lambda x: f"(n<{KISA_ORNEK})") if kisa else (lambda x: x)
+            L.append(f"| {k} | {o.get('gun')} | {o.get('islem', '-')} | {o.get('toplam_pct')} | {o.get('maks_dusus_pct')} | "
+                     f"{yz(o.get('yillik_pct'))} | {yz(o.get('yillik_vol_pct'))} | {yz(o.get('cvar5_pct'))} | {yz(o.get('getiri_vol'))} | "
+                     f"{o.get('isabet_pct', '-')} |")
         L.append("")
         for k, v in (X.get("plasebo") or {}).items():
             L.append(f"- Plasebo {k}: gercek %{v['gercek_toplam_pct']} | plasebo medyan %{v['plasebo_medyan_pct']} "
