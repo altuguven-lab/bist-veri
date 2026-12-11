@@ -1,43 +1,44 @@
-# VİOP hisse vadeli — açık pozisyon sinyalleri — 2026-12-10
+# VİOP hisse vadeli — açık pozisyon sinyalleri — 2026-12-11
 
-Toplam APS: 76.5 mlr TL (gün içi değişim +1.03 mlr TL) · hacim 36.9 mlr TL · 47 hisse
+Toplam APS: 78.3 mlr TL (gün içi değişim +1.75 mlr TL) · hacim 38.5 mlr TL · 47 hisse
 
-**yeni short / satış baskısı:** TUPRS (fiyat -2.2%, APS +6.5% / +307 mn TL), YKBNK (fiyat -0.6%, APS +1.7% / +91 mn TL), FROTO (fiyat -1.2%, APS +7.5% / +62 mn TL), GUBRF (fiyat -0.6%, APS +5.1% / +24 mn TL), TRALT (fiyat -2.0%, APS +1.6% / +14 mn TL)
-**short kapama:** TCELL (fiyat +3.5%, APS -3.9% / -69 mn TL), ENJSA (fiyat +1.1%, APS -1.8% / -7 mn TL)
-**long tasfiyesi:** BIMAS (fiyat -0.6%, APS -1.4% / -59 mn TL), ASTOR (fiyat -2.1%, APS -2.8% / -36 mn TL)
-**yeni long:** THYAO (fiyat +1.1%, APS +2.0% / +200 mn TL), SISE (fiyat +0.7%, APS +5.1% / +50 mn TL), MGROS (fiyat +1.6%, APS +3.2% / +28 mn TL), AEFES (fiyat +4.6%, APS +4.9% / +17 mn TL), PGSUS (fiyat +1.3%, APS +1.6% / +16 mn TL), PETKM (fiyat +1.3%, APS +1.7% / +9 mn TL)
+**yeni short / satış baskısı:** TUPRS (fiyat -4.7%, APS +6.8% / +324 mn TL), YKBNK (fiyat -0.7%, APS +5.7% / +300 mn TL), FROTO (fiyat -3.0%, APS +10.1% / +87 mn TL), ENKAI (fiyat -3.9%, APS +15.1% / +83 mn TL), SISE (fiyat -2.6%, APS +6.6% / +65 mn TL), SASA (fiyat -1.5%, APS +3.0% / +31 mn TL), ASTOR (fiyat -1.8%, APS +1.7% / +21 mn TL), TTKOM (fiyat -2.5%, APS +2.5% / +19 mn TL)
+**short kapama:** HALKB (fiyat +0.8%, APS -2.3% / -14 mn TL), TKFEN (fiyat +1.7%, APS -1.9% / -6 mn TL)
+**long tasfiyesi:** KCHOL (fiyat -2.6%, APS -1.6% / -64 mn TL), TRALT (fiyat -1.1%, APS -4.7% / -41 mn TL), AKSEN (fiyat -0.6%, APS -1.8% / -7 mn TL), TRMET (fiyat -1.6%, APS -1.4% / -6 mn TL), GUBRF (fiyat -1.6%, APS -1.2% / -6 mn TL), ALARK (fiyat -3.5%, APS -1.6% / -5 mn TL)
+**yeni long:** THYAO (fiyat +6.1%, APS +5.2% / +560 mn TL), AKBNK (fiyat +0.6%, APS +2.5% / +148 mn TL), PGSUS (fiyat +6.9%, APS +5.5% / +59 mn TL), EKGYO (fiyat +1.5%, APS +4.2% / +50 mn TL), GARAN (fiyat +1.0%, APS +1.4% / +36 mn TL)
 
 **Son 3 gün birikim (APS % değişim, kümülatif fiyat %)** — fiyat düşerken APS sürekli artıyorsa short birikiyor:
 
-- SISE: fiyat -1.4%, APS +12.0% (+109 mn TL)
-- FROTO: fiyat -4.2%, APS +13.5% (+108 mn TL)
-- TAVHL: fiyat -1.9%, APS +4.1% (+65 mn TL)
-- EKGYO: fiyat -1.6%, APS +3.3% (+37 mn TL)
-- VAKBN: fiyat -2.5%, APS +5.3% (+30 mn TL)
+- TUPRS: fiyat -4.1%, APS +15.2% (+715 mn TL)
+- SAHOL: fiyat -1.0%, APS +7.5% (+278 mn TL)
+- FROTO: fiyat -5.2%, APS +25.6% (+200 mn TL)
+- SISE: fiyat -2.6%, APS +14.9% (+140 mn TL)
+- ENKAI: fiyat -2.9%, APS +17.5% (+98 mn TL)
+- VAKBN: fiyat -1.5%, APS +4.1% (+23 mn TL)
 
-**Açığa satış taramasıyla kesişim (2026-10-19):** FROTO (AS pay 10.5%, skor 1/4), GUBRF (AS pay 16.9%, skor 2/4), YKBNK (AS pay 15.6%, skor 2/4)
+**Açığa satış taramasıyla kesişim (2026-10-19):** AEFES (AS pay 10.6%, skor 1/4), FROTO (AS pay 10.5%, skor 1/4), SISE (AS pay 9.7%, skor 1/4), YKBNK (AS pay 15.6%, skor 2/4)
 
 | Hisse | APS mlr TL | APS Δ% | Fiyat Δ% | Devir % | Takvim faizi % | Sinyal |
 |---|---|---|---|---|---|---|
-| THYAO | 10.25 | +2.0 | +1.06 | 29 | 34.95 | yeni long |
-| ASELS | 9.51 | +0.2 | -0.28 | 46 | 30.51 |  |
-| AKBNK | 5.83 | -0.1 | -0.31 | 49 | 33.98 |  |
-| YKBNK | 5.33 | +1.7 | -0.56 | 54 | 35.21 | yeni short / satış baskısı |
-| TUPRS | 5.00 | +6.5 | -2.16 | 48 | 34.51 | yeni short / satış baskısı |
-| BIMAS | 4.10 | -1.4 | -0.57 | 35 | 38.56 | long tasfiyesi |
-| KCHOL | 4.01 | +3.3 | +0.27 | 29 | 33.69 |  |
-| SAHOL | 3.97 | +3.3 | +0.45 | 24 | 35.27 |  |
-| ISCTR | 3.32 | +2.3 | +0.17 | 63 | 31.77 |  |
-| GARAN | 2.51 | -1.1 | +0.47 | 58 | 35.47 |  |
-| TCELL | 1.69 | -3.9 | +3.52 | 59 | 32.8 | short kapama |
-| TAVHL | 1.64 | +0.5 | +0.10 | 27 | 36.97 |  |
-| EREGL | 1.57 | -0.1 | -0.19 | 71 | 34.34 |  |
-| ASTOR | 1.24 | -2.8 | -2.13 | 108 | 25.89 | long tasfiyesi |
-| EKGYO | 1.16 | -1.6 | +0.40 | 55 | 32.23 |  |
-| TOASO | 1.09 | +0.5 | +7.69 | 142 | 30.05 |  |
-| SASA | 1.04 | +0.2 | +0.77 | 44 | 38.43 |  |
-| SISE | 1.02 | +5.1 | +0.65 | 44 | 34.35 | yeni long |
-| PGSUS | 1.00 | +1.6 | +1.28 | 42 | 37.67 | yeni long |
-| MGROS | 0.91 | +3.2 | +1.62 | 43 | 34.64 | yeni long |
+| THYAO | 11.43 | +5.2 | +6.07 | 46 | 32.95 | yeni long |
+| ASELS | 9.49 | +0.1 | -0.32 | 39 | 34.33 |  |
+| AKBNK | 6.01 | +2.5 | +0.56 | 43 | 33.36 | yeni long |
+| YKBNK | 5.59 | +5.7 | -0.65 | 78 | 32.69 | yeni short / satış baskısı |
+| TUPRS | 5.09 | +6.8 | -4.66 | 52 | 31.91 | yeni short / satış baskısı |
+| BIMAS | 4.10 | +0.7 | -0.51 | 32 | 31.64 |  |
+| SAHOL | 3.93 | +0.1 | -1.15 | 18 | 34.0 |  |
+| KCHOL | 3.84 | -1.6 | -2.65 | 36 | 34.26 | long tasfiyesi |
+| ISCTR | 3.37 | +1.7 | -0.26 | 57 | 32.95 |  |
+| GARAN | 2.57 | +1.4 | +0.96 | 56 | 31.58 | yeni long |
+| TAVHL | 1.68 | -0.1 | +2.59 | 42 | 27.72 |  |
+| TCELL | 1.67 | +0.1 | -1.59 | 38 | 32.54 |  |
+| EREGL | 1.53 | -0.3 | -2.16 | 63 | 34.69 |  |
+| ASTOR | 1.24 | +1.7 | -1.81 | 87 | 27.16 | yeni short / satış baskısı |
+| EKGYO | 1.23 | +4.2 | +1.51 | 57 | 29.31 | yeni long |
+| PGSUS | 1.13 | +5.5 | +6.88 | 85 | 22.71 | yeni long |
+| TOASO | 1.07 | +0.3 | -1.53 | 77 | 28.47 |  |
+| SASA | 1.06 | +3.0 | -1.53 | 26 | 29.27 | yeni short / satış baskısı |
+| SISE | 1.06 | +6.6 | -2.57 | 52 | 28.54 | yeni short / satış baskısı |
+| FROTO | 0.95 | +10.1 | -3.03 | 52 | 32.01 | yeni short / satış baskısı |
 
 Not: APS artışı yeni pozisyon demektir, kimin short/long olduğunu söylemez; fiyat yönüyle birlikte okunur. Takvim faizi = yakın ve sonraki vade arasındaki yıllıklandırılmış fark (spot gerektirmez). Tavsiye değildir.
