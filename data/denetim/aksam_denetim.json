@@ -1,9 +1,9 @@
 {
- "uretim_utc": "2026-12-10T19:57:50.087472+00:00",
- "uretim_tr": "2026-12-10 22:57",
+ "uretim_utc": "2026-12-11T08:15:48.222273+00:00",
+ "uretim_tr": "2026-12-11 11:15",
  "denetlenen_gun": "2026-12-10",
  "not": "Yalniz okur. Salt veri, tavsiye degildir.",
- "calisma_sayisi": 182,
+ "calisma_sayisi": 186,
  "cf_slotlari": [
   {
    "slot_utc": "05:00",
@@ -701,6 +701,7 @@
   "H6 Golge Izleme (schedule)": 1,
   "Haber Akisi Guncelle (schedule)": 1,
   "IP8 gunluk sinyal arsivi (schedule)": 1,
+  "KAP Bildirim Guncelle (schedule)": 1,
   "KAP Finansal Rapor Tarihleri (schedule)": 1,
   "Konsensus Topla (schedule)": 1,
   "Kopru Nabiz (schedule)": 1,
@@ -725,11 +726,11 @@
   "Yabanci Oran Arsiv (schedule)": 1
  },
  "kopru_commitleri": {
-  "pipedream_tv_sinyal": 0,
+  "eski_bicim_tv_sinyal": 0,
   "cloudflare_tv_sinyal": 31,
   "cloudflare_kayit": 193,
   "piyasa_gunluk_cf": 1,
-  "toplam_commit": 242
+  "toplam_commit": 250
  },
  "gunluk_ozet_kapsama": {
   "durum": "TAM",
@@ -781,7 +782,7 @@
  },
  "portfoy": {
   "son_guncelleme_utc": "2026-08-26T06:50:00.787081+00:00",
-  "yas_gun": 106,
+  "yas_gun": 107,
   "uyari": "7 gunden eski"
  },
  "hazirlik": {
@@ -790,7 +791,7 @@
     "dosya": "data/takvim.json",
     "ad": "Takvim (takvim.json)",
     "uretim_tr": "2026-12-01 12:00",
-    "yas_saat": 227.0,
+    "yas_saat": 239.3,
     "izin_saat": 216,
     "durum": "BAYAT"
    }
@@ -807,22 +808,58 @@
   "erisilemeyen": [
    {
     "kaynak": "kurum_taramasi/kontrol_edilemeyen",
-    "neden": "takvim: 2026-12-10 TCMB PPK faiz karari - birincil kaynakla teyit edilmedi"
-   },
-   {
-    "kaynak": "kurum_taramasi/kontrol_edilemeyen",
     "neden": "takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)"
    }
   ],
   "hedef_fiyat_tuhaf": [
    {
     "sembol": "MAVI",
+    "kurum": "Ak Yatırım",
+    "tarih": "2026-12-11",
+    "hedef_tl": 63.0,
+    "kapanis": 26.02,
+    "kapanis_tarihi": "2026-12-11",
+    "oran": 2.42,
+    "link": "https://hedeffiyat.com.tr/hedef-fiyat/mavi-giyim-sanayi-ve-ticaret-a%C5%9F-hedef-fiyat-2026-12270"
+   },
+   {
+    "sembol": "AKGRT",
+    "kurum": "Deniz Yatırım",
+    "tarih": "2026-12-11",
+    "hedef_tl": 10.2,
+    "kapanis": 4.15,
+    "kapanis_tarihi": "2026-12-11",
+    "oran": 2.46,
+    "link": "https://hedeffiyat.com.tr/hedef-fiyat/aksigorta-a%C5%9F-hedef-fiyat-2026-12135"
+   },
+   {
+    "sembol": "ANSGR",
+    "kurum": "Deniz Yatırım",
+    "tarih": "2026-12-11",
+    "hedef_tl": 48.7,
+    "kapanis": 20.4,
+    "kapanis_tarihi": "2026-12-11",
+    "oran": 2.39,
+    "link": "https://hedeffiyat.com.tr/hedef-fiyat/anadolu-sigorta-%C5%9Firketi-hedef-fiyat-2026-11428"
+   },
+   {
+    "sembol": "ANHYT",
+    "kurum": "Deniz Yatırım",
+    "tarih": "2026-12-11",
+    "hedef_tl": 176.5,
+    "kapanis": 76.05,
+    "kapanis_tarihi": "2026-12-11",
+    "oran": 2.32,
+    "link": "https://hedeffiyat.com.tr/hedef-fiyat/anadolu-hayat-emeklilik-a%C5%9F-hedef-fiyat-2026-11427"
+   },
+   {
+    "sembol": "MAVI",
     "kurum": "Ziraat Yatırım",
     "tarih": "2026-12-10",
     "hedef_tl": 67.5,
-    "kapanis": 27.74,
-    "kapanis_tarihi": "2026-12-10",
-    "oran": 2.43,
+    "kapanis": 26.02,
+    "kapanis_tarihi": "2026-12-11",
+    "oran": 2.59,
     "link": "https://hedeffiyat.com.tr/hedef-fiyat/mavi-giyim-sanayi-ve-ticaret-a%C5%9F-hedef-fiyat-2026-12269"
    },
    {
@@ -830,9 +867,9 @@
     "kurum": "Deniz Yatırım",
     "tarih": "2026-12-10",
     "hedef_tl": 63.0,
-    "kapanis": 27.74,
-    "kapanis_tarihi": "2026-12-10",
-    "oran": 2.27,
+    "kapanis": 26.02,
+    "kapanis_tarihi": "2026-12-11",
+    "oran": 2.42,
     "link": "https://hedeffiyat.com.tr/hedef-fiyat/mavi-giyim-sanayi-ve-ticaret-a%C5%9F-hedef-fiyat-2026-12266"
    },
    {
@@ -840,9 +877,9 @@
     "kurum": "J. P. Morgan",
     "tarih": "2026-12-10",
     "hedef_tl": 1030.0,
-    "kapanis": 402.25,
-    "kapanis_tarihi": "2026-12-10",
-    "oran": 2.56,
+    "kapanis": 397.5,
+    "kapanis_tarihi": "2026-12-11",
+    "oran": 2.59,
     "link": "https://hedeffiyat.com.tr/hedef-fiyat/migros-ticaret-a%C5%9F-hedef-fiyat-2026-12259"
    },
    {
@@ -850,9 +887,9 @@
     "kurum": "J. P. Morgan",
     "tarih": "2026-12-10",
     "hedef_tl": 81.0,
-    "kapanis": 35.06,
-    "kapanis_tarihi": "2026-12-10",
-    "oran": 2.31,
+    "kapanis": 34.72,
+    "kapanis_tarihi": "2026-12-11",
+    "oran": 2.33,
     "link": "https://hedeffiyat.com.tr/hedef-fiyat/sok-marketler-ticaret-hedef-fiyat-2026-12253"
    },
    {
@@ -860,20 +897,20 @@
     "kurum": "Gedik Yatırım",
     "tarih": "2026-12-10",
     "hedef_tl": 63.2,
-    "kapanis": 27.74,
-    "kapanis_tarihi": "2026-12-10",
-    "oran": 2.28,
+    "kapanis": 26.02,
+    "kapanis_tarihi": "2026-12-11",
+    "oran": 2.43,
     "link": "https://hedeffiyat.com.tr/hedef-fiyat/mavi-giyim-sanayi-ve-ticaret-a%C5%9F-hedef-fiyat-2026-11612"
    },
    {
-    "sembol": "DOAS",
-    "kurum": "Deniz Yatırım",
-    "tarih": "2026-12-03",
-    "hedef_tl": 255.0,
-    "kapanis": 107.7,
-    "kapanis_tarihi": "2026-12-10",
-    "oran": 2.37,
-    "link": "https://hedeffiyat.com.tr/hedef-fiyat/do%C4%9Fu%C5%9F-otomotiv-servis-ve-ticaret-a%C5%9F-hedef-fiyat-2026-12075"
+    "sembol": "TSKB",
+    "kurum": "Phillip Capital",
+    "tarih": "2026-12-04",
+    "hedef_tl": 18.4,
+    "kapanis": 8.32,
+    "kapanis_tarihi": "2026-12-11",
+    "oran": 2.21,
+    "link": "https://hedeffiyat.com.tr/hedef-fiyat/t%C3%BCrkiye-sinai-kalkinma-bankasi-a%C5%9F-hedef-fiyat-2026-11552"
    }
   ],
   "bilanco_son_tarihi_gecmis": []
