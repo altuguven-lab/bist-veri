@@ -14,13 +14,13 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 
 ## Son 7 gün yayımlananlar
 
+- 2026-12-10 17:00 [Veriler] [Haftalık Akım Faiz ve Kâr Payı İstatistikleri](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/faiz+istatistikleri/haftalik)
 - 2026-12-10 14:30 [Veriler] [Uluslararası Rezervler ve Döviz Likiditesi (Kasım 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/odemeler+dengesi+ve+ilgili+istatistikler/uluslararasi+rezervler+ve+doviz+likiditesi)
 - 2026-12-10 14:30 [Veriler] [Menkul Kıymet İstatistikleri](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/parasal+ve+finansal+istatistikler/menkul+kiymet+istatistikleri)
 - 2026-12-10 14:30 [Veriler] [Haftalık Para ve Banka İstatistikleri](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/parasal+ve+finansal+istatistikler/haftalik+para+ve+banka+istatistikleri)
 - 2026-12-10 14:00 [Basin Duyurulari] [Faiz Oranlarına İlişkin Basın Duyurusu (2026-53)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/basin/2026/duy2026-53)
 - 2026-12-04 18:00 [Yayinlar] [Aylık Fiyat Gelişmeleri (Kasım 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/568ed898-3ec0-4bc7-9f13-a900f983750b/Afiyatkasim26.pdf?MOD=AJPERES)
 - 2026-12-04 14:30 [Veriler] [Reel Efektif Döviz Kuru (Kasım 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/doviz+kurlari/reel+efektif+doviz+kuruu)
-- 2026-12-03 17:00 [Veriler] [Haftalık Akım Faiz ve Kâr Payı İstatistikleri](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/faiz+istatistikleri/haftalik)
 
 ## Basın duyuruları ve PPK: birincil metinden alanlar (data/tcmb_duyuru.json, data/tcmb_ppk.json)
 
@@ -29,17 +29,6 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 
 ## Önümüzdeki 14 gün (Veri Yayımlama Takvimi)
 
-- 2026-12-10 14:30 Banka ve Kredi Kartı Sektörel Harcama İstatistikleri (49. Hafta 2026) (RİP)
-- 2026-12-10 14:30 Haftalık Para ve Banka İstatistikleri (49. Hafta 2026) (RİP)
-- 2026-12-10 14:30 Menkul Kıymet İstatistikleri (49. Hafta 2026) (RİP)
-- 2026-12-10 14:30 Uluslararası Rezervler ve Döviz Likiditesi (Aylık) (Kasım 2026) (RİP)
-- 2026-12-10 14:30 Uluslararası Rezervler ve Döviz Likiditesi (Haftalık) (49. Hafta 2026) (RİP)
-- 2026-12-10 15:30 Zorunlu Karşılığa Tabi Katılım Fonları (48. Hafta 2026) (RİP)
-- 2026-12-10 15:30 Zorunlu Karşılığa Tabi Mevduatlar (48. Hafta 2026) (RİP)
-- 2026-12-10 17:00 Katılma  Hesabı  Kâr Oranları  (Haftalık Akım, Ağırlıklı Ortalama) (49. Hafta 2026) (RİP)
-- 2026-12-10 17:00 Kredi Faiz Oranları (Haftalık Akım, Ağırlıklı Ortalama) (49. Hafta 2026) (RİP)
-- 2026-12-10 17:00 Kredi Kâr Oranları (Haftalık Akım, Ağırlıklı Ortalama) (49. Hafta 2026) (RİP)
-- 2026-12-10 17:00 Mevduat Faiz Oranları (Haftalık Akım, Ağırlıklı Ortalama) (49. Hafta 2026) (RİP)
 - 2026-12-11 10:00 Piyasa Katılımcıları Anketi (Aralık 2026) (RİP)
 - 2026-12-11 10:00 Ödemeler Dengesi İstatistikleri (Ekim 2026) (RİP)
 - 2026-12-16 10:00 Konut Fiyat Endeksi (Kasım 2025) (RİP)
@@ -48,6 +37,17 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 - 2026-12-17 14:30 Haftalık Para ve Banka İstatistikleri (50. Hafta 2026) (RİP)
 - 2026-12-17 14:30 Menkul Kıymet İstatistikleri (50. Hafta 2026) (RİP)
 - 2026-12-17 14:30 Uluslararası Rezervler ve Döviz Likiditesi (Haftalık) (50. Hafta 2026) (RİP)
+- 2026-12-17 15:30 Zorunlu Karşılığa Tabi Katılım Fonları (49. Hafta 2026) (RİP)
 - 2026-12-17 15:30 Zorunlu Karşılığa Tabi Mevduatlar (49. Hafta 2026) (RİP)
+- 2026-12-17 17:00 Katılma  Hesabı  Kâr Oranları  (Haftalık Akım, Ağırlıklı Ortalama) (50. Hafta 2026) (RİP)
+- 2026-12-17 17:00 Kredi Faiz Oranları (Haftalık Akım, Ağırlıklı Ortalama) (50. Hafta 2026) (RİP)
+- 2026-12-17 17:00 Kredi Kâr Oranları (Haftalık Akım, Ağırlıklı Ortalama) (50. Hafta 2026) (RİP)
+- 2026-12-17 17:00 Mevduat Faiz Oranları (Haftalık Akım, Ağırlıklı Ortalama) (50. Hafta 2026) (RİP)
+- 2026-12-18 10:00 Uluslararası Yatırım Pozisyonu (Aylık) (Ekim 2026) (RİP)
+- 2026-12-21 10:00 İktisadi Yönelim İstatistikleri ve Reel Kesim Güven Endeksi (Aralık 2026) (RİP)
+- 2026-12-21 10:00 İmalat Sanayi Kapasite Kullanım Oranı (Aralık 2026) (RİP)
+- 2026-12-22 10:00 Finansal Hizmetler İstatistikleri ve Finansal Hizmetler Güven Endeksi (Aralık 2026) (RİP)
+- 2026-12-22 14:30 Finansal Kesim Dışındaki Firmaların Döviz Varlık ve Yükümlülükleri (Ekim 2026) (RİP)
+- 2026-12-23 10:00 Hanehalkı Beklenti Anketi (Aralık 2026) (RİP)
 
 Gözlem amaçlıdır, tavsiye değildir.
