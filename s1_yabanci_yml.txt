@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: "31 16 * * 5"
   workflow_dispatch:
+    inputs:
+      s1a_tam:
+        description: "S1A veri tamamlama kosusu (BIR KEZ; 3 ayri deneme sayilir; ON KAYIT 10.12e notu)"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -29,6 +34,7 @@ jobs:
       - run: python s1_yabanci.py
         env:
           TCMB_EVDS_API_KEY: ${{ secrets.TCMB_EVDS_API_KEY }}
+          S1A_TAM: ${{ inputs.s1a_tam && '1' || '' }}
       - name: Commit
         if: always()
         run: |

@@ -17,3 +17,7 @@ if ta.change(time("D")) != 0
 ```
 
 Alıcı tarafta (`cloudflare_kopru.js` alan kopyalama listesi ve `gunluk_ozet_kapsama.py`) alan V163.4 kurulumuyla birlikte eklenir.
+
+## Not (10.12.2026, paket110; dış inceleme)
+- G8 sayacı **birim** sorunu: bir `alert()` çağrısı birden fazla `eventId`/sinyal satırı taşıyabilir. `gonderilen_bugun` webhook **çağrısını** sayarsa, GitHub tarafındaki `signals` satır sayısıyla kıyas yanlış "kayıp" üretir. Çözüm: iki sayacı ayrı tut (`cagri_bugun`, `olay_bugun` = gönderilen olay/satır adedi) ve köprü uzlaştırmasını yalnız aynı birimle yap.
+- Kabul kaydı için risk olayının gerçekten tetiklendiği bir örnek gerekir: (a) önceki seansta bekleyen POZ olayının sonraki seansta sönmesi, (b) gerçek pozisyonda ACIL_CIK'ın cooldown sırasında gönderilmesi; sayaçlar olay bazında uzlaştırılır. Sembol başına 8 tam seans koşulu sürer.

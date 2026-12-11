@@ -1,15 +1,11 @@
 {
- "uretim_utc": "2026-12-10T04:10:45.032307+00:00",
+ "uretim_utc": "2026-12-11T06:38:06.551040+00:00",
  "kaynak": "TCMB EVDS (birincil)",
  "seriler": {
   "yabanci_hisse_net_mn_usd": {
    "kod": "TP.MKNETHAR.M7",
    "frekans": "haftalik",
    "gozlem": [
-    {
-     "tarih": "10-11-2023",
-     "deger": 7.27
-    },
     {
      "tarih": "17-11-2023",
      "deger": 119.47
@@ -645,6 +641,10 @@
     {
      "tarih": "27-11-2026",
      "deger": -331.35
+    },
+    {
+     "tarih": "04-12-2026",
+     "deger": -456.55
     }
    ]
   },
@@ -652,10 +652,6 @@
    "kod": "TP.MKNETHAR.M8",
    "frekans": "haftalik",
    "gozlem": [
-    {
-     "tarih": "10-11-2023",
-     "deger": 130.99
-    },
     {
      "tarih": "17-11-2023",
      "deger": 4.89
@@ -1291,6 +1287,10 @@
     {
      "tarih": "27-11-2026",
      "deger": -1184.62
+    },
+    {
+     "tarih": "04-12-2026",
+     "deger": -634.55
     }
    ]
   },
@@ -1298,10 +1298,6 @@
    "kod": "TP.MKNETHAR.M1",
    "frekans": "haftalik",
    "gozlem": [
-    {
-     "tarih": "10-11-2023",
-     "deger": 29206.95
-    },
     {
      "tarih": "17-11-2023",
      "deger": 28972.23
@@ -1937,6 +1933,10 @@
     {
      "tarih": "27-11-2026",
      "deger": 30574.84
+    },
+    {
+     "tarih": "04-12-2026",
+     "deger": 30063.4
     }
    ]
   },
@@ -2815,10 +2815,6 @@
    "frekans": "isgunu",
    "gozlem": [
     {
-     "tarih": "20-04-2026",
-     "deger": 40.0
-    },
-    {
      "tarih": "21-04-2026",
      "deger": 40.0
     },
@@ -3453,6 +3449,10 @@
     {
      "tarih": "09-12-2026",
      "deger": 39.0
+    },
+    {
+     "tarih": "10-12-2026",
+     "deger": 39.0
     }
    ]
   },
@@ -3460,10 +3460,6 @@
    "kod": "TP.BISTTLREF.ORAN",
    "frekans": "isgunu",
    "gozlem": [
-    {
-     "tarih": "17-04-2026",
-     "deger": 39.8118
-    },
     {
      "tarih": "20-04-2026",
      "deger": 39.8807
@@ -4099,6 +4095,10 @@
     {
      "tarih": "08-12-2026",
      "deger": 38.9946
+    },
+    {
+     "tarih": "09-12-2026",
+     "deger": 38.9942
     }
    ]
   },
@@ -4408,10 +4408,6 @@
    "kod": "TP.AB.TOPLAM",
    "frekans": "haftalik",
    "gozlem": [
-    {
-     "tarih": "10-11-2023",
-     "deger": 128612.0
-    },
     {
      "tarih": "17-11-2023",
      "deger": 134467.0
@@ -5047,6 +5043,10 @@
     {
      "tarih": "27-11-2026",
      "deger": 136657.106
+    },
+    {
+     "tarih": "04-12-2026",
+     "deger": 140249.0795
     }
    ]
   },
@@ -9306,37 +9306,37 @@
  "ozet": {
   "yabanci_hisse": {
    "son_hafta": {
-    "tarih": "27-11-2026",
-    "deger": -331.35
+    "tarih": "04-12-2026",
+    "deger": -456.55
    },
-   "son_4_hafta_toplam": 234.2,
-   "son_13_hafta_toplam": -580.0,
-   "yilbasindan_toplam": 1477.3,
-   "ardisik_hafta": -2,
+   "son_4_hafta_toplam": -589.5,
+   "son_13_hafta_toplam": -389.0,
+   "yilbasindan_toplam": 1020.7,
+   "ardisik_hafta": -3,
    "not": "Pozitif = yurt disi yerlesikler net ALICI (milyon USD, fiyat/kur etkisinden arindirilmis net hareket)."
   },
   "yabanci_dibs": {
    "son_hafta": {
-    "tarih": "27-11-2026",
-    "deger": -1184.62
+    "tarih": "04-12-2026",
+    "deger": -634.55
    },
-   "son_4_hafta_toplam": -1513.8,
-   "son_13_hafta_toplam": -2738.6,
-   "ardisik_hafta": -2
+   "son_4_hafta_toplam": -2185.3,
+   "son_13_hafta_toplam": -3529.9,
+   "ardisik_hafta": -3
   },
   "yabanci_hisse_stok": {
    "son": {
-    "tarih": "27-11-2026",
-    "deger": 30574.84
+    "tarih": "04-12-2026",
+    "deger": 30063.4
    },
    "13_hafta_once": {
-    "tarih": "28-08-2026",
-    "deger": 43263.91
+    "tarih": "04-09-2026",
+    "deger": 40908.93
    }
   },
   "reel_faiz": {
    "politika_faizi": {
-    "tarih": "09-12-2026",
+    "tarih": "10-12-2026",
     "deger": 39.0
    },
    "tufe_beklenti_12ay": {
@@ -9345,8 +9345,8 @@
    },
    "ex_ante_reel_faiz_pct": 14.96,
    "tlref": {
-    "tarih": "08-12-2026",
-    "deger": 38.9946
+    "tarih": "09-12-2026",
+    "deger": 38.9942
    },
    "bis_politika_faizi": {
     "tarih": "2026-10",
@@ -9363,11 +9363,11 @@
   },
   "tcmb_rezerv": {
    "son": {
-    "tarih": "27-11-2026",
-    "deger": 136657.106
+    "tarih": "04-12-2026",
+    "deger": 140249.0795
    },
-   "haftalik_degisim": -5315.1,
-   "4_hafta_degisim": -21449.9
+   "haftalik_degisim": 3592.0,
+   "4_hafta_degisim": -20814.4
   },
   "reel_efektif_kur": {
    "son": {

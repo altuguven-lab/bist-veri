@@ -1,0 +1,144 @@
+{
+ "aciklama": "Kayit butunlugu: bilinen gecmis ihlaller. Her satir TEK commit'i kapsar; sonraki her ihlal yine hata verir. Satirlar yalniz Altug onayiyla eklenir.",
+ "onay": "Altug, 10.12.2026 (dis inceleme sonrasi 'a' secenegi)",
+ "istisnalar": [
+  {
+   "yol": "data/likidite/deneme_kaydi.json",
+   "commit": "e71f5ee9",
+   "tarih": "2026-12-09T11:13",
+   "degisen_hukum": {},
+   "eklenen_anahtar": [],
+   "kayit_sayisi": [
+    1,
+    1
+   ],
+   "neden": "Betik deneme_kaydi.json'u her calismada yeniden yaziyordu (yalniz ekleme kuralina aykiri). 10.12 paket110 ile arastirma_defteri.deneme_ekle'ye gecildi. Bu commit'te yalniz zaman damgasi degisti; hukum degismedi."
+  },
+  {
+   "yol": "data/s1_yabanci/deneme_kaydi.json",
+   "commit": "83bcc09d",
+   "tarih": "2026-12-10T09:39",
+   "degisen_hukum": {},
+   "eklenen_anahtar": [],
+   "kayit_sayisi": [
+    1,
+    1
+   ],
+   "neden": "Betik deneme_kaydi.json'u her calismada yeniden yaziyordu (yalniz ekleme kuralina aykiri). 10.12 paket110 ile arastirma_defteri.deneme_ekle'ye gecildi. Bu commit'te yalniz zaman damgasi degisti; hukum degismedi."
+  },
+  {
+   "yol": "data/s1_yabanci/deneme_kaydi.json",
+   "commit": "42581be1",
+   "tarih": "2026-12-10T11:14",
+   "degisen_hukum": {},
+   "eklenen_anahtar": [],
+   "kayit_sayisi": [
+    1,
+    1
+   ],
+   "neden": "Betik deneme_kaydi.json'u her calismada yeniden yaziyordu (yalniz ekleme kuralina aykiri). 10.12 paket110 ile arastirma_defteri.deneme_ekle'ye gecildi. Bu commit'te yalniz zaman damgasi degisti; hukum degismedi."
+  },
+  {
+   "yol": "data/s1_yabanci/deneme_kaydi.json",
+   "commit": "aad2a94f",
+   "tarih": "2026-12-10T12:45",
+   "degisen_hukum": {
+    "S1A_H10": [
+     "BEKLEYEN_HUKUM",
+     "KENAR_YOK"
+    ],
+    "S1A_H20": [
+     "BEKLEYEN_HUKUM",
+     "KENAR_YOK"
+    ],
+    "S1A_SESSIZ": [
+     "BEKLEYEN_HUKUM",
+     "KENAR_YOK"
+    ]
+   },
+   "eklenen_anahtar": [],
+   "kayit_sayisi": [
+    1,
+    1
+   ],
+   "neden": "Betik deneme_kaydi.json'u her calismada yeniden yaziyordu (yalniz ekleme kuralina aykiri). 10.12 paket110 ile arastirma_defteri.deneme_ekle'ye gecildi. Bu commit'te bekleyen statudeki S1A anahtarlari kesin hukme (KENAR_YOK) gecti; kesin hukum silinmedi."
+  },
+  {
+   "yol": "data/s1_yabanci/deneme_kaydi.json",
+   "commit": "dabd3a51",
+   "tarih": "2026-12-10T13:02",
+   "degisen_hukum": {},
+   "eklenen_anahtar": [],
+   "kayit_sayisi": [
+    1,
+    1
+   ],
+   "neden": "Betik deneme_kaydi.json'u her calismada yeniden yaziyordu (yalniz ekleme kuralina aykiri). 10.12 paket110 ile arastirma_defteri.deneme_ekle'ye gecildi. Bu commit'te yalniz zaman damgasi degisti; hukum degismedi."
+  },
+  {
+   "yol": "data/s1_yabanci/deneme_kaydi.json",
+   "commit": "adb2d105",
+   "tarih": "2026-12-10T13:36",
+   "degisen_hukum": {},
+   "eklenen_anahtar": [
+    "S1A_TAM_H10",
+    "S1A_TAM_H20",
+    "S1A_TAM_SESSIZ"
+   ],
+   "kayit_sayisi": [
+    1,
+    1
+   ],
+   "neden": "Betik deneme_kaydi.json'u her calismada yeniden yaziyordu (yalniz ekleme kuralina aykiri). 10.12 paket110 ile arastirma_defteri.deneme_ekle'ye gecildi. Bu commit'te yeni anahtarlar mevcut kaydin icine eklendi (ayri kayit yerine)."
+  },
+  {
+   "yol": "data/s1_yabanci/deneme_kaydi.json",
+   "commit": "692ce5ee",
+   "tarih": "2026-12-10T13:50",
+   "degisen_hukum": {},
+   "eklenen_anahtar": [],
+   "kayit_sayisi": [
+    1,
+    1
+   ],
+   "neden": "Betik deneme_kaydi.json'u her calismada yeniden yaziyordu (yalniz ekleme kuralina aykiri). 10.12 paket110 ile arastirma_defteri.deneme_ekle'ye gecildi. Bu commit'te yalniz zaman damgasi degisti; hukum degismedi."
+  },
+  {
+   "yol": "data/s1_yabanci/deneme_kaydi.json",
+   "commit": "e9afdd06",
+   "tarih": "2026-12-10T14:21",
+   "degisen_hukum": {
+    "S1A_TAM_H10": [
+     "KENAR_YOK",
+     null
+    ],
+    "S1A_TAM_H20": [
+     "KENAR_YOK",
+     null
+    ],
+    "S1A_TAM_SESSIZ": [
+     "KENAR_YOK",
+     null
+    ]
+   },
+   "eklenen_anahtar": [],
+   "kayit_sayisi": [
+    1,
+    1
+   ],
+   "neden": "Betik deneme_kaydi.json'u her calismada yeniden yaziyordu (yalniz ekleme kuralina aykiri). 10.12 paket110 ile arastirma_defteri.deneme_ekle'ye gecildi. Bu commit'te S1A_TAM_* kesin hukumleri (KENAR_YOK, gecersiz kosu) kayittan DUSTU. paket111 bunlari S1A_TAM1_* adiyla yeniden ekler; deneme sayimi korunur."
+  },
+  {
+   "yol": "data/s1_yabanci/deneme_kaydi.json",
+   "commit": "02f52528",
+   "tarih": "2026-12-10T14:23",
+   "degisen_hukum": {},
+   "eklenen_anahtar": [],
+   "kayit_sayisi": [
+    1,
+    1
+   ],
+   "neden": "Betik deneme_kaydi.json'u her calismada yeniden yaziyordu (yalniz ekleme kuralina aykiri). 10.12 paket110 ile arastirma_defteri.deneme_ekle'ye gecildi. Bu commit'te yalniz zaman damgasi degisti; hukum degismedi."
+  }
+ ]
+}

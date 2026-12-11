@@ -4,10 +4,8 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-# 10.12.2026 (PR #35): bist100_uyelik_geri.yml ile ayni klasoru (data/arsiv/bist_duyuru) yaziyor;
-# wf_denetim "kesin cakisma" verdi. Ayni concurrency grubuna alindi.
 concurrency:
-  group: bist100-geri
+  group: bist100-geri          # 10.12 paket110: ayni arsiv agaci (data/arsiv/bist_duyuru) -> ortak grup
   cancel-in-progress: false
 jobs:
   kesif:
@@ -24,7 +22,7 @@ jobs:
         run: |
           git config user.name "kesif-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/arsiv/bist_duyuru 2>/dev/null || true
+          git add data/arsiv/bist_duyuru/kesif 2>/dev/null || true   # 10.12 paket110: tek yazici; ham/ uyelik is akisinin
           git diff --staged --quiet && exit 0
           git commit -m "BIST endeks duyurulari kesif [skip ci]"
           git pull --rebase origin main && git push

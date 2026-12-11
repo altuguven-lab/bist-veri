@@ -1,54 +1,55 @@
-# Akşam denetimi — 2026-12-09 (üretim 2026-12-10 09:28 TR)
+# Akşam denetimi — 2026-12-10 (üretim 2026-12-10 22:57 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
-## (a) Cloudflare zamanlı tetikleri: {'HATA': 2, 'OK': 42}
+## (a) Cloudflare zamanlı tetikleri: {'HATA': 1, 'OK': 43}
 
-- 09:04 risk_saglik_tetikle → Risk ve Saglik Paketi: **HATA** (failure, 09:05) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48240907275)
-- 14:36 risk_saglik_tetikle → Risk ve Saglik Paketi: **HATA** (failure, 14:37) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48293190888)
+- 09:10 h6_golge_tetikle → H6 Golge Izleme: **HATA** (failure, 09:11) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48485289831)
 
-## (b) Başarısız çalışmalar (16)
+## (b) Başarısız çalışmalar (21)
 
-- 16:56 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48317944684)
-- 16:08 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48308951156)
-- 16:06 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48308588360)
-- 15:53 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48306373382)
-- 15:50 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48305806135)
-- 15:38 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48303665875)
-- 15:21 BIST100 Uyelik Geri (workflow_dispatch): kur / Commit [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48300798520)
-- 15:21 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48300679352)
-- 15:11 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48299083875)
-- 14:53 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48295985311)
-- 14:51 Testler (push): test / Kayit butunlugu (ileri donem ve deneme kayitlari yalniz eklenebilir; paket80) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48295585590)
-- 14:37 Risk ve Saglik Paketi (repository_dispatch): saglik / Saglik kontrolu [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48293190888)
-- 12:03 Testler (push): test / Testler (tests/ - pytest.ini) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48266823503)
-- 12:02 Testler (push): test / Testler (tests/ - pytest.ini) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48266673268)
-- 11:12 Aday Sinyaller (workflow_dispatch): olc / Calistir [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48258761929)
-- 09:05 Risk ve Saglik Paketi (repository_dispatch): saglik / Saglik kontrolu [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48240907275)
+- 17:36 Testler (push): test / Kayit butunlugu (ileri donem ve deneme kayitlari yalniz eklenebilir; paket80) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48569768791)
+- 17:34 Testler (push): test / Kayit butunlugu (ileri donem ve deneme kayitlari yalniz eklenebilir; paket80) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48569487019)
+- 17:33 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48569233860)
+- 16:56 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48561927994)
+- 16:06 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48552671940)
+- 16:05 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48552503087)
+- 15:16 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48543855430)
+- 13:44 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48528064646)
+- 12:12 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48512086955)
+- 11:42 Testler (pull_request): test / Kayit butunlugu (ileri donem ve deneme kayitlari yalniz eklenebilir; paket80) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48507247530)
+- 11:00 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48500554685)
+- 10:55 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48499809310)
+- 10:45 Testler (pull_request): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48498331624)
+- 10:14 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48493930192)
+- 10:13 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48493792048)
+- 09:55 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48491232663)
+- 09:53 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48491030997)
+- 09:20 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48486522549)
+- 09:19 Testler (push): test / Workflow yazma denetimi (ayni dosyaya farkli grupla yazan workflow varsa hata) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48486375561)
+- 09:11 H6 Golge Izleme (repository_dispatch): golge / H6 golge [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48485289831)
+- 00:42 H6 Golge Izleme (schedule): golge / H6 golge [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48412110806)
 
-Bilgi: schedule / workflow_run çalışmaları: Aksam Denetimi (schedule) 2, Alarm Karnesi (schedule) 1, Arastirma Akisi (schedule) 3, Açığa Satış Topla (schedule) 2, BIST Resmi Veri (schedule) 1, Bilanco Takvimi (schedule) 1, Dusuk Teyit x Yuksek Hareket Gozlem (schedule) 1, H12 P4 Hacimli (schedule) 1, H5 Alarm Filtresi (schedule) 1, Haber Akisi Guncelle (schedule) 2, IP8 gunluk sinyal arsivi (schedule) 1, KAP Bildirim Guncelle (schedule) 1, KAP Finansal Rapor Tarihleri (schedule) 1, KAP PDF Ozet (schedule) 1, Konsensus Topla (schedule) 1, Kopru Sessizlik Izleyici (schedule) 2, Kuresel Gosterge (schedule) 1, Kurum Taramasi (schedule) 3, Makro Akim Reel (schedule) 1, Makro Guncel Durum (workflow_run) 3, Paket83 Olcum (schedule) 1, Paket83 Olcum (workflow_run) 2, SQZ Skoru (VIOP Sikisma Radari) (schedule) 1, Seans Kapanisi Paketi (schedule) 1, TCMB EVDS Veri (workflow_run) 2, TCMB Yayin Takibi (schedule) 2, TV Arsiv Birlestir (schedule) 1, VIOP Hisse Vadeli Özet (schedule) 1, Veri Arsivi Gunluk (schedule) 1, Veri Arsivi Haber (schedule) 3
+Bilgi: schedule / workflow_run çalışmaları: Aksam Denetimi (schedule) 2, Alarm Karnesi (schedule) 1, Arastirma Akisi (schedule) 2, Açığa Satış Topla (schedule) 1, BIST Resmi Veri (schedule) 1, BIST Veri Guncelleme (schedule) 1, Dusuk Teyit x Yuksek Hareket Gozlem (schedule) 1, Gunluk Gozlem Cetveli (schedule) 1, H12 P4 Hacimli (schedule) 1, H5 Alarm Filtresi (schedule) 1, H6 Golge Izleme (schedule) 1, Haber Akisi Guncelle (schedule) 1, IP8 gunluk sinyal arsivi (schedule) 1, KAP Finansal Rapor Tarihleri (schedule) 1, Konsensus Topla (schedule) 1, Kopru Nabiz (schedule) 1, Kopru Sessizlik Izleyici (schedule) 3, Kuresel Gosterge (schedule) 3, Kurum Taramasi (schedule) 2, Makro Akim Reel (schedule) 1, Makro Guncel Durum (workflow_run) 4, Paket83 Olcum (schedule) 1, Paket83 Olcum (workflow_run) 2, Risk ve Saglik Paketi (schedule) 1, SQZ Skoru (VIOP Sikisma Radari) (schedule) 1, Sabah Veri Paketi (schedule) 1, Seans Kapanisi Paketi (schedule) 1, TCMB EVDS Veri (schedule) 1, TCMB EVDS Veri (workflow_run) 2, TCMB Yayin Takibi (schedule) 3, TV Arsiv Birlestir (schedule) 1, VIOP Hisse Vadeli Özet (schedule) 2, Veri Arsivi Gunluk (schedule) 1, Veri Arsivi Haber (schedule) 2, Yabanci Oran Arsiv (schedule) 1
 
 ## (c) Köprü ve alarmlar
 
-- Köprü commit'leri: Pipedream TV sinyal 0, Cloudflare yedeği 31 commit / 148 kayıt (0 normal), Piyasa günlük CF 1
-- GUNLUK_OZET kapsaması: {'durum': 'TAM', 'beklenen': 32, 'gelen': 32, 'eksik': [], 'ana_surum': 'v163.2', 'denetim_tr': '09.12 18:31'}
-- Alarm sayımı (aylık arşiv, eventId tekil): 116 (GUNLUK_OZET hariç), ACIL_CIK 1, IC_STOP 8, P2_ADAY 6, P3_HACIM_BEKLE 35, P3_RADAR 5, P3_SKOR_AL 6, P4_HAZIRLIK 43, SEKTOR_ROTASYONU 9, TASIMA 3
-- Portföy kaydı: son güncelleme 2026-08-26T06:50:00.787081+00:00 (105 gün) ⚠ 7 günden eski
+- Köprü commit'leri: Pipedream TV sinyal 0, Cloudflare yedeği 31 commit / 193 kayıt (0 normal), Piyasa günlük CF 1
+- GUNLUK_OZET kapsaması: {'durum': 'TAM', 'beklenen': 32, 'gelen': 32, 'eksik': [], 'ana_surum': 'v163.2', 'denetim_tr': '10.12 18:31'}
+- Alarm sayımı (aylık arşiv, eventId tekil): 161 (GUNLUK_OZET hariç), IC_STOP 11, P2_ADAY 9, P3_HACIM_BEKLE 38, P3_RADAR 10, P3_SKOR_AL 13, P4_HAZIRLIK 57, SEKTOR_ROTASYONU 21, TASIMA 2
+- Portföy kaydı: son güncelleme 2026-08-26T06:50:00.787081+00:00 (106 gün) ⚠ 7 günden eski
 
 ## (d) Veri tazeliği ve tutarlılık (brifing_on_kontrol.py, akşam)
 
-- Bayat dosya yok.
-- Açık çelişki: XU500 2026-12-09 resmi degisim: borsaistanbul.com %3.5543641988e-05 ↔ Yahoo yok
-- Açık çelişki: XU100 2026-12-09 resmi degisim: borsaistanbul.com %-1.9700023215e-05 ↔ Yahoo %1.42 (son 10816.8398)
-- Açık çelişki: XU030 2026-12-09 resmi degisim: borsaistanbul.com %-1.5506754575e-05 ↔ Yahoo %1.64 (son 13635.0703)
-- Açık çelişki: XK100 2026-12-09 resmi degisim: borsaistanbul.com %9.491860932e-06 ↔ Yahoo yok
-- Açık çelişki: XUTUM 2026-12-09 resmi degisim: borsaistanbul.com %3.3869737566e-05 ↔ Yahoo yok
-- Açık çelişki: XTUMY 2026-12-09 resmi degisim: borsaistanbul.com %-8.441863717e-06 ↔ Yahoo yok
-- Açık çelişki: XLBNK 2026-12-09 resmi degisim: borsaistanbul.com %-3.1947181078e-05 ↔ Yahoo yok
-- Açık çelişki: XBLSM 2026-12-09 resmi degisim: borsaistanbul.com %2.8731867212e-05 ↔ Yahoo yok
+- Bayat/yok: Takvim (takvim.json) (son 2026-12-01 12:00)
+- Açık çelişki: MAVI hedef (İş Yatırım): 57.14 TL (2026-12-10), 57.0 TL (2026-12-10) ↔ ayni kurum, 7 gun
 - Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: 2026-12-10 TCMB PPK faiz karari - birincil kaynakla teyit edilmedi
 - Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
-- Erişilemeyen: TÜİK takvimi (Actions): durum KESIF (ayristirici kesif asamasinda)
-- Hedef/fiyat oranı tuhaf: DOAS Deniz Yatırım 2026-12-03 (oran 2.4)
+- Hedef/fiyat oranı tuhaf: MAVI Ziraat Yatırım 2026-12-10 (oran 2.43)
+- Hedef/fiyat oranı tuhaf: MAVI Deniz Yatırım 2026-12-10 (oran 2.27)
+- Hedef/fiyat oranı tuhaf: MGROS J. P. Morgan 2026-12-10 (oran 2.56)
+- Hedef/fiyat oranı tuhaf: SOKM J. P. Morgan 2026-12-10 (oran 2.31)
+- Hedef/fiyat oranı tuhaf: MAVI Gedik Yatırım 2026-12-10 (oran 2.28)
+- Hedef/fiyat oranı tuhaf: DOAS Deniz Yatırım 2026-12-03 (oran 2.37)
 
 Gözlem amaçlıdır, tavsiye değildir.

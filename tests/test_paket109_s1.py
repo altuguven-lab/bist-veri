@@ -80,3 +80,33 @@ def test_onaysiz_calismaz(monkeypatch, tmp_path):
     monkeypatch.setattr(S, "ON_KAYIT", str(tmp_path / "yok.md"))
     monkeypatch.setattr(S, "onay_tarihi", lambda yol=None: None)
     assert S.main() == 0
+
+
+def test_java_sargi_coz():
+    pdf = b"%PDF-1.4 icerik %%EOF"
+    sar = b"\xac\xed\x00\x05ur\x00\x02[B\xac\xf3\x17\xf8\x06\x08T\xe0\x02\x00\x00xp" + len(pdf).to_bytes(4, "big") + pdf
+    assert S.java_sargi_coz(sar) == pdf
+
+
+def test_e_eksiz_kod_satiri():
+    d, t = S.pdf_ayristir("2022 YILI OCAK AYINDA\nAKBNK AKBANK T.A.Ş. 1.272 84.840 1.721.224.041 1.307 87.149 1.768.331.659\n"
+                          "TOPLAM 1.000 2.000 3.000 4.000 5.000 6.000")
+    assert d == (2022, 1) and set(t) == {"AKBNK"}
+
+
+def test_virgul_binlik_ve_yapisik_ad():
+    d, t = S.pdf_ayristir("2021 YILI KASIM AYINDA\n"
+                          "BIMAS.E BİM BİRLEŞİK MAĞAZALAR A.Ş. 12,345,678 1,234,567,890 123,456,789 23,456,789 2,345,678,901 234,567,890\n"
+                          "ADESE.E ADESE ALIŞVERİŞ TİCARET A.Ş1.1,234,567 12,345,678 1,234,567 12,345,678 23,456,789 2,345,678")
+    assert t["BIMAS"] == (123456789.0, 234567890.0)
+    assert t["ADESE"] == (1234567.0, 2345678.0)
+
+
+def test_mutabakat():
+    metin = ("2021 YILI KASIM AYINDA\nYILDIZ PAZAR\nAAAA A.S. 1 2 100,000 1 2 50,000\nBBBB B A.S. 1 2 300,000 1 2 150,000\n"
+             "TOPLAM 1 2 400,000 1 2 200,000\nANA PAZAR\nCCCC C A.S. 1 2 50,000 1 2 10,000\nTOPLAM 1 2 50,000 1 2 10,000\n"
+             "GENEL TOPLAM 1 2 460,000 1 2 215,000")
+    d, t = S.pdf_ayristir(metin)
+    assert "GENEL" not in t and set(t) == {"AAAA", "BBBB", "CCCC"}
+    m = S.mutabakat(metin, t)
+    assert m["bicim"] == "virgul" and m["bolum"] == 2 and m["bolum_tutan"] == 2 and m["oran_alis"] == 1.0

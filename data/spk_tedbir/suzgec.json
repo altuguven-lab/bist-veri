@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2026-12-10T06:45:35.574406+00:00",
- "tarih": "2026-12-10",
+ "uretim_utc": "2026-12-11T04:45:29.064174+00:00",
+ "tarih": "2026-12-11",
  "yaptirimli_90g": {
   "ALKLC": [
    {
@@ -168,6 +168,23 @@
     "sure_kaynak": "varsayilan_ampirik",
     "maddeler": [
      "107/1"
+    ]
+   }
+  ],
+  "EGEGY": [
+   {
+    "bulten": "2026/90",
+    "tarih": "2026-12-10",
+    "tur": "islem_yasagi+tedbir",
+    "gerekce": [
+     "islem_bazli_manipulasyon"
+    ],
+    "sure_ay": 6,
+    "sure_kaynak": "bulten",
+    "maddeler": [
+     "104",
+     "107/1",
+     "128/1-a"
     ]
    }
   ],
@@ -854,6 +871,7 @@
   "DESPC",
   "DSTKF",
   "EDATA",
+  "EGEGY",
   "EPLAS",
   "ESEN",
   "EUKYO",
@@ -904,7 +922,7 @@
    "teyit": "birincil",
    "teyit_tarihi": "2026-12-07",
    "tarih": "2026-12-31",
-   "kalan_gun": 21
+   "kalan_gun": 20
   },
   {
    "id": "fon_portfoy_siniri_tam_uyum",
@@ -915,11 +933,11 @@
    "teyit": "birincil",
    "teyit_tarihi": "2026-12-07",
    "tarih": "2027-01-31",
-   "kalan_gun": 52
+   "kalan_gun": 51
   }
  ],
  "sure_kapsama": {
-  "sure_okundu": 224,
+  "sure_okundu": 225,
   "sure_tasimayan_tur": 285,
   "tedbir_suresiz": 45,
   "diger_suresiz": 45
