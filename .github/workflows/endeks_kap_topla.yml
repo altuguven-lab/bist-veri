@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: endeks-kap
+  group: bist100-geri          # 11.12 paket117: data/endeks_kap/liste.json ortak (bist100_uyelik_geri de yaziyor)
   cancel-in-progress: false
 
 jobs:
