@@ -22,7 +22,7 @@ jobs:
         run: |
           git config user.name "kesif-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/kesif/ || true
+          for y in data/kesif/cds.json data/kesif/cds_ham; do [ -e "$y" ] && git add "$y"; done; true   # 11.12 paket117: dar yol (tek yazici)
           git diff --staged --quiet && exit 0
           git commit -m "Kesif CDS $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
           for i in 1 2 3 4 5; do
