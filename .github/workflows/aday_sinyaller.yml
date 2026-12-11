@@ -30,7 +30,7 @@ jobs:
         run: |
           git config user.name "h-test-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/aday_sinyaller 2>/dev/null || true
+          for y in data/aday_sinyaller/sonuc.json data/aday_sinyaller/sonuc.md; do [ -e "$y" ] && git add "$y"; done; true   # 11.12 paket117: dar yol (tek yazici)
           git diff --staged --quiet && exit 0
           git commit -m "Aday sinyaller tarihsel olcum $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
           for i in 1 2 3 4 5; do
