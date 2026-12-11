@@ -52,7 +52,7 @@ Sorun çalışmanın azlığı değil, sorulan sorudur: "Hangi teknik kalıp 3 g
     - Aşamalar: Fikir → Ön kayıt → Keşif → İç doğrulama → Bağımsız doğrulama → Gölge portföy (ileri kayıt) → Küçük sermaye → Kademeli büyütme → Emeklilik. Her modelin aşaması `MODEL_KARTLARI.md`'de tutulur. Bir aşama atlanmaz.
     - İleri getiri pencereleri çakışan olay çalışmalarında (H tipi, ör. 20 günlük ufuk) arındırılmış (purged) bölme ve ambargo zorunludur. Aylık, çakışmasız portföy getirilerinde gerekmez; orada PBO/CSCV kullanılır.
     - Her sonuç meta verisi (`sonuc_meta.py`: veri tarihi, sağlayıcı, düzeltme, kaynak özeti, commit) taşır.
-13. **Nokta-zaman evren varsayılandır.** **(TASLAK 11.12.2026 — Altuğ "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince yürürlüğe girer)**
+13. **Nokta-zaman evren varsayılandır.** **(ONAYLANDI 11.12.2026 — Altuğ "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince yürürlüğe girer)**
     - Geçmiş veride yapılan her yeni test, her tarihte o tarihteki gerçek endeks üyeleriyle yapılır (`data/arsiv/endeks_uyelik_geri/bist100.json`). Bugünkü listeyle (`config/bist100_uyeler.txt`) ya da bugünden seçilmiş sabit bir sembol listesiyle yapılan geçmiş test yalnız duyarlılık amacıyla, ön kayıtta gerekçesi yazılarak yapılabilir.
     - Bugünkü liste ya da sabit evrenle alınmış olumlu bir tarihsel sonuç (bugün: H2 ZAYIF, A4 risk adayı), nokta-zaman evrenle tekrarlanmadan karar dayanağı yapılmaz. Tekrar yeni deneme sayılır.
     - Fiyatı bulunamayan eski üyelerin oranı ve bunlar için yapılan varsayım (dışlama ya da son işlem getirisi) sonuçla birlikte yazılır.
