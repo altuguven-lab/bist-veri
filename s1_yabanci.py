@@ -50,7 +50,7 @@ AYLAR = {"OCAK": 1, "ŞUBAT": 2, "SUBAT": 2, "MART": 3, "NİSAN": 4, "NISAN": 4,
          "TEMMUZ": 7, "AĞUSTOS": 8, "AGUSTOS": 8, "EYLÜL": 9, "EYLUL": 9, "EKİM": 10, "EKIM": 10, "KASIM": 11, "ARALIK": 12}
 PAY_YAZ = os.environ.get("S1_PAY_YAZ") == "1"
 DISLA = {"TOPLAM", "DIGER", "DİĞER", "VARANT", "YILDIZ", "PAZAR", "ANA", "ALT", "YAKIN", "BYF", "STOCK", "TOTAL", "OTHER"}
-AYRISTIRICI_SURUM = 4      # onbellek bu surumle isaretlenir; surum degisince yeniden ayristirilir
+AYRISTIRICI_SURUM = 5      # onbellek bu surumle isaretlenir; surum degisince yeniden ayristirilir
 S1A_TAM = os.environ.get("S1A_TAM") == "1"
 TAM_MIN_AY = 100            # tamamlama kosusu yalniz okunan ay >= 100 ise (118 bildirimin buyuk kismi)
 
@@ -84,22 +84,33 @@ def pdf_ayristir(metin, yedek_donem=None):
     donem = donem or yedek_donem
     out = {}
     for satir in metin.splitlines():
-        satir = re.sub(r"\s+\.E\b", ".E", satir)
-        t = satir.split()
-        kod = next((x[:-2] for x in t if re.fullmatch(r"[A-ZÇĞİÖŞÜ0-9]{3,6}\.E", x)), None)
-        if not kod and t and re.fullmatch(r"[A-ZÇĞİÖŞÜ][A-ZÇĞİÖŞÜ0-9]{3,5}", t[0]) and t[0] not in DISLA:
-            kod = t[0]                                    # 10.12e: 2021 sonu sonrasi PDF'lerde ".E" eki yok (varsayim; tani ile teyit)
-        if not kod or len(t) < 7:
-            continue
-        sayi = [x for x in t if re.fullmatch(r"\d{1,3}(?:[.,]\d{3})+|\d+(?:,\d+)?", x)]
-        if len(sayi) < 4:                                  # sondan: alis$ = -4, satis$ = -1 (ilk sayi ada yapisik olabilir)
-            continue
-        out[kod] = (tr_sayi(sayi[-4]), tr_sayi(sayi[-1]))
+        r = satir_coz(satir)
+        if r:
+            out[r[0]] = (r[1], r[2])
     if len(out) < 50:                                    # satir sonlari kaybolmussa: tum metinde KOD.E + 6 sayi kalibi
         N = r"(\d{1,3}(?:[.,]\d{3})+|\d+(?:,\d+)?)"
         for m in re.finditer(r"([A-ZÇĞİÖŞÜ0-9]{3,6})\s*\.E\s+[^\d]{0,80}?" + r"\s+".join([N] * 6), metin):
             out.setdefault(m.group(1), (tr_sayi(m.group(4)), tr_sayi(m.group(7))))
     return donem, out
+
+
+def satir_coz(satir):
+    """Tek satir -> (kod, alis$, satis$) ya da None. 11.12 (paket112): icinde TOPLAM gecen satirlar (ornegin "GENEL TOPLAM")
+    pay satiri sayilmaz; onceki surum ".E"siz bicimde "GENEL"i pay kodu sanabiliyordu (BIST 100 evreninde olmadigi icin
+    skorlari etkilemez, ama mutabakati bozar)."""
+    satir = re.sub(r"\s+\.E\b", ".E", satir)
+    t = satir.split()
+    if any("TOPLAM" in x.upper() for x in t):
+        return None
+    kod = next((x[:-2] for x in t if re.fullmatch(r"[A-ZÇĞİÖŞÜ0-9]{3,6}\.E", x)), None)
+    if not kod and t and re.fullmatch(r"[A-ZÇĞİÖŞÜ][A-ZÇĞİÖŞÜ0-9]{3,5}", t[0]) and t[0] not in DISLA:
+        kod = t[0]                                    # 10.12e: 2021 sonu sonrasi PDF'lerde ".E" eki yok
+    if not kod or len(t) < 7:
+        return None
+    sayi = [x for x in t if re.fullmatch(r"\d{1,3}(?:[.,]\d{3})+|\d+(?:,\d+)?", x)]
+    if len(sayi) < 4:                                  # sondan: alis$ = -4, satis$ = -1 (ilk sayi ada yapisik olabilir)
+        return None
+    return kod, tr_sayi(sayi[-4]), tr_sayi(sayi[-1])
 
 
 def java_sargi_coz(v):
@@ -541,22 +552,27 @@ def main():
 
 
 def mutabakat(metin, tablo):
-    """10.12 (paket110): PDF'in kendi TOPLAM satirlariyla mutabakat (yalniz oran). Genel toplam = TOPLAM satirlarindaki en buyuk
-    alis$ (BYF/varant dahil genel toplam). Oran = okunan paylarin alis$ toplami / genel toplam; payin disinda kalan BYF/varant
-    nedeniyle 1'den biraz kucuk beklenir. Ayrica binlik ayirici bicimi (nokta/virgul) kaydedilir."""
-    top = []
+    """11.12 (paket112): BOLUM BAZINDA mutabakat. Her TOPLAM satiri (GENEL TOPLAM dahil) bir onceki TOPLAM'dan beri okunan pay
+    satirlarinin alis$ toplamiyla karsilastirilir. Pay satiri olmayan bolumler (BYF/DIGER/VARANT ozeti, genel toplam) atlanir.
+    Donus: okunan bolumlerde toplam oran (okunan/PDF), bolumlerin %1 icinde tutan orani, bicim. Yalniz oran/sayim."""
+    bolum, calisan = [], 0.0
     for satir in metin.splitlines():
         t = satir.split()
-        if t and t[0].upper().startswith("TOPLAM"):
+        if any("TOPLAM" in x.upper() for x in t):
             sayi = [x for x in t if re.fullmatch(r"\d{1,3}(?:[.,]\d{3})+|\d+(?:,\d+)?", x)]
-            if len(sayi) >= 4:
-                top.append((tr_sayi(sayi[-4]), tr_sayi(sayi[-1])))
+            if len(sayi) >= 4 and calisan > 0:
+                bolum.append((calisan, tr_sayi(sayi[-4])))
+            calisan = 0.0
+            continue
+        r = satir_coz(satir)
+        if r:
+            calisan += r[1]
     bicim = "virgul" if len(re.findall(r"\d,\d{3}\b", metin)) > len(re.findall(r"\d\.\d{3}\b", metin)) else "nokta"
-    if not top:
-        return {"bicim": bicim, "oran_alis": None, "oran_satis": None}
-    ga, gs = max(a for a, _ in top), max(b for _, b in top)
-    sa, ss = sum(a for a, _ in tablo.values()), sum(b for _, b in tablo.values())
-    return {"bicim": bicim, "oran_alis": round(sa / ga, 4) if ga else None, "oran_satis": round(ss / gs, 4) if gs else None}
+    if not bolum:
+        return {"bicim": bicim, "oran_alis": None, "bolum": 0, "bolum_tutan": 0}
+    ok, pdf = sum(a for a, _ in bolum), sum(b for _, b in bolum)
+    tutan = sum(1 for a, b in bolum if b > 0 and abs(a / b - 1) <= 0.01)
+    return {"bicim": bicim, "oran_alis": round(ok / pdf, 4) if pdf else None, "bolum": len(bolum), "bolum_tutan": tutan}
 
 
 def mutabakat_ozet(aylik):
@@ -573,7 +589,9 @@ def mutabakat_ozet(aylik):
         bicim[b]["ilk"], bicim[b]["son"] = min(bicim[b]["ilk"], k), max(bicim[b]["son"], k)
     return {"mutabakatli_ay": len(oran), "oran_min": min(oran.values()) if oran else None,
             "oran_medyan": float(np.median(list(oran.values()))) if oran else None,
-            "sapan_aylar": sorted(f"{k}:{v}" for k, v in oran.items() if v < 0.90 or v > 1.01), "bicim_donemleri": bicim}
+            "sapan_aylar": sorted(f"{k}:{v}" for k, v in oran.items() if v < 0.90 or v > 1.01),   # on kayit (10.12 paket110) bandi
+            "bolum_tutma": f"{sum(v.get('bolum_tutan', 0) for v in m.values())}/{sum(v.get('bolum', 0) for v in m.values())}",
+            "bicim_donemleri": bicim}
 
 
 def satir_ozet(aylik):
