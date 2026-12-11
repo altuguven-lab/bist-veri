@@ -12,7 +12,9 @@ Yaptiklari (yalniz okur; tek yazdigi kendi cikti dosyalaridir):
     (slot, tur) icin, o turu dinleyen workflow'un repository_dispatch calismasi slottan sonraki 10 dk icinde
     basladi mi, sonucu ne (OK / HATA / EKSIK / BEKLIYOR).
  2. Gunun basarisiz calismalari: workflow adi, saat, basarisiz adim (jobs API), baglanti.
- 3. Kopru commit'leri: "TV sinyal: <SEMBOL> <TUR>" (Pipedream), "TV sinyal: CF <n> kayit", "Piyasa gunluk: CF".
+ 3. Kopru commit'leri (11.12.2026: Pipedream 08.12'den beri devre disi; tek kopru Cloudflare):
+    "TV sinyal: CF <n> kayit" (ana hat; islem gununde 0 ise SORUN), "Piyasa gunluk: CF".
+    Eski bicim "TV sinyal: <SEMBOL> <TUR>" yalniz bilgi icin sayilir (beklenen 0).
  4. GUNLUK_OZET kapsamasi (data/gunluk_ozet_kapsama.json) ve alarm sayimi (aylik arsiv, eventId tekil).
  5. Portfoy kaydi yasi (data/portfoy.json).
  6. Hazirlik dosyasi (brifing_on_kontrol.py ciktisi, workflow bu betikten once data/denetim/aksam/ altina uretir):
@@ -153,7 +155,7 @@ def kopru_commitleri(gun):
     cf = [s for s in cikti if s.startswith("TV sinyal: CF ")]
     pd = [s for s in cikti if s.startswith("TV sinyal: ") and not s.startswith("TV sinyal: CF ")]
     pg = [s for s in cikti if s.startswith("Piyasa gunluk: CF")]
-    return {"pipedream_tv_sinyal": len(pd), "cloudflare_tv_sinyal": len(cf),
+    return {"eski_bicim_tv_sinyal": len(pd), "cloudflare_tv_sinyal": len(cf),
             "cloudflare_kayit": sum(int(m.group(1)) for s in cf for m in [re.search(r"CF (\d+)", s)] if m),
             "piyasa_gunluk_cf": len(pg), "toplam_commit": len(cikti)}
 
@@ -264,7 +266,10 @@ def md(s):
             L += ["", "Bilgi: schedule / workflow_run çalışmaları: " + ", ".join(f"{k} {v}" for k, v in s["schedule_ve_workflow_run"].items())]
     k = s.get("kopru_commitleri") or {}
     L += ["", "## (c) Köprü ve alarmlar", "",
-          f"- Köprü commit'leri: Pipedream TV sinyal {k.get('pipedream_tv_sinyal')}, Cloudflare yedeği {k.get('cloudflare_tv_sinyal')} commit / {k.get('cloudflare_kayit')} kayıt (0 normal), Piyasa günlük CF {k.get('piyasa_gunluk_cf')}",
+          f"- Köprü commit'leri (Cloudflare tek köprü; Pipedream 08.12'den beri kapalı): TV sinyal CF {k.get('cloudflare_tv_sinyal')} commit / {k.get('cloudflare_kayit')} kayıt"
+          + (" ⚠ işlem gününde 0: köprü ya da TradingView alarmları kontrol edilmeli" if k and not k.get('cloudflare_tv_sinyal') else "")
+          + f", Piyasa günlük CF {k.get('piyasa_gunluk_cf')}"
+          + (f", eski biçim TV sinyal {k.get('eski_bicim_tv_sinyal')} (beklenen 0)" if k.get('eski_bicim_tv_sinyal') else ""),
           f"- GUNLUK_OZET kapsaması: {s.get('gunluk_ozet_kapsama')}"]
     a = s.get("alarm_sayimi")
     L.append(f"- Alarm sayımı (aylık arşiv, eventId tekil): {a['toplam']} (GUNLUK_OZET hariç), " + ", ".join(f"{t} {n}" for t, n in sorted(a["sinyal"].items()))

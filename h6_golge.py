@@ -71,11 +71,16 @@ def main():
             k["performans"] = None            # sonraki ay bitmedi
             continue
         getiri = C.loc[t1] / C.loc[t0] - 1
-        ew = float(getiri[k["evren"]].dropna().mean()) * 100
+        # 11.12.2026: fiyat verisinden dusen semboller (endeksten cikan / islem gormeyen) KeyError veriyordu
+        # (YEOTK, TSPOR, TUREX, CLEBI, KONTR). Eksikler olcumden cikarilir ve kayda "eksik_sembol" olarak yazilir.
+        eksik = sorted({x for g in ("evren", "G1", "G2", "G3") for x in (k.get(g) or []) if x not in getiri.index})
+        ew = float(getiri.reindex(k["evren"]).dropna().mean()) * 100
         perf = {"bitis": str(t1.date()), "evren_ort": round(ew, 3)}
+        if eksik:
+            perf["eksik_sembol"] = eksik
         for g in ("G1", "G2", "G3"):
             liste = k.get(g) or []
-            r_ = getiri[liste].dropna()
+            r_ = getiri.reindex(liste).dropna()
             if r_.empty:
                 continue
             brut = float(r_.mean()) * 100
