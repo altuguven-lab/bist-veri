@@ -8,9 +8,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 34 |
-| haber | OK | 43 |
+| haber | OK | 44 |
 | kurum_yayin_sayfalari | OK | 46 |
-| kuresel_gorunum | OK | 19 |
+| kuresel_gorunum | OK | 18 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -90,6 +90,10 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
+- 2026-12-11 **Morgan Stanley**: [Morgan Stanley ve MUFG'den Türkiye için faiz indirimi değerlendirmesi: Ocak ayı için ne bekleniyor? - CNBC-e](https://news.google.com/rss/articles/CBMizwFBVV95cUxNb0JvOTQ4OUM2RFAwS1dFVVYwcFljeEdURXlYSGhXcUFrbW5ZQU5GVi10SEFrWHU3TGpIdF82Z0ctUUJGY0NaTHFRMTE5MkJPeUdvMFNaQzVPUWh4ci1vVUpNbm4zMkNUaHlQZlRYUFpXOXRTVlVEOHhxS2Rsc1JaVEZCcUUwRHBaWUplV203VUlWVkN6ZWFTYzM4U1RWN0lhMDdXemc2d2QwRXdIU2Rrdld0LWdZNlozY0s2NmRONXBuX2lWLTNTc2U0QXM5a0E?oc=5)
+- 2026-12-11 **Morgan Stanley**: [Morgan Stanley’den Türk tahvili ve dolar/TL değerlendirmesi: Gözler iki kritik koşulda - Ekonomim](https://news.google.com/rss/articles/CBMiygFBVV95cUxPYndTZFRUQk5BQWQ5TVZ2czE4azdqc0FUcEVlNWxjaTJPNGFsTnNyY2k1RFphV0dYQTlINlFTWWdBR2pSTG5GYlp6NjNVZkpicUVoT2RGVWVqMmEtVG8xcmpKNlFObDhZM0JDbjdldjBBNWJzYTQxZUtQdmNyYW1YdXBuaTBaRERWTWMtUWdhbkVTd0JlM0xOeWtoOFM2akl4VFpjSGpJVjI2SmFyNV9GZTlMRU5talhWdW14VTN6ZFdZSm9sa2U4TjlB?oc=5)
+- 2026-12-11 **Morgan Stanley**: [Morgan Stanley'den TL Tahvilleri İçin Pozitif Yorum: Faiz İndirimi Beklentisi - Finans Hattı](https://news.google.com/rss/articles/CBMigAFBVV95cUxNNzRZR0ZScWh3SFY5RENjdXRPQjBpd0g0X3FyNUViTFBzckJ2cS1CeDBCNmpndV9jdUVxNVl6STlDeHRmQ1ByUE9vYVZuSDNkdk9jb01HSlFRYjFUWVdIRnZobzB0bThIb2FmdnV5aVkzbGZUb1VQZnZZWTNLdnAyRA?oc=5)
+- 2026-12-11 **Bank of America**: [BofA'dan Aselsan (ASELS) Için Hedef Fiyat: 625 TL - Finans Hattı](https://news.google.com/rss/articles/CBMikAFBVV95cUxNY2JxUVFERmVjM2FLY05iTVRRcG5WM1lWSVRHS3c0anVSWTdEU0pGR3dRNmVWSTZIbXhtNU9PWlNTa3U4Vmw2QVJVZFFfRVdLQ3U5Q00zQ2RBckxVOUkzSUhWVExUZ2VHekhiU1o5bWN1ejNwRk92ank4RDRzdk1kTmFHN0pkVWFvd2dRNzYxSUk?oc=5)
 - 2026-12-11 **Morgan Stanley**: [Morgan Stanley, 2 yıllık TL tahvillerini tercih ediyor - Bloomberght](https://news.google.com/rss/articles/CBMikwFBVV95cUxQeFZqdUtzckltSlZsQVhRcmZiYzhfOXFuenQ3cl85b1NkZEVTWFUtWHloN0NHMDNfMzBOa3ZjemI4cXhqTURWMG1VR3lFNEhTck1KcXRxempqOXBKWl90UVVqSEJLZGpwcEwzQjVnSnBfeURZYXNieEU3Q0tURklUZTExUENQdDdyM2tzV2Q0Z2RaTTA?oc=5)
 - 2026-12-10 **Bank of America**: [BofA’dan THY hisselerinde 222 milyon TL’lik net satış - Paratic Haber](https://news.google.com/rss/articles/CBMifEFVX3lxTE9LVnFaNFlRUkJoQWZsVFRNaUpReVh4OF9CVFh0aVpNRF9nUFRwUlp0aldSYkRxQzdpZTBkZ1Q0T1psSlNiOUUxd2NGUlBTQl9BcXl3NG9vYWR4RWkxVjU3SjhXUnZMVEpMLThXa1dFNGt4OEtqeThfbW4yTEU?oc=5)
 - 2026-12-10 **JPMorgan**: [JPMorgan'dan Türkiye 2027 raporu: Asgari ücret, Made in EU, Borsa İstanbul tahminleri - CNBC-e](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV2lPUlNGcTZuRDFhSmRBNTJ3djBxckNtdVdERU1pMmVLMXNmRVlJT1Y2S25fanNwazFycDNRYVJWMDhGQlNCY2JDZ0JQUGluTU95cjNuZ0M0T2pMUTA5RFp5cUxfVlo4cnI1UjlRYkt3M3NySGRTWTJQeHFJTFlFOVJFWFUwX01CZWk5d0VDVURZMFVRWURFbGV0ME5LXzl3Slo1ZEVXVEtsczdVOGhLWk9RSWRvTmQ2N1pz?oc=5)
@@ -111,10 +115,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-10 **JPMorgan**: [JPMorgan Borsa İstanbul’da 11 hisse için hedef fiyat ve tavsiyelerini açıkladı - Borsa Gundem](https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ0lHd0daaVA3SWFlNnVNazdPUUVMd3VaOUMtcS1PV1o2d3JrVDZjaHNYZWN4NFkxZDFTMkVXX2lHdGkxWUVacmZzUmd0TmIydUo2aExaNmlJckd2WmFYcFlGeU8zTEE4SmtpaU96NHJlRldJSTE1YVlrVVpuTE44ci1ObTBnd2NjWmdSRkJTTWtYQmQyYi1TdThENU1Zc3BSVFVaVmdtc1B4cXJ1?oc=5)
 - 2026-12-10 **Fitch**: [Fitch, Şişecam'ın 2027 beklentilerini açıkladı - Manşet Haber](https://news.google.com/rss/articles/CBMiggFBVV95cUxQUkFITGNBTHNMdU1weGJWbnZ3THZuOWRQX0JjQllDR1dLb2xsMWszZWdxeTBKTXo4RTR0eklzYmtoTF9HU29BYmw5NjVwYlJjaUlyM0lEUFk1dGxKYjBiNFV2TzBlaTVlNl9TNU5KeC1ac25NMXlpeFljOXhUbXl1a1pn?oc=5)
 - 2026-12-09 **Fitch**: [Fitch, Şişecam'ın kredi notunu düşürdü - Doviz.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxPLTJmMmdwTXlmaWtOQW4zWVZHc0FmSDVsZ2VHQmJfSjRnYjNxZWZKellzVk9nUHFRUk52RlloQmdTc3dvQmRadUotYWpvcWlTcTBGdE16NDZtM0dEcTdsZlJjSGxjcGRYNUF5ak44b1F5YklTTy0xUm1RMDZncWlWRTN0dEhKaXZjd05rWdIBlAFBVV95cUxNN1EzdFFKN21DZjZEMlYxeU9SWmh4NHJsdUVsT0EzMUI5c0NoSUVBUmhpeGZsdUM0U21qaHpvSHVwUWx2SUpta0FBaTBEbGpxTHNZYWQ3cEZWVlNRRnNkR0pnRlQ1NGJRUlE5UWtXOS1zWFh1dW40WlJvaFRNWGVwd2lrY2Z5dDVveU10MmlvQVFJRFNn?oc=5)
-- 2026-12-09 **Bank of America**: [BofA’dan Türk Hava Yolları’nda (THYAO) 463 milyon TL’lik satış - Paratic Haber](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSXZENXc4SzkzbzdCSGtsN0tHZjJBajZDQ2g2SGlSNWEtU2ZuOWNYVE5rbHFaUFNPRVRVU0ZsZDkzeVJSSDJPTmE3OGJfLWR0eW03ZjIxM193Sk9vNG9jTU5jSXQxUU81Zm5PNjdhT05HREhDSUozVlNNSG84RWtxU3NYNzU?oc=5)
-- 2026-12-09 **Fitch**: [Fitch Ratings: Şişecam (SISE) Kredi Notunu Güncelledi - Finans Hattı](https://news.google.com/rss/articles/CBMickFVX3lxTE5VUlRBYVlVZmFnSXFtODhRTU1KOUM1VjBFUldXMTRrVDV2aDBOOGhsOExaTFNOUGlsckFIUG9oa0tvTUUyQWFJVUUwWjZybmdmV3hKdF9wQjZGWDcwTEM5aGhIVHpLQlhKdjBnMUZnbXZWQQ?oc=5)
-- 2026-12-09 **Fitch**: [Fitch, Borsa İstanbul'da işlem gören dev şirketin kredi notunu düşürdü - Ekonomim](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdmRtZlc3LXRyUTVHSTQ5RXpueHEtRUNYSGhpNTVhay1lVUJSU1ZyOEFIS05wQ2x2cGJsaUxiYmxLeG1WWGxnS0F2Q0pNSTY4TVNMNmhMY0d5OTdxUDVJNWNJc18tZFFyX0RfUlE2STJXOGh6QUhJbU1VWFQwYUxQUTcxZFpEMFNnUWdlTS1lSXdBQTRHWEhadDZ0MnQ1ZVpCcl9nS0NPcC1oZ19ySEpzVmlYT2lQWEhQV1N3Y09zb1hNMVBJalh4bQ?oc=5)
-- 2026-12-09 **Fitch**: [Fitch Borsa İstanbul'un dev holdinginin notunu indirdi - CNBC-e](https://news.google.com/rss/articles/CBMikgFBVV95cUxQa0pGSFZJNk5wQXdJMW1YMnA2VGhfRkZqVTlobzRUNGtFcE1zd0lWWEhienJDYmtjNV9aMG5iNjBLOTBpYUtpUkZsNjZpdjJrcnZRWkNJaTFDRGw5TzBINDh2RTVORV9iY1J2WUgwNjNKcS0xVDZiTVhSTU5FMDZ3VFhkOFhmRWc2cU5VdUVIM3NSQQ?oc=5)
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
