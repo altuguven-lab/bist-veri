@@ -31,7 +31,7 @@ jobs:
         run: |
           git config user.name "veri-arsivi-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/arsiv || true
+          for y in data/arsiv/gunluk data/arsiv/intraday15 data/arsiv/intraday60_geri data/arsiv/endeks_agirlik data/arsiv/kuresel data/arsiv/kap data/arsiv/haber data/arsiv/durum.json; do [ -e "$y" ] && git add "$y"; done; true   # 11.12 paket117: dar yol (tek yazici)
           git diff --staged --quiet && exit 0
           git commit -m "Veri arsivi geri_doldur $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
           for i in 1 2 3 4 5; do
