@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-11 15:45
+# Kurum taramasi - 2026-12-11 17:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -89,6 +89,9 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Izleme listesi eslesmeleri
 
+- 11.12.2026 14:45:09 GÜNDOĞDU GIDA SÜT ÜRÜNLERİ SANAYİ V - [Şirket Genel Bilgi Formu](https://www.kap.org.tr/tr/Bildirim/1710392) eslesen: GUNDG
+- 11.12.2026 14:44:53 GÜNDOĞDU GIDA SÜT ÜRÜNLERİ SANAYİ V - [Kurumsal Yönetim Bilgi Formu (Güncelleme) - Yönetim Kurulu-2](https://www.kap.org.tr/tr/Bildirim/1710391) eslesen: GUNDG
+- 11.12.2026 14:44:36 GÜNDOĞDU GIDA SÜT ÜRÜNLERİ SANAYİ V - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710390) eslesen: GUNDG
 - 10.12.2026 19:41:22 VERUSATURK GİRİŞİM SERMAYESİ YATIRI - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710177) eslesen: kayyım
 - 10.12.2026 19:40:53 VERUSA HOLDİNG A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710175) eslesen: kayyım
 - 10.12.2026 19:38:36 PAMEL YENİLENEBİLİR ELEKTRİK ÜRETİM - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710173) eslesen: kayyım
@@ -106,17 +109,14 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 09.12.2026 10:46:03 BİRLEŞİK İPOTEK FİNANSMANI A.Ş. - [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)](https://www.kap.org.tr/tr/Bildirim/1709090) eslesen: Fair Finansman
 - 09.12.2026 10:44:07 BİRLEŞİK İPOTEK FİNANSMANI A.Ş. - [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)](https://www.kap.org.tr/tr/Bildirim/1709088) eslesen: Fair Finansman
 - 09.12.2026 10:42:04 BİRLEŞİK İPOTEK FİNANSMANI A.Ş. - [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)](https://www.kap.org.tr/tr/Bildirim/1709085) eslesen: Fair Finansman
-- 09.12.2026 10:40:36 BİRLEŞİK İPOTEK FİNANSMANI A.Ş. - [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)](https://www.kap.org.tr/tr/Bildirim/1709082) eslesen: Fair Finansman
-- 08.12.2026 21:15:55 TUKAŞ GIDA SANAYİ VE TİCARET A.Ş. - [Payların Geri Alınmasına İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1708974) eslesen: TUKAS
-- 08.12.2026 19:08:10 ANEL ELEKTRİK PROJE TAAHHÜT VE TİCA - [Şirket Genel Bilgi Formu](https://www.kap.org.tr/tr/Bildirim/1708933) eslesen: ANELE
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
 - ANELE: 12-04: 1, 12-07: 3, 12-08: 2, 12-09: 1, 12-10: 17
-- DSTKF: 12-04: 4, 12-07: 7, 12-08: 5, 12-09: 1, 12-10: 7, 12-11: 2
+- DSTKF: 12-04: 4, 12-07: 7, 12-08: 5, 12-09: 1, 12-10: 7, 12-11: 5
 - IEYHO: 12-04: 2, 12-07: 3, 12-08: 1, 12-10: 3, 12-11: 1
 - KTLEV: 12-04: 1, 12-07: 3, 12-08: 1, 12-09: 1, 12-10: 8, 12-11: 2
-- ODINE: 12-04: 2, 12-07: 1, 12-08: 2, 12-09: 1, 12-10: 6
+- ODINE: 12-04: 2, 12-07: 1, 12-08: 2, 12-09: 1, 12-10: 6, 12-11: 1
 - OZATD: 12-04: 3, 12-07: 5, 12-08: 1, 12-09: 1, 12-10: 4
 - SELEC: 12-07: 1, 12-10: 1, 12-11: 1
 - TEHOL: 12-04: 1, 12-07: 3, 12-08: 1, 12-09: 3, 12-10: 3
