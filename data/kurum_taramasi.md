@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-11 23:45
+# Kurum taramasi - 2026-12-12 01:19
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -9,8 +9,8 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-10 | 2 |
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-11 | 3 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 1 |
-| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-04 | 1 |
-| KAP arsivi | **OK** | 2026-12-11 | 64 kurum bildirimi |
+| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-04 | 0 |
+| KAP arsivi | **OK** | 2026-12-11 | 53 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -35,10 +35,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 ## tspb (son 7 gun)
 
 - 2026-12-07 [Sermaye Piyasasında Gündem’in Aralık Sayısı Yayımlandı Birliğimiz tarafından aylık hazırlanan Sermaye Piyasasında Gündem Dergisi’nin Aralık 2026 sayısına buradan ulaşabilirsiniz. 7 Aralık 2026 Devamı](https://tspb.org.tr/bilgi/sermaye-piyasasinda-gundemin-aralik-sayisi-yayimlandi-3/)
-
-## bist (son 7 gun)
-
-- 2026-12-04 [04 Aralık 2026 Borsa Yatırım Fonu İşlemlerinden Emir İptali, Miktar Azaltımı, Fiyat Kötüleştirme Ücretlerinin Alınmamasına Devam Edilmesi](https://www.borsaistanbul.com/duyuru/15655/borsa-yatirim-fonu-islemlerinden-emir-iptali-miktar-azaltimi-fiyat-kotulestirme-ucretlerinin-alinmamasina-devam-edilmesi)
 
 ## KAP: kurum bildirimleri (SPK, BIST, Takasbank, MKK, KAP)
 
@@ -117,20 +113,17 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
-- ANELE: 12-04: 1, 12-07: 3, 12-08: 2, 12-09: 1, 12-10: 17
-- DSTKF: 12-04: 4, 12-07: 7, 12-08: 5, 12-09: 1, 12-10: 7, 12-11: 5
-- IEYHO: 12-04: 2, 12-07: 3, 12-08: 1, 12-10: 3, 12-11: 1
-- KTLEV: 12-04: 1, 12-07: 3, 12-08: 1, 12-09: 1, 12-10: 8, 12-11: 4
-- ODINE: 12-04: 2, 12-07: 1, 12-08: 2, 12-09: 1, 12-10: 6, 12-11: 6
-- OZATD: 12-04: 3, 12-07: 5, 12-08: 1, 12-09: 1, 12-10: 4
+- ANELE: 12-07: 3, 12-08: 2, 12-09: 1, 12-10: 17
+- DSTKF: 12-07: 7, 12-08: 5, 12-09: 1, 12-10: 7, 12-11: 5
+- IEYHO: 12-07: 3, 12-08: 1, 12-10: 3, 12-11: 1
+- KTLEV: 12-07: 3, 12-08: 1, 12-09: 1, 12-10: 8, 12-11: 4
+- ODINE: 12-07: 1, 12-08: 2, 12-09: 1, 12-10: 6, 12-11: 6
+- OZATD: 12-07: 5, 12-08: 1, 12-09: 1, 12-10: 4
 - SELEC: 12-07: 1, 12-10: 1, 12-11: 1
-- TEHOL: 12-04: 1, 12-07: 3, 12-08: 1, 12-09: 3, 12-10: 3
+- TEHOL: 12-07: 3, 12-08: 1, 12-09: 3, 12-10: 3
 
 ## Takvim (bugun-1 .. +14 gun)
 
-- 2026-12-10 14:00 TCMB PPK faiz karari (TEYITSIZ)
-- 2026-12-10 16:30 ABD TUFE (Kasim) (teyitli)
-- 2026-12-10 16:30 ABD haftalik issizlik basvurulari (kurala gore)
 - 2026-12-17 16:30 ABD Philadelphia Fed imalat endeksi (Aralik) (teyitli)
 - 2026-12-17 16:30 ABD haftalik issizlik basvurulari (kurala gore)
 - 2026-12-17 saat ? TCMB PPK toplanti ozeti (teyitli)
@@ -139,7 +132,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Kontrol edilemeyenler
 
-- takvim: 2026-12-10 TCMB PPK faiz karari - birincil kaynakla teyit edilmedi
 - takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
 
 Gozlem amaclidir, tavsiye degildir.
