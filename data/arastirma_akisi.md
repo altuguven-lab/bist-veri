@@ -8,9 +8,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 30 |
-| haber | OK | 46 |
+| haber | OK | 47 |
 | kurum_yayin_sayfalari | OK | 46 |
-| kuresel_gorunum | OK | 19 |
+| kuresel_gorunum | OK | 18 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -113,6 +113,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Küresel kurum görünümleri ve yayınları (son 14 gün; haber ◐, kurum sayfası ✅)
 
+- 2026-12-11 **Goldman Sachs**: [Goldman Sachs 2027 Outlook Ties Selloff to AI Worries, Not the Fed - Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDI0RXZyUV9SRlNiTWo4cUwwN1RCcC1IckZ0bkNjWVFyVzB3a1M2RTBKU3M4bDVkMDV2akFpQ0dPSm4wclpJWnhydTE1REdPUDR6Ync1S3pKR1JPUkhEeXIzaUVpUk1VSEw5OWxfX28zZlcxQzdIUEM1a3hKX3NoaWJ4MmNwZWcyZFl0elRTNXo0cm1mLWIzV3RSTTM?oc=5)
 - 2026-12-10 **Invesco**: [Invesco 2027 outlook favours stocks beyond the US - CEO Magazyn](https://news.google.com/rss/articles/CBMigwFBVV95cUxPMnVyWWtXQnRJbmJhUnc2Tkd4cFR5X1BHZXdqUHB0enNTYU4tWFg3ZHgxYVJUOHdYekFzOXlTMEowUFlrTEZ0ek41elM2LVNNVEVLTjhlVkNaam9rRmVxYjRvdF9vWGtpdWJ1YWx5N2NyUzdQTkJoNVFIVjJJS2dja044Zw?oc=5)
 - 2026-12-10 **DWS**: [DWS 2027 outlook looks beyond AI stocks to pensions, power, water and space - CEO Magazyn](https://news.google.com/rss/articles/CBMieEFVX3lxTE9LeDVVYjJ3MVptMTFKR2IycDhHVndKaUp1ZDdtSHBRMkR4cUlVVTJic2JpMkU0N2kzcjdhcVU2d2JaODgyc0pYRUVwY1NuLTVDTllja0pmWjN4cUFiTk9MYzhIM0F2NU1TX2ppaWhvNW9lM0RoLUItdg?oc=5)
 - 2026-12-10 **JPMorgan**: [JPMorgan Leaves Bitcoin Out of Its 2027 Outlook, Weeks After Tipping It to Beat Gold - Yahoo Finance](https://news.google.com/rss/articles/CBMiowFBVV95cUxOaVJhbFBqZ2FkOWNMdlEzQU1sSlZvQ0ZhMDBYY1I5NHRLY01mWGxxcmpLZ19RSXJ6XzlNUDdJejJkSzNnalc1ZHBuNGtiaC15NzZ0SFF2NnZBc0x5NmJXdUd0ejRuMWNKM1k2alRSU29HUDZZdW9fdHlERm9ZUlM1RlpubVRiTVQ0ZkZPanZORm05aGRRWENveDlGNWlhUlUtUDJR?oc=5)
@@ -132,7 +133,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-08 **Goldman Sachs**: [Goldman Sachs CFO upbeat on 2027 outlook, cites risks - marketscreener.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMDV3UUNnLWFVOGhvbjBKeVFoTXJnR3o2QlVEYWRFODRvd1hQTUVzai1uQnJabllWR2hiZHh3enFjOE9XM0E0bWhMYWdnUVdlWTJNZDA2MmEtM2NWdWIxelE1Xzd6Qi1GNTBOVmlOc0I2UU5fNVF2ZDhBaXExUGxGTnBwUE0wTXZzQU9UOXlsS3Vxa01TbnlsUnZMejdlUy03ZzV2cS05cTM?oc=5)
 - 2026-12-08 **Morgan Stanley**: [Morgan Stanley 2027 North America IT Hardware Outlook: Top Five Stock Picks for Position Upsizing, TD Synnex Tops the L… - 深潮TechFlow](https://news.google.com/rss/articles/CBMixwFBVV95cUxPUnlhTzltbi1QTklsdHBmeUNuZVN6Sm9INzZ0ZkVXSjJtUTdlWE5sdmhIcHhoNkYxMU5odlN2c2xyMzRDRENPaHRCWm1SVWUtN2xxZERJUWZ2cWZkbG1yb3pkUll3dGkzemtnR2dFY2pPZzJaQlZaZzdzRmRqOFpaazM5QmU3amZ2RzhIb2tYbXlzMnBhdjRIU2NvNVRzdVNMdWZrTjdTc1RmNTZMMkRBUWxidnFSbjZTbFZlRmQwanRNRGxwUEZV?oc=5)
 - 2026-12-08 **Barclays**: [Barclays cuts ADM stock price target to $80 on flat 2027 outlook - Investing.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbHNRZ2ItOHlsQlZmTEd6b1VPRzlmd3ZCVnpkVlBZWF84ckg4WmVSTU01djk4aG1VdzZSNFpIVGJFV2J3MGpiYldIRU5nQUhsNW4wb0ZMQ0Z2ZXRfZnlSQTZCbVZMbE9QRnZ4VmNkS0N2STJLSDljaUdOb3lFQ2JpZVhxTUI4bmRiVV9YVXpvblFBS1VkTWhnTjZvb2tWTXVxaWhBQzhNZU5oVl9HdjNnNWUxblpaLUc5X2VWSUhqRXk?oc=5)
-- 2026-12-07 **JPMorgan**: [J.P. Morgan Releases 2027 Alternative Investments Outlook, Highlighting Selectivity and Expertise as Private and Public Markets Converge - Yahoo Finance](https://news.google.com/rss/articles/CBMikwFBVV95cUxOZzFNWkxyRm5Ic3BERkhuR2c5dFVRLV9acFRaUmFxVEFMODFxYnBSeU0weTRZUFpWcXFqSFRxaWhPVS1TLUZOSnphUHZYZHRWWGwxYVVnUnBGeEwyTXc4SmpkQ0hGdFc2RjZOdTFlMGJuQ2tWNXlUR1E4MlR6RUtIdTc2dnI3dHpVblN4TFFIcm1mb1k?oc=5)
 
 ## Yabancı aracı kurum takas haberleri (son 7 gün, ◐; araştırma değil, işlem akışı)
 
