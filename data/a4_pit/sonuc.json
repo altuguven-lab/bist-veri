@@ -1,0 +1,53 @@
+{
+ "uretim_utc": "2026-12-11T12:35",
+ "donem": [
+  "2019-01-01",
+  "2026-11-30"
+ ],
+ "n_donem": 198,
+ "fiyat_kapsama_pct": 99.9,
+ "fiyatsiz_kod": [
+  "ADANA",
+  "ANACM",
+  "GUSGR",
+  "KIPA",
+  "SODA",
+  "TRKCM"
+ ],
+ "varsayim": "fiyati olmayan uyeler ilgili donemde disarida; endeksten cikis getirisi varsayilmadi",
+ "A4_PIT": {
+  "ortalama_fark": {
+   "n": 198,
+   "ort": -0.00027,
+   "t": -0.15
+  },
+  "cvar5_stoplu": -0.11715,
+  "cvar5_stopsuz": -0.16839,
+  "cvar5_fark_bootstrap_95": [
+   0.01895,
+   0.08521
+  ],
+  "hukum": "TARIHSEL_TEYIT",
+  "n": 198
+ },
+ "bilgi_eski_cikis": {
+  "ortalama_fark": {
+   "n": 198,
+   "ort": 0.00035,
+   "t": 0.19
+  },
+  "cvar5_stoplu": -0.1091,
+  "cvar5_stopsuz": -0.16839,
+  "cvar5_fark_bootstrap_95": [
+   0.02064,
+   0.09579
+  ],
+  "hukum": "TARIHSEL_TEYIT",
+  "n": 198
+ },
+ "ortalama": {
+  "stopsuz": 0.961,
+  "stoplu_islem": 0.935,
+  "stoplu_eski": 0.997
+ }
+}
