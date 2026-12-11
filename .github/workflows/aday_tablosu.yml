@@ -1,0 +1,27 @@
+# GUNLUK ADAY TABLOSU - GOLGE OLCUM (11.12.2026, paket124). ON_KAYIT_ADAY_TABLOSU.md ONAYLANDI degilse betik bir sey yapmaz.
+# Hafta ici kapanistan sonra (gunluk arsiv 16:20 UTC'de yazilir). GitHub schedule gecikse de gun anahtari arsivin son tamamlanmis seansidir.
+name: Aday tablosu
+on:
+  schedule:
+    - cron: "37 17 * * 1-5"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: aday-tablosu
+  cancel-in-progress: false
+jobs:
+  olc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy PyYAML==6.0.2
+      - run: python aday_tablosu.py
+      - name: Yayinla
+        env:
+          YAYIN_AD: aday-tablosu-bot
+        run: bash yayinla.sh "Aday tablosu $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/aday_tablosu/gunluk data/aday_tablosu/sonuc.json data/aday_tablosu/sonuc.md data/aday_tablosu/deneme_kaydi.json
