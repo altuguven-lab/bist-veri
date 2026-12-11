@@ -74,10 +74,8 @@
     "onceki_gun": false
   },
   "amerika": {
-    "guncelleme_zamani_utc": "2026-12-10T14:51:31.843227+00:00",
-    "seans_tarihleri": [
-      "2026-12-10"
-    ],
+    "guncelleme_zamani_utc": "2026-12-11T06:46:54.630738+00:00",
+    "seans_tarihleri": [],
     "uyari": null,
     "endeksler": [
       {
@@ -85,37 +83,24 @@
         "kod": "^GSPC",
         "bolge": "ABD",
         "seans_tarihi": "2026-12-10",
-        "bar_sayisi": 5,
-        "son_bar_utc": "14:50",
-        "onceki_seans_tarihi": "2026-12-09",
-        "onceki_seans_son_bara_gore_yuzde": -0.2,
-        "degisim_yuzde": 0.29
+        "hata": "bugun bar yok/yetersiz (0); son seans 10.12 - seans acilmamis olabilir"
       },
       {
         "isim": "Dow Jones",
         "kod": "^DJI",
         "bolge": "ABD",
         "seans_tarihi": "2026-12-10",
-        "bar_sayisi": 5,
-        "son_bar_utc": "14:50",
-        "onceki_seans_tarihi": "2026-12-09",
-        "onceki_seans_son_bara_gore_yuzde": -0.99,
-        "degisim_yuzde": -0.05
+        "hata": "bugun bar yok/yetersiz (0); son seans 10.12 - seans acilmamis olabilir"
       },
       {
         "isim": "Nasdaq",
         "kod": "^IXIC",
         "bolge": "ABD",
         "seans_tarihi": "2026-12-10",
-        "bar_sayisi": 5,
-        "son_bar_utc": "14:50",
-        "onceki_seans_tarihi": "2026-12-09",
-        "onceki_seans_son_bara_gore_yuzde": 0.25,
-        "degisim_yuzde": 0.55
+        "hata": "bugun bar yok/yetersiz (0); son seans 10.12 - seans acilmamis olabilir"
       }
     ],
-    "ozet_yon": "NOTR",
-    "ozet_ortalama_yuzde": 0.26,
-    "onceki_gun": true
+    "ozet_yon": null,
+    "ozet_ortalama_yuzde": null
   }
 }
