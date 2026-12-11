@@ -62,7 +62,10 @@ def main():
     for a in ay_sirasi:
         k = kayit["aylar"][a]
         t0 = pd.Timestamp(k["olusum"])
-        sonraki = [t for t in aylar_sonu(C.index) if t > t0]
+        # 11.12b: bitis = olusum AYINDAN SONRAKI takvim ayinin son islem gunu. Onceki surum "t0'dan sonraki ilk ay sonu"
+        # aliyordu; Kasim listesi 27.11'de (veri saglayicisi 30.11'i gec verdi) donduruldugu icin bitis 30.11 oldu ve 1 seanslik
+        # donem "tamamlanmis ay" sayildi.
+        sonraki = [t for t in aylar_sonu(C.index) if t.strftime("%Y-%m") > a]
         if not sonraki or t0 not in C.index:
             k["performans"] = None
             continue

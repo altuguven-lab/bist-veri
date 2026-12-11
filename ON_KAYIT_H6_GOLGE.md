@@ -44,3 +44,6 @@ Son ayın getirisi Ekim 2027 sonunda oluşur; hüküm ondan sonraki ilk çalış
 
 - 12 ay küçük bir örneklemdir. Gölge hükmü tek başına değil, H6'nın tarihsel sonucuyla birlikte okunur.
 - `ON_KAYIT_H6.md`'deki altı sınırın hepsi geçerli.
+
+## Notlar
+- **11.12.2026 (paket119, hesap hatası düzeltmesi):** Bitiş günü "oluşum gününden sonraki ilk ay sonu" alınıyordu. Kasım listesi 27.11'de donduruldu (veri sağlayıcısı 30.11'i geç verdi); bu yüzden Kasım oluşumunun bitişi 30.11 oldu ve **1 seanslık** dönem tamamlanmış ay sayıldı (`tamamlanan_ay: 2`). Düzeltme: bitiş = oluşum ayından sonraki takvim ayının son işlem günü. Kasım oluşumu Aralık sonunda tamamlanır. Dondurulmuş listeler, tanım ve eşikler değişmedi. Kasım listesinin 30.11 yerine 27.11 kapanışıyla oluşturulmuş olması kayıtta kalır.
