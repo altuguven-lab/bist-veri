@@ -110,11 +110,12 @@ def test_hukum_kurallari():
 
 
 def test_g_kohortu_dogrulanamazsa_girmez():
+    # 11.12 (paket114): G kohortu islem gunlugu cizelgesinden; gunlukte olmayan sembol G'ye girmez
     o = {"sembol": "AKBNK", "zaman_utc": "2026-12-10T08:00:00Z"}
-    pf = {"acik_pozisyonlar": [{"sembol": "AKBNK", "giris_tarih_utc": "2026-07-17T00:00:00Z"}],
-          "kapanan_pozisyonlar": [{"sembol": "ASTOR", "cikis_tarih_utc": "2026-12-20T00:00:00Z"}]}
-    assert ca.g_kohortu(o, pf)
-    assert not ca.g_kohortu(dict(o, sembol="ASTOR"), pf)             # giris tarihi yok -> G'ye girmez
+    c = ca.poz_cizelgesi({"olaylar": [{"tip": "ACILIS_BAKIYESI", "tarih_utc": "2026-07-17T00:00:00Z",
+                                       "pozisyonlar": [{"sembol": "AKBNK", "adet": 10}]}]})
+    assert ca.g_kohortu(o, c)
+    assert not ca.g_kohortu(dict(o, sembol="ASTOR"), c)
 
 
 def test_ek_olculer():

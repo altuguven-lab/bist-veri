@@ -531,7 +531,7 @@ def main():
         kt_x = X.get("karar_tablosu")
         if kt_x and "hata" not in kt_x:
             import p2_karar_tablosu
-            L += p2_karar_tablosu.md(kt_x)
+            L += p2_karar_tablosu.md(kt_x, gecmis=X is A)
         elif kt_x:
             L += [f"- Karar tablosu hesaplanamadi: {kt_x['hata']}", ""]
     if B:

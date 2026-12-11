@@ -6,7 +6,7 @@ Bu betik ON_KAYIT_CIKIS.md'nin SHA-256'sini sonuca yazar.
 
 Olcer: canli ACIL_CIK, POZ_AZALT (%50 pay), IC_STOP alarmlarinin "nakitte kal" degeri
         deger_H = nakit getirisi - hisse getirisi - %0,125   (giris -> H islem gunu sonraki kapanis; pozitif = cikis ise yaradi)
-Kohortlar: S (tum olaylar; hukum) ve G (data/portfoy.json'da alarm aninda acik pozisyon; yalniz isaret/buyukluk).
+Kohortlar: S (tum olaylar; hukum) ve G (alarm aninda islem gunlugune gore net adedi > 0 pozisyon; yalniz isaret/buyukluk).
 Veri: canli webhook arsivi (data/arsiv/tv_alerts_*.json + data/tv_alerts_latest.json; golge kayitlar ayri klasorde, girmez),
       15 dk bar arsivi data/arsiv/intraday15 (Yahoo; saatler TR, bar BASLANGICI), nakit = politika faizi (geriye_p3.faiz_kararlari).
 Cikti: data/cikis/sonuc.json, sonuc.md, olaylar.csv, deneme_kaydi.json
@@ -309,16 +309,36 @@ def olay_olc(o, B, gf, pl_gunler, harita):
     return r
 
 
-def g_kohortu(o, portfoy):
-    """Alarm aninda gercekten acik pozisyon (TradeMaster ekstresinden turetilen data/portfoy.json). Dogrulanamazsa False."""
+def poz_cizelgesi(gunluk):
+    """11.12 (paket114; dis inceleme): G kohortu icin pozisyon zaman cizelgesi DOGRUDAN islem gunlugunden kurulur
+    (data/islem_gunlugu.json). portfoy.json'daki kapanan pozisyonlarda giris tarihi olmayabiliyordu; bu yuzden gecmiste acik
+    olup sonradan kapanan pozisyon G'den dusebiliyordu. Donus: {sembol: [(tarih_utc, net_adet_sonra), ...]} (zaman sirali).
+    ACILIS_BAKIYESI pozisyon acar; ALIS adet ekler; SATIS adet dusurur (kismi satis desteklenir); diger tipler yok sayilir."""
+    olay = sorted((x for x in (gunluk or {}).get("olaylar", []) if x.get("tarih_utc")), key=lambda x: x["tarih_utc"])
+    net, out = {}, {}
+    for x in olay:
+        tip = x.get("tip")
+        if tip == "ACILIS_BAKIYESI":
+            for p in x.get("pozisyonlar") or []:
+                net[p["sembol"]] = net.get(p["sembol"], 0) + float(p.get("adet") or 0)
+                out.setdefault(p["sembol"], []).append((x["tarih_utc"], net[p["sembol"]]))
+        elif tip in ("ALIS", "SATIS") and x.get("sembol"):
+            d = float(x.get("adet") or 0) * (1 if tip == "ALIS" else -1)
+            net[x["sembol"]] = max(0.0, net.get(x["sembol"], 0) + d)
+            out.setdefault(x["sembol"], []).append((x["tarih_utc"], net[x["sembol"]]))
+    return out
+
+
+def g_kohortu(o, cizelge):
+    """Alarm aninda (zaman_utc) o sembolde net adet > 0 mi? cizelge: poz_cizelgesi() ciktisi. Dogrulanamazsa False."""
     t = o["zaman_utc"]
-    for p in portfoy.get("acik_pozisyonlar") or []:
-        if p.get("sembol") == o["sembol"] and (p.get("giris_tarih_utc") or "9") <= t:
-            return True
-    for p in portfoy.get("kapanan_pozisyonlar") or []:
-        if p.get("sembol") == o["sembol"] and p.get("giris_tarih_utc") and p["giris_tarih_utc"] <= t < (p.get("cikis_tarih_utc") or ""):
-            return True
-    return False
+    son = 0.0
+    for z, n in (cizelge or {}).get(o["sembol"], []):
+        if z <= t:
+            son = n
+        else:
+            break
+    return son > 0
 
 
 # ------------------------------------------------------------------ istatistik
@@ -495,8 +515,8 @@ def main():
         harita = resmi_harita()
     except Exception:                                                  # noqa: BLE001
         harita = {}
-    try:
-        portfoy = json.load(open("data/portfoy.json", encoding="utf-8"))
+    try:                             # 11.12 (paket114): G kohortu islem gunlugunden (portfoy.json yerine)
+        portfoy = poz_cizelgesi(json.load(open("data/islem_gunlugu.json", encoding="utf-8")))
     except Exception:                                                  # noqa: BLE001
         portfoy = {}
     ham = ham_kayitlar()

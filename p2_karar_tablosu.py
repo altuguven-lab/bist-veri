@@ -73,13 +73,14 @@ def tablo(pk, alarm, C, O, xu, takvim, gf, bas, son, sektor):
     return out
 
 
-def md(kt, ad="Karar tablosu (bilgi; hukmu degistirmez)"):
+def md(kt, ad="Karar tablosu (bilgi; hukmu degistirmez)", gecmis=False):
     L = [f"### {ad}", "",
          "| Portfoy | Olgun seans | Islem | Ort. hisse maruziyeti % | Toplam % | Nakit katkisi (puan) | Hisse katkisi (puan, yaklasik) | "
          "Esit maruziyetli XU030 % | Fark (puan) | Maliyet etkisi (puan) | 2x maliyetle fark (puan) |",
          "|---|---|---|---|---|---|---|---|---|---|---|"]
     for k, v in (kt or {}).items():
-        L.append(f"| {k} | {v['olgun_seans']}/{v['gereken_seans']} | {v['islem']} | {v['ort_hisse_maruziyeti_pct']} | {v['toplam_pct']} | "
+        ol = "- (gecmis; hukum yok)" if gecmis else f"{v['olgun_seans']}/{v['gereken_seans']}"
+        L.append(f"| {k} | {ol} | {v['islem']} | {v['ort_hisse_maruziyeti_pct']} | {v['toplam_pct']} | "
                  f"{v['nakit_katkisi_puan']} | {v['hisse_katkisi_puan_yaklasik']} | {v['P1e_esit_maruziyet_toplam_pct']} | {v['fark_P1e_puan']} | "
                  f"{v['maliyet_etkisi_baz_puan']} | {v['fark_P1e_iki_kat_maliyet_puan']} |")
     L += ["", "Esit maruziyetli XU030: her gun P2'nin bir onceki gunku hisse payi kadar XU030, kalani nakit (TCMB politika faizi). "
