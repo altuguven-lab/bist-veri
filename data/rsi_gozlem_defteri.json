@@ -40,14 +40,6 @@
       "sektor": "Sanayi-Cam",
       "pozisyon_birim_yuzde": 12.0
     },
-    "ULKER": {
-      "giris_tarih": "2026-12-01",
-      "giris_fiyat": 65.05000305175781,
-      "giris_rsi": 38.0,
-      "kurumsal_teyit": "BILINMIYOR",
-      "sektor": "Gida-Icecek",
-      "pozisyon_birim_yuzde": 12.0
-    },
     "MGROS": {
       "giris_tarih": "2026-12-08",
       "giris_fiyat": 389.0,
@@ -62,6 +54,14 @@
       "giris_rsi": 32.6,
       "kurumsal_teyit": "AZALIS",
       "sektor": "Bankacilik",
+      "pozisyon_birim_yuzde": 12.0
+    },
+    "EKGYO": {
+      "giris_tarih": "2026-12-11",
+      "giris_fiyat": 15.199999809265137,
+      "giris_rsi": 32.7,
+      "kurumsal_teyit": "BILINMIYOR",
+      "sektor": "GYO",
       "pozisyon_birim_yuzde": 12.0
     }
   },
@@ -353,9 +353,21 @@
       "net_getiri_pct": -11.532,
       "kurumsal_teyit": "BILINMIYOR",
       "sektor": "Telekom"
+    },
+    {
+      "sembol": "ULKER",
+      "giris_tarih": "2026-12-01",
+      "cikis_tarih": "2026-12-11",
+      "tutma_gun": 10,
+      "giris_fiyat": 65.05000305175781,
+      "cikis_fiyat": 58.25,
+      "sebep": "BASARISIZ_SICRAMA",
+      "net_getiri_pct": -10.704,
+      "kurumsal_teyit": "BILINMIYOR",
+      "sektor": "Gida-Icecek"
     }
   ],
-  "son_guncelleme_utc": "2026-12-11T07:40:01.319816+00:00",
+  "son_guncelleme_utc": "2026-12-11T15:21:27.230790+00:00",
   "reddedilen_sinyaller": [
     {
       "sembol": "TOASO",
@@ -401,8 +413,8 @@
     }
   ],
   "ozet": {
-    "toplam_kapanan": 24,
-    "isabet_pct": 12.5,
-    "ort_net_getiri_pct": -4.765
+    "toplam_kapanan": 25,
+    "isabet_pct": 12.0,
+    "ort_net_getiri_pct": -5.003
   }
 }
