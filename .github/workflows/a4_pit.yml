@@ -1,0 +1,24 @@
+# A4 NOKTA-ZAMAN YENIDEN OLCUMU (11.12.2026, paket121) - yalniz elle; ON_KAYIT_A4_PIT.md ONAYLANDI degilse betik bir sey yapmaz.
+name: A4 PIT
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: a4-pit
+  cancel-in-progress: false
+jobs:
+  olc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install yfinance==0.2.66 pandas numpy PyYAML==6.0.2
+      - run: python a4_pit.py
+      - name: Yayinla
+        env:
+          YAYIN_AD: a4-pit-bot
+        run: bash yayinla.sh "A4 PIT $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/a4_pit/sonuc.json data/a4_pit/sonuc.md data/a4_pit/deneme_kaydi.json
