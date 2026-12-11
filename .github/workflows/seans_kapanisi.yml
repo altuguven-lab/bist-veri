@@ -34,7 +34,7 @@ jobs:
       - run: |
           git config user.name "golge-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/denetim/
+          for y in data/denetim/golge_kalibrasyon.md data/denetim/golge_kalibrasyon.json; do [ -e "$y" ] && git add "$y"; done; true   # 11.12 paket117: dar yol (tek yazici)
           git diff --staged --quiet || git commit -m "Golge kalibrasyon $(date -u +%Y-%m-%d)"
           for i in 1 2 3 4 5; do
             if git push; then
