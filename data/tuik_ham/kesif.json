@@ -1,5 +1,5 @@
 {
- "tarih": "2026-12-11T07:22:03.146827+00:00",
+ "tarih": "2026-12-11T11:51:52.477915+00:00",
  "kesif": [
   {
    "url": "https://veriportali.tuik.gov.tr/",
@@ -61,11 +61,8 @@
   },
   {
    "url": "https://data.tuik.gov.tr/Bulten/Takvim",
-   "durum": 200,
-   "son_url": "https://veriportali.tuik.gov.tr/Bulten/Takvim",
-   "tur": "text/html",
-   "boyut": 3692,
-   "baglantilar": []
+   "durum": "HATA",
+   "hata": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
   },
   {
    "url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
@@ -96,19 +93,19 @@
    "yontem": "playwright",
    "durum": "ACILDI",
    "son_url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
-   "metin_karakter": 454768,
+   "metin_karakter": 455676,
    "json_yanit": 1,
    "json_adresleri": [
     "https://www.tuik.gov.tr/Kurumsal/GetYillikHaberBulteniListesi?yil=2026"
    ],
-   "olay": 483
+   "olay": 484
   },
   {
    "url": "https://takvim.tuik.gov.tr/tr/",
    "yontem": "playwright",
    "durum": "ACILDI",
    "son_url": "https://takvim.tuik.gov.tr/Home/Index",
-   "metin_karakter": 4573,
+   "metin_karakter": 4571,
    "json_yanit": 5,
    "json_adresleri": [
     "https://takvim.tuik.gov.tr/Home/BilgilendirmeDuyurular?value=1",
