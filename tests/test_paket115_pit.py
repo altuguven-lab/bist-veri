@@ -20,3 +20,9 @@ def test_kural13_yururluk(tmp_path):
     assert P.kural13_yururluk(str(f)) is None
     f.write_text("13. **Nokta-zaman evren varsayılandır.** **(ONAYLANDI 12.12.2026 — ...)**\n")
     assert P.kural13_yururluk(str(f)) == "2026-12-12"
+
+
+def test_kural13_mevcut_listesi_muaf():
+    import json
+    m = json.load(open("config/kural13_mevcut.json", encoding="utf-8"))
+    assert m["tarih"] == "2026-12-11" and "h_testleri" in m["klasorler"]

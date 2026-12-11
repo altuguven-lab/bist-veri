@@ -18,6 +18,10 @@ import re
 OLUMLU = {"GECTI", "TARIHSEL_TEYIT", "KATKI_VAR", "ZAYIF", "GECTI_ZAYIF"}
 CIKTI = "data/pit_envanter"
 YURURLUK = None
+try:
+    MEVCUT = set(json.load(open("config/kural13_mevcut.json", encoding="utf-8"))["klasorler"])
+except Exception:                                                      # noqa: BLE001
+    MEVCUT = set()
 EK_AILELER = [   # 11.12: yaml ile sayilan aileler (deneme_kaydi.json yok); olumlu tarihsel sonuc elle yazilir, kaynak gosterilir
     {"klasor": "aday_sinyaller (ADAY)", "betikler": ["aday_sinyaller.py"], "deneme": None,
      "olumlu": {"A4": "risk adayi (kuyruk kaybi iyilesmesi; data/aday_sinyaller)"},
@@ -112,7 +116,8 @@ def main():
             n_def = len(h)
         olumlu = {k: v for k, v in h.items() if v in OLUMLU}
         ilk = ilk_commit_tarihi(yol)
-        k13 = bool(YURURLUK and ilk and ilk >= YURURLUK and evren not in ("PIT", "ENDEKS"))
+        # 11.12b: Actions sig klonda (fetch-depth 1) ilk commit tarihi son commit'i gosterir -> yururlukteki klasor listesi esas
+        k13 = bool(YURURLUK and klasor not in MEVCUT and evren not in ("PIT", "ENDEKS"))
         satir.append({"klasor": klasor, "betikler": yz, "evren": evren, "deneme": n_def, "olumlu": olumlu, "ilk_kayit": ilk,
                       "kural13": k13,
                       "isaret": bool(olumlu) and evren not in ("PIT", "ENDEKS")})
