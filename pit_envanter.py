@@ -26,6 +26,7 @@ except Exception:                                                      # noqa: B
 EK_AILELER = [   # 11.12: yaml ile sayilan aileler (deneme_kaydi.json yok); olumlu tarihsel sonuc elle yazilir, kaynak gosterilir
     {"klasor": "aday_sinyaller (ADAY)", "betikler": ["aday_sinyaller.py"], "deneme": None,
      "olumlu": {"A4": "risk adayi (kuyruk kaybi iyilesmesi; data/aday_sinyaller)"},
+     "pit_teyit": {"yol": "data/a4_pit/deneme_kaydi.json", "anahtar": "A4_PIT"},
      "not": "A1-A4 tarihsel kesif sabit 32 hisseyle; ileri olcum ayni evrenle (ileri donemde yanlilik yok, sonuc buyuk hisselere ozgu)"},
 ]
 
@@ -135,8 +136,13 @@ def main():
     for ek in EK_AILELER:
         sn = sorted({evren_sinifi(betikler[x]) for x in ek["betikler"] if x in betikler}) or ["BILINMIYOR"]
         evren = "+".join(x for x in sn if x not in ("BILINMIYOR", "ENDEKS")) or sn[0]
+        teyit = None
+        if ek.get("pit_teyit"):                  # 11.12 paket122: PIT ile tekrarlanmis olumlu sonuc isaretten cikar
+            teyit = hukumler(ek["pit_teyit"]["yol"]).get(ek["pit_teyit"]["anahtar"])
+        not_ = ek["not"] + (f"; PIT tekrari {ek['pit_teyit']['anahtar']}={teyit}" if teyit else "")
         satir.append({"klasor": ek["klasor"], "betikler": ek["betikler"], "evren": evren, "deneme": ek.get("deneme"),
-                      "olumlu": ek["olumlu"], "isaret": bool(ek["olumlu"]) and evren not in ("PIT", "ENDEKS"), "not": ek["not"]})
+                      "olumlu": ek["olumlu"], "pit_tekrari": teyit,
+                      "isaret": bool(ek["olumlu"]) and evren not in ("PIT", "ENDEKS") and teyit not in OLUMLU, "not": not_})
     try:
         sp = json.load(open("data/sagkalim_pit/sonuc.json", encoding="utf-8"))
     except Exception:                                                  # noqa: BLE001

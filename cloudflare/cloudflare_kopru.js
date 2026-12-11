@@ -31,6 +31,12 @@ const PATH = "data/tv_alerts_latest.json";
 const GOLGE_PATH = "data/golge/tv_alerts_golge.json";   // canli globlarina (data/tv_alerts_*, data/arsiv/*) GIRMEZ
 const GOLGE_ARSIV = "data/golge/arsiv/tvgolge";
 export const golgeMi = (body) => /golge/i.test(String(body?.schemaVersion || ""));
+// 11.12 (paket122; kurul P0): kopru OZ TESTI. Hafta ici 16:00 UTC'de (seans sonrasi) kopru kendi icinde sahte bir gercek-pozisyon
+// risk olayi (ACIL_CIK + POZ_AZALT + risk telemetrili GUNLUK_OZET; sembol "OZTEST", schemaVersion "v163.3-test") uretir; ayni golge
+// kabul yolundan (kayitlariKur -> KV) gecirir ve AYRI dosyaya yazar. Canli/golge dosyalarina, Telegram'a, karneye KARISMAZ.
+const TEST_PATH = "data/golge_test/tv_alerts_test.json";
+const TEST_ARSIV = "data/golge_test/arsiv/tvtest";
+export const testMi = (body) => /-test$/i.test(String(body?.schemaVersion || ""));
 // 19.11 (paket40): gunluk piyasa kaydi (TradingView TVC tahvil getirileri vb.) V163 sinyal dosyasindan AYRI dosyaya
 const PIYASA_PATH = "data/piyasa_gunluk.json";
 const PIYASA_ALANLAR = new Set(["TR02Y", "TR05Y", "TR10Y"]);
@@ -256,7 +262,7 @@ export async function ip8Yaz(env, body) {
 // 09.12 (paket101): kuyruk durumu (nabiz icin). Kayit icerigi DONMEZ; yalniz sayi ve yas.
 export async function kuyrukDurumu(env, simdiMs = Date.now()) {
   const out = { surum: "kopru v1", zaman_utc: new Date(simdiMs).toISOString(), kuyruk: {} };
-  for (const onEk of ["ev:", "gv:", "pg:"]) {
+  for (const onEk of ["ev:", "gv:", "pg:", "tv:"]) {
     let imlec, n = 0, enEski = null;
     do {
       const l = await env.OLAYLAR.list({ prefix: onEk, cursor: imlec });
@@ -291,9 +297,9 @@ async function kabul(request, env, ctx) {
   if (body.kanal === "PIYASA_GUNLUK") return piyasaKabul(body, env);   // V163 akisina hic dokunmaz
   if (IP8_TIPLER.includes(body.tip)) return ip8Yaz(env, body);          // 08.12 (paket88): IP-8 / V195 gunluk kayitlari
   if (!body.schemaVersion) return new Response("schemaVersion yok - yazilmadi", { status: 200 });
+  if (testMi(body)) return new Response("test semasi disaridan kabul edilmez", { status: 200 });   // 11.12 paket122
   if (golgeMi(body)) {                                                   // 08.12 (paket91): gölge sürüm ayrı yola
-    const g = kayitlariKur(body);
-    await Promise.all(g.map((k) => env.OLAYLAR.put(`gv:${k.eventId}`, "1", { expirationTtl: KV_TTL_SN, metadata: k })));
+    const g = await golgeKabul(body, env);
     return new Response(`golge kaydedildi: ${g.length}`, { status: 200 });
   }
   const kayitlar = kayitlariKur(body);
@@ -315,6 +321,44 @@ async function kabul(request, env, ctx) {
   // 08.12 (paket89): Pipedream kopyasi kaldirildi (kota; 05.12'den beri 503). PIPEDREAM_URL artik kullanilmaz.
   if (arka.length) ctx.waitUntil(Promise.all(arka));
   return new Response(`kaydedildi: ${kayitlar.length}`, { status: 200 });
+}
+
+// 11.12 (paket122): golge kabul yolu tek fonksiyonda; oz test ayni fonksiyonu "tv:" on ekiyle kullanir.
+export async function golgeKabul(body, env, onEk = "gv:", simdi = new Date().toISOString()) {
+  const g = kayitlariKur(body, simdi);
+  await Promise.all(g.map((k) => env.OLAYLAR.put(`${onEk}${k.eventId}`, "1", { expirationTtl: KV_TTL_SN, metadata: k })));
+  return g;
+}
+
+export function ozTestGovdeleri(zamanMs) {
+  const gun = new Date(zamanMs).toISOString().slice(0, 10);
+  const bar = `${gun}T16:00:00Z`;
+  const ortak = { schemaVersion: "v163.3-test", symbol: "OZTEST", interval: "15", price: "100", stop: "95", rejim: "1",
+    poz_kaynak: "MANUAL", manuel_poz: "1", karar: "TEST", barTime: bar, bar_kapanis_utc: bar,
+    acil_ilk_utc: `${gun}T15:45:00Z`, poz_ilk_utc: `${gun}T15:45:00Z` };
+  return [
+    { ...ortak, signals: "ACIL_CIK,POZ_AZALT" },
+    { ...ortak, signals: "GUNLUK_OZET", risk_tel: "acil:1/1/0/0|poz:1/1/0/0|gercek_kayip:0|gercek_bekleyen:0" },
+  ];
+}
+
+export async function ozTest(env, zamanMs) {
+  const d = new Date(zamanMs);
+  const g = d.getUTCDay();
+  if (g === 0 || g === 6 || d.getUTCHours() !== 16 || d.getUTCMinutes() !== 0) return null;
+  const kilit = `oztest:${d.toISOString().slice(0, 10)}`;
+  if (await env.OLAYLAR.get(kilit)) return null;
+  await env.OLAYLAR.put(kilit, "1", { expirationTtl: 3 * 24 * 3600 });
+  const out = [];
+  for (const b of ozTestGovdeleri(zamanMs)) out.push(...await golgeKabul(b, env, "tv:", d.toISOString()));
+  return out.length;
+}
+
+// Test kuyrugu yalniz 16:00-16:29 UTC arasinda aktarilir (KV list kotasi her 2 dakikada harcanmasin).
+export async function testAktar(env, zamanMs) {
+  const d = new Date(zamanMs);
+  if (d.getUTCDay() === 0 || d.getUTCDay() === 6 || d.getUTCHours() !== 16 || d.getUTCMinutes() > 29) return null;
+  return aktar(env, d, "tv:", TEST_PATH, TEST_ARSIV);
 }
 
 // ---------- 1b) GUNLUK PIYASA KAYDI (paket40) ----------
@@ -430,7 +474,7 @@ export async function aktar(env, simdi = new Date(), onEk = "ev:", yol = PATH, a
         sinyal_sayisi: gecmis.length, ay_sayac: sayac, son_sinyal: gecmis[0], sinyal_gecmisi: gecmis,
       };
       const ozet = semboller.length <= 4 ? semboller.join(",") : `${semboller.length} sembol`;
-      await G.yaz(yol, dosya, `${onEk === "ev:" ? "TV sinyal" : "TV GOLGE"}: CF ${yeniler.length} kayit, ${ozet}`, m?.sha);
+      await G.yaz(yol, dosya, `${onEk === "ev:" ? "TV sinyal" : onEk === "tv:" ? "KOPRU OZ TEST" : "TV GOLGE"}: CF ${yeniler.length} kayit, ${ozet}`, m?.sha);
       await temizle(env, bekleyen, onEk);      // depoya gecenler KV'den silinir (TTL yalniz emniyet)
       return { durum: "yazildi", yeni: yeniler.length };
     } catch (e) {
@@ -485,6 +529,7 @@ export const ZAMANLI = {
   "16:34": ["viop_hisse_tetikle"],                                          // 19:34 TR
   "16:40": ["alarm_karne_tetikle"],                                         // 19:40 TR
   "16:42": ["aciga_satis_tetikle"],                                         // 19:42 TR
+  "16:46": ["golge_oztest_tetikle"],                                        // 19:46 TR (11.12 paket122: kopru oz testi kontrolu)
   "16:50": ["kopru_sessizlik_tetikle"],                                     // 19:50 TR
   "16:56": ["aksam_denetim_tetikle"],                                       // 19:56 TR (01.12 paket65: aksam denetimi betigi)
   "17:10": ["h5_filtre_tetikle"],                                           // 20:10 TR
@@ -592,7 +637,7 @@ export async function kuyrukUyari(env, zamanMs) {
   if (m % 30 !== 0 || h < 7 || h > 15 || g === 0 || g === 6 || !env.TELEGRAM_TOKEN || !env.TELEGRAM_CHAT) return null;
   const durum = await kuyrukDurumu(env, zamanMs);
   const bugun = trTarih(zamanMs);
-  const adlar = { ev: "canli sinyal", gv: "golge sinyal", pg: "piyasa gunluk" };
+  const adlar = { ev: "canli sinyal", gv: "golge sinyal", pg: "piyasa gunluk", tv: "kopru oz testi" };
   const out = [];
   for (const [k, v] of Object.entries(durum.kuyruk)) {
     if (v.en_eski_dk === null || v.en_eski_dk <= KUYRUK_ESIK_DK) continue;
@@ -615,5 +660,6 @@ export default {
   // aktarmalar ve zamanli tetik birbirinden bagimsiz: biri hata verirse digerleri yine calisir
   scheduled: (event, env, ctx) => ctx.waitUntil(Promise.allSettled([
     aktar(env), aktar(env, new Date(), "gv:", GOLGE_PATH, GOLGE_ARSIV), piyasaAktar(env), zamanliTetik(env, event.scheduledTime), etiketTazele(env, event.scheduledTime),
-    tazelikUyari(env, event.scheduledTime), kuyrukUyari(env, event.scheduledTime)])),
+    tazelikUyari(env, event.scheduledTime), kuyrukUyari(env, event.scheduledTime),
+    ozTest(env, event.scheduledTime), testAktar(env, event.scheduledTime)])),
 };
