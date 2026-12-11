@@ -52,6 +52,12 @@ Sorun çalışmanın azlığı değil, sorulan sorudur: "Hangi teknik kalıp 3 g
     - Aşamalar: Fikir → Ön kayıt → Keşif → İç doğrulama → Bağımsız doğrulama → Gölge portföy (ileri kayıt) → Küçük sermaye → Kademeli büyütme → Emeklilik. Her modelin aşaması `MODEL_KARTLARI.md`'de tutulur. Bir aşama atlanmaz.
     - İleri getiri pencereleri çakışan olay çalışmalarında (H tipi, ör. 20 günlük ufuk) arındırılmış (purged) bölme ve ambargo zorunludur. Aylık, çakışmasız portföy getirilerinde gerekmez; orada PBO/CSCV kullanılır.
     - Her sonuç meta verisi (`sonuc_meta.py`: veri tarihi, sağlayıcı, düzeltme, kaynak özeti, commit) taşır.
+13. **Nokta-zaman evren varsayılandır.** **(TASLAK 11.12.2026 — Altuğ "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince yürürlüğe girer)**
+    - Geçmiş veride yapılan her yeni test, her tarihte o tarihteki gerçek endeks üyeleriyle yapılır (`data/arsiv/endeks_uyelik_geri/bist100.json`). Bugünkü listeyle (`config/bist100_uyeler.txt`) ya da bugünden seçilmiş sabit bir sembol listesiyle yapılan geçmiş test yalnız duyarlılık amacıyla, ön kayıtta gerekçesi yazılarak yapılabilir.
+    - Bugünkü liste ya da sabit evrenle alınmış olumlu bir tarihsel sonuç (bugün: H2 ZAYIF, A4 risk adayı), nokta-zaman evrenle tekrarlanmadan karar dayanağı yapılmaz. Tekrar yeni deneme sayılır.
+    - Fiyatı bulunamayan eski üyelerin oranı ve bunlar için yapılan varsayım (dışlama ya da son işlem getirisi) sonuçla birlikte yazılır.
+    - İleri dönem ölçümleri (her gün o günün listesiyle seçim) tanım gereği nokta-zamandır.
+    - Denetim: `pit_envanter.py` (haftalık) yürürlük tarihinden sonra açılan ve nokta-zaman dışı evren kullanan deneme klasörlerini `KURAL13` olarak işaretler.
 
 ## Açık sorular
 
@@ -81,6 +87,7 @@ Sorun çalışmanın azlığı değil, sorulan sorudur: "Hangi teknik kalıp 3 g
 - **Tek yayıncı (publisher) mimarisi:** Şimdilik ertelendi; 30 günlük izleme var.
   - Açılış ölçütü: 30 gün içinde bir push çakışması ya da `wf_denetim.py` kesin çakışması olursa geçiş başlar.
   - Yeni iş akışları için kural: tek klasöre ve yalnız kendi çıktılarına yazar, ortak dosyaya yazan iş aynı concurrency grubunda olur.
+  - **(11.12 durum notu)** Açılış ölçütü 10.12'de tetiklendi: `wf_denetim.py` 1 kesin çakışma (`data/arsiv/bist_duyuru`, iki iş akışı). Çakışma paket110'da yazıcıları alt klasörlere ayırıp ortak gruba alarak giderildi; bugün kesin çakışma 0. Kural gereği tek yayıncıya geçişin başlayıp başlamayacağı Altuğ'un kararıdır.
 - **Sonuç meta verisi zorunlu:** Canlı ileri kayıtlarda (P3, P5–P8, portföy kıyası, H10d) ve yeni araştırmalarda zorunlu. Hükmü verilmiş eski H testleri yeniden çalıştırılmadıkça değiştirilmez.
 
 ## Sadeleştirme (02.12 durumu)

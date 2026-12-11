@@ -17,6 +17,7 @@ import re
 
 OLUMLU = {"GECTI", "TARIHSEL_TEYIT", "KATKI_VAR", "ZAYIF", "GECTI_ZAYIF"}
 CIKTI = "data/pit_envanter"
+YURURLUK = None
 EK_AILELER = [   # 11.12: yaml ile sayilan aileler (deneme_kaydi.json yok); olumlu tarihsel sonuc elle yazilir, kaynak gosterilir
     {"klasor": "aday_sinyaller (ADAY)", "betikler": ["aday_sinyaller.py"], "deneme": None,
      "olumlu": {"A4": "risk adayi (kuyruk kaybi iyilesmesi; data/aday_sinyaller)"},
@@ -57,7 +58,32 @@ def hukumler(yol):
     return h
 
 
+def kural13_yururluk(yol="ARASTIRMA_CERCEVESI.md"):
+    """Kural 13 satirinda 'ONAYLANDI GG.AA.YYYY' varsa o tarih (ISO); TASLAK ise None."""
+    import datetime as _dt
+    try:
+        for satir in open(yol, encoding="utf-8"):
+            if satir.lstrip().startswith("13.") and "Nokta-zaman evren" in satir:
+                m = re.search(r"ONAYLANDI\s+(\d{2})\.(\d{2})\.(\d{4})", satir)
+                return _dt.date(int(m.group(3)), int(m.group(2)), int(m.group(1))).isoformat() if m else None
+    except Exception:                                                  # noqa: BLE001
+        return None
+    return None
+
+
+def ilk_commit_tarihi(yol):
+    import subprocess
+    try:
+        out = subprocess.run(["git", "log", "--diff-filter=A", "--format=%cs", "--", yol], capture_output=True, text=True,
+                             timeout=20).stdout.split()
+        return out[-1] if out else None
+    except Exception:                                                  # noqa: BLE001
+        return None
+
+
 def main():
+    global YURURLUK
+    YURURLUK = kural13_yururluk()
     betikler = {}
     for b in glob.glob("*.py"):
         if b.startswith("test_") or b == os.path.basename(__file__):
@@ -85,7 +111,10 @@ def main():
         except Exception:                                              # noqa: BLE001
             n_def = len(h)
         olumlu = {k: v for k, v in h.items() if v in OLUMLU}
-        satir.append({"klasor": klasor, "betikler": yz, "evren": evren, "deneme": n_def, "olumlu": olumlu,
+        ilk = ilk_commit_tarihi(yol)
+        k13 = bool(YURURLUK and ilk and ilk >= YURURLUK and evren not in ("PIT", "ENDEKS"))
+        satir.append({"klasor": klasor, "betikler": yz, "evren": evren, "deneme": n_def, "olumlu": olumlu, "ilk_kayit": ilk,
+                      "kural13": k13,
                       "isaret": bool(olumlu) and evren not in ("PIT", "ENDEKS")})
     # deneme_kaydi.json'u olmayan (defterde yaml ile sayilan) ama tarihsel olumlu sonucu olan aileler: elle eklenir
     for ek in EK_AILELER:
@@ -98,13 +127,16 @@ def main():
     except Exception:                                                  # noqa: BLE001
         sp = None
     s = {"klasor_sayisi": len(satir), "pit": sum(r["evren"] == "PIT" for r in satir), "endeks": sum(r["evren"] == "ENDEKS" for r in satir),
-         "isaretli": [r["klasor"] for r in satir if r["isaret"]], "satirlar": satir,
+         "isaretli": [r["klasor"] for r in satir if r["isaret"]], "kural13_yururluk": YURURLUK,
+         "kural13_ihlal": [r["klasor"] for r in satir if r.get("kural13")], "satirlar": satir,
          "sagkalim_olcegi": (sp or {}).get("E") if isinstance(sp, dict) else None}
     os.makedirs(CIKTI, exist_ok=True)
     json.dump(s, open(f"{CIKTI}/pit_envanter.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     L = ["# PIT envanteri (salt denetim; hukum degistirmez)", "",
          f"{s['klasor_sayisi']} deneme klasoru; o tarihteki gercek uyelerle (PIT) calisan: {s['pit']}; yalniz endeks: {s['endeks']}. "
-         "Olumlu tarihsel hukmu PIT disi evrenle alinanlar ISARETLI.", "",
+         "Olumlu tarihsel hukmu PIT disi evrenle alinanlar ISARETLI.",
+         f"Kural 13 yururluk: {YURURLUK or 'TASLAK (yururlukte degil)'} | yururlukten sonra acilip PIT disi evren kullanan: "
+         f"{', '.join(s['kural13_ihlal']) or '-'}", "",
          "| Klasor | Evren | Deneme | Olumlu hukum | Isaret | Betik |", "|---|---|---|---|---|---|"]
     for r in satir:
         L.append(f"| {r['klasor']}{' *' if r.get('not') else ''} | {r['evren']} | {r['deneme']} | {', '.join(f'{k}={v}' for k, v in r['olumlu'].items()) or '-'} | "

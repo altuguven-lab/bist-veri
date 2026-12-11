@@ -12,3 +12,11 @@ def test_calisir(tmp_path, monkeypatch):
     monkeypatch.setattr(P, "CIKTI", str(tmp_path))
     assert P.main() == 0
     assert (tmp_path / "pit_envanter.md").exists()
+
+
+def test_kural13_yururluk(tmp_path):
+    f = tmp_path / "c.md"
+    f.write_text("13. **Nokta-zaman evren varsayılandır.** **(TASLAK 11.12.2026 — ...)**\n")
+    assert P.kural13_yururluk(str(f)) is None
+    f.write_text("13. **Nokta-zaman evren varsayılandır.** **(ONAYLANDI 12.12.2026 — ...)**\n")
+    assert P.kural13_yururluk(str(f)) == "2026-12-12"
