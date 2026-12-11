@@ -1,7 +1,7 @@
 # PIT envanteri (salt denetim; hukum degistirmez)
 
 21 deneme klasoru; o tarihteki gercek uyelerle (PIT) calisan: 10; yalniz endeks: 3. Olumlu tarihsel hukmu PIT disi evrenle alinanlar ISARETLI.
-Kural 13 yururluk: 2026-12-11 | yururlukten sonra acilip PIT disi evren kullanan: h4, h4b, h5, h6, h8, h_testleri, portfoy_kiyas
+Kural 13 yururluk: 2026-12-11 | yururlukten sonra acilip PIT disi evren kullanan: -
 
 | Klasor | Evren | Deneme | Olumlu hukum | Isaret | Betik |
 |---|---|---|---|---|---|
