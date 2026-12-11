@@ -1,11 +1,15 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-11 12:57 TR · durum OK · seçilen 28 · yeni 2 · hata 0
+Üretim: 2026-12-11 18:57 TR · durum OK · seçilen 32 · yeni 4 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 11.12.2026 16:46:37 |  | [Hak Kullanımı](https://www.kap.org.tr/tr/Bildirim/1710572) | BORSA İSTANBUL A.Ş. [kişi] KAP'ta yayınlanma tarihi ve saati: 11.12.2026 16:45:29 https://www.kap.org.tr/tr/Bildirim/1710572 Yapılan Açıklama Düzeltme mi ? Hayır 14.12.2026 tarihinde hak kullanımı işlemleri nedeniyle ilg | OK |
+| 11.12.2026 16:21:23 | EKGYO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710532) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 11.12.2026 16:18:28 | ZOREN | [Birleşme İşlemlerine İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1710530) | tur=birlesme_bolunme · Şirketimizin, Türk Ticaret Kanunu'nun 136 ve devamı maddeleri, Kurumlar Vergisi Kanunu'nun 18, 19 ve 20. maddeleri ile Sermaye Piyasası Mevzuatı ve ilgili diğer mevzuat hükümleri çerçevesinde, %100 | OK |
+| 11.12.2026 15:41:53 | CVKMD | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710479) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 11.12.2026 10:00:09 | AKSEN | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710228) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 11.12.2026 08:51:08 | ZOREN | [Birleşme İşlemlerine İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1710214) | tur=birlesme_bolunme · Şirketimizin 10.12.2026 tarihli Yönetim Kurulu toplantısında; 1. Şirketimizin, Türk Ticaret Kanunu'nun 136 ve devamı maddeleri, Kurumlar Vergisi Kanunu'nun 18, 19 ve 20. maddeleri, Sermaye Piyasası | OK |
 | 10.12.2026 21:13:31 | HEKTS | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710193) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
@@ -62,7 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 07.12.2026 08:55:05 | BINHO,DZGYO,FORMT,KGYO,LTS,TRALT | [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1707072) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 07.12.2026 08:30:00 | KCHOL | [Finansal Duran Varlık Edinimi](https://www.kap.org.tr/tr/Bildirim/1707069) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 04.12.2026 18:15:04 | JCRAV,TKFEN | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1706948) | tur=derecelendirme · Tekfen Holding A.Ş. JCR Avrasya Derecelendirme Anonim Şirketi tarafından değerlendirilmiştir. Ayrıntılı bilgilere ekteki PDF dosyasından ulaşabilirsiniz. Kredi Derecelendirmesi | OK |
-| 04.12.2026 17:54:48 | KONTR,SMRFA | [Merkezi Kayıt Kuruluşu A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1706928) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
-| 04.12.2026 17:00:44 | OYAKC,SUMAS | [Hak Kullanımı](https://www.kap.org.tr/tr/Bildirim/1706849) | BORSA İSTANBUL A.Ş. [kişi] KAP'ta yayınlanma tarihi ve saati: 04.12.2026 16:59:38 https://www.kap.org.tr/tr/Bildirim/1706849 Yapılan Açıklama Düzeltme mi ? [kişi], SUMAS 07.12.2026 tarihinden itibaren hak kullanımı işlem | OK |
-| 04.12.2026 11:23:23 | TCKRC | [Yeni İş İlişkisi](https://www.kap.org.tr/tr/Bildirim/1706558) | Şirketimiz ile Bulgaristan'da mukim bir firma arasında, yol güvenlik sistemlerinin teslimine ilişkin KDV hariç toplam 28.770.000 EUR bedelli sözleşme imzalanmıştır. Söz konusu sözleşme, daha önce değerlendirme sürecinin  | OK |
-| 03.12.2026 18:41:13 | TTKOM | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1706295) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
