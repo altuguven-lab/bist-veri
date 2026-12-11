@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-11 17:45
+# Kurum taramasi - 2026-12-11 19:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -7,10 +7,10 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | Kaynak | Durum | En son kayit | Son 7 gun |
 |---|---|---|---|
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-10 | 2 |
-| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-08 | 2 |
+| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-11 | 3 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 1 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-04 | 1 |
-| KAP arsivi | **OK** | 2026-12-11 | 57 kurum bildirimi |
+| KAP arsivi | **OK** | 2026-12-11 | 64 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -22,10 +22,15 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## takasbank (son 7 gun)
 
-- 2026-12-08 [12 Aralık 2026 Planlı Çalışması Hk.](https://www.takasbank.com.tr/tr/duyurular/duyuru-detay/12-aralik-2026-planli-calismasi-hk)
+- 2026-12-11 [Risk Parametrelerinin Güncellenmesi Hk](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2184-f704c104-8de4-4870-80ae-bacaa1a13306.pdf)
+  - PDF konu: Risk Parametrelerinin Güncellenmesi Hk.
+  - PDF degisen: 1)Vadeler Arası Yayılma Pozisyonu Riski (Intra-Commodity Spread Charge) Vadeli İşlem Sözleşmeleri ve Opsiyon Sözleşmeleri (Futures and Options) Kontratlar (Contracts) Vadeler Arası Yayılma Pozisyonu R
+  - PDF yururluk: 15.12.2026 Salı günü, gün içi ilk risk hesaplama anından itibaren geçerli olacak değişen risk parametreleri ile merkezi karşı taraf ve teminat yönetimi hizmeti verilen piyasalarda risk hesaplamasında kullanılan tüm değer
+  - Evren kodlari: AKBNK 660, YKBNK 380, GARAN 1,480, ISCTR 110, SAHOL 730, KCHOL 1,795, THYAO 3,245, TAVHL 3,240, EREGL 320, ASELS 4,145, ASTOR 1,900, MGROS 4,250
 - 2026-12-08 [Kolektif Yatırım Kuruluşları Şartlı Virman Talimatına Gerekçe Alanının Eklenmesi Hk.](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2183-3e4d44aa-ab4e-46bf-887e-9785e56cfd97.pdf)
   - PDF konu: Bu kapsamda, virman işlemlerinde yeknesaklığın sağlanması amacıyla Kolektif Yatırım Kuruluşlarının Pay Piyasası şartlı virman talimatlarına da "virman gerekçesi" alanı eklenmesine yönelik geliştirmeler tamamlanmış olup, 
   - PDF yururluk: Halka Açık (Tasnif Dışı) Dosya aktarma yöntemi ile yapılacak virman girişlerine ilişkin dosya formatı da ekte yer almakta olup, ilgili format geçiş ile birlikte kullanılmaya başlanacak olup ilgili revizyon 16.12.2026 tar
+- 2026-12-08 [12 Aralık 2026 Planlı Çalışması Hk.](https://www.takasbank.com.tr/tr/duyurular/duyuru-detay/12-aralik-2026-planli-calismasi-hk)
 
 ## tspb (son 7 gun)
 
@@ -37,6 +42,13 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## KAP: kurum bildirimleri (SPK, BIST, Takasbank, MKK, KAP)
 
+- **[KRITIK]** 11.12.2026 18:34:51 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710682) Pay Piyasasında Volatilite Bazlı Tedbir Sistemi
+- **[KRITIK]** 11.12.2026 18:34:07 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710681) Pay Piyasasında Volatilite Bazlı Tedbir Sistemi
+- **[KRITIK]** 11.12.2026 18:33:25 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710680) Pay Piyasasında Volatilite Bazlı Tedbir Sistemi
+- 11.12.2026 17:59:49 MERKEZİ KAYIT KURULUŞU A.Ş. - [Merkezi Kayıt Kuruluşu A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710642) TRPTMF232711 Isın için kıymet türü güncellemesi
+- 11.12.2026 17:47:00 MERKEZİ KAYIT KURULUŞU A.Ş. - [Merkezi Kayıt Kuruluşu A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710632) Gerçekleşmeyen İtfa/Kupon/Getiri Ödemesi
+- **[KRITIK]** 11.12.2026 17:41:06 BORSA İSTANBUL A.Ş. - [İşlem İptali](https://www.kap.org.tr/tr/Bildirim/1710628) BAP İşlem İptali
+- 11.12.2026 16:24:53 MERKEZİ KAYIT KURULUŞU A.Ş. - [Borsada İşlem Gören Tipe Dönüşüm Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710536) DÖNÜŞÜM
 - 11.12.2026 08:59:38 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710215) Hak Kullanımı
 - 11.12.2026 08:48:34 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710207) Yatırım Fonlarına İlişkin Rehberin 9.8. maddesi gereğince yapılan açıklama
 - 11.12.2026 08:48:21 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710206) Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama
@@ -70,13 +82,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 08.12.2026 17:13:39 MERKEZİ KAYIT KURULUŞU A.Ş. - [Merkezi Kayıt Kuruluşu A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708754) Gerçekleşmeyen İtfa/Kupon/Getiri Ödemesi
 - 08.12.2026 17:03:24 MERKEZİ KAYIT KURULUŞU A.Ş. - [Borsada İşlem Gören Tipe Dönüşüm Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708738) DÖNÜŞÜM
 - 08.12.2026 12:20:56 BORSA İSTANBUL A.Ş. - [Endekslerde Kullanılan Fiili Dolaşımdaki Pay Oranı Değişiklikleri](https://www.kap.org.tr/tr/Bildirim/1708381) 
-- 08.12.2026 08:45:57 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708107) Yatırım Fonlarına İlişkin Rehberin 9.8. maddesi gereğince yapılan açıklama
-- 08.12.2026 08:45:44 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708105) Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama
-- **[KRITIK]** 07.12.2026 18:25:49 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708036) Pay Piyasasında Volatilite Bazlı Tedbir Sistemi
-- **[KRITIK]** 07.12.2026 18:23:45 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708031) Pay Piyasasında Volatilite Bazlı Tedbir Sistemi
-- **[KRITIK]** 07.12.2026 17:41:01 BORSA İSTANBUL A.Ş. - [İşlem İptali](https://www.kap.org.tr/tr/Bildirim/1707924) BAP İşlem İptali
-- 07.12.2026 17:33:52 MERKEZİ KAYIT KURULUŞU A.Ş. - [Merkezi Kayıt Kuruluşu A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1707893) Gerçekleşmeyen İtfa/Kupon/Getiri Ödemesi
-- **[KRITIK]** 07.12.2026 17:24:40 İSTANBUL TAKAS VE SAKLAMA BANK - [Temerrüt İşlemi](https://www.kap.org.tr/tr/Bildirim/1707843) Temerrüt İşleminin Tamamlanması
 
 ## KAP: tasfiye / tedbir / kayyum gecen diger bildirimler
 
@@ -89,6 +94,8 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Izleme listesi eslesmeleri
 
+- 11.12.2026 18:46:12 BİRLEŞİK İPOTEK FİNANSMANI A.Ş. - [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)](https://www.kap.org.tr/tr/Bildirim/1710692) eslesen: Fair Finansman
+- 11.12.2026 18:28:27 ANEL ELEKTRİK PROJE TAAHHÜT VE TİCA - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710674) eslesen: ANELE
 - 11.12.2026 14:45:09 GÜNDOĞDU GIDA SÜT ÜRÜNLERİ SANAYİ V - [Şirket Genel Bilgi Formu](https://www.kap.org.tr/tr/Bildirim/1710392) eslesen: GUNDG
 - 11.12.2026 14:44:53 GÜNDOĞDU GIDA SÜT ÜRÜNLERİ SANAYİ V - [Kurumsal Yönetim Bilgi Formu (Güncelleme) - Yönetim Kurulu-2](https://www.kap.org.tr/tr/Bildirim/1710391) eslesen: GUNDG
 - 11.12.2026 14:44:36 GÜNDOĞDU GIDA SÜT ÜRÜNLERİ SANAYİ V - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710390) eslesen: GUNDG
@@ -107,16 +114,14 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 09.12.2026 11:55:55 BİRLEŞİK İPOTEK FİNANSMANI A.Ş. - [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)](https://www.kap.org.tr/tr/Bildirim/1709174) eslesen: Fair Finansman
 - 09.12.2026 10:55:13 BİRLEŞİK İPOTEK FİNANSMANI A.Ş. - [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)](https://www.kap.org.tr/tr/Bildirim/1709095) eslesen: Fair Finansman
 - 09.12.2026 10:46:03 BİRLEŞİK İPOTEK FİNANSMANI A.Ş. - [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)](https://www.kap.org.tr/tr/Bildirim/1709090) eslesen: Fair Finansman
-- 09.12.2026 10:44:07 BİRLEŞİK İPOTEK FİNANSMANI A.Ş. - [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)](https://www.kap.org.tr/tr/Bildirim/1709088) eslesen: Fair Finansman
-- 09.12.2026 10:42:04 BİRLEŞİK İPOTEK FİNANSMANI A.Ş. - [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)](https://www.kap.org.tr/tr/Bildirim/1709085) eslesen: Fair Finansman
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
 - ANELE: 12-04: 1, 12-07: 3, 12-08: 2, 12-09: 1, 12-10: 17
 - DSTKF: 12-04: 4, 12-07: 7, 12-08: 5, 12-09: 1, 12-10: 7, 12-11: 5
 - IEYHO: 12-04: 2, 12-07: 3, 12-08: 1, 12-10: 3, 12-11: 1
-- KTLEV: 12-04: 1, 12-07: 3, 12-08: 1, 12-09: 1, 12-10: 8, 12-11: 2
-- ODINE: 12-04: 2, 12-07: 1, 12-08: 2, 12-09: 1, 12-10: 6, 12-11: 1
+- KTLEV: 12-04: 1, 12-07: 3, 12-08: 1, 12-09: 1, 12-10: 8, 12-11: 4
+- ODINE: 12-04: 2, 12-07: 1, 12-08: 2, 12-09: 1, 12-10: 6, 12-11: 6
 - OZATD: 12-04: 3, 12-07: 5, 12-08: 1, 12-09: 1, 12-10: 4
 - SELEC: 12-07: 1, 12-10: 1, 12-11: 1
 - TEHOL: 12-04: 1, 12-07: 3, 12-08: 1, 12-09: 3, 12-10: 3
