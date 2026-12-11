@@ -1,6 +1,6 @@
 # Cikis ailesi - IRE kohortu
 
-Uretim 2026-12-10T16:43 UTC | on kayit sha `0529bca3f6bf2195` | ileri baslangic 2026-12-10 | gecen islem gunu 1. Salt olcum, tavsiye degildir.
+Uretim 2026-12-11T08:15 UTC | on kayit sha `0529bca3f6bf2195` | ileri baslangic 2026-12-10 | gecen islem gunu 1. Salt olcum, tavsiye degildir.
 Karar ani = kopru kabul zamani (bildirimin kullaniciya ulastigi anin vekili; Telegram teslimi ve gorulmesi olculmez).
 Deger = nakit getirisi - hisse getirisi - %0,125 (T+10, %); pozitif = cikis ise yaradi. POZ_AZALT x 0,5.
 
@@ -21,6 +21,6 @@ Hukum: >= 60 olgun olay ve >= 30 seans ya da 250 islem gunu. Ara rapor hukum deg
 - IC_STOP:  | carpiklik None | kumulatif azami dusus None | en kotu None
   - G kohortu: {'olay': 0, 'ort_d10': None, 'isaret': None, 'etiket_sarti_10_olay': False} | poz_kaynak: {'NONE': 3, 'RESEARCH': 2} | surum: {}
 
-Defter: toplam deneme 148; global esik z 3.4 (aile esigi kural 10'a gore ayrica)
+Defter: toplam deneme 154; global esik z 3.41 (aile esigi kural 10'a gore ayrica)
 
 Gozlem amaclidir, tavsiye degildir.
