@@ -1,0 +1,48 @@
+# SENARYO ESIK KONTROLU (10.12.2026, kurum gorunumleri v3 / PR #35). SALT OLCUM, tavsiye degildir.
+# config/senaryo_esikleri.yml esiklerini depodaki son veriyle (endeks_intraday.json, makro_akim_reel.json)
+# karsilastirir; data/senaryo_esik_durumu.{json,md} yazar. Ag'dan veri CEKMEZ.
+# Issue: yalniz KIRMIZI esik TETIK olursa, ayni esik icin acik issue yoksa (etiket risk-esigi).
+# Zaman: is gunleri 21:20 UTC (ABD kapanisindan sonra; gunun son endeks_intraday okumasi uzerinden).
+name: Senaryo Esik Kontrolu
+on:
+  schedule:
+    - cron: "20 21 * * 1-5"
+  repository_dispatch:
+    types: [senaryo_esik]
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: senaryo-esik
+  cancel-in-progress: false
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install PyYAML==6.0.2
+      - name: Esik kontrolu
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python senaryo_esik_kontrol.py --issue
+      - name: Commit
+        run: |
+          git config user.name "senaryo-bot"
+          git config user.email "actions@users.noreply.github.com"
+          for i in 1 2 3; do
+            git add data/senaryo_esik_durumu.json data/senaryo_esik_durumu.md
+            git diff --staged --quiet && { echo "degisiklik yok"; exit 0; }
+            git commit -m "Senaryo esik durumu $(date -u +%Y-%m-%d) [skip ci]"
+            if git push; then echo "push basarili (deneme $i)"; exit 0; fi
+            echo "push reddedildi; main alinip yeniden hesaplaniyor ($i/3)"
+            sleep $(( (RANDOM % 8) + 3 ))
+            git fetch origin main && git reset --hard origin/main
+            python senaryo_esik_kontrol.py
+          done
+          echo "3 denemeden sonra push basarisiz"
+          exit 1

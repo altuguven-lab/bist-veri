@@ -1,0 +1,57 @@
+# SENARYO ERKEN UYARI ESIKLERI (10.12.2026, kaynak: raporlar/2027_kurum_gorunumleri_v3.md bolum 6).
+# SALT OLCUM - tavsiye degildir; esik asimi islem karari degil, senaryo kartina not dusulmesi icin isarettir.
+# Olasilik verilmez (KURUMSAL_KOMITE_PROMPTU 3.5). Esik degisikligi komite karariyla; her degisiklik tarih ve gerekceyle.
+# kaynak:
+#   endeks  -> data/endeks_intraday.json gostergeler.<seri>.son
+#   evds    -> data/makro_akim_reel.json seriler.<seri>.gozlem[-1].deger
+#   evds_ardisik_negatif -> son N haftalik gozlemin hepsi < 0 mi
+# yon: ust = deger >= esik ise tetik, alt = deger <= esik ise tetik
+# seviye: sari (izle) / kirmizi (senaryo kartina not + komite gundemi)
+
+senaryolar:
+  baz:
+    ad: "Baz: yumusak inis"
+    tanim: "Fed 2027 basinda 1-2 artirim, indirim 4C27; Brent 70-90 $ bandi (Invesco araligi)"
+  petrol_soku:
+    ad: "Petrol soku"
+    tanim: "Orta Dogu tirmanmasi, Brent 100 $ ustu"
+  tahvil_soku:
+    ad: "Tahvil soku"
+    tanim: "ABD 10Y %5,5-6, guclu dolar (Morgan Stanley yolu)"
+  yz_cokusu:
+    ad: "Yapay zeka cokusu"
+    tanim: "ABD hisse ayi piyasasi, Fed hizla indirir"
+  turkiye:
+    ad: "Turkiye ozel"
+    tanim: "ING yolundan sapma ve yabanci cikisi"
+
+esikler:
+  # --- Petrol soku ---
+  - {id: brent_sari,    senaryo: petrol_soku, kaynak: endeks, seri: BRENT, yon: ust, esik: 95,  seviye: sari,
+     gerekce: "Morgan Stanley 1C27 Brent tahmini 95 $ (09.12.2026)"}
+  - {id: brent_kirmizi, senaryo: petrol_soku, kaynak: endeks, seri: BRENT, yon: ust, esik: 100, seviye: kirmizi,
+     gerekce: "v2 esigi korundu"}
+  # --- Tahvil soku ---
+  - {id: us10y_sari,    senaryo: tahvil_soku, kaynak: endeks, seri: ABD_10Y, yon: ust, esik: 5.5, seviye: sari,
+     gerekce: "v2 esigi; Invesco: %5-5,5 tasinabilir"}
+  - {id: us10y_kirmizi, senaryo: tahvil_soku, kaynak: endeks, seri: ABD_10Y, yon: ust, esik: 6.0, seviye: kirmizi,
+     gerekce: "Invesco: %6 izlenecek seviye; ING risk senaryosu"}
+  - {id: dxy_guclu,     senaryo: tahvil_soku, kaynak: endeks, seri: DOLAR_ENDEKSI, yon: ust, esik: 105, seviye: kirmizi,
+     gerekce: "Morgan Stanley DXY 105 hedefi; 09.12'de 104,63 - yakin izle"}
+  - {id: dxy_zayif,     senaryo: baz,         kaynak: endeks, seri: DOLAR_ENDEKSI, yon: alt, esik: 97,  seviye: sari,
+     gerekce: "ING DXY 97 yolu (GOP icin destekleyici; olumsuz isaret degil)"}
+  # --- Yapay zeka cokusu ---
+  - {id: vix,           senaryo: yz_cokusu,   kaynak: endeks, seri: VIX, yon: ust, esik: 30, seviye: kirmizi,
+     gerekce: "v2 esigi korundu"}
+  - {id: sp_dusus,      senaryo: yz_cokusu,   kaynak: endeks, seri: SP500_VADELI, yon: alt, esik: 6650, seviye: kirmizi,
+     gerekce: "S&P Ekim 2026 zirvesi ~7.819'dan -%15 (vadeli kontrat uzerinden yaklasik)"}
+  # --- Altin (kurum yollari) ---
+  - {id: altin_alt,     senaryo: baz,         kaynak: endeks, seri: ONS_ALTIN, yon: alt, esik: 3500, seviye: sari,
+     gerekce: "Kurum altin yollarinin bozulmasi (UBS 2027 sonu 5.000, ING 2027 ort. ~4.200)"}
+  - {id: altin_ust,     senaryo: baz,         kaynak: endeks, seri: ONS_ALTIN, yon: ust, esik: 4500, seviye: sari,
+     gerekce: "ING 4C27 ortalamasina (4.500 $) yaklasma"}
+  # --- Turkiye ---
+  - {id: anket_tufe,    senaryo: turkiye,     kaynak: evds, seri: tufe_beklenti_gelecek_yil_sonu_pct, yon: ust, esik: 25, seviye: sari,
+     gerekce: "PKA gelecek yil sonu TUFE beklentisi >%25 = ING 2027 yolundan sapma (Kasim 2026: %23,57)"}
+  - {id: dibs_cikis,    senaryo: turkiye,     kaynak: evds_ardisik_negatif, seri: yabanci_dibs_net_mn_usd, hafta: 4, seviye: sari,
+     gerekce: "Yabanci DIBS net akimi 4 hafta ust uste negatif"}
