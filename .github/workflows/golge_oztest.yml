@@ -1,0 +1,29 @@
+# KOPRU OZ TESTI KONTROLU (11.12.2026, paket122) - salt olcum. Kopru 16:00 UTC'de test olayini uretir; 16:46 UTC'de bu is akisi
+# Cloudflare zamanli tetigiyle (golge_oztest_tetikle) calisir. GitHub schedule yalniz yedek.
+name: Kopru oz testi
+on:
+  repository_dispatch:
+    types: [golge_oztest_tetikle]
+  schedule:
+    - cron: "55 17 * * 1-5"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: golge-oztest
+  cancel-in-progress: false
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install PyYAML==6.0.2 pandas
+      - run: python golge_oztest.py
+      - name: Yayinla
+        env:
+          YAYIN_AD: oztest-bot
+        run: bash yayinla.sh "Kopru oz testi kontrolu $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/golge_test/kontrol.json data/golge_test/kontrol.md
