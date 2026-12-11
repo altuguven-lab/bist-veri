@@ -1,11 +1,10 @@
-# Akşam denetimi — 2026-12-11 (üretim 2026-12-11 19:57 TR)
+# Akşam denetimi — 2026-12-11 (üretim 2026-12-12 00:08 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
-## (a) Cloudflare zamanlı tetikleri: {'BEKLIYOR': 3, 'CALISIYOR': 1, 'HATA': 1, 'OK': 42}
+## (a) Cloudflare zamanlı tetikleri: {'HATA': 1, 'OK': 46}
 
 - 09:10 h6_golge_tetikle → H6 Golge Izleme: **HATA** (failure, 09:11) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48726296869)
-- 19:56 aksam_denetim_tetikle → Aksam Denetimi: **CALISIYOR** (in_progress, 19:57) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/48830723684)
 
 ## (b) Başarısız çalışmalar (3)
 

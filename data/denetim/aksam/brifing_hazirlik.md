@@ -1,4 +1,4 @@
-# Brifing hazırlık (2026-12-11 19:57 TR)
+# Brifing hazırlık (2026-12-12 00:08 TR)
 
 Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
@@ -20,25 +20,25 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 | Kaynak | Üretim (TR) | Yaş (sa) | İzin (sa) | Durum |
 |---|---|---|---|---|
-| TCMB yayin akisi | 2026-12-11 17:21 | 2.6 | 8 | GUNCEL |
-| TCMB duyuru metinleri | 2026-12-11 17:21 | 2.6 | 8 | GUNCEL |
-| TCMB PPK karar gecmisi | 2026-12-11 17:21 | 2.6 | 8 | GUNCEL |
-| TCMB EVDS (kur, politika faizi) | 2026-12-11 16:18 | 3.6 | 26 | GUNCEL |
-| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2026-12-11 19:45 | 0.2 | 26 | GUNCEL |
-| KAP PDF ozetleri | 2026-12-11 18:57 | 1.0 | 26 | GUNCEL |
-| Arastirma akisi | 2026-12-11 18:51 | 1.1 | 26 | GUNCEL |
-| Kurum kumesi | 2026-12-11 19:45 | 0.2 | 26 | GUNCEL |
-| TUIK takvimi | 2026-12-11 17:22 | 2.6 | 26 | GUNCEL |
-| TUIK bultenleri | 2026-12-11 17:25 | 2.5 | 26 | GUNCEL |
-| TCMB faiz tablolari | 2026-12-11 17:25 | 2.5 | 26 | GUNCEL |
-| Endeks/kur (Yahoo) | 2026-12-11 18:35 | 1.4 | 18 | GUNCEL |
-| BIST resmi | 2026-12-11 19:31 | 0.4 | 26 | GUNCEL |
-| TL tahvil | 2026-12-11 18:12 | 1.7 | 26 | GUNCEL |
-| Likidite panosu (haftalik) | 2026-12-11 15:18 | 4.7 | 192 | GUNCEL |
-| Takvim (takvim.json) | 2026-12-01 12:00 | 248.0 | 216 | BAYAT |
-| Kuresel asya | 2026-12-11 08:21 | 11.6 | 26 | GUNCEL |
-| Kuresel avrupa | 2026-12-11 12:21 | 7.6 | 26 | GUNCEL |
-| Kuresel amerika | 2026-12-11 17:51 | 2.1 | 26 | GUNCEL |
+| TCMB yayin akisi | 2026-12-11 17:21 | 6.8 | 32 | GUNCEL |
+| TCMB duyuru metinleri | 2026-12-11 17:21 | 6.8 | 32 | GUNCEL |
+| TCMB PPK karar gecmisi | 2026-12-11 17:21 | 6.8 | 32 | GUNCEL |
+| TCMB EVDS (kur, politika faizi) | 2026-12-11 16:18 | 7.8 | 50 | GUNCEL |
+| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2026-12-11 23:45 | 0.4 | 50 | GUNCEL |
+| KAP PDF ozetleri | 2026-12-11 18:57 | 5.2 | 50 | GUNCEL |
+| Arastirma akisi | 2026-12-11 18:51 | 5.3 | 50 | GUNCEL |
+| Kurum kumesi | 2026-12-11 23:45 | 0.4 | 50 | GUNCEL |
+| TUIK takvimi | 2026-12-11 17:22 | 6.8 | 50 | GUNCEL |
+| TUIK bultenleri | 2026-12-11 17:25 | 6.7 | 50 | GUNCEL |
+| TCMB faiz tablolari | 2026-12-11 17:25 | 6.7 | 50 | GUNCEL |
+| Endeks/kur (Yahoo) | 2026-12-11 18:35 | 5.6 | 42 | GUNCEL |
+| BIST resmi | 2026-12-11 19:31 | 4.6 | 50 | GUNCEL |
+| TL tahvil | 2026-12-11 18:12 | 5.9 | 50 | GUNCEL |
+| Likidite panosu (haftalik) | 2026-12-11 15:18 | 8.8 | 216 | GUNCEL |
+| Takvim (takvim.json) | 2026-12-01 12:00 | 252.1 | 240 | BAYAT |
+| Kuresel asya | 2026-12-11 08:21 | 15.8 | 50 | GUNCEL |
+| Kuresel avrupa | 2026-12-11 12:21 | 11.8 | 50 | GUNCEL |
+| Kuresel amerika | 2026-12-11 17:51 | 6.3 | 50 | GUNCEL |
 
 ## TCMB duyuruları (son 7 gün)
 
@@ -62,14 +62,13 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Alarm sayımı (aylık arşiv, eventId tekil)
 
-- 2026-12-10 (onceki_is_gunu): 161 alarm (GUNLUK_OZET hariç: 32)
-  - AKSİYON (karne KALİTELİ): - · İZLE (karne ADAY): -
-  - BİLGİ (işlem sinyali sayılmaz): IC_STOP 11, P2_ADAY 9, P3_HACIM_BEKLE 38, P3_RADAR 10, P3_SKOR_AL 13, P4_HAZIRLIK 57, SEKTOR_ROTASYONU 21, TASIMA 2
-  - SPK süzgecindeki sembollerde alarm (BİLGİ): ASTOR P3_HACIM_BEKLE 2, ASTOR P4_HAZIRLIK 2, ASTOR SEKTOR_ROTASYONU 1, TRALT IC_STOP 4
-- 2026-12-11 (bugun): 122 alarm (GUNLUK_OZET hariç: 32)
+- 2026-12-11 (onceki_is_gunu): 122 alarm (GUNLUK_OZET hariç: 32)
   - AKSİYON (karne KALİTELİ): - · İZLE (karne ADAY): -
   - BİLGİ (işlem sinyali sayılmaz): IC_STOP 7, P2_ADAY 4, P3_HACIM_BEKLE 19, P3_RADAR 6, P3_SKOR_AL 1, P4_HAZIRLIK 34, SEKTOR_ROTASYONU 48, TASIMA 3
   - SPK süzgecindeki sembollerde alarm (BİLGİ): ASTOR P4_HAZIRLIK 1, ASTOR SEKTOR_ROTASYONU 3, TRALT IC_STOP 1, TRALT P4_HAZIRLIK 2, TRALT SEKTOR_ROTASYONU 1
+- 2026-12-12 (bugun): 0 alarm (GUNLUK_OZET hariç: 0)
+  - AKSİYON (karne KALİTELİ): - · İZLE (karne ADAY): -
+  - BİLGİ (işlem sinyali sayılmaz): -
 - Son alarm: 2026-12-11 18:11 TR · tekil kayıt 3755
 - Not: Sayim aylik arsiv + latest, eventId tekil. 'karar' giris motorunun durumudur; cikis alarmlarinda celiski sayilmaz.
 - Etiket kuralı (alarm_etiket.py): karne KALİTELİ → AKSİYON (giriş türünde ayrıca portföy kıyası KATKI_VAR; yoksa İZLE), ADAY → İZLE, diğerleri BİLGİ; SPK süzgecindeki sembolde her tür BİLGİ.

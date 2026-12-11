@@ -1,9 +1,9 @@
 {
- "uretim_utc": "2026-12-11T16:57:16.527911+00:00",
- "uretim_tr": "2026-12-11 19:57",
+ "uretim_utc": "2026-12-11T21:08:55.326536+00:00",
+ "uretim_tr": "2026-12-12 00:08",
  "denetlenen_gun": "2026-12-11",
  "not": "Yalniz okur. Salt veri, tavsiye degildir.",
- "calisma_sayisi": 198,
+ "calisma_sayisi": 207,
  "cf_slotlari": [
   {
    "slot_utc": "05:00",
@@ -529,8 +529,8 @@
     "Aksam Denetimi"
    ],
    "baslangic_tr": "19:57",
-   "sonuc": "in_progress",
-   "durum": "CALISIYOR",
+   "sonuc": "success",
+   "durum": "OK",
    "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/48830723684"
   },
   {
@@ -540,7 +540,10 @@
    "workflow": [
     "H5 Alarm Filtresi"
    ],
-   "durum": "BEKLIYOR"
+   "baslangic_tr": "20:11",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/48833361835"
   },
   {
    "slot_utc": "17:30",
@@ -549,7 +552,10 @@
    "workflow": [
     "Konsensus Topla"
    ],
-   "durum": "BEKLIYOR"
+   "baslangic_tr": "20:31",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/48837121336"
   },
   {
    "slot_utc": "17:32",
@@ -558,14 +564,15 @@
    "workflow": [
     "Schumpeter Gozlem"
    ],
-   "durum": "BEKLIYOR"
+   "baslangic_tr": "20:33",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/48837494828"
   }
  ],
  "cf_ozet": {
-  "BEKLIYOR": 3,
-  "CALISIYOR": 1,
   "HATA": 1,
-  "OK": 42
+  "OK": 46
  },
  "basarisiz": [
   {
@@ -634,7 +641,7 @@
   "cloudflare_tv_sinyal": 33,
   "cloudflare_kayit": 154,
   "piyasa_gunluk_cf": 1,
-  "toplam_commit": 263
+  "toplam_commit": 273
  },
  "gunluk_ozet_kapsama": {
   "durum": "TAM",
@@ -698,8 +705,8 @@
     "dosya": "data/takvim.json",
     "ad": "Takvim (takvim.json)",
     "uretim_tr": "2026-12-01 12:00",
-    "yas_saat": 248.0,
-    "izin_saat": 216,
+    "yas_saat": 252.1,
+    "izin_saat": 240,
     "durum": "BAYAT"
    }
   ],
