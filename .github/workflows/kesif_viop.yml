@@ -43,7 +43,7 @@ jobs:
         run: |
           git config user.name "bist-veri-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/kesif/
+          for y in data/kesif/kesif_dosya_yollari.json data/kesif/kesif_viop_tur4.json; do [ -e "$y" ] && git add "$y"; done; true   # 11.12 paket117: dar yol (tek yazici)
           git diff --staged --quiet || git commit -m "V0 VIOP kesif tur 3+4"
           # 03.08 DUZELTME (tum git-yazan workflow'lara uygulandi): "fetch
           # first" carpismasi - ayni saatlerde baska bir workflow push etmisse
