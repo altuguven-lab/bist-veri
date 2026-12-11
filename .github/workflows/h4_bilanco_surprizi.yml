@@ -26,7 +26,7 @@ jobs:
         run: |
           git config user.name "h-test-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/h4
+          for y in data/h4/sonuc.json data/h4/sonuc.md data/h4/donemler.csv data/h4/deneme_kaydi.json; do [ -e "$y" ] && git add "$y"; done; true   # 11.12 paket117: dar yol (tek yazici)
           git diff --staged --quiet && exit 0
           git commit -m "H4 bilanco surprizi testi $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
           for i in 1 2 3 4 5; do
