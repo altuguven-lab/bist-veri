@@ -1,6 +1,6 @@
 # Cikis ailesi - IRE kohortu
 
-Uretim 2026-12-11T08:15 UTC | on kayit sha `0529bca3f6bf2195` | ileri baslangic 2026-12-10 | gecen islem gunu 1. Salt olcum, tavsiye degildir.
+Uretim 2026-12-11T08:32 UTC | on kayit sha `0529bca3f6bf2195` | ileri baslangic 2026-12-10 | gecen islem gunu 1. Salt olcum, tavsiye degildir.
 Karar ani = kopru kabul zamani (bildirimin kullaniciya ulastigi anin vekili; Telegram teslimi ve gorulmesi olculmez).
 Deger = nakit getirisi - hisse getirisi - %0,125 (T+10, %); pozitif = cikis ise yaradi. POZ_AZALT x 0,5.
 
