@@ -1,17 +1,17 @@
 {
- "uretim_utc": "2026-12-12T02:56:25.529613+00:00",
+ "uretim_utc": "2026-12-12T07:53:48.067060+00:00",
  "kaynak_durumu": {
   "is_yatirim_rss": {
    "durum": "OK",
    "adet": 10
   },
   "hedeffiyat": {
-   "durum": "ERISILEMEDI",
-   "hata": "Page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://hedeffiyat.com.tr/\", waiting until \"networkidle\"\n"
+   "durum": "OK",
+   "adet": 30
   },
   "haber": {
    "durum": "OK",
-   "adet": 51
+   "adet": 49
   },
   "kurum_yayin_sayfalari": {
    "durum": "OK",
@@ -19,11 +19,30 @@
   },
   "kuresel_gorunum": {
    "durum": "OK",
-   "adet": 19
+   "adet": 17
   }
  },
- "yeni_kayit": 7,
+ "yeni_kayit": 4,
  "kayitlar_7gun": [
+  {
+   "kaynak": "Google News",
+   "teyit": "ikincil",
+   "kurum": "Fitch",
+   "kademe": null,
+   "grup": "kredi_notu",
+   "tarih": "2026-12-11",
+   "tip": "diger",
+   "baslik": "Kredi derecelendirme kuruluşu Fitch, yapay zeka altyapısının büyütülmesi için büyük oranda borçlanmanın hızla yayılmasının mali piyasalarda zarar riskini artırdığına dikkat çekti. 🔗 https://www.fortun",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tTk1HQzlRVW8zOEJvWFRyelVnZmc4VDRWLWVVZ3FnSTE4d3R5V2pZQnZwc0lDdXA3eUFfbFBZd1VPaTBkbndnSWlKNWdteUNabHc?oc=5",
+   "sorgu": "Türkiye kredi notu Moody's OR Fitch OR S&P",
+   "anahtar": "2f5995c09bf5a489",
+   "ilk_gorulme": "2026-12-12T07:53+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
   {
    "kaynak": "Google News",
    "teyit": "ikincil",
@@ -60,25 +79,6 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS1BMaV9CcVE4V3BXMkYxQ2kzSzE5QVFaMmNjTnJlWEM4S3R2MERtQVg2Qy1sOUdMY3lfNkdkeHNIVFRrczYwbzA1a2JUWWhHTDZIZ1M3WFJhbE5zTVpHbFBKbWVtMW80V3pVUXhhSWJpRVpEMlNtQlhlUnlMRy1yQ0xwbk85X1NtbEdSN0pFM2JZQkFPWmlOeDZiY3VkTnpWTXpNRQ?oc=5",
    "sorgu": "\"Deutsche Bank\" Türkiye",
    "anahtar": "04365590455d7845",
-   "ilk_gorulme": "2026-12-12T02:56+00:00",
-   "takip_setinde": false,
-   "revizyon": null
-  },
-  {
-   "kaynak": "Google News",
-   "teyit": "ikincil",
-   "kurum": "Fitch",
-   "kademe": null,
-   "grup": "kredi_notu",
-   "tarih": "2026-12-11",
-   "tip": "diger",
-   "baslik": "Kredi derecelendirme kuruluşu Fitch, yapay zeka altyapısının büyütülmesi için büyük oranda borçlanmanın hızla yayılmasının mali piyasalarda zarar riskini artırdığına dikkat çekti. 🔗 https://www.fortun",
-   "semboller": [],
-   "hedef_tl": null,
-   "tavsiye": null,
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tTk1HQzlRVW8zOEJvWFRyelVnZmc4VDRWLWVVZ3FnSTE4d3R5V2pZQnZwc0lDdXA3eUFfbFBZd1VPaTBkbndnSWlKNWdteUNabHc?oc=5",
-   "sorgu": "Türkiye kredi notu Moody's OR Fitch OR S&P",
-   "anahtar": "2f5995c09bf5a489",
    "ilk_gorulme": "2026-12-12T02:56+00:00",
    "takip_setinde": false,
    "revizyon": null
@@ -2414,6 +2414,25 @@
   {
    "kaynak": "Google News",
    "teyit": "ikincil",
+   "kurum": "JPMorgan",
+   "kademe": null,
+   "grup": "yabanci",
+   "tarih": "2026-12-09",
+   "tip": "kuresel_gorunum",
+   "baslik": "JPMorgan Chase & Co. Raises 2027 Expense Outlook to $117 Billion as Investment Plans Grow - Nasdaq",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVVJFZVhYLU8wazlieDN5aE9DeW5HLXlSaWhMQk1VOFNvWklMUjVpdENmcXpDeFZmSlhDNWRHQUdyb2pteXB1dVkyNWRvWEkzU2QzemF4MTEzVThMaUVxNkdNWFNwejJVanY1WjVaQ2lSTWdMbDV5WHFWRzlxd0owTkxsTFZ0TU1LeVlwcFhfOTN2emNMMm54MDY2RUNndXJqclh4aUNMaEJTNW5UbGpZNw?oc=5",
+   "sorgu": "outlook 2027 UBS OR \"Morgan Stanley\" OR \"Goldman Sachs\" OR \"JPMorgan\" OR BlackRock",
+   "anahtar": "6f83b9c009388ad2",
+   "ilk_gorulme": "2026-12-12T07:53+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "Google News",
+   "teyit": "ikincil",
    "kurum": "Fitch",
    "kademe": null,
    "grup": "kredi_notu",
@@ -4359,6 +4378,25 @@
    "grup": "kredi_notu",
    "tarih": "2026-12-05",
    "tip": "diger",
+   "baslik": "Fitch'ten Türk bankalarına 111,6 milyar dolarlık dış borç uyarısı - Gazete Oksijen",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbjFKVmV6bGJ0RTY2ckFaNHlwNDFqS1FoRE9MMlB0STZhdFhLN21WZF9FWUE0VTQwdDRfTDJpTkNwd0FBc2RlY1JjVHNTeVRJYWh3TkRKdUxPWHRIYjVWZjd5T25EdmY4SFVoWW5nMHM0RWJROFdiNXI2WTB6MzdVR2Y4cll6bzlrZWM3RHo1UTh5T3VWeERucE1ka3YtYUZJZXR2NHlhT1M?oc=5",
+   "sorgu": "Türkiye kredi notu Moody's OR Fitch OR S&P",
+   "anahtar": "694ee8cf69575280",
+   "ilk_gorulme": "2026-12-12T07:53+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "Google News",
+   "teyit": "ikincil",
+   "kurum": "Fitch",
+   "kademe": null,
+   "grup": "kredi_notu",
+   "tarih": "2026-12-05",
+   "tip": "diger",
    "baslik": "Fitch: Türkiye sınırının açılması Ermenistan ekonomisini güçlendirebilir - Operativ Məlumat Mərkəzi",
    "semboller": [],
    "hedef_tl": null,
@@ -4445,6 +4483,24 @@
    "sorgu": "outlook 2027 UBS OR \"Morgan Stanley\" OR \"Goldman Sachs\" OR \"JPMorgan\" OR BlackRock",
    "anahtar": "4a54bed8b6532135",
    "ilk_gorulme": "2026-12-07T05:21+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "ING THINK - son yayınlar",
+   "teyit": "birincil",
+   "kurum": "ING",
+   "kademe": null,
+   "grup": "yabanci",
+   "tarih": null,
+   "tip": "kurum_yayini",
+   "baslik": "Commodities, Food & Agri Energy 9 December Natural gas prices set to ease in 2027 We expect European gas prices to ease in 2027 as the supply picture improves, but there are clear risks",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "link": "https://think.ing.com/articles/hold-for-commodities-outlook-natural-gas-prices-set-to-ease-through-2027/",
+   "anahtar": "809ac0df5ddd7434",
+   "ilk_gorulme": "2026-12-12T07:53+00:00",
    "takip_setinde": false,
    "revizyon": null
   },

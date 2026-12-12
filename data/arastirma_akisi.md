@@ -7,13 +7,10 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | Kaynak | Durum | Adet |
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
-| hedeffiyat | ERISILEMEDI | Page.goto: Timeout 90000ms exceeded.
-Call log:
-  - navigating to "https://hedeffiyat.com.tr/", waiting until "networkidle"
- |
-| haber | OK | 51 |
+| hedeffiyat | OK | 30 |
+| haber | OK | 49 |
 | kurum_yayin_sayfalari | OK | 46 |
-| kuresel_gorunum | OK | 19 |
+| kuresel_gorunum | OK | 17 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -76,8 +73,8 @@ Call log:
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
-- 2026-12-11 **Fitch**: [Fitch'ten Türkiye ekonomisine büyüme ve enflasyon uyarısı haberi - Finans Gündem](https://news.google.com/rss/articles/CBMipAFBVV95cUxQS1BMaV9CcVE4V3BXMkYxQ2kzSzE5QVFaMmNjTnJlWEM4S3R2MERtQVg2Qy1sOUdMY3lfNkdkeHNIVFRrczYwbzA1a2JUWWhHTDZIZ1M3WFJhbE5zTVpHbFBKbWVtMW80V3pVUXhhSWJpRVpEMlNtQlhlUnlMRy1yQ0xwbk85X1NtbEdSN0pFM2JZQkFPWmlOeDZiY3VkTnpWTXpNRQ?oc=5)
 - 2026-12-11 **Fitch**: [Kredi derecelendirme kuruluşu Fitch, yapay zeka altyapısının büyütülmesi için büyük oranda borçlanmanın hızla yayılmasının mali piyasalarda zarar riskini artırdığına dikkat çekti. 🔗 https://www.fortun](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tTk1HQzlRVW8zOEJvWFRyelVnZmc4VDRWLWVVZ3FnSTE4d3R5V2pZQnZwc0lDdXA3eUFfbFBZd1VPaTBkbndnSWlKNWdteUNabHc?oc=5)
+- 2026-12-11 **Fitch**: [Fitch'ten Türkiye ekonomisine büyüme ve enflasyon uyarısı haberi - Finans Gündem](https://news.google.com/rss/articles/CBMipAFBVV95cUxQS1BMaV9CcVE4V3BXMkYxQ2kzSzE5QVFaMmNjTnJlWEM4S3R2MERtQVg2Qy1sOUdMY3lfNkdkeHNIVFRrczYwbzA1a2JUWWhHTDZIZ1M3WFJhbE5zTVpHbFBKbWVtMW80V3pVUXhhSWJpRVpEMlNtQlhlUnlMRy1yQ0xwbk85X1NtbEdSN0pFM2JZQkFPWmlOeDZiY3VkTnpWTXpNRQ?oc=5)
 - 2026-12-11 **Fitch**: [Fitch’ten Türkiye ekonomisi için kritik uyarılar: Enflasyon ve dolar yükselecek - Velev](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUWlVbW5LR3NQeEVUWmJERDRoeW9fYVZMVFh0VERRa2ZIdWJXckRjVkl6V1NfMS1vRW5FUTZDN04tOVgyN1FtRkN5MlBSUWsxUUplbWNXUmZycjF3SEp0dUo2a1poOWxHeWpOSjlobEZvY2lTa3o0cGgtNnFOQldDOVBSaFRpVTRrQWg4dlhPSGVPMFJjU2lDQ21nSDBFbzRKd0tUdldwckF0Zw?oc=5)
 - 2026-12-11 **HSBC**: [HSBC İşlem Hacmi: TÜPRAŞ Zirvede, YKBNK Satışta - Finans Hattı](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLTRGVl9VWDdfMzZrcEJsMWhxeEVEYWlZci1xLV82NjRYWnNWRFBGNmFHVkFUUV96NVBCc2xsaC1ITHdoMHJPOGNWM2JQNDN1NXhLeGRacHhzNGhMc3lSUnFXOHEwcWdnSkkzMndMYjlSSGZaVXIyd2JGREJ3RDN4ZVdsQk5QaTB4MTVz?oc=5)
 - 2026-12-11 **Citi**: [Citi, Türkiye’nin cari açığının 2027’ye kadar genişleyeceğini öngörüyor - Investing.com Türkiye](https://news.google.com/rss/articles/CBMivgFBVV95cUxQYUxTS2xUOXpqR29MbGxYVE0zaEpyLTZ2TlI4ekpNX2pNVF9NbVpiZzcyOXZWZTU1YUducjNGeXlGdTdQdWpqT2FCbkcwZFRmRWxQeHVKVkVGOHZmQ3VQeHp3T1hSWXdUSnNpekdWc0hzeHBueGYzbXVSX29zdE84d3JJMHQ4TmZyeEl0SGN3R0ZpQnRKYVNDbzM4bTNvbkg3VXp1a1VFUENHOG52TmhzbG16SndmTzVWMXl4eE5B?oc=5)
@@ -125,11 +122,11 @@ Call log:
 - 2026-12-10 **JPMorgan**: [JPMorgan 2027 asgari ücret tahminini açıkladı - Dünya Gazetesi](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUXAzcjNuWVZDLUZITjBaQ19yOUZ6RkppSkVRc0VVaHljc0VDM3QycU5WMk5jZmQzcFhXRnNsWHVPUEtHQ3cwMGNjcU9oQVVEcFlIMWRXbG9WanpwS3RoNXl4NVNmaHVMZzZXc3ktY2MtT1E4SXZ5eG50d2ZMOUI4WTdxdk1XMW04YlVMeVFUQ1FRcVE?oc=5)
 - 2026-12-10 **Barclays**: [Barclays raises 2027 Brent crude outlook to $88/bbl on tight supply outlook - TradingView](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOR0lHWmJwNmpkSGh6YUNvS2xQVzl1QnBNcFlZcUMtempfc2lZdlQtYk5ZckNHOUgwanVOcmJUaUJqN3NIeGRjRkxiMlZJNWs0RTJHRFZ2dEswTmNLYzNLeENTck5kZUpDQXpIYl9iLThwSGlnSFVKbUhHQkhaRjd6VHlicXZVbDBMZmsxQ2Rha3FIMDlqLXdVSWVrSU5PWk50WmFIT2xGUkhhTExPU1VkUEJzWEcwWU5kSVZ5N2FVZFRIc19LWmI1ZFhTN2hTb09vYjR2OUJDTWNfbzRN?oc=5)
 - 2026-12-10 **Barclays**: [Barclays forecasts 3.2% global growth in 2027 and favours US stocks as AI profits matter - CEO Magazyn](https://news.google.com/rss/articles/CBMiekFVX3lxTE1yYWdvLVowRFJ0ajhYSzhEX295YzE0MVZWV2VwVDh2alpLcEtkNll5UG92VFVhUlBuWFNMYXg5VmExXzJqc3NoTzhpZEhLbGNIT2dDNkc5WTRjQzlPNVlzLWhNTkczQkM2YkpNUzRnbnJZaU9WZEtEc3ZB?oc=5)
+- 2026-12-09 **JPMorgan**: [JPMorgan Chase & Co. Raises 2027 Expense Outlook to $117 Billion as Investment Plans Grow - Nasdaq](https://news.google.com/rss/articles/CBMisAFBVV95cUxQVVJFZVhYLU8wazlieDN5aE9DeW5HLXlSaWhMQk1VOFNvWklMUjVpdENmcXpDeFZmSlhDNWRHQUdyb2pteXB1dVkyNWRvWEkzU2QzemF4MTEzVThMaUVxNkdNWFNwejJVanY1WjVaQ2lSTWdMbDV5WHFWRzlxd0owTkxsTFZ0TU1LeVlwcFhfOTN2emNMMm54MDY2RUNndXJqclh4aUNMaEJTNW5UbGpZNw?oc=5)
 - 2026-12-09 **JPMorgan**: [JPMorgan raises 2027 expense forecast to $117 bn as investment costs rise - Beinsure](https://news.google.com/rss/articles/CBMicEFVX3lxTE9uTWF3cWc1N2xSemJBaUQ3NEFpTXQycVQ0bVozc1A0S05sNTliT09NQlZqOXZYY3BQYVNxM01vTTYtTXd2RDg1VWxOR3NyY0Q5bHRTWW5mSk80Z3BlZFowMGd1ZzF6bGViRFJSR2s1ajc?oc=5)
 - 2026-12-09 **Morgan Stanley**: [Morgan Stanley's 2027 Outlook for U.S. IT Hardware Stocks: AI Capital Expenditure and Corporate IT Demand Are Key; TD SYNNEX (SNX.US) Named Top Pick - Moomoo](https://news.google.com/rss/articles/CBMioAFBVV95cUxOemhKWmh4YnllYm9LVTFlbzI1RlUta1M3MzdNUnlrc0gxZEtzNm1jY2FNY1R2OW91aVZpYXNFQmljMmNWeEw1WFRxU24yNThiaGd2N01KekFUX1UwTEZMZ01nNzhfUHhIdmVoSlRNYW90UFRBYUFpbjhydW9mdW1PQW9rbE1Ea0JZZXQ4THNpTjBFWGQ5X1JHQ0xHYjlJOFFR?oc=5)
 - 2026-12-09 **Morgan Stanley**: [Morgan Stanley Cuts Oil Price Forecast as 2027 Supply Glut Looms - Crude Oil Prices Today | OilPrice.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSWJfTHRKdHVMY0FpcndjODVFRE5fWmNXWEhRdHBQUFh3WVFnYTRPV2h5LTJOTE9LcXZhYVRRdUNoZ085QXF0SlRoZjltcmRvUzk1bjg2d1pqN3dndGttU2ZURW16QWpvanBNTDE0TThnRWxSRHA0NUx4Rk52OHpvRExVbFpPMm8zYnA3RFpCNlRDRmF3WndmeUxfM2tfVmNMSFRUcW9BNTBkanlMbHpvQzFGWnhCbFZjUTVDWdIBwgFBVV95cUxQZWpzTlY5OW5XYjZWcFBER1UzcnNrZkpyLTRJUUt2UVF0VVpCOTVpWHZMYUFfMTBkUjItQkp5WXdKd2tkZi1COHQ1YTVSZnludHpNZDdrNl9ROFFZelNzV1gwT3hOVzZZX2N5cVJidmlKaWR4Qjh4RGhSbGpqeF9OU05zX0JZb3Z4UDZ3QksxRm5fZndqaEg2QTc4Q2JLVVNvYlFjYVIwTE5tbTUxM1VTb0NzYWNSMkZLSWlxcjd2ZldlUQ?oc=5)
 - 2026-12-09 **Morgan Stanley**: [Morgan Stanley Cuts Brent Crude Forecast as 2027 Surplus Looms - Bloomberg](https://news.google.com/rss/articles/CBMiswFBVV95cUxOaDE2cTNPTm1jTG02aWpzajRwZHlyRExTaTI0aE0ySUV5MkExcjFNRGlaSGlMWGNzcTlSbWpHZVZXYWFTekg1SnZ4QTFEUlRORlBpWk9JRjQxVzRZTk1weFFFeTFGU2VicmhMekJWaUhWeVVxUEtNWE9DaTdjSHk1c3pPVExMZ1A4U0V3Q0twWTdsOEEzU2tKc2thRm1acy1XUGFDQWhwWlR0bVpYa3hDT2xacw?oc=5)
-- 2026-12-09 **JPMorgan**: [JPMorgan Chase & Co. Raises 2027 Expense Outlook to $117 Billion as Investment Plans Grow - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlRESGZzekNLS1U2OEcyNmM5bXc1VnBzUTgtVENmMzJhV0cyS29EbGo3MTZhNUhaVDJSdGYzVnd3MEo4aGluRmZUemRVcU50SnpQVzZrbk9XTXN6ejJMTDYxNmhpcC0yZzdpUXM1NTBRb0dtUWxTX3lubVNsWGd6N1B3dExDM1dfeFlrMU5taGhkVW1yRExJNGNR?oc=5)
 - 2026-12-08 **HSBC**: [HSBC Private Bank Maintains Positive Outlook As 2027 Gets Closer - Wealth Briefing](https://news.google.com/rss/articles/CBMisgFBVV95cUxQTUw5NksyVW4tMzVSMEVrZ0l2MFFiY3JMZVRpUmhGeHFMZGtYNmttWUV2RzV2TDdYYXZKSy1PT2lweDJsTG1GY2oyMUxlajBTbWE1TXFUMnhWZHVibXRCeGtyLVVmYnBkRVh3VUEwaml4NkV6YWdwRUJyUzlVV1duV015aFV0bUd3akpVTHlnN1hTOS0zX0MzZU41UEI0MGRPaTNCMDlmU1ltRExyQ1F3Um5B?oc=5)
 - 2026-12-08 **UBS**: [UBS sees bearish 2027 energy outlook after US investor tour By Investing.com - Investing.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOSUo2VmVmRnNGNXVBNHNWUXd3dkI4S1pybndibWFhWU1mRk9VbUwwNGxBUjVHc1ROY21zTGY5OWVzSmdfMWp5NTQ0NURiSDd1ZzRod2pmOW9ROWZUQ3NScEc1OUJHQVNINm90UENtXzhhUndWaU1veHFZLTdMUEw3WWcyLTRmUE1wa3BxMzNLbWVKdDV3MnlROWs1RndReVJQc19LR3ZiYUdWcWJaU2MtVG1RN08xakNVUDdidVhB?oc=5)
 
