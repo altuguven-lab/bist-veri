@@ -1,6 +1,6 @@
 # Likidite rejimi x P1 (L1)
 
-Uretim 2026-12-11T12:20 UTC | on kayit sha `60d425463c9af8c9`. Salt olcum, tavsiye degildir.
+Uretim 2026-12-12T07:53 UTC | on kayit sha `60d425463c9af8c9`. Salt olcum, tavsiye degildir.
 
 ## Tarihsel 2016-07-01 .. 2026-11-30: **KENAR_YOK**
 
@@ -30,6 +30,6 @@ Ileri baslangic 2026-12-10; 1 islem gunu, 2 SIKI gun (hukum: >= 120 gun ve >= 10
 - KU_DOLAR: {'GEVSEK': {'hafta': 188, 'ort_20g_fazla_pct': 0.98}, 'NOTR': {'hafta': 225, 'ort_20g_fazla_pct': 0.04}, 'SIKI': {'hafta': 171, 'ort_20g_fazla_pct': 0.97}}
 - KU_ABD10Y: {'GEVSEK': {'hafta': 167, 'ort_20g_fazla_pct': -0.19}, 'NOTR': {'hafta': 229, 'ort_20g_fazla_pct': 0.47}, 'SIKI': {'hafta': 188, 'ort_20g_fazla_pct': 1.5}}
 
-Defter bilgisi: defter toplam deneme 154; global esik z 3.41
+Defter bilgisi: defter toplam deneme 155; global esik z 3.41
 
 Gozlem amaclidir, tavsiye degildir.

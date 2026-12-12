@@ -1,6 +1,6 @@
 # Likidite panosu — hafta 2026-12-11
 
-Uretim 2026-12-11T12:18 UTC. Salt olcum, tavsiye degildir. Her bilesen yalniz o Cuma yayimlanmis veriyle hesaplanir.
+Uretim 2026-12-12T07:49 UTC. Salt olcum, tavsiye degildir. Her bilesen yalniz o Cuma yayimlanmis veriyle hesaplanir.
 
 **Bilesik z: -0.79 → SIKI** (TR -1.19, Kuresel -0.11; 8/8 bilesen)
 
@@ -19,8 +19,8 @@ z > 0 daha bol likidite demektir (isaret uygulanmis). Esik ±0,5. Pencere: oncek
 
 ## Yalniz bilgi (bilesige girmez)
 
-- TCMB net fonlama (bin TL) (`TP.APIFON3`): 108863.45 (2026-12-10); 4 hafta once -679688.02
-- Sterilizasyon (bin TL) (`TP.APIFON2.TOP`): 697094.55 (2026-12-10); 4 hafta once 1449688.02
+- TCMB net fonlama (bin TL) (`TP.APIFON3`): -146209.77 (2026-12-11); 4 hafta once -585320.85
+- Sterilizasyon (bin TL) (`TP.APIFON2.TOP`): 647461.77 (2026-12-11); 4 hafta once 1205320.85
 - Bankalar serbest mevduati (bin TL) (`TP.PPIBSM`): 2080905.0 (2026-12-11); 4 hafta once 2066989.0
 - M2 (bin TL) (`TP.HPBITABLO1.11`): 29660000860.74 (2026-12-04); 4 hafta once 29705059193.9
 
