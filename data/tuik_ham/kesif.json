@@ -1,10 +1,13 @@
 {
- "tarih": "2026-12-11T14:22:04.269385+00:00",
+ "tarih": "2026-12-12T00:36:43.291763+00:00",
  "kesif": [
   {
    "url": "https://veriportali.tuik.gov.tr/",
-   "durum": "HATA",
-   "hata": "The read operation timed out"
+   "durum": 200,
+   "son_url": "https://veriportali.tuik.gov.tr/",
+   "tur": "text/html",
+   "boyut": 3692,
+   "baglantilar": []
   },
   {
    "url": "https://data.tuik.gov.tr/",
@@ -13,8 +16,32 @@
   },
   {
    "url": "https://www.tuik.gov.tr/",
-   "durum": "HATA",
-   "hata": "The read operation timed out"
+   "durum": 200,
+   "son_url": "https://www.tuik.gov.tr/",
+   "tur": "text/html",
+   "boyut": 432099,
+   "baglantilar": [
+    {
+     "url": "https://www.tuik.gov.tr/Kurumsal/Haber_Bulteni_Hazirlama_El_Kitabi",
+     "yazi": "Haber B&#xFC;lteni Haz&#x131;rlama El Kitab&#x131;"
+    },
+    {
+     "url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
+     "yazi": "VER&#x130; YAYIMLAMA TAKV&#x130;M&#x130;"
+    },
+    {
+     "url": "https://www.tuik.gov.tr/Kurumsal/Haber_Bulteni_Hazirlama_El_Kitabi",
+     "yazi": "Haber B&#xFC;lteni Haz&#x131;rlama El Kitab&#x131;"
+    },
+    {
+     "url": "https://biruni.tuik.gov.tr/yayin/views/visitorPages/index.zul",
+     "yazi": "T&#xDC;&#x130;K Yay&#x131;nlar"
+    },
+    {
+     "url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
+     "yazi": "VER&#x130; YAYIMLAMA TAKV&#x130;M&#x130;"
+    }
+   ]
   },
   {
    "url": "https://data.tuik.gov.tr/Takvim",
@@ -41,6 +68,14 @@
    "baglantilar": []
   },
   {
+   "url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
+   "durum": 200,
+   "son_url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
+   "tur": "text/html",
+   "boyut": 2897,
+   "baglantilar": []
+  },
+  {
    "url": "https://data.tuik.gov.tr/Takvim",
    "yontem": "playwright",
    "durum": "ACILDI",
@@ -50,9 +85,9 @@
    "json_adresleri": [
     "https://veriportali.tuik.gov.tr/config.json",
     "https://giris.tuik.gov.tr/realms/web/.well-known/openid-configuration",
+    "https://veriportali.tuik.gov.tr/api/tr/data/autocomplete?text=",
     "https://veriportali.tuik.gov.tr/api/tr/indicators",
-    "https://veriportali.tuik.gov.tr/api/tr/press/latest",
-    "https://veriportali.tuik.gov.tr/api/tr/data/autocomplete?text="
+    "https://veriportali.tuik.gov.tr/api/tr/press/latest"
    ],
    "olay": 23
   },
@@ -61,7 +96,7 @@
    "yontem": "playwright",
    "durum": "ACILDI",
    "son_url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
-   "metin_karakter": 455773,
+   "metin_karakter": 457083,
    "json_yanit": 1,
    "json_adresleri": [
     "https://www.tuik.gov.tr/Kurumsal/GetYillikHaberBulteniListesi?yil=2026"

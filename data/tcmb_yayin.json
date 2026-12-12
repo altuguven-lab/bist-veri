@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-12-11T14:21:43.722091+00:00",
+ "uretim_utc": "2026-12-12T00:36:11.886593+00:00",
  "kaynak_durumu": {
   "Veriler": {
    "durum": "OK",
@@ -7,9 +7,8 @@
    "yontem": "rss"
   },
   "Yayinlar": {
-   "durum": "OK",
-   "adet": 17,
-   "yontem": "rss"
+   "durum": "ERISILEMEDI",
+   "hata": "<urlopen error [Errno 104] Connection reset by peer>"
   },
   "Basin Duyurulari": {
    "durum": "OK",
@@ -91,42 +90,10 @@
    "tarih": "2026-12-10",
    "saat": "14:00",
    "link": "http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/basin/2026/duy2026-53"
-  },
-  {
-   "akis": "Yayinlar",
-   "baslik": "Aylık Fiyat Gelişmeleri (Kasım 2026)",
-   "tarih": "2026-12-04",
-   "saat": "18:00",
-   "link": "http://www.tcmb.gov.tr/wps/wcm/connect/568ed898-3ec0-4bc7-9f13-a900f983750b/Afiyatkasim26.pdf?MOD=AJPERES"
-  },
-  {
-   "akis": "Veriler",
-   "baslik": "Reel Efektif Döviz Kuru (Kasım 2026)",
-   "tarih": "2026-12-04",
-   "saat": "14:30",
-   "link": "http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/doviz+kurlari/reel+efektif+doviz+kuruu"
   }
  ],
  "gelecek_14_gun_takvim": [
   {
-   "tarih": "2026-12-11",
-   "saat": "10:00",
-   "ad": "Piyasa Katılımcıları Anketi (Aralık 2026)",
-   "kaynak": "takvim-api",
-   "rip": true,
-   "link": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Piyasa+Katilimcilari+Anketi/",
-   "ham_tarih": "2026-12-11T10:00:00.000Z"
-  },
-  {
-   "tarih": "2026-12-11",
-   "saat": "10:00",
-   "ad": "Ödemeler Dengesi İstatistikleri (Ekim 2026)",
-   "kaynak": "takvim-api",
-   "rip": true,
-   "link": "http://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Odemeler+Dengesi+Istatistikleri/",
-   "ham_tarih": "2026-12-11T10:00:00.000Z"
-  },
-  {
    "tarih": "2026-12-16",
    "saat": "10:00",
    "ad": "Konut Fiyat Endeksi (Kasım 2025)",
@@ -287,28 +254,28 @@
    "rip": true,
    "link": null,
    "ham_tarih": "2026-12-23T10:00:00.000Z"
+  },
+  {
+   "tarih": "2026-12-23",
+   "saat": "10:00",
+   "ad": "Sektörel Enflasyon Beklentileri (Aralık 2026)",
+   "kaynak": "takvim-api",
+   "rip": true,
+   "link": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Sektorel+Enflasyon+Beklentileri/",
+   "ham_tarih": "2026-12-23T10:00:00.000Z"
+  },
+  {
+   "tarih": "2026-12-24",
+   "saat": "14:30",
+   "ad": "Banka ve Kredi Kartı Sektörel Harcama İstatistikleri (51. Hafta 2026)",
+   "kaynak": "takvim-api",
+   "rip": true,
+   "link": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Banka+ve+Kredi+Karti+Sektorel+Harcama+Istatistikleri/",
+   "ham_tarih": "2026-12-24T14:30:00.000Z"
   }
  ],
  "takvim_tum": [
   {
-   "tarih": "2026-12-11",
-   "saat": "10:00",
-   "ad": "Piyasa Katılımcıları Anketi (Aralık 2026)",
-   "kaynak": "takvim-api",
-   "rip": true,
-   "link": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Piyasa+Katilimcilari+Anketi/",
-   "ham_tarih": "2026-12-11T10:00:00.000Z"
-  },
-  {
-   "tarih": "2026-12-11",
-   "saat": "10:00",
-   "ad": "Ödemeler Dengesi İstatistikleri (Ekim 2026)",
-   "kaynak": "takvim-api",
-   "rip": true,
-   "link": "http://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Odemeler+Dengesi+ve+Ilgili+Istatistikler/Odemeler+Dengesi+Istatistikleri/",
-   "ham_tarih": "2026-12-11T10:00:00.000Z"
-  },
-  {
    "tarih": "2026-12-16",
    "saat": "10:00",
    "ad": "Konut Fiyat Endeksi (Kasım 2025)",
@@ -469,6 +436,24 @@
    "rip": true,
    "link": null,
    "ham_tarih": "2026-12-23T10:00:00.000Z"
+  },
+  {
+   "tarih": "2026-12-23",
+   "saat": "10:00",
+   "ad": "Sektörel Enflasyon Beklentileri (Aralık 2026)",
+   "kaynak": "takvim-api",
+   "rip": true,
+   "link": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Egilim+Anketleri/Sektorel+Enflasyon+Beklentileri/",
+   "ham_tarih": "2026-12-23T10:00:00.000Z"
+  },
+  {
+   "tarih": "2026-12-24",
+   "saat": "14:30",
+   "ad": "Banka ve Kredi Kartı Sektörel Harcama İstatistikleri (51. Hafta 2026)",
+   "kaynak": "takvim-api",
+   "rip": true,
+   "link": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Parasal+ve+Finansal+Istatistikler/Banka+ve+Kredi+Karti+Sektorel+Harcama+Istatistikleri/",
+   "ham_tarih": "2026-12-24T14:30:00.000Z"
   }
  ],
  "not": "TCMB birincil kaynak. Takvim ayristirmasi ilk calismada kesif niteligindedir. Salt veri, tavsiye degildir."
