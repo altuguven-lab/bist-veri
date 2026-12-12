@@ -1,10 +1,10 @@
-# Brifing hazırlık (2026-12-12 11:29 TR)
+# Brifing hazırlık (2026-12-12 22:54 TR)
 
 Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Açık maddeler (Teyitsiz listesinin başlangıcı)
 
-- MAVI hedef (Ak Yatırım): 51.0 TL (2026-12-11), 63.0 TL (2026-12-11) ↔ ayni kurum, 7 gun
+- MAVI hedef (Ak Yatırım): 63.0 TL (2026-12-11), 51.0 TL (2026-12-11) ↔ ayni kurum, 7 gun
 - MAVI hedef (İş Yatırım): 57.14 TL (2026-12-10), 57.0 TL (2026-12-10) ↔ ayni kurum, 7 gun
 - kurum_taramasi/kontrol_edilemeyen: takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
 - TÜİK takvimi (Actions): durum KESIF (ayristirici kesif asamasinda)
@@ -15,32 +15,32 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 | Konu | A | B | Karar | Durum |
 |---|---|---|---|---|
 | BRENT onceki kapanis | onceki_kapanis 82.74 (gunluk_seri) | onceki gun son bar 89.53 | Vade/kontrat farki olasi; yuzde tek basina yazilmaz, son bara gore %-7.58 birlikte verilir. | cozuldu |
-| MAVI hedef (Ak Yatırım) | 51.0 TL (2026-12-11), 63.0 TL (2026-12-11) | ayni kurum, 7 gun | Tarihler farkliysa revizyon (sonuncusu esas); ayni gunse kaynak farki - kurumun raporuna bakilir. | acik |
+| MAVI hedef (Ak Yatırım) | 63.0 TL (2026-12-11), 51.0 TL (2026-12-11) | ayni kurum, 7 gun | Tarihler farkliysa revizyon (sonuncusu esas); ayni gunse kaynak farki - kurumun raporuna bakilir. | acik |
 | MAVI hedef (İş Yatırım) | 57.14 TL (2026-12-10), 57.0 TL (2026-12-10) | ayni kurum, 7 gun | Tarihler farkliysa revizyon (sonuncusu esas); ayni gunse kaynak farki - kurumun raporuna bakilir. | acik |
 
 ## Dosya tazeliği
 
 | Kaynak | Üretim (TR) | Yaş (sa) | İzin (sa) | Durum |
 |---|---|---|---|---|
-| TCMB yayin akisi | 2026-12-12 10:08 | 1.3 | 32 | GUNCEL |
-| TCMB duyuru metinleri | 2026-12-12 10:08 | 1.3 | 32 | GUNCEL |
-| TCMB PPK karar gecmisi | 2026-12-12 10:08 | 1.3 | 32 | GUNCEL |
-| TCMB EVDS (kur, politika faizi) | 2026-12-12 09:35 | 1.9 | 50 | GUNCEL |
-| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2026-12-12 09:45 | 1.7 | 50 | GUNCEL |
-| KAP PDF ozetleri | 2026-12-12 02:14 | 9.3 | 50 | GUNCEL |
-| Arastirma akisi | 2026-12-12 10:53 | 0.6 | 50 | GUNCEL |
-| Kurum kumesi | 2026-12-12 09:45 | 1.7 | 50 | GUNCEL |
-| TUIK takvimi | 2026-12-12 10:09 | 1.3 | 50 | GUNCEL |
-| TUIK bultenleri | 2026-12-12 10:10 | 1.3 | 50 | GUNCEL |
-| TCMB faiz tablolari | 2026-12-12 10:10 | 1.3 | 50 | GUNCEL |
-| Endeks/kur (Yahoo) | 2026-12-12 03:15 | 8.2 | 42 | GUNCEL |
-| BIST resmi | 2026-12-12 10:45 | 0.7 | 50 | GUNCEL |
-| TL tahvil | 2026-12-11 18:12 | 17.3 | 50 | GUNCEL |
-| Likidite panosu (haftalik) | 2026-12-12 10:49 | 0.7 | 216 | GUNCEL |
-| Takvim (takvim.json) | 2026-12-01 12:00 | 263.5 | 240 | BAYAT |
-| Kuresel asya | 2026-12-12 02:54 | 8.6 | 50 | GUNCEL |
-| Kuresel avrupa | 2026-12-12 04:28 | 7.0 | 50 | GUNCEL |
-| Kuresel amerika | 2026-12-12 09:43 | 1.8 | 50 | GUNCEL |
+| TCMB yayin akisi | 2026-12-12 10:08 | 12.8 | 32 | GUNCEL |
+| TCMB duyuru metinleri | 2026-12-12 10:08 | 12.8 | 32 | GUNCEL |
+| TCMB PPK karar gecmisi | 2026-12-12 10:08 | 12.8 | 32 | GUNCEL |
+| TCMB EVDS (kur, politika faizi) | 2026-12-12 09:35 | 13.3 | 50 | GUNCEL |
+| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2026-12-12 21:45 | 1.1 | 50 | GUNCEL |
+| KAP PDF ozetleri | 2026-12-12 02:14 | 20.7 | 50 | GUNCEL |
+| Arastirma akisi | 2026-12-12 10:53 | 12.0 | 50 | GUNCEL |
+| Kurum kumesi | 2026-12-12 21:45 | 1.1 | 50 | GUNCEL |
+| TUIK takvimi | 2026-12-12 10:09 | 12.8 | 50 | GUNCEL |
+| TUIK bultenleri | 2026-12-12 10:10 | 12.7 | 50 | GUNCEL |
+| TCMB faiz tablolari | 2026-12-12 10:10 | 12.7 | 50 | GUNCEL |
+| Endeks/kur (Yahoo) | 2026-12-12 03:15 | 19.7 | 42 | GUNCEL |
+| BIST resmi | 2026-12-12 10:45 | 12.1 | 50 | GUNCEL |
+| TL tahvil | 2026-12-11 18:12 | 28.7 | 50 | GUNCEL |
+| Likidite panosu (haftalik) | 2026-12-12 10:49 | 12.1 | 216 | GUNCEL |
+| Takvim (takvim.json) | 2026-12-01 12:00 | 274.9 | 240 | BAYAT |
+| Kuresel asya | 2026-12-12 02:54 | 20.0 | 50 | GUNCEL |
+| Kuresel avrupa | 2026-12-12 04:28 | 18.4 | 50 | GUNCEL |
+| Kuresel amerika | 2026-12-12 09:43 | 13.2 | 50 | GUNCEL |
 
 ## TCMB duyuruları (son 7 gün)
 
@@ -101,8 +101,8 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 ## Aday tablosu (gölge, ölçümde; işlem önerisi değildir)
 
 - **KANIT YOK:** bu liste henüz doğrulanmadı (0/60 gün ölçüldü, hüküm BEKLIYOR). Yalnız inceleme sırası; alım/satım gerekçesi olarak kullanılamaz.
-- 2026-12-10 (veri kesimi 2026-12-10): ARAŞTIR THYAO, CCOLA, GUBRF · İZLE TOASO, TRMET, ALARK, BIMAS, EREGL, AKSA, TUPRS, GARAN
-- Çelişkili (güçlü görünen ama aynı gün risk/çıkış sinyali olan): TOASO, BIMAS, EREGL
+- 2026-12-11 (veri kesimi 2026-12-11): ARAŞTIR TOASO, TKFEN, GUBRF · İZLE THYAO, TAVHL, CCOLA, BIMAS, YKBNK
+- Çelişkili (güçlü görünen ama aynı gün risk/çıkış sinyali olan): THYAO
 
 ## SPK bültenleri (son 7 gün)
 
