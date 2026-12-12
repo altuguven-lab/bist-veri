@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-12 05:45
+# Kurum taramasi - 2026-12-12 07:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -9,7 +9,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-10 | 2 |
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-11 | 3 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 1 |
-| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-04 | 0 |
+| [bist](https://www.borsaistanbul.com/duyurular) | **ERISILEMEDI** | - | 0 |
 | KAP arsivi | **OK** | 2026-12-11 | 53 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
@@ -132,6 +132,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Kontrol edilemeyenler
 
+- bist: ERISILEMEDI (<urlopen error [Errno -3] Temporary failure in name resolution>)
 - takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
 
 Gozlem amaclidir, tavsiye degildir.
