@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2026-12-11T21:08:55.326536+00:00",
- "uretim_tr": "2026-12-12 00:08",
+ "uretim_utc": "2026-12-12T08:29:34.143058+00:00",
+ "uretim_tr": "2026-12-12 11:29",
  "denetlenen_gun": "2026-12-11",
  "not": "Yalniz okur. Salt veri, tavsiye degildir.",
  "calisma_sayisi": 207,
@@ -696,7 +696,7 @@
  },
  "portfoy": {
   "son_guncelleme_utc": "2026-08-26T06:50:00.787081+00:00",
-  "yas_gun": 107,
+  "yas_gun": 108,
   "uyari": "7 gunden eski"
  },
  "hazirlik": {
@@ -705,7 +705,7 @@
     "dosya": "data/takvim.json",
     "ad": "Takvim (takvim.json)",
     "uretim_tr": "2026-12-01 12:00",
-    "yas_saat": 252.1,
+    "yas_saat": 263.5,
     "izin_saat": 240,
     "durum": "BAYAT"
    }
@@ -713,7 +713,7 @@
   "acik_celiskiler": [
    {
     "konu": "MAVI hedef (Ak Yatırım)",
-    "a": "63.0 TL (2026-12-11), 51.0 TL (2026-12-11)",
+    "a": "51.0 TL (2026-12-11), 63.0 TL (2026-12-11)",
     "b": "ayni kurum, 7 gun",
     "karar": "Tarihler farkliysa revizyon (sonuncusu esas); ayni gunse kaynak farki - kurumun raporuna bakilir.",
     "durum": "acik"
@@ -730,6 +730,10 @@
    {
     "kaynak": "kurum_taramasi/kontrol_edilemeyen",
     "neden": "takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)"
+   },
+   {
+    "kaynak": "TÜİK takvimi (Actions)",
+    "neden": "durum KESIF (ayristirici kesif asamasinda)"
    }
   ],
   "hedef_fiyat_tuhaf": [

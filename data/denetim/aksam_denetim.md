@@ -1,4 +1,4 @@
-# Akşam denetimi — 2026-12-11 (üretim 2026-12-12 00:08 TR)
+# Akşam denetimi — 2026-12-11 (üretim 2026-12-12 11:29 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
@@ -19,14 +19,15 @@ Bilgi: schedule / workflow_run çalışmaları: Aksam Denetimi (schedule) 1, Ala
 - Köprü commit'leri (Cloudflare tek köprü; Pipedream 08.12'den beri kapalı): TV sinyal CF 33 commit / 154 kayıt, Piyasa günlük CF 1
 - GUNLUK_OZET kapsaması: {'durum': 'TAM', 'beklenen': 32, 'gelen': 32, 'eksik': [], 'ana_surum': 'v163.2', 'denetim_tr': '11.12 18:31'}
 - Alarm sayımı (aylık arşiv, eventId tekil): 122 (GUNLUK_OZET hariç), IC_STOP 7, P2_ADAY 4, P3_HACIM_BEKLE 19, P3_RADAR 6, P3_SKOR_AL 1, P4_HAZIRLIK 34, SEKTOR_ROTASYONU 48, TASIMA 3
-- Portföy kaydı: son güncelleme 2026-08-26T06:50:00.787081+00:00 (107 gün) ⚠ 7 günden eski
+- Portföy kaydı: son güncelleme 2026-08-26T06:50:00.787081+00:00 (108 gün) ⚠ 7 günden eski
 
 ## (d) Veri tazeliği ve tutarlılık (brifing_on_kontrol.py, akşam)
 
 - Bayat/yok: Takvim (takvim.json) (son 2026-12-01 12:00)
-- Açık çelişki: MAVI hedef (Ak Yatırım): 63.0 TL (2026-12-11), 51.0 TL (2026-12-11) ↔ ayni kurum, 7 gun
+- Açık çelişki: MAVI hedef (Ak Yatırım): 51.0 TL (2026-12-11), 63.0 TL (2026-12-11) ↔ ayni kurum, 7 gun
 - Açık çelişki: MAVI hedef (İş Yatırım): 57.14 TL (2026-12-10), 57.0 TL (2026-12-10) ↔ ayni kurum, 7 gun
 - Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
+- Erişilemeyen: TÜİK takvimi (Actions): durum KESIF (ayristirici kesif asamasinda)
 - Hedef/fiyat oranı tuhaf: MAVI Ak Yatırım 2026-12-11 (oran 2.33)
 - Hedef/fiyat oranı tuhaf: AKGRT Deniz Yatırım 2026-12-11 (oran 2.5)
 - Hedef/fiyat oranı tuhaf: ANSGR Deniz Yatırım 2026-12-11 (oran 2.43)
