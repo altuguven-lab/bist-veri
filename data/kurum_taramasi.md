@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-12 09:45
+# Kurum taramasi - 2026-12-12 11:46
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -7,7 +7,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | Kaynak | Durum | En son kayit | Son 7 gun |
 |---|---|---|---|
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-10 | 2 |
-| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-11 | 3 |
+| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **KAYIT_BULUNAMADI** | - | 0 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 1 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-04 | 0 |
 | KAP arsivi | **OK** | 2026-12-11 | 53 kurum bildirimi |
@@ -19,18 +19,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - Bulten 2026/89 (2026-12-08): karar turleri {'ilke_karari': 5, 'halka_arz_onayi': 2}; gecen kodlar -
 - Son bulten 2026/90: karar turleri {'islem_yasagi': 2, 'tedbir': 3, 'suc_duyurusu': 1, 'idari_para_cezasi': 1}; gecen kodlar EGEGY
   - Karar turune gore kodlar: islem_yasagi+tedbir: EGEGY
-
-## takasbank (son 7 gun)
-
-- 2026-12-11 [Risk Parametrelerinin Güncellenmesi Hk](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2184-f704c104-8de4-4870-80ae-bacaa1a13306.pdf)
-  - PDF konu: Risk Parametrelerinin Güncellenmesi Hk.
-  - PDF degisen: 1)Vadeler Arası Yayılma Pozisyonu Riski (Intra-Commodity Spread Charge) Vadeli İşlem Sözleşmeleri ve Opsiyon Sözleşmeleri (Futures and Options) Kontratlar (Contracts) Vadeler Arası Yayılma Pozisyonu R
-  - PDF yururluk: 15.12.2026 Salı günü, gün içi ilk risk hesaplama anından itibaren geçerli olacak değişen risk parametreleri ile merkezi karşı taraf ve teminat yönetimi hizmeti verilen piyasalarda risk hesaplamasında kullanılan tüm değer
-  - Evren kodlari: AKBNK 660, YKBNK 380, GARAN 1,480, ISCTR 110, SAHOL 730, KCHOL 1,795, THYAO 3,245, TAVHL 3,240, EREGL 320, ASELS 4,145, ASTOR 1,900, MGROS 4,250
-- 2026-12-08 [Kolektif Yatırım Kuruluşları Şartlı Virman Talimatına Gerekçe Alanının Eklenmesi Hk.](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2183-3e4d44aa-ab4e-46bf-887e-9785e56cfd97.pdf)
-  - PDF konu: Bu kapsamda, virman işlemlerinde yeknesaklığın sağlanması amacıyla Kolektif Yatırım Kuruluşlarının Pay Piyasası şartlı virman talimatlarına da "virman gerekçesi" alanı eklenmesine yönelik geliştirmeler tamamlanmış olup, 
-  - PDF yururluk: Halka Açık (Tasnif Dışı) Dosya aktarma yöntemi ile yapılacak virman girişlerine ilişkin dosya formatı da ekte yer almakta olup, ilgili format geçiş ile birlikte kullanılmaya başlanacak olup ilgili revizyon 16.12.2026 tar
-- 2026-12-08 [12 Aralık 2026 Planlı Çalışması Hk.](https://www.takasbank.com.tr/tr/duyurular/duyuru-detay/12-aralik-2026-planli-calismasi-hk)
 
 ## tspb (son 7 gun)
 
@@ -132,6 +120,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Kontrol edilemeyenler
 
+- takasbank: KAYIT_BULUNAMADI
 - takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
 
 Gozlem amaclidir, tavsiye degildir.

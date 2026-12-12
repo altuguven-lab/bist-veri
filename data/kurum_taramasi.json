@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2026-12-12T06:45:30.202898+00:00",
- "uretim_tr": "2026-12-12 09:45",
+ "uretim_utc": "2026-12-12T08:46:26.897588+00:00",
+ "uretim_tr": "2026-12-12 11:46",
  "pencere_gun": 7,
  "not": "Salt veri toplama; tavsiye degildir. Brifing bu dosyayi kurum_kumesi.json ile birlikte okur. Durumu OK olmayan kaynak icin 'yok' denmez.",
  "kaynaklar": [
@@ -10,7 +10,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-10",
-   "kontrol_tr": "2026-12-12 09:45",
+   "kontrol_tr": "2026-12-12 11:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-10",
@@ -128,90 +128,11 @@
   {
    "kaynak": "takasbank",
    "url": "https://www.takasbank.com.tr/tr/duyurular",
-   "durum": "OK",
+   "durum": "KAYIT_BULUNAMADI",
    "hata": null,
-   "en_son_kayit": "2026-12-11",
-   "kontrol_tr": "2026-12-12 09:45",
-   "son_7_gun": [
-    {
-     "tarih": "2026-12-11",
-     "baslik": "Risk Parametrelerinin Güncellenmesi Hk",
-     "url": "https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2184-f704c104-8de4-4870-80ae-bacaa1a13306.pdf",
-     "pdf_ozet": {
-      "konu": "Risk Parametrelerinin Güncellenmesi Hk.",
-      "yururluk": [
-       "15.12.2026 Salı günü, gün içi ilk risk hesaplama anından itibaren geçerli olacak değişen risk parametreleri ile merkezi karşı taraf ve teminat yönetimi hizmeti verilen piyasalarda risk hesaplamasında kullanılan tüm değerler ekte yer almaktadır.",
-       "Yeni parametreleri içeren risk parametre dosyası 15.12.2026 gün içi ilk risk hesaplama anı itibarıyla Takasbank internet sitesinde duyurulacaktır."
-      ],
-      "degisen_bolum": [
-       "1)Vadeler Arası Yayılma Pozisyonu Riski (Intra-Commodity Spread Charge) Vadeli İşlem Sözleşmeleri ve Opsiyon Sözleşmeleri (Futures and Options) Kontratlar (Contracts) Vadeler Arası Yayılma Pozisyonu Riski (TL) (Intra-Commodity Spread Charge) AEFES 160 AKBNK 6"
-      ],
-      "evren_satirlari": {
-       "AKBNK": "660",
-       "YKBNK": "380",
-       "GARAN": "1,480",
-       "ISCTR": "110",
-       "SAHOL": "730",
-       "KCHOL": "1,795",
-       "THYAO": "3,245",
-       "TAVHL": "3,240",
-       "EREGL": "320",
-       "ASELS": "4,145",
-       "ASTOR": "1,900",
-       "MGROS": "4,250",
-       "BIMAS": "3,580",
-       "TUPRS": "3,560",
-       "TOASO": "3,165",
-       "FROTO": "675",
-       "ENKAI": "820",
-       "TTKOM": "450",
-       "AEFES": "160",
-       "PGSUS": "1,800",
-       "HALKB": "465",
-       "VAKBN": "300",
-       "PETKM": "155",
-       "SISE": "300",
-       "EKGYO": "180",
-       "TRMET": "1,205",
-       "ALARK": "1,040",
-       "ENJSA": "1,095",
-       "ULKER": "620",
-       "TRALT": "435",
-       "TCELL": "790"
-      },
-      "metindeki_tarihler": [
-       "2026-12-11",
-       "2026-12-14",
-       "2026-12-15"
-      ],
-      "not": "Otomatik cikarim; ayrinti ve degerler icin PDF okunmalidir. Onceki degerler belgede yoksa degisimin yonu bilinmez."
-     }
-    },
-    {
-     "tarih": "2026-12-08",
-     "baslik": "Kolektif Yatırım Kuruluşları Şartlı Virman Talimatına Gerekçe Alanının Eklenmesi Hk.",
-     "url": "https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2183-3e4d44aa-ab4e-46bf-887e-9785e56cfd97.pdf",
-     "pdf_ozet": {
-      "konu": "Bu kapsamda, virman işlemlerinde yeknesaklığın sağlanması amacıyla Kolektif Yatırım Kuruluşlarının Pay Piyasası şartlı virman talimatlarına da \"virman gerekçesi\" alanı eklenmesine yönelik geliştirmeler tamamlanmış olup, Pay Piyasası şartlı virman işlemlerinin gerçekleştirildiği;",
-      "yururluk": [
-       "Halka Açık (Tasnif Dışı) Dosya aktarma yöntemi ile yapılacak virman girişlerine ilişkin dosya formatı da ekte yer almakta olup, ilgili format geçiş ile birlikte kullanılmaya başlanacak olup ilgili revizyon 16.12.2026 tarihinden itibaren uygulamaya alınacaktır."
-      ],
-      "degisen_bolum": [],
-      "evren_satirlari": {},
-      "metindeki_tarihler": [
-       "2019-07-26",
-       "2026-12-08",
-       "2026-12-16"
-      ],
-      "not": "Otomatik cikarim; ayrinti ve degerler icin PDF okunmalidir. Onceki degerler belgede yoksa degisimin yonu bilinmez."
-     }
-    },
-    {
-     "tarih": "2026-12-08",
-     "baslik": "12 Aralık 2026 Planlı Çalışması Hk.",
-     "url": "https://www.takasbank.com.tr/tr/duyurular/duyuru-detay/12-aralik-2026-planli-calismasi-hk"
-    }
-   ]
+   "en_son_kayit": null,
+   "kontrol_tr": "2026-12-12 11:45",
+   "son_7_gun": []
   },
   {
    "kaynak": "tspb",
@@ -219,7 +140,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-07",
-   "kontrol_tr": "2026-12-12 09:45",
+   "kontrol_tr": "2026-12-12 11:46",
    "son_7_gun": [
     {
      "tarih": "2026-12-07",
@@ -234,7 +155,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-04",
-   "kontrol_tr": "2026-12-12 09:45",
+   "kontrol_tr": "2026-12-12 11:46",
    "son_7_gun": []
   }
  ],
@@ -1525,6 +1446,7 @@
   "uyari": "Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)"
  },
  "kontrol_edilemeyenler": [
+  "takasbank: KAYIT_BULUNAMADI",
   "takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)"
  ]
 }
