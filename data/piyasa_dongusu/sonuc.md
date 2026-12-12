@@ -1,25 +1,25 @@
 # Piyasa dongusu gostergesi (BIST 100)
 
-Uretim 2026-12-05T16:37 UTC. Betimleyici; test/hukum ve tavsiye degildir.
+Uretim 2026-12-12T07:52 UTC. Betimleyici; test/hukum ve tavsiye degildir.
 
 ## Bugunku konum
 
 | Olcu | TL | USD | Reel TL |
 |---|---|---|---|
-| Son tarih | 2026-12-04 | 2026-12-04 | 2026-12-04 |
-| Zirveden uzaklik % | -27.8 | -57.8 | -55.1 |
+| Son tarih | 2026-12-11 | 2026-12-11 | 2026-12-11 |
+| Zirveden uzaklik % | -28.8 | -58.6 | -55.7 |
 | Zirve tarihi | 2026-05-11 | 2010-11-09 | 2023-08-28 |
-| Zirveden bu yana seans | 143 | 4025 | 818 |
-| 100 g ort. uzaklik % | -14.5 | -18.0 | -18.6 |
-| 200 g ort. uzaklik % | -18.1 | -24.6 | -25.7 |
-| 100 g ort. altinda seri (seans) | 58 | 106 | 69 |
-| 200 g ort. altinda seri (seans) | 55 | 59 | 69 |
+| Zirveden bu yana seans | 148 | 4030 | 823 |
+| 100 g ort. uzaklik % | -14.5 | -18.1 | -18.3 |
+| 200 g ort. uzaklik % | -18.7 | -25.2 | -25.9 |
+| 100 g ort. altinda seri (seans) | 63 | 111 | 74 |
+| 200 g ort. altinda seri (seans) | 60 | 64 | 74 |
 
 ## Buffett rasyosu
 
-- Oran: **%18.5** (dis kaynak 1993-2025 ortalamasi %25.4; fark %-27.1)
-- Piyasa degeri 14.58 trilyon TL / GSYH (son 4 ceyrek, 2026-09-30) 78.77 trilyon TL
-- endeks agirlik dosyasi 30/09/2026 (XUTUM 583 pay), XU100 (XUTUM serisi yetersiz, yaklasik) ile 2026-12-04'e tasindi (x0.914)
+- Oran: **%18.3** (dis kaynak 1993-2025 ortalamasi %25.4; fark %-28.1)
+- Piyasa degeri 14.38 trilyon TL / GSYH (son 4 ceyrek, 2026-09-30) 78.77 trilyon TL
+- endeks agirlik dosyasi 30/09/2026 (XUTUM 583 pay), XU100 (XUTUM serisi yetersiz, yaklasik) ile 2026-12-11'e tasindi (x0.902)
 
 ## Gecmis donguler - TL (esik %15, veri 1997-07-01'den)
 
@@ -46,7 +46,7 @@ Uretim 2026-12-05T16:37 UTC. Betimleyici; test/hukum ve tavsiye degildir.
 | 2021-12-16 | 2021-12-22 | -20.8 | 4 | 2022-04-04 | 73 | 77 | 2021-12-29 |
 | 2023-01-02 | 2023-05-05 | -22.3 | 83 | 2023-06-26 | 35 | 118 | 2023-05-12 |
 | 2024-07-22 | 2024-11-05 | -22.9 | 74 | 2025-08-21 | 197 | 271 | 2024-12-09 |
-| 2026-05-11 | 2026-11-25 | -29.6 | 136 | devam ediyor | - | 143 | - |
+| 2026-05-11 | 2026-11-25 | -29.6 | 136 | devam ediyor | - | 148 | - |
 
 Ozet (tamamlanmis donguler): {'dongu_sayisi': 21, 'kayip_medyan_pct': -23.8, 'kayip_en_derin_pct': -63.4, 'dipten_donus_medyan_seans': 79, 'dipten_donus_aralik_seans': [5, 793], 'toplam_medyan_seans': 118}
 
@@ -59,7 +59,7 @@ Ozet (tamamlanmis donguler): {'dongu_sayisi': 21, 'kayip_medyan_pct': -23.8, 'ka
 | 2006-03-01 | 2006-06-26 | -48.1 | 82 | 2007-07-02 | 254 | 336 | 2006-12-13 |
 | 2007-07-25 | 2007-08-20 | -25.0 | 18 | 2007-09-27 | 27 | 45 | 2007-08-27 |
 | 2007-10-11 | 2008-11-20 | -74.1 | 277 | 2010-10-12 | 474 | 751 | 2009-05-12 |
-| 2010-11-09 | 2021-12-21 | -78.8 | 2786 | devam ediyor | - | 4025 | 2022-04-08 |
+| 2010-11-09 | 2021-12-21 | -78.8 | 2786 | devam ediyor | - | 4030 | 2022-04-08 |
 
 Ozet (tamamlanmis donguler): {'dongu_sayisi': 5, 'kayip_medyan_pct': -65.5, 'kayip_en_derin_pct': -86.8, 'dipten_donus_medyan_seans': 282, 'dipten_donus_aralik_seans': [27, 1092], 'toplam_medyan_seans': 519}
 
@@ -71,7 +71,7 @@ Ozet (tamamlanmis donguler): {'dongu_sayisi': 5, 'kayip_medyan_pct': -65.5, 'kay
 | 2007-10-11 | 2008-11-20 | -67.9 | 277 | 2013-05-14 | 1126 | 1403 | 2009-05-06 |
 | 2013-05-22 | 2020-03-23 | -55.7 | 1714 | 2022-11-15 | 660 | 2374 | 2020-06-22 |
 | 2023-01-02 | 2023-05-05 | -32.5 | 83 | 2023-07-27 | 55 | 138 | 2023-06-09 |
-| 2023-08-28 | 2026-11-25 | -55.7 | 811 | devam ediyor | - | 818 | - |
+| 2023-08-28 | 2026-12-08 | -56.1 | 820 | devam ediyor | - | 823 | - |
 
 Ozet (tamamlanmis donguler): {'dongu_sayisi': 4, 'kayip_medyan_pct': -45.6, 'kayip_en_derin_pct': -67.9, 'dipten_donus_medyan_seans': 464, 'dipten_donus_aralik_seans': [55, 1126], 'toplam_medyan_seans': 878}
 
@@ -79,7 +79,6 @@ Ozet (tamamlanmis donguler): {'dongu_sayisi': 4, 'kayip_medyan_pct': -45.6, 'kay
 
 | Hafta sonu | n | 50g ust % | 200g ust % | Zirveden medyan % | Zirveye <%5 | Zirveden -%40 derin | 52h yeni zirve | 52h yeni dip |
 |---|---|---|---|---|---|---|---|---|
-| 2026-06-12 | 99 | 44.0 | 61.6 | -16.9 | 5 | 6 | 1 | 0 |
 | 2026-06-19 | 99 | 52.0 | 68.7 | -15.4 | 11 | 6 | 1 | 0 |
 | 2026-06-26 | 99 | 38.0 | 59.6 | -19.1 | 6 | 6 | 2 | 1 |
 | 2026-07-03 | 99 | 34.0 | 55.6 | -18.8 | 7 | 8 | 2 | 2 |
@@ -105,8 +104,9 @@ Ozet (tamamlanmis donguler): {'dongu_sayisi': 4, 'kayip_medyan_pct': -45.6, 'kay
 | 2026-11-20 | 100 | 13.0 | 11.0 | -36.3 | 1 | 45 | 0 | 16 |
 | 2026-11-27 | 100 | 14.0 | 12.0 | -39.1 | 1 | 45 | 0 | 3 |
 | 2026-12-04 | 100 | 16.0 | 10.0 | -39.4 | 2 | 47 | 1 | 15 |
+| 2026-12-10 | 100 | 14.0 | 9.0 | -41.2 | 2 | 54 | 1 | 6 |
 
-Zirveye en yakin: {'ENERY': 0.0, 'AHGAZ': -3.9, 'ALARK': -6.8, 'THYAO': -8.9, 'CCOLA': -12.0} | En derin: {'FENER': -82.0, 'BTCIM': -77.1, 'CVKMD': -75.4, 'BINHO': -74.0, 'EUREN': -71.3}
+Zirveye en yakin: {'ENERY': 0.0, 'AHGAZ': -2.7, 'THYAO': -9.8, 'MPARK': -11.2, 'ALARK': -11.7} | En derin: {'FENER': -83.0, 'BTCIM': -76.3, 'CVKMD': -75.6, 'BINHO': -75.4, 'EUREN': -72.6}
 
 Bugunku XU100 uyeleri; endeksten cikmis hisseler yok (hayatta kalma yanliligi). Ham kapanis (temettu/bolunme duzeltmesiz).
 
