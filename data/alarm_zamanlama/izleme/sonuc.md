@@ -1,6 +1,6 @@
 # Sinyal hatti uctan uca izleme (eventId)
 
-Son 30 gun, Cloudflare kayitlari: 725 kayit, 725 tekil eventId; tekrar eden eventId 0; git'te eslesen 725 (2264 commit).
+Son 30 gun, Cloudflare kayitlari: 725 kayit, 725 tekil eventId; tekrar eden eventId 0; git'te eslesen 725 (2256 commit).
 
 - Bar kapanisi -> Worker kabulu (sn): n 725 · medyan 12.5 · p90 28.8 · p99 60.9 · maks 65.4
 - Worker kabulu -> GitHub commit (sn): n 725 · medyan 103.5 · p90 119.9 · p99 123.3 · maks 124.8
