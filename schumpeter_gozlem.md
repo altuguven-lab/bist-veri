@@ -7,11 +7,11 @@ Pine'a dokunmaz, alarm üretmez. Tavsiye değildir.
 
 | Sektör | Breadth şimdi | 5g önce | Sektör RS5 % | Durum | VİOP yeni long/short |
 |---|---|---|---|---|---|
-| BANKACILIK | 0.5 | 0.17 | -0.68 | NORMAL | 1/1 (6 üye) |
-| HAVACILIK | 1.0 | 0.67 | 5.37 | GUCLU-YAYILMIS | 3/0 (3 üye) |
-| SINAI | 0.33 | 0.33 | -1.44 | NORMAL | 1/0 (3 üye) |
-| ENERJI | 0.0 | 0.75 | -4.07 | DAGILIYOR | 1/1 (4 üye) |
-| OTOMOTIV | 0.33 | 0.0 | 0.32 | NORMAL | 1/1 (2 üye) |
+| BANKACILIK | 0.5 | 0.17 | -0.68 | NORMAL | 2/2 (6 üye) |
+| HAVACILIK | 1.0 | 0.67 | 5.37 | GUCLU-YAYILMIS | 2/0 (3 üye) |
+| SINAI | 0.33 | 0.33 | -1.44 | NORMAL | 0/1 (3 üye) |
+| ENERJI | 0.0 | 0.75 | -4.07 | DAGILIYOR | 0/4 (4 üye) |
+| OTOMOTIV | 0.33 | 0.0 | 0.32 | NORMAL | 0/2 (2 üye) |
 
 Olay çalışması (yayılma başlangıcı sonrası sektörün XU100'e göreli getirisi − koşulsuz ortalama):
 
@@ -24,7 +24,7 @@ Olay çalışması (yayılma başlangıcı sonrası sektörün XU100'e göreli g
 
 ## H2 — Yenilik yoğunluğu (KAP)
 
-Defter: 184 Özel Durum kaydı, bunun 17'i yenilik türü · ilk kayıt 2026-08-25
+Defter: 186 Özel Durum kaydı, bunun 17'i yenilik türü · ilk kayıt 2026-08-25
 Son 20 gün sektör sayacı: {'BANKACILIK': 1, 'ILETISIM': 1, 'OTOMOTIV': 1, 'SINAI': 1}
 Eşik üstü (>= 2): -
 
