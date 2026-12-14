@@ -1,0 +1,27 @@
+# H2 ILERI DONEM TEYIDI (11.12.2026, paket128). ON_KAYIT_H2_ILERI.md ONAYLANDI degilse betik bir sey yapmaz.
+# Cumartesi, alarm karnesinden (07:40 UTC) sonra. Pencere 21.01.2027'de dolar; hukum bir kez yazilir.
+name: H2 ileri
+on:
+  schedule:
+    - cron: "23 8 * * 6"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: h2-ileri
+  cancel-in-progress: false
+jobs:
+  olc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pandas numpy PyYAML==6.0.2
+      - run: python h2_ileri.py
+      - name: Yayinla
+        env:
+          YAYIN_AD: h2-ileri-bot
+        run: bash yayinla.sh "H2 ileri $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/h2_ileri/sonuc.json data/h2_ileri/sonuc.md data/h2_ileri/deneme_kaydi.json
