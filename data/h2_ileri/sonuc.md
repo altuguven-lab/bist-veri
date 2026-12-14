@@ -1,6 +1,6 @@
 # H2 ileri dönem teyidi (H2_ILERI)
 
-Üretim 2026-12-14T06:24 UTC | pencere 2026-10-28 → 2027-01-21 | veri kesimi 2026-12-11 | girdi `5f006217b92b` | ön kayıt `40c812e616a7`
+Üretim 2026-12-14T08:38 UTC | pencere 2026-10-28 → 2027-01-21 | veri kesimi 2026-12-11 | girdi `5f006217b92b` | ön kayıt `4e544d7a5c50`
 
 Gözlem amaçlıdır, tavsiye değildir. Kurallar: ON_KAYIT_H2_ILERI.md.
 
@@ -13,7 +13,11 @@ Gözlem amaçlıdır, tavsiye değildir. Kurallar: ON_KAYIT_H2_ILERI.md.
 | Birincil (tüm YUKARI) | 761 | 32 | 0.303 | 1.67 |
 | Bilgi: 27.10'daki 7 tür | 743 | 32 | 0.31 | 1.7 |
 | Bilgi: Temmuz → kesim birleşik | 1183 | 73 | 0.25 | 1.95 |
+| Bilgi: tarihsel tekrar 28.10-11.12 | 761 | 32 | 0.303 | 1.67 |
+| Bilgi: ileri 12.12- | None | None | None | None |
 | 27.10 testi (görülmüş veri) | 670 | 57 | 0.123 | 0.98 |
+
+Arşiv kapsamı: {'aylik_yukari_olay': {'2026-07': 8, '2026-08': 289, '2026-09': 156, '2026-10': 94, '2026-11': 1015, '2026-12': 590}, 'son_kurtarma': {'utc': '2026-12-14T06:23:05.621144+00:00', 'eklenen': 931, 'ay': {'2026-09': {'once': 488, 'eklenen': 2, 'sonra': 490}, '2026-10': {'once': 372, 'eklenen': 929, 'sonra': 1301}}}}
 
 Pozitif avantaj: kapanışta girmek alarm fiyatından daha ucuz.
 
