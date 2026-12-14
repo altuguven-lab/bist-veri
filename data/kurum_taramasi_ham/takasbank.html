@@ -6,103 +6,97 @@
 <head>
     <meta charset="utf-8">
     <!-- SEO için Title ve description yer değiştirildi -->
-    <meta name="title" content="İşlem Saatleri" />
-    <meta name="description" content="
-	BİAŞ SWAP Piyasası İşlem Saatleri
-	​Takasbank Para Piyasası (TPP) İşlem Saatleri
-	Nakit Kredi İşlem Saatleri
-	​Takas Kredisi İşlem Saatleri
-	Ödünç Pay Piyasası (ÖPP) İşlem Saatleri
-	Türkiye Elektronik Fon Alım Satım Platformu (TEFAS) İşlem Saatleri
-	Bireysel Emeklilik Fon Alım Satım Platformu (BEFAS) İşlem Saatleri
-	Vadeli İşlem ve Opsiyon Piyasası İşlem Saatleri
-	​Borçlanma Araçları Piyasası İşlem Saatleri
-	Elektrik Piyasası İşlem Saatleri
-	Vadeli Elektrik Piyasası İşlem Saatleri
-	Yenilenebilir Enerji Kaynak Garanti (YEK-G) Piyasası İşlem Saatleri
-	Doğal Gaz Piyasası İşlem Saatleri
-	Vadeli Doğal Gaz Piyasası İşlem Saatleri
-	Kaldıraçlı Alım Satım İşlemleri (KASİ) İşlem Saatleri
-	Kıymetli Madenler Piyasası İşlem Saatleri
-	​Takasbank Altın Transfer Sistemi İşlem Saatleri
-	Pay Piyasası İşlem Saatleri
-	Elektronik Ürün Senedi (ELÜS) İşlem Saatleri
-	Nakit İşlemleri Saatleri
-	Çek Takası Takas ve Mutabakat İşlem Saatleri
-	Kamu Teminat Yönetimi Hizmeti İşlem Saatleri
-	Bankalararası Kart Merkezi (BKM) Teminat Saklama Hizmeti İşlem Saatleri
-	Garanti Mekanizması Katkı Payı İşlem Saatleri
-	Garanti Mekanizması Katkı Payı Teminat Tamamlama İşlemleri İşlem Saatleri
-	Tezgahüstü Türev Araçlar Piyasası İşlem Saatleri
-	Takasbank Bakanlıklar Teminat Yönetim Sistemi İşlem Saatleri
+    <meta name="title" content="BISTECH Risk Parametreleri" />
+    <meta name="description" content="Borsa İstanbul Vadeli İşlem ve Opsiyon Piyasası (VİOP) BISTECH Risk Parametreleri 
+
+Takasbank tarafından, Borsa İstanbul Vadeli İşlem ve Opsiyon Piyasası (VİOP)'nda gerçekleştirilen işlemler için uygulanmakta olan portföy bazında teminatlandırma yöntemi kapsamında portföy bazlı risk yönetimi algoritmasını baz alan BISTECH Marjin Yöntemi kullanılmaktadır. BISTECH Marjin Yöntemi, aynı dayanak varlığa bağlı sözleşmeleri gruplandırarak analiz eder. Takasbank, risk analizini BISTECH Marjin Yöntemini kullanarak portföylerin risk yönetimini aşağıdaki adımlarla yapar.
+
+VIOP’ta işlem gören sözleşmelere ait aşağıdaki BISTECH Marjin Yöntemi parametreleri hesaplanmıştır:
+
+ 
+
+1. Fiyat Değişim Aralığı (Price Scan Range-PSR)
+
+2. Volatilite Değişim Aralığı (Volatility Scan Range-VSR)
+
+3. Ürün Grupları Arası Yayılma Pozisyonu İndirimi (Inter- Commodity Spread Credit)
+
+4. Vadeler Arası Yayılma Pozisyonu Riski (Intra-Commodity Spread Charge)
+
+5. Kısa Pozisyonlu Opsiyon Minimum Teminatı (Short Option Minimum)
+
+ 
+
+Yapılan istatistiki değerlendirmeler sonucunda BISTECH Marjin Yöntemi teminatlandırma yöntemine ilişkin detaylı parametrelere ve parametre tablosuna aşağıdaki bağlantı kısayolları dahilinde erişilebilmektedir .
+
+
+	SPAN Parametre Dosyaları
+	BISTECH Risk Parametre Dosyaları
+	BISTECH Risk Parametre Tablosu 
 
 " />
     <meta name="image" content="https://www.takasbank.com.tr" />
 
-    <meta property="og:description" content="İşlem Saatleri" />
-    <meta property="og:title" content="
-	BİAŞ SWAP Piyasası İşlem Saatleri
-	​Takasbank Para Piyasası (TPP) İşlem Saatleri
-	Nakit Kredi İşlem Saatleri
-	​Takas Kredisi İşlem Saatleri
-	Ödünç Pay Piyasası (ÖPP) İşlem Saatleri
-	Türkiye Elektronik Fon Alım Satım Platformu (TEFAS) İşlem Saatleri
-	Bireysel Emeklilik Fon Alım Satım Platformu (BEFAS) İşlem Saatleri
-	Vadeli İşlem ve Opsiyon Piyasası İşlem Saatleri
-	​Borçlanma Araçları Piyasası İşlem Saatleri
-	Elektrik Piyasası İşlem Saatleri
-	Vadeli Elektrik Piyasası İşlem Saatleri
-	Yenilenebilir Enerji Kaynak Garanti (YEK-G) Piyasası İşlem Saatleri
-	Doğal Gaz Piyasası İşlem Saatleri
-	Vadeli Doğal Gaz Piyasası İşlem Saatleri
-	Kaldıraçlı Alım Satım İşlemleri (KASİ) İşlem Saatleri
-	Kıymetli Madenler Piyasası İşlem Saatleri
-	​Takasbank Altın Transfer Sistemi İşlem Saatleri
-	Pay Piyasası İşlem Saatleri
-	Elektronik Ürün Senedi (ELÜS) İşlem Saatleri
-	Nakit İşlemleri Saatleri
-	Çek Takası Takas ve Mutabakat İşlem Saatleri
-	Kamu Teminat Yönetimi Hizmeti İşlem Saatleri
-	Bankalararası Kart Merkezi (BKM) Teminat Saklama Hizmeti İşlem Saatleri
-	Garanti Mekanizması Katkı Payı İşlem Saatleri
-	Garanti Mekanizması Katkı Payı Teminat Tamamlama İşlemleri İşlem Saatleri
-	Tezgahüstü Türev Araçlar Piyasası İşlem Saatleri
-	Takasbank Bakanlıklar Teminat Yönetim Sistemi İşlem Saatleri
+    <meta property="og:description" content="BISTECH Risk Parametreleri" />
+    <meta property="og:title" content="Borsa İstanbul Vadeli İşlem ve Opsiyon Piyasası (VİOP) BISTECH Risk Parametreleri 
+
+Takasbank tarafından, Borsa İstanbul Vadeli İşlem ve Opsiyon Piyasası (VİOP)'nda gerçekleştirilen işlemler için uygulanmakta olan portföy bazında teminatlandırma yöntemi kapsamında portföy bazlı risk yönetimi algoritmasını baz alan BISTECH Marjin Yöntemi kullanılmaktadır. BISTECH Marjin Yöntemi, aynı dayanak varlığa bağlı sözleşmeleri gruplandırarak analiz eder. Takasbank, risk analizini BISTECH Marjin Yöntemini kullanarak portföylerin risk yönetimini aşağıdaki adımlarla yapar.
+
+VIOP’ta işlem gören sözleşmelere ait aşağıdaki BISTECH Marjin Yöntemi parametreleri hesaplanmıştır:
+
+ 
+
+1. Fiyat Değişim Aralığı (Price Scan Range-PSR)
+
+2. Volatilite Değişim Aralığı (Volatility Scan Range-VSR)
+
+3. Ürün Grupları Arası Yayılma Pozisyonu İndirimi (Inter- Commodity Spread Credit)
+
+4. Vadeler Arası Yayılma Pozisyonu Riski (Intra-Commodity Spread Charge)
+
+5. Kısa Pozisyonlu Opsiyon Minimum Teminatı (Short Option Minimum)
+
+ 
+
+Yapılan istatistiki değerlendirmeler sonucunda BISTECH Marjin Yöntemi teminatlandırma yöntemine ilişkin detaylı parametrelere ve parametre tablosuna aşağıdaki bağlantı kısayolları dahilinde erişilebilmektedir .
+
+
+	SPAN Parametre Dosyaları
+	BISTECH Risk Parametre Dosyaları
+	BISTECH Risk Parametre Tablosu 
 
 " />
     <meta property="og:image" content="https://www.takasbank.com.tr" />
 
-    <meta property="twitter:title" content="
-	BİAŞ SWAP Piyasası İşlem Saatleri
-	​Takasbank Para Piyasası (TPP) İşlem Saatleri
-	Nakit Kredi İşlem Saatleri
-	​Takas Kredisi İşlem Saatleri
-	Ödünç Pay Piyasası (ÖPP) İşlem Saatleri
-	Türkiye Elektronik Fon Alım Satım Platformu (TEFAS) İşlem Saatleri
-	Bireysel Emeklilik Fon Alım Satım Platformu (BEFAS) İşlem Saatleri
-	Vadeli İşlem ve Opsiyon Piyasası İşlem Saatleri
-	​Borçlanma Araçları Piyasası İşlem Saatleri
-	Elektrik Piyasası İşlem Saatleri
-	Vadeli Elektrik Piyasası İşlem Saatleri
-	Yenilenebilir Enerji Kaynak Garanti (YEK-G) Piyasası İşlem Saatleri
-	Doğal Gaz Piyasası İşlem Saatleri
-	Vadeli Doğal Gaz Piyasası İşlem Saatleri
-	Kaldıraçlı Alım Satım İşlemleri (KASİ) İşlem Saatleri
-	Kıymetli Madenler Piyasası İşlem Saatleri
-	​Takasbank Altın Transfer Sistemi İşlem Saatleri
-	Pay Piyasası İşlem Saatleri
-	Elektronik Ürün Senedi (ELÜS) İşlem Saatleri
-	Nakit İşlemleri Saatleri
-	Çek Takası Takas ve Mutabakat İşlem Saatleri
-	Kamu Teminat Yönetimi Hizmeti İşlem Saatleri
-	Bankalararası Kart Merkezi (BKM) Teminat Saklama Hizmeti İşlem Saatleri
-	Garanti Mekanizması Katkı Payı İşlem Saatleri
-	Garanti Mekanizması Katkı Payı Teminat Tamamlama İşlemleri İşlem Saatleri
-	Tezgahüstü Türev Araçlar Piyasası İşlem Saatleri
-	Takasbank Bakanlıklar Teminat Yönetim Sistemi İşlem Saatleri
+    <meta property="twitter:title" content="Borsa İstanbul Vadeli İşlem ve Opsiyon Piyasası (VİOP) BISTECH Risk Parametreleri 
+
+Takasbank tarafından, Borsa İstanbul Vadeli İşlem ve Opsiyon Piyasası (VİOP)'nda gerçekleştirilen işlemler için uygulanmakta olan portföy bazında teminatlandırma yöntemi kapsamında portföy bazlı risk yönetimi algoritmasını baz alan BISTECH Marjin Yöntemi kullanılmaktadır. BISTECH Marjin Yöntemi, aynı dayanak varlığa bağlı sözleşmeleri gruplandırarak analiz eder. Takasbank, risk analizini BISTECH Marjin Yöntemini kullanarak portföylerin risk yönetimini aşağıdaki adımlarla yapar.
+
+VIOP’ta işlem gören sözleşmelere ait aşağıdaki BISTECH Marjin Yöntemi parametreleri hesaplanmıştır:
+
+ 
+
+1. Fiyat Değişim Aralığı (Price Scan Range-PSR)
+
+2. Volatilite Değişim Aralığı (Volatility Scan Range-VSR)
+
+3. Ürün Grupları Arası Yayılma Pozisyonu İndirimi (Inter- Commodity Spread Credit)
+
+4. Vadeler Arası Yayılma Pozisyonu Riski (Intra-Commodity Spread Charge)
+
+5. Kısa Pozisyonlu Opsiyon Minimum Teminatı (Short Option Minimum)
+
+ 
+
+Yapılan istatistiki değerlendirmeler sonucunda BISTECH Marjin Yöntemi teminatlandırma yöntemine ilişkin detaylı parametrelere ve parametre tablosuna aşağıdaki bağlantı kısayolları dahilinde erişilebilmektedir .
+
+
+	SPAN Parametre Dosyaları
+	BISTECH Risk Parametre Dosyaları
+	BISTECH Risk Parametre Tablosu 
 
 " />
-    <meta property="twitter:description" content="İşlem Saatleri" />
+    <meta property="twitter:description" content="BISTECH Risk Parametreleri" />
     <meta property="twitter:image" content="https://www.takasbank.com.tr" />
 
     <title>Takas İstanbul | Duyurular</title>
@@ -1557,7 +1551,7 @@
     </div>
         <form class="form-sm lm-md-b4 lm-xs-b5" role="form" data-toggle="validator" method="POST" data-focus="false">
             <input id="posturl" name="posturl" type="hidden" value="Takasbank_Plugins_Announcement.UI.FilterAnnouncements.Announcements_446" />
-            <input name="__RequestVerificationToken" type="hidden" value="rxERUSXEF2Ke5TL4FykZrxlPEkLA23HAFRqZehQ1cFmB-kN4uhZKvc8cQoPSlI1eQ9IFMjz4yS2PL-y5g-QDEdYBD8DZe0ivGZSQlWZLJhg1" />
+            <input name="__RequestVerificationToken" type="hidden" value="9qVpwi7DTzZLKaPSZ4i_UBvem3pIaPSsD_hKWfC-otr_Hq4XVVQ4o2rmVhEFe-R-h_O22eD2Gp1G05bFqDOKZ-BxDxrPl_9KeQPLJoSksZ41" />
 
             <div class="row">
                     <div class="col-md-5">
@@ -2289,28 +2283,24 @@
 
 <script type="text/javascript">
 (function(){
-window.zFz=!!window.zFz;try{(function(){(function(){var l=-1,l={SS:++l,Lz:"false"[l],S:++l,sj:"false"[l],zS:++l,JjS:"[object Object]"[l],Ll:(l[l]+"")[l],SJ:++l,ll:"true"[l],jS:++l,S_:++l,oz:"[object Object]"[l],o:++l,o_:++l,OI_:++l,oI_:++l};try{l.Zj=(l.Zj=l+"")[l.S_]+(l.ZI=l.Zj[l.S])+(l.lz=(l.zI+"")[l.S])+(!l+"")[l.SJ]+(l.sI=l.Zj[l.o])+(l.zI="true"[l.S])+(l.Ol="true"[l.zS])+l.Zj[l.S_]+l.sI+l.ZI+l.zI,l.lz=l.zI+"true"[l.SJ]+l.sI+l.Ol+l.zI+l.lz,l.zI=l.SS[l.Zj][l.Zj],l.zI(l.zI(l.lz+'"\\'+l.S+l.S_+l.S+l.Lz+"\\"+l.jS+l.SS+"("+l.sI+"\\"+l.S+l.o_+
-l.S+"\\"+l.S+l.o+l.SS+l.ll+l.ZI+l.Lz+"\\"+l.jS+l.SS+"\\"+l.S+l.o+l.o_+"\\"+l.S+l.S_+l.S+"\\"+l.S+l.S_+l.o+l.Ll+l.ZI+"\\"+l.S+l.o+l.o_+"['\\"+l.S+l.o+l.SS+l.sj+"\\"+l.S+l.o_+l.S+"false"[l.zS]+l.ZI+l.sj+l.Ll+"']\\"+l.jS+l.SS+"===\\"+l.jS+l.SS+"'\\"+l.S+l.o+l.SJ+l.sI+"\\"+l.S+l.o+l.zS+"\\"+l.S+l.S_+l.S+"\\"+l.S+l.S_+l.o+"\\"+l.S+l.jS+l.o_+"')\\"+l.jS+l.SS+"{\\"+l.S+l.zS+"\\"+l.S+l.S+"\\"+l.S+l.o+l.o+l.sj+"\\"+l.S+l.o+l.zS+"\\"+l.jS+l.SS+l.ll+l.Ll+"\\"+l.S+l.o+l.o+l.oz+"\\"+l.S+l.o_+l.S+l.Ol+"\\"+l.S+
-l.S_+l.zS+"\\"+l.S+l.S_+l.SJ+"\\"+l.S+l.o+l.SS+"\\"+l.jS+l.SS+"=\\"+l.jS+l.SS+"\\"+l.S+l.o+l.o_+"\\"+l.S+l.S_+l.S+"\\"+l.S+l.S_+l.o+l.Ll+l.ZI+"\\"+l.S+l.o+l.o_+"['\\"+l.S+l.o+l.SS+l.sj+"\\"+l.S+l.o_+l.S+"false"[l.zS]+l.ZI+l.sj+l.Ll+"'].\\"+l.S+l.o+l.zS+l.ll+"\\"+l.S+l.o+l.SS+"false"[l.zS]+l.sj+l.oz+l.ll+"(/.{"+l.S+","+l.jS+"}/\\"+l.S+l.jS+l.o_+",\\"+l.jS+l.SS+l.Lz+l.Ol+"\\"+l.S+l.S_+l.o+l.oz+l.sI+"\\"+l.S+l.S_+l.S+l.ZI+"\\"+l.S+l.S_+l.o+"\\"+l.jS+l.SS+"(\\"+l.S+l.o_+l.SS+")\\"+l.jS+l.SS+"{\\"+l.S+
-l.zS+"\\"+l.S+l.S+"\\"+l.S+l.S+"\\"+l.S+l.S+"\\"+l.S+l.o+l.zS+l.ll+l.sI+l.Ol+"\\"+l.S+l.o+l.zS+"\\"+l.S+l.S_+l.o+"\\"+l.jS+l.SS+"(\\"+l.S+l.o_+l.SS+"\\"+l.jS+l.SS+"+\\"+l.jS+l.SS+"\\"+l.S+l.o_+l.SS+").\\"+l.S+l.o+l.SJ+l.Ol+l.JjS+"\\"+l.S+l.o+l.SJ+l.sI+"\\"+l.S+l.o+l.zS+"("+l.zS+",\\"+l.jS+l.SS+l.jS+")\\"+l.S+l.zS+"\\"+l.S+l.S+"\\"+l.S+l.S+"});\\"+l.S+l.zS+"}\\"+l.S+l.zS+'"')())()}catch(O){l%=5}})();var Ol=72;
-try{var zl,Sl,il=L(85)?1:0,Jl=L(773)?0:1,LL=L(675)?1:0,zL=L(322)?1:0,ZL=L(391)?1:0,iL=L(991)?0:1;for(var jL=(L(516),0);jL<Sl;++jL)il+=L(582)?2:1,Jl+=L(886)?1:2,LL+=L(501)?2:1,zL+=L(68)?2:1,ZL+=(L(977),2),iL+=L(409)?3:2;zl=il+Jl+LL+zL+ZL+iL;window.ol===zl&&(window.ol=++zl)}catch(JL){window.ol=zl}var Lo=!0;function z(l){var O=arguments.length,Z=[];for(var _=1;_<O;++_)Z.push(arguments[_]-l);return String.fromCharCode.apply(String,Z)}
-function oo(l){var O=99;!l||document[z(O,217,204,214,204,197,204,207,204,215,220,182,215,196,215,200)]&&document[z(O,217,204,214,204,197,204,207,204,215,220,182,215,196,215,200)]!==z(O,217,204,214,204,197,207,200)||(Lo=!1);return Lo}function s(l){var O=arguments.length,Z=[],_=1;while(_<O)Z[_-1]=arguments[_++]-l;return String.fromCharCode.apply(String,Z)}function S(l,O){l+=O;return l.toString(36)}function zo(){}oo(window[zo[S(1086782,Ol)]]===zo);oo(typeof ie9rgb4!==S(1242178186127,Ol));
-oo(RegExp("\x3c")[S(1372133,Ol)](function(){return"\x3c"})&!RegExp(s(Ol,192,123,172))[S(1372133,Ol)](function(){return"'x3'+'d';"}));
-var so=window[s(Ol,169,188,188,169,171,176,141,190,173,182,188)]||RegExp(z(Ol,181,183,170,177,196,169,182,172,186,183,177,172),S(-54,Ol))[z(Ol,188,173,187,188)](window["\x6e\x61vi\x67a\x74\x6f\x72"]["\x75\x73e\x72A\x67\x65\x6et"]),So=+new Date+(L(92)?6E5:884197),Io,jo,lO,oO=window[z(Ol,187,173,188,156,177,181,173,183,189,188)],OO=so?L(411)?3E4:44107:L(316)?6E3:4675;
-document[z(Ol,169,172,172,141,190,173,182,188,148,177,187,188,173,182,173,186)]&&document[s(Ol,169,172,172,141,190,173,182,188,148,177,187,188,173,182,173,186)](z(Ol,190,177,187,177,170,177,180,177,188,193,171,176,169,182,175,173),function(l){var O=12;document[z(O,130,117,127,117,110,117,120,117,128,133,95,128,109,128,113)]&&(document[z(O,130,117,127,117,110,117,120,117,128,133,95,128,109,128,113)]===S(1058781971,O)&&l[s(O,117,127,96,126,129,127,128,113,112)]?lO=!0:document[s(O,130,117,127,117,110,
-117,120,117,128,133,95,128,109,128,113)]===S(68616527654,O)&&(Io=+new Date,lO=!1,ZO()))});function ZO(){if(!document[z(65,178,182,166,179,186,148,166,173,166,164,181,176,179)])return!0;var l=+new Date;if(l>So&&(L(931)?761270:6E5)>l-Io)return oo(!1);var O=oo(jo&&!lO&&Io+OO<l);Io=l;jo||(jo=!0,oO(function(){jo=!1},L(657)?1:0));return O}ZO();var sO=[L(922)?19859862:17795081,L(185)?27611931586:2147483647,L(130)?1558153217:2147483647];
-function SO(l){var O=20;l=typeof l===S(1743045656,O)?l:l[z(O,136,131,103,136,134,125,130,123)](L(531)?36:43);var Z=window[l];if(!Z||!Z[z(O,136,131,103,136,134,125,130,123)])return;var _=""+Z;window[l]=function(l,O){jo=!1;return Z(l,O)};window[l][s(O,136,131,103,136,134,125,130,123)]=function(){return _}}for(var iO=(L(114),0);iO<sO[z(Ol,180,173,182,175,188,176)];++iO)SO(sO[iO]);oo(!1!==window[s(Ol,194,142,194)]);window.OJ=window.OJ||{};window.OJ.jZ="086077c93219400099a7960cb52c2c76306a4d9823b825090d77effcc4e406fb64e8135749e5a0bc47d3db0b526f2b04dc894722d1284afd851fc7f91466b215941ed14cf1861879";
-function IO(l){var O=+new Date,Z;!document[z(20,133,137,121,134,141,103,121,128,121,119,136,131,134,85,128,128)]||O>So&&(L(965)?779481:6E5)>O-Io?Z=oo(!1):(Z=oo(jo&&!lO&&Io+OO<O),Io=O,jo||(jo=!0,oO(function(){jo=!1},L(807)?0:1)));return!(arguments[l]^Z)}function L(l){return 761>l}(function(l){l||setTimeout(function(){var l=setTimeout(function(){},250);for(var Z=0;Z<=l;++Z)clearTimeout(Z)},500)})(!0);})();}catch(x){}finally{ie9rgb4=void(0);};function ie9rgb4(a,b){return a>>b>>0};
+window.AMYX=!!window.AMYX;try{(function(){(function(){var J={decrypt:function(J){try{return JSON.parse(function(J){J=J.split("l");var L="";for(var z=0;z<J.length;++z)L+=String.fromCharCode(J[z]);return L}(J))}catch(z){}}};return J={configuration:J.decrypt("123l34l97l99l116l105l118l101l34l58l34l110l111l34l44l34l100l101l98l117l103l103l105l110l103l34l58l34l110l111l34l44l34l109l111l100l117l108l101l49l34l58l34l101l110l97l98l108l101l100l34l44l34l109l111l100l117l108l101l50l34l58l34l101l110l97l98l108l101l100l34l44l34l109l111l100l117l108l101l51l34l58l34l101l110l97l98l108l101l100l34l44l34l109l111l100l117l108l101l52l34l58l34l101l110l97l98l108l101l100l34l125")}})();
+var LJ=70;try{var OJ,sJ,SJ=l(912)?0:1,jJ=l(518)?0:1,Jl=l(784)?0:1;for(var ol=(l(165),0);ol<sJ;++ol)SJ+=l(368)?2:1,jJ+=(l(430),2),Jl+=l(542)?1:3;OJ=SJ+jJ+Jl;window.i_===OJ&&(window.i_=++OJ)}catch(Ol){window.i_=OJ}var Sl=!0;function O(J,L){J+=L;return J.toString(36)}function il(J){var L=69;!J||document[Z(L,187,174,184,174,167,174,177,174,185,190,152,185,166,185,170)]&&document[Z(L,187,174,184,174,167,174,177,174,185,190,152,185,166,185,170)]!==O(68616527597,L)||(Sl=!1);return Sl}
+function s(J){var L=arguments.length,z=[];for(var S=1;S<L;++S)z.push(arguments[S]-J);return String.fromCharCode.apply(String,z)}function Il(){}il(window[Il[O(1086784,LJ)]]===Il);il(typeof ie9rgb4!==O(1242178186129,LJ));il(RegExp("\x3c")[O(1372135,LJ)](function(){return"\x3c"})&!RegExp(O(42819,LJ))[s(LJ,186,171,185,186)](function(){return"'x3'+'d';"}));
+var JL=window[Z(LJ,167,186,186,167,169,174,139,188,171,180,186)]||RegExp(s(LJ,179,181,168,175,194,167,180,170,184,181,175,170),O(-52,LJ))[Z(LJ,186,171,185,186)](window["\x6e\x61vi\x67a\x74\x6f\x72"]["\x75\x73e\x72A\x67\x65\x6et"]),lL=+new Date+(l(690)?774450:6E5),oL,zL,ZL,_L=window[s(LJ,185,171,186,154,175,179,171,181,187,186)],iL=JL?l(680)?31580:3E4:l(65)?6E3:6826;
+document[Z(LJ,167,170,170,139,188,171,180,186,146,175,185,186,171,180,171,184)]&&document[s(LJ,167,170,170,139,188,171,180,186,146,175,185,186,171,180,171,184)](s(LJ,188,175,185,175,168,175,178,175,186,191,169,174,167,180,173,171),function(J){var L=90;document[s(L,208,195,205,195,188,195,198,195,206,211,173,206,187,206,191)]&&(document[s(L,208,195,205,195,188,195,198,195,206,211,173,206,187,206,191)]===O(1058781893,L)&&J[s(L,195,205,174,204,207,205,206,191,190)]?ZL=!0:document[Z(L,208,195,205,195,
+188,195,198,195,206,211,173,206,187,206,191)]===s(L,208,195,205,195,188,198,191)&&(oL=+new Date,ZL=!1,jL()))});function Z(J){var L=arguments.length,z=[],S=1;while(S<L)z[S-1]=arguments[S++]-J;return String.fromCharCode.apply(String,z)}function jL(){if(!document[Z(71,184,188,172,185,192,154,172,179,172,170,187,182,185)])return!0;var J=+new Date;if(J>lL&&(l(477)?788235:6E5)>J-oL)return il(!1);var L=il(zL&&!ZL&&oL+iL<J);oL=J;zL||(zL=!0,_L(function(){zL=!1},l(128)?1:0));return L}jL();
+var Lo=[l(375)?17795081:21665252,l(663)?2147483647:27611931586,l(96)?1558153217:1947774217];function oo(J){var L=7;J=typeof J===O(1743045669,L)?J:J[s(L,123,118,90,123,121,112,117,110)](l(118)?36:28);var z=window[J];if(!z||!z[s(L,123,118,90,123,121,112,117,110)])return;var S=""+z;window[J]=function(J,L){zL=!1;return z(J,L)};window[J][s(L,123,118,90,123,121,112,117,110)]=function(){return S}}for(var Oo=(l(156),0);Oo<Lo[O(1294399135,LJ)];++Oo)oo(Lo[Oo]);il(!1!==window[Z(LJ,135,147,159,158)]);
+window.jS=window.jS||{};window.jS.Ol="08e95a07121940005c54d66cc2eed4b36a5024fe63c1d69945e8f5e119f674ee2e1e783b0854323eda8797e9536a5eaf2640b5c6c4c9ed6cc7e3f02cc357e7c80b998bc7650417ed";function zo(J){var L=+new Date,z;!document[s(7,120,124,108,121,128,90,108,115,108,106,123,118,121,72,115,115)]||L>lL&&(l(633)?359833:6E5)>L-oL?z=il(!1):(z=il(zL&&!ZL&&oL+iL<L),oL=L,zL||(zL=!0,_L(function(){zL=!1},l(270)?1:0)));return!(arguments[J]^z)}function l(J){return 414>J}(function Zo(L){L&&"number"!==typeof L||("number"!==typeof L&&(L=1E3),L=Math.max(L,1),setInterval(function(){Zo(L-10)},L))})(!0);})();}catch(x){}finally{ie9rgb4=void(0);};function ie9rgb4(a,b){return a>>b>>0};
 
 })();
 
 </script>
 </APM_DO_NOT_TOUCH>
 
-<script type="text/javascript" src="/TSPD/08ce165641ab2000bed805180b21169711b6bedf8aeb29a11c4dfdde0b13294d8a4ec934c473e465?type=9"></script>
+<script type="text/javascript" src="/TSPD/08ce165641ab200065361f2b98b1909e8b30ed154402ec3660768debf10e806562b8d68020aa67b1?type=9"></script>
 
 </html>
-<script id="f5_cspm">(function(){var f5_cspm={f5_p:'BJAOCDIPJJDKJDDPCKIPBGIEPCGLCKPBMPFIOOHLHIMPJGGNLJACHFLNJAIDBCCINPCBBLBEAABJJHDACCNAHJODAANICIFMPEFAEOBCFIDIBKBPLMANLKGKDBEPDOBB',setCharAt:function(str,index,chr){if(index>str.length-1)return str;return str.substr(0,index)+chr+str.substr(index+1);},get_byte:function(str,i){var s=(i/16)|0;i=(i&15);s=s*32;return((str.charCodeAt(i+16+s)-65)<<4)|(str.charCodeAt(i+s)-65);},set_byte:function(str,i,b){var s=(i/16)|0;i=(i&15);s=s*32;str=f5_cspm.setCharAt(str,(i+16+s),String.fromCharCode((b>>4)+65));str=f5_cspm.setCharAt(str,(i+s),String.fromCharCode((b&15)+65));return str;},set_latency:function(str,latency){latency=latency&0xffff;str=f5_cspm.set_byte(str,40,(latency>>8));str=f5_cspm.set_byte(str,41,(latency&0xff));str=f5_cspm.set_byte(str,35,2);return str;},wait_perf_data:function(){try{var wp=window.performance.timing;if(wp.loadEventEnd>0){var res=wp.loadEventEnd-wp.navigationStart;if(res<60001){var cookie_val=f5_cspm.set_latency(f5_cspm.f5_p,res);window.document.cookie='xid0149471280aaaaaaaaaaaaaaaa_cspm_='+encodeURIComponent(cookie_val)+';path=/;'+'';}
+<script id="f5_cspm">(function(){var f5_cspm={f5_p:'KENLIEJNCNMNIKMCKDCIBIDFHOJOFPIBONEKNLCGOFBLHABHKJNHBHEPMKHAKOFIAEKBNODFAAOLELCODENAPEBGAAINAFMDEIPALBNNFGIDNFCFNHCAJBJBIOHBDKGD',setCharAt:function(str,index,chr){if(index>str.length-1)return str;return str.substr(0,index)+chr+str.substr(index+1);},get_byte:function(str,i){var s=(i/16)|0;i=(i&15);s=s*32;return((str.charCodeAt(i+16+s)-65)<<4)|(str.charCodeAt(i+s)-65);},set_byte:function(str,i,b){var s=(i/16)|0;i=(i&15);s=s*32;str=f5_cspm.setCharAt(str,(i+16+s),String.fromCharCode((b>>4)+65));str=f5_cspm.setCharAt(str,(i+s),String.fromCharCode((b&15)+65));return str;},set_latency:function(str,latency){latency=latency&0xffff;str=f5_cspm.set_byte(str,40,(latency>>8));str=f5_cspm.set_byte(str,41,(latency&0xff));str=f5_cspm.set_byte(str,35,2);return str;},wait_perf_data:function(){try{var wp=window.performance.timing;if(wp.loadEventEnd>0){var res=wp.loadEventEnd-wp.navigationStart;if(res<60001){var cookie_val=f5_cspm.set_latency(f5_cspm.f5_p,res);window.document.cookie='xid0149471280aaaaaaaaaaaaaaaa_cspm_='+encodeURIComponent(cookie_val)+';path=/;'+'';}
 return;}}
 catch(err){return;}
 setTimeout(f5_cspm.wait_perf_data,100);return;},go:function(){var chunk=window.document.cookie.split(/\s*;\s*/);for(var i=0;i<chunk.length;++i){var pair=chunk[i].split(/\s*=\s*/);if(pair[0]=='yid'&&pair[1]=='1234')
