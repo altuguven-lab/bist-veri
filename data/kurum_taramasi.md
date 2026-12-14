@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-14 23:45
+# Kurum taramasi - 2026-12-15 01:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -8,9 +8,9 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 |---|---|---|---|
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-10 | 2 |
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-14 | 4 |
-| [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 1 |
+| [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 0 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-04 | 0 |
-| KAP arsivi | **OK** | 2026-12-14 | 61 kurum bildirimi |
+| KAP arsivi | **OK** | 2026-12-14 | 50 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -34,10 +34,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
   - PDF konu: Bu kapsamda, virman işlemlerinde yeknesaklığın sağlanması amacıyla Kolektif Yatırım Kuruluşlarının Pay Piyasası şartlı virman talimatlarına da "virman gerekçesi" alanı eklenmesine yönelik geliştirmeler tamamlanmış olup, 
   - PDF yururluk: Halka Açık (Tasnif Dışı) Dosya aktarma yöntemi ile yapılacak virman girişlerine ilişkin dosya formatı da ekte yer almakta olup, ilgili format geçiş ile birlikte kullanılmaya başlanacak olup ilgili revizyon 16.12.2026 tar
 - 2026-12-08 [12 Aralık 2026 Planlı Çalışması Hk.](https://www.takasbank.com.tr/tr/duyurular/duyuru-detay/12-aralik-2026-planli-calismasi-hk)
-
-## tspb (son 7 gun)
-
-- 2026-12-07 [Sermaye Piyasasında Gündem’in Aralık Sayısı Yayımlandı Birliğimiz tarafından aylık hazırlanan Sermaye Piyasasında Gündem Dergisi’nin Aralık 2026 sayısına buradan ulaşabilirsiniz. 7 Aralık 2026 Devamı](https://tspb.org.tr/bilgi/sermaye-piyasasinda-gundemin-aralik-sayisi-yayimlandi-3/)
 
 ## KAP: kurum bildirimleri (SPK, BIST, Takasbank, MKK, KAP)
 
@@ -117,14 +113,14 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
-- ANELE: 12-07: 3, 12-08: 2, 12-09: 1, 12-10: 17, 12-14: 6
-- DSTKF: 12-07: 7, 12-08: 5, 12-09: 1, 12-10: 7, 12-11: 5, 12-14: 2
-- IEYHO: 12-07: 3, 12-08: 1, 12-10: 3, 12-11: 1, 12-14: 1
-- KTLEV: 12-07: 3, 12-08: 1, 12-09: 1, 12-10: 8, 12-11: 4
-- ODINE: 12-07: 1, 12-08: 2, 12-09: 1, 12-10: 6, 12-11: 6, 12-14: 2
-- OZATD: 12-07: 5, 12-08: 1, 12-09: 1, 12-10: 4, 12-14: 1
-- SELEC: 12-07: 1, 12-10: 1, 12-11: 1, 12-14: 1
-- TEHOL: 12-07: 3, 12-08: 1, 12-09: 3, 12-10: 3
+- ANELE: 12-08: 2, 12-09: 1, 12-10: 17, 12-14: 6
+- DSTKF: 12-08: 5, 12-09: 1, 12-10: 7, 12-11: 5, 12-14: 2
+- IEYHO: 12-08: 1, 12-10: 3, 12-11: 1, 12-14: 1
+- KTLEV: 12-08: 1, 12-09: 1, 12-10: 8, 12-11: 4
+- ODINE: 12-08: 2, 12-09: 1, 12-10: 6, 12-11: 6, 12-14: 2
+- OZATD: 12-08: 1, 12-09: 1, 12-10: 4, 12-14: 1
+- SELEC: 12-10: 1, 12-11: 1, 12-14: 1
+- TEHOL: 12-08: 1, 12-09: 3, 12-10: 3
 - VSNMD: 12-14: 1
 
 ## Takvim (bugun-1 .. +14 gun)
