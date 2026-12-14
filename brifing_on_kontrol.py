@@ -46,6 +46,25 @@ def oku(yol):
         return None
 
 
+def xu100_haftalik(gecmis, son_gun=None):
+    """14.12 (paket129; kurul W50): 'haftalik' XU100 degisiminin tabani TANIMLI: son resmi kapanis / BIR ONCEKI TAKVIM HAFTASININ
+    son islem gunu resmi kapanisi (bist_resmi_gecmis.json). 09.12 brifinginde taban belirsizdi (-%4,27 yazildi, dogrusu -%2,36)."""
+    import datetime as _d
+    gunler = sorted(g for g in gecmis if (gecmis[g] or {}).get("XU100", {}).get("son"))
+    if son_gun:
+        gunler = [g for g in gunler if g <= str(son_gun)[:10]] or gunler
+    if len(gunler) < 2:
+        return None
+    son = gunler[-1]
+    hafta = _d.date.fromisoformat(son).isocalendar()[:2]
+    onceki = [g for g in gunler if _d.date.fromisoformat(g).isocalendar()[:2] < hafta]
+    if not onceki:
+        return None
+    t, a, b = onceki[-1], gecmis[onceki[-1]]["XU100"]["son"], gecmis[son]["XU100"]["son"]
+    return {"son_gun": son, "son": round(b, 2), "taban_gun": t, "taban": round(a, 2), "degisim_yuzde": round((b / a - 1) * 100, 2),
+            "tanim": "son resmi kapanis / onceki haftanin son islem gunu resmi kapanisi (borsaistanbul.com, depo)"}
+
+
 def zaman(s):
     """ISO metin -> UTC datetime (saat dilimi yoksa UTC kabul)."""
     if not s:
@@ -352,6 +371,7 @@ def main():
     ei = oku("data/endeks_intraday.json") or {}
     g = ei.get("gostergeler") or {}
     x100 = (br.get("endeksler") or {}).get("XU100") or {}
+    resmi["xu100_haftalik"] = xu100_haftalik(oku("data/bist_resmi_gecmis.json") or {}, br.get("veri_tarihi"))
     resmi["bist_resmi"] = {"veri_tarihi": br.get("veri_tarihi"), "okuma_notu": br.get("okuma_notu"), "XU100": x100.get("son"),
                            "XU100_degisim": x100.get("degisim_yuzde"), "durum": br.get("durum"), "teyit": "✅ borsaistanbul.com (depo)"}
     if br.get("durum") not in ("OK", None):
@@ -528,6 +548,11 @@ def main():
         oran = "; ".join(f"%{y['deger']:g}" for y in d.get("yuzdeler") or [] if y.get("deger") is not None)
         L.append(f"- {d.get('tarih')} {d.get('duyuru_no') or ''} [{d.get('baslik')}]({d.get('link')}) · {d.get('teyit', d.get('durum'))}"
                  + (f" · oranlar: {oran}" if oran else ""))
+    xh = resmi.get("xu100_haftalik")
+    if xh:
+        L += ["", "## XU100 haftalık (tanımlı taban)", "",
+              f"- {xh['son_gun']} {xh['son']} / {xh['taban_gun']} {xh['taban']}: %{xh['degisim_yuzde']} ({xh['tanim']}). "
+              "Brifingde 'haftalık' yalnız bu tanımla yazılır."]
     pf = resmi["politika_faizi"]
     L += ["", "## Politika faizi", "",
           f"- PPK son karar: {pf['ppk_son_karar']}" if pf["ppk_son_karar"] else "- PPK karar metni depoda yok",

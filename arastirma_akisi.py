@@ -312,6 +312,29 @@ def haber(kodlar, cfg):
 
 
 # ------------------------------------------------------------------ kaynak 4: kurumlarin kendi yayin sayfalari (✅)
+AYLAR_EN = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august", "september",
+                                         "october", "november", "december"], 1)}
+
+
+def yayin_tarihi(metin, bugun=None):
+    """14.12 (paket129; kurul W50 #35/#36): yayin sayfasi baglantı metnindeki '10 December' ya da '10 December 2026, 12:15'
+    ifadesinden (tarih, saatsiz-yilsiz baslik). Ayni not iki bicimde gorulunce iki kayit sayiliyordu; tarih bos kaliyordu.
+    Yil yazmiyorsa bugunun yili; bu tarih bugunden 2 gunden fazla ilerideyse bir onceki yil."""
+    bugun = bugun or dt.date.today()
+    m = re.search(r"\b(\d{1,2}) (" + "|".join(AYLAR_EN) + r")\b(?: (\d{4}))?(?:, \d{1,2}:\d{2})?", metin, re.I)
+    if not m:
+        return None, metin
+    gun, ay, yil = int(m.group(1)), AYLAR_EN[m.group(2).lower()], int(m.group(3)) if m.group(3) else bugun.year
+    try:
+        t = dt.date(yil, ay, gun)
+    except ValueError:
+        return None, metin
+    if not m.group(3) and t > bugun + dt.timedelta(days=2):
+        t = dt.date(yil - 1, ay, gun)
+    sade = (metin[:m.start()] + f"{gun} {m.group(2).capitalize()}" + metin[m.end():]).strip()
+    return t.isoformat(), sade
+
+
 def yayin_sayfalari(kodlar, cfg):
     import urllib.request
     out = []
@@ -331,8 +354,9 @@ def yayin_sayfalari(kodlar, cfg):
             gor.add(href)
             if href.startswith("/"):
                 href = re.match(r"https?://[^/]+", y["url"]).group(0) + href
+            tarih, metin = yayin_tarihi(metin)
             out.append({"kaynak": y["ad"], "teyit": "birincil", "kurum": y["kurum"], "kademe": None, "grup": "yabanci",
-                        "tarih": None, "tip": "turkiye_notu" if y.get("turkiye") else "kurum_yayini",
+                        "tarih": tarih, "tip": "turkiye_notu" if y.get("turkiye") else "kurum_yayini",
                         "baslik": metin[:200], "semboller": kod_bul(metin, kodlar), "hedef_tl": None, "tavsiye": None,
                         "link": href})
             if len(gor) >= 25:
@@ -409,6 +433,25 @@ GECERSIZ_KAYIT = {
 }
 
 
+SUPHELI_ESIK = 40.0     # %; toplayicinin "onceki hedef"i ile fark bundan buyukse pay/hak duzeltmesi ya da eski kayit olabilir
+
+
+def etkin_revizyon(g):
+    """14.12 (paket129; kurul W50 #35): md tablosu ile json'un AYNI revizyonu gostermesi icin tek kaynak.
+    Oncelik: kurumun/toplayicinin belirttigi onceki hedef > kurumun belirttigi yon > arsivden hesaplanan revizyon.
+    Mutlak degisim SUPHELI_ESIK'i asarsa 'supheli' notu eklenir (ör. 10.12 JPMorgan FROTO 226,8 -> 100)."""
+    r = dict(g.get("revizyon") or {})
+    if g.get("kurumun_belirttigi_onceki_hedef") and g.get("hedef_tl"):
+        o = g["kurumun_belirttigi_onceki_hedef"]
+        r = {"yon": "YUKARI" if g["hedef_tl"] > o else "ASAGI" if g["hedef_tl"] < o else "AYNI", "onceki_hedef": o,
+             "degisim_yuzde": round((g["hedef_tl"] / o - 1) * 100, 1), "onceki_kaynak": "kurum/toplayici"}
+    elif g.get("kurumun_belirttigi_yon") in ("AYNI", "BASLATTI"):
+        r = {"yon": g["kurumun_belirttigi_yon"]}
+    if r.get("degisim_yuzde") is not None and abs(r["degisim_yuzde"]) >= SUPHELI_ESIK:
+        r["supheli"] = "buyuk fark: pay/hak duzeltmesi ya da eski kayit olabilir, teyitsiz"
+    return r
+
+
 def revizyon(k, gecmis):
     # 25.11 (paket59): kurumu ayristirilamayan kayitlar birbirleriyle kiyaslanip sahte revizyon uretiyordu
     # (20.11 OTKAR: Gedik 573 ile Ak 493 "ASAGI -%14" yazildi).
@@ -462,6 +505,9 @@ def main():
     son1 = (simdi - dt.timedelta(days=1)).date().isoformat()
     pencere = [g for g in gecmis if (g.get("tarih") or g["ilk_gorulme"][:10]) >= son7]
     pencere.sort(key=lambda g: (g.get("tarih") or "", g["ilk_gorulme"]), reverse=True)
+    for g in pencere:                       # 14.12: md ile ayni etkin revizyon json'da da (revizyon alani degismez)
+        if g.get("hedef_tl"):
+            g["revizyon_etkin"] = etkin_revizyon(g)
     out = {"uretim_utc": simdi.isoformat(), "kaynak_durumu": durum, "yeni_kayit": yeni, "kayitlar_7gun": pencere,
            "not": "Yalniz yapilandirilmis olgular; rapor metni kopyalanmaz. teyit: birincil (kurumun kendi yayini), "
                   "toplayici (hedeffiyat.com.tr), ikincil (haber). Salt veri, tavsiye degildir."}
@@ -493,14 +539,10 @@ def main():
                         ("Diğer BIST100 hedef/tavsiye (son 7 gün)", [g for g in hf if not g.get("takip_setinde")][:30])):
         L += [f"## {baslik}", "", "| Tarih | Sembol | Kurum (kademe) | Hedef TL | Tavsiye | Revizyon | Kaynak |", "|---|---|---|---|---|---|---|"]
         for g in sec:
-            r = g.get("revizyon") or {}
-            if g.get("kurumun_belirttigi_onceki_hedef") and g.get("hedef_tl"):
-                o = g["kurumun_belirttigi_onceki_hedef"]
-                r = {"yon": "YUKARI" if g["hedef_tl"] > o else "ASAGI" if g["hedef_tl"] < o else "AYNI", "onceki_hedef": o,
-                     "degisim_yuzde": round((g["hedef_tl"] / o - 1) * 100, 1)}
-            elif g.get("kurumun_belirttigi_yon") in ("AYNI", "BASLATTI"):
-                r = {"yon": g["kurumun_belirttigi_yon"]}
+            r = etkin_revizyon(g)
             rv = r.get("yon", "-") + (f" ({r['onceki_hedef']} → {r.get('degisim_yuzde')}%)" if r.get("onceki_hedef") and r.get("yon") in ("YUKARI", "ASAGI") else "")
+            if r.get("supheli"):
+                rv += " ⚠ " + r["supheli"]
             L.append(f"| {g.get('tarih') or '?'} | {','.join(g['semboller'])} | {g.get('kurum')} ({g.get('kademe') or '-'}) | "
                      f"{g['hedef_tl']} | {g.get('tavsiye') or '-'} | {rv} | {isaret.get(g['teyit'])} |")
         L.append("")

@@ -74,3 +74,8 @@ Hızlı hareket etmek ile gürültüye göre ayar yapmak arasındaki çizgi şö
 - **Kayıp alarmlar:** Webhook zaman aşımları (12–16.11'de günde 1–2 kayıt) veri setinden düşüyor. Kayıplar aynı bara çok alarm düşen yoğun anlara yığılıyorsa bu rastgele değildir. Kayıp sayısı `data/gunluk_ozet_kapsama.json` ile izlenir ve hüküm notunda yazılır.
 - **Evren küçük:** 32 hisse; plasebo havuzu aynı evrenden. Sinyal "evrendeki ortalama hisseden iyi mi" sorusunu cevaplar, "piyasadan iyi mi" sorusunu net_T3 cevaplar.
 - **Olaylar bağımsız değil:** Aynı hissede art arda gelen sinyaller var; gün kümelemesi bunu kısmen düzeltir.
+
+## Usul notu (14.12.2026, paket129; kurul W50 K5) — karar eşikleri DEĞİŞMEDİ
+1. **Bakış anı:** "Cuma ya da Cumartesi karne çalışması" ifadesi W47–W50'de Cuma 01:49, 03:49, 19:41 ve 11:14 TR kayıtlarına yol açtı; kayıtların bir kısmı Cuma seansını içerdi, bir kısmı içermedi. W51'den itibaren resmi bakış **Cuma 19:00 TR ve sonrası** ya da **Cumartesi** ilk karne çalışmasında alınır (hafta içi karne 19:40 TR). Önceki dört kayıt değiştirilmez.
+2. **Ek alanlar:** 09.12'de kayda eklenen `G` (farklı gün sayısı) ve `p_t_G1_tek_yonlu` alanları **bilgi** alanıdır; karar koşullarına (ortalama, t_kume, plasebo p, en az 10 gün) girmez. Kod karar satırını bu alanlara bakmadan üretir.
+3. **Hak kullanımı:** Fiyatlar temettü düzeltmesizdir. Taban günü ile T+3 arasında hak kullanım günü olan olaylar karnede ayrıca raporlanır (`hak_kullanimi` bölümü). Resmi bakış hesabı ve hüküm bu olayları **dışlamaz**; bayraklı sayı her bakışta bilgi olarak okunur. Dışlama ancak yeni bir ön kayıtla yapılabilir.

@@ -103,7 +103,9 @@ def main():
                            f"{o.get('azami_dusus_pct')} | {o.get('sharpe_rf0')} | {o.get('bilgi_orani_yillik', '-')} | "
                            f"{o.get('en_kotu_ay_pct')} | {o.get('cvar95_aylik_pct')} |")
     h = out["h6_backtest"]
-    L = ["# Risk raporu (quantstats)", "", out["not"], "",
+    # 14.12 (paket129; kurul W50 #24): md'de uretim zamani yoktu; 03.12 calismasi md'yi degistirmedigi icin rapor 20.11'de
+    # kalmis sanildi. Uretim zamani ve son gölge ayi artik md basinda.
+    L = ["# Risk raporu (quantstats)", "", f"Uretim {out['uretim_utc'][:16]} UTC (ayda bir, ayin 2'si 19:30 TR).", "", out["not"], "",
          "| Seri | Ay | Yillik bilesik % | Yillik oynaklik % | Azami dusus % | Sharpe (rf 0) | Bilgi orani | En kotu ay % | CVaR95 ay % |",
          "|---|---|---|---|---|---|---|---|---|",
          satir("H6 bilesik (tum, kiyas XU100)", h["tum_donem_xu100e_gore"]),

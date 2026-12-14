@@ -250,7 +250,10 @@ def fiyat_cek(kod, bas):
 
 
 # ---------------------------------------------------------------- olcum
-def olaylari_kur(alarmlar, fiyatlar, xu):
+def olaylari_kur(alarmlar, fiyatlar, xu, hk=None):
+    """hk: {sembol: [hak kullanim gunu]} (hak_kullanimi.py). 14.12 (paket129; kurul W50 K3): olay, taban gunu ile T+10 arasinda
+    hak kullanim gunu iceriyorsa "hk_tarih" ve "hk_ofset" (taban gunune gore islem gunu; 0 = taban gunu) yazilir. Bilgi; hukme girmez."""
+    hk = hk or {}
     gunler = list(xu.index)
     gun_poz = {g: i for i, g in enumerate(gunler)}
     kriz = pd.Timestamp(KRIZ)
@@ -317,6 +320,13 @@ def olaylari_kur(alarmlar, fiyatlar, xu):
                                        "alarm_fiyat": afiyat, "yahoo_dusuk": round(lo, 4), "yahoo_yuksek": round(hi, 4)})
                     r["fiyat_uyusmazligi"] = True
         r["iso_hafta"] = "%d-W%02d" % g0.isocalendar()[:2]
+        son_g = gunler[min(p0 + max(UFUK), len(gunler) - 1)]
+        for t_ in hk.get(kod, []):
+            tt = pd.Timestamp(t_)
+            if g0 <= tt <= son_g:
+                r["hk_tarih"] = t_
+                r["hk_ofset"] = sum(1 for g in gunler[p0:] if g < tt)
+                break
         seans_ici = bool(afiyat) and pd.Timestamp(s["_gun"]) == g0 and not r.get("fiyat_uyusmazligi")
         giris_duz = afiyat * (kapanis / float(df.at[g0, "HamClose"])) if seans_ici else kapanis
         peers = [k for k in sektor_uyeleri.get(SEKTOR.get(kod), []) if k != kod]
@@ -650,7 +660,9 @@ def h14_ara_bakis(olaylar, fiyatlar, xu, sim=2000):
 def h14_resmi_kayit(sonuc):
     """Cuma/Cumartesi kosumunda ISO hafta basina BIR resmi bakis kaydi (sonradan degistirilmez)."""
     simdi = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3)))
-    if simdi.weekday() not in (4, 5):
+    # 14.12 (paket129; kurul W50 K5): resmi bakis Cuma SEANS SONRASI (19:00 TR ve sonrasi; hafta ici karne 19:40 TR) ya da
+    # Cumartesi. W47-W50 kayitlari Cuma 01:49 / 03:49 / 19:41 / 11:14'te alinmisti; Cuma seansini kimi icerdi kimi icermedi.
+    if not ((simdi.weekday() == 4 and simdi.hour >= 19) or simdi.weekday() == 5):
         return None
     hafta = "%d-W%02d" % simdi.isocalendar()[:2]
     yol = "data/h14/ara_bakis.json"
@@ -738,6 +750,18 @@ def md_rapor(out):
         for k, r in out.get(anahtar, {}).items():
             a, b = r["net_T3"], r["net_T5"]
             L.append(f"| {k} | {r['olay']} | {r['sembol']} | {a.get('ort')} ({a.get('t_kume')}) | {a.get('isabet_pct')} | {b.get('ort')} ({b.get('t_kume')}) |")
+    hko = out.get("hak_kullanimi")
+    if hko:
+        L += ["", "## Hak kullanimi bayragi (temettu/bedelsiz gunu; kurul W50 K3)", "",
+              "Fiyatlar temettu duzeltmesiz (XU100 fiyat endeksiyle tutarli); hak kullanim gunu hissede sahte dusus gosterir. "
+              "Betimleyicidir: hukum kurallarina ve H14 resmi kaydina girmez. Kaynak: " + hko["kaynak"] + ".", "",
+              f"- Bayrakli olay (T+10 penceresinde): {hko['bayrakli_olay']}; V163 olaylarindan T+3 penceresinde: {hko['bayrakli_v163_T3']}",
+              "- Son bayraklilar: " + (", ".join(f"{x['sembol']} {x['sinyal']} {x['taban_gun']} (hk {x['hk_tarih']}, +{x['hk_ofset']})"
+                                                for x in hko["son_10"]) or "yok"), "",
+              "| Tur | Olay / T+3 bayrakli | Net T+3 tum (t_kume) | Net T+3 bayraksiz (t_kume) |", "|---|---|---|---|"]
+        for tur, d in hko["tur_duyarliligi"].items():
+            a_, b_ = d["net_T3_tum"], d["net_T3_bayraksiz"]
+            L.append(f"| {tur} | {d['olay_tum']} / {d['bayrakli_T3']} | {a_.get('ort')} ({a_.get('t_kume')}) | {b_.get('ort')} ({b_.get('t_kume')}) |")
     v = out["veri_butunlugu"]
     L += ["", "## Veri butunlugu", "",
           f"- Aralik {v['aralik'][0]} - {v['aralik'][1]}, {v['islem_gunu']} islem gunu; gunluk alarm medyani {v['gunluk_alarm_medyan']}, "
@@ -773,7 +797,13 @@ def main():
                 bolunme[k] = olay
         except Exception as e:
             hatalar[k] = str(e)[:120]
-    olaylar, uyusmazlik = olaylari_kur(alarmlar, fiyatlar, xu)
+    try:
+        from hak_kullanimi import hak_kullanim_gunleri
+        hk = hak_kullanim_gunleri()
+    except Exception as e:                                             # noqa: BLE001
+        print("UYARI: hak kullanimi gunleri okunamadi:", e)
+        hk = {}
+    olaylar, uyusmazlik = olaylari_kur(alarmlar, fiyatlar, xu, hk)
     turler = karne(olaylar)
     plasebo_tum = plasebo(olaylar, fiyatlar, xu)
     plasebo_v163 = plasebo(olaylar, fiyatlar, xu, filtre=lambda o: o["taban_gun"] >= V163_BASLANGIC)
@@ -790,7 +820,24 @@ def main():
         duyarlilik[tur] = {"olay_tum": len(alt), "olay_tam_gun": len(tam),
                            "net_T3_tum": ozetle(alt, "net_T3", 3), "net_T3_tam_gun": ozetle(tam, "net_T3", 3),
                            "yon_T3_tam_gun": ozetle(tam, "yon_T3", 3)}
+    # 14.12 (paket129; kurul W50 K3): HAK KULLANIMI DUYARLILIGI - betimleyici, HUKUM KURALLARINA ve H14 resmi kaydina GIRMEZ.
+    # T+3 penceresinde (ofset <= 3) hak kullanim gunu olan olaylar cikarilinca tur ortalamasi ne oluyor?
+    hk_duy = {}
+    for tur in turler:
+        alt = [o for o in olaylar if o["sinyal"] == tur]
+        temiz = [o for o in alt if not (o.get("hk_ofset") is not None and o["hk_ofset"] <= 3)]
+        if len(temiz) != len(alt):
+            hk_duy[tur] = {"olay_tum": len(alt), "bayrakli_T3": len(alt) - len(temiz),
+                           "net_T3_tum": ozetle(alt, "net_T3", 3), "net_T3_bayraksiz": ozetle(temiz, "net_T3", 3)}
+    v163 = [o for o in olaylar if str(o.get("schemaVersion") or "").startswith("v163") and o["taban_gun"] >= V163_BASLANGIC]
+    hk_ozet = {"kaynak": "data/arsiv/kap (Borsa Istanbul 'Hak Kullanimi' bildirimleri; bildirim gunu = hak kullanim gunu)",
+               "bayrakli_olay": sum(1 for o in olaylar if o.get("hk_tarih")),
+               "bayrakli_v163_T3": sum(1 for o in v163 if o.get("hk_ofset") is not None and o["hk_ofset"] <= 3),
+               "son_10": [{k: o.get(k) for k in ("sembol", "sinyal", "taban_gun", "hk_tarih", "hk_ofset", "net_T1", "net_T3")}
+                          for o in sorted((o for o in olaylar if o.get("hk_tarih")), key=lambda o: o["taban_gun"])[-10:]],
+               "tur_duyarliligi": hk_duy}
     out = {"uretim_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(), "surum": "v1",
+           "hak_kullanimi": hk_ozet,
            "parametreler": {"MALIYET_PCT": MALIYET_PCT, "KRIZ_ONCESI": KRIZ, "MIN_N": MIN_N, "REJIM_MIN_N": REJIM_MIN_N,
                             "BH_Q": BH_Q, "BOOT_B": BOOT_B, "UFUK": UFUK, "YON": YON},
            "kaynak_ozet": {"dosya": kaynak, "ham": sum(kaynak.values()), "tekrar": tekrar, "tekil": len(alarmlar)},
