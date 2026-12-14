@@ -1,0 +1,26 @@
+# TV SINYAL ARSIVI KURTARMA (11.12.2026, paket128) - yalniz elle. 02.11 yeniden yaziminda dusen Ekim sinyallerini git gecmisinden geri ekler.
+# Tekrar calistirilabilir (eklenecek bir sey yoksa dosyaya dokunmaz). Silme yapmaz.
+name: TV arsiv kurtar
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: tv-arsiv
+  cancel-in-progress: false
+jobs:
+  kurtar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python tv_arsiv_kurtar.py
+      - name: Yayinla
+        env:
+          YAYIN_AD: arsiv-kurtar-bot
+        run: bash yayinla.sh "TV arsiv kurtarma $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/arsiv/tv_alerts_2026_09.json data/arsiv/tv_alerts_2026_10.json data/arsiv/kurtarma_raporu.json
