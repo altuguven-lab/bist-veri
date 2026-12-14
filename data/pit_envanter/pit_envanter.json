@@ -1,14 +1,45 @@
 {
- "klasor_sayisi": 21,
- "pit": 10,
+ "klasor_sayisi": 24,
+ "pit": 12,
  "endeks": 3,
  "isaretli": [
-  "h_testleri",
-  "aday_sinyaller (ADAY)"
+  "h_testleri"
  ],
  "kural13_yururluk": "2026-12-11",
- "kural13_ihlal": [],
+ "kural13_ihlal": [
+  "h10d",
+  "h5"
+ ],
  "satirlar": [
+  {
+   "klasor": "a4_pit",
+   "betikler": [
+    "a4_pit.py"
+   ],
+   "evren": "PIT",
+   "deneme": 1,
+   "olumlu": {
+    "A4_PIT": "TARIHSEL_TEYIT"
+   },
+   "ilk_kayit": "2026-12-14",
+   "kural13": false,
+   "kural13_kayitlar": [],
+   "isaret": false
+  },
+  {
+   "klasor": "aday_tablosu",
+   "betikler": [
+    "aday_tablosu.py",
+    "kayit_butunluk.py"
+   ],
+   "evren": "PIT",
+   "deneme": 0,
+   "olumlu": {},
+   "ilk_kayit": "2026-12-14",
+   "kural13": false,
+   "kural13_kayitlar": [],
+   "isaret": false
+  },
   {
    "klasor": "cikis",
    "betikler": [
@@ -17,8 +48,9 @@
    "evren": "ENDEKS",
    "deneme": 0,
    "olumlu": {},
-   "ilk_kayit": "2026-12-11",
+   "ilk_kayit": "2026-12-14",
    "kural13": false,
+   "kural13_kayitlar": [],
    "isaret": false
   },
   {
@@ -32,8 +64,9 @@
    "olumlu": {
     "H10c": "GECTI"
    },
-   "ilk_kayit": "2026-12-11",
+   "ilk_kayit": "2026-12-14",
    "kural13": false,
+   "kural13_kayitlar": [],
    "isaret": false
   },
   {
@@ -46,8 +79,11 @@
    "evren": "PIT",
    "deneme": 0,
    "olumlu": {},
-   "ilk_kayit": "2026-12-11",
-   "kural13": false,
+   "ilk_kayit": "2026-12-14",
+   "kural13": true,
+   "kural13_kayitlar": [
+    "#1"
+   ],
    "isaret": false
   },
   {
@@ -58,8 +94,9 @@
    "evren": "PIT",
    "deneme": 1,
    "olumlu": {},
-   "ilk_kayit": "2026-12-11",
+   "ilk_kayit": "2026-12-14",
    "kural13": false,
+   "kural13_kayitlar": [],
    "isaret": false
   },
   {
@@ -70,8 +107,22 @@
    "evren": "ENDEKS",
    "deneme": 1,
    "olumlu": {},
-   "ilk_kayit": "2026-12-11",
+   "ilk_kayit": "2026-12-14",
    "kural13": false,
+   "kural13_kayitlar": [],
+   "isaret": false
+  },
+  {
+   "klasor": "h2_ileri",
+   "betikler": [
+    "h2_ileri.py"
+   ],
+   "evren": "ILERI",
+   "deneme": 0,
+   "olumlu": {},
+   "ilk_kayit": "2026-12-14",
+   "kural13": false,
+   "kural13_kayitlar": [],
    "isaret": false
   },
   {
@@ -83,8 +134,9 @@
    "evren": "BUGUNKU_LISTE",
    "deneme": 1,
    "olumlu": {},
-   "ilk_kayit": "2026-12-11",
+   "ilk_kayit": "2026-12-14",
    "kural13": false,
+   "kural13_kayitlar": [],
    "isaret": false
   },
   {
@@ -95,8 +147,9 @@
    "evren": "BUGUNKU_LISTE",
    "deneme": 2,
    "olumlu": {},
-   "ilk_kayit": "2026-12-11",
+   "ilk_kayit": "2026-12-14",
    "kural13": false,
+   "kural13_kayitlar": [],
    "isaret": false
   },
   {
@@ -107,13 +160,18 @@
    "evren": "BUGUNKU_LISTE",
    "deneme": 0,
    "olumlu": {},
-   "ilk_kayit": "2026-12-11",
-   "kural13": false,
+   "ilk_kayit": "2026-12-14",
+   "kural13": true,
+   "kural13_kayitlar": [
+    "#45",
+    "#46"
+   ],
    "isaret": false
   },
   {
    "klasor": "h6",
    "betikler": [
+    "aday_tablosu.py",
     "analist_hedef_arsiv.py",
     "bist100_tarama.py",
     "h6_capraz_alphalens.py",
@@ -121,11 +179,12 @@
     "h6_golge.py",
     "risk_raporu.py"
    ],
-   "evren": "BUGUNKU_LISTE",
+   "evren": "BUGUNKU_LISTE+PIT",
    "deneme": 1,
    "olumlu": {},
-   "ilk_kayit": "2026-12-11",
+   "ilk_kayit": "2026-12-14",
    "kural13": false,
+   "kural13_kayitlar": [],
    "isaret": false
   },
   {
@@ -136,8 +195,9 @@
    "evren": "ENDEKS",
    "deneme": 1,
    "olumlu": {},
-   "ilk_kayit": "2026-12-11",
+   "ilk_kayit": "2026-12-14",
    "kural13": false,
+   "kural13_kayitlar": [],
    "isaret": false
   },
   {
@@ -148,8 +208,9 @@
    "evren": "BUGUNKU_LISTE",
    "deneme": 15,
    "olumlu": {},
-   "ilk_kayit": "2026-12-11",
+   "ilk_kayit": "2026-12-14",
    "kural13": false,
+   "kural13_kayitlar": [],
    "isaret": false
   },
   {
@@ -160,8 +221,9 @@
    "evren": "PIT",
    "deneme": 3,
    "olumlu": {},
-   "ilk_kayit": "2026-12-11",
+   "ilk_kayit": "2026-12-14",
    "kural13": false,
+   "kural13_kayitlar": [],
    "isaret": false
   },
   {
@@ -174,8 +236,10 @@
    "olumlu": {
     "H2": "ZAYIF"
    },
-   "ilk_kayit": "2026-12-11",
+   "ilk_kayit": "2026-12-14",
    "kural13": false,
+   "kural13_kayitlar": [],
+   "pit_tekrari": "H2_ILERI=BEKLIYOR",
    "isaret": true
   },
   {
@@ -189,8 +253,9 @@
    "evren": "PIT",
    "deneme": 9,
    "olumlu": {},
-   "ilk_kayit": "2026-12-11",
+   "ilk_kayit": "2026-12-14",
    "kural13": false,
+   "kural13_kayitlar": [],
    "isaret": false
   },
   {
@@ -202,8 +267,9 @@
    "evren": "BUGUNKU_LISTE",
    "deneme": 0,
    "olumlu": {},
-   "ilk_kayit": "2026-12-11",
+   "ilk_kayit": "2026-12-14",
    "kural13": false,
+   "kural13_kayitlar": [],
    "isaret": false
   },
   {
@@ -216,8 +282,9 @@
    "olumlu": {
     "R1": "GECTI"
    },
-   "ilk_kayit": "2026-12-11",
+   "ilk_kayit": "2026-12-14",
    "kural13": false,
+   "kural13_kayitlar": [],
    "isaret": false
   },
   {
@@ -228,8 +295,9 @@
    "evren": "PIT",
    "deneme": 1,
    "olumlu": {},
-   "ilk_kayit": "2026-12-11",
+   "ilk_kayit": "2026-12-14",
    "kural13": false,
+   "kural13_kayitlar": [],
    "isaret": false
   },
   {
@@ -240,8 +308,9 @@
    "evren": "PIT",
    "deneme": 1,
    "olumlu": {},
-   "ilk_kayit": "2026-12-11",
+   "ilk_kayit": "2026-12-14",
    "kural13": false,
+   "kural13_kayitlar": [],
    "isaret": false
   },
   {
@@ -252,8 +321,9 @@
    "evren": "PIT",
    "deneme": 10,
    "olumlu": {},
-   "ilk_kayit": "2026-12-11",
+   "ilk_kayit": "2026-12-14",
    "kural13": false,
+   "kural13_kayitlar": [],
    "isaret": false
   },
   {
@@ -264,8 +334,9 @@
    "evren": "PIT",
    "deneme": 2,
    "olumlu": {},
-   "ilk_kayit": "2026-12-11",
+   "ilk_kayit": "2026-12-14",
    "kural13": false,
+   "kural13_kayitlar": [],
    "isaret": false
   },
   {
@@ -278,8 +349,9 @@
    "olumlu": {
     "A4": "risk adayi (kuyruk kaybi iyilesmesi; data/aday_sinyaller)"
    },
-   "isaret": true,
-   "not": "A1-A4 tarihsel kesif sabit 32 hisseyle; ileri olcum ayni evrenle (ileri donemde yanlilik yok, sonuc buyuk hisselere ozgu)"
+   "pit_tekrari": "TARIHSEL_TEYIT",
+   "isaret": false,
+   "not": "A1-A4 tarihsel kesif sabit 32 hisseyle; ileri olcum ayni evrenle (ileri donemde yanlilik yok, sonuc buyuk hisselere ozgu); PIT tekrari A4_PIT=TARIHSEL_TEYIT"
   }
  ],
  "sagkalim_olcegi": {
