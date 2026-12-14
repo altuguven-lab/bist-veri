@@ -1,11 +1,12 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-14 09:03 TR · durum SECILEN_YOK · seçilen 0 · yeni 0 · hata 0
+Üretim: 2026-12-14 12:57 TR · durum OK · seçilen 1 · yeni 1 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 14.12.2026 08:51:51 | DUNYH,EYGYO,OZSUB,SAHOL,THYAO | [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710776) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 11.12.2026 20:28:20 | ALTNY | [Sermaye Artırımından Elde Edilecek - Edilen Fonun ](https://www.kap.org.tr/tr/Bildirim/1710719) | tur=bedelli_sermaye_artirimi · Sermaye Piyasası Kurulu'nun VII-128.1 Sayılı Pay Tebliği'nin 33'ncü maddesi uyarınca; sermaye artırımından elde edilen fonun kullanım yerlerine ilişkin rapor ekte kamuoyu ve yatırımcılarımı | OK |
 | 11.12.2026 19:00:32 | TKNSA,SAHOL | [Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bi](https://www.kap.org.tr/tr/Bildirim/1710701) | tur=bedelli_sermaye_artirimi · 27 Kasım 2026 tarihli özel durum açıklamamızla kamuya duyurulan tahsisli sermaye artırımına ilişkin ihraç belgesinin onaylanması amacıyla, 11 Aralık 2026 tarihinde Sermaye Piyasası Kurulu'n | OK |
 | 11.12.2026 18:08:16 | TRALT | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710647) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
@@ -65,4 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 07.12.2026 14:40:21 | BINHO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1707453) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 07.12.2026 14:14:42 | TSK,TSKB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1707437) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 07.12.2026 10:23:13 | TKFEN | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1707143) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 07.12.2026 09:07:45 | OYAKC,SUMAS | [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1707082) | tur=kar_payi · OYAKC.E Pay Başına Brüt Temettü: 0,5 TL Teorik Fiyat: 17,34 TL (Teorik fiyat, fiyat adımına yuvarlanmamıştır.) SUMAS.E Pay Başına Brüt Temettü: 2,1688837 TL Teorik Fiyat: 149,831 TL (Teorik fiyat, fiyat ad | OK |
