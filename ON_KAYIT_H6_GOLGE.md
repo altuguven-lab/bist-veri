@@ -48,7 +48,7 @@ Son ayın getirisi Ekim 2027 sonunda oluşur; hüküm ondan sonraki ilk çalış
 ## Notlar
 - **11.12.2026 (paket119, hesap hatası düzeltmesi):** Bitiş günü "oluşum gününden sonraki ilk ay sonu" alınıyordu. Kasım listesi 27.11'de donduruldu (veri sağlayıcısı 30.11'i geç verdi); bu yüzden Kasım oluşumunun bitişi 30.11 oldu ve **1 seanslık** dönem tamamlanmış ay sayıldı (`tamamlanan_ay: 2`). Düzeltme: bitiş = oluşum ayından sonraki takvim ayının son işlem günü. Kasım oluşumu Aralık sonunda tamamlanır. Dondurulmuş listeler, tanım ve eşikler değişmedi. Kasım listesinin 30.11 yerine 27.11 kapanışıyla oluşturulmuş olması kayıtta kalır.
 
-## Değişiklik 2 — TASLAK 14.12.2026 (kurul W50 K4; Altuğ "TASLAK 14.12.2026" ifadesini "ONAYLANDI GG.AA.YYYY" yapınca yürürlüğe girer)
+## Değişiklik 2 — ONAYLANDI 14.12.2026 (kurul W50 K4; Altuğ "TASLAK 14.12.2026" ifadesini "ONAYLANDI GG.AA.YYYY" yapınca yürürlüğe girer)
 **Bulgu.** Ekim oluşumunun ilk ay sonucu her çalışmada fiyat verisinden yeniden hesaplanıyordu. 11.12'de değerler değişti: G1 net +0,191 → −0,537, G2 +2,127 → +1,238, G3 +2,164 → +1,829, evren +0,742 → +0,507. Listeler değişmedi (dondurma kuralı sağlam). Değişiklik yfinance verisinden geliyor: 11.12'de 5 sembol (YEOTK, TSPOR, TUREX, CLEBI, KONTR) fiyat panelinden düştü ve G1'in kendi getirisi (brüt 1,183 → 0,220) değişti, oysa G1 listesinde bu 5 sembol yok.
 **Bağımsız kontrol.** Depodaki nokta-zaman günlük kapanış arşivi (`data/arsiv/gunluk`, kapanış günü yazılan ham kapanışlar) 30.10 → 30.11 için G1 brüt **1,183** ve G2 brüt **3,119** veriyor: 07.12'ye kadarki kayıtla birebir aynı. G3 2,595 ve evren 0,663 (KONTR arşivde yok).
 **Kural.**
