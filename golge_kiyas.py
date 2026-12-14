@@ -103,6 +103,29 @@ def risk_tel(s):
         return None
 
 
+def yeniden_kurulum_gunleri(golge):
+    """14.12 (paket132; dis inceleme P0-1): gölge alarmin seans icinde YENIDEN KURULDUGU (sembol, gun) ciftleri, veriden.
+    Pine telemetri sayaclari (acil/poz ham-gonderilen-sonen) seans basinda sifirlanir ve alarm yeniden kurulunca script o gunun
+    TARIHSEL barlarini yeniden hesaplar; bu barlarda alert() gonderilmez ama _tPozGon/_tAcilGon sayaci artar (V163.3 satir ~2848).
+    Isaretler: (a) ayni gun icinde bir sayacin azalmasi (yeni ornek), (b) manuel_poz girdisinin bir onceki kayda gore degismesi
+    (girdi yalniz alarm yeniden kurularak degisir). Donus: {(sembol, gun): neden}."""
+    out, son_mp = {}, {}
+    for k in sorted(golge, key=lambda x: str(x.get("zaman_utc", ""))):
+        sm, g = k.get("sembol"), _gun(k)
+        if not sm or not g:
+            continue
+        mp = k.get("manuel_poz")
+        if sm in son_mp and mp is not None and son_mp[sm][0] is not None and str(mp) != str(son_mp[sm][0]):
+            out.setdefault((sm, g), f"manuel_poz {son_mp[sm][0]} -> {mp}")
+        t = risk_tel(k.get("risk_tel"))
+        if t and sm in son_mp and son_mp[sm][1] == g and son_mp[sm][2]:
+            o = son_mp[sm][2]
+            if any(a < b for a, b in zip(t["acil"][:3] + t["poz"][:3], o["acil"][:3] + o["poz"][:3])):
+                out.setdefault((sm, g), "seans ici sayac azaldi (yeni alarm ornegi)")
+        son_mp[sm] = (mp if mp is not None else (son_mp.get(sm) or (None,))[0], g, t or (son_mp.get(sm) or (None, None, None))[2])
+    return out
+
+
 def islem_gunleri(bas, son, tatiller=()):
     from datetime import date, timedelta
     g, s_, out = date.fromisoformat(bas), date.fromisoformat(son), []
@@ -210,6 +233,7 @@ def kiyasla(canli, golge, ilk_commit=None, semboller=None, tatiller=(), son_gun=
     tel = {"acil_ham": 0, "acil_gon": 0, "acil_sonen": 0, "acil_bekleyen": 0, "poz_ham": 0, "poz_gon": 0, "poz_sonen": 0,
            "poz_bekleyen": 0, "gercek_kayip": 0, "gercek_bekleyen": 0, "telemetrisiz_seans": 0}
     teslim_eksik = []
+    kurulum = yeniden_kurulum_gunleri(golge)
     tek_oz = {}                                  # paket94: ayni GUNLUK_OZET tekrar gelirse (sembol, seans) basina en gec kabul edilen
     for k in golge:
         if k.get("sinyal") == "GUNLUK_OZET" and (k.get("sembol"), _gun(k)) in ortak:
@@ -234,7 +258,8 @@ def kiyasla(canli, golge, ilk_commit=None, semboller=None, tatiller=(), son_gun=
             ulasan = len({x.get("eventId") for x in gk_ if x.get("sinyal") == sinyal and (x.get("sembol"), _gun(x)) == anahtar})
             if ulasan != t[ad][1]:                 # paket94: iki yonlu (eksik ve fazla teslim)
                 teslim_eksik.append({"sembol": anahtar[0], "gun": anahtar[1], "sinyal": sinyal, "yon": "EKSIK" if ulasan < t[ad][1] else "FAZLA",
-                                     "pine_gonderdi": t[ad][1], "arsive_ulasan": ulasan})
+                                     "pine_gonderdi": t[ad][1], "arsive_ulasan": ulasan,
+                                     **({"yeniden_kurulum": kurulum[anahtar]} if anahtar in kurulum else {})})
     risk_gecikme = []
     for k in gk_:
         alan = {"ACIL_CIK": "acil_ilk_utc", "POZ_AZALT": "poz_ilk_utc"}.get(k.get("sinyal"))
@@ -265,8 +290,12 @@ def kiyasla(canli, golge, ilk_commit=None, semboller=None, tatiller=(), son_gun=
         "ortak_ayni_set_orani": round(ayni / len(ob), 3) if ob else None,
         "yalniz_golge_bar": len(set(G) - set(C)), "yalniz_canli_bar": len(set(C) - set(G)),
         "risk": risk, "telemetri": tel, "teslim_eksik": teslim_eksik,
-        "teslim_eksik_sayi": sum(1 for x in teslim_eksik if x["yon"] == "EKSIK"),
-        "teslim_fazla_sayi": sum(1 for x in teslim_eksik if x["yon"] == "FAZLA"),
+        # 14.12 (paket132): alarmin yeniden kuruldugu seanslardaki farklar ayri sayilir (telemetri tarihsel barlari da sayar);
+        # T4b olcutu bu seanslar disinda uygulanir. Bu seanslar ayrica kanit ister: TradingView alarm gunlugu (bkz. GECIS notu).
+        "teslim_eksik_sayi": sum(1 for x in teslim_eksik if x["yon"] == "EKSIK" and not x.get("yeniden_kurulum")),
+        "teslim_fazla_sayi": sum(1 for x in teslim_eksik if x["yon"] == "FAZLA" and not x.get("yeniden_kurulum")),
+        "teslim_kurulum_seansi": [x for x in teslim_eksik if x.get("yeniden_kurulum")],
+        "yeniden_kurulum": {f"{a}|{b}": v for (a, b), v in sorted(kurulum.items())},
         "risk_gecikme_dk_medyan": med(risk_gecikme),
         "rejim0_farkli": sum(1 for k in gk_ if k.get("rejim0") not in (None, "", "NaN") and k.get("rejim0") != k.get("rejim")),
         "ek_alan_eksik": eksik_alan,
@@ -357,7 +386,10 @@ def md(s):
          f"- Risk telemetrisi: ACIL ham {t['acil_ham']} / gonderilen {t['acil_gon']} / gonderilmeden sonen {t['acil_sonen']}; "
          f"POZ ham {t['poz_ham']} / {t['poz_gon']} / {t['poz_sonen']}; seans sonunda bekleyen ACIL {t['acil_bekleyen']}, POZ {t['poz_bekleyen']}; "
          f"gercek pozisyonda kayip {t['gercek_kayip']}, bekleyen {t['gercek_bekleyen']} (T4a); telemetrisiz seans {t['telemetrisiz_seans']}",
-         f"- Teslim farki (T4b): eksik {s['teslim_eksik_sayi']} (Pine gonderdi, arsivde yok), fazla {s['teslim_fazla_sayi']} (arsivde Pine sayisindan fazla tekil olay)",
+         f"- Teslim farki (T4b): eksik {s['teslim_eksik_sayi']} (Pine gonderdi, arsivde yok), fazla {s['teslim_fazla_sayi']} (arsivde Pine sayisindan fazla tekil olay)"
+         + (f"; alarmin yeniden kuruldugu seanslarda ayrica {len(s.get('teslim_kurulum_seansi') or [])} fark (telemetri tarihsel barlari da sayar; T4b disi, "
+            + ", ".join(f"{x['sembol']} {x['gun']} {x['sinyal']} ({x['yeniden_kurulum']})" for x in s.get('teslim_kurulum_seansi') or []) + ")"
+            if s.get("teslim_kurulum_seansi") else ""),
          f"- Teyitli risk baslangicindan (bar kapanisi) alarm barina medyan: {s['risk_gecikme_dk_medyan']} dk ({s['risk_gecikme_olculen']} olay)",
          f"- Bar kapanisi -> kopru kabul medyan {s['gecikme_medyan_sn']} sn ({s['kopru_gecikme_olculen']} kayit) (T5a)",
          f"- Kopru -> GitHub kalici yazim medyan {s['kalici_yazim_medyan_sn']} sn; eslesen {s['kalici_yazim_eslesen']} / beklenen {s['kalici_yazim_beklenen']} (T5b)", "",

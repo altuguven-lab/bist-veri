@@ -54,12 +54,32 @@ def test_alarm_bilesenleri_tasima_giris_sayilmaz():
     assert g == {"TOASO"} and r == {"ASELS"} and o == {"X"}
 
 
-def test_spk_ileriye_bakis_veri_eksik(tmp_path, monkeypatch):
-    f = tmp_path / "s.json"
-    f.write_text(json.dumps({"tarih": "2026-12-20", "gercek_para_haric": ["X"]}))
-    monkeypatch.setattr(A, "SPK_YOL", str(f))
-    k, _, eksik = A.spk_haric("2026-12-10")
-    assert not k and eksik and "ileriye" in eksik[0]
+def test_spk_nokta_zaman(monkeypatch):
+    # 14.12 (paket132): seanstan SONRA yayimlanan bulten gecmis gunun listesine sizmaz
+    import spk_suzgec
+    b = [{"bulten_no": "2026/88", "tarih": "2026-12-05", "karar_kodlari": {"suc_duyurusu": ["YYY"]}},
+         {"bulten_no": "2026/91", "tarih": "2026-12-20", "karar_kodlari": {"suc_duyurusu": ["XXX"]}}]
+    monkeypatch.setattr(spk_suzgec, "bulten_kayitlari", lambda: b)
+    k, bilgi, eksik = A.spk_haric("2026-12-10")
+    assert "YYY" in k and "XXX" not in k and not eksik and bilgi["son_bulten_tarihi"] == "2026-12-05"
+    k, _, _ = A.spk_haric("2026-12-21")
+    assert "XXX" in k
+
+
+def test_yayin_durumu_gec_yayin():
+    assert A.yayin_durumu({"gun": "2026-12-11", "uretim_utc": "2026-12-12T08:56"}) == "ZAMANINDA"     # Cumartesi, Pazartesi acilisindan once
+    assert A.yayin_durumu({"gun": "2026-12-11", "uretim_utc": "2026-12-14T07:30"}) == "GEC_YAYIN"
+    assert A.yayin_durumu({"gun": "2026-12-11", "yayin": "ZAMANINDA"}) == "ZAMANINDA"
+
+
+def test_onay_yalniz_durum_satiri(tmp_path):
+    p = tmp_path / "o.md"
+    p.write_text('# x\n\n**Durum: TASLAK 11.12.2026** — Altuğ "ONAYLANDI 11.12.2026" ifadesini ... yapinca\n', encoding="utf-8")
+    assert A.onay_tarihi(str(p)) is None
+    p.write_text("# x\n\n**Durum: ONAYLANDI 12.12.2026** — ...\n", encoding="utf-8")
+    assert A.onay_tarihi(str(p)) == "2026-12-12"
+    p.write_text("# x\n\n**Durum:** ONAYLANDI 13.12.2026. ...\n", encoding="utf-8")
+    assert A.onay_tarihi(str(p)) == "2026-12-13"
 
 
 def test_gerceklesebilir_olcum_ertesi_acilis():
@@ -90,3 +110,21 @@ def test_nw_ve_bootstrap():
 def test_onaysiz(tmp_path, monkeypatch):
     monkeypatch.setattr(A, "ON_KAYIT", str(tmp_path / "yok.md"))
     assert A.main() == 0
+
+
+def test_kombinasyon_aday_bazinda_ve_olculemeyen_gun():
+    # 14.12 (paket132): ayni gundeki F+T+A ve F+T adaylari ayri gruplara; tum adaylari dislanan gun "olculemeyen" sayilir
+    s = _seri(n=40)
+    gunler = list(s)
+    sektor = {k: "S" for k in s[gunler[0]]}
+    satir = [{"kod": k, "neden": [], "C": 0, "kombinasyon": "F+T+A" if k == "K00" else "F+T"} for k in s[gunler[0]]]
+    del s[gunler[30]]["K05"]                                           # gun 20'nin T+10 fiyati yok -> tek aday dislanir
+    kay = {gunler[20]: {"gun": gunler[20], "arastir": ["K05"], "satirlar": satir, "durum": "TAMAM"},
+           gunler[22]: {"gun": gunler[22], "arastir": ["K00", "K01"], "satirlar": satir, "durum": "TAMAM"}}
+    say = {}
+    out = A.olc(kay, s, sektor, sayac=say)
+    assert say["adayli"] == 2 and say["olgun"] == 2 and say["olculemeyen"] == 1 and len(out) == 1
+    oz = A.ozet_kur(kay, out, None, None, A.dt.datetime(2026, 12, 14), say)
+    r = out[0]["aday_fark"]
+    assert abs(oz["kombinasyon"]["F+T+A"]["ort"] - round(r["K00"], 3)) < 1e-3
+    assert abs(oz["kombinasyon"]["F+T"]["ort"] - round(r["K01"], 3)) < 1e-3

@@ -45,6 +45,22 @@ def kayit_say(denemeler):
     return n, son
 
 
+def durum_onay_tarihi(yol):
+    """14.12 (paket132; dis inceleme): on kayit onayi YALNIZ 'Durum' satirindan okunur: satir basi '**Durum: ONAYLANDI GG.AA.YYYY**'
+    ya da '**Durum:** ONAYLANDI GG.AA.YYYY'. Belgenin baska yerindeki (ör. onay talimati icindeki) 'ONAYLANDI <tarih>' sayilmaz.
+    Donus: 'YYYY-MM-DD' ya da None."""
+    import re as _re
+    try:
+        metin = open(yol, encoding="utf-8").read()
+    except Exception:                                                  # noqa: BLE001
+        return None
+    for satir in metin.splitlines():
+        if satir.startswith("**Durum"):
+            m = _re.match(r"\*\*Durum:\s*(?:\*\*\s*)?ONAYLANDI\s+(\d{2})\.(\d{2})\.(\d{4})", satir)
+            return f"{m.group(3)}-{m.group(2)}-{m.group(1)}" if m else None
+    return None
+
+
 def evren_bilgisi(tur, uyelik_dosyasi="data/arsiv/endeks_uyelik_geri/bist100.json", veri_kesim_tarihi=None):
     """11.12 (paket120; kurul P1, kural 13): deneme kaydina yazilacak evren kimligi.
     tur: PIT | ENDEKS | ILERI (her gun o gunun listesiyle ileri olcum; tanim geregi nokta-zaman) | BUGUNKU_LISTE | SABIT_EVREN. PIT ise uyelik dosyasinin sha256'si (ilk 16) yazilir."""

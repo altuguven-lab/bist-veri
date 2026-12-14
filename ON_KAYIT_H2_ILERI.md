@@ -1,6 +1,6 @@
 # Ön kayıt: H2 ileri dönem teyidi (H2_ILERI)
 
-**Durum: TASLAK 11.12.2026** — Altuğ "ONAYLANDI 11.12.2026" ifadesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Betik (`h2_ileri.py`) onaysız çalışmaz.
+**Durum: TASLAK 14.12.2026** — Onay için yalnız bu satırın başındaki TASLAK kelimesini ONAYLANDI yapıp commit et (tarih aynı kalabilir). Betik (`h2_ileri.py`) yalnız bu satırı okur; onaysız çalışmaz.
 
 Hazırlayan: Claude, 11.12.2026 (paket128). Dayanak: `ON_KAYIT_H1_H3.md` H2 ("GEÇTİ alırsa bile sonraki 60 işlem gününde teyit zorunlu") ve kural 13 (PIT envanterinde H2 ZAYIF işaretli). Gözlem amaçlıdır, tavsiye değildir.
 
@@ -26,3 +26,8 @@ H2 hisse evreni seçmez: her olay, o gün canlı çalışan alarmın kendisidir 
 ## Sonucun kullanımı
 - **GEÇTİ:** "AL türü alarmda kapanışa kadar bekle" bir **uygulama notu** olarak brifinge girer. Pine, alarm ve Telegram değişmez (dondurma, kural 7).
 - **ZAYIF / ELENDİ:** H2 kapanır; giriş zamanlaması için bir kural yazılmaz. PIT envanterindeki işaret kalkar.
+
+## Not (14.12.2026, paket132; dış inceleme) — onay ve pencere adları
+- 14.12'deki ilk ara rapor, onay denetiminin belgenin herhangi bir yerindeki "ONAYLANDI <tarih>" ifadesini kabul etmesi yüzünden üretildi; Durum satırı TASLAK'tı. Denetim artık yalnız Durum satırını okur. O ara rapor ve deneme kaydındaki BEKLIYOR satırı yerinde kalır (yalnız ekleme kuralı); hüküm etkisi yoktur.
+- Pencere iki parçadır ve ikisi ayrıca raporlanır: **28.10–11.12 tarihsel tekrar** (ön kayıt yazıldığında veri vardı ama bakılmamıştı; görülmemiş veri, ama gerçek ileri dönem değil) ve **12.12–21.01 ileri dönem**. Hüküm tanımı değişmez (tüm pencere).
+- Arşiv kapsamı: girdi dosyasının parmak izi ve aylık olay sayısı her raporda yazılır; 14.12 arşiv kurtarmasından (Ekim'e 929 sinyal) önce ve sonra sonuç değişirse kapsam farkı izlenebilir. Kurtarma ileri pencereyi (28.10 sonrası) etkilemez.

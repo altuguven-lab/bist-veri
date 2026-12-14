@@ -65,3 +65,10 @@ Getiri bu ölçütlerde **yoktur**. Gölge dönemindeki getiri farkı hiçbir ka
 
 ## Değişiklik (11.12.2026) — açıklanmış gölge eksiği
 PGSUS gölge alarmı 10.12'de durdu, 11.12 15:55 TSI'de yeniden kuruldu. Altuğ'un kararı (seçenek a): sayım sıfırlanmaz; 10.12 ve 11.12 `config/golge_kurulum.yml` `istisnalar` listesine gerekçesiyle yazıldı. T1'deki "gölge eksik = 0" ölçütü "açıklanmamış gölge eksik = 0" olarak okunur; istisna yalnız gerekçesi yazılı (sembol, gün) çiftini açıklar. İstisna günü **tam seans sayılmaz**, 8 seans hedefine katkı vermez; ham "gölge eksik" sayısı raporda görünmeye devam eder.
+
+## Not (14.12.2026, paket132) — T4b ve alarmın yeniden kurulduğu seanslar
+11.12'de TRMET ve TRALT için Pine telemetrisi birer POZ_AZALT "gönderildi" dedi, arşivde karşılıkları yok. Veri iki alarmın da o gün `manuel_poz` 0 → 1 ile **yeniden kurulduğunu** gösteriyor (11.12 öğleden sonra; TRALT'ta seans içi sayaç 12:30'daki kayıtta "sönen 1" iken 15:11'de 0'a döndü, yani yeni örnek). V163.3'te `_tPozGon += 1` (ve `_tAcilGon`) satırı `barstate.isrealtime` koşulu taşımıyor: yeni kurulan alarm o günün geçmiş barlarını yeniden hesaplarken, `manuel_poz=1` ile oluşan geçmiş POZ_AZALT koşulu sayacı artırır ama geçmiş barda `alert()` hiçbir şey göndermez. Bu yüzden fark büyük olasılıkla teslim kaybı değil, sayaç yapaylığıdır.
+- `golge_kiyas.py` yeniden kurulum seanslarını veriden tespit eder (manuel_poz değişimi ya da seans içi sayaç azalması) ve bu seanslardaki farkı T4b sayımına katmaz; raporda ayrıca listeler.
+- **Kesin kapanış için kanıt:** TradingView alarm günlüğünde TRMET ve TRALT'ın 11.12 POZ_AZALT tetiklemesi **yoksa** açıklama doğrulanmış olur. Varsa (gönderim kaydı varsa) kayıp gerçektir; Worker kabul ve GitHub yazım adımları ayrıca eşleştirilir.
+- **Pine önerisi (V163.3 sonraki sürüm, geçişten önce):** telemetri sayaçları yalnız `barstate.isrealtime` iken artsın. Sinyal mantığı değişmez.
+- Kabul için ek koşul (dış inceleme 14.12): gölgede gerçekten tetiklenmiş en az bir ACIL_CIK örneğinin uçtan uca (Pine → Worker → GitHub) eşleşmesi görülmeden T4 "geçti" sayılmaz.

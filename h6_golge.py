@@ -28,10 +28,10 @@ def degisiklik2_onayli(yol=ON_KAYIT):
     """ON_KAYIT_H6_GOLGE.md 'Degisiklik 2' satirinda ONAYLANDI GG.AA.YYYY varsa True."""
     import re
     try:
-        m = re.search(r"Değişiklik 2[^\n]*", open(yol, encoding="utf-8").read())
+        m = re.search(r"^## Değişiklik 2 — ONAYLANDI \d{2}\.\d{2}\.\d{4}", open(yol, encoding="utf-8").read(), re.M)
     except Exception:                                                  # noqa: BLE001
         return False
-    return bool(m and re.search(r"ONAYLANDI\s+\d{2}\.\d{2}\.\d{4}", m.group(0)))
+    return bool(m)          # 14.12 (paket132): yalniz baslik satirinin BASI; talimat metnindeki ornek sayilmaz
 
 
 def arsiv_getiri(semboller, g0, g1):

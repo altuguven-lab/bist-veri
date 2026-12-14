@@ -45,18 +45,40 @@ RS_GUN, H, MALIYET, ILK_N, DILIM = 20, 10, 0.25, 3, 0.20
 SIM, TOHUM, BOOT = 1000, 20261211, 2000
 MIN_GUN_HUKUM = 60
 MIN_OZET_KAPSAMA = 20          # canli GUNLUK_OZET gonderen sembol sayisi (32 kurulu); altinda alarm verisi eksik sayilir
-SPK_MAKS_GECIKME_GUN = 3       # SPK snapshot'i seanstan bu kadar takvim gunu sonrasina kadar kabul (daha gec = ileriye bakis)
+
+
+def d1_acilis_utc(gun):
+    """Seans gununden sonraki ilk islem gununun pay piyasasi acilisi (10:00 TR = 07:00 UTC), 'YYYY-MM-DDTHH:MM'."""
+    try:
+        from golge_kiyas import sonraki_islem_gunu, tatil_kumesi
+        d1 = sonraki_islem_gunu(gun, tatil_kumesi())
+    except Exception:                                                  # noqa: BLE001
+        d = dt.date.fromisoformat(gun) + dt.timedelta(days=1)
+        while d.weekday() >= 5:
+            d += dt.timedelta(days=1)
+        d1 = d.isoformat()
+    return f"{d1}T07:00"
+
+
+def yayin_durumu(k):
+    """14.12 (paket132; dis inceleme): kayit d+1 acilisindan ONCE yazildiysa ZAMANINDA, sonra yazildiysa GEC_YAYIN.
+    GEC_YAYIN gunleri gerceklesebilir (d+1 acilis) olcume girmez; ayrica sayilir. Eski kayitlarda uretim_utc'den turetilir."""
+    if k.get("yayin"):
+        return k["yayin"]
+    u = k.get("uretim_utc")
+    if not u or not k.get("gun"):
+        return "BILINMIYOR"
+    return "ZAMANINDA" if u[:16] < d1_acilis_utc(k["gun"]) else "GEC_YAYIN"
 
 
 def onayli(yol=None):
-    yol = yol or ON_KAYIT
-    return os.path.exists(yol) and re.search(r"ONAYLANDI\s+\d{2}\.\d{2}\.\d{4}", open(yol, encoding="utf-8").read()) is not None
+    return onay_tarihi(yol) is not None
 
 
 def onay_tarihi(yol=None):
-    yol = yol or ON_KAYIT
-    m = re.search(r"ONAYLANDI\s+(\d{2})\.(\d{2})\.(\d{4})", open(yol, encoding="utf-8").read()) if os.path.exists(yol) else None
-    return f"{m.group(3)}-{m.group(2)}-{m.group(1)}" if m else None
+    """14.12 (paket132): yalniz Durum satiri (arastirma_defteri.durum_onay_tarihi)."""
+    from arastirma_defteri import durum_onay_tarihi
+    return durum_onay_tarihi(yol or ON_KAYIT)
 
 
 def ceyrek(g):
@@ -142,20 +164,24 @@ def temel_kume(gun):
 
 
 def spk_haric(gun):
+    """14.12 (paket132; dis inceleme): NOKTA-ZAMAN. Eskiden kurum taramasinin yazdigi guncel suzgec.json okunuyor ve seanstan
+    3 gun sonrasina kadar uretilmis snapshot kabul ediliyordu (sonraki bultenler gecmis listeye sizabilirdi). Artik suzgec
+    spk_suzgec.hesapla(bugun=seans gunu) ile YENIDEN hesaplanir: yalniz tarihi <= seans gunu olan bultenler (ayni aksam
+    yayimlanan bulten liste aksam yayimlandigi icin bilinir sayilir). Bulten arsivinin parmak izi kayda yazilir."""
     try:
-        d = json.load(open(SPK_YOL, encoding="utf-8"))
-    except Exception:                                                  # noqa: BLE001
-        return set(), {}, ["SPK suzgeci okunamadi"]
-    tarih = str(d.get("tarih") or d.get("uretim_utc", ""))[:10]
-    bilgi = {"tarih": tarih, "iz": iz(SPK_YOL)}
-    try:
-        fark = (dt.date.fromisoformat(tarih) - dt.date.fromisoformat(gun)).days
-    except ValueError:
-        return set(), bilgi, ["SPK suzgec tarihi okunamadi"]
-    if fark > SPK_MAKS_GECIKME_GUN:
-        return set(), bilgi, [f"SPK snapshot seanstan {fark} gun sonra (ileriye bakis)"]
-    if fark < -7:
-        return set(), bilgi, [f"SPK snapshot bayat ({-fark} gun)"]
+        import spk_suzgec
+        d = spk_suzgec.hesapla(bugun=dt.date.fromisoformat(gun))
+    except Exception as e:                                             # noqa: BLE001
+        return set(), {"hata": str(e)[:120]}, ["SPK suzgeci hesaplanamadi"]
+    kayitlar = spk_suzgec.bulten_kayitlari()
+    bilinen = [k for k in kayitlar if k.get("tarih") and k["tarih"] <= gun]
+    son = max((k["tarih"] for k in bilinen), default=None)
+    bilgi = {"yontem": "nokta-zaman (spk_suzgec.hesapla, bulten tarihi <= seans)", "son_bulten_tarihi": son,
+             "bulten_sayisi": len(bilinen), "iz": iz("data/spk_tedbir/arsiv.json")}
+    if not son:
+        return set(), bilgi, ["SPK bulten arsivi bos"]
+    if (dt.date.fromisoformat(gun) - dt.date.fromisoformat(son)).days > 21:
+        return set(), bilgi, [f"SPK bulten arsivi bayat (son bulten {son})"]
     return set(d.get("gercek_para_haric") or []), bilgi, []
 
 
@@ -234,8 +260,8 @@ def getiri(seri, gunler, i, kod, gercek):
     return seri[son][kod][1] / seri[gunler[i]][kod][1] - 1 if kod in seri[gunler[i]] else None
 
 
-def gun_farki(secim, i, seri, gunler, havuz, sektor, gercek):
-    f, dislanan = [], 0
+def gun_farki(secim, i, seri, gunler, havuz, sektor, gercek, kodlu=False):
+    f, dislanan, kod_fark = [], 0, {}
     for kod in secim:
         kon = eslesmis(kod, i, seri, gunler, havuz, sektor, set(secim))
         r = getiri(seri, gunler, i, kod, gercek)
@@ -243,26 +269,41 @@ def gun_farki(secim, i, seri, gunler, havuz, sektor, gercek):
         if r is None or rk is None:
             dislanan += 1
             continue
-        f.append((r - rk) * 100 - MALIYET)
-    return f, dislanan
+        v = (r - rk) * 100 - MALIYET
+        f.append(v)
+        kod_fark[kod] = v
+    return (f, dislanan, kod_fark) if kodlu else (f, dislanan)
 
 
-def olc(kayitlar, seri, sektor, bas=None):
+def olc(kayitlar, seri, sektor, bas=None, sayac=None):
+    """14.12 (paket132; dis inceleme): aday bazinda fark saklanir (kombinasyon kirilimi aday bazinda); butun adaylari
+    dislanan gun satir uretmez ama 'olculemeyen' olarak sayilir; GEC_YAYIN gunleri olcume girmez, ayrica sayilir."""
     gunler = list(seri)
     satir = []
+    sayac = sayac if sayac is not None else {}
+    for k_ in ("adayli", "olgun", "olculemeyen", "gec_yayin"):
+        sayac.setdefault(k_, 0)
     for gun, k in sorted(kayitlar.items()):
         if gun not in seri or k.get("durum") == "VERI_EKSIK" or not k.get("arastir") or (bas and gun < bas):
+            continue
+        sayac["adayli"] += 1
+        if yayin_durumu(k) == "GEC_YAYIN":
+            sayac["gec_yayin"] += 1
             continue
         i = gunler.index(gun)
         if i + H >= len(gunler):
             continue
+        sayac["olgun"] += 1
         havuz = uygun_havuz(k)
-        fg, dg = gun_farki(k["arastir"], i, seri, gunler, havuz, sektor, True)
+        fg, dg, kod_fark = gun_farki(k["arastir"], i, seri, gunler, havuz, sektor, True, kodlu=True)
         fk, _ = gun_farki(k["arastir"], i, seri, gunler, havuz, sektor, False)
-        if fg:
-            kmb = {r["kod"]: r["kombinasyon"] for r in k["satirlar"] if r["kod"] in k["arastir"]}
-            satir.append({"gun": gun, "fark_pct": float(np.mean(fg)), "kapanis_fark_pct": float(np.mean(fk)) if fk else None,
-                          "aday": len(fg), "dislanan_t10": dg, "kodlar": k["arastir"], "kombinasyon": kmb})
+        if not fg:
+            sayac["olculemeyen"] += 1
+            continue
+        kmb = {r["kod"]: r["kombinasyon"] for r in k["satirlar"] if r["kod"] in k["arastir"]}
+        satir.append({"gun": gun, "fark_pct": float(np.mean(fg)), "kapanis_fark_pct": float(np.mean(fk)) if fk else None,
+                      "aday": len(fg), "dislanan_t10": dg, "kodlar": k["arastir"], "kombinasyon": kmb,
+                      "aday_fark": {kod: round(v, 4) for kod, v in kod_fark.items()}})
     return satir
 
 
@@ -340,7 +381,7 @@ def kayit_kur(gun, seri, uyeler):
     return t
 
 
-def ozet_kur(kayit, s, bas, p, simdi):
+def ozet_kur(kayit, s, bas, p, simdi, sayac=None):
     x = [r["fark_pct"] for r in s]
     ort = float(np.mean(x)) if x else None
     t_ = nw_t(x)
@@ -357,7 +398,10 @@ def ozet_kur(kayit, s, bas, p, simdi):
             "bootstrap95": blok_bootstrap(x), "plasebo_p": p, "hukum": hk,
             "bilgi_kapanis_kapanis_ort_pct": round(float(np.mean(kf)), 3) if kf else None,
             "t10_dislanan": sum(r["dislanan_t10"] for r in s), "tekrar_orani": tekrar_orani(s),
-            "kombinasyon": {kb: round(float(np.mean([r["fark_pct"] for r in s if kb in r["kombinasyon"].values()])), 3) for kb in kmb}}
+            # 14.12 (paket132): kombinasyon ortalamasi ADAY bazinda (ayni gundeki F+T+A ve F+T adaylari ayri gruplara)
+            "kombinasyon": {kb: {"ort": round(float(np.mean(v)), 3), "aday": len(v)} for kb in kmb
+                            for v in [[f for r in s for kod, f in (r.get("aday_fark") or {}).items() if r["kombinasyon"].get(kod) == kb]] if v},
+            "gun_sayaci": dict(sayac or {})}
 
 
 def main():
@@ -376,13 +420,18 @@ def main():
         if not os.path.exists(yol):                                    # DEGISMEZ: bir gun bir kez yazilir
             t = kayit_kur(gun, seri, u["donemler"].get(ceyrek(gun), {}).get("uyeler", []))
             t["uretim_utc"] = simdi.strftime("%Y-%m-%dT%H:%M")
+            # 14.12 (paket132): karar kesimi ve yayin zamani; d+1 acilisindan sonra yazilan kayit GEC_YAYIN (olcume girmez)
+            t["karar_kesim_tr"] = f"{gun} 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli)"
+            t["d1_acilis_utc"] = d1_acilis_utc(gun)
+            t["yayin"] = "ZAMANINDA" if t["uretim_utc"] < t["d1_acilis_utc"] else "GEC_YAYIN"
             json.dump(t, open(yol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     kayit = {os.path.basename(f)[:10]: json.load(open(f, encoding="utf-8")) for f in sorted(glob.glob(f"{CIKTI}/gunluk/*.json"))}
     bas = onay_tarihi()
-    s = olc(kayit, seri, sektor, bas=bas)
+    sayac = {}
+    s = olc(kayit, seri, sektor, bas=bas, sayac=sayac)
     ort = float(np.mean([r["fark_pct"] for r in s])) if s else None
     p = plasebo(s, kayit, seri, sektor, ort) if len(s) >= 10 else None
-    ozet = ozet_kur(kayit, s, bas, p, simdi)
+    ozet = ozet_kur(kayit, s, bas, p, simdi, sayac)
     hk = ozet["hukum"]
     json.dump({"ozet": ozet, "olcum": s}, open(f"{CIKTI}/sonuc.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     son = kayit.get(gun) if gun else None
@@ -391,7 +440,9 @@ def main():
          f"{ozet['temiz_bos_liste_gunu']}) | olculen {len(s)}/{MIN_GUN_HUKUM} | ort. fark {ozet['ort_fark_pct']} | NW t {ozet['nw_t']} | "
          f"bootstrap {ozet['bootstrap95']} | plasebo p {p} | **{hk}**", "",
          f"Bagliyici olcum: {ozet['olcum']}. Bilgi: kapanistan kapanisa {ozet['bilgi_kapanis_kapanis_ort_pct']}; kombinasyon kirilimi "
-         f"{ozet['kombinasyon'] or '-'}; tekrar orani {ozet['tekrar_orani']}; T+10 fiyati olmadigi icin dislanan {ozet['t10_dislanan']}.", ""]
+         f"{ozet['kombinasyon'] or '-'}; tekrar orani {ozet['tekrar_orani']}; T+10 fiyati olmadigi icin dislanan {ozet['t10_dislanan']}.",
+         f"Gun sayaci: adayli {sayac.get('adayli', 0)}, olgun (T+10 doldu) {sayac.get('olgun', 0)}, olculemeyen (tum adaylar dislandi) "
+         f"{sayac.get('olculemeyen', 0)}, gec yayin (d+1 acilisindan sonra yazildi; olcume girmez) {sayac.get('gec_yayin', 0)}.", ""]
     if son:
         onc = " (onay oncesi seans; hukme girmez)" if bas and son["gun"] < bas else ""
         L += [f"## {son['gun']}{onc} - durum {son.get('durum', '-')}", ""]

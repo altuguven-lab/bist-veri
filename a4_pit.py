@@ -36,7 +36,8 @@ KILIT = -0.095
 
 def onayli(yol=None):
     yol = yol or ON_KAYIT
-    return os.path.exists(yol) and re.search(r"ONAYLANDI\s+\d{2}\.\d{2}\.\d{4}", open(yol, encoding="utf-8").read()) is not None
+    from arastirma_defteri import durum_onay_tarihi          # 14.12 (paket132): yalniz Durum satiri
+    return durum_onay_tarihi(yol) is not None
 
 
 def ohlc(kodlar, harita, bas="2018-06-01"):

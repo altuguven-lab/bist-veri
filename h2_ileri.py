@@ -15,7 +15,8 @@ ESKI_TURLER = ["P1_KALITELI_AL", "P2_ADAY", "P2_DIP_DONUS", "P3_RADAR", "P3_SKOR
 
 
 def onayli(yol=ON_KAYIT):
-    return os.path.exists(yol) and re.search(r"ONAYLANDI\s+\d{2}\.\d{2}\.\d{4}", open(yol, encoding="utf-8").read()) is not None
+    from arastirma_defteri import durum_onay_tarihi          # 14.12 (paket132): yalniz Durum satiri
+    return durum_onay_tarihi(yol) is not None
 
 
 def pencere():
@@ -23,6 +24,24 @@ def pencere():
     tat = tatil_kumesi()
     gunler = islem_gunleri(BAS, "2027-06-30", tat)[:N_GUN]
     return gunler[0], gunler[-1], son_tamamlanmis_seans(datetime.now(timezone.utc), tat)
+
+
+def arsiv_kapsami():
+    """Girdi CSV'sinde aylik YUKARI olay sayisi ve son arsiv kurtarma ozeti."""
+    out = {}
+    try:
+        import pandas as pd
+        d = pd.read_csv(CSV)
+        d = d[d["yon"] == "YUKARI"]
+        out["aylik_yukari_olay"] = {k: int(v) for k, v in d.groupby(d["taban_gun"].astype(str).str[:7]).size().items()}
+    except Exception as e:                                             # noqa: BLE001
+        out["hata"] = str(e)[:100]
+    try:
+        k = json.load(open("data/arsiv/kurtarma_raporu.json", encoding="utf-8"))
+        out["son_kurtarma"] = {"utc": k.get("uretim_utc"), "eklenen": k.get("eklenen_toplam"), "ay": k.get("ay")}
+    except Exception:                                                  # noqa: BLE001
+        pass
+    return out
 
 
 def hukum(a, gun_sayisi_tamam):
@@ -51,7 +70,11 @@ def main():
          "birincil": ana,
          "bilgi_eski_7_tur": h2_alarm(bas=bas, son=kesim, turler=ESKI_TURLER, yol=CSV),
          "bilgi_birlesik_temmuz": h2_alarm(son=kesim, yol=CSV),
-         "bilgi_27_10": {"n": 670, "gun": 57, "ort": 0.123, "t": 0.98, "hukum": "ZAYIF"}}
+         "bilgi_27_10": {"n": 670, "gun": 57, "ort": 0.123, "t": 0.98, "hukum": "ZAYIF"},
+         # 14.12 (paket132; dis inceleme): pencere parcalari ve arsiv kapsami (bilgi; hukum tum pencere)
+         "bilgi_parca": {"tarihsel_tekrar_28.10-11.12": h2_alarm(bas=bas, son=min(kesim, "2026-12-11"), yol=CSV),
+                         "ileri_12.12-": h2_alarm(bas="2026-12-12", son=kesim, yol=CSV) if kesim >= "2026-12-12" else None},
+         "arsiv_kapsami": arsiv_kapsami()}
     os.makedirs(CIKTI, exist_ok=True)
     if os.path.exists(f"{CIKTI}/sonuc.json"):
         try:
@@ -84,7 +107,11 @@ def md(s):
         x = s[k].get("tum") or {}
         L.append(f"| {ad} | {x.get('n')} | {x.get('gun')} | {x.get('ort')} | {x.get('t')} |")
     b = s["bilgi_27_10"]
+    for ad, x in (s.get("bilgi_parca") or {}).items():
+        x = (x or {}).get("tum") or {}
+        L.append(f"| Bilgi: {ad.replace('_', ' ')} | {x.get('n')} | {x.get('gun')} | {x.get('ort')} | {x.get('t')} |")
     L += [f"| 27.10 testi (görülmüş veri) | {b['n']} | {b['gun']} | {b['ort']} | {b['t']} |", "",
+          f"Arşiv kapsamı: {s.get('arsiv_kapsami')}", "",
           "Pozitif avantaj: kapanışta girmek alarm fiyatından daha ucuz.", "",
           f"- Seans dilimi: {s['birincil'].get('seans_dilimi')}", f"- Tür: {s['birincil'].get('tur')}"]
     return "\n".join(L) + "\n"

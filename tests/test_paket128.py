@@ -60,3 +60,10 @@ def test_kume_kontrol_dusen_sinyali_yakalar():
     assert any("409f2ed9" in x for x in h)
     n, h = kb.kume_kontrol("data/arsiv/tv_alerts_2026_10.json", "sinyaller")
     assert h == []
+
+
+def test_h2_onay_talimat_metni_sayilmaz(tmp_path):
+    # 14.12 (paket132; dis inceleme): Durum TASLAK iken talimattaki "ONAYLANDI <tarih>" onay sayilmaz
+    p = tmp_path / "o.md"
+    p.write_text('# x\n\n**Durum: TASLAK 11.12.2026** — Altuğ "ONAYLANDI 11.12.2026" ifadesini ... yapip\n', encoding="utf-8")
+    assert not hi.onayli(str(p))
