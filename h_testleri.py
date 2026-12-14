@@ -247,12 +247,20 @@ def h3_piyasa(xu):
 
 
 # ------------------------------------------------------------------ H2
-def h2_alarm():
-    yol = "data/alarm_karne_olaylar.csv"
+def h2_alarm(bas=None, son=None, turler=None, yol="data/alarm_karne_olaylar.csv"):
+    """11.12 (paket128): bas/son (taban_gun, ikisi dahil) ve turler (sinyal listesi) h2_ileri.py icindir; varsayilan
+    degerlerle davranis 27.10 surumuyle aynidir."""
     if not os.path.exists(yol):
         return {"durum": "alarm_karne_olaylar.csv yok"}
     d = pd.read_csv(yol)
     d = d[d["yon"] == "YUKARI"].copy()
+    d["taban_gun"] = d["taban_gun"].astype(str)
+    if bas:
+        d = d[d["taban_gun"] >= bas]
+    if son:
+        d = d[d["taban_gun"] <= son]
+    if turler:
+        d = d[d["sinyal"].isin(turler)]
     d["t_yerel"] = pd.to_datetime(d["zaman_utc"], utc=True).dt.tz_convert(None) + pd.Timedelta(hours=3)
     d = d[d["t_yerel"].dt.date.astype(str) == d["taban_gun"]]        # alarm, taban gunu seans icinde
     hm = d["t_yerel"].dt.hour * 60 + d["t_yerel"].dt.minute

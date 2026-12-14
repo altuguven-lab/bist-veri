@@ -31,7 +31,15 @@ EK_AILELER = [   # 11.12: yaml ile sayilan aileler (deneme_kaydi.json yok); olum
 ]
 
 
+# 11.12 (paket128): deneme_kaydi klasoru icin PIT/ileri tekrari. Tekrar kesin hukum verdiyse (olumlu ya da olumsuz) isaret kalkar:
+# sonuc artik bugunku listeye dayanmiyor. Bekleyen tekrar isareti kaldirmaz.
+PIT_TEYIT = {"h_testleri": {"yol": "data/h2_ileri/deneme_kaydi.json", "anahtar": "H2_ILERI", "kapsar": ["H2"]}}
+BEKLEYEN = {None, "BEKLIYOR", "ARA_RAPOR", "BASLATILMADI", "VERI_YETERSIZ"}
+
+
 def evren_sinifi(kod):
+    if re.search(r"^EVREN:\s*ILERI", kod, re.M):                     # 11.12 paket128: betik basliginda beyan (canli olay, secim yok)
+        return "ILERI"
     if re.search(r"endeks_uyelik_geri/bist100\.json|endeks_uyelik/donemsel\.json|sagkalim_pit_duyarlilik", kod):
         return "PIT"
     if "bist100_uyeler.txt" in kod:
@@ -104,7 +112,9 @@ def main():
         yz = yazanlar(klasor, betikler)
         siniflar = sorted({evren_sinifi(betikler[b]) for b in yz}) or ["BILINMIYOR"]
         temiz = [x for x in siniflar if x not in ("BILINMIYOR",)]
-        if "PIT" in temiz and set(temiz) <= {"PIT", "ENDEKS"}:
+        if temiz == ["ILERI"]:
+            evren = "ILERI"
+        elif "PIT" in temiz and set(temiz) <= {"PIT", "ENDEKS"}:
             evren = "PIT"
         elif temiz == ["ENDEKS"]:
             evren = "ENDEKS"
@@ -129,9 +139,16 @@ def main():
         k13_kayit = [x.get("deneme_id") or f"#{i}" for i, x in enumerate(yeni_kayit, MEVCUT_SAYI.get(klasor, 0))
                      if x.get("evren_turu") not in ("PIT", "ENDEKS", "ILERI")]
         k13 = bool(k13_kayit)
+        pt, teyit, kalan = PIT_TEYIT.get(klasor), None, dict(olumlu)
+        if pt:
+            teyit = hukumler(pt["yol"]).get(pt["anahtar"])
+            if teyit not in BEKLEYEN:
+                for k_ in pt["kapsar"]:
+                    kalan.pop(k_, None)
         satir.append({"klasor": klasor, "betikler": yz, "evren": evren, "deneme": n_def, "olumlu": olumlu, "ilk_kayit": ilk,
                       "kural13": k13, "kural13_kayitlar": k13_kayit,
-                      "isaret": bool(olumlu) and evren not in ("PIT", "ENDEKS")})
+                      **({"pit_tekrari": f"{pt['anahtar']}={teyit}"} if pt else {}),
+                      "isaret": bool(kalan) and evren not in ("PIT", "ENDEKS", "ILERI")})
     # deneme_kaydi.json'u olmayan (defterde yaml ile sayilan) ama tarihsel olumlu sonucu olan aileler: elle eklenir
     for ek in EK_AILELER:
         sn = sorted({evren_sinifi(betikler[x]) for x in ek["betikler"] if x in betikler}) or ["BILINMIYOR"]
@@ -160,7 +177,7 @@ def main():
          f"{', '.join(s['kural13_ihlal']) or '-'}", "",
          "| Klasor | Evren | Deneme | Olumlu hukum | Isaret | Betik |", "|---|---|---|---|---|---|"]
     for r in satir:
-        L.append(f"| {r['klasor']}{' *' if r.get('not') else ''} | {r['evren']} | {r['deneme']} | {', '.join(f'{k}={v}' for k, v in r['olumlu'].items()) or '-'} | "
+        L.append(f"| {r['klasor']}{' *' if r.get('not') else ''} | {r['evren']} | {r['deneme']} | {', '.join(f'{k}={v}' for k, v in r['olumlu'].items()) or '-'}{(' (tekrar: ' + str(r['pit_tekrari']) + ')') if r.get('pit_tekrari') else ''} | "
                  f"{'**EVET**' if r['isaret'] else ''} | {', '.join(r['betikler'][:3])} |")
     L += ["", "* elle eklenen aile: " + "; ".join(f"{r['klasor']}: {r['not']}" for r in satir if r.get("not")),
           "", "Not: ileri donem olcumleri (her gun o gunun listesiyle secim) tanim geregi nokta-zamandir; BUGUNKU_LISTE riski "

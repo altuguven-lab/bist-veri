@@ -1,0 +1,18 @@
+PAKET128 - H2 ileri teyit + TV sinyal arsivi kurtarma (11.12.2026)
+
+Uzerine yaz / ekle:
+  h2_ileri.py, ON_KAYIT_H2_ILERI.md (TASLAK)     H2 ileri donem teyidi; 28.10 -> 60. islem gunu (21.01.2027); Cumartesi ara rapor
+  .github/workflows/h2_ileri.yml                 Cumartesi 11:23 TSI + elle
+  h_testleri.py                                  h2_alarm'a pencere/tur parametresi (varsayilanla davranis ayni)
+  tv_arsiv_kurtar.py + .github/workflows/tv_arsiv_kurtar.yml   02.11'de arsivden dusen 929 Ekim sinyalini git gecmisinden geri ekler
+  kayit_butunluk.py                              aylik sinyal arsivinde bir sinyalin kaybolmasi artik CI hatasi
+  pit_envanter.py                                ILERI evren beyani; H2 isareti H2_ILERI kesin hukmuyle kalkar
+  config/arastirma_aileleri.yaml                 H2_ILERI deftere bagli
+  tests/test_paket128.py
+
+Sira:
+  1) Yukle.
+  2) Actions > "TV arsiv kurtar" > Run workflow  (bir kez; tekrar calissa zarar vermez)
+  3) ON_KAYIT_H2_ILERI.md: "TASLAK 11.12.2026" -> "ONAYLANDI GG.AA.YYYY" (commit)
+  4) Actions > "H2 ileri" > Run workflow  (ilk ara rapor; sonra her Cumartesi kendiliginden)
+Testler: 299 gecti; wf_denetim 0/0; kayit butunlugu 0 ihlal.

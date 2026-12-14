@@ -73,6 +73,33 @@ def dosya_kontrol(yol, alan):
     return len(hashler), hatalar
 
 
+# 11.12 (paket128): aylik TV sinyal arsivi zamana gore sirali tutulur (araya ekleme olur) -> "yalniz ekleme" yerine ANAHTAR
+# KUMESI kontrolu: bir surumde var olan hicbir sinyal sonraki surumde kaybolamaz. 02.11 (409f2ed9) yeniden yazimi bu kural
+# yururluge girmeden once oldu ve tv_arsiv_kurtar.py ile geri alindi; kontrol YURURLUK tarihinden sonraki commit'lere uygulanir.
+KAPSAM_KUME = [("data/arsiv/tv_alerts_*.json", "sinyaller")]
+KUME_YURURLUK = "2026-12-11"
+
+
+def _sinyal_anahtar(s):
+    e = s.get("eventId") if isinstance(s, dict) else None
+    return e if e and e != "?" else json.dumps([s.get("zaman_utc"), s.get("sembol"), s.get("sinyal")]) if isinstance(s, dict) else str(s)
+
+
+def kume_kontrol(yol, alan, yururluk=KUME_YURURLUK):
+    satirlar = [x.split(" ", 1) for x in git("log", "--format=%H %cI", "--reverse", "--", yol).splitlines() if x.strip()]
+    hatalar, onceki = [], None
+    for h, tarih in satirlar:
+        L = liste(git("show", f"{h}:{yol}"), alan)
+        k = None if L is None else {_sinyal_anahtar(s) for s in L}
+        if tarih[:10] > yururluk and onceki is not None:
+            if k is None:
+                hatalar.append(f"{yol}: {h[:8]} commit'inde arsiv silinmis ya da okunamaz")
+            elif not onceki <= k:
+                hatalar.append(f"{yol}: {h[:8]} commit'inde {len(onceki - k)} sinyal arsivden dustu")
+        onceki = k if k is not None else onceki
+    return len(satirlar), hatalar
+
+
 def main():
     if git("rev-parse", "--is-shallow-repository").strip() == "true":
         print("UYARI: sig klon; tam gecmis icin fetch-depth: 0 gerekir")
@@ -83,6 +110,12 @@ def main():
         gecmis = {y for y in git("log", "--format=", "--name-only", "--", f":(glob){desen}").split() if y}
         for yol in sorted(set(glob.glob(desen)) | gecmis):
             n, h = dosya_kontrol(yol, alan)
+            toplam += n
+            hatalar += h
+    for desen, alan in KAPSAM_KUME:
+        gecmis = {y for y in git("log", "--format=", "--name-only", "--", f":(glob){desen}").split() if y}
+        for yol in sorted(set(glob.glob(desen)) | gecmis):
+            n, h = kume_kontrol(yol, alan)
             toplam += n
             hatalar += h
     print(f"Kayit butunlugu: {toplam} surum incelendi; ihlal: {len(hatalar)} | bilinen istisna (config/kayit_butunluk_istisna.json): {len(ISTISNA)}")
