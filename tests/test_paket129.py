@@ -1,5 +1,7 @@
-import gzip, json, os, sys, datetime as dt
+import gzip, json, os, sys, types, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+# CI test ortaminda feedparser kurulu degil; arastirma_akisi yalniz modul basinda import ediyor, test edilen islevler kullanmiyor
+sys.modules.setdefault("feedparser", types.ModuleType("feedparser"))
 import pandas as pd
 import hak_kullanimi as hk
 import h6_golge as h6
