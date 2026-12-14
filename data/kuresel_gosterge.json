@@ -43,35 +43,48 @@
     "ozet_ortalama_yuzde": 0.94
   },
   "avrupa": {
-    "guncelleme_zamani_utc": "2026-12-12T01:28:22.562211+00:00",
-    "seans_tarihleri": [],
+    "guncelleme_zamani_utc": "2026-12-14T09:21:20.990130+00:00",
+    "seans_tarihleri": [
+      "2026-12-14"
+    ],
     "uyari": null,
     "endeksler": [
       {
         "isim": "DAX",
         "kod": "^GDAXI",
         "bolge": "Almanya",
-        "seans_tarihi": "2026-12-11",
-        "hata": "bugun bar yok/yetersiz (0); son seans 11.12 - seans acilmamis olabilir"
+        "seans_tarihi": "2026-12-14",
+        "bar_sayisi": 14,
+        "son_bar_utc": "09:05",
+        "onceki_seans_tarihi": "2026-12-11",
+        "onceki_seans_son_bara_gore_yuzde": 0.45,
+        "degisim_yuzde": -0.06
       },
       {
         "isim": "CAC 40",
         "kod": "^FCHI",
         "bolge": "Fransa",
-        "seans_tarihi": "2026-12-11",
-        "hata": "bugun bar yok/yetersiz (0); son seans 11.12 - seans acilmamis olabilir"
+        "seans_tarihi": "2026-12-14",
+        "bar_sayisi": 14,
+        "son_bar_utc": "09:05",
+        "onceki_seans_tarihi": "2026-12-11",
+        "onceki_seans_son_bara_gore_yuzde": 0.59,
+        "degisim_yuzde": -0.0
       },
       {
         "isim": "FTSE 100",
         "kod": "^FTSE",
         "bolge": "Ingiltere",
-        "seans_tarihi": "2026-12-11",
-        "hata": "bugun bar yok/yetersiz (0); son seans 11.12 - seans acilmamis olabilir"
+        "seans_tarihi": "2026-12-14",
+        "bar_sayisi": 14,
+        "son_bar_utc": "09:05",
+        "onceki_seans_tarihi": "2026-12-11",
+        "onceki_seans_son_bara_gore_yuzde": 0.26,
+        "degisim_yuzde": 0.17
       }
     ],
-    "ozet_yon": null,
-    "ozet_ortalama_yuzde": null,
-    "onceki_gun": true
+    "ozet_yon": "NOTR",
+    "ozet_ortalama_yuzde": 0.04
   },
   "amerika": {
     "guncelleme_zamani_utc": "2026-12-12T06:43:27.552633+00:00",
