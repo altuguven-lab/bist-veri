@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-14 13:45
+# Kurum taramasi - 2026-12-14 15:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -116,7 +116,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
-- ANELE: 12-07: 3, 12-08: 2, 12-09: 1, 12-10: 17, 12-14: 3
+- ANELE: 12-07: 3, 12-08: 2, 12-09: 1, 12-10: 17, 12-14: 4
 - DSTKF: 12-07: 7, 12-08: 5, 12-09: 1, 12-10: 7, 12-11: 5, 12-14: 1
 - IEYHO: 12-07: 3, 12-08: 1, 12-10: 3, 12-11: 1, 12-14: 1
 - KTLEV: 12-07: 3, 12-08: 1, 12-09: 1, 12-10: 8, 12-11: 4
