@@ -534,6 +534,7 @@ export const ZAMANLI = {
   "16:56": ["aksam_denetim_tetikle"],                                       // 19:56 TR (01.12 paket65: aksam denetimi betigi)
   "17:10": ["h5_filtre_tetikle"],                                           // 20:10 TR
   "17:30": ["konsensus_tetikle"],                                           // 20:30 TR
+  "17:36": ["aday_tablosu_tetikle"],                                        // 20:36 TR (14.12 paket131: GitHub 11.12 kosusunu 15 saat geciktirdi)
 };
 // Yalniz Cuma (hafta ici tablosuna EK)
 export const ZAMANLI_CUMA = {

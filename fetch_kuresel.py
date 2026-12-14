@@ -142,6 +142,19 @@ def main():
         liste = bolum_isle(AMERIKA_ENDEKSLER, canli_hesap)
 
     yon, ort = ozet(liste)
+    # 14.12 (paket129b; 14.12 sabah brifingi): GitHub zamanlayicisi Cuma avrupa/amerika kosularini Cumartesi'ye kaydirinca
+    # (12.12 01:28 / 06:43 UTC) "bugun bar yok" sonuclari Cuma'nin basarili kaydinin USTUNE yazildi; Pazartesi brifingi Cuma
+    # kapanisini goremedi. Hicbir endeks okunamadiysa ve mevcut bolumde basarili okuma varsa mevcut bolum KORUNUR.
+    eski = mevcut.get(bolum) if isinstance(mevcut.get(bolum), dict) else {}
+    if yon is None and any("degisim_yuzde" in x for x in (eski.get("endeksler") or [])):
+        eski["son_deneme_utc"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
+        eski["son_deneme_notu"] = "bu denemede hicbir endeks okunamadi (seans yok/veri yok); onceki basarili okuma korundu"
+        mevcut[bolum] = eski
+        os.makedirs("data", exist_ok=True)
+        with open(DOSYA, "w", encoding="utf-8") as f:
+            json.dump(mevcut, f, ensure_ascii=False, indent=2)
+        print(f"[{bolum}] okunamadi; onceki basarili okuma korundu")
+        return
     tarihler = sorted({x.get("seans_tarihi") for x in liste if x.get("seans_tarihi") and "degisim_yuzde" in x})
     mevcut[bolum] = {
         "guncelleme_zamani_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(),
