@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-14 09:45
+# Kurum taramasi - 2026-12-14 11:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -7,10 +7,10 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | Kaynak | Durum | En son kayit | Son 7 gun |
 |---|---|---|---|
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-10 | 2 |
-| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-11 | 3 |
+| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-14 | 4 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 1 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-04 | 0 |
-| KAP arsivi | **OK** | 2026-12-14 | 53 kurum bildirimi |
+| KAP arsivi | **OK** | 2026-12-14 | 55 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -22,6 +22,9 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## takasbank (son 7 gun)
 
+- 2026-12-14 [Takasbank Para Piyasası Prosedürü’nde Yapılan Değişiklikler Hk.](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2185-d92d39f8-3562-44e0-b030-758408e3370d.pdf)
+  - PDF konu: Takasbank Para Piyasası Prosedürü’nde Yapılan Değişiklikler Hk.
+  - PDF yururluk: Aracı Kurumlar Bankalar Finansal Kurumlar Sigorta, Hayat ve Emeklilik Şirketleri Varlık Yönetim Şirketleri İpotek Finansmanı Kuruluşları Sayın Genel Müdür, Bildiğiniz üzere, Takasbank Para Piyasası (TPP)'nda 31/08/2026 t
 - 2026-12-11 [Risk Parametrelerinin Güncellenmesi Hk](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2184-f704c104-8de4-4870-80ae-bacaa1a13306.pdf)
   - PDF konu: Risk Parametrelerinin Güncellenmesi Hk.
   - PDF degisen: 1)Vadeler Arası Yayılma Pozisyonu Riski (Intra-Commodity Spread Charge) Vadeli İşlem Sözleşmeleri ve Opsiyon Sözleşmeleri (Futures and Options) Kontratlar (Contracts) Vadeler Arası Yayılma Pozisyonu R
@@ -38,6 +41,8 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## KAP: kurum bildirimleri (SPK, BIST, Takasbank, MKK, KAP)
 
+- 14.12.2026 08:52:01 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710777) Yatırım Fonlarına İlişkin Rehberin 9.8. maddesi gereğince yapılan açıklama
+- 14.12.2026 08:51:51 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710776) Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama
 - **[KRITIK]** 11.12.2026 18:34:51 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710682) Pay Piyasasında Volatilite Bazlı Tedbir Sistemi
 - **[KRITIK]** 11.12.2026 18:34:07 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710681) Pay Piyasasında Volatilite Bazlı Tedbir Sistemi
 - **[KRITIK]** 11.12.2026 18:33:25 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710680) Pay Piyasasında Volatilite Bazlı Tedbir Sistemi
@@ -76,8 +81,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - **[KRITIK]** 08.12.2026 18:04:29 MERKEZİ KAYIT KURULUŞU A.Ş. - [SPK İşlem Yasağı Nedeniyle Pay Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708848) SPK İşlem Yasağı Nedeniyle Pay Duyurusu
 - **[KRITIK]** 08.12.2026 17:41:32 BORSA İSTANBUL A.Ş. - [İşlem İptali](https://www.kap.org.tr/tr/Bildirim/1708813) BAP İşlem İptali
 - 08.12.2026 17:13:39 MERKEZİ KAYIT KURULUŞU A.Ş. - [Merkezi Kayıt Kuruluşu A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708754) Gerçekleşmeyen İtfa/Kupon/Getiri Ödemesi
-- 08.12.2026 17:03:24 MERKEZİ KAYIT KURULUŞU A.Ş. - [Borsada İşlem Gören Tipe Dönüşüm Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708738) DÖNÜŞÜM
-- 08.12.2026 12:20:56 BORSA İSTANBUL A.Ş. - [Endekslerde Kullanılan Fiili Dolaşımdaki Pay Oranı Değişiklikleri](https://www.kap.org.tr/tr/Bildirim/1708381) 
 
 ## KAP: tasfiye / tedbir / kayyum gecen diger bildirimler
 
@@ -90,6 +93,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Izleme listesi eslesmeleri
 
+- 14.12.2026 09:29:19 ANEL ELEKTRİK PROJE TAAHHÜT VE TİCA - [Olağan Dışı Fiyat ve Miktar Hareketleri](https://www.kap.org.tr/tr/Bildirim/1710788) eslesen: ANELE
 - 11.12.2026 18:46:12 BİRLEŞİK İPOTEK FİNANSMANI A.Ş. - [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)](https://www.kap.org.tr/tr/Bildirim/1710692) eslesen: Fair Finansman
 - 11.12.2026 18:28:27 ANEL ELEKTRİK PROJE TAAHHÜT VE TİCA - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710674) eslesen: ANELE
 - 11.12.2026 14:45:09 GÜNDOĞDU GIDA SÜT ÜRÜNLERİ SANAYİ V - [Şirket Genel Bilgi Formu](https://www.kap.org.tr/tr/Bildirim/1710392) eslesen: GUNDG
@@ -109,7 +113,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 09.12.2026 11:59:52 BİRLEŞİK İPOTEK FİNANSMANI A.Ş. - [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)](https://www.kap.org.tr/tr/Bildirim/1709178) eslesen: Fair Finansman
 - 09.12.2026 11:55:55 BİRLEŞİK İPOTEK FİNANSMANI A.Ş. - [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)](https://www.kap.org.tr/tr/Bildirim/1709174) eslesen: Fair Finansman
 - 09.12.2026 10:55:13 BİRLEŞİK İPOTEK FİNANSMANI A.Ş. - [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)](https://www.kap.org.tr/tr/Bildirim/1709095) eslesen: Fair Finansman
-- 09.12.2026 10:46:03 BİRLEŞİK İPOTEK FİNANSMANI A.Ş. - [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)](https://www.kap.org.tr/tr/Bildirim/1709090) eslesen: Fair Finansman
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
@@ -124,14 +127,29 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Takvim (bugun-1 .. +14 gun)
 
+- 2026-12-15 16:30 ABD UFE (Kasim) (teyitli)
+- 2026-12-15 saat ? Takasbank yeni risk parametreleri yururlukte (teyitli)
+- 2026-12-16 10:00 TCMB Konut Fiyat Endeksi (Kasim) (teyitli)
+- 2026-12-16 saat ? Takasbank KYK gerekce alani yururlukte (teyitli)
+- 2026-12-17 10:00 TCMB kisa vadeli dis borc (Ekim) (teyitli)
+- 2026-12-17 14:30 TCMB haftalik para-banka istatistikleri ve uluslararasi rezervler (teyitli)
 - 2026-12-17 16:30 ABD Philadelphia Fed imalat endeksi (Aralik) (teyitli)
+- 2026-12-17 16:30 ABD ithalat/ihracat fiyatlari (Kasim) (teyitli)
 - 2026-12-17 16:30 ABD haftalik issizlik basvurulari (kurala gore)
-- 2026-12-17 saat ? TCMB PPK toplanti ozeti (teyitli)
+- 2026-12-17 17:00 TCMB haftalik faiz oranlari (teyitli)
+- 2026-12-17 saat ? ECB para politikasi karari (toplanti 16-17.12) (TEYITSIZ)
+- 2026-12-17 saat ? TCMB PPK toplanti ozeti (TEYITSIZ)
+- 2026-12-18 10:00 TCMB uluslararasi yatirim pozisyonu (Ekim) (teyitli)
+- 2026-12-18 18:00 ABD eyalet istihdami (Kasim) (teyitli)
+- 2026-12-21 10:00 TCMB reel kesim guven endeksi ve kapasite kullanim orani (Aralik) (teyitli)
+- 2026-12-22 10:00 TCMB finansal hizmetler guven endeksi (Aralik) (teyitli)
+- 2026-12-22 14:30 TCMB finansal kesim disi firmalarin doviz varlik/yukumlulukleri (Ekim) (teyitli)
+- 2026-12-23 10:00 TCMB hanehalki beklenti anketi ve sektorel enflasyon beklentileri (Aralik) (teyitli)
 - 2026-12-24 16:30 ABD haftalik issizlik basvurulari (kurala gore)
-- UYARI: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
 
 ## Kontrol edilemeyenler
 
-- takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
+- takvim: 2026-12-17 ECB para politikasi karari (toplanti 16-17.12) - birincil kaynakla teyit edilmedi
+- takvim: 2026-12-17 TCMB PPK toplanti ozeti - birincil kaynakla teyit edilmedi
 
 Gozlem amaclidir, tavsiye degildir.
