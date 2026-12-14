@@ -10,10 +10,11 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 | PPK Kararlari | OK | 21 |
 | Baskanin Konusmalari | OK | 30 |
 | Veri Yayimlama Takvimi | OK | 20 |
-| Duyuru metinleri | OK | 40 |
+| Duyuru metinleri | OK | 41 |
 
 ## Son 7 gün yayımlananlar
 
+- 2026-12-13 12:00 [Basin Duyurulari] [Merkez Bankası Üniversite Öğrencileri Makale Yarışmasına İlişkin Basın Duyurusu (2026-54)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/basin/2026/duy2026-54)
 - 2026-12-11 10:00 [Veriler] [Ödemeler Dengesi İstatistikleri (Ekim 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/odemeler+dengesi+ve+ilgili+istatistikler/odemeler+dengesi+istatistikleri)
 - 2026-12-11 10:00 [Veriler] [Piyasa Katılımcıları Anketi (Aralık 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/egilim+anketleri/piyasa+katilimcilari+anketi)
 - 2026-12-10 17:00 [Veriler] [Haftalık Akım Faiz ve Kâr Payı İstatistikleri](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/faiz+istatistikleri/haftalik)
@@ -24,6 +25,7 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 
 ## Basın duyuruları ve PPK: birincil metinden alanlar (data/tcmb_duyuru.json, data/tcmb_ppk.json)
 
+- 2026-12-13 2026-54 [Merkez Bankası Üniversite Öğrencileri Makale Yarışmasına İlişkin Basın Duyurusu (2026-54)](https://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/basin/2026/duy2026-54) · OK
 - 2026-12-10 2026-53 [Faiz Oranlarına İlişkin Basın Duyurusu (2026-53)](https://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/basin/2026/duy2026-53) · OK · metindeki oranlar: %36; %39; %34.5; %5 · PPK: politika faizi %36 (sabit)
 - Son PPK kararı (2026-12-10, 2026-53): politika faizi %36.0 (sabit)
 
