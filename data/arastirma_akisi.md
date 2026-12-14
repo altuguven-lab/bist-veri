@@ -7,10 +7,10 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | Kaynak | Durum | Adet |
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
-| hedeffiyat | OK | 31 |
-| haber | OK | 57 |
+| hedeffiyat | OK | 30 |
+| haber | OK | 45 |
 | kurum_yayin_sayfalari | OK | 46 |
-| kuresel_gorunum | OK | 22 |
+| kuresel_gorunum | OK | 14 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -63,6 +63,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-14 [Uluslararası Piyasalar Kapanış Raporu – 14.12.2026](https://arastirma.isyatirim.com.tr/2026/12/15/uluslararasi-piyasalar-kapanis-raporu-14-12-2026/) (diger)
 - 2026-12-14 [İş Varant Raporu: İş Varant 14/12/2026](https://arastirma.isyatirim.com.tr/2026/12/14/is-varant-raporu-is-varant-14-12-2026/) (diger)
 - 2026-12-14 [CFTC FX Trader Raporu -14.12.2026](https://arastirma.isyatirim.com.tr/2026/12/14/cftc-fx-trader-raporu-14-12-2026/) (diger)
 - 2026-12-14 [FX Teknik Analiz Raporu 14/12/2026](https://arastirma.isyatirim.com.tr/2026/12/14/fx-teknik-analiz-raporu-14-12-2026/) (diger)
@@ -75,6 +76,10 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
+- 2026-12-14 **Morgan Stanley**: [Morgan Stanley dört Türk bankası için hedef fiyatlarını güncelledi - OGÜN Haber](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbUZCRjJ0ZXpsMTNINmNtaWlpLWlLSk1RM25YSlA3ZnBBX2k2bXJGWHpSdkhoR204allDUktGNnRnaDRydV9EUEp0MWZmdHhSNWo4ZDQ3NV82TlZmQXZlbThtZFRrYjJwNk5ZblBacU1xR3plVkZZak9kSnl3N29lVmlNVTFqWUVFV1A0c2tZX1M5dWtHYWNlcWRSMkk3VHo2WVE1bjQxSVk2bTlHWDAzd0owZ2w?oc=5)
+- 2026-12-14 **Bank of America**: [BofA'dan Yüklü Satışlar: AKBNK, TRALT, GARAN Dikkat Çekti - Finans Hattı](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ016V0dBTm1nNVVVaFp2cExnMGo3U0RPMEdVSzN4eWpzdnZlY29TZmFQeWc1V2VYcThPTzQtM0x4MEpYY1dheUEwN2JPaTFpSHN0T2xORTRpTFR1Q0hIODV5cFRENWxoV0dJWUUyT3hmOEViRlVpTFI5Sl9fQWF2NWpFR2Q?oc=5)
+- 2026-12-14 **HSBC**: [HSBC'nin Borsa İstanbul'da öne çıkan işlemleri - borsagundem.com.tr](https://news.google.com/rss/articles/CBMigAFBVV95cUxPbko5VjF6TUJuenNweTZYRFEwdDF0cnJ6R1RoXzU1TXQtUGRpWk5ZeHIyQ0NSRlNmajF3NzBHWWRQb0tZZHJubjAxZS1hUV9hYkJ4d1NTS0pOWkRDT3k4d2VkMlFQSTB4OENoOVVrbS1iYi1uaEd6TVp6STE1Q2hreQ?oc=5)
+- 2026-12-14 **HSBC**: [HSBC’den YKBNK, ASELS, TOASO’da Yoğun Alım - Finans Hattı](https://news.google.com/rss/articles/CBMicEFVX3lxTE5tQnBxYURzNUcyX1l5WmNCaEpZSHpNQzJCRXNNOGttTUZ4RDdjQTk2RFQyY0VfSmVScVFXcURqeVdMWkR4cTZOeFM1V09fdU01WHZvSUJ2MjI5alNYckhHZjVsMVJnS2JQY2NfdVpqMmg?oc=5)
 - 2026-12-14 **Morgan Stanley**: [Morgan Stanley Türk bankacılığındaki pozitif görüşünü geri çekti - Investing.com Türkiye](https://news.google.com/rss/articles/CBMisgFBVV95cUxQN1pTSVl2LS1jQk1IRmtJeVBwRmJ1cm9tTU1pSVY3RzhRZXZSWUN6TE1JNTZQSDA3VWNzdDF4NDlGdm9VRzIzZWtVUzNyTDVwa1ZiMUlNeVJiTy11ZjYtcTFsandwM0VtRXdOVjlTZEc4VngzeW85NzQxNjRJSXItSWloUVlGODdJZ2VCcld0STMtMEl6Q0x3cF85TE0yZ21DMlp0TzVydjV2b3NwUHBuTmRR?oc=5)
 - 2026-12-14 **Morgan Stanley**: [Morgan Stanley, Türk bankalarına yönelik olumlu görüşünü geri çekti - EKOTÜRK](https://news.google.com/rss/articles/CBMiogFBVV95cUxPc1VuVkthdHVnV283bzNZYk1CUklkUkZrYmJZMDlVcWd1Z2ROZksxcmlOaEh5WVZHbE81WTh4S0w5bE5MTGRFcGpZa1dmTkZBV1ZKU3dMVm5vcWxUVVFmVTBmd0FGYWRrdENTRFRVaE4wQjE5LWphTFYyQVhIandNQ2hYeU41T1FvM01Dc3lENVkySHNCUEVDZ0M0dF9rVU9PMXc?oc=5)
 - 2026-12-14 **Morgan Stanley**: [Morgan Stanley'den Türk bankalarına kârlılık uyarısı: Hedef fiyatlar revize edildi - Forbes Türkiye](https://news.google.com/rss/articles/CBMivAFBVV95cUxQd0dWRzVqa3M1X00xMkpsRWdGV1pzZjFKOUszUi16d2E2WnNKUGNkYWs2WkhSUjgxQXh5dUtna0NKbkxQUmtjVGc1cGF2aEt2X3VwTF8yVVk0Y0liUE9zbzBRR0QxNTBsTjNOYmwzY3Bud0lNcVk1TWgxZ2xCZFlRZGt3aXRHR2hWdjVoRHRpNzJ4aFRZNHA4bklCTVdWWmVfU1psajR5ZUU3cjhvYVU5V0hPTk5KVHpESDdBNw?oc=5)
@@ -96,10 +101,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-13 **Bank of America**: [SASA'da milyonlarca lot el değiştirdi! BofA ve HSBC alıma... - Hisse.net](https://news.google.com/rss/articles/CBMingFBVV95cUxOLW50anZvenhCc0ppVEdxeElpWGlfYzliTnhoUDJwR21ITjZlSWZhUU5BNWlxN25ldG00MUZtQ3h0V3g1MlR4S3YzTFYxZmxNMnRGcnRRbnhRRlZEWVNYVXAyWnBsYzRobmNlbkhGN1dSZElsRlZ0MGc3Y0VxMldkVHdxZ2NFRWpwLXc0M1lPRkpvVmRwVnNVQzRMSFBZZ9IBowFBVV95cUxPRmk4UGV2R0FzNnR6Z1dnaDNicTNRc3dubFl2X21UZG9LSkV5NVU0aUozaG00TWtrQXlac3dtRkhZZFM3MnVycHl6dDdSWndBay14WENfZXNCekUwdmdBM2FKR1ZmQ0hpTEVXLWl0NnllUFFHaXdFejhabkRXWUpXU1VTMFJ5M2VwbExTTHVHQ3dlR2JTREpRakdYWFZxZDB5bGpN?oc=5)
 - 2026-12-12 **HSBC**: [HSBC'nin En Çok İşlem Yaptığı Hisseler: ASELS, TUPRS Ve YKBNK - Finans Hattı](https://news.google.com/rss/articles/CBMie0FVX3lxTE1MOVdqXzUyZ2NsbGVxbG1PaEdMNkNHXzQ0WkRDQ0lOaHZmVGVrN2x0bE45NThEbl9TSFhfZlZtR2NfSS1sckk4OF9faVdEQWY2a0pLZkR5SXI0OFJRM2ZTU05BRlQ3OFQ2V200aHozbk1VYkRNOEx0SEg2SQ?oc=5)
 - 2026-12-12 **JPMorgan**: [JPMorgan, THY Hisseleri Için Hedef Fiyatını 585 TL’ye Yükseltti - AirlineHaber](https://news.google.com/rss/articles/CBMilgFBVV95cUxQX0V5czBsa3B6QUZJenVSSVVGdXZHcFdkQkczb2JJVW80ZTV4Y0V5QTVIMHpkX0RFZ3FZWjROckZ2XzJpOEZTZ2Jad0ZzdnpoUjFkY3NtdmE2T1VwV0k1VWltSkl3eEkweHZqWVNmMFVkaWxqZWI3ZTlIbFR4d3A4bFRJM1lnbno5eUtqMGNWQ3ZiTFRYX1E?oc=5)
-- 2026-12-11 **Fitch**: [Kredi derecelendirme kuruluşu Fitch, yapay zeka altyapısının büyütülmesi için büyük oranda borçlanmanın hızla yayılmasının mali piyasalarda zarar riskini artırdığına dikkat çekti. 🔗 https://www.fortun](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tTk1HQzlRVW8zOEJvWFRyelVnZmc4VDRWLWVVZ3FnSTE4d3R5V2pZQnZwc0lDdXA3eUFfbFBZd1VPaTBkbndnSWlKNWdteUNabHc?oc=5)
-- 2026-12-11 **JPMorgan**: [JPMorgan, THY için hedef fiyatını 585 liraya yükseltti - HavaHaber](https://news.google.com/rss/articles/CBMiggFBVV95cUxQYjdzUjl4OU9Ud09qcFhVSEpNZmlCYVZIckF5OGE2SlM0cWdCTVUtRUozcm5YV1RKWDI2S2ItVTJGOVhHcDY0M1lNd2IyUnZraTc0SkZzbG9EVlpVdUhaVkw2Qm1jeXM0NTAyOTl1S0tabE9pQmo3SkR5UlZoNlpwOTJR?oc=5)
-- 2026-12-11 **Morgan Stanley**: [Morgan Stanley'den Türkiye için faiz indirimi sinyali, 2 yıllık TL tahvillerine hala olumlu - Patronlar Dünyası](https://news.google.com/rss/articles/CBMivwFBVV95cUxQMDkwTGhzbkhJbzNndmd4QzNyNzd4bnEtMi1hbFRNVkJTQ1pzMTRsUF93b0Z2elNLUXhZNmJ4YXBnd2NFa3Vha3pfelVrN2NhUGpxZXFxT05FV0lUVUprYzNzN2lwSjRKY1pIR0dra3Z6UDFSRmpoa0w5R0ZDeUZ4WExtUFdjdDBMMF80UGhPeU5TTE53SE1FUUJxVXJuNWhfcS1PcklDYXNkSk1RMF9Ua1YwLU5TdTliTnpQMWxoNA?oc=5)
-- 2026-12-11 **Fitch**: [Fitch'ten Türkiye ekonomisi için yeni büyüme tahmini: 2027 beklentisini düşürdü - T24](https://news.google.com/rss/articles/CBMisgFBVV95cUxQT3RWVWFBQ1dVVHZvUWIwX05NUkM5cFhKRUlaaE1uSzVoM1l0Qmcwd1lqajBvOXllbUF4eEdrRDZfWURNSXV3eGF2NVhRMkdNdkVVQi0wZ003NHh5NkVseUZ5Mnp1S3FKOVB2by1IRjJCQ2N3NmlnQVdoZHBzdVVUeThGYkY4aTNWZHl4SllESEc5TV9YMldxYy1LMUxpc0NvVE1aMXBvbTlHcDdpNU51WFBn?oc=5)
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
