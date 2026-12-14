@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-14 11:45
+# Kurum taramasi - 2026-12-14 13:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -10,7 +10,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-14 | 4 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 1 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-04 | 0 |
-| KAP arsivi | **OK** | 2026-12-14 | 55 kurum bildirimi |
+| KAP arsivi | **OK** | 2026-12-14 | 56 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -41,6 +41,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## KAP: kurum bildirimleri (SPK, BIST, Takasbank, MKK, KAP)
 
+- 14.12.2026 09:57:15 MERKEZİ KAYIT KURULUŞU A.Ş. - [Merkezi Kayıt Kuruluşu A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710791) Hak Kullanım İşlemleri
 - 14.12.2026 08:52:01 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710777) Yatırım Fonlarına İlişkin Rehberin 9.8. maddesi gereğince yapılan açıklama
 - 14.12.2026 08:51:51 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710776) Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama
 - **[KRITIK]** 11.12.2026 18:34:51 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710682) Pay Piyasasında Volatilite Bazlı Tedbir Sistemi
@@ -80,7 +81,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - **[KRITIK]** 08.12.2026 18:19:14 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708873) Pay Piyasasında Volatilite Bazlı Tedbir Sistemi
 - **[KRITIK]** 08.12.2026 18:04:29 MERKEZİ KAYIT KURULUŞU A.Ş. - [SPK İşlem Yasağı Nedeniyle Pay Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708848) SPK İşlem Yasağı Nedeniyle Pay Duyurusu
 - **[KRITIK]** 08.12.2026 17:41:32 BORSA İSTANBUL A.Ş. - [İşlem İptali](https://www.kap.org.tr/tr/Bildirim/1708813) BAP İşlem İptali
-- 08.12.2026 17:13:39 MERKEZİ KAYIT KURULUŞU A.Ş. - [Merkezi Kayıt Kuruluşu A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708754) Gerçekleşmeyen İtfa/Kupon/Getiri Ödemesi
 
 ## KAP: tasfiye / tedbir / kayyum gecen diger bildirimler
 
@@ -116,14 +116,15 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
-- ANELE: 12-07: 3, 12-08: 2, 12-09: 1, 12-10: 17
-- DSTKF: 12-07: 7, 12-08: 5, 12-09: 1, 12-10: 7, 12-11: 5
-- IEYHO: 12-07: 3, 12-08: 1, 12-10: 3, 12-11: 1
+- ANELE: 12-07: 3, 12-08: 2, 12-09: 1, 12-10: 17, 12-14: 3
+- DSTKF: 12-07: 7, 12-08: 5, 12-09: 1, 12-10: 7, 12-11: 5, 12-14: 1
+- IEYHO: 12-07: 3, 12-08: 1, 12-10: 3, 12-11: 1, 12-14: 1
 - KTLEV: 12-07: 3, 12-08: 1, 12-09: 1, 12-10: 8, 12-11: 4
 - ODINE: 12-07: 1, 12-08: 2, 12-09: 1, 12-10: 6, 12-11: 6
-- OZATD: 12-07: 5, 12-08: 1, 12-09: 1, 12-10: 4
-- SELEC: 12-07: 1, 12-10: 1, 12-11: 1
+- OZATD: 12-07: 5, 12-08: 1, 12-09: 1, 12-10: 4, 12-14: 1
+- SELEC: 12-07: 1, 12-10: 1, 12-11: 1, 12-14: 1
 - TEHOL: 12-07: 3, 12-08: 1, 12-09: 3, 12-10: 3
+- VSNMD: 12-14: 1
 
 ## Takvim (bugun-1 .. +14 gun)
 
