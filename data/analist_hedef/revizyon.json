@@ -1,9 +1,648 @@
 {
- "uretim_utc": "2026-12-07T17:24:03.486509+00:00",
- "anlik_gun": "2026-12-07",
- "anlik_sayisi": 3,
+ "uretim_utc": "2026-12-14T22:39:37.403047+00:00",
+ "anlik_gun": "2026-12-14",
+ "anlik_sayisi": 4,
  "not": "Salt olcum, tavsiye degildir. Yahoo analist ortalama hedefi; analist sayisi degisirse ortalama kendiliginden kayar (analist_degisti=true). Getiri ongorusu test edilmedi.",
- "durum": "KARSILASTIRMA_YOK: en az 21 gun onceki anlik goruntu bekleniyor (ilk arsiv 2026-12-07)",
- "hisseler": [],
- "sektorler": {}
+ "durum": "OK",
+ "karsilastirma_gunu": "2026-11-23",
+ "genel": {
+  "hisse": 48,
+  "yukari": 7,
+  "asagi": 10,
+  "genislik_pct": -6.2
+ },
+ "hisseler": [
+  {
+   "kod": "TUPRS",
+   "sektor": "Kimya",
+   "eski_hedef": 379.2,
+   "yeni_hedef": 401.47,
+   "degisim_pct": 5.9,
+   "yon": "YUKARI",
+   "analist_eski": 14,
+   "analist_yeni": 12,
+   "analist_degisti": true
+  },
+  {
+   "kod": "TOASO",
+   "sektor": "Otomotiv",
+   "eski_hedef": 409.98,
+   "yeni_hedef": 431.65,
+   "degisim_pct": 5.3,
+   "yon": "YUKARI",
+   "analist_eski": 11,
+   "analist_yeni": 11,
+   "analist_degisti": false
+  },
+  {
+   "kod": "BIMAS",
+   "sektor": "Perakende",
+   "eski_hedef": 537.14,
+   "yeni_hedef": 554.06,
+   "degisim_pct": 3.1,
+   "yon": "YUKARI",
+   "analist_eski": 13,
+   "analist_yeni": 14,
+   "analist_degisti": true
+  },
+  {
+   "kod": "THYAO",
+   "sektor": "Ulastirma",
+   "eski_hedef": 454.31,
+   "yeni_hedef": 462.74,
+   "degisim_pct": 1.9,
+   "yon": "YUKARI",
+   "analist_eski": 14,
+   "analist_yeni": 14,
+   "analist_degisti": false
+  },
+  {
+   "kod": "GARAN",
+   "sektor": "Banka",
+   "eski_hedef": 181.09,
+   "yeni_hedef": 183.45,
+   "degisim_pct": 1.3,
+   "yon": "YUKARI",
+   "analist_eski": 15,
+   "analist_yeni": 15,
+   "analist_degisti": false
+  },
+  {
+   "kod": "KRDMD",
+   "sektor": "Metal",
+   "eski_hedef": 51.63,
+   "yeni_hedef": 52.24,
+   "degisim_pct": 1.2,
+   "yon": "YUKARI",
+   "analist_eski": 6,
+   "analist_yeni": 6,
+   "analist_degisti": false
+  },
+  {
+   "kod": "ENKAI",
+   "sektor": "Insaat",
+   "eski_hedef": 116.67,
+   "yeni_hedef": 118.04,
+   "degisim_pct": 1.2,
+   "yon": "YUKARI",
+   "analist_eski": 6,
+   "analist_yeni": 6,
+   "analist_degisti": false
+  },
+  {
+   "kod": "TAVHL",
+   "sektor": "Ulastirma",
+   "eski_hedef": 425.21,
+   "yeni_hedef": 426.39,
+   "degisim_pct": 0.3,
+   "yon": "SABIT",
+   "analist_eski": 11,
+   "analist_yeni": 11,
+   "analist_degisti": false
+  },
+  {
+   "kod": "KCHOL",
+   "sektor": "Holding",
+   "eski_hedef": 320.83,
+   "yeni_hedef": 321.46,
+   "degisim_pct": 0.2,
+   "yon": "SABIT",
+   "analist_eski": 8,
+   "analist_yeni": 8,
+   "analist_degisti": false
+  },
+  {
+   "kod": "CWENE",
+   "sektor": null,
+   "eski_hedef": 60.0,
+   "yeni_hedef": 60.0,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 1,
+   "analist_yeni": 1,
+   "analist_degisti": false
+  },
+  {
+   "kod": "AYGAZ",
+   "sektor": "Kimya",
+   "eski_hedef": 362.78,
+   "yeni_hedef": 362.78,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 5,
+   "analist_yeni": 5,
+   "analist_degisti": false
+  },
+  {
+   "kod": "GWIND",
+   "sektor": "Enerji",
+   "eski_hedef": 35.63,
+   "yeni_hedef": 35.63,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 3,
+   "analist_yeni": 3,
+   "analist_degisti": false
+  },
+  {
+   "kod": "DOHOL",
+   "sektor": "Holding",
+   "eski_hedef": 33.02,
+   "yeni_hedef": 33.02,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 4,
+   "analist_yeni": 4,
+   "analist_degisti": false
+  },
+  {
+   "kod": "TSKB",
+   "sektor": "Banka",
+   "eski_hedef": 18.99,
+   "yeni_hedef": 18.99,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 5,
+   "analist_yeni": 5,
+   "analist_degisti": false
+  },
+  {
+   "kod": "SAHOL",
+   "sektor": "Holding",
+   "eski_hedef": 160.42,
+   "yeni_hedef": 160.42,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 7,
+   "analist_yeni": 7,
+   "analist_degisti": false
+  },
+  {
+   "kod": "AKFYE",
+   "sektor": "Enerji",
+   "eski_hedef": 4.54,
+   "yeni_hedef": 4.54,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 1,
+   "analist_yeni": 1,
+   "analist_degisti": false
+  },
+  {
+   "kod": "RGYAS",
+   "sektor": "GYO",
+   "eski_hedef": 290.94,
+   "yeni_hedef": 290.94,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 4,
+   "analist_yeni": 4,
+   "analist_degisti": false
+  },
+  {
+   "kod": "KCAER",
+   "sektor": "Metal",
+   "eski_hedef": 19.35,
+   "yeni_hedef": 19.35,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 2,
+   "analist_yeni": 2,
+   "analist_degisti": false
+  },
+  {
+   "kod": "TRENJ",
+   "sektor": "Enerji",
+   "eski_hedef": 218.7,
+   "yeni_hedef": 218.7,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 1,
+   "analist_yeni": 1,
+   "analist_degisti": false
+  },
+  {
+   "kod": "VAKBN",
+   "sektor": "Banka",
+   "eski_hedef": 40.53,
+   "yeni_hedef": 40.53,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 9,
+   "analist_yeni": 9,
+   "analist_degisti": false
+  },
+  {
+   "kod": "CIMSA",
+   "sektor": "Cimento",
+   "eski_hedef": 73.39,
+   "yeni_hedef": 73.39,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 5,
+   "analist_yeni": 5,
+   "analist_degisti": false
+  },
+  {
+   "kod": "AKSA",
+   "sektor": "Kimya",
+   "eski_hedef": 15.55,
+   "yeni_hedef": 15.55,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 3,
+   "analist_yeni": 3,
+   "analist_degisti": false
+  },
+  {
+   "kod": "SISE",
+   "sektor": "Kimya",
+   "eski_hedef": 54.92,
+   "yeni_hedef": 54.92,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 8,
+   "analist_yeni": 8,
+   "analist_degisti": false
+  },
+  {
+   "kod": "ENJSA",
+   "sektor": "Enerji",
+   "eski_hedef": 155.09,
+   "yeni_hedef": 155.09,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 5,
+   "analist_yeni": 5,
+   "analist_degisti": false
+  },
+  {
+   "kod": "HALKB",
+   "sektor": "Banka",
+   "eski_hedef": 42.79,
+   "yeni_hedef": 42.79,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 6,
+   "analist_yeni": 6,
+   "analist_degisti": false
+  },
+  {
+   "kod": "AKSEN",
+   "sektor": "Enerji",
+   "eski_hedef": 118.62,
+   "yeni_hedef": 118.62,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 6,
+   "analist_yeni": 6,
+   "analist_degisti": false
+  },
+  {
+   "kod": "ASELS",
+   "sektor": "Savunma",
+   "eski_hedef": 468.62,
+   "yeni_hedef": 468.62,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 11,
+   "analist_yeni": 11,
+   "analist_degisti": false
+  },
+  {
+   "kod": "TABGD",
+   "sektor": "Gida",
+   "eski_hedef": 367.54,
+   "yeni_hedef": 367.54,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 6,
+   "analist_yeni": 6,
+   "analist_degisti": false
+  },
+  {
+   "kod": "OYAKC",
+   "sektor": "Cimento",
+   "eski_hedef": 34.73,
+   "yeni_hedef": 34.73,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 4,
+   "analist_yeni": 4,
+   "analist_degisti": false
+  },
+  {
+   "kod": "MPARK",
+   "sektor": "Saglik",
+   "eski_hedef": 615.84,
+   "yeni_hedef": 615.84,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 7,
+   "analist_yeni": 7,
+   "analist_degisti": false
+  },
+  {
+   "kod": "TRGYO",
+   "sektor": "GYO",
+   "eski_hedef": 131.92,
+   "yeni_hedef": 131.92,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 3,
+   "analist_yeni": 3,
+   "analist_degisti": false
+  },
+  {
+   "kod": "AGHOL",
+   "sektor": "Holding",
+   "eski_hedef": 49.35,
+   "yeni_hedef": 49.35,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 5,
+   "analist_yeni": 5,
+   "analist_degisti": false
+  },
+  {
+   "kod": "TRMET",
+   "sektor": "Madencilik",
+   "eski_hedef": 247.6,
+   "yeni_hedef": 247.6,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 2,
+   "analist_yeni": 2,
+   "analist_degisti": false
+  },
+  {
+   "kod": "AKCNS",
+   "sektor": "Cimento",
+   "eski_hedef": 279.13,
+   "yeni_hedef": 279.13,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 6,
+   "analist_yeni": 6,
+   "analist_degisti": false
+  },
+  {
+   "kod": "ASTOR",
+   "sektor": "Enerji",
+   "eski_hedef": 371.84,
+   "yeni_hedef": 371.84,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 5,
+   "analist_yeni": 5,
+   "analist_degisti": false
+  },
+  {
+   "kod": "PGSUS",
+   "sektor": "Ulastirma",
+   "eski_hedef": 232.25,
+   "yeni_hedef": 232.25,
+   "degisim_pct": 0.0,
+   "yon": "SABIT",
+   "analist_eski": 10,
+   "analist_yeni": 10,
+   "analist_degisti": false
+  },
+  {
+   "kod": "EREGL",
+   "sektor": "Metal",
+   "eski_hedef": 42.92,
+   "yeni_hedef": 42.65,
+   "degisim_pct": -0.6,
+   "yon": "SABIT",
+   "analist_eski": 11,
+   "analist_yeni": 11,
+   "analist_degisti": false
+  },
+  {
+   "kod": "YKBNK",
+   "sektor": "Banka",
+   "eski_hedef": 46.06,
+   "yeni_hedef": 45.73,
+   "degisim_pct": -0.7,
+   "yon": "SABIT",
+   "analist_eski": 14,
+   "analist_yeni": 14,
+   "analist_degisti": false
+  },
+  {
+   "kod": "MGROS",
+   "sektor": "Perakende",
+   "eski_hedef": 906.17,
+   "yeni_hedef": 895.44,
+   "degisim_pct": -1.2,
+   "yon": "ASAGI",
+   "analist_eski": 13,
+   "analist_yeni": 14,
+   "analist_degisti": true
+  },
+  {
+   "kod": "TTKOM",
+   "sektor": "Telekom",
+   "eski_hedef": 80.18,
+   "yeni_hedef": 78.81,
+   "degisim_pct": -1.7,
+   "yon": "ASAGI",
+   "analist_eski": 11,
+   "analist_yeni": 11,
+   "analist_degisti": false
+  },
+  {
+   "kod": "ULKER",
+   "sektor": "Gida",
+   "eski_hedef": 157.04,
+   "yeni_hedef": 152.91,
+   "degisim_pct": -2.6,
+   "yon": "ASAGI",
+   "analist_eski": 8,
+   "analist_yeni": 8,
+   "analist_degisti": false
+  },
+  {
+   "kod": "ISCTR",
+   "sektor": "Banka",
+   "eski_hedef": 18.36,
+   "yeni_hedef": 17.72,
+   "degisim_pct": -3.5,
+   "yon": "ASAGI",
+   "analist_eski": 14,
+   "analist_yeni": 13,
+   "analist_degisti": true
+  },
+  {
+   "kod": "AKBNK",
+   "sektor": "Banka",
+   "eski_hedef": 91.64,
+   "yeni_hedef": 88.33,
+   "degisim_pct": -3.6,
+   "yon": "ASAGI",
+   "analist_eski": 15,
+   "analist_yeni": 14,
+   "analist_degisti": true
+  },
+  {
+   "kod": "TCELL",
+   "sektor": "Telekom",
+   "eski_hedef": 155.94,
+   "yeni_hedef": 149.83,
+   "degisim_pct": -3.9,
+   "yon": "ASAGI",
+   "analist_eski": 9,
+   "analist_yeni": 9,
+   "analist_degisti": false
+  },
+  {
+   "kod": "MAVI",
+   "sektor": "Perakende",
+   "eski_hedef": 63.13,
+   "yeni_hedef": 60.39,
+   "degisim_pct": -4.3,
+   "yon": "ASAGI",
+   "analist_eski": 8,
+   "analist_yeni": 8,
+   "analist_degisti": false
+  },
+  {
+   "kod": "AEFES",
+   "sektor": "Gida",
+   "eski_hedef": 27.76,
+   "yeni_hedef": 26.42,
+   "degisim_pct": -4.8,
+   "yon": "ASAGI",
+   "analist_eski": 7,
+   "analist_yeni": 8,
+   "analist_degisti": true
+  },
+  {
+   "kod": "TRALT",
+   "sektor": "Madencilik",
+   "eski_hedef": 64.8,
+   "yeni_hedef": 61.47,
+   "degisim_pct": -5.1,
+   "yon": "ASAGI",
+   "analist_eski": 3,
+   "analist_yeni": 3,
+   "analist_degisti": false
+  },
+  {
+   "kod": "FROTO",
+   "sektor": "Otomotiv",
+   "eski_hedef": 130.27,
+   "yeni_hedef": 121.96,
+   "degisim_pct": -6.4,
+   "yon": "ASAGI",
+   "analist_eski": 13,
+   "analist_yeni": 13,
+   "analist_degisti": false
+  }
+ ],
+ "sektorler": {
+  "?": {
+   "YUKARI": 0,
+   "ASAGI": 0,
+   "SABIT": 1,
+   "genislik_pct": 0.0
+  },
+  "Kimya": {
+   "YUKARI": 1,
+   "ASAGI": 0,
+   "SABIT": 3,
+   "genislik_pct": 25.0
+  },
+  "Enerji": {
+   "YUKARI": 0,
+   "ASAGI": 0,
+   "SABIT": 6,
+   "genislik_pct": 0.0
+  },
+  "Holding": {
+   "YUKARI": 0,
+   "ASAGI": 0,
+   "SABIT": 4,
+   "genislik_pct": 0.0
+  },
+  "Banka": {
+   "YUKARI": 1,
+   "ASAGI": 2,
+   "SABIT": 4,
+   "genislik_pct": -14.3
+  },
+  "Telekom": {
+   "YUKARI": 0,
+   "ASAGI": 2,
+   "SABIT": 0,
+   "genislik_pct": -100.0
+  },
+  "GYO": {
+   "YUKARI": 0,
+   "ASAGI": 0,
+   "SABIT": 2,
+   "genislik_pct": 0.0
+  },
+  "Metal": {
+   "YUKARI": 1,
+   "ASAGI": 0,
+   "SABIT": 2,
+   "genislik_pct": 33.3
+  },
+  "Otomotiv": {
+   "YUKARI": 1,
+   "ASAGI": 1,
+   "SABIT": 0,
+   "genislik_pct": 0.0
+  },
+  "Cimento": {
+   "YUKARI": 0,
+   "ASAGI": 0,
+   "SABIT": 3,
+   "genislik_pct": 0.0
+  },
+  "Ulastirma": {
+   "YUKARI": 1,
+   "ASAGI": 0,
+   "SABIT": 2,
+   "genislik_pct": 33.3
+  },
+  "Gida": {
+   "YUKARI": 0,
+   "ASAGI": 2,
+   "SABIT": 1,
+   "genislik_pct": -66.7
+  },
+  "Insaat": {
+   "YUKARI": 1,
+   "ASAGI": 0,
+   "SABIT": 0,
+   "genislik_pct": 100.0
+  },
+  "Madencilik": {
+   "YUKARI": 0,
+   "ASAGI": 1,
+   "SABIT": 1,
+   "genislik_pct": -50.0
+  },
+  "Perakende": {
+   "YUKARI": 1,
+   "ASAGI": 2,
+   "SABIT": 0,
+   "genislik_pct": -33.3
+  },
+  "Savunma": {
+   "YUKARI": 0,
+   "ASAGI": 0,
+   "SABIT": 1,
+   "genislik_pct": 0.0
+  },
+  "Saglik": {
+   "YUKARI": 0,
+   "ASAGI": 0,
+   "SABIT": 1,
+   "genislik_pct": 0.0
+  }
+ }
 }
