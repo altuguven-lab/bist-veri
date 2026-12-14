@@ -3,7 +3,9 @@
 name: Aday tablosu
 on:
   schedule:
-    - cron: "37 17 * * 1-5"
+    - cron: "37 17 * * 1-5"          # yedek; asil tetik Cloudflare ZAMANLI 17:36 UTC (14.12 paket131)
+  repository_dispatch:
+    types: [aday_tablosu_tetikle]
   workflow_dispatch:
 permissions:
   contents: write
