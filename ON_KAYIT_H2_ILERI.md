@@ -1,6 +1,6 @@
 # Ön kayıt: H2 ileri dönem teyidi (H2_ILERI)
 
-**Durum: TASLAK 11.12.2026** — Altuğ "TASLAK 11.12.2026" ifadesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Betik (`h2_ileri.py`) onaysız çalışmaz.
+**Durum: TASLAK 11.12.2026** — Altuğ "ONAYLANDI 11.12.2026" ifadesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Betik (`h2_ileri.py`) onaysız çalışmaz.
 
 Hazırlayan: Claude, 11.12.2026 (paket128). Dayanak: `ON_KAYIT_H1_H3.md` H2 ("GEÇTİ alırsa bile sonraki 60 işlem gününde teyit zorunlu") ve kural 13 (PIT envanterinde H2 ZAYIF işaretli). Gözlem amaçlıdır, tavsiye değildir.
 
