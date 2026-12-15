@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-15 21:45
+# Kurum taramasi - 2026-12-15 23:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -80,6 +80,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## KAP: tasfiye / tedbir / kayyum gecen diger bildirimler
 
+- 15.12.2026 19:57:57 VESTEL ELEKTRONİK SANAYİ VE TİCARET - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1712021) Gruppo Industriale Vesit S.p.A.?nın gönüllü tasfiye sürecinin başlatılması hakkı
 - 14.12.2026 18:18:17 GEZİNOMİ SEYAHAT TURİZM TİCARET A.Ş - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1711313) Bağlı Ortaklığın Tasfiyesi Hakkında
 - 10.12.2026 19:41:22 VERUSATURK GİRİŞİM SERMAYESİ YATIRI - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710177) Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi
 - 10.12.2026 19:40:53 VERUSA HOLDİNG A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710175) Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi
