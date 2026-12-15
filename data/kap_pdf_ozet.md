@@ -1,11 +1,16 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-15 12:57 TR · durum OK · seçilen 8 · yeni 1 · hata 0
+Üretim: 2026-12-15 18:57 TR · durum OK · seçilen 13 · yeni 5 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 15.12.2026 17:04:05 | BIMAS,NTHOL | [Hak Kullanımı](https://www.kap.org.tr/tr/Bildirim/1711868) | BORSA İSTANBUL A.Ş. [kişi] KAP'ta yayınlanma tarihi ve saati: 15.12.2026 17:02:50 https://www.kap.org.tr/tr/Bildirim/1711868 Yapılan Açıklama Düzeltme mi ? [kişi], NTHOL 16.12.2026 tarihinden itibaren hak kullanımı işlem | OK |
+| 15.12.2026 16:37:01 | EKGYO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1711827) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 15.12.2026 16:03:34 | CANTE | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1711763) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 15.12.2026 15:54:11 | CANTE | [Kar Payı Dağıtım İşlemlerine İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1711755) | tur=kar_payi · Sermaye Piyasası Kurulu'nun (II-14.1) sayılı "Sermaye Piyasasında Finansal Raporlamaya İlişkin Esaslar Tebliği" hükümleri uyarınca hazırlanan ve bağımsız denetimden geçmiş 01.01.2025-31.12.2025 hesap dönem | OK |
+| 15.12.2026 12:09:02 | DAPGM,DGNMO,EGEGY,KUYAS,RALYH,THYAO | [SPK İşlem Yasağı Nedeniyle Pay Duyurusu](https://www.kap.org.tr/tr/Bildirim/1711606) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 15.12.2026 09:25:22 | DOHOL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1711428) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 14.12.2026 20:20:55 | DOHOL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1711369) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 14.12.2026 20:20:17 | DOHOL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1711368) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
@@ -61,8 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 08.12.2026 13:04:46 | TAVHL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708408) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 08.12.2026 12:20:56 | BALSU,GLYHO,KRSTL,LYDHO | [Endekslerde Kullanılan Fiili Dolaşımdaki Pay Oranı](https://www.kap.org.tr/tr/Bildirim/1708381) | - Endekslerde Kullanılan Fiili Dolaşımdaki [kişi] (%) [kişi] 41 09/12/2026 [kişi]. HOLDING 58 09/12/2026 [kişi] 80 09/12/2026 LYDIA HOLDING 16 09/12/2026 Endekslerde Kullanılan Fiili Dolaşımdaki Pay Oranı Değişiklikleri | OK |
 | 08.12.2026 09:22:09 | CLEBI | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708130) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 07.12.2026 20:35:04 | TTRAK | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708087) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
-| 07.12.2026 19:31:11 | TTKOM | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708071) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 07.12.2026 18:47:30 | GLYHO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708049) | Şirketimiz Bağlı Ortaklıkları GGY1 Gayrimenkul Yatırımları A.Ş. (38.500.000,-TL'den 91.500.000,-TL'ye), GGY3 Gayrimenkul Yatırımları A.Ş. (1.500.000,-TL'den 2.500.000,-TL'ye), Global Sigorta Aracılık Hizmetleri A.Ş. (3.6 | OK |
-| 07.12.2026 18:24:39 | HALKB,THL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708033) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
-| 07.12.2026 18:24:09 | HALKB,THL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708032) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
