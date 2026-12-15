@@ -1,6 +1,6 @@
 # Ön kayıt: Grup-ardışık karar (erken hüküm ve beyhudelik durdurması)
 
-**Durum: TASLAK 15.12.2026** — Onay için yalnız bu satırın başındaki TASLAK kelimesini ONAYLANDI yapıp commit et. Onay yoksa aşağıdaki testlerin hükmü kendi ön kayıtlarındaki sabit örneklem kuralıyla verilir; `ardisik_karar.py` yalnız bilgi üretir.
+**Durum: ONAYLANDI 15.12.2026** — Onay için yalnız bu satırın başındaki TASLAK kelimesini ONAYLANDI yapıp commit et. Onay yoksa aşağıdaki testlerin hükmü kendi ön kayıtlarındaki sabit örneklem kuralıyla verilir; `ardisik_karar.py` yalnız bilgi üretir.
 
 Hazırlayan: Claude, 15.12.2026 (paket134). Dayanak: Altuğ'un 15.12 talebi ("hüküm tarihlerini erkene çekmek; daha hızlı ve doğru karar"). Gözlem amaçlıdır, tavsiye değildir.
 
