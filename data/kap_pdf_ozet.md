@@ -1,11 +1,12 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-15 09:03 TR · durum OK · seçilen 7 · yeni 0 · hata 0
+Üretim: 2026-12-15 12:57 TR · durum OK · seçilen 8 · yeni 1 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 15.12.2026 09:25:22 | DOHOL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1711428) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 14.12.2026 20:20:55 | DOHOL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1711369) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 14.12.2026 20:20:17 | DOHOL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1711368) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 14.12.2026 20:01:54 | HEKTS | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1711365) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
@@ -65,4 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 07.12.2026 18:47:30 | GLYHO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708049) | Şirketimiz Bağlı Ortaklıkları GGY1 Gayrimenkul Yatırımları A.Ş. (38.500.000,-TL'den 91.500.000,-TL'ye), GGY3 Gayrimenkul Yatırımları A.Ş. (1.500.000,-TL'den 2.500.000,-TL'ye), Global Sigorta Aracılık Hizmetleri A.Ş. (3.6 | OK |
 | 07.12.2026 18:24:39 | HALKB,THL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708033) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 07.12.2026 18:24:09 | HALKB,THL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708032) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 07.12.2026 18:12:17 | ANHYT | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708021) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
