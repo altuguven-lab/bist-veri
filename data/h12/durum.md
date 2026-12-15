@@ -1,15 +1,15 @@
 # H12 Yuksek hacimli P4_HAZIRLIK - ileriye donuk
 
-Uretim 2026-12-12T12:20 UTC | on kayit `350ebacca31eca52` | durum **KENAR_YOK**
+Uretim 2026-12-15T16:51 UTC | on kayit `350ebacca31eca52` | durum **KENAR_YOK**
 
 Salt olcum, tavsiye degildir. Ara raporlar hukum degildir.
 
-Ilerleme: ana grupta T+3 hesaplanmis olay 120 / 100 (bitis en gec 2027-04-30)
+Ilerleme: ana grupta T+3 hesaplanmis olay 143 / 100 (bitis en gec 2027-04-30)
 
 | Grup | n | Net T+3 ort % | t (gun kumelenmis) |
 |---|---|---|---|
-| relvol >= 1 (ana) | 120 | -0.775 | -3.6 |
-| relvol < 1 (karsilastirma) | 253 | -0.397 | -2.76 |
-| Plasebo (63 gun once, yalniz nihai hukumde) | 120 | 0.674 | 1.23 |
+| relvol >= 1 (ana) | 143 | -0.838 | -4.53 |
+| relvol < 1 (karsilastirma) | 296 | -0.387 | -2.66 |
+| Plasebo (63 gun once, yalniz nihai hukumde) | 143 | 0.448 | 0.91 |
 
-Ek: {"sektore_gore_T3": {"n": 108, "ort": -0.274, "t": -1.16, "gun": 22}, "net_T5": {"n": 114, "ort": -0.855, "t": -3.62, "gun": 20}, "aylik_ort": {"2026-11": -0.724, "2026-12": -0.982}, "en_buyuk_5": [{"sembol": "TRMET", "gun": "2026-11-26", "net_T3": 6.79}, {"sembol": "EKGYO", "gun": "2026-11-26", "net_T3": -6.53}, {"sembol": "THYAO", "gun": "2026-11-17", "net_T3": 6.39}, {"sembol": "TRMET", "gun": "2026-11-23", "net_T3": -6.28}, {"sembol": "HALKB", "gun": "2026-11-11", "net_T3": -6.16}]}
+Ek: {"sektore_gore_T3": {"n": 130, "ort": -0.288, "t": -1.45, "gun": 25}, "net_T5": {"n": 127, "ort": -0.786, "t": -3.52, "gun": 23}, "aylik_ort": {"2026-11": -0.724, "2026-12": -1.073}, "en_buyuk_5": [{"sembol": "TRMET", "gun": "2026-11-26", "net_T3": 6.79}, {"sembol": "THYAO", "gun": "2026-12-10", "net_T3": 6.71}, {"sembol": "TRMET", "gun": "2026-12-10", "net_T3": -6.58}, {"sembol": "THYAO", "gun": "2026-12-09", "net_T3": 6.56}, {"sembol": "EKGYO", "gun": "2026-11-26", "net_T3": -6.53}]}
