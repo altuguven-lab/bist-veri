@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2026-12-15T14:45:29.440433+00:00",
- "uretim_tr": "2026-12-15 17:45",
+ "uretim_utc": "2026-12-15T16:46:13.295824+00:00",
+ "uretim_tr": "2026-12-15 19:46",
  "pencere_gun": 7,
  "not": "Salt veri toplama; tavsiye degildir. Brifing bu dosyayi kurum_kumesi.json ile birlikte okur. Durumu OK olmayan kaynak icin 'yok' denmez.",
  "kaynaklar": [
@@ -10,7 +10,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-10",
-   "kontrol_tr": "2026-12-15 17:45",
+   "kontrol_tr": "2026-12-15 19:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-10",
@@ -131,7 +131,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-14",
-   "kontrol_tr": "2026-12-15 17:45",
+   "kontrol_tr": "2026-12-15 19:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-14",
@@ -239,7 +239,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-07",
-   "kontrol_tr": "2026-12-15 17:45",
+   "kontrol_tr": "2026-12-15 19:45",
    "son_7_gun": []
   },
   {
@@ -248,7 +248,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-04",
-   "kontrol_tr": "2026-12-15 17:45",
+   "kontrol_tr": "2026-12-15 19:46",
    "son_7_gun": []
   }
  ],
@@ -256,6 +256,50 @@
   "arsiv_son_gun": "2026-12-15",
   "arsiv_durum": "OK",
   "kurum_bildirimleri": [
+   {
+    "gun": "2026-12-15",
+    "zaman": "15.12.2026 18:21:42",
+    "kurum": "BORSA İSTANBUL A.Ş.",
+    "konu": "BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu",
+    "ozet": "Pay Piyasasında Volatilite Bazlı Tedbir Sistemi",
+    "kod": "",
+    "ilgili": "CEMZY, FRIGO, HEDEF, IMASM",
+    "kritik": true,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1711972"
+   },
+   {
+    "gun": "2026-12-15",
+    "zaman": "15.12.2026 17:44:52",
+    "kurum": "BORSA İSTANBUL A.Ş.",
+    "konu": "İşlem İptali",
+    "ozet": "BAP İşlem İptali",
+    "kod": "",
+    "ilgili": "",
+    "kritik": true,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1711919"
+   },
+   {
+    "gun": "2026-12-15",
+    "zaman": "15.12.2026 17:44:39",
+    "kurum": "MERKEZİ KAYIT KURULUŞU A.Ş.",
+    "konu": "Merkezi Kayıt Kuruluşu A.Ş. Duyurusu",
+    "ozet": "Gerçekleşmeyen İtfa/Kupon/Getiri Ödemesi",
+    "kod": "",
+    "ilgili": "ALNUS, TRBNK",
+    "kritik": false,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1711918"
+   },
+   {
+    "gun": "2026-12-15",
+    "zaman": "15.12.2026 17:41:26",
+    "kurum": "MERKEZİ KAYIT KURULUŞU A.Ş.",
+    "konu": "Borsada İşlem Gören Tipe Dönüşüm Duyurusu",
+    "ozet": "DÖNÜŞÜM",
+    "kod": "",
+    "ilgili": "DGNMO, KUYAS, RALYH",
+    "kritik": false,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1711916"
+   },
    {
     "gun": "2026-12-15",
     "zaman": "15.12.2026 12:35:53",
@@ -1033,19 +1077,47 @@
   ],
   "rutin_sayim": {
    "Pay Alım Satım Bildirimi": 100,
-   "Borçlanma Araçları, Yatırım Fonları ve Varant İtfa/Kupon/Getiri/ Nakdi Uzlaşı Ödeme İşlemleri": 5,
-   "Borçlanma Araçlarının / Kira Sertifikalarının İşlem Görmeye Başlaması": 5,
-   "Takasbank Ödünç Pay Piyasası Günlük Bülten": 5,
-   "Takasbank Para Piyasası Günlük Bülten": 5,
-   "Hak Kullanımı": 5,
-   "Pay Mali Hak Kullanım İşlemi - Nakit Ödeme": 2,
-   "Varantların veya Sertifikaların İşlem Görmeye Başlaması": 1
+   "Borçlanma Araçlarının / Kira Sertifikalarının İşlem Görmeye Başlaması": 6,
+   "Borçlanma Araçları, Yatırım Fonları ve Varant İtfa/Kupon/Getiri/ Nakdi Uzlaşı Ödeme İşlemleri": 6,
+   "Takasbank Ödünç Pay Piyasası Günlük Bülten": 6,
+   "Hak Kullanımı": 6,
+   "Takasbank Para Piyasası Günlük Bülten": 6,
+   "Varantların veya Sertifikaların İşlem Görmeye Başlaması": 2,
+   "Pay Mali Hak Kullanım İşlemi - Nakit Ödeme": 2
   }
  },
  "izleme": {
   "terim_sayisi": 20,
   "kod_sayisi": 13,
   "eslesmeler": [
+   {
+    "gun": "2026-12-15",
+    "zaman": "15.12.2026 18:11:45",
+    "kurum": "TUKAŞ GIDA SANAYİ VE TİCARET A.Ş.",
+    "konu": "Payların Geri Alınmasına İlişkin Bildirim",
+    "ozet": "Payların Geri Alınmasına İlişkin Bildirim",
+    "kod": "TUKAS",
+    "ilgili": "",
+    "kritik": false,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1711962",
+    "eslesen": [
+     "TUKAS"
+    ]
+   },
+   {
+    "gun": "2026-12-15",
+    "zaman": "15.12.2026 17:06:19",
+    "kurum": "SELÇUK ECZA DEPOSU TİCARET VE SANAYİ A.Ş.",
+    "konu": "Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim",
+    "ozet": "Kayıtlı Sermaye Tavanı Süre Uzatımına İlişkin SPK Başvurusu",
+    "kod": "SELEC",
+    "ilgili": "",
+    "kritik": false,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1711871",
+    "eslesen": [
+     "SELEC"
+    ]
+   },
    {
     "gun": "2026-12-15",
     "zaman": "15.12.2026 12:35:53",
@@ -1487,7 +1559,8 @@
     "2026-12-08": 2,
     "2026-12-09": 1,
     "2026-12-10": 17,
-    "2026-12-14": 6
+    "2026-12-14": 6,
+    "2026-12-15": 1
    },
    "DSTKF": {
     "2026-12-08": 5,
@@ -1495,21 +1568,21 @@
     "2026-12-10": 7,
     "2026-12-11": 5,
     "2026-12-14": 2,
-    "2026-12-15": 2
+    "2026-12-15": 6
    },
    "IEYHO": {
     "2026-12-08": 1,
     "2026-12-10": 3,
     "2026-12-11": 1,
     "2026-12-14": 1,
-    "2026-12-15": 4
+    "2026-12-15": 6
    },
    "KTLEV": {
     "2026-12-08": 1,
     "2026-12-09": 1,
     "2026-12-10": 8,
     "2026-12-11": 4,
-    "2026-12-15": 1
+    "2026-12-15": 2
    },
    "ODINE": {
     "2026-12-08": 2,
@@ -1517,13 +1590,14 @@
     "2026-12-10": 6,
     "2026-12-11": 6,
     "2026-12-14": 2,
-    "2026-12-15": 1
+    "2026-12-15": 2
    },
    "OZATD": {
     "2026-12-08": 1,
     "2026-12-09": 1,
     "2026-12-10": 4,
-    "2026-12-14": 1
+    "2026-12-14": 1,
+    "2026-12-15": 1
    },
    "SELEC": {
     "2026-12-10": 1,
