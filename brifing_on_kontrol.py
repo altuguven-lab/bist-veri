@@ -548,6 +548,13 @@ def main():
         oran = "; ".join(f"%{y['deger']:g}" for y in d.get("yuzdeler") or [] if y.get("deger") is not None)
         L.append(f"- {d.get('tarih')} {d.get('duyuru_no') or ''} [{d.get('baslik')}]({d.get('link')}) · {d.get('teyit', d.get('durum'))}"
                  + (f" · oranlar: {oran}" if oran else ""))
+    ma = oku("data/makro_aktivite.json")                              # 15.12 (paket136): makro ruzgar (bilgi)
+    if ma:
+        L += ["", "## Makro rüzgâr (gerçekleşen faaliyet; bilgi, sinyal değildir)", "",
+              f"- Üretim {str(ma.get('uretim_utc'))[:16]} UTC (TCMB EVDS ✅). Yıllık = aynı haftanın bir yıl öncesine göre; ivme = son 4 hafta ort. − önceki 4 hafta (puan)."] + \
+             [f"- {r['ad']} ({r.get('son_donem')}): yıllık %{r.get('yillik_nominal_pct')}, 4 hafta ort. %{r.get('yillik_4hafta_ort_pct')}, "
+              f"ivme {r.get('ivme_puan')}, reel %{r.get('yillik_reel_4hafta_pct')} · {', '.join(r.get('hisseler') or [])}"
+              if r.get("durum") == "OK" else f"- {r['ad']}: {r.get('durum')}" for r in ma.get("seriler") or []]
     try:                                                               # 15.12 (paket134): karar panosu
         import karar_panosu
         kp = karar_panosu.satirlar()
