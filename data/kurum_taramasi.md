@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-15 23:45
+# Kurum taramasi - 2026-12-16 01:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -6,19 +6,18 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 | Kaynak | Durum | En son kayit | Son 7 gun |
 |---|---|---|---|
-| [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-10 | 2 |
-| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-14 | 4 |
+| [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-16 | 2 |
+| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-14 | 2 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 0 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-04 | 0 |
-| KAP arsivi | **OK** | 2026-12-15 | 60 kurum bildirimi |
+| KAP arsivi | **OK** | 2026-12-15 | 51 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
+- 2026-12-16 [Bülten No : 2026/91 Yayımlanma : 16 Aralık 2026 Çarşamba](https://spk.gov.tr/data/6b21b2748f95db085cb3c92e/2026-91.pdf)
 - 2026-12-10 [Bülten No : 2026/90 Yayımlanma : 10 Aralık 2026 Perşembe](https://spk.gov.tr/data/6b1ae1258f95db15987e3afa/2026-90.pdf)
-- 2026-12-08 [Bülten No : 2026/89 Yayımlanma : 08 Aralık 2026 Salı](https://spk.gov.tr/data/6b184c3d8f95db33a42eca8c/2026-89.pdf)
-- Bulten 2026/89 (2026-12-08): karar turleri {'ilke_karari': 5, 'halka_arz_onayi': 2}; gecen kodlar -
-- Son bulten 2026/90: karar turleri {'islem_yasagi': 2, 'tedbir': 3, 'suc_duyurusu': 1, 'idari_para_cezasi': 1}; gecen kodlar EGEGY
-  - Karar turune gore kodlar: islem_yasagi+tedbir: EGEGY
+- Bulten 2026/90 (2026-12-10): karar turleri {'islem_yasagi': 2, 'tedbir': 3, 'suc_duyurusu': 1, 'idari_para_cezasi': 1}; gecen kodlar EGEGY
+- Son bulten 2026/91: karar turleri {'islem_yasagi': 2, 'tedbir': 3, 'suc_duyurusu': 1, 'idari_para_cezasi': 12, 'tasfiye': 1, 'ilke_karari': 6, 'halka_arz_onayi': 1}; gecen kodlar -
 
 ## takasbank (son 7 gun)
 
@@ -30,10 +29,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
   - PDF degisen: 1)Vadeler Arası Yayılma Pozisyonu Riski (Intra-Commodity Spread Charge) Vadeli İşlem Sözleşmeleri ve Opsiyon Sözleşmeleri (Futures and Options) Kontratlar (Contracts) Vadeler Arası Yayılma Pozisyonu R
   - PDF yururluk: 15.12.2026 Salı günü, gün içi ilk risk hesaplama anından itibaren geçerli olacak değişen risk parametreleri ile merkezi karşı taraf ve teminat yönetimi hizmeti verilen piyasalarda risk hesaplamasında kullanılan tüm değer
   - Evren kodlari: AKBNK 660, YKBNK 380, GARAN 1,480, ISCTR 110, SAHOL 730, KCHOL 1,795, THYAO 3,245, TAVHL 3,240, EREGL 320, ASELS 4,145, ASTOR 1,900, MGROS 4,250
-- 2026-12-08 [Kolektif Yatırım Kuruluşları Şartlı Virman Talimatına Gerekçe Alanının Eklenmesi Hk.](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2183-3e4d44aa-ab4e-46bf-887e-9785e56cfd97.pdf)
-  - PDF konu: Bu kapsamda, virman işlemlerinde yeknesaklığın sağlanması amacıyla Kolektif Yatırım Kuruluşlarının Pay Piyasası şartlı virman talimatlarına da "virman gerekçesi" alanı eklenmesine yönelik geliştirmeler tamamlanmış olup, 
-  - PDF yururluk: Halka Açık (Tasnif Dışı) Dosya aktarma yöntemi ile yapılacak virman girişlerine ilişkin dosya formatı da ekte yer almakta olup, ilgili format geçiş ile birlikte kullanılmaya başlanacak olup ilgili revizyon 16.12.2026 tar
-- 2026-12-08 [12 Aralık 2026 Planlı Çalışması Hk.](https://www.takasbank.com.tr/tr/duyurular/duyuru-detay/12-aralik-2026-planli-calismasi-hk)
 
 ## KAP: kurum bildirimleri (SPK, BIST, Takasbank, MKK, KAP)
 
@@ -114,14 +109,14 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
-- ANELE: 12-08: 2, 12-09: 1, 12-10: 17, 12-14: 6, 12-15: 1
-- DSTKF: 12-08: 5, 12-09: 1, 12-10: 7, 12-11: 5, 12-14: 2, 12-15: 6
-- IEYHO: 12-08: 1, 12-10: 3, 12-11: 1, 12-14: 1, 12-15: 6
-- KTLEV: 12-08: 1, 12-09: 1, 12-10: 8, 12-11: 4, 12-15: 2
-- ODINE: 12-08: 2, 12-09: 1, 12-10: 6, 12-11: 6, 12-14: 2, 12-15: 2
-- OZATD: 12-08: 1, 12-09: 1, 12-10: 4, 12-14: 1, 12-15: 1
+- ANELE: 12-09: 1, 12-10: 17, 12-14: 6, 12-15: 1
+- DSTKF: 12-09: 1, 12-10: 7, 12-11: 5, 12-14: 2, 12-15: 6
+- IEYHO: 12-10: 3, 12-11: 1, 12-14: 1, 12-15: 6
+- KTLEV: 12-09: 1, 12-10: 8, 12-11: 4, 12-15: 2
+- ODINE: 12-09: 1, 12-10: 6, 12-11: 6, 12-14: 2, 12-15: 2
+- OZATD: 12-09: 1, 12-10: 4, 12-14: 1, 12-15: 1
 - SELEC: 12-10: 1, 12-11: 1, 12-14: 1, 12-15: 1
-- TEHOL: 12-08: 1, 12-09: 3, 12-10: 3
+- TEHOL: 12-09: 3, 12-10: 3
 - VSNMD: 12-14: 1
 
 ## Takvim (bugun-1 .. +14 gun)
@@ -145,10 +140,12 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 2026-12-22 14:30 TCMB finansal kesim disi firmalarin doviz varlik/yukumlulukleri (Ekim) (teyitli)
 - 2026-12-23 10:00 TCMB hanehalki beklenti anketi ve sektorel enflasyon beklentileri (Aralik) (teyitli)
 - 2026-12-24 16:30 ABD haftalik issizlik basvurulari (kurala gore)
+- UYARI: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
 
 ## Kontrol edilemeyenler
 
 - takvim: 2026-12-17 ECB para politikasi karari (toplanti 16-17.12) - birincil kaynakla teyit edilmedi
 - takvim: 2026-12-17 TCMB PPK toplanti ozeti - birincil kaynakla teyit edilmedi
+- takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
 
 Gozlem amaclidir, tavsiye degildir.
