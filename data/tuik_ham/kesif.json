@@ -1,5 +1,5 @@
 {
- "tarih": "2026-12-15T05:21:55.320662+00:00",
+ "tarih": "2026-12-15T07:22:08.842677+00:00",
  "kesif": [
   {
    "url": "https://veriportali.tuik.gov.tr/",
@@ -11,18 +11,15 @@
   },
   {
    "url": "https://data.tuik.gov.tr/",
-   "durum": 200,
-   "son_url": "https://veriportali.tuik.gov.tr/",
-   "tur": "text/html",
-   "boyut": 3692,
-   "baglantilar": []
+   "durum": "HATA",
+   "hata": "The read operation timed out"
   },
   {
    "url": "https://www.tuik.gov.tr/",
    "durum": 200,
    "son_url": "https://www.tuik.gov.tr/",
    "tur": "text/html",
-   "boyut": 431326,
+   "boyut": 431396,
    "baglantilar": [
     {
      "url": "https://www.tuik.gov.tr/Kurumsal/Haber_Bulteni_Hazirlama_El_Kitabi",
@@ -83,14 +80,14 @@
    "yontem": "playwright",
    "durum": "ACILDI",
    "son_url": "https://veriportali.tuik.gov.tr/Takvim",
-   "metin_karakter": 1775,
+   "metin_karakter": 1674,
    "json_yanit": 5,
    "json_adresleri": [
     "https://veriportali.tuik.gov.tr/config.json",
     "https://giris.tuik.gov.tr/realms/web/.well-known/openid-configuration",
+    "https://veriportali.tuik.gov.tr/api/tr/press/latest",
     "https://veriportali.tuik.gov.tr/api/tr/data/autocomplete?text=",
-    "https://veriportali.tuik.gov.tr/api/tr/indicators",
-    "https://veriportali.tuik.gov.tr/api/tr/press/latest"
+    "https://veriportali.tuik.gov.tr/api/tr/indicators"
    ],
    "olay": 21
   },
@@ -111,12 +108,12 @@
    "yontem": "playwright",
    "durum": "ACILDI",
    "son_url": "https://takvim.tuik.gov.tr/Home/Index",
-   "metin_karakter": 4568,
+   "metin_karakter": 4491,
    "json_yanit": 5,
    "json_adresleri": [
-    "https://takvim.tuik.gov.tr/Home/BilgilendirmeDuyurular?value=1",
     "https://takvim.tuik.gov.tr/Home/BilgilendirmeDuyurular?value=0",
     "https://takvim.tuik.gov.tr/Home/GetPopUp",
+    "https://takvim.tuik.gov.tr/Home/BilgilendirmeDuyurular?value=1",
     "https://takvim.tuik.gov.tr/Home/GetGostergeler",
     "https://takvim.tuik.gov.tr/Home/GetTuketiciFiyatEndeksiGrafik"
    ],

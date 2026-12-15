@@ -1,8 +1,33 @@
 {
- "uretim_utc": "2026-12-15T05:21:55.320662+00:00",
- "durum": "KESIF",
- "acilan_sayfa": 7,
+ "uretim_utc": "2026-12-15T07:22:08.842677+00:00",
+ "durum": "OK",
+ "acilan_sayfa": 6,
  "denenen_sayfa": 10,
- "olaylar": [],
+ "olaylar": [
+  {
+   "tarih": "2026-12-15",
+   "saat": "10:00",
+   "ad": "İnşaat Üretim Endeksi",
+   "kaynak": "https://veriportali.tuik.gov.tr/api/tr/press/latest"
+  },
+  {
+   "tarih": "2026-12-15",
+   "saat": "10:00",
+   "ad": "İnşaat Üretim Endeksi [2021=100]-Revizyon Geçmişi",
+   "kaynak": "https://veriportali.tuik.gov.tr/api/tr/press/latest"
+  },
+  {
+   "tarih": "2026-12-15",
+   "saat": null,
+   "ad": "15 Aralık 2026\tİnşaat Üretim Endeksi\tEkim 2026\tHaber Bülteni\t",
+   "kaynak": "https://veriportali.tuik.gov.tr/Takvim"
+  },
+  {
+   "tarih": "2026-12-15",
+   "saat": null,
+   "ad": "15 Aralık 2026\tİnşaat Üretim Endeksi [2021=100]-Revizyon Geçmişi\t2026-10\tTablolar ve Grafikler\t",
+   "kaynak": "https://veriportali.tuik.gov.tr/Takvim"
+  }
+ ],
  "not": "TUIK sayfalarindan ayiklanan yayim tarihleri (birincil). durum KESIF ise henuz olay ayristirilamadi; data/tuik_ham/kesif.json'a bakilir. Salt veri, tavsiye degildir."
 }
