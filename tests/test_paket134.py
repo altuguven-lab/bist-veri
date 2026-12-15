@@ -33,3 +33,14 @@ def test_ek_kosul_ve_onay(tmp_path, monkeypatch):
     assert not ak.onayli(str(p))
     p.write_text("**Durum: ONAYLANDI 15.12.2026** — ...\n", encoding="utf-8")
     assert ak.onayli(str(p))
+
+
+def test_uyelik_eski_ceyrekler_korunur(tmp_path):
+    # 15.12 (paket135): yalniz son ceyregi goren kosu gecmisi silmez
+    import json
+    import bist100_uyelik_geri as bu
+    y = tmp_path / "b.json"
+    y.write_text(json.dumps({"donemler": {"2015Q3": {"uyeler": ["A"]}, "2026Q4": {"uyeler": ["ESKI"]}}}))
+    s = {"ilk": "2026Q4", "donemler": {"2026Q4": {"uyeler": ["YENI"]}}}
+    assert bu.eski_donemleri_koru(s, str(y)) == ["2015Q3"]
+    assert s["ilk"] == "2015Q3" and s["donemler"]["2026Q4"]["uyeler"] == ["YENI"] and list(s["donemler"]) == ["2015Q3", "2026Q4"]

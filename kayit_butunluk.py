@@ -100,6 +100,29 @@ def kume_kontrol(yol, alan, yururluk=KUME_YURURLUK):
     return len(satirlar), hatalar
 
 
+# 15.12 (paket135): nokta-zaman uyelik gecmisi; bir ceyrek (donemler anahtari) sonraki surumde kaybolamaz.
+KAPSAM_ANAHTAR = [("data/arsiv/endeks_uyelik_geri/bist100.json", "donemler")]
+ANAHTAR_YURURLUK = "2026-12-15"
+
+
+def anahtar_kontrol(yol, alan, yururluk=ANAHTAR_YURURLUK):
+    satirlar = [x.split(" ", 1) for x in git("log", "--format=%H %cI", "--reverse", "--", yol).splitlines() if x.strip()]
+    hatalar, onceki = [], None
+    for h, tarih in satirlar:
+        try:
+            d = json.loads(git("show", f"{h}:{yol}")).get(alan)
+            k = set(d) if isinstance(d, dict) else None
+        except Exception:                                              # noqa: BLE001
+            k = None
+        if onceki is not None and tarih[:10] >= yururluk:
+            if k is None:
+                hatalar.append(f"{yol}: {h[:8]} commit'inde dosya okunamaz ya da '{alan}' yok")
+            elif not onceki <= k:
+                hatalar.append(f"{yol}: {h[:8]} commit'inde {len(onceki - k)} {alan} anahtari kayboldu")
+        onceki = k if k is not None else onceki
+    return len(satirlar), hatalar
+
+
 def main():
     if git("rev-parse", "--is-shallow-repository").strip() == "true":
         print("UYARI: sig klon; tam gecmis icin fetch-depth: 0 gerekir")
@@ -118,6 +141,10 @@ def main():
             n, h = kume_kontrol(yol, alan)
             toplam += n
             hatalar += h
+    for yol, alan in KAPSAM_ANAHTAR:
+        n, h = anahtar_kontrol(yol, alan)
+        toplam += n
+        hatalar += h
     print(f"Kayit butunlugu: {toplam} surum incelendi; ihlal: {len(hatalar)} | bilinen istisna (config/kayit_butunluk_istisna.json): {len(ISTISNA)}")
     for x in hatalar:
         print(" -", x)

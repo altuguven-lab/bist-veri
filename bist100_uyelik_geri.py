@@ -587,6 +587,23 @@ def md(s):
     return "\n".join(L) + "\n"
 
 
+def eski_donemleri_koru(s, yol):
+    """Bu kosuda yeniden kurulmayan eski ceyrekleri mevcut dosyadan korur (bkz. main'deki 15.12 notu)."""
+    try:
+        eski = json.load(open(yol, encoding="utf-8")).get("donemler") or {}
+    except Exception:                                                  # noqa: BLE001
+        eski = {}
+    korunan = sorted(set(eski) - set(s["donemler"]))
+    for q in korunan:
+        s["donemler"][q] = eski[q]
+    s["donemler"] = dict(sorted(s["donemler"].items()))
+    if korunan:
+        s["ilk"] = min(s["donemler"])
+        s["korunan_eski_donemler"] = {"adet": len(korunan), "ilk": korunan[0], "son": korunan[-1],
+                                      "not": "bu kosuda kaynak sayfada gorunmedigi icin yeniden kurulmadi; onceki kayittan korundu"}
+    return korunan
+
+
 def main():
     html, hata = indir(LISTE_URL, f"liste_{dt.date.today().isoformat()}", bekle=0)
     if not html:
@@ -667,6 +684,10 @@ def main():
                           "yedekler": yedekler.get(q, []), "kesinlik": kesinlik(q)}
                       for q, v in M.items()}}
     s["bagimsiz_teyit"] = kap_pdf_karsilastir(degisiklik, yedekler)
+    # 15.12 (paket135): 14.12 haftalik kosusu duyuru listesi sayfasinda yalniz son duyurulari gordu ve yalniz 2026Q4'u kurup
+    # 46 ceyreklik gecmisi tek ceyrege INDIRDI (A4_PIT, aday tablosu, sagkalim, rotasyon gibi nokta-zaman okuyuculari etkilenir).
+    # Artik bu kosuda yeniden kurulmayan eski ceyrekler mevcut dosyadan KORUNUR; yeniden kurulan ceyrekler gunceller.
+    eski_donemleri_koru(s, f"{CIKTI}/bist100.json")
     os.makedirs(CIKTI, exist_ok=True)
     json.dump(s, open(f"{CIKTI}/bist100.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     open(f"{CIKTI}/bist100.md", "w", encoding="utf-8").write(md(s))
