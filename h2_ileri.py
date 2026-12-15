@@ -63,9 +63,24 @@ def main():
     kesim = son if tamam else bugun
     ana = h2_alarm(bas=bas, son=kesim, yol=CSV)
     h = hukum(ana, tamam)
+    # 15.12 (paket134): grup-ardisik (ON_KAYIT_ARDISIK.md). n = pencerede kesime kadar gecen islem gunu.
+    import ardisik_karar as ak
+    from golge_kiyas import islem_gunleri, tatil_kumesi
+    n_gun = len(islem_gunleri(bas, kesim, tatil_kumesi()))
+    tt = ana.get("tum") or {}
+    ard = ak.test_karari("H2_ILERI", tt.get("t"), n_gun, ek_kosul=(tt.get("ort") or 0) > 0.10)
+    if ard.get("onayli"):
+        if ard.get("durum") in ("ERKEN_GECTI", "SON_GECTI"):
+            h = "GECTI" + (" (erken)" if ard["durum"] == "ERKEN_GECTI" else "")
+            tamam = True
+        elif ard.get("durum") == "BEYHUDE":
+            h = "ZAYIF (erken, beyhude)" if (tt.get("ort") or 0) > 0 else "ELENDI (erken, beyhude)"
+            tamam = True
+        elif ard.get("durum") == "SON_GECMEDI" and h == "GECTI":
+            h = "ZAYIF"                                               # ardisik son esik (2,49) sabit esigin (2,39) ustunde
     sha = hashlib.sha256(open(CSV, "rb").read()).hexdigest()[:12] if os.path.exists(CSV) else None
     s = {"uretim_utc": datetime.now(timezone.utc).isoformat(), "pencere": [bas, son], "veri_kesimi": kesim,
-         "durum": "TAMAM" if tamam else "ARA_RAPOR", "hukum": h, "girdi_sha256_12": sha,
+         "durum": "TAMAM" if tamam else "ARA_RAPOR", "hukum": h, "girdi_sha256_12": sha, "ardisik": ard,
          "on_kayit_sha256_12": hashlib.sha256(open(ON_KAYIT, "rb").read()).hexdigest()[:12],
          "birincil": ana,
          "bilgi_eski_7_tur": h2_alarm(bas=bas, son=kesim, turler=ESKI_TURLER, yol=CSV),
@@ -100,7 +115,10 @@ def md(s):
          "Gözlem amaçlıdır, tavsiye değildir. Kurallar: ON_KAYIT_H2_ILERI.md.", ""]
     if s["durum"] != "TAMAM":
         L += ["**ARA RAPOR — hükme girmez; erken durdurma yapılmaz.**", ""]
+    a_ = s.get("ardisik") or {}
     L += [f"**Hüküm: {s['hukum']}**", "",
+          f"Grup-ardışık ({'ONAYLI' if a_.get('onayli') else 'bilgi; ON_KAYIT_ARDISIK onaysız'}): {a_.get('n')}/{a_.get('N')} işlem günü, durum {a_.get('durum')}, "
+          f"bu/sonraki bakışın eşiği z ≥ {a_.get('esik', a_.get('sonraki_esik'))}, koşullu güç {a_.get('kosullu_guc')}.", "",
           "| | olay | gün | ort. avantaj (puan) | t |", "|---|---|---|---|---|",
           f"| Birincil (tüm YUKARI) | {t.get('n')} | {t.get('gun')} | {t.get('ort')} | {t.get('t')} |"]
     for ad, k in (("Bilgi: 27.10'daki 7 tür", "bilgi_eski_7_tur"), ("Bilgi: Temmuz → kesim birleşik", "bilgi_birlesik_temmuz")):

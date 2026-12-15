@@ -387,6 +387,16 @@ def ozet_kur(kayit, s, bas, p, simdi, sayac=None):
     t_ = nw_t(x)
     hk = "BEKLIYOR" if len(s) < MIN_GUN_HUKUM else ("GECTI" if ort > 0 and (t_ or 0) >= 2 and p is not None and p < 0.05 else
                                                    "TERS" if (t_ or 0) <= -2 else "KENAR_YOK")
+    # 15.12 (paket134): grup-ardisik karar (ON_KAYIT_ARDISIK.md). Onayliysa resmi bakislarda erken hukum/beyhudelik; onaysizsa bilgi.
+    import ardisik_karar as ak
+    ard = ak.test_karari("ADAY_TABLOSU", t_, len(s), ek_kosul=bool(ort is not None and ort > 0 and p is not None and p < 0.05))
+    if ard.get("onayli") and hk != "TERS":
+        if ard.get("durum") in ("ERKEN_GECTI", "SON_GECTI"):
+            hk = "GECTI" + (" (erken)" if ard["durum"] == "ERKEN_GECTI" else "")
+        elif ard.get("durum") == "BEYHUDE":
+            hk = "KENAR_YOK (erken, beyhude)"
+        elif ard.get("durum") == "SON_GECMEDI":
+            hk = "KENAR_YOK"
     ileri = {g: k for g, k in kayit.items() if not bas or g >= bas}
     kmb = sorted({kb for r in s for kb in r["kombinasyon"].values()})
     kf = [r["kapanis_fark_pct"] for r in s if r["kapanis_fark_pct"] is not None]
@@ -401,7 +411,7 @@ def ozet_kur(kayit, s, bas, p, simdi, sayac=None):
             # 14.12 (paket132): kombinasyon ortalamasi ADAY bazinda (ayni gundeki F+T+A ve F+T adaylari ayri gruplara)
             "kombinasyon": {kb: {"ort": round(float(np.mean(v)), 3), "aday": len(v)} for kb in kmb
                             for v in [[f for r in s for kod, f in (r.get("aday_fark") or {}).items() if r["kombinasyon"].get(kod) == kb]] if v},
-            "gun_sayaci": dict(sayac or {})}
+            "gun_sayaci": dict(sayac or {}), "ardisik": ard}
 
 
 def main():
@@ -442,7 +452,10 @@ def main():
          f"Bagliyici olcum: {ozet['olcum']}. Bilgi: kapanistan kapanisa {ozet['bilgi_kapanis_kapanis_ort_pct']}; kombinasyon kirilimi "
          f"{ozet['kombinasyon'] or '-'}; tekrar orani {ozet['tekrar_orani']}; T+10 fiyati olmadigi icin dislanan {ozet['t10_dislanan']}.",
          f"Gun sayaci: adayli {sayac.get('adayli', 0)}, olgun (T+10 doldu) {sayac.get('olgun', 0)}, olculemeyen (tum adaylar dislandi) "
-         f"{sayac.get('olculemeyen', 0)}, gec yayin (d+1 acilisindan sonra yazildi; olcume girmez) {sayac.get('gec_yayin', 0)}.", ""]
+         f"{sayac.get('olculemeyen', 0)}, gec yayin (d+1 acilisindan sonra yazildi; olcume girmez) {sayac.get('gec_yayin', 0)}.",
+         f"Grup-ardisik ({'ONAYLI' if ozet['ardisik'].get('onayli') else 'bilgi; ON_KAYIT_ARDISIK onaysiz'}): durum {ozet['ardisik'].get('durum')}, "
+         f"sonraki resmi bakis {ozet['ardisik'].get('sonraki_bakis_n')}. olculen gunde z >= {ozet['ardisik'].get('sonraki_esik')}, "
+         f"kosullu guc {ozet['ardisik'].get('kosullu_guc')}.", ""]
     if son:
         onc = " (onay oncesi seans; hukme girmez)" if bas and son["gun"] < bas else ""
         L += [f"## {son['gun']}{onc} - durum {son.get('durum', '-')}", ""]

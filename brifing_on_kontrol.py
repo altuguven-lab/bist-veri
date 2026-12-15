@@ -548,6 +548,14 @@ def main():
         oran = "; ".join(f"%{y['deger']:g}" for y in d.get("yuzdeler") or [] if y.get("deger") is not None)
         L.append(f"- {d.get('tarih')} {d.get('duyuru_no') or ''} [{d.get('baslik')}]({d.get('link')}) · {d.get('teyit', d.get('durum'))}"
                  + (f" · oranlar: {oran}" if oran else ""))
+    try:                                                               # 15.12 (paket134): karar panosu
+        import karar_panosu
+        kp = karar_panosu.satirlar()
+        L += ["", "## Karar panosu (açık testler; ölçüm, işlem önerisi değildir)", ""] + \
+             [f"- {r['test']}: {r['olcu']}, hüküm {r['durum']}, ardışık {r['ardisik']}, en erken karar {r['ilk_karar_imkani'] or '-'}, "
+              f"sabit kuralla {r['sabit_hukum'] or '-'}" for r in kp]
+    except Exception as e:                                             # noqa: BLE001
+        L += ["", f"- Karar panosu okunamadı: {str(e)[:80]}"]
     xh = resmi.get("xu100_haftalik")
     if xh:
         L += ["", "## XU100 haftalık (tanımlı taban)", "",

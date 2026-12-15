@@ -333,10 +333,30 @@ def nw_t(x, lag=10):
     return newey_west(list(x), lag)
 
 
+def ardisik_durum(p2nav, p1nav, pl=None):
+    """15.12 (paket134): ON_KAYIT_ARDISIK.md grup-ardisik karar (P2 plani: 40/60/80/100/120 gun, alfa 0,05).
+    Erken gecis icin kosul 1, 2 ve 4 o bakista saglanmali. Onaysizken bilgi."""
+    import ardisik_karar as ak
+    n = len(p2nav) - 1
+    fark = (p2nav.pct_change() - p1nav.pct_change()).dropna() * 100
+    t = (nw_t(fark.values) or {}) if len(fark) > 12 else {}
+    z = t.get("t")
+    ek = False
+    if n >= 20:
+        a, b = olcu(p2nav), olcu(p1nav)
+        ek = (a["toplam_pct"] > b["toplam_pct"] and a["maks_dusus_pct"] >= b["maks_dusus_pct"] * 1.25
+              and bool(pl) and pl.get("p") is not None and pl["p"] < PLASEBO_P)
+    return ak.test_karari("P2", z, n, ek_kosul=ek)
+
+
 def hukum(p2nav, p1nav, pl=None, islem_sayisi=None):
+    ard = ardisik_durum(p2nav, p1nav, pl)
+    if ard.get("onayli") and ard.get("durum") in ("ERKEN_GECTI", "BEYHUDE") and len(p2nav) - 1 < MIN_GUN_HUKUM:
+        return {"hukum": "KATKI_VAR (erken)" if ard["durum"] == "ERKEN_GECTI" else "KATKI_YOK (erken, beyhude)",
+                "gun": len(p2nav) - 1, "islem": islem_sayisi, "ardisik": ard, "plasebo": pl}
     if len(p2nav) - 1 < MIN_GUN_HUKUM:
         f0 = (p2nav.pct_change() - p1nav.pct_change()).dropna() * 100
-        return {"hukum": "BEKLIYOR", "gun": len(p2nav) - 1, "gerekli": MIN_GUN_HUKUM, "bilgi": guc_bilgisi(f0.values)}
+        return {"hukum": "BEKLIYOR", "gun": len(p2nav) - 1, "gerekli": MIN_GUN_HUKUM, "bilgi": guc_bilgisi(f0.values), "ardisik": ard}
     a, b = olcu(p2nav), olcu(p1nav)
     fark = (p2nav.pct_change() - p1nav.pct_change()).dropna() * 100
     t = nw_t(fark.values) or {}
@@ -345,7 +365,9 @@ def hukum(p2nav, p1nav, pl=None, islem_sayisi=None):
     k3 = (t.get("ort") or 0) > 0 and (t.get("t") or 0) > T_ESIK
     k4 = bool(pl) and pl.get("p") is not None and pl["p"] < PLASEBO_P      # 02.12 (paket66): alarm secimi rastgeleden iyi mi
     not_ = "VERI YETERSIZ: 30'dan az islem" if islem_sayisi is not None and islem_sayisi < 30 else None
-    return {"not": not_, "islem": islem_sayisi, "hukum": "KATKI_VAR" if (k1 and k2 and k3 and k4) else "KATKI_YOK",
+    if ard.get("onayli"):                                             # 15.12: son bakista ardisik esik (1,75) sabit esigin (1,65) yerine
+        k3 = (t.get("ort") or 0) > 0 and (t.get("t") or 0) >= ard.get("esik", T_ESIK)
+    return {"not": not_, "islem": islem_sayisi, "ardisik": ard, "hukum": "KATKI_VAR" if (k1 and k2 and k3 and k4) else "KATKI_YOK",
             "kosullar": {"getiri": k1, "dusus": k2, "t": k3, "plasebo": k4}, "gunluk_fark": t, "plasebo": pl,
             "bilgi": guc_bilgisi(fark.values, t)}
 
