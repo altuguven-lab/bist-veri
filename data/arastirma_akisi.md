@@ -7,10 +7,13 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | Kaynak | Durum | Adet |
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
-| hedeffiyat | OK | 31 |
-| haber | OK | 57 |
-| kurum_yayin_sayfalari | OK | 25 |
-| kuresel_gorunum | OK | 23 |
+| hedeffiyat | ERISILEMEDI | Page.goto: Timeout 90000ms exceeded.
+Call log:
+  - navigating to "https://hedeffiyat.com.tr/", waiting until "networkidle"
+ |
+| haber | OK | 55 |
+| kurum_yayin_sayfalari | OK | 46 |
+| kuresel_gorunum | OK | 24 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -76,6 +79,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-15 [FX Teknik Analiz Raporu 15/12/2026](https://arastirma.isyatirim.com.tr/2026/12/15/fx-teknik-analiz-raporu-15-12-2026/) (diger)
 - 2026-12-15 [Piyasalarda Bugün 15/12/2026](https://arastirma.isyatirim.com.tr/2026/12/15/piyasalarda-bugun-15-12-2026/) (diger)
 - 2026-12-15 [Gıda Perakende Sektör Raporu](https://arastirma.isyatirim.com.tr/2026/12/15/gida-perakende-sektor-raporu/) (diger)
 - 2026-12-15 [ELÜS Günlük Bülteni 15/12/2026](https://arastirma.isyatirim.com.tr/2026/12/15/elus-gunluk-bulteni-15-12-2026/) (diger)
@@ -97,8 +101,14 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
+- 2026-12-15 **S&P Global**: [S&P'den Türk şirketleri kredi notu uyarısı - Bloomberght](https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ3dqbHJEWDRLdjNKTXZWR1Mtb3hRSXZJUE5mOXNtelRyWjBpd3pZSk5oN1N6bGE5SEVUYW1BdGtrSDc3a3B2NkNlNThjZFRHWGtiQUxOM1gzMlEtNlE1UU5BQ0VFT1dKSmRVUjJUYVhFNnMtVzNiNTFZdUZJS3dqM0M0LXg?oc=5)
+- 2026-12-15 **S&P Global**: [S&P'den Türk şirketleri için 2027 kredi notu uyarısı - Borsa Gundem](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTmNDZkowcHdzVlVaR2FJU0tiNHZWUHdvd19PNkpPRVVpYkJhczU2dkJzSkRnY2VoNGpBX1Rxa3JXTmJmSGZVRU9fWGpLYmlFNjMtU1hWT1lGdjZNMlhPT08ya2paYTJiMDRPS3lxX1ViTU5JUjRCSWZMLUdySzBKMWVVRUtQRzZi?oc=5)
+- 2026-12-15 **S&P Global**: [S&P'den Türk şirketlerine 2027 uyarısı: Üçte biri negatif görünümde - Forbes Türkiye](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYXVvUFh4dGhwYjFkbHhFT25hX21lMG5oQzFEYzRFQ0Jsb2RDR1lsbEZEaTVneUFpVlUzZkY0RXF2MHAyNDdTYmNPY2hpLTBwREpRVGlyaXhRQVlvaG9Gc0s1eGM2TnFvUWpJZnpYSWFOSFhYZVdoWXl6RlczOS1ROVBYc01QdXlDR1B6c05pMXFFcHNhU3pXQkFVdFBhUVVheldnV1lXX2pURFlT?oc=5)
+- 2026-12-15 **S&P Global**: [S&P’den Türk Şirketleri İçin Kredi Notu Uyarısı - Finans Hattı](https://news.google.com/rss/articles/CBMiekFVX3lxTFBud1BsSGtJSGhJUnZpdE1VLXRqa3Q1YUhjaEo3c1UxTFkybDR5Q3cxMXptWWZoMEw0eVA0U2ZIcjUyNmxQcFZQN0ZQUjFjQjh0MnZKN3lFWkNTVE9FbE5PaUxQN0k2MEMyR0hqWkVMVU9nX0M0UWpFREpR?oc=5)
+- 2026-12-15 **S&P Global**: [S&P’den Türk şirketlerine 2027 uyarısı: Borç ve faiz baskısı sürecek - Paratic Haber](https://news.google.com/rss/articles/CBMijwFBVV95cUxOalpORUNLMlBhY2VoTFNudlZfNzRwVWcxN3pubmFNdlFrV05XcFR4cW9NakNBaGZ1YlRuSGxnc1lZbHdIXzN6cDV2aGJvelVqX0lzZ1NKVk9ieWQ5VHplQW1xUDJwWE85Ri1pTXNnT1BnZXBMRTVIYjFoczhVOVhic3l4OC1kMy1oNW9pZ3pXcw?oc=5)
 - 2026-12-15 **S&P Global**: [S&P'den Türk şirketlerine 2027 uyarısı: 6 şirkete borç, 4 şirkete refinansman vurgusu - CNBC-e](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNWFTVE4zRjM5U1hsOFpDdHZUTVVubjR1N1BnWGY0RER0YzFrODdGZ200YVkwN1NZVjNjYU0yMUxzYThNU1hOeGpRY0dtbnVGbnljUlNKUHkwN3U4S1FuT29qbWtYM0hJaXRiU0ZoVkxQcU5qVXIxWUI4N3Jtd3FxU0wtQkhIMjRVZG03SzdpWmlnRkdDWHMtc3RmXzAwRlpXa2FTOWtES1hMS1ZkUXhVSnZUYm9BVWpJcWFB?oc=5)
 - 2026-12-15 **S&P Global**: [S&P'den Türk şirketlerine 2027 uyarısı: Borç ve finansman riskleri sürüyor - EKOTÜRK](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdzhEYUJUeE1OeVQtNFQwWUN1ZzJHU2dPYlNadC1DS19IYkp3TExpSnRaTjBNSFFpS1ZuZ0x5YWU0RWhxZ0g1V1gyTlhMMk43N3VYLXRyNnZiZ3BZU2dxT2R5b216aENBMUMyNTNSaGFnV0UtUlNIR1VCRlNUUk9LcmEtalZWaXVXdndaWlFhUFBVd29VSU5aMS1kUnN6cGp6VnVtcEhn?oc=5)
+- 2026-12-14 **Bank of America**: [BofA, THYAO Hisselerindeki Payını %3 Altına Düşürdü - Finans Hattı](https://news.google.com/rss/articles/CBMibEFVX3lxTE5XbmdpWHlNcDBSOUthclgtOW5vcnliR3pxd1F4b0kzemlaeVJVaGlVTXpZWkZpSmhUUThtdno1LTVhcFBkNUZITlNBVUZGQkx3NTVUVW5ySjVCMzgwbXl2MmxMeHFhcUhBLVBUMQ?oc=5)
 - 2026-12-14 **Bank of America**: [BofA THY hisselerinde 817 bin lot sattı, payı yüzde 3’ün altına indi - Paratic Haber](https://news.google.com/rss/articles/CBMikAFBVV95cUxQOXBwMkF4UkI4X254WVpzZE5scERZQm5HcWFGZGRNNUNYM2hvdmJNOTE1Z19xN1dMN0xfR3RjbXkxTl9EMzRXUG5TTjZZVjRRU1JzbTBHamsyNEpEZHBSSzh1eFdqMVdDS2VZa3BwN1Myc3ZyUTd6TTBUcWZJTzdWYkhWbjd5TG8tSnNrN3phSzY?oc=5)
 - 2026-12-14 **Citi**: [Citi'den Türkiye İçin Cari Açık Tahmini: 2027'de Artış Bekliyor - Paranın Yönü](https://news.google.com/rss/articles/CBMipgFBVV95cUxQUU1xNG5UNm1HczBLVGtUbnF5LUlRektRM1hKdk5QekFYbG9sSUNYQ19rVG9QVmhaWThDZDg5ZmdBdVN3VVBicEl3S1REN0FyOWJhcVdFTExSaWV5NWxsNmJGYWJ3T05SZmFKSDhqSVJlQ1hPR3pydWxCNHhRcHM1bGd3dENDUkhkVnB6YnM3dTlOdUdvNkQ4bnF3M3BIb1NDWHk3b0Vn?oc=5)
 - 2026-12-14 **Morgan Stanley**: [Morgan Stanley dört Türk bankası için hedef fiyatlarını güncelledi - OGÜN Haber](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbUZCRjJ0ZXpsMTNINmNtaWlpLWlLSk1RM25YSlA3ZnBBX2k2bXJGWHpSdkhoR204allDUktGNnRnaDRydV9EUEp0MWZmdHhSNWo4ZDQ3NV82TlZmQXZlbThtZFRrYjJwNk5ZblBacU1xR3plVkZZak9kSnl3N29lVmlNVTFqWUVFV1A0c2tZX1M5dWtHYWNlcWRSMkk3VHo2WVE1bjQxSVk2bTlHWDAzd0owZ2w?oc=5)
@@ -116,12 +126,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-14 **Fitch**: [Fitch Türkiye'nin büyüme tahminlerini düşürürken, küresel görünümü yukarı yönlü revize etti - Steel Orbis](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTjBpQS1fZ0FuVkQ5MzBTblRWVU5WZjZQc1QyTzdhaDBvSVp0SmRwNmQzWmZmXzU4bnF1WVBEaTM3QUJDLWRiZ241U0ZwTVZaWDRyZmQ3SWwyajRnOXpZQ2JGZG1FU0xCQ2hWaVBDVmZBSmo2MEowa0U2OGpMZ0Fld1E4M1NZR1Z6RGRrOUJTOFlJWHcwV0RKU0dtVXhsREdUNzBWNjB1WThTMWxuSm1WSnFWOEZsTTB5eXVFQ1pCLTBseTZOUGdFc21HbTEtNENjLUtyazZUdk9lQ3JFU2g0WTNTNl9EZW1ZSWlvUTd0Nzg?oc=5)
 - 2026-12-14 **Morgan Stanley**: [Morgan Stanley’den Türk bankalarına kârlılık uyarısı - Bloomberght](https://news.google.com/rss/articles/CBMijwFBVV95cUxNOWQxTGxvczdKTkNzb3VHMDlPNklFRWRQUUdnRFA0cHFHNk1XdHUzZUNtekdhXy1ZTkN1SFA0RXZHVm9TWVBmSnRZYW5mQTlaWFFKR0I3RmE2VlRwV0RKOU1SdFVPZ3lPZWs3a1pCQ1hWTWw1YUNEQWtBVnhTLW1qQkNiRmxqMW9CVWMzZ1lfWQ?oc=5)
 - 2026-12-14 **Morgan Stanley**: [Morgan Stanley, Türk bankalarına yönelik pozitif görüşünü geri çekti - Foreks.com](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYU53SUVkSXlRR0NWUkVtMDM1WWVIcGptSFRnMjZIdWw4dUhTSmNQU1lTbTMxVGRHeGMzN0VNWmk4c3Zsd2JMV0JmRHg2enNBaG9vcHZUWDVUclRwdktmc3lDUEVidVVlSFM3SG9CdFRMT3plSC1aS0lhSGcyYTlFdU9MTVR2Vm9hZXBEQUxuME1WVEJVRE5uVHVlSW9kWF9Cb0h6cFRMbER6SkhfSVNJNk5tRGd0YThSbXl4cTJ3X1NVR0Q0OC03aEZ5ZEw0ZWNMLUpMMjlPRHU0ZjhPamhfanNB?oc=5)
-- 2026-12-14 **Morgan Stanley**: [Morgan Stanley hedef fiyatı GARAN için yükseltirken, 3 bankada düşürdü - Paratic Haber](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdDN6SzYwSmh6TlRVQTFvX1g0a3pHc255bWtfdlBweXFoOHhNLVVmYkVWdkZOMm9TR2ZfSnF3c2NtYXB1YlMtczJ2WEZMUW9FMXhIVnlNRVJ4WVBFSWo2RGJPWkVZc3FhOGhya1hpT2dRNjhhMExlOUNwUV9XNktUUUEyTG41WTBzTm9SamxpemVpVmNM?oc=5)
-- 2026-12-14 **Morgan Stanley**: [Morgan Stanley: Türk Bankaları İçin Kârlılık Uyarısı Ve Sektör Analizi - Finans Hattı](https://news.google.com/rss/articles/CBMiggFBVV95cUxQR2l3UnZKU2h0OUZGVndHM2lGdmlkV0tqSFZscS1JMDJCS2NsZUZkTFh3RWpnUm1BcVZkWDJUMFBiaWprQUcxY3RPWDRxbGVwc0JrSGpINWFBaWxjcEtfa1hJeFQ3SE1nQTU4dzlKU0xTNmF3eHJUUlpWVTRZcVhNUDNR?oc=5)
-- 2026-12-14 **Morgan Stanley**: [Morgan Stanley, artan fonlama maliyetleri nedeniyle Türk bankalarındaki olumlu görüşünü kaldırdı - Ekonomim](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQWtfVjlLa3RPU2VXeTVHM3VuSHQ2bjZrVkRSVEE1WjZNbE1OTUlKTVhQZFY0NmUzdjZmWDRHU0NaUzFPRVEzaUFYc1QybG9TWklEakJyZ1FzRWUtMFZEQ2huWkxYZDYzSGNIcW9TM1lPNFNTT3hOcm1vdHJUY2c3OWpDbGI1SXpXSFBuVW5sNVgzTGViUEpFV1Y3QXQ0bGxBSFBzSjNSbFY2dUhLVWpnYWNLVVpnRTlCdVpDUmRkNU9lb3lINTk2Z2xBZkVwSXR1dkZvdG5qWVBpUQ?oc=5)
-- 2026-12-14 **Morgan Stanley**: [Morgan Stanley’den Türk bankalarına hedef fiyat ve kârlılık değerlendirmesi - Borsa Gundem](https://news.google.com/rss/articles/CBMikAFBVV95cUxPUW5IREoxbVlQZzZja2ttNGgwY2xPR3FpYlJfd0pYTTJLVTZkVjZJMlpwaWc2ZkZPVTdWYTZBNy1JT09mbEp2dTczMmlGTGVnMGIteEZybmt0LUdDaTNISVF4bkVlUzNVRUEyR1dxQXpId2tLQU5jQk90T3NPWnIwSWk5RGE5RVNhbTdiUUVObHk?oc=5)
-- 2026-12-14 **Citi**: [Citi’den Türkiye Cari Denge Tahmini: Açık Genişleyecek - Finans Hattı](https://news.google.com/rss/articles/CBMigwFBVV95cUxPUDVtSDh2eE1VRUVGc1hSN0NaZ1pPRWJfa0FLSHZfSFhsdHp2Uzhtd2M0RHpTbGE2VGhwVV9fWnVvNmFoaUpHQ2xUMTN3RkpOZ2c2aHhaXzBGbTdGenJoLXVnci0zZU1XRExXeGh3RTBPMTg3enZZaG5faGZ2Sy10bVpwNA?oc=5)
-- 2026-12-14 **Citi**: [Citi'den Türkiye için kritik analiz - Gazete Pencere](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdTZPQjM0ZjktZndYTmg0ZTV6Y0ZDbWxIWmFwcE9ya1hlcWZXNDhyYkxtUW1wREFNMGxfZ1dJMk8wb1ZiVGNBSjluUlVNcXM4U0JyNmRqZnFNT3lES1JhZGFRVXhmSkRXSWJVaVUxVzU2dFpIUlloRDZGS0JYQ2RYdjNJVm5scjA?oc=5)
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
@@ -134,6 +138,10 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Küresel kurum görünümleri ve yayınları (son 14 gün; haber ◐, kurum sayfası ✅)
 
+- 2026-12-15 **ING**: [Commodities, Food & Agri 15 December The Commodities Feed: Oil and copper slide while aluminium squeeze persists Oil shrugs off shipping risks](https://think.ing.com/articles/the-commodities-feed-oil-and-copper-slide-while-aluminium-squeeze-persists/)
+- 2026-12-15 **ING**: [FX 15 December FX Daily: Relentless dollar strength The dollar had another strong session to start the week, with activity currencies hit by a flattening yield curve and shaky risk sentiment](https://think.ing.com/articles/fx-daily-relentless-dollar-strength/)
+- 2026-12-15 **ING**: [Rates Spark 15 December Rates Spark: The end of year is nigh Sentiment remains fickle and year-end dynamics can add strain](https://think.ing.com/articles/rates-spark-the-end-of-year-is-nigh/)
+- 2026-12-15 **Barclays**: [Barclays Lowers Its Outlook for LVMH and Hermès in 2027 - Luxus Plus](https://news.google.com/rss/articles/CBMiigFBVV95cUxOOHBrbGJMb054a2JFSVJZekp5MVFqZHNzdk1INjJfSm54bVVWQW8zVWJVdVd0R3ZhdXNHSVdwRzhHUVZ1NmxZY1lkUmVadXRWNW5yQzN4YUthc0ZkenFMSEhqZlBZYVBUYVRDdWhHcDdxbnRjNEU3V3loT3dRY2JsbDUtM3NYTGktUXc?oc=5)
 - 2026-12-15 **ING**: [China 15 December Chinese data comes in soft amid auto sector weakness Growth momentum looks to be waning in homestretch of 2026, upping case for stimulus](https://think.ing.com/articles/china-november-data/)
 - 2026-12-14 **Morgan Stanley**: [Morgan Stanley's Tom Miles shares his M&A outlook for 2027 - CNBC](https://news.google.com/rss/articles/CBMioAFBVV95cUxNbWFiS1c1aUMyWE4xbF9iM0pFLVhWQXpYV0tua3JQRWUxRjNOX2kyZ1pwWTQ4MFZJdGlaeDhWUllGcGxhTHcxTFladmR6MVFUbUk1NUtaWkc5UTl6LXNuemZaWUNtWUR4cUpuQk5RaVBhSkJYZHNVeUxxWlZCVm5vM1BfZFFIZU5QLU5Ta1NuMnJMUE5vem1BMEJPX1NEdDJ4?oc=5)
 - 2026-12-14 **Goldman Sachs**: [Goldman Sachs' Eric Sheridan shares his tech outlook for 2027 - CNBC](https://news.google.com/rss/articles/CBMipgFBVV95cUxPWVYwM0JKNEZWN2VMb3hOM1dWOW9lemI1a0NIQjJyMDZ5Q1FoMkVZczFEaW40Y0Z4VjRkc1A5T1NEX2JJUG9IeVlRQURiWHFmU29MTGVidmxldUJScW9teWtkNmphOEJHejhxZ0MzNHN2UHBfcVE3Um5OUVVyd3RZOVFuUzg1S0dPakMxaGNudkFiOXdjNXFkVGhCbjA1MWVveDF3RTdB?oc=5)
@@ -150,10 +158,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-14 **ING**: [FX 14 December FX Daily: Activity currencies remain vulnerable Rate hikes in the eurozone, UK and Japan can offer a little support to local currencies](https://think.ing.com/articles/fx-daily-activity-currencies-remain-vulnerable/)
 - 2026-12-14 **JPMorgan**: [JPMorgan's Kevin Foley on 2027 dealmaking outlook - CNBC](https://news.google.com/rss/articles/CBMilgFBVV95cUxORUFoT2lRX3puT2dYTERIa19YUFJxYkpKREFKVlFYSndSTVZxMURZUVRzcFlJRU1Na1BPR0tXazVsUFdtdUhFUVRMa2dZbGhqZFoyalZ6QlZfZFRBMGFQOUdoMzM4Sks5Z2laQ3lnbWJSZFdwcE1VWHRMbmxIUnMxaEVPeHdmV24wYmtEenUxYktPUy1xSmc?oc=5)
 - 2026-12-14 **HSBC**: [HSBC Private Bank Stays Positive On 2027 Outlook - Wealth Briefing](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSWotenVnaV8waWgwSFBVSHlSWkxGQ2gyUE1hcFRWbTZEVHN3UW9GbDd0Y2pJc240SHdfNWY4TE9WbkNtMkM2RDZIRTU3Vi1yMFczT3JfZlIxTldxclBsRU1oZUNSTm55N0U3VzdDQzAwNlJ6aDZUcjI4UGFzS3d4d1dCbXdIRUZmLUZkMy1uQTU1ZF9SNXlJZmdaM2lXX2Y4S3dN?oc=5)
-- 2026-12-14 **EFG**: [EFG’s Luis Ferreira Projects 3,5% Economic Growth in 2027 Outlook - Citywire](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPanBZN2k1SmRmVkw5dllfWWFkdU9nZjFyeGFXVi1LLXJ4MTQtSS1BZmNZLUxLNTZuVGJOc2QtTnNBLW1HZkVjSVliY2RSNi1PS2ZQVF8wckd4bklLT1cxWUk1VElhaTVSNHV6aEFqWmkybjNVUWhfeG9wU2pvbFFHLTJRekVjR1hoOTZmNXJVREp3bVZsSmduYlphVWVsdHk3STAydEtuUU5yVmc?oc=5)
-- 2026-12-14 **Fitch**: [Fitch'in 'Çin Kredi Görünümü 2027' raporu: Büyüme yavaşlayacak, yerel borç yükü ağırlaşıyor - Ekonomim](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQktheUtrS20taFYyUjJBNFlVR1J2dGljUVR5OVNzWDl0dzZZVXVkam8yRGdUOVQwc0prMjE3M0ZVa1Z1cGFSMWdKdUFaYnlCZGZmcXRhTjh3cVE2cjl3bDFoRE9ERGdhdXFSN2hlUS1FbDJzdi1zbW94cXBPVGlNanRPaVRSUlhYZF9mTVZRamYyTEJ0UktLb053aDBiR1RVX09LaVpTR2x5UUU5T1h6VDF4Q0RGNFZoUDRKMGI1NjZ3Y1VFa2hCRjk1bVVWN2VLWGM2Qkl6VFI?oc=5)
-- 2026-12-13 **ING**: [Belgium 13 December Belgium’s political crisis puts fiscal reform at risk We give an update on the fiscal consolidation in Belgium in light of the recent resignation of Prime Minister Bart De Wever](https://think.ing.com/articles/belgiums-political-crisis-puts-fiscal-reform-at-risk/)
-- 2026-12-13 **Barclays**: [OUTLOOK RAISED: Barclays Raises 2027 Brent Crude Outlook to $88/bbl on Tight Supply Outlook - EnergyNow.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNGJSSV9HYkVNbUhKcHg3VWpjRk9zTjRyNS03cFBybVROd0g2RjV2QlFja1hfUWFZRjBibnZVSmxkVkJzVzl1OHFhd2VnaTgteHJWdTkzMGVXQkVjSWtvSjBlTDR3OFF4RS1XM1d6YXowX3VXbXZidEhhSFpsZVpWTS0xdTNaczBEOTdKcHVhanlaQVY5aDVQMi1nM2pVemdfeEJKTkpveU4?oc=5)
 
 ## Yabancı aracı kurum takas haberleri (son 7 gün, ◐; araştırma değil, işlem akışı)
 
