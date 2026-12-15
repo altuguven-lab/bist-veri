@@ -8,9 +8,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 30 |
-| haber | OK | 45 |
+| haber | OK | 54 |
 | kurum_yayin_sayfalari | OK | 46 |
-| kuresel_gorunum | OK | 14 |
+| kuresel_gorunum | OK | 23 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -63,6 +63,8 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-15 [Teknik Bülten 15/12/2026](https://arastirma.isyatirim.com.tr/2026/12/15/teknik-bulten-15-12-2026/) (diger)
+- 2026-12-15 [Günlük Açığa Satış Bilgileri 15/12/2026](https://arastirma.isyatirim.com.tr/2026/12/15/gunluk-aciga-satis-bilgileri-15-12-2026/) (diger)
 - 2026-12-14 [Uluslararası Piyasalar Kapanış Raporu – 14.12.2026](https://arastirma.isyatirim.com.tr/2026/12/15/uluslararasi-piyasalar-kapanis-raporu-14-12-2026/) (diger)
 - 2026-12-14 [İş Varant Raporu: İş Varant 14/12/2026](https://arastirma.isyatirim.com.tr/2026/12/14/is-varant-raporu-is-varant-14-12-2026/) (diger)
 - 2026-12-14 [CFTC FX Trader Raporu -14.12.2026](https://arastirma.isyatirim.com.tr/2026/12/14/cftc-fx-trader-raporu-14-12-2026/) (diger)
@@ -76,6 +78,8 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
+- 2026-12-14 **Bank of America**: [BofA THY hisselerinde 817 bin lot sattı, payı yüzde 3’ün altına indi - Paratic Haber](https://news.google.com/rss/articles/CBMikAFBVV95cUxQOXBwMkF4UkI4X254WVpzZE5scERZQm5HcWFGZGRNNUNYM2hvdmJNOTE1Z19xN1dMN0xfR3RjbXkxTl9EMzRXUG5TTjZZVjRRU1JzbTBHamsyNEpEZHBSSzh1eFdqMVdDS2VZa3BwN1Myc3ZyUTd6TTBUcWZJTzdWYkhWbjd5TG8tSnNrN3phSzY?oc=5)
+- 2026-12-14 **Citi**: [Citi'den Türkiye İçin Cari Açık Tahmini: 2027'de Artış Bekliyor - Paranın Yönü](https://news.google.com/rss/articles/CBMipgFBVV95cUxQUU1xNG5UNm1HczBLVGtUbnF5LUlRektRM1hKdk5QekFYbG9sSUNYQ19rVG9QVmhaWThDZDg5ZmdBdVN3VVBicEl3S1REN0FyOWJhcVdFTExSaWV5NWxsNmJGYWJ3T05SZmFKSDhqSVJlQ1hPR3pydWxCNHhRcHM1bGd3dENDUkhkVnB6YnM3dTlOdUdvNkQ4bnF3M3BIb1NDWHk3b0Vn?oc=5)
 - 2026-12-14 **Morgan Stanley**: [Morgan Stanley dört Türk bankası için hedef fiyatlarını güncelledi - OGÜN Haber](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbUZCRjJ0ZXpsMTNINmNtaWlpLWlLSk1RM25YSlA3ZnBBX2k2bXJGWHpSdkhoR204allDUktGNnRnaDRydV9EUEp0MWZmdHhSNWo4ZDQ3NV82TlZmQXZlbThtZFRrYjJwNk5ZblBacU1xR3plVkZZak9kSnl3N29lVmlNVTFqWUVFV1A0c2tZX1M5dWtHYWNlcWRSMkk3VHo2WVE1bjQxSVk2bTlHWDAzd0owZ2w?oc=5)
 - 2026-12-14 **Bank of America**: [BofA'dan Yüklü Satışlar: AKBNK, TRALT, GARAN Dikkat Çekti - Finans Hattı](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ016V0dBTm1nNVVVaFp2cExnMGo3U0RPMEdVSzN4eWpzdnZlY29TZmFQeWc1V2VYcThPTzQtM0x4MEpYY1dheUEwN2JPaTFpSHN0T2xORTRpTFR1Q0hIODV5cFRENWxoV0dJWUUyT3hmOEViRlVpTFI5Sl9fQWF2NWpFR2Q?oc=5)
 - 2026-12-14 **HSBC**: [HSBC'nin Borsa İstanbul'da öne çıkan işlemleri - borsagundem.com.tr](https://news.google.com/rss/articles/CBMigAFBVV95cUxPbko5VjF6TUJuenNweTZYRFEwdDF0cnJ6R1RoXzU1TXQtUGRpWk5ZeHIyQ0NSRlNmajF3NzBHWWRQb0tZZHJubjAxZS1hUV9hYkJ4d1NTS0pOWkRDT3k4d2VkMlFQSTB4OENoOVVrbS1iYi1uaEd6TVp6STE1Q2hreQ?oc=5)
@@ -99,8 +103,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-14 **Citi**: [Citi'den Türkiye için kritik analiz - Gazete Pencere](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdTZPQjM0ZjktZndYTmg0ZTV6Y0ZDbWxIWmFwcE9ya1hlcWZXNDhyYkxtUW1wREFNMGxfZ1dJMk8wb1ZiVGNBSjluUlVNcXM4U0JyNmRqZnFNT3lES1JhZGFRVXhmSkRXSWJVaVUxVzU2dFpIUlloRDZGS0JYQ2RYdjNJVm5scjA?oc=5)
 - 2026-12-13 **Deutsche Bank**: [Deutsche Bank'ın En Çok Aldığı Hisseler: ISCTR, TUPRS, AEFES - Finans Hattı](https://news.google.com/rss/articles/CBMikAFBVV95cUxPTkpYNTZoV1MydW5zdGQ2dTBIWVJZWDdMbERJaE1JNGFOOHB3ejZUOTVnTGJ5SHdsNGxZTHZUZUVYdFNUbTl2X3IwM1RaYXFHaTUyNEFJTG53T1ZoWTlrWjNCeDlJckFoME9zMnF0YnMyc2pyNGRqRG9NbXJkR21QQ3hYRktUXzVoMEtfMWZtSlQ?oc=5)
 - 2026-12-13 **Bank of America**: [SASA'da milyonlarca lot el değiştirdi! BofA ve HSBC alıma... - Hisse.net](https://news.google.com/rss/articles/CBMingFBVV95cUxOLW50anZvenhCc0ppVEdxeElpWGlfYzliTnhoUDJwR21ITjZlSWZhUU5BNWlxN25ldG00MUZtQ3h0V3g1MlR4S3YzTFYxZmxNMnRGcnRRbnhRRlZEWVNYVXAyWnBsYzRobmNlbkhGN1dSZElsRlZ0MGc3Y0VxMldkVHdxZ2NFRWpwLXc0M1lPRkpvVmRwVnNVQzRMSFBZZ9IBowFBVV95cUxPRmk4UGV2R0FzNnR6Z1dnaDNicTNRc3dubFl2X21UZG9LSkV5NVU0aUozaG00TWtrQXlac3dtRkhZZFM3MnVycHl6dDdSWndBay14WENfZXNCekUwdmdBM2FKR1ZmQ0hpTEVXLWl0NnllUFFHaXdFejhabkRXWUpXU1VTMFJ5M2VwbExTTHVHQ3dlR2JTREpRakdYWFZxZDB5bGpN?oc=5)
-- 2026-12-12 **HSBC**: [HSBC'nin En Çok İşlem Yaptığı Hisseler: ASELS, TUPRS Ve YKBNK - Finans Hattı](https://news.google.com/rss/articles/CBMie0FVX3lxTE1MOVdqXzUyZ2NsbGVxbG1PaEdMNkNHXzQ0WkRDQ0lOaHZmVGVrN2x0bE45NThEbl9TSFhfZlZtR2NfSS1sckk4OF9faVdEQWY2a0pLZkR5SXI0OFJRM2ZTU05BRlQ3OFQ2V200aHozbk1VYkRNOEx0SEg2SQ?oc=5)
-- 2026-12-12 **JPMorgan**: [JPMorgan, THY Hisseleri Için Hedef Fiyatını 585 TL’ye Yükseltti - AirlineHaber](https://news.google.com/rss/articles/CBMilgFBVV95cUxQX0V5czBsa3B6QUZJenVSSVVGdXZHcFdkQkczb2JJVW80ZTV4Y0V5QTVIMHpkX0RFZ3FZWjROckZ2XzJpOEZTZ2Jad0ZzdnpoUjFkY3NtdmE2T1VwV0k1VWltSkl3eEkweHZqWVNmMFVkaWxqZWI3ZTlIbFR4d3A4bFRJM1lnbno5eUtqMGNWQ3ZiTFRYX1E?oc=5)
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
@@ -110,10 +112,13 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-10 **ING**: [Quick take Turkey 3 December Turkey's November CPI sends encouraging signals Turkey's core inflation is significantly below the level recorded last year, signalling an improvement in pricing pressure](https://think.ing.com/snaps/turkish-cpi-delivered-encouraging-signals-in-november/)
 - 2026-12-10 **ING**: [Quick take Turkey 3 November Turkish inflation edges higher as downtrend stalls](https://think.ing.com/snaps/turkey-inflation-october-downtrend/)
 - 2026-12-10 **ING**: [Quick take Turkey 31 August Turkey's 2Q GDP growth restrained by softer domestic demand Turkey's GDP grew by 2.3% in the second quarter, below forecasts](https://think.ing.com/snaps/turkeys-2q-gdp-growth-restrained-by-softer-domestic-demand/)
-- 2026-12-07 **ING**: [Quick take Turkey 3 December Turkey's November CPI sends encouraging signals Read this Quick take](https://think.ing.com/snaps/turkish-cpi-delivered-encouraging-signals-in-november/)
 
 ## Küresel kurum görünümleri ve yayınları (son 14 gün; haber ◐, kurum sayfası ✅)
 
+- 2026-12-15 **ING**: [China 15 December Chinese data comes in soft amid auto sector weakness Growth momentum looks to be waning in homestretch of 2026, upping case for stimulus](https://think.ing.com/articles/china-november-data/)
+- 2026-12-14 **Morgan Stanley**: [Morgan Stanley's Tom Miles shares his M&A outlook for 2027 - CNBC](https://news.google.com/rss/articles/CBMioAFBVV95cUxNbWFiS1c1aUMyWE4xbF9iM0pFLVhWQXpYV0tua3JQRWUxRjNOX2kyZ1pwWTQ4MFZJdGlaeDhWUllGcGxhTHcxTFladmR6MVFUbUk1NUtaWkc5UTl6LXNuemZaWUNtWUR4cUpuQk5RaVBhSkJYZHNVeUxxWlZCVm5vM1BfZFFIZU5QLU5Ta1NuMnJMUE5vem1BMEJPX1NEdDJ4?oc=5)
+- 2026-12-14 **Goldman Sachs**: [Goldman Sachs' Eric Sheridan shares his tech outlook for 2027 - CNBC](https://news.google.com/rss/articles/CBMipgFBVV95cUxPWVYwM0JKNEZWN2VMb3hOM1dWOW9lemI1a0NIQjJyMDZ5Q1FoMkVZczFEaW40Y0Z4VjRkc1A5T1NEX2JJUG9IeVlRQURiWHFmU29MTGVidmxldUJScW9teWtkNmphOEJHejhxZ0MzNHN2UHBfcVE3Um5OUVVyd3RZOVFuUzg1S0dPakMxaGNudkFiOXdjNXFkVGhCbjA1MWVveDF3RTdB?oc=5)
+- 2026-12-14 **Goldman Sachs**: [Goldman Sachs Cuts 2027 US Growth Forecast After Market Wobbles - Bloomberg](https://news.google.com/rss/articles/CBMitAFBVV95cUxNTkxQVVIyUC0tNDRfTmZZcVdDd1Fxb2pidDZfbi12bkd2SE1mQVkwUGpnaC1yVmRfOUVJbHlGRjM4bFVnMnJsZDM3dHpfVVlzQUx6bzAxbUdHUW9XTTlidnlTcmZFWHA5bm5zVlVKS053cEtZeUYwbUQzbUgwU0JLbFRDYzNsRTAxV0RNdzNMNTBja25RLUdaa1I3U095QVlMQzJrRFpJWkd3bVV5Ujl3RU55UjE?oc=5)
 - 2026-12-14 **ING**: [France 14 December France’s 2027 budget looks set to pass, but offers no fiscal turnaround France is finally close to adopting its 2027 budget, avoiding another year of emergency budget legislation](https://think.ing.com/articles/frances-2027-budget-looks-set-to-pass-but-offers-no-fiscal-turnaround/)
 - 2026-12-14 **ING**: [Commodities, Food & Agri Energy 14 December Fossil fuels: 3 calls as oil & gas prices move lower We expect some normalisation in oil and gas supply through next year, and prices should be lower](https://think.ing.com/articles/3-calls-for-fossil-fuels-oil-gas-prices-to-move-lower-over-2027/)
 - 2026-12-14 **ING**: [Energy 14 December Renewable power: 3 calls as surging demand meets tougher delivery Rising power demand will boost from solar and wind, but delivery challenges remain](https://think.ing.com/articles/renewable-power-3-calls-as-surging-demand-meets-tougher-delivery/)
@@ -130,16 +135,12 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-14 **Fitch**: [Fitch'in 'Çin Kredi Görünümü 2027' raporu: Büyüme yavaşlayacak, yerel borç yükü ağırlaşıyor - Ekonomim](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQktheUtrS20taFYyUjJBNFlVR1J2dGljUVR5OVNzWDl0dzZZVXVkam8yRGdUOVQwc0prMjE3M0ZVa1Z1cGFSMWdKdUFaYnlCZGZmcXRhTjh3cVE2cjl3bDFoRE9ERGdhdXFSN2hlUS1FbDJzdi1zbW94cXBPVGlNanRPaVRSUlhYZF9mTVZRamYyTEJ0UktLb053aDBiR1RVX09LaVpTR2x5UUU5T1h6VDF4Q0RGNFZoUDRKMGI1NjZ3Y1VFa2hCRjk1bVVWN2VLWGM2Qkl6VFI?oc=5)
 - 2026-12-13 **ING**: [Belgium 13 December Belgium’s political crisis puts fiscal reform at risk We give an update on the fiscal consolidation in Belgium in light of the recent resignation of Prime Minister Bart De Wever](https://think.ing.com/articles/belgiums-political-crisis-puts-fiscal-reform-at-risk/)
 - 2026-12-13 **Barclays**: [OUTLOOK RAISED: Barclays Raises 2027 Brent Crude Outlook to $88/bbl on Tight Supply Outlook - EnergyNow.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNGJSSV9HYkVNbUhKcHg3VWpjRk9zTjRyNS03cFBybVROd0g2RjV2QlFja1hfUWFZRjBibnZVSmxkVkJzVzl1OHFhd2VnaTgteHJWdTkzMGVXQkVjSWtvSjBlTDR3OFF4RS1XM1d6YXowX3VXbXZidEhhSFpsZVpWTS0xdTNaczBEOTdKcHVhanlaQVY5aDVQMi1nM2pVemdfeEJKTkpveU4?oc=5)
-- 2026-12-12 **Barclays**: [Barclays Sees Limited Prospects for Year-End Equity Rally as Defence Spending Supports 2027 Sector Outlook - Yahoo Finance UK](https://news.google.com/rss/articles/CBMijAFBVV95cUxNQTRDSV9lSG9RamU3bGZObWlGcWM4LVZXZFc2cXU4WUNZX2psdnJEcnZLeG1QYzZRTVBfejl6YzFaMEZ1ZHpDcjU0enBVOVNtbXo0aG1MLVhzN0txcDNaVlBfZUdYRUVPa0pXa1FLVGhIdVZHalMwX2JEUW1PRW9paEtPNDZZWURUbl9MeA?oc=5)
-- 2026-12-12 **Barclays**: [Barclays Warns of Further Equity Market Downside as Defence Sector Outlook Strengthens for 2027 - Yahoo Finance](https://news.google.com/rss/articles/CBMiowFBVV95cUxPVk5ubXU3QWFhdDJMVXZkNGZIYnNHU0J3N3dQanR1V0kwUUV3bkVHempvOWhqbklPZXVJWlFEN2N5aXVQekhBQ092UjhsRUhUNkV2NDFoZk4zalBFYlNtSlNsczVpY3p0UUZKZ3VDQ1BZb01yZGM3MGFtU1VBTmMxWE9fOUR2SzZUWUhIeEFVU0VyR1JWdHpfWWxQUm56cHlTYjNJ?oc=5)
-- 2026-12-11 **ING**: [Real Estate, Housing & Construction The Netherlands 11 December Dutch commercial real estate market: investment growth continues, but will… Dutch commercial real estate sustainability residential offi](https://think.ing.com/articles/dutch-commercial-real-estate-market-investment-growth-continues-but-will-level-off-after-2027/)
-- 2026-12-11 **ING**: [Czech Republic Hungary 11 December CEE & CCA week ahead: Rate decisions alongside Polish inflation data A look ahead at next week's economic events across the CEE and CCA regions](https://think.ing.com/articles/cee-cca-week-ahead-rate-decisions-across-the-regions-alongside-polish-inflation-data/)
 
 ## Yabancı aracı kurum takas haberleri (son 7 gün, ◐; araştırma değil, işlem akışı)
 
+- 2026-12-14 HSBC: [HSBC İşlem Hacmi: YKBNK, ASELS, TUPRS Alım Satım Verileri - Finans Hattı](https://news.google.com/rss/articles/CBMicEFVX3lxTE5tQnBxYURzNUcyX1l5WmNCaEpZSHpNQzJCRXNNOGttTUZ4RDdjQTk2RFQyY0VfSmVScVFXcURqeVdMWkR4cTZOeFM1V09fdU01WHZvSUJ2MjI5alNYckhHZjVsMVJnS2JQY2NfdVpqMmg?oc=5)
 - 2026-12-11 Bank of America: [BofA Türk Hava Yolları’nda (THYAO) 985 milyon TL’lik alım yaptı - Paratic Haber](https://news.google.com/rss/articles/CBMihwFBVV95cUxOT1ZHWFpMZk1mdExBR21oanc4b2k4R2tXWnBEakhuZi1wNlZJQjdiTWVpT2I5cFhxcVJYNmRmTkc5MVhFNFpWUmxITTJlNkpCZGVfZy1QbndPM2trVDh6Z1BxS3ppZTEwbTBESmtYX0dRM29YNzRkMkg5dzRXQ25iWHRhTWVZX0U?oc=5)
 - 2026-12-09 HSBC: [HSBC Alım Satım Verileri: SASA, THYAO Öne Çıktı (09.12.2026) - Finans Hattı](https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ0RYWHd0UWwtbFVBM1ZJYnJUNzFLRnp2clFwM3ZWbEZCVTZMQ2VuMmVkNHRaeF8xZDBnRDNrbEV3ZHNjeDg1bnNZa19vUFF5MG5naUVKS05LQ0Q1d1hCeU5hYmZpY2kzMzAya083cF9vdnZPel92dnBkdGVweEhrQkdFZEVRdw?oc=5)
-- 2026-12-07 Bank of America: [BofA, TRALT Hisselerinde Satış Yaptı: Pay Oranı Geriledi - Finans Hattı](https://news.google.com/rss/articles/CBMihgFBVV95cUxNVk1rSk83cHlqd3N3bFgzbmpEOXdxaXJURjQwUWh0cmVqb2ZtRWFtaE1hTktBQWo2aDUxRnk1YUF2NnNLcllEckJkYzFxcTZNdk1hZk1IcWdNWmhyWjRjS1dpVTZ4Mm9hYV9NNFJfSTVRRk5KQVNycWZFN0FHN3pwVEFCeU1uUQ?oc=5)
 
 ## Diğer kurum haberleri (son 7 gün, ◐)
 
