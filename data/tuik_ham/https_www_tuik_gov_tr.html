@@ -94,7 +94,7 @@
 
     </style>
 
-<script>NS_CSM_td=274675402;NS_CSM_pd=275116668;NS_CSM_u="/clm10";NS_CSM_col="AAAAAAUOZYmzSwdvV+na4syG/Cp0GMfvthja9wskUmJhPfvDbPkKTEkqCFEiBsqHOfk5kUXiaFrb1rkcSOo9CJV4SLnD";</script><script type="text/javascript">function sendTimingInfoInit(){setTimeout(sendTimingInfo,0)}function sendTimingInfo(){var wp=window.performance;if(wp){var c1,c2,t;c1=wp.timing;if(c1){var cm={};cm.ns=c1.navigationStart;if((t=c1.unloadEventStart)>0)cm.us=t;if((t=c1.unloadEventEnd)>0)cm.ue=t;if((t=c1.redirectStart)>0)cm.rs=t;if((t=c1.redirectEnd)>0)cm.re=t;cm.fs=c1.fetchStart;cm.dls=c1.domainLookupStart;cm.dle=c1.domainLookupEnd;cm.cs=c1.connectStart;cm.ce=c1.connectEnd;if((t=c1.secureConnectionStart)>0)cm.scs=t;cm.rqs=c1.requestStart;cm.rss=c1.responseStart;cm.rse=c1.responseEnd;cm.dl=c1.domLoading;cm.di=c1.domInteractive;cm.dcls=c1.domContentLoadedEventStart;cm.dcle=c1.domContentLoadedEventEnd;cm.dc=c1.domComplete;if((t=c1.loadEventStart)>0)cm.ls=t;if((t=c1.loadEventEnd)>0)cm.le=t;cm.tid=NS_CSM_td;cm.pid=NS_CSM_pd;cm.ac=NS_CSM_col;var xhttp=new XMLHttpRequest();if(xhttp){var JSON=JSON||{};JSON.stringify=JSON.stringify||function(ob){var t=typeof(ob);if(t!="object"||ob===null){if(t=="string")ob='"'+ob+'"';return String(ob);}else{var n,v,json=[],arr=(ob&&ob.constructor==Array);for(n in ob){v=ob[n];t=typeof(v);if(t=="string")v='"'+v+'"';else if(t=="object"&&v!==null)v=JSON.stringify(v);json.push((arr?"":'"'+n+'":')+String(v));}return(arr?"[":"{")+String(json)+(arr?"]":"}");}};xhttp.open("POST",NS_CSM_u,true);xhttp.send(JSON.stringify(cm));}}}}if(window.addEventListener)window.addEventListener("load",sendTimingInfoInit,false);else if(window.attachEvent)window.attachEvent("onload",sendTimingInfoInit);else window.onload=sendTimingInfoInit;</script></head>
+<script>NS_CSM_td=271259194;NS_CSM_pd=275116664;NS_CSM_u="/clm10";NS_CSM_col="AAAAAAVwwIDqz8Yq7gZlmHMutZFOk35khE6vm3K+jMJrlkdCON2zMLx73MZFjPdGs0jWTPDS7E+aCQoQuDvLKNzx9eG/";</script><script type="text/javascript">function sendTimingInfoInit(){setTimeout(sendTimingInfo,0)}function sendTimingInfo(){var wp=window.performance;if(wp){var c1,c2,t;c1=wp.timing;if(c1){var cm={};cm.ns=c1.navigationStart;if((t=c1.unloadEventStart)>0)cm.us=t;if((t=c1.unloadEventEnd)>0)cm.ue=t;if((t=c1.redirectStart)>0)cm.rs=t;if((t=c1.redirectEnd)>0)cm.re=t;cm.fs=c1.fetchStart;cm.dls=c1.domainLookupStart;cm.dle=c1.domainLookupEnd;cm.cs=c1.connectStart;cm.ce=c1.connectEnd;if((t=c1.secureConnectionStart)>0)cm.scs=t;cm.rqs=c1.requestStart;cm.rss=c1.responseStart;cm.rse=c1.responseEnd;cm.dl=c1.domLoading;cm.di=c1.domInteractive;cm.dcls=c1.domContentLoadedEventStart;cm.dcle=c1.domContentLoadedEventEnd;cm.dc=c1.domComplete;if((t=c1.loadEventStart)>0)cm.ls=t;if((t=c1.loadEventEnd)>0)cm.le=t;cm.tid=NS_CSM_td;cm.pid=NS_CSM_pd;cm.ac=NS_CSM_col;var xhttp=new XMLHttpRequest();if(xhttp){var JSON=JSON||{};JSON.stringify=JSON.stringify||function(ob){var t=typeof(ob);if(t!="object"||ob===null){if(t=="string")ob='"'+ob+'"';return String(ob);}else{var n,v,json=[],arr=(ob&&ob.constructor==Array);for(n in ob){v=ob[n];t=typeof(v);if(t=="string")v='"'+v+'"';else if(t=="object"&&v!==null)v=JSON.stringify(v);json.push((arr?"":'"'+n+'":')+String(v));}return(arr?"[":"{")+String(json)+(arr?"]":"}");}};xhttp.open("POST",NS_CSM_u,true);xhttp.send(JSON.stringify(cm));}}}}if(window.addEventListener)window.addEventListener("load",sendTimingInfoInit,false);else if(window.attachEvent)window.attachEvent("onload",sendTimingInfoInit);else window.onload=sendTimingInfoInit;</script></head>
 <body style="position: relative;" id="top">
     <div id="tuik-loader">
         <img class="tuik-logo" src="/static/img/SVG/tuik_logo_white_tr.svg" alt="tuik">
@@ -1859,20 +1859,299 @@
 <div class="row align-items-start justify-content-center">
 
     <div class="col col-12 col-sm-10 col-md-12 col-lg-12 col-xl-6 p-0">
-        <script>
+     <script>
+    $(document).ready(function () {
 
-            $(document).ready(function () {
-                var iller = Array.from(document.querySelectorAll("#turkiye g"))
-                iller.map(function (il) {
-                    il.addEventListener("click", function (e) {
-                        e.preventDefault();
-                        var plaka = e.target.parentElement.getAttribute("data-plakakodu");
-                        url = "https://cip.tuik.gov.tr/?il=" + plaka;
-                        window.open(url, "_blank");
-                    })
-                })
-            })
-        </script>
+        var nufusVerileri = {};
+        var aktifIl = null;
+
+        // dil çerezi: 1 = Türkçe, diğer dil = İngilizce
+        var nufusLocale = 'tr-TR';
+
+        var element = document.querySelector("#svg-turkiye-haritasi");
+        var info = document.querySelector(".il-isimleri");
+
+        if (!element || !info) {
+            console.error("Harita veya tooltip bulunamadı.");
+            return;
+        }
+
+        info.classList.add("shadow");
+
+        
+        
+        function ilBilgisiniGoster(il) {
+            if (!il) return;
+
+            var plaka = Number(il.getAttribute("data-plakakodu"));
+            var ilAdi = il.getAttribute("data-iladi");
+            var nufus = nufusVerileri[plaka];
+
+            var container = document.createElement("div");
+            container.className = "il-tooltip";
+
+            var baslik = document.createElement("div");
+            baslik.className = "il-tooltip-baslik";
+            baslik.textContent = ilAdi;
+
+            container.appendChild(baslik);
+
+            if (nufus != null) {
+                var nufusSatiri = document.createElement("div");
+                nufusSatiri.className = "il-tooltip-nufus";
+
+                
+                var svgNS = "http://www.w3.org/2000/svg";
+                var svg = document.createElementNS(svgNS, "svg");
+                svg.setAttribute("viewBox", "0 0 32 32");
+                svg.setAttribute("class", "il-tooltip-ikon");
+                svg.setAttribute("aria-hidden", "true");
+
+                var pathData = [
+                    "M16 7.637c0 0 0 0 0 0 2.021 0 3.659-1.638 3.659-3.659s-1.638-3.659-3.659-3.659c-2.021 0-3.659 1.638-3.659 3.659v0c0 0 0 0 0 0 0 2.021 1.638 3.659 3.659 3.659v0zM16 1.365c1.443 0 2.613 1.17 2.613 2.613s-1.17 2.613-2.613 2.613c-1.443 0-2.613-1.17-2.613-2.613 0 0 0 0 0 0v0c0-1.443 1.17-2.613 2.613-2.613 0 0 0 0 0 0v0z",
+                    "M22.272 21.749v-8.885c-0.003-2.597-2.107-4.701-4.704-4.704h-3.136c-2.597 0.003-4.701 2.107-4.704 4.704v8.886h2.091v9.931h1.045v-12.021h-1.045v1.045h-1.045v-7.84c0.002-2.020 1.639-3.656 3.658-3.659h3.136c2.020 0.002 3.656 1.639 3.659 3.658v7.84h-1.045v-1.045h-1.045v12.021h1.045v-9.931z",
+                    "M15.477 21.749h1.045v9.931h-1.045v-9.931z",
+                    "M26.453 11.819c1.732 0 3.136-1.404 3.136-3.136s-1.404-3.136-3.136-3.136c-1.732 0-3.136 1.404-3.136 3.136v0c0 1.732 1.404 3.136 3.136 3.136v0zM26.453 6.592c1.155 0 2.091 0.936 2.091 2.091s-0.936 2.091-2.091 2.091c-1.155 0-2.091-0.936-2.091-2.091 0 0 0 0 0 0v0z",
+                    "M31.68 16c-0.002-2.020-1.639-3.656-3.658-3.659h-4.704v1.045h4.704c1.443 0.002 2.612 1.171 2.613 2.613v6.795h-1.045v-1.045h-1.045v9.931h1.045v-7.84h2.091z",
+                    "M23.317 22.795h-2.091v1.045h2.091v7.84h1.045v-9.931h-1.045v1.045z",
+                    "M25.931 23.84h1.045v7.84h-1.045v-7.84z",
+                    "M5.547 11.819c1.732 0 3.136-1.404 3.136-3.136s-1.404-3.136-3.136-3.136c-1.732 0-3.136 1.404-3.136 3.136v0c0 1.732 1.404 3.136 3.136 3.136v0zM5.547 6.592c0 0 0 0 0 0 1.155 0 2.091 0.936 2.091 2.091s-0.936 2.091-2.091 2.091c-1.155 0-2.091-0.936-2.091-2.091 0 0 0 0 0 0v0c0-1.155 0.936-2.091 2.091-2.091v0z",
+                    "M3.979 13.387h4.704v-1.045h-4.704c-2.020 0.002-3.656 1.639-3.659 3.658v7.84h2.091v7.84h1.045v-9.931h-1.045v1.045h-1.045v-6.795c0.002-1.443 1.171-2.612 2.613-2.613v0z",
+                    "M8.683 21.749h-1.045v9.931h1.045v-7.84h2.091v-1.045h-2.091v-1.045z",
+                    "M5.024 23.84h1.045v7.84h-1.045v-7.84z"
+                ];
+
+                pathData.forEach(function (d) {
+                    var path = document.createElementNS(svgNS, "path");
+                    path.setAttribute("d", d);
+                    path.setAttribute("fill", "currentColor");
+                    svg.appendChild(path);
+                });
+
+                var sayi = document.createElement("span");
+                sayi.textContent = Number(nufus).toLocaleString(nufusLocale);
+
+                nufusSatiri.appendChild(svg);
+                nufusSatiri.appendChild(sayi);
+                container.appendChild(nufusSatiri);
+            }
+
+            info.replaceChildren(container);
+            info.style.display = "block";
+        }
+
+
+
+        // Nüfus verilerini arka planda getir
+        $.ajax({
+            url: '/Home/IlNufuslari',
+            type: 'GET',
+            dataType: 'json',
+            timeout: 10000,
+
+            success: function (data) {
+
+                nufusVerileri = data &&
+                    typeof data === "object" &&
+                    !Array.isArray(data)
+                        ? data
+                        : {};
+
+                
+
+                // Kullanıcı halen bir ilin üzerindeyse güncelle
+                if (aktifIl) {
+                    ilBilgisiniGoster(aktifIl);
+                }
+            },
+
+            error: function (xhr, status, error) {
+
+                console.warn(
+                    "Nüfus verisi alınamadı:",
+                    status,
+                    error
+                );
+
+                nufusVerileri = {};
+
+                // Harita etkilenmez, sadece il adı gösterilir
+                if (aktifIl) {
+                    ilBilgisiniGoster(aktifIl);
+                }
+            }
+        });
+
+        // Hover
+        element.addEventListener("mouseover", function (event) {
+
+            if (event.target.tagName.toLowerCase() !== "path") {
+                return;
+            }
+
+            var il = event.target.closest("g[data-iladi]");
+
+            if (!il) return;
+
+            aktifIl = il;
+            ilBilgisiniGoster(il);
+        });
+
+        // Tooltip fareyi takip etsin
+        element.addEventListener("mousemove", function (event) {
+
+            info.style.left = (event.clientX + 10) + "px";
+            info.style.top = (event.clientY - 10) + "px";
+
+        });
+
+        element.addEventListener("mouseleave", function () {
+
+            aktifIl = null;
+            info.replaceChildren();
+            info.style.display = "none";
+
+        });
+
+        // İl tıklama
+        element.addEventListener("click", function (event) {
+
+            if (event.target.tagName.toLowerCase() !== "path") {
+                return;
+            }
+
+            var il = event.target.closest("g[data-iladi]");
+
+            if (!il) return;
+
+            event.preventDefault();
+
+            var plaka = il.getAttribute("data-plakakodu");
+
+            window.open(
+                "https://cip.tuik.gov.tr/?il=" + plaka,
+                "_blank"
+            );
+        });
+
+    });
+</script>
+
+  <style>
+    .harita-il-bilgisi {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .il-nufus {
+        font-weight: 500;
+    }
+
+    .il-isimleri {
+        padding: 0 !important;
+        width: max-content !important;
+        min-width: 0 !important;
+    }
+
+    .il-isimleri .il-tooltip {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center;
+        gap: 0 !important;
+        padding: 6px 10px !important;
+        white-space: nowrap;
+        text-align: center;
+    }
+
+    .il-isimleri .il-tooltip-baslik,
+    .il-isimleri .il-tooltip-nufus {
+        font-family: inherit !important;
+        font-weight: 700 !important;
+        color: #111827;
+    }
+
+    .il-isimleri .il-tooltip-baslik {
+        font-size: 14px !important;
+        line-height: 18px !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        text-decoration: none !important;
+        border: none !important;
+    }
+
+    .il-isimleri .il-tooltip-nufus {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 5px !important;
+        font-size: 16px !important;
+        line-height: 20px !important;
+        margin: 2px 0 0 0 !important;
+        padding: 0 !important;
+        text-decoration: none !important;
+        color: #b13032 !important;
+    }
+
+       
+    .il-isimleri .il-tooltip-ikon {
+        display: block;
+        width: 18px;
+        height: 18px;
+        flex-shrink: 0;
+        color: #b13032 !important;
+    }
+
+   
+    .il-isimleri .il-tooltip-nufus span {
+        font: inherit !important;
+        color: #000000  !important;
+        text-decoration: none !important;
+    }
+
+    .cbs.clearfix {
+    background-color: transparent !important;
+    background-image: none !important;
+
+    }
+
+    @media (max-width: 991.98px) {
+
+    .cbs {
+        background: none !important;
+        background-color: transparent !important;
+        background-image: none !important;
+        height: auto !important;
+        min-height: 0 !important;
+    }
+
+    .cbs::before {
+        content: none !important;
+        display: none !important;
+    }
+
+    .cbs > a {
+        background: none !important;
+        background-color: transparent !important;
+        background-image: none !important;
+    }
+
+    .cbs > a::before,
+    .cbs > a::after {
+        content: none !important;
+        display: none !important;
+    }
+
+    .cbs > a.d-lg-none svg {
+        background: none !important;
+        background-color: transparent !important;
+    }
+}
+}
+</style>
         <div class="il-isimleri"></div>
         <div class="svg-turkiye-haritasi pt-5" style="z-index: 1;">
             <h3 class="d-lg-none text-tuik-blue tuik-display-2 pb-4">Tematik Haritalar - Coğrafi Bilgi Sistemleri <br> (CBS)</h3>
@@ -2129,7 +2408,7 @@
         </g>
       </svg>
         </div>
-        <div class="cbs" class="clearfix">
+        <div class="cbs clearfix">
             <a href="https://cip.tuik.gov.tr" target="_blank" class="d-none d-lg-block position-relative" style="z-index: 2;">
                 <svg class="tuik-is-7 tuik-if-red float-right ml-4">
                     <use xlink:href="/static/img/SVG/main_symbol.svg#tuik-icon-CBS"></use>
@@ -2466,7 +2745,7 @@
 
     <script type="text/javascript">
 
-        console.log("Current Server : T-SRV-029 | Last Updated Date :  24.12.2021 15:00")
+        console.log("Current Server : SRV29")
 
         function GetDilId() {
             return Cookies.get('dil');
@@ -2668,7 +2947,7 @@
         // menudata.push(Object.assign({}, itemmenu));
 
         itemmenu.title = "Kütüphanemiz, istatistik alanında en geniş koleksiyona sahip araştırma ve ihtisas kütüphanesidir. ";
-        itemmenu.url = "https://kutuphane.tuik.gov.tr/yordambt/yordam.php";
+        itemmenu.url = "https://kutuphane.tuik.gov.tr/";
         itemmenu.label = "TÜİK Kütüphane";
         itemmenu.svg = "tuik-icon-APPS_or_NEWPAGE_Kutuphane";
         menudata.push(Object.assign({}, itemmenu));
