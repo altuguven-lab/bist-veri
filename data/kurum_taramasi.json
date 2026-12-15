@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2026-12-15T10:45:48.986746+00:00",
- "uretim_tr": "2026-12-15 13:45",
+ "uretim_utc": "2026-12-15T12:45:49.560701+00:00",
+ "uretim_tr": "2026-12-15 15:45",
  "pencere_gun": 7,
  "not": "Salt veri toplama; tavsiye degildir. Brifing bu dosyayi kurum_kumesi.json ile birlikte okur. Durumu OK olmayan kaynak icin 'yok' denmez.",
  "kaynaklar": [
@@ -10,7 +10,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-10",
-   "kontrol_tr": "2026-12-15 13:45",
+   "kontrol_tr": "2026-12-15 15:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-10",
@@ -131,7 +131,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-14",
-   "kontrol_tr": "2026-12-15 13:45",
+   "kontrol_tr": "2026-12-15 15:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-14",
@@ -239,7 +239,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-07",
-   "kontrol_tr": "2026-12-15 13:45",
+   "kontrol_tr": "2026-12-15 15:45",
    "son_7_gun": []
   },
   {
@@ -248,7 +248,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-04",
-   "kontrol_tr": "2026-12-15 13:45",
+   "kontrol_tr": "2026-12-15 15:45",
    "son_7_gun": []
   }
  ],
@@ -256,6 +256,39 @@
   "arsiv_son_gun": "2026-12-15",
   "arsiv_durum": "OK",
   "kurum_bildirimleri": [
+   {
+    "gun": "2026-12-15",
+    "zaman": "15.12.2026 12:35:53",
+    "kurum": "BORSA İSTANBUL A.Ş.",
+    "konu": "Endekslerde Kullanılan Fiili Dolaşımdaki Pay Oranı Değişiklikleri",
+    "ozet": "",
+    "kod": "",
+    "ilgili": "KGYO, POLHO, SUNTK",
+    "kritik": false,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1711625"
+   },
+   {
+    "gun": "2026-12-15",
+    "zaman": "15.12.2026 12:09:02",
+    "kurum": "MERKEZİ KAYIT KURULUŞU A.Ş.",
+    "konu": "SPK İşlem Yasağı Nedeniyle Pay Duyurusu",
+    "ozet": "SPK İşlem Yasağı Nedeniyle Pay Duyurusu",
+    "kod": "",
+    "ilgili": "DAPGM, DGNMO, EGEGY, KUYAS, RALYH, THYAO",
+    "kritik": true,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1711606"
+   },
+   {
+    "gun": "2026-12-15",
+    "zaman": "15.12.2026 12:06:03",
+    "kurum": "MERKEZİ KAYIT KURULUŞU A.Ş.",
+    "konu": "Merkezi Kayıt Kuruluşu A.Ş. Duyurusu",
+    "ozet": "Hak Kullanım İşlemleri",
+    "kod": "",
+    "ilgili": "HLGYO",
+    "kritik": false,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1711604"
+   },
    {
     "gun": "2026-12-15",
     "zaman": "15.12.2026 09:13:05",
@@ -1014,6 +1047,20 @@
   "kod_sayisi": 13,
   "eslesmeler": [
    {
+    "gun": "2026-12-15",
+    "zaman": "15.12.2026 12:35:53",
+    "kurum": "BORSA İSTANBUL A.Ş.",
+    "konu": "Endekslerde Kullanılan Fiili Dolaşımdaki Pay Oranı Değişiklikleri",
+    "ozet": "",
+    "kod": "",
+    "ilgili": "KGYO, POLHO, SUNTK",
+    "kritik": false,
+    "url": "https://www.kap.org.tr/tr/Bildirim/1711625",
+    "eslesen": [
+     "fiili dolaşım"
+    ]
+   },
+   {
     "gun": "2026-12-14",
     "zaman": "14.12.2026 18:13:55",
     "kurum": "TUKAŞ GIDA SANAYİ VE TİCARET A.Ş.",
@@ -1455,7 +1502,7 @@
     "2026-12-10": 3,
     "2026-12-11": 1,
     "2026-12-14": 1,
-    "2026-12-15": 3
+    "2026-12-15": 4
    },
    "KTLEV": {
     "2026-12-08": 1,
@@ -1481,7 +1528,8 @@
    "SELEC": {
     "2026-12-10": 1,
     "2026-12-11": 1,
-    "2026-12-14": 1
+    "2026-12-14": 1,
+    "2026-12-15": 1
    },
    "TEHOL": {
     "2026-12-08": 1,
