@@ -1,9 +1,9 @@
 {
- "uretim_utc": "2026-12-14T16:57:16.227323+00:00",
- "uretim_tr": "2026-12-14 19:57",
+ "uretim_utc": "2026-12-15T13:04:34.938418+00:00",
+ "uretim_tr": "2026-12-15 16:04",
  "denetlenen_gun": "2026-12-14",
  "not": "Yalniz okur. Salt veri, tavsiye degildir.",
- "calisma_sayisi": 112,
+ "calisma_sayisi": 121,
  "cf_slotlari": [
   {
    "slot_utc": "05:00",
@@ -517,8 +517,8 @@
     "Aksam Denetimi"
    ],
    "baslangic_tr": "19:57",
-   "sonuc": "in_progress",
-   "durum": "CALISIYOR",
+   "sonuc": "success",
+   "durum": "OK",
    "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/49341389306"
   },
   {
@@ -528,7 +528,10 @@
    "workflow": [
     "H5 Alarm Filtresi"
    ],
-   "durum": "BEKLIYOR"
+   "baslangic_tr": "20:11",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/49344397815"
   },
   {
    "slot_utc": "17:30",
@@ -537,7 +540,10 @@
    "workflow": [
     "Konsensus Topla"
    ],
-   "durum": "BEKLIYOR"
+   "baslangic_tr": "20:31",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/49348666132"
   },
   {
    "slot_utc": "17:36",
@@ -546,13 +552,14 @@
    "workflow": [
     "Aday tablosu"
    ],
-   "durum": "BEKLIYOR"
+   "baslangic_tr": "20:37",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/49349920620"
   }
  ],
  "cf_ozet": {
-  "BEKLIYOR": 3,
-  "CALISIYOR": 1,
-  "OK": 42
+  "OK": 46
  },
  "basarisiz": [
   {
@@ -578,7 +585,7 @@
   "cloudflare_tv_sinyal": 32,
   "cloudflare_kayit": 142,
   "piyasa_gunluk_cf": 1,
-  "toplam_commit": 184
+  "toplam_commit": 194
  },
  "gunluk_ozet_kapsama": {
   "durum": "TAM",
@@ -624,7 +631,7 @@
  },
  "portfoy": {
   "son_guncelleme_utc": "2026-08-26T06:50:00.787081+00:00",
-  "yas_gun": 110,
+  "yas_gun": 111,
   "uyari": "7 gunden eski"
  },
  "hazirlik": {
@@ -648,13 +655,33 @@
   "erisilemeyen": [],
   "hedef_fiyat_tuhaf": [
    {
+    "sembol": "MGROS",
+    "kurum": "İş Yatırım",
+    "tarih": "2026-12-15",
+    "hedef_tl": 957.2,
+    "kapanis": 419.75,
+    "kapanis_tarihi": "2026-12-15",
+    "oran": 2.28,
+    "link": "https://hedeffiyat.com.tr/hedef-fiyat/migros-ticaret-a%C5%9F-hedef-fiyat-2026-12289"
+   },
+   {
+    "sembol": "SOKM",
+    "kurum": "İş Yatırım",
+    "tarih": "2026-12-15",
+    "hedef_tl": 95.9,
+    "kapanis": 37.1,
+    "kapanis_tarihi": "2026-12-15",
+    "oran": 2.58,
+    "link": "https://hedeffiyat.com.tr/hedef-fiyat/sok-marketler-ticaret-hedef-fiyat-2026-12288"
+   },
+   {
     "sembol": "MAVI",
     "kurum": "Ak Yatırım",
     "tarih": "2026-12-11",
     "hedef_tl": 63.0,
-    "kapanis": 27.74,
-    "kapanis_tarihi": "2026-12-14",
-    "oran": 2.27,
+    "kapanis": 27.12,
+    "kapanis_tarihi": "2026-12-15",
+    "oran": 2.32,
     "link": "https://hedeffiyat.com.tr/hedef-fiyat/mavi-giyim-sanayi-ve-ticaret-a%C5%9F-hedef-fiyat-2026-12270"
    },
    {
@@ -662,9 +689,9 @@
     "kurum": "Deniz Yatırım",
     "tarih": "2026-12-11",
     "hedef_tl": 10.2,
-    "kapanis": 4.04,
-    "kapanis_tarihi": "2026-12-14",
-    "oran": 2.52,
+    "kapanis": 4.16,
+    "kapanis_tarihi": "2026-12-15",
+    "oran": 2.45,
     "link": "https://hedeffiyat.com.tr/hedef-fiyat/aksigorta-a%C5%9F-hedef-fiyat-2026-12135"
    },
    {
@@ -672,9 +699,9 @@
     "kurum": "Deniz Yatırım",
     "tarih": "2026-12-11",
     "hedef_tl": 48.7,
-    "kapanis": 19.99,
-    "kapanis_tarihi": "2026-12-14",
-    "oran": 2.44,
+    "kapanis": 20.96,
+    "kapanis_tarihi": "2026-12-15",
+    "oran": 2.32,
     "link": "https://hedeffiyat.com.tr/hedef-fiyat/anadolu-sigorta-%C5%9Firketi-hedef-fiyat-2026-11428"
    },
    {
@@ -682,9 +709,9 @@
     "kurum": "Deniz Yatırım",
     "tarih": "2026-12-11",
     "hedef_tl": 176.5,
-    "kapanis": 75.7,
-    "kapanis_tarihi": "2026-12-14",
-    "oran": 2.33,
+    "kapanis": 77.55,
+    "kapanis_tarihi": "2026-12-15",
+    "oran": 2.28,
     "link": "https://hedeffiyat.com.tr/hedef-fiyat/anadolu-hayat-emeklilik-a%C5%9F-hedef-fiyat-2026-11427"
    },
    {
@@ -692,9 +719,9 @@
     "kurum": "Ziraat Yatırım",
     "tarih": "2026-12-10",
     "hedef_tl": 67.5,
-    "kapanis": 27.74,
-    "kapanis_tarihi": "2026-12-14",
-    "oran": 2.43,
+    "kapanis": 27.12,
+    "kapanis_tarihi": "2026-12-15",
+    "oran": 2.49,
     "link": "https://hedeffiyat.com.tr/hedef-fiyat/mavi-giyim-sanayi-ve-ticaret-a%C5%9F-hedef-fiyat-2026-12269"
    },
    {
@@ -702,9 +729,9 @@
     "kurum": "Deniz Yatırım",
     "tarih": "2026-12-10",
     "hedef_tl": 63.0,
-    "kapanis": 27.74,
-    "kapanis_tarihi": "2026-12-14",
-    "oran": 2.27,
+    "kapanis": 27.12,
+    "kapanis_tarihi": "2026-12-15",
+    "oran": 2.32,
     "link": "https://hedeffiyat.com.tr/hedef-fiyat/mavi-giyim-sanayi-ve-ticaret-a%C5%9F-hedef-fiyat-2026-12266"
    },
    {
@@ -712,29 +739,19 @@
     "kurum": "J. P. Morgan",
     "tarih": "2026-12-10",
     "hedef_tl": 1030.0,
-    "kapanis": 415.5,
-    "kapanis_tarihi": "2026-12-14",
-    "oran": 2.48,
+    "kapanis": 419.75,
+    "kapanis_tarihi": "2026-12-15",
+    "oran": 2.45,
     "link": "https://hedeffiyat.com.tr/hedef-fiyat/migros-ticaret-a%C5%9F-hedef-fiyat-2026-12259"
-   },
-   {
-    "sembol": "SOKM",
-    "kurum": "J. P. Morgan",
-    "tarih": "2026-12-10",
-    "hedef_tl": 81.0,
-    "kapanis": 36.32,
-    "kapanis_tarihi": "2026-12-14",
-    "oran": 2.23,
-    "link": "https://hedeffiyat.com.tr/hedef-fiyat/sok-marketler-ticaret-hedef-fiyat-2026-12253"
    },
    {
     "sembol": "MAVI",
     "kurum": "Gedik Yatırım",
     "tarih": "2026-12-10",
     "hedef_tl": 63.2,
-    "kapanis": 27.74,
-    "kapanis_tarihi": "2026-12-14",
-    "oran": 2.28,
+    "kapanis": 27.12,
+    "kapanis_tarihi": "2026-12-15",
+    "oran": 2.33,
     "link": "https://hedeffiyat.com.tr/hedef-fiyat/mavi-giyim-sanayi-ve-ticaret-a%C5%9F-hedef-fiyat-2026-11612"
    }
   ],
