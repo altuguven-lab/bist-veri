@@ -1,11 +1,17 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-14 18:57 TR · durum OK · seçilen 1 · yeni 0 · hata 0
+Üretim: 2026-12-15 04:20 TR · durum OK · seçilen 7 · yeni 6 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 14.12.2026 20:20:55 | DOHOL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1711369) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 14.12.2026 20:20:17 | DOHOL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1711368) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 14.12.2026 20:01:54 | HEKTS | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1711365) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
+| 14.12.2026 20:01:30 | HEKTS | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1711364) | Şirketimizin %100 bağlı ortaklığı Ferbis Tarım Ticaret ve Sanayi A.Ş.'nin ("Ferbis") özkaynak yapısının güçlendirilmesi amacıyla, Ferbis'in çıkarılmış sermayesi, Şirketimizin bağlı ortaklıktan olan alacaklarının sermayey | OK |
+| 14.12.2026 18:44:49 | OYA,OYYAT,MPARK | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1711341) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 14.12.2026 18:24:42 | GLCVY,DENIZ,DNZ,GARAN,TGB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1711324) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 14.12.2026 08:51:51 | DUNYH,EYGYO,OZSUB,SAHOL,THYAO | [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710776) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 11.12.2026 20:28:20 | ALTNY | [Sermaye Artırımından Elde Edilecek - Edilen Fonun ](https://www.kap.org.tr/tr/Bildirim/1710719) | tur=bedelli_sermaye_artirimi · Sermaye Piyasası Kurulu'nun VII-128.1 Sayılı Pay Tebliği'nin 33'ncü maddesi uyarınca; sermaye artırımından elde edilen fonun kullanım yerlerine ilişkin rapor ekte kamuoyu ve yatırımcılarımı | OK |
 | 11.12.2026 19:00:32 | TKNSA,SAHOL | [Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bi](https://www.kap.org.tr/tr/Bildirim/1710701) | tur=bedelli_sermaye_artirimi · 27 Kasım 2026 tarihli özel durum açıklamamızla kamuya duyurulan tahsisli sermaye artırımına ilişkin ihraç belgesinin onaylanması amacıyla, 11 Aralık 2026 tarihinde Sermaye Piyasası Kurulu'n | OK |
@@ -60,9 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 07.12.2026 18:24:39 | HALKB,THL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708033) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 07.12.2026 18:24:09 | HALKB,THL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708032) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 07.12.2026 18:12:17 | ANHYT | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708021) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 07.12.2026 18:11:01 | KRDMA,KRDMB,KRDMD | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708017) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 07.12.2026 17:31:50 | ANSGR | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1707856) | brut_kar_payi_tl=99.412.319.095 · Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 07.12.2026 16:46:43 |  | [Hak Kullanımı](https://www.kap.org.tr/tr/Bildirim/1707731) | BORSA İSTANBUL A.Ş. [kişi] KAP'ta yayınlanma tarihi ve saati: 07.12.2026 16:45:37 https://www.kap.org.tr/tr/Bildirim/1707731 Yapılan Açıklama Düzeltme mi ? Hayır 08.12.2026 tarihinde hak kullanımı işlemleri nedeniyle ilg | OK |
-| 07.12.2026 14:40:21 | BINHO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1707453) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
-| 07.12.2026 14:14:42 | TSK,TSKB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1707437) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 07.12.2026 10:23:13 | TKFEN | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1707143) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
