@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-15 09:45
+# Kurum taramasi - 2026-12-15 11:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -10,7 +10,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-14 | 4 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 0 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-04 | 0 |
-| KAP arsivi | **OK** | 2026-12-14 | 50 kurum bildirimi |
+| KAP arsivi | **OK** | 2026-12-15 | 53 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -37,6 +37,9 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## KAP: kurum bildirimleri (SPK, BIST, Takasbank, MKK, KAP)
 
+- 15.12.2026 09:13:05 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1711423) Hak Kullanımı
+- 15.12.2026 09:03:53 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1711390) Yatırım Fonlarına İlişkin Rehberin 9.8. maddesi gereğince yapılan açıklama
+- 15.12.2026 09:03:35 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1711389) Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama
 - 14.12.2026 18:07:59 BORSA İSTANBUL A.Ş. - [Borsa İstanbul A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1711286) Borçlanma Araçlarının Gözaltı Pazarı'na Alınması
 - 14.12.2026 18:07:41 BORSA İSTANBUL A.Ş. - [Borsa İstanbul A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1711285) Borçlanma Araçlarının Gözaltı Pazarı'na Alınması/Kottan Çıkarılması
 - 14.12.2026 17:52:39 MERKEZİ KAYIT KURULUŞU A.Ş. - [Merkezi Kayıt Kuruluşu A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1711264) Gerçekleşmeyen İtfa/Kupon/Getiri Ödemesi
@@ -74,9 +77,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 09.12.2026 16:54:13 MERKEZİ KAYIT KURULUŞU A.Ş. - [Borsada İşlem Gören Tipe Dönüşüm Duyurusu](https://www.kap.org.tr/tr/Bildirim/1709404) DÖNÜŞÜM
 - 09.12.2026 16:46:01 BORSA İSTANBUL A.Ş. - [Yabancı Yatırımcı İşlemleri](https://www.kap.org.tr/tr/Bildirim/1709393) Yabancı Yatırımcı İşlemleri
 - 09.12.2026 11:15:26 KAMUYU AYDINLATMA PLATFORMU - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1709111) Özel Durum Açıklaması (Genel)
-- 09.12.2026 09:09:18 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1709008) İşleme Açılan Varantlar
-- 09.12.2026 09:05:59 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1709006) Hak Kullanımı
-- 09.12.2026 08:45:43 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708991) Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama
 
 ## KAP: tasfiye / tedbir / kayyum gecen diger bildirimler
 
