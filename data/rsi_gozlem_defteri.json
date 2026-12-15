@@ -48,14 +48,6 @@
       "sektor": "Perakende",
       "pozisyon_birim_yuzde": 12.0
     },
-    "YKBNK": {
-      "giris_tarih": "2026-12-09",
-      "giris_fiyat": 31.600000381469727,
-      "giris_rsi": 32.6,
-      "kurumsal_teyit": "AZALIS",
-      "sektor": "Bankacilik",
-      "pozisyon_birim_yuzde": 12.0
-    },
     "EKGYO": {
       "giris_tarih": "2026-12-11",
       "giris_fiyat": 15.199999809265137,
@@ -365,9 +357,21 @@
       "net_getiri_pct": -10.704,
       "kurumsal_teyit": "BILINMIYOR",
       "sektor": "Gida-Icecek"
+    },
+    {
+      "sembol": "YKBNK",
+      "giris_tarih": "2026-12-09",
+      "cikis_tarih": "2026-12-15",
+      "tutma_gun": 6,
+      "giris_fiyat": 31.600000381469727,
+      "cikis_fiyat": 30.81999969482422,
+      "sebep": "BASARISIZ_SICRAMA",
+      "net_getiri_pct": -2.718,
+      "kurumsal_teyit": "AZALIS",
+      "sektor": "Bankacilik"
     }
   ],
-  "son_guncelleme_utc": "2026-12-15T12:04:14.900964+00:00",
+  "son_guncelleme_utc": "2026-12-15T15:21:24.904090+00:00",
   "reddedilen_sinyaller": [
     {
       "sembol": "TOASO",
@@ -437,8 +441,8 @@
     }
   ],
   "ozet": {
-    "toplam_kapanan": 25,
-    "isabet_pct": 12.0,
-    "ort_net_getiri_pct": -5.003
+    "toplam_kapanan": 26,
+    "isabet_pct": 11.5,
+    "ort_net_getiri_pct": -4.915
   }
 }
