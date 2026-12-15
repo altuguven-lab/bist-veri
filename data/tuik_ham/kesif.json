@@ -1,5 +1,5 @@
 {
- "tarih": "2026-12-15T03:45:41.893900+00:00",
+ "tarih": "2026-12-15T05:21:55.320662+00:00",
  "kesif": [
   {
    "url": "https://veriportali.tuik.gov.tr/",
@@ -11,8 +11,11 @@
   },
   {
    "url": "https://data.tuik.gov.tr/",
-   "durum": "HATA",
-   "hata": "The read operation timed out"
+   "durum": 200,
+   "son_url": "https://veriportali.tuik.gov.tr/",
+   "tur": "text/html",
+   "boyut": 3692,
+   "baglantilar": []
   },
   {
    "url": "https://www.tuik.gov.tr/",
@@ -85,8 +88,8 @@
    "json_adresleri": [
     "https://veriportali.tuik.gov.tr/config.json",
     "https://giris.tuik.gov.tr/realms/web/.well-known/openid-configuration",
-    "https://veriportali.tuik.gov.tr/api/tr/indicators",
     "https://veriportali.tuik.gov.tr/api/tr/data/autocomplete?text=",
+    "https://veriportali.tuik.gov.tr/api/tr/indicators",
     "https://veriportali.tuik.gov.tr/api/tr/press/latest"
    ],
    "olay": 21
