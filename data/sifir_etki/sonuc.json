@@ -1,0 +1,179 @@
+{
+ "uretim_utc": "2026-12-16T13:27",
+ "tohum": 20261216,
+ "sonuclar": [
+  {
+   "test": "H2_ILERI",
+   "varyant": "on kayit: gun kumelenmis t",
+   "sim": 4000,
+   "hedef_alfa": 0.0084,
+   "yanlis_gecis_orani": 0.0083,
+   "mc_95": [
+    0.0054,
+    0.0111
+   ],
+   "erken_yanlis": 32,
+   "son_yanlis": 1,
+   "beyhude_orani": 0.987,
+   "bakis_basina_yanlis": {
+    "1": 7,
+    "2": 6,
+    "3": 6,
+    "4": 2,
+    "5": 5,
+    "6": 6,
+    "7": 1
+   },
+   "karar": "UYUMLU",
+   "olay": 1458,
+   "gun": 103,
+   "merkezlenen_ort": 0.2256
+  },
+  {
+   "test": "H2_ILERI",
+   "varyant": "alternatif: haftalik kumelenmis t",
+   "sim": 4000,
+   "hedef_alfa": 0.0084,
+   "yanlis_gecis_orani": 0.0163,
+   "mc_95": [
+    0.0123,
+    0.0202
+   ],
+   "erken_yanlis": 58,
+   "son_yanlis": 7,
+   "beyhude_orani": 0.979,
+   "bakis_basina_yanlis": {
+    "1": 14,
+    "2": 11,
+    "3": 9,
+    "4": 10,
+    "5": 5,
+    "6": 9,
+    "7": 7
+   },
+   "karar": "KALIBRASYON_GEREKLI",
+   "olay": 1458,
+   "gun": 103,
+   "merkezlenen_ort": 0.2256
+  },
+  {
+   "test": "H2_ILERI",
+   "varyant": "alternatif: gun ortalamasi NW(4)",
+   "sim": 4000,
+   "hedef_alfa": 0.0084,
+   "yanlis_gecis_orani": 0.018,
+   "mc_95": [
+    0.0139,
+    0.0221
+   ],
+   "erken_yanlis": 62,
+   "son_yanlis": 10,
+   "beyhude_orani": 0.973,
+   "bakis_basina_yanlis": {
+    "1": 12,
+    "2": 8,
+    "3": 9,
+    "4": 6,
+    "5": 11,
+    "6": 16,
+    "7": 10
+   },
+   "karar": "KALIBRASYON_GEREKLI",
+   "olay": 1458,
+   "gun": 103,
+   "merkezlenen_ort": 0.2256
+  },
+  {
+   "test": "ADAY_TABLOSU",
+   "varyant": "k=3 sabit",
+   "sim": 2000,
+   "hedef_alfa": 0.025,
+   "yanlis_gecis_orani": 0.1405,
+   "mc_95": [
+    0.1253,
+    0.1557
+   ],
+   "erken_yanlis": 266,
+   "son_yanlis": 15,
+   "beyhude_orani": 0.826,
+   "bakis_basina_yanlis": {
+    "1": 57,
+    "2": 44,
+    "3": 30,
+    "4": 35,
+    "5": 23,
+    "6": 21,
+    "7": 27,
+    "8": 7,
+    "9": 22,
+    "10": 15
+   },
+   "karar": "KALIBRASYON_GEREKLI",
+   "kalibrasyon": {
+    "carpan": 1.701,
+    "oran": 0.025,
+    "kalibre_esikler": [
+     7.624,
+     6.374,
+     5.612,
+     5.129,
+     4.738,
+     4.367,
+     4.126,
+     3.923,
+     3.726,
+     3.575
+    ]
+   },
+   "merkezlenen_ort": 0.1593
+  },
+  {
+   "test": "ADAY_TABLOSU",
+   "varyant": "k 0-3 esit",
+   "sim": 2000,
+   "hedef_alfa": 0.025,
+   "yanlis_gecis_orani": 0.1265,
+   "mc_95": [
+    0.1119,
+    0.1411
+   ],
+   "erken_yanlis": 234,
+   "son_yanlis": 19,
+   "beyhude_orani": 0.837,
+   "bakis_basina_yanlis": {
+    "1": 44,
+    "2": 25,
+    "3": 29,
+    "4": 29,
+    "5": 24,
+    "6": 20,
+    "7": 21,
+    "8": 20,
+    "9": 22,
+    "10": 19
+   },
+   "karar": "KALIBRASYON_GEREKLI",
+   "kalibrasyon": {
+    "carpan": 1.626,
+    "oran": 0.025,
+    "kalibre_esikler": [
+     7.288,
+     6.093,
+     5.365,
+     4.903,
+     4.529,
+     4.175,
+     3.944,
+     3.75,
+     3.562,
+     3.417
+    ]
+   },
+   "merkezlenen_ort": 0.0239
+  }
+ ],
+ "notlar": [
+  "H2 dogrulamasi: ayni motor olaylar bagimsiz normal cekildiginde yanlis gecis hedefin altinda kalir (motor dogru); fark gercek veri duzeninden (gunler arasi baglilik) gelir. Alternatif istatistikler yalniz bilgi; secim Altug onayi ister",
+  "ADAY verisi: 100 hisse, 2873 gun (2015-09-01 - 2026-12-16); fiyatsiz 0; bugunku BIST 100 listesi gecmise uygulandi (hayatta kalma yanliligi; sifir-etki merkezleme bunu notr kilar)"
+ ]
+}
