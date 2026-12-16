@@ -37,6 +37,7 @@ jobs:
           git config user.name "h-test-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/portfoy_kiyas
+          [ -e data/ardisik/P2.jsonl ] && git add data/ardisik/P2.jsonl   # 16.12 (paket152): resmi bakis kaydi
           git diff --staged --quiet && exit 0
           git commit -m "Portfoy Kiyasi $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
           for i in 1 2 3 4 5; do
