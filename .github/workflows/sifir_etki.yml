@@ -1,0 +1,27 @@
+# SIFIR-ETKI SIMULASYONU (16.12.2026, paket156). Grup-ardisik karar esiklerinin gercek veri duzeninde dogrulamasi.
+# Elle tetiklenir; ayrica her ayin 1inde yeniden calisir. Ayrintilar sifir_etki.py basinda.
+name: Sifir etki simulasyonu
+on:
+  schedule:
+    - cron: "17 9 1 * *"           # her ayin 1i
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sifir-etki
+  cancel-in-progress: false
+jobs:
+  sim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install yfinance==0.2.66 pandas numpy PyYAML==6.0.2
+      - run: python sifir_etki.py
+      - name: Yayinla
+        env:
+          YAYIN_AD: sifir-etki-bot
+        run: bash yayinla.sh "Sifir etki $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/sifir_etki/sonuc.json data/sifir_etki/sonuc.md
