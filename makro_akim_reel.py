@@ -68,6 +68,17 @@ GOSTERGELER = {
 CIKTI = "data/makro_akim_reel.json"
 
 
+
+def _ppk_politika(yol="data/tcmb_ppk.json"):
+    """16.12 (paket142): son PPK kararindaki politika faizi (tcmb.gov.tr duyurusundan). {tarih, deger} ya da None."""
+    try:
+        k = json.load(open(yol, encoding="utf-8")).get("kararlar") or {}
+        son = max(k)
+        v = k[son].get("politika_faizi")
+        return {"tarih": son, "deger": v} if v is not None else None
+    except (OSError, ValueError, TypeError):
+        return None
+
 def cek(seri, bas, bit, anahtar):
     url = URL.format(seri=seri, bas=bas.strftime("%d-%m-%Y"), bit=bit.strftime("%d-%m-%Y"))
     istek = urllib.request.Request(url, headers={"User-Agent": "bist-veri-arastirma-botu",
@@ -168,8 +179,10 @@ def main():
         ozet["yabanci_hisse_stok"] = {"son": s[-1], "13_hafta_once": s[-14] if len(s) >= 14 else None}
     pf, bk = veri.get("fonlama_maliyeti_pct", []), veri.get("tufe_beklenti_12ay_pct", [])
     if pf and bk:
+        # 16.12 (paket142): bu alan fonlama maliyetidir (TP.APIFON4); onceden yanlislikla "politika_faizi" diye etiketliydi.
         ozet["reel_faiz"] = {
-            "politika_faizi": pf[-1], "tufe_beklenti_12ay": bk[-1],
+            "fonlama_maliyeti": pf[-1], "tufe_beklenti_12ay": bk[-1],
+            "politika_faizi_ppk": _ppk_politika(),
             "ex_ante_reel_faiz_pct": round(pf[-1]["deger"] - bk[-1]["deger"], 2),
             "tlref": (veri.get("tlref_pct") or [None])[-1],
             "bis_politika_faizi": (veri.get("politika_faizi_bis_pct") or [None])[-1],
@@ -177,8 +190,11 @@ def main():
                    "Anketi). Basit fark; bilesik (Fisher) duzeltme yok. Serilerin son gozlem tarihleri farklidir."}
     pb = veri.get("politika_faizi_beklenti_12ay_pct", [])
     if pb and pf:
-        ozet["piyasa_faiz_beklentisi"] = {"12ay_sonra_politika_faizi": pb[-1],
-                                          "ima_edilen_degisim_puan": round(pb[-1]["deger"] - pf[-1]["deger"], 2)}
+        # 16.12 (paket142): beklenen degisim POLITIKA FAIZINE gore (PPK karari); fonlama koridor ustundeyken fonlamaya gore fark yaniltir.
+        ppk = _ppk_politika()
+        taban = ppk["deger"] if ppk else pf[-1]["deger"]
+        ozet["piyasa_faiz_beklentisi"] = {"12ay_sonra_politika_faizi": pb[-1], "karsilastirma_tabani": "PPK politika faizi" if ppk else "fonlama maliyeti (PPK verisi yok)",
+                                          "ima_edilen_degisim_puan": round(pb[-1]["deger"] - taban, 2)}
 
     r = veri.get("tcmb_brut_rezerv_mn_usd", [])
     if r:
@@ -217,14 +233,15 @@ def main():
     rf = ozet.get("reel_faiz")
     if rf:
         L += ["## Reel faiz", "",
-              f"- TCMB agirlikli ortalama fonlama maliyeti: %{rf['politika_faizi']['deger']} ({rf['politika_faizi']['tarih']})",
+              f"- TCMB agirlikli ortalama fonlama maliyeti: %{rf['fonlama_maliyeti']['deger']} ({rf['fonlama_maliyeti']['tarih']})",
+              (f"- Politika faizi (PPK {rf['politika_faizi_ppk']['tarih']}): %{rf['politika_faizi_ppk']['deger']}" if rf.get("politika_faizi_ppk") else "- Politika faizi (PPK): -"),
               f"- BIST TLREF: %{rf['tlref']['deger']} ({rf['tlref']['tarih']})" if rf.get('tlref') else "- BIST TLREF: -",
               f"- 12 ay sonrasi TUFE beklentisi: %{rf['tufe_beklenti_12ay']['deger']} ({rf['tufe_beklenti_12ay']['tarih']})",
               f"- Ex-ante reel faiz: **{rf['ex_ante_reel_faiz_pct']} puan**"]
         pfb = ozet.get("piyasa_faiz_beklentisi")
         if pfb:
             L.append(f"- 12 ay sonrasi politika faizi beklentisi: %{pfb['12ay_sonra_politika_faizi']['deger']} "
-                     f"(ima edilen degisim {pfb['ima_edilen_degisim_puan']} puan)")
+                     f"(ima edilen degisim {pfb['ima_edilen_degisim_puan']} puan; taban: {pfb['karsilastirma_tabani']})")
         L.append("")
     tr_ = ozet.get("tcmb_rezerv")
     if tr_:
