@@ -1,8 +1,8 @@
 # Gunluk Gozlem Cetveli
-Olusturma: 2026-12-16T02:40:15.210841+00:00
+Olusturma: 2026-12-16T06:21:11.760352+00:00
 VIOP bulten gunu: 2026-12-15
 
-**Kuresel baglam:** asya: RISK-OFF (-1.92%) | avrupa: NOTR (-0.03%) [onceki gun] | amerika: NOTR (-0.2%) [onceki gun]
+**Kuresel baglam:** asya: RISK-OFF (-0.96%) | avrupa: NOTR (-0.03%) [onceki gun] | amerika: NOTR (-0.2%) [onceki gun]
 
 Bu bir AL/SAT tavsiyesi degildir - mevcut verinin konsolide gorunumudur. VIOP sutunu 29/30 semboldeki GERCEK VIOP kontratina gore dolu.
 
