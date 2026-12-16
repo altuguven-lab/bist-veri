@@ -42,8 +42,9 @@ def test_surpriz_ve_ima_faiz():
     bek = m.seri(_aylik(2026, 2, 10, lambda i: 1.5))
     sp = m.surprizler(bek, endeks)
     assert sp and all(abs(x["surpriz_puan"] - 0.5) < 0.01 for x in sp)
-    im = m.ima_faiz(m.seri([{"tarih": "2026-12", "deger": 36.0}]), m.seri([{"tarih": "15-12-2026", "deger": 38.5}]))
-    assert im["beklenen_degisim_bp"] == -250
+    im = m.ima_faiz(m.seri([{"tarih": "2026-12", "deger": 36.0}]), m.seri([{"tarih": "15-12-2026", "deger": 39.0}]),
+                    {"tarih": "2026-10-22", "politika_faizi": 36.0})
+    assert im["beklenen_degisim_bp"] == 0 and im["fonlama_politika_farki_bp"] == 300   # 16.12 (paket140) duzeltme
 
 
 def test_dagilim():

@@ -35,6 +35,8 @@ GOSTERGELER = {
     "SP500_VADELI": ("ES=F", None),
     "NASDAQ_VADELI": ("NQ=F", None),
     "ABD_10Y": ("^TNX", None),
+    # 16.12 (paket140): 13 haftalik ABD hazine bonosu faizi (%); vadeli_reel_faiz.py faiz paritesinde USD faizi olarak kullanir
+    "ABD_3AY": ("^IRX", None),
     "DOLAR_ENDEKSI": ("DX-Y.NYB", None),
     "ONS_ALTIN": ("GC=F", None),
     # 19.11 (paket38): kuresel risk istahi ve Turkiye'ye USD bazli yabanci ilgisi

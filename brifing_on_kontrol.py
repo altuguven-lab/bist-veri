@@ -566,13 +566,23 @@ def main():
             L.append(f"- Hanehalkı dağılımı ({d['son_donem']}): medyan %{d['medyan_aralik']}, %50+ bekleyen %{d['pay_50_ve_ustu']}")
         if mb.get("ima_faiz"):
             im = mb["ima_faiz"]
-            L.append(f"- İlk PPK beklentisi %{im['ilk_toplanti_beklenti_pct']} vs fonlama %{im['fonlama_pct']} → {im['beklenen_degisim_bp']} bp")
+            L.append(f"- İlk PPK beklentisi %{im.get('ilk_toplanti_beklenti_pct')} vs politika faizi %{im.get('politika_faizi_pct')} → "
+                     f"{im.get('beklenen_degisim_bp')} bp; fiili fonlama %{im.get('fonlama_pct')} (fonlama − politika {im.get('fonlama_politika_farki_bp')} bp)")
         if mb.get("surpriz"):
             sp = mb["surpriz"][-1]
             L.append(f"- Son TÜFE sürprizi {sp['ay']}: gerçekleşen %{sp['gerceklesen']} − beklenti %{sp['beklenti']} = {sp['surpriz_puan']} puan")
         L += [f"- {r['ad']} ({r['son_donem']}): yıllık %{r.get('yillik_pct', '-')}"
               + (f", 12 ay farkı {r.get('fark_12ay_puan')} puan" if r.get("tur") == "oran" else "")
               for r in mb.get("gerceklesen") or [] if r.get("durum") == "OK"]
+    vr = oku("data/vadeli_reel_faiz.json")                            # 16.12 (paket140): vadeli kurdan piyasa faizi (bilgi)
+    if vr and vr.get("durum") == "OK":
+        g_, t_ = vr.get("gosterge") or {}, vr.get("tasima_primi") or {}
+        L += ["", "## Piyasanın fiyatladığı faiz ve reel faiz (VİOP USD/TRY; bilgi, sinyal değildir)", "",
+              f"- VİOP {vr['gun']} (Borsa İstanbul ✅); spot {vr['spot']}; USD faizi %{vr['usd_faizi_pct']} ({vr['usd_kaynak']}).",
+              f"- Likit gösterge vade {g_.get('vade')}: piyasa TL faizi %{g_.get('ima_tl_faizi_pct')}; reel faiz " +
+              ", ".join(f"{k.replace('_', ' ')} %{v}" for k, v in (g_.get("reel_faiz_pct") or {}).items()),
+              f"- Taşıma primi: vadeli yıllık değer kaybı %{t_.get('vadeli_ima_yillik_deger_kaybi_pct')} vs anket %{t_.get('anket_ima_deger_kaybi_pct')} "
+              f"→ {t_.get('fark_puan')} puan. Vadeli kur beklenen kur değildir."]
     ga = oku("data/gorus_akisi.json")                                 # 16.12 (paket138): gorus akisi (Katman B)
     if ga:
         ks = ga.get("kaynaklar") or []

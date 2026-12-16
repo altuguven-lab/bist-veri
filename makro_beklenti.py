@@ -116,12 +116,33 @@ def surprizler(beklenti, endeks, n=12):
     return out
 
 
-def ima_faiz(beklenti, guncel):
-    if not beklenti or not guncel:
+def politika_faizi(yol="data/tcmb_ppk.json"):
+    """16.12 (paket140): son PPK kararindaki politika faizi (1 hafta repo) - data/tcmb_ppk.json (tcmb.gov.tr duyurusundan, birincil)."""
+    try:
+        k = json.load(open(yol, encoding="utf-8")).get("kararlar") or {}
+        son = max(k)
+        return {"tarih": son, "politika_faizi": k[son].get("politika_faizi"), "duyuru_no": k[son].get("duyuru_no")}
+    except (OSError, ValueError, TypeError):
         return None
-    b, g = beklenti[-1], guncel[-1]
-    return {"anket_donemi": b["t"].isoformat()[:7], "ilk_toplanti_beklenti_pct": b["deger"], "fonlama_pct": g["deger"],
-            "fonlama_tarihi": g["t"].isoformat(), "beklenen_degisim_bp": round((b["deger"] - g["deger"]) * 100)}
+
+
+def ima_faiz(beklenti, guncel, politika=None):
+    """16.12 (paket140) duzeltme: beklenen degisim = PKA ilk toplanti beklentisi - GUNCEL POLITIKA FAIZI (onceden fonlama maliyetiyle
+    kiyaslaniyordu; TCMB fonlamayi koridor ustunden yaptiginda bu fark 'indirim bekleniyor' gibi yanlis okunuyordu).
+    Fonlama - politika farki ayrica 'fiili sikilastirma' olarak verilir."""
+    if not beklenti:
+        return None
+    b = beklenti[-1]
+    out = {"anket_donemi": b["t"].isoformat()[:7], "ilk_toplanti_beklenti_pct": b["deger"]}
+    if guncel:
+        out.update({"fonlama_pct": guncel[-1]["deger"], "fonlama_tarihi": guncel[-1]["t"].isoformat()})
+    if politika and politika.get("politika_faizi") is not None:
+        pf = politika["politika_faizi"]
+        out.update({"politika_faizi_pct": pf, "politika_karar_tarihi": politika["tarih"],
+                    "beklenen_degisim_bp": round((b["deger"] - pf) * 100)})
+        if guncel:
+            out["fonlama_politika_farki_bp"] = round((guncel[-1]["deger"] - pf) * 100)
+    return out
 
 
 def md(out):
@@ -136,8 +157,9 @@ def md(out):
               f"%30 altı bekleyen pay %{d['pay_30_alti']}."]
     im = out.get("ima_faiz")
     if im:
-        L += ["", f"Piyasa katılımcılarının ilk PPK beklentisi %{im['ilk_toplanti_beklenti_pct']} ({im['anket_donemi']} anketi); fonlama maliyeti "
-              f"%{im['fonlama_pct']} ({im['fonlama_tarihi']}) → beklenen değişim {im['beklenen_degisim_bp']} baz puan."]
+        L += ["", f"Piyasa katılımcılarının ilk PPK beklentisi %{im['ilk_toplanti_beklenti_pct']} ({im['anket_donemi']} anketi); politika faizi "
+              f"%{im.get('politika_faizi_pct')} ({im.get('politika_karar_tarihi')} kararı) → beklenen değişim {im.get('beklenen_degisim_bp')} baz puan. "
+              f"Fiili fonlama %{im.get('fonlama_pct')} ({im.get('fonlama_tarihi')}); fonlama − politika farkı {im.get('fonlama_politika_farki_bp')} baz puan."]
     if out.get("surpriz"):
         L += ["", "## Enflasyon sürprizi (aylık TÜFE, gerçekleşen − PKA beklentisi)", "", "| Ay | Beklenti % | Gerçekleşen % | Sürpriz (puan) |", "|---|---|---|---|"]
         L += [f"| {s['ay']} | {s['beklenti']} | {s['gerceklesen']} | {s['surpriz_puan']} |" for s in out["surpriz"]]
@@ -200,7 +222,7 @@ def main():
         fon = seri(cek(cfg["ima_faiz"]["guncel"], bugun - dt.timedelta(days=20), bugun, anahtar))
     except Exception as e:                                             # noqa: BLE001
         fon, _ = [], hatalar.append(f"fonlama: {str(e)[:80]}")
-    im = ima_faiz(al(cfg["ima_faiz"]["beklenti"]), fon)
+    im = ima_faiz(al(cfg["ima_faiz"]["beklenti"]), fon, politika_faizi())
     out = {"uretim_utc": simdi, "kaynak": "TCMB EVDS", "beklenti": bek, "dagilim": dag, "kredi_anketi": kre, "gerceklesen": ger,
            "surpriz": sp, "ima_faiz": im, "hatalar": hatalar, "vintage": {"yeni": vy, "revizyon": vr}}
     tamam = sum(1 for r in bek + kre + ger if r.get("durum") == "OK")
