@@ -47,6 +47,13 @@ def main():
     out = {"adimlar": {}}
     durum, aciklama = robots_izin(KOK + "/tr/fon-bildirimleri/x")
     out["robots"] = {"durum": durum, "aciklama": aciklama}
+    # 16.12 (paket146): robots.txt'in kendisi de kaydedilir (ilk calismada sonuc commit'e girmedi, neden gorulemedi).
+    # Mevcut KAP okuyuculari (fetch_kap.py /tr/api/..., kap_pdf_ozet.py /tr/api/BildirimPdf) icin de izin durumu yazilir.
+    kod_r, metin_r, hata_r = getir(KOK + "/robots.txt")
+    out["robots_txt"] = {"http": kod_r, "hata": hata_r, "ilk_satirlar": (metin_r or "").splitlines()[:40]}
+    out["mevcut_okuyucular_izin"] = {y: robots_izin(KOK + y)[0] for y in
+                                     ("/tr/api/disclosure/members/", "/tr/api/BildirimPdf/1", "/tr/api/file/download/x", "/tr/Bildirim/1")}
+    print("robots:", out["robots"], out["robots_txt"].get("http"), out["mevcut_okuyucular_izin"])
     if durum != "IZINLI":
         out["sonuc"] = "robots.txt izin vermedi ya da okunamadi; istek atilmadi"
         return yaz(out)
@@ -108,7 +115,9 @@ def main():
 def yaz(out):
     os.makedirs("data/kesif", exist_ok=True)
     json.dump(out, open(CIKTI + ".json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    L = ["# Keşif: KAP fon bildirimleri", "", f"robots.txt: {out['robots']['durum']} ({out['robots']['aciklama']})", ""]
+    L = ["# Keşif: KAP fon bildirimleri", "", f"robots.txt: {out['robots']['durum']} ({out['robots']['aciklama']})",
+         f"Mevcut KAP okuyucularının yolları için izin: {out.get('mevcut_okuyucular_izin')}", "",
+         "robots.txt ilk satırlar:", "```", *((out.get("robots_txt") or {}).get("ilk_satirlar") or []), "```", ""]
     if out.get("sonuc"):
         L.append(out["sonuc"])
     for ad, a in (out.get("adimlar") or {}).items():
