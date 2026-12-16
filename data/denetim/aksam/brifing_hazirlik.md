@@ -1,46 +1,47 @@
-# Brifing hazırlık (2026-12-16 18:30 TR)
+# Brifing hazırlık (2026-12-16 19:57 TR)
 
 Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Açık maddeler (Teyitsiz listesinin başlangıcı)
 
-- MAVI hedef (Ak Yatırım): 63.0 TL (2026-12-11), 51.0 TL (2026-12-11) ↔ ayni kurum, 7 gun
+- MAVI hedef (Ak Yatırım): 51.0 TL (2026-12-11), 63.0 TL (2026-12-11) ↔ ayni kurum, 7 gun
 - MAVI hedef (İş Yatırım): 57.0 TL (2026-12-10), 57.14 TL (2026-12-10) ↔ ayni kurum, 7 gun
 - kurum_taramasi/kontrol_edilemeyen: takvim: 2026-12-17 ECB para politikasi karari (toplanti 16-17.12) - birincil kaynakla teyit edilmedi
 - kurum_taramasi/kontrol_edilemeyen: takvim: 2026-12-17 TCMB PPK toplanti ozeti - birincil kaynakla teyit edilmedi
 - kurum_taramasi/kontrol_edilemeyen: takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
+- arastirma/kurum_yayin_sayfalari: BOS
 
 ## Çelişkiler ve kararlar
 
 | Konu | A | B | Karar | Durum |
 |---|---|---|---|---|
 | MAVI hedef (Gedik Yatırım) | 63.2 TL (2026-12-10), 50.3 TL (2026-12-14) | ayni kurum, 7 gun | Tarihler farkliysa revizyon (sonuncusu esas); ayni gunse kaynak farki - kurumun raporuna bakilir. | cozuldu |
-| MAVI hedef (Ak Yatırım) | 63.0 TL (2026-12-11), 51.0 TL (2026-12-11) | ayni kurum, 7 gun | Tarihler farkliysa revizyon (sonuncusu esas); ayni gunse kaynak farki - kurumun raporuna bakilir. | acik |
+| MAVI hedef (Ak Yatırım) | 51.0 TL (2026-12-11), 63.0 TL (2026-12-11) | ayni kurum, 7 gun | Tarihler farkliysa revizyon (sonuncusu esas); ayni gunse kaynak farki - kurumun raporuna bakilir. | acik |
 | MAVI hedef (İş Yatırım) | 57.0 TL (2026-12-10), 57.14 TL (2026-12-10) | ayni kurum, 7 gun | Tarihler farkliysa revizyon (sonuncusu esas); ayni gunse kaynak farki - kurumun raporuna bakilir. | acik |
 
 ## Dosya tazeliği
 
 | Kaynak | Üretim (TR) | Yaş (sa) | İzin (sa) | Durum |
 |---|---|---|---|---|
-| TCMB yayin akisi | 2026-12-16 17:21 | 1.1 | 8 | GUNCEL |
-| TCMB duyuru metinleri | 2026-12-16 17:21 | 1.1 | 8 | GUNCEL |
-| TCMB PPK karar gecmisi | 2026-12-16 17:21 | 1.1 | 8 | GUNCEL |
-| TCMB EVDS (kur, politika faizi) | 2026-12-16 16:20 | 2.2 | 26 | GUNCEL |
-| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2026-12-16 17:45 | 0.7 | 26 | GUNCEL |
-| KAP PDF ozetleri | 2026-12-16 12:57 | 5.6 | 26 | GUNCEL |
-| Arastirma akisi | 2026-12-16 12:51 | 5.6 | 26 | GUNCEL |
-| Kurum kumesi | 2026-12-16 17:45 | 0.7 | 26 | GUNCEL |
-| TUIK takvimi | 2026-12-16 17:22 | 1.1 | 26 | GUNCEL |
-| TUIK bultenleri | 2026-12-16 17:24 | 1.1 | 26 | GUNCEL |
-| TCMB faiz tablolari | 2026-12-16 17:24 | 1.1 | 26 | GUNCEL |
-| Endeks/kur (Yahoo) | 2026-12-16 18:05 | 0.4 | 18 | GUNCEL |
-| BIST resmi | 2026-12-16 18:21 | 0.1 | 26 | GUNCEL |
-| TL tahvil | 2026-12-16 18:12 | 0.3 | 26 | GUNCEL |
-| Likidite panosu (haftalik) | 2026-12-12 10:49 | 103.7 | 240 | GUNCEL |
-| Takvim (takvim.json) | 2026-12-14 00:00 | 66.5 | 168 | GUNCEL |
-| Kuresel asya | 2026-12-16 08:21 | 10.2 | 26 | GUNCEL |
-| Kuresel avrupa | 2026-12-16 12:21 | 6.2 | 26 | GUNCEL |
-| Kuresel amerika | 2026-12-16 17:51 | 0.7 | 26 | GUNCEL |
+| TCMB yayin akisi | 2026-12-16 17:21 | 2.6 | 8 | GUNCEL |
+| TCMB duyuru metinleri | 2026-12-16 17:21 | 2.6 | 8 | GUNCEL |
+| TCMB PPK karar gecmisi | 2026-12-16 17:21 | 2.6 | 8 | GUNCEL |
+| TCMB EVDS (kur, politika faizi) | 2026-12-16 16:20 | 3.6 | 26 | GUNCEL |
+| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2026-12-16 19:17 | 0.7 | 26 | GUNCEL |
+| KAP PDF ozetleri | 2026-12-16 18:57 | 1.0 | 26 | GUNCEL |
+| Arastirma akisi | 2026-12-16 19:20 | 0.6 | 26 | GUNCEL |
+| Kurum kumesi | 2026-12-16 19:45 | 0.2 | 26 | GUNCEL |
+| TUIK takvimi | 2026-12-16 17:22 | 2.6 | 26 | GUNCEL |
+| TUIK bultenleri | 2026-12-16 17:24 | 2.6 | 26 | GUNCEL |
+| TCMB faiz tablolari | 2026-12-16 17:24 | 2.6 | 26 | GUNCEL |
+| Endeks/kur (Yahoo) | 2026-12-16 18:35 | 1.4 | 18 | GUNCEL |
+| BIST resmi | 2026-12-16 19:31 | 0.4 | 26 | GUNCEL |
+| TL tahvil | 2026-12-16 18:12 | 1.7 | 26 | GUNCEL |
+| Likidite panosu (haftalik) | 2026-12-12 10:49 | 105.1 | 240 | GUNCEL |
+| Takvim (takvim.json) | 2026-12-14 00:00 | 68.0 | 168 | GUNCEL |
+| Kuresel asya | 2026-12-16 08:21 | 11.6 | 26 | GUNCEL |
+| Kuresel avrupa | 2026-12-16 12:21 | 7.6 | 26 | GUNCEL |
+| Kuresel amerika | 2026-12-16 17:51 | 2.1 | 26 | GUNCEL |
 
 ## TCMB duyuruları (son 7 gün)
 
@@ -109,8 +110,8 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Piyasanın fiyatladığı faiz ve reel faiz (VİOP USD/TRY; bilgi, sinyal değildir)
 
-- VİOP 2026-12-15 (Borsa İstanbul ✅); spot 51.1574; USD faizi %3.75 (VARSAYIM %3.75 (^IRX okunamadi)).
-- Likit gösterge vade 2027-03-31: piyasa TL faizi %36.06; reel faiz piyasa katilimcilari %9.63, reel sektor %3.31, hanehalki %-5.01
+- VİOP 2026-12-15 (Borsa İstanbul ✅); spot 51.1574; USD faizi %4.275 (ABD 13 haftalik hazine bonosu (^IRX, Yahoo, 2026-12-16 09:20)).
+- Likit gösterge vade 2027-03-31: piyasa TL faizi %36.63; reel faiz piyasa katilimcilari %10.09, reel sektor %3.74, hanehalki %-4.61
 - Taşıma primi: vadeli yıllık değer kaybı %35.75 vs anket %20.97 → 14.78 puan. Vadeli kur beklenen kur değildir.
 
 ## Sabit getiri karşılaştırması (stopaj sonrası; ölçüm, tavsiye değildir)
@@ -128,19 +129,10 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Görüş akışı (ekonomist, düşünce kuruluşu, uluslararası kurum, sektör bültenleri; bilgi)
 
-- Üretim 2026-12-16T09:52 UTC. robots.txt izinli 8/14; ⛔ olanlar: yok; haber sorgusuyla izlenenler (◐): Koç Üniv. EAF, TÜSİAD, IMF - Türkiye, EBRD - Türkiye, İSO Türkiye İmalat PMI, ODMD otomotiv pazarı; sayfası okunamayan: yok
-- [TEPAV] - [01 Rapor PDF "Made in Europe" Sektörel Çalışma Programı | Çelik Sektörü Raporu TEPAV · 16 Aralık 2026](https://www.tepav.org.tr/tr/yayin/s/2415) · birincil
-- [TEPAV] - [02 Rapor PDF "Made in Europe" Sektörel Çalışma Programı | Otomotiv Sektörü Raporu TEPAV · 16 Aralık 2026](https://www.tepav.org.tr/tr/yayin/s/2414) · birincil
-- [TEPAV] - [03 Rapor PDF "Made in Europe" Sektörel Çalışma Programı | Alüminyum Sektörü Raporu TEPAV · 16 Aralık 2026](https://www.tepav.org.tr/tr/yayin/s/2413) · birincil
-- [Mahfi Eğilmez] 2026-12-11 [Mahfi Eğilmez'den servet uyarısı. Tehlikeyi açıkladı - Nefes Gazetesi](https://news.google.com/rss/articles/CBMisgFBVV95cUxNSjdKeFlDdnlzSXpTQzRzdHhfVVRVZmlDdXNmVVdBLXVBak5CQnVOcWJITDVtSUhSRFVVN2NrYnU0QW9DNG4ydUFEY3NOVU5vUG5mRkMxSThtQ2F0b181UDlLcDBkdHJnbEdmSUFINHlMNy1VYkJoWk15cGlTNEt0bmlWcm8waWhiczRTOHlwMV9UN0lYbkNMWkRrSE5qU3lzdmh6bEFmNnAzaURLNHY5OHlR?oc=5) · ikincil
-- [Selva Demiralp] 2026-12-09 [Küresel Perspektiften Sağlık Sistemine Bakış Semineri - WinAlly](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZDRRLXVTVE9FRFRqMXdXQXN3eVM0cS1CN3gzR2dfV0s3WnMyRlBxTzdKcVNHN1JGdEM1SkR3UkVPeVdqVXBUOGlhTFZNdkx3OUU2dHhGY0s0M1JMYnROZ0IzdUp1SkpyS1lXdFpmSFYxTW92Rk00SXFIQUxVTkZ6VFRVUTI?oc=5) · ikincil
-- [Şebnem Turhan (derleme)] 2026-12-15 [Aselsan; Sabancı'yı 10'a Koç Holding'i 3'e katladı - Ekonomim](https://news.google.com/rss/articles/CBMilwFBVV95cUxOeFFhRXQ2eWFnWjZHdkVnN1pyQXNmcG84QWpqeUVHY2VfM0lVbjI2UjY3TnhxQXdtSzMwNmtwOFpZQ2RWVjkzMC1BWllCNTd3NmdHNjBraVpRclJOVVY5Y2JGR3Rsck9IbFR5bUlqOXQyMk5QRWw0TXF2RXkzU0lSZWZLR1ZoNlh6QW0taVBiQmVuMld4WEpj?oc=5) · ikincil · konu: kur
-- [Ekonomist anketleri] 2026-12-11 [TCMB anketinde yıl sonu enflasyon tahmini yüzde 30’un altına indi - Paratic Haber](https://news.google.com/rss/articles/CBMijgFBVV95cUxNU2NUeDFwcndzSW5fRmhORlNmbkpQTFpvUllIQ1dZMnRZRWZGeE1Zcm1TUExyTm5tdG9zaUlIRWpCbzNyd3lnTHl1bjZyeUthbEUyVEFaSXRUeGdfSnFDRmwwOUpydlRnZk12UlJ0cmxsa0lwMmVqNHdlc29vWThYbjZ3OTZRaGlpT2haUXd3?oc=5) · ikincil · konu: enflasyon
-- [IMF] 2026-12-16 [ING’den Türkiye değerlendirmesi: Dolar, faiz ve enflasyon tahminlerini açıkladı - Paratic Haber](https://news.google.com/rss/articles/CBMingFBVV95cUxNeUhFMVJRb0xiSk1zN0JKNDhOeVVBazNLUkxLU3NtZE56dzhHX1oyZlNKZ2VENFRYSEpkUlRJS1J1cy13dXctM1EtMmpCd2VtUi0tNDBsSVhXYTk5bXB6R21qWEt2dDR1MjNNcmNLdkk3VDlidS1aeExFaDY3R3p5QndNYmY3OFFPX2lhRUJ6VmE3UDF3ZDNqQTJid1F5QQ?oc=5) · ikincil · konu: faiz, enflasyon, kur
-- [İSO PMI] 2026-12-16 [İSO Başkanı Dalgakıran, iç talep ve yatırımlarda iyileşme için 2027'nin ikinci yarısına işaret etti - Anadolu Ajansı](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNb21ZcXJLbUVWa18yQXRRcVFxTXROVEhQenEyN0pKNXFuZF9xdzBDUVNTY1ptZ2V6aVlRTWhwVzhuSTdXeVdKZXdNbno1WHVYZTNHRDFUZGZTREpHVExNREJrZ290VEdRNDljdEQtaFUzOWh3VE1ULUJyaEdRbUNSaXh5eWxSOVhVa1pmOGs5VktxMjRWZU9ZbVhBLUNVcXZxSUtBSTdTdmJfcnhUd2pPVm91NnJ4bTBlMXRsYzBmSFdEQlIwcVFsZU5KS09ubFVzYU9DWQ?oc=5) · ikincil · konu: buyume
-- [İSO PMI] 2026-12-12 [ANALİZ: Manşete bakmayın, sanayi üretimi durma noktasında - Para Analiz](https://news.google.com/rss/articles/CBMilgFBVV95cUxNaXVHU0JLREtMbjNTT29wd3Y1SEo0VFJ6aVNsNUxYajVtdHA2aGJ6aXdQTDZGa0FQRGZfV0lERDU3V3NiUEN3Q3FqSXZJRWQ5TzA3SmN5d1hFWkUwdmdVWjkzN282ZFAzUll2bjYxZWxLdm0xaTRpazdvcG1pVWhONWtlZ2NneG9QXzFpRFUzdTlEVmoxQ0E?oc=5) · ikincil
-- [İSO PMI] 2026-12-16 [İSO Başkanı Dalgakıran, 2027'de yüzde 4,2 büyümeye temkinli iyimserlikle bakıyor - Son Dakika](https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2NHZk5XZm5jVy11NlViV2hJdWdMSXlUQlZWRC1KOTBHcFVSOXBsd2tyX0VxcHFKaHV1ZlpxcDNxcGsxZTR3MUl6bWp6SUZZRi1ab3dPVTJpaVcwTWVVdE5Gd21ydEFEY1dBWlpEdmJWRmYyV05QZkxKZlAxQTRNbUs2Q2RZZ3FMOGtYUzVUQWIzc2d4NDFmWFBZLWxXZ0ZX?oc=5) · ikincil · konu: buyume
-- [İSO PMI] 2026-12-16 [İSO Başkanı Dalgakıran: Yatırımda toparlanma 2027 ortasını bulabilir - Dosya Haber](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMmdPb0IzdHBEcktaVW9nb0prV3g2MW1tOUQyNkl1TlNORXNHUWt3dkhVLWlhVXZLWnFVNmRMcnNfdUZxVURBdkF6RlFQZ2VzaTA0NEl0RDhHTGFqOElYMHBkME9TcUJnOUx2OUpzREZNX1ZvUDNLRkphcC0tQ2FuME1aNEVyUmg2SjgxMDdfam9CU0hjMmZpejJKQmoyN1psRlN4N0JyTzQ5QQ?oc=5) · ikincil
+- Üretim 2026-12-16T16:22 UTC. robots.txt izinli 8/14; ⛔ olanlar: yok; haber sorgusuyla izlenenler (◐): Koç Üniv. EAF, TÜSİAD, IMF - Türkiye, EBRD - Türkiye, İSO Türkiye İmalat PMI, ODMD otomotiv pazarı; sayfası okunamayan: yok
+- [Hakan Kara] 2026-12-11 [Hakan Kara'dan iktidara uyarı: Enflasyonu düşüremezsek bugünleri de ararız - Yeniçağ Gazetesi](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR1pydTJTRjh0eTd0NFdVZVJTejI4czVzN2h0Qzktc1A2OXVBUTU3S0lsNUplTElENnVmeGRmM0JXazVka1g5bEdkWG9vdmVzMi02Y3AydXAxbktCVkhaX3Z0MElyN1FoeDVoV2ozVkRQOEJaTlFZeUxvaEFaUHdIZGN2dkdyTW5YQmM0U2JqeEkwTEF6RGEzeTMtbzRvX0t3YWpJWVdSamZrSU04MHI3TFkxWHluam5X?oc=5) · ikincil · konu: enflasyon
+- [TÜSİAD] 2026-12-10 [TÜSİAD'dan 'Made in EU' uyarısı: Türkiye, Avrupa sanayi sisteminin ayrılmaz bir parçasıdır - Habertürk](https://news.google.com/rss/articles/CBMixwFBVV95cUxOWjlsd3JmbUw4cG0wZUE5Y1pUNDJVelE4QkJzdlI3bHJiVlFxVlhjb2pWaWZnblhCQ0d0R21zOHhTbzdPSVd0SnlZYTlnbzFhTTdUNnZRVlRsTk1UMUNlZ1pIcVZNTjV0MmIyY3hKdWFXajJYTXBqY1BLVWlINENsblM1dWFaT3BPTGJrUFQ4WS13LUpGVUFqWENiM2lJT0pNYmRrX1pvS0RZQnRZcE44cFBlVVBTei1ISEdIVGFlcnRaSFJBYjFR?oc=5) · ikincil
+- [IMF] 2026-12-10 [Ömer Aras, Türkiye'nin Made in EU'ya alınmasını istedi - Patronlar Dünyası](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVmx1aHlTclUxckFRX1c3Mmd4aWxLUk9zM2JCWGl5WmFsdHE0X000N0dxUHNMZ0FhZ0NWTjRYcUt0SGZJdTIydHp2WEgyR0huSHlGakRtWGNSblM3dFN2Z3BZc0NFTmliTzBQdzY4cG9lSjdISDk0YTVaVFVZdXRCTjc5VzNyeWZHQk5pRDJmWjY1dFE3VW9WcmVGZ3FtelAwUWRuTVBIek9qYW8?oc=5) · ikincil
 - Brifing kuralı: her makro başlıkta en az bir karşı görüş verilir; bulunamazsa 'karşı görüş bulunamadı' yazılır.
 
 - Karar panosu okunamadı: No module named 'numpy'
@@ -181,23 +173,23 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Hedef/fiyat oranı tuhaf kayıtlar (hedef olarak yazılmaz)
 
-- MGROS İş Yatırım 2026-12-15: hedef 957.2 / kapanış 414.5 = 2.31
-- SOKM İş Yatırım 2026-12-15: hedef 95.9 / kapanış 36.74 = 2.61
-- MAVI Ak Yatırım 2026-12-11: hedef 63.0 / kapanış 26.36 = 2.39
-- AKGRT Deniz Yatırım 2026-12-11: hedef 10.2 / kapanış 4.15 = 2.46
-- ANSGR Deniz Yatırım 2026-12-11: hedef 48.7 / kapanış 21.16 = 2.3
-- ANHYT Deniz Yatırım 2026-12-11: hedef 176.5 / kapanış 79.8 = 2.21
-- MAVI Ziraat Yatırım 2026-12-10: hedef 67.5 / kapanış 26.36 = 2.56
-- MAVI Deniz Yatırım 2026-12-10: hedef 63.0 / kapanış 26.36 = 2.39
-- MGROS J. P. Morgan 2026-12-10: hedef 1030.0 / kapanış 414.5 = 2.48
-- SOKM J. P. Morgan 2026-12-10: hedef 81.0 / kapanış 36.74 = 2.2
-- MAVI Gedik Yatırım 2026-12-10: hedef 63.2 / kapanış 26.36 = 2.4
+- MGROS İş Yatırım 2026-12-15: hedef 957.2 / kapanış 408.0 = 2.35
+- SOKM İş Yatırım 2026-12-15: hedef 95.9 / kapanış 35.52 = 2.7
+- MAVI Ak Yatırım 2026-12-11: hedef 63.0 / kapanış 26.2 = 2.4
+- AKGRT Deniz Yatırım 2026-12-11: hedef 10.2 / kapanış 4.07 = 2.51
+- ANSGR Deniz Yatırım 2026-12-11: hedef 48.7 / kapanış 20.92 = 2.33
+- ANHYT Deniz Yatırım 2026-12-11: hedef 176.5 / kapanış 78.55 = 2.25
+- MAVI Ziraat Yatırım 2026-12-10: hedef 67.5 / kapanış 26.2 = 2.58
+- MAVI Deniz Yatırım 2026-12-10: hedef 63.0 / kapanış 26.2 = 2.4
+- MGROS J. P. Morgan 2026-12-10: hedef 1030.0 / kapanış 408.0 = 2.52
+- SOKM J. P. Morgan 2026-12-10: hedef 81.0 / kapanış 35.52 = 2.28
+- MAVI Gedik Yatırım 2026-12-10: hedef 63.2 / kapanış 26.2 = 2.41
 
 ## Aday sinyaller (gölge; işlem kararı için kullanılmaz)
 
 - A4: ileri dönem 0/25 dönem · hüküm bekliyor
 - A2: ileri dönem 0/25 dönem · hüküm bekliyor
-- 2.0 x ATR14 (kapanistan kapanisa) stop mesafesi en geniş 5 hisse (2026-12-16): ASTOR %5.92, TOASO %5.05, ULKER %4.87, TUPRS %4.78, ALARK %4.57
+- 2.0 x ATR14 (kapanistan kapanisa) stop mesafesi en geniş 5 hisse (2026-12-16): ASTOR %6.21, ULKER %5.35, TCELL %5.15, TUPRS %4.77, TRMET %4.52
 
 ## Likidite (ölçüm; işlem kararı için kullanılmaz)
 
