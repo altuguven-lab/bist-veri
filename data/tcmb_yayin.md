@@ -32,7 +32,6 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 
 ## Önümüzdeki 14 gün (Veri Yayımlama Takvimi)
 
-- 2026-12-16 10:00 Konut Fiyat Endeksi (Kasım 2026) (RİP)
 - 2026-12-17 10:00 Kısa Vadeli Dış Borç İstatistikleri (Ekim 2026) (RİP)
 - 2026-12-17 14:30 Banka ve Kredi Kartı Sektörel Harcama İstatistikleri (50. Hafta 2026) (RİP)
 - 2026-12-17 14:30 Haftalık Para ve Banka İstatistikleri (50. Hafta 2026) (RİP)
@@ -52,5 +51,6 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 - 2026-12-23 10:00 Hanehalkı Beklenti Anketi (Aralık 2026) (RİP)
 - 2026-12-23 10:00 Sektörel Enflasyon Beklentileri (Aralık 2026) (RİP)
 - 2026-12-24 14:30 Banka ve Kredi Kartı Sektörel Harcama İstatistikleri (51. Hafta 2026) (RİP)
+- 2026-12-24 14:30 Uluslararası Rezervler ve Döviz Likiditesi (Haftalık) (51. Hafta 2026) (RİP)
 
 Gözlem amaçlıdır, tavsiye değildir.
