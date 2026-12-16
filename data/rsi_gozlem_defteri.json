@@ -47,14 +47,6 @@
       "kurumsal_teyit": "BILINMIYOR",
       "sektor": "Perakende",
       "pozisyon_birim_yuzde": 12.0
-    },
-    "EKGYO": {
-      "giris_tarih": "2026-12-11",
-      "giris_fiyat": 15.199999809265137,
-      "giris_rsi": 32.7,
-      "kurumsal_teyit": "BILINMIYOR",
-      "sektor": "GYO",
-      "pozisyon_birim_yuzde": 12.0
     }
   },
   "kapanan_pozisyonlar": [
@@ -369,9 +361,21 @@
       "net_getiri_pct": -2.718,
       "kurumsal_teyit": "AZALIS",
       "sektor": "Bankacilik"
+    },
+    {
+      "sembol": "EKGYO",
+      "giris_tarih": "2026-12-11",
+      "cikis_tarih": "2026-12-16",
+      "tutma_gun": 5,
+      "giris_fiyat": 15.199999809265137,
+      "cikis_fiyat": 14.800000190734863,
+      "sebep": "BASARISIZ_SICRAMA",
+      "net_getiri_pct": -2.882,
+      "kurumsal_teyit": "BILINMIYOR",
+      "sektor": "GYO"
     }
   ],
-  "son_guncelleme_utc": "2026-12-16T07:24:22.073604+00:00",
+  "son_guncelleme_utc": "2026-12-16T15:21:26.599070+00:00",
   "reddedilen_sinyaller": [
     {
       "sembol": "TOASO",
@@ -441,8 +445,8 @@
     }
   ],
   "ozet": {
-    "toplam_kapanan": 26,
-    "isabet_pct": 11.5,
-    "ort_net_getiri_pct": -4.915
+    "toplam_kapanan": 27,
+    "isabet_pct": 11.1,
+    "ort_net_getiri_pct": -4.84
   }
 }
