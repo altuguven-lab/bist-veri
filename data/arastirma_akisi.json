@@ -1,17 +1,17 @@
 {
- "uretim_utc": "2026-12-16T06:54:07.164789+00:00",
+ "uretim_utc": "2026-12-16T07:08:16.805062+00:00",
  "kaynak_durumu": {
   "is_yatirim_rss": {
    "durum": "OK",
    "adet": 10
   },
   "hedeffiyat": {
-   "durum": "OK",
-   "adet": 30
+   "durum": "ERISILEMEDI",
+   "hata": "Page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://hedeffiyat.com.tr/\", waiting until \"networkidle\"\n"
   },
   "haber": {
    "durum": "OK",
-   "adet": 59
+   "adet": 58
   },
   "kurum_yayin_sayfalari": {
    "durum": "OK",
@@ -19,10 +19,10 @@
   },
   "kuresel_gorunum": {
    "durum": "OK",
-   "adet": 23
+   "adet": 22
   }
  },
- "yeni_kayit": 11,
+ "yeni_kayit": 1,
  "kayitlar_7gun": [
   {
    "kaynak": "İş Yatırım RSS",
@@ -3257,7 +3257,7 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tTk1HQzlRVW8zOEJvWFRyelVnZmc4VDRWLWVVZ3FnSTE4d3R5V2pZQnZwc0lDdXA3eUFfbFBZd1VPaTBkbndnSWlKNWdteUNabHc?oc=5",
    "sorgu": "Türkiye kredi notu Moody's OR Fitch OR S&P",
    "anahtar": "2f5995c09bf5a489",
-   "ilk_gorulme": "2026-12-16T06:54+00:00",
+   "ilk_gorulme": "2026-12-16T07:08+00:00",
    "takip_setinde": false,
    "revizyon": null
   },

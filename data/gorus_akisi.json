@@ -1,12 +1,12 @@
 {
- "uretim_utc": "2026-12-16T06:54",
+ "uretim_utc": "2026-12-16T07:10",
  "kaynaklar": [
   {
    "ad": "Mahfi Eğilmez (blog)",
    "katman": "ekonomist",
    "url": "https://www.mahfiegilmez.com/feeds/posts/default?alt=rss",
    "robots": "IZINLI",
-   "robots_aciklama": "robots.txt yok (HTTP 404)",
+   "robots_aciklama": "robots.txt izin veriyor",
    "robots_16_12": "izinli (/search, /share-widget yasak)",
    "sayfa": "OK",
    "baslik_sayisi": 25
@@ -35,18 +35,18 @@
    "ad": "Koç Üniv. EAF",
    "katman": "dusunce",
    "url": "https://eaf.ku.edu.tr/",
-   "robots": "IZINLI",
-   "robots_aciklama": "robots.txt yok (HTTP 404)",
+   "robots": "DEVRE_DISI",
+   "robots_aciklama": "16.12 ilk calisma SAYFA_OKUNAMADI (HTTPError; site baska alana yonleniyor). Haber sorgusuna tasindi.",
    "robots_16_12": "okunamadi (yonlendirme)",
-   "sayfa": "SAYFA_OKUNAMADI: HTTPError",
+   "sayfa": "ISTENMEDI",
    "baslik_sayisi": 0
   },
   {
    "ad": "TÜSİAD",
    "katman": "dusunce",
    "url": "https://tusiad.org/tr/yayinlar",
-   "robots": "YASAK",
-   "robots_aciklama": "robots.txt HTTP 403 (tumu yasak sayilir)",
+   "robots": "DEVRE_DISI",
+   "robots_aciklama": "16.12 robots.txt HTTP 403 (tumu yasak sayilir) ⛔. Haber sorgusuna tasindi.",
    "robots_16_12": "okunamadi",
    "sayfa": "ISTENMEDI",
    "baslik_sayisi": 0
@@ -54,41 +54,41 @@
   {
    "ad": "Dünya Bankası - Türkiye",
    "katman": "uluslararasi",
-   "url": "https://www.worldbank.org/en/country/turkiye",
+   "url": "https://www.worldbank.org/en/country/turkey",
    "robots": "IZINLI",
    "robots_aciklama": "robots.txt izin veriyor",
    "robots_16_12": "izinli (arama, arsiv yasak)",
-   "sayfa": "SAYFA_OKUNAMADI: HTTPError",
-   "baslik_sayisi": 0
+   "sayfa": "OK",
+   "baslik_sayisi": 3
   },
   {
    "ad": "IMF - Türkiye",
    "katman": "uluslararasi",
    "url": "https://www.imf.org/en/Countries/TUR",
-   "robots": "IZINLI",
-   "robots_aciklama": "robots.txt yok (HTTP 404)",
+   "robots": "DEVRE_DISI",
+   "robots_aciklama": "16.12 ilk calisma BASLIK_YOK (sayfa icerigi betikle yukleniyor). Haber sorgusuna tasindi.",
    "robots_16_12": "okunamadi",
-   "sayfa": "BASLIK_YOK",
+   "sayfa": "ISTENMEDI",
    "baslik_sayisi": 0
   },
   {
    "ad": "EBRD - Türkiye",
    "katman": "uluslararasi",
    "url": "https://www.ebrd.com/home/what-we-do/where-we-invest/turkiye.html",
-   "robots": "IZINLI",
-   "robots_aciklama": "robots.txt izin veriyor",
+   "robots": "DEVRE_DISI",
+   "robots_aciklama": "16.12 ilk calisma yalniz menu baglantilari (kurumsal belgeler, Transition Report) dondu; Turkiye haberi yok. Haber sorgusuna tasindi.",
    "robots_16_12": "okunamadi",
-   "sayfa": "OK",
-   "baslik_sayisi": 4
+   "sayfa": "ISTENMEDI",
+   "baslik_sayisi": 0
   },
   {
    "ad": "İSO Türkiye İmalat PMI",
    "katman": "mikro",
    "url": "https://www.iso.org.tr/projeler/turkiye-imalat-pmi/",
-   "robots": "IZINLI",
-   "robots_aciklama": "robots.txt izin veriyor",
+   "robots": "DEVRE_DISI",
+   "robots_aciklama": "16.12 ilk calisma SAYFA_OKUNAMADI (HTTPError); bulten PDF'leri iso.org.tr/file/ altinda ama listeleyen sayfa bulunamadi. Haber sorgusuna tasindi.",
    "robots_16_12": "bakilamadi",
-   "sayfa": "SAYFA_OKUNAMADI: HTTPError",
+   "sayfa": "ISTENMEDI",
    "baslik_sayisi": 0
   },
   {
@@ -97,7 +97,7 @@
    "url": "https://tim.org.tr/tr/ihracat-rakamlari",
    "robots": "IZINLI",
    "robots_aciklama": "robots.txt izin veriyor",
-   "robots_16_12": "bakilamadi",
+   "robots_16_12": "izinli (16.12 ilk calisma)",
    "sayfa": "OK",
    "baslik_sayisi": 25
   },
@@ -105,31 +105,31 @@
    "ad": "ODMD otomotiv pazarı",
    "katman": "mikro",
    "url": "https://www.odmd.org.tr/",
-   "robots": "IZINLI",
-   "robots_aciklama": "robots.txt yok (HTTP 404)",
+   "robots": "DEVRE_DISI",
+   "robots_aciklama": "16.12 ilk calisma BASLIK_YOK (ana sayfada bulten baglantisi yok); bulten sayfasi aramada bulunamadi. Haber sorgusuna tasindi.",
    "robots_16_12": "okunamadi",
-   "sayfa": "BASLIK_YOK",
+   "sayfa": "ISTENMEDI",
    "baslik_sayisi": 0
   },
   {
-   "ad": "OSD üretim-ihracat",
+   "ad": "OSD üretim bültenleri",
    "katman": "mikro",
-   "url": "https://www.osd.org.tr/",
+   "url": "https://www.osd.org.tr/osd-yayinlari/otomotiv-sanayii-uretim-bultenleri",
    "robots": "IZINLI",
    "robots_aciklama": "robots.txt yok (HTTP 404)",
-   "robots_16_12": "okunamadi",
+   "robots_16_12": "izinli (16.12 ilk calisma)",
    "sayfa": "OK",
-   "baslik_sayisi": 7
+   "baslik_sayisi": 21
   },
   {
-   "ad": "DHMİ havalimanı istatistikleri",
+   "ad": "DHMİ yolcu istatistikleri",
    "katman": "mikro",
-   "url": "https://www.dhmi.gov.tr/",
+   "url": "https://www.dhmi.gov.tr/Sayfalar/Istatistikler.aspx",
    "robots": "IZINLI",
    "robots_aciklama": "robots.txt yok (HTTP 404)",
-   "robots_16_12": "okunamadi",
+   "robots_16_12": "izinli (16.12 ilk calisma)",
    "sayfa": "OK",
-   "baslik_sayisi": 1
+   "baslik_sayisi": 11
   },
   {
    "ad": "Türkiye Çelik Üreticileri Derneği",
@@ -142,626 +142,57 @@
    "baslik_sayisi": 7
   }
  ],
- "toplam_baslik": 148,
+ "toplam_baslik": 198,
  "yeni": [
   {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "Made in EU ve Türkiye",
-   "link": "https://www.mahfiegilmez.com/2026/12/made-in-eu-ve-turkiye.html",
-   "tarih": "2026-12-15",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "a68f1c63c4d7420b",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "Mali Açıdan Kamu Kesimi",
-   "link": "https://www.mahfiegilmez.com/2026/12/mali-acdan-kamu-kesimi.html",
-   "tarih": "2026-12-13",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "67ae552784c9134c",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "Mobbing",
-   "link": "https://www.mahfiegilmez.com/2026/12/mobbing.html",
-   "tarih": "2026-12-12",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "a006af3a65934da7",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "Asgari Ücret Açlık Sınırının Neresinde",
-   "link": "https://www.mahfiegilmez.com/2026/12/asgari-ucret-aclk-snrnn-neresinde.html",
-   "tarih": "2026-12-10",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "3d197519d661e888",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "Servet Etkisi Fon Soygunuyla Negatife Döndü",
-   "link": "https://www.mahfiegilmez.com/2026/12/servet-etkisi-fon-soygunuyla-negatife.html",
-   "tarih": "2026-12-08",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "d218dad9dadae77a",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "Uygunsuzlar",
-   "link": "https://www.mahfiegilmez.com/2026/12/uygunsuzlar.html",
-   "tarih": "2026-12-06",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "9dabe0782e0348bf",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "Önümüzdeki 12 Ayın Döviz Sınavı",
-   "link": "https://www.mahfiegilmez.com/2026/12/onumuzdeki-12-ayn-doviz-snav.html",
-   "tarih": "2026-12-04",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "9e848e14adbf3d47",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "Düşük Büyüme, Düşük PMI, Yüksek İşsizlik ve Yüksek Enflasyon",
-   "link": "https://www.mahfiegilmez.com/2026/12/dusuk-buyume-dusuk-pmi-yuksek-issizlik.html",
-   "tarih": "2026-12-02",
-   "konular": [
-    "enflasyon",
-    "buyume"
-   ],
-   "hisseler": [],
-   "anahtar": "66ce7138c41cf752",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "Doğal Gazda Aşamalı Tarife Uygulanmalı",
-   "link": "https://www.mahfiegilmez.com/2026/12/dogal-gazda-asamal-tarife-uygulanmal.html",
-   "tarih": "2026-12-01",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "a4f9f68dbaa3e19e",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "Stand - Up ve Talk Show'un Kökenleri ve İşlevi",
-   "link": "https://www.mahfiegilmez.com/2026/11/stand-up-ve-talk-showun-kokenleri-ve.html",
-   "tarih": "2026-11-29",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "4ff7c63529b87f87",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "Merkez Bankası Aslında Ne Yaptı?",
-   "link": "https://www.mahfiegilmez.com/2026/11/merkez-bankas-aslnda-ne-yapt.html",
-   "tarih": "2026-11-27",
-   "konular": [
-    "banka_kredi"
-   ],
-   "hisseler": [],
-   "anahtar": "023c03126004ca08",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "Türkiye Neden Benzer Ülkelerden Daha Riskli?",
-   "link": "https://www.mahfiegilmez.com/2026/11/turkiye-neden-benzer-ulkelerden-daha.html",
-   "tarih": "2026-11-26",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "bae3e672a74047f4",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "Altın, Gümüş, Bakır, Petrol Fiyatları",
-   "link": "https://www.mahfiegilmez.com/2026/11/altn-gumus-bakr-petrol-fiyatlar.html",
-   "tarih": "2026-11-24",
-   "konular": [
-    "enflasyon",
-    "kur"
-   ],
-   "hisseler": [],
-   "anahtar": "7746e3fb370c7e5b",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "Habeas Corpus",
-   "link": "https://www.mahfiegilmez.com/2026/11/habeas-corpus.html",
-   "tarih": "2026-11-22",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "4f58d3ddd08dfdd9",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "Çin’de Hukuk",
-   "link": "https://www.mahfiegilmez.com/2026/11/cinde-hukuk.html",
-   "tarih": "2026-11-20",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "40e8f591e6ab4b65",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "Çin Düşünce Fabrikası da Olabilecek mi?",
-   "link": "https://www.mahfiegilmez.com/2026/11/cin-dusunce-fabrikas-da-olabilecek-mi.html",
-   "tarih": "2026-11-18",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "9263d6019ce572aa",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "Kriz Yorgunluğu",
-   "link": "https://www.mahfiegilmez.com/2026/11/kriz-yorgunlugu.html",
-   "tarih": "2026-11-16",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "5214f426b0be9e60",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "COP 31 ve Türkiye",
-   "link": "https://www.mahfiegilmez.com/2026/11/cop-31-ve-turkiye.html",
-   "tarih": "2026-11-12",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "f7441be691f8b5b5",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "Fon Vurgunu Ortaya Çıkalı 2 Ay Oldu",
-   "link": "https://www.mahfiegilmez.com/2026/11/fon-vurgunu-ortaya-ckal-2-ay-oldu.html",
-   "tarih": "2026-11-11",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "c68d327cae30b14c",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "Köy Enstitüleri ve Marshall Yardımı",
-   "link": "https://www.mahfiegilmez.com/2026/11/koy-enstituleri-ve-marshall-yardm.html",
-   "tarih": "2026-11-10",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "8ea6a660ddd4b70e",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "Enerji Faturalarında Yeni Dönem",
-   "link": "https://www.mahfiegilmez.com/2026/11/enerji-faturalarnda-yeni-donem.html",
-   "tarih": "2026-11-07",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "4db082195183ba17",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "Topal Ördek ve Piyasalar",
-   "link": "https://www.mahfiegilmez.com/2026/11/topal-ordek-ve-piyasalar.html",
-   "tarih": "2026-11-05",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "98962a91e3fdc567",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "Dünyada ve Türkiye’de Rezervler",
-   "link": "https://www.mahfiegilmez.com/2026/11/dunyada-ve-turkiyede-rezervler.html",
-   "tarih": "2026-11-02",
-   "konular": [
-    "kur"
-   ],
-   "hisseler": [],
-   "anahtar": "04f331ad738fd1d0",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "Aşil'in Topuğu",
-   "link": "https://www.mahfiegilmez.com/2026/10/asilin-topugu.html",
-   "tarih": "2026-10-31",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "631859154219d678",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Mahfi Eğilmez (blog)",
-   "katman": "ekonomist",
-   "teyit": "birincil",
-   "baslik": "Kredi Kartlarından Giderek Enflasyonu Hesaplamak",
-   "link": "https://www.mahfiegilmez.com/2026/10/kredi-kartlarndan-giderek-enflasyonu.html",
-   "tarih": "2026-10-26",
-   "konular": [
-    "enflasyon",
-    "kur",
-    "banka_kredi"
-   ],
-   "hisseler": [],
-   "anahtar": "94a1ae51ebb37f4f",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "TEPAV",
-   "katman": "dusunce",
-   "teyit": "birincil",
-   "baslik": "01 Değerlendirme Notu PDF Punch'ın ölümünün gölgesinde hayvanat bahçeleri TEPAV · 16 Aralık 2026",
-   "link": "https://www.tepav.org.tr/tr/yayin/s/2412",
-   "tarih": null,
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "f469c5f8d942f491",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "TEPAV",
-   "katman": "dusunce",
-   "teyit": "birincil",
-   "baslik": "02 Rapor PDF Çin’in Afrika Boynuzu’ndaki varlığı: Türkiye için rekabet mi, fırsat mı? TEPAV · 15 Aralık 2026",
-   "link": "https://www.tepav.org.tr/tr/yayin/s/2411",
-   "tarih": null,
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "ebb6f5219b10fc05",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "TEPAV",
-   "katman": "dusunce",
-   "teyit": "birincil",
-   "baslik": "03 Değerlendirme Notu PDF Suriye'de iki yılın özeti: Ekonomik görünümden notlar TEPAV · 15 Aralık 2026",
-   "link": "https://www.tepav.org.tr/tr/yayin/s/2410",
-   "tarih": null,
-   "konular": [
-    "kur"
-   ],
-   "hisseler": [],
-   "anahtar": "b9d7755225967f85",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "TEPAV",
-   "katman": "dusunce",
-   "teyit": "birincil",
-   "baslik": "04 Değerlendirme Notu PDF Makineleşen öteki: Düşünmeyi devreden gençler TEPAV · 12 Aralık 2026",
-   "link": "https://www.tepav.org.tr/tr/yayin/s/2409",
-   "tarih": null,
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "84b5ee1d8749f916",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "TEPAV",
-   "katman": "dusunce",
-   "teyit": "birincil",
-   "baslik": "05 Değerlendirme Notu PDF Bir metreküplük uçurum: Doğal gazda kademeli tarifenin adalet sorunu TEPAV · 11 Aralık 2026",
-   "link": "https://www.tepav.org.tr/tr/yayin/s/2408",
-   "tarih": null,
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "d0b8b0f2c5439839",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "TEPAV",
-   "katman": "dusunce",
-   "teyit": "birincil",
-   "baslik": "06 Değerlendirme Notu PDF Barışla savaş arasında: İstihbarat servisleri neden ve nasıl konuşur? TEPAV · 10 Aralık 2026",
-   "link": "https://www.tepav.org.tr/tr/yayin/s/2406",
-   "tarih": null,
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "0dfe770b911fdd08",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "TEPAV",
-   "katman": "dusunce",
-   "teyit": "birincil",
-   "baslik": "07 Bülten PDF TEPAV Para Politikası Değerlendirme Notu | Sayı:32 - Aralık 2026 TEPAV · 8 Aralık 2026",
-   "link": "https://www.tepav.org.tr/tr/yayin/s/2405",
-   "tarih": null,
-   "konular": [
-    "faiz"
-   ],
-   "hisseler": [],
-   "anahtar": "57345768edf7c8fc",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "TEPAV",
-   "katman": "dusunce",
-   "teyit": "birincil",
-   "baslik": "08 Bülten PDF TEPAV İstihdam İzleme Bülteni - Eylül 2026 TEPAV · 7 Aralık 2026",
-   "link": "https://www.tepav.org.tr/tr/yayin/s/2404",
-   "tarih": null,
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "cf94a9866cf49a89",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "TEPAV",
-   "katman": "dusunce",
-   "teyit": "birincil",
-   "baslik": "09 Değerlendirme Notu PDF Bir kadının adı neden yasaklanır? Önce okul, sonra ses, şimdi isim TEPAV · 1 Aralık 2026",
-   "link": "https://www.tepav.org.tr/tr/yayin/s/2403",
-   "tarih": null,
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "0a67b99615d81b52",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "TEPAV",
-   "katman": "dusunce",
-   "teyit": "birincil",
-   "baslik": "10 Değerlendirme Notu PDF Tek ücretin yetmediği haneler: Türkiye’de çalışan yoksulluğu TEPAV · 30 Kasım 2026",
-   "link": "https://www.tepav.org.tr/tr/yayin/s/2402",
-   "tarih": null,
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "fc48dbf62a171082",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "TEPAV",
-   "katman": "dusunce",
-   "teyit": "birincil",
-   "baslik": "11 Değerlendirme Notu PDF COP31: Bir çöküş mü, kalıcı bir tıkanma mı? TEPAV · 29 Kasım 2026",
-   "link": "https://www.tepav.org.tr/tr/yayin/s/2401",
-   "tarih": null,
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "1bb276e513e1d856",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "TEPAV",
-   "katman": "dusunce",
-   "teyit": "birincil",
-   "baslik": "12 Değerlendirme Notu PDF Kapasite fazlası ve ABD’nin tarife artırma önerisi TEPAV · 29 Kasım 2026",
-   "link": "https://www.tepav.org.tr/tr/yayin/s/2400",
-   "tarih": null,
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "3dc3e5395596ff87",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "TEPAV",
-   "katman": "dusunce",
-   "teyit": "birincil",
-   "baslik": "13 Değerlendirme Notu PDF Christa Pike vakası üzerinden cezalandırıcı devlet ve sosyal politikanın eksikliği TEPAV · 27 Kasım 2026",
-   "link": "https://www.tepav.org.tr/tr/yayin/s/2399",
-   "tarih": null,
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "3546099a8c7b4ebf",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "TEPAV",
-   "katman": "dusunce",
-   "teyit": "birincil",
-   "baslik": "14 Değerlendirme Notu PDF OSB’de çalışan bir annenin çocuğu nerede kalır? TEPAV · 26 Kasım 2026",
-   "link": "https://www.tepav.org.tr/tr/yayin/s/2398",
-   "tarih": null,
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "1006c66d9628c89c",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "TEPAV",
-   "katman": "dusunce",
-   "teyit": "birincil",
-   "baslik": "15 Değerlendirme Notu PDF Barışla savaş arasında yönünü kaybetmek: 72 saatlik hazırlık çağrıları TEPAV · 25 Kasım 2026",
-   "link": "https://www.tepav.org.tr/tr/yayin/s/2397",
-   "tarih": null,
-   "konular": [
-    "kur"
-   ],
-   "hisseler": [],
-   "anahtar": "1e663de83bb037f4",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "BETAM (Bahçeşehir Üniv.)",
-   "katman": "dusunce",
-   "teyit": "birincil",
-   "baslik": "FKB LEASING SEKTÖRÜ 40. YIL ETKİ ARAŞTIRMASI",
-   "link": "https://betam.bahcesehir.edu.tr/2026/12/fkb-leasing-sektoru-40-yil-etki-arastirmasi/",
-   "tarih": "2026-12-10",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "943098ba46e97cfe",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "BETAM (Bahçeşehir Üniv.)",
-   "katman": "dusunce",
-   "teyit": "birincil",
-   "baslik": "Büyüme Değerlendirmesi: 2026 3. Çeyrek",
-   "link": "https://betam.bahcesehir.edu.tr/2026/12/buyume-degerlendirmesi-2026-3-ceyrek/",
-   "tarih": "2026-12-02",
-   "konular": [
-    "buyume"
-   ],
-   "hisseler": [],
-   "anahtar": "b3a04013d2c79305",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "BETAM (Bahçeşehir Üniv.)",
-   "katman": "dusunce",
-   "teyit": "birincil",
-   "baslik": "sahibindex Satılık Konut Piyasası Görünümü: Kasım 2026",
-   "link": "https://betam.bahcesehir.edu.tr/2026/11/sahibindex-satilik-konut-piyasasi-gorunumu-kasim-2026/",
-   "tarih": "2026-11-20",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "10d840367af1ddb0",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "BETAM (Bahçeşehir Üniv.)",
-   "katman": "dusunce",
-   "teyit": "birincil",
-   "baslik": "sahibindex Kiralık Konut Piyasası Görünümü: Kasım 2026",
-   "link": "https://betam.bahcesehir.edu.tr/2026/11/sahibindex-kiralik-konut-piyasasi-gorunumu-kasim-2026/",
-   "tarih": "2026-11-20",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "a2e90a154d0241b8",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "BETAM (Bahçeşehir Üniv.)",
-   "katman": "dusunce",
-   "teyit": "birincil",
-   "baslik": "Çeyrekten Çeyreğe İşgücü Piyasası Görünümü: 2026 3. Çeyrek",
-   "link": "https://betam.bahcesehir.edu.tr/2026/11/ceyrekten-ceyrege-isgucu-piyasasi-gorunumu-2026-3-ceyrek/",
-   "tarih": "2026-11-19",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "06e5c85fa3c17d3f",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "EBRD - Türkiye",
+   "kaynak": "Dünya Bankası - Türkiye",
    "katman": "uluslararasi",
    "teyit": "birincil",
-   "baslik": "Basic documents establishing the Bank",
-   "link": "https://www.ebrd.com/home/news-and-events/publications/institutional-documents/basic-documents.html",
+   "baslik": "https://www.worldbank.org/en/news/feature/2026/10/11/turkiye-turns-private-capital-into-jobs-infrastructure-and-growth",
+   "link": "https://www.worldbank.org/en/news/feature/2026/10/11/turkiye-turns-private-capital-into-jobs-infrastructure-and-growth",
+   "tarih": null,
+   "konular": [
+    "buyume",
+    "banka_kredi"
+   ],
+   "hisseler": [],
+   "anahtar": "5827a1fb6fdcaa6b",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Dünya Bankası - Türkiye",
+   "katman": "uluslararasi",
+   "teyit": "birincil",
+   "baslik": "https://www.worldbank.org/en/news/press-release/2026/10/27/turkiye-strengthens-industrial-competitiveness-and-job-creation-through-digital-tr",
+   "link": "https://www.worldbank.org/en/news/press-release/2026/10/27/turkiye-strengthens-industrial-competitiveness-and-job-creation-through-digital-tr",
    "tarih": null,
    "konular": [
     "banka_kredi"
    ],
    "hisseler": [],
-   "anahtar": "59e40fba311a58f2",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "0878831c1a24c494",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
-   "kaynak": "EBRD - Türkiye",
+   "kaynak": "Dünya Bankası - Türkiye",
    "katman": "uluslararasi",
    "teyit": "birincil",
-   "baslik": "Annual Meetings and Business Forums",
-   "link": "https://www.ebrd.com/home/news-and-events/news/events/ebrd-annual-meeting-and-business-forum.html",
+   "baslik": "https://www.worldbank.org/en/news/press-release/2026/09/24/turkiye-strengthens-agrifood-value-chains-boost-investment-markets-and-rural-jobs",
+   "link": "https://www.worldbank.org/en/news/press-release/2026/09/24/turkiye-strengthens-agrifood-value-chains-boost-investment-markets-and-rural-jobs",
    "tarih": null,
-   "konular": [],
+   "konular": [
+    "banka_kredi"
+   ],
    "hisseler": [],
-   "anahtar": "06e9e9f43f16784f",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "EBRD - Türkiye",
-   "katman": "uluslararasi",
-   "teyit": "birincil",
-   "baslik": "Transition Report",
-   "link": "https://www.ebrd.com/home/news-and-events/publications/economics/transition-reports.html",
-   "tarih": null,
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "b9f5ea48739e3914",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "EBRD - Türkiye",
-   "katman": "uluslararasi",
-   "teyit": "birincil",
-   "baslik": "Türkiye country assessment",
-   "link": "https://www.ebrd.com/home/news-and-events/publications/economics/transition-reports/transition-report-2025-26/country-assessments.html",
-   "tarih": null,
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "884f6cb4958a0a3f",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "f6efea20861e39a0",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "TİM ihracat rakamları",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "İhracatçı Birlikleri",
-   "link": "https://tim.org.tr/tr/kurumsal-birliklerimiz-ihracatci-birlikleri",
+   "baslik": "11 / 2026-11-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2026/11/2026-11-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=4709ba",
    "tarih": null,
    "konular": [
     "dis_denge"
@@ -771,15 +202,15 @@
     "TOASO",
     "ARCLK"
    ],
-   "anahtar": "1f11cf02e35b294d",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "2c40c7ac0a2a4238",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "TİM ihracat rakamları",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "İhracat Rakamları",
-   "link": "https://tim.org.tr/tr/ihracat-rakamlari",
+   "baslik": "10 / 2026-10-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2026/10/2026-10-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=261f3b",
    "tarih": null,
    "konular": [
     "dis_denge"
@@ -789,15 +220,15 @@
     "TOASO",
     "ARCLK"
    ],
-   "anahtar": "2609aaf222f013f9",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "8aa9356729e457bb",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "TİM ihracat rakamları",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "İhracat Destek Platformları",
-   "link": "https://tim.org.tr/tr/ihracat-destek-platformlari",
+   "baslik": "9 / 2026-09-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2026/9/2026-09-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=e5b9fc",
    "tarih": null,
    "konular": [
     "dis_denge"
@@ -807,15 +238,15 @@
     "TOASO",
     "ARCLK"
    ],
-   "anahtar": "856f8fb0770e9ca4",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "3abd5ec2f97178e2",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "TİM ihracat rakamları",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "Kolay İhracat Platformu",
-   "link": "https://www.kolayihracat.gov.tr/",
+   "baslik": "8 / 2026-08-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2026/8/2026-08-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=00d48f",
    "tarih": null,
    "konular": [
     "dis_denge"
@@ -825,15 +256,15 @@
     "TOASO",
     "ARCLK"
    ],
-   "anahtar": "ebff28d3f747a9e9",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "700f7d950f53315a",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "TİM ihracat rakamları",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "İhracatı Geliştirme A.Ş.",
-   "link": "https://ihracatigelistirme.com.tr/",
+   "baslik": "7 / 2026-07-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2026/7/2026-07-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=7801b1",
    "tarih": null,
    "konular": [
     "dis_denge"
@@ -843,15 +274,15 @@
     "TOASO",
     "ARCLK"
    ],
-   "anahtar": "60815e264ba4dda8",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "b36d60d4fdc28fad",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "TİM ihracat rakamları",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "İhracat Rehberi",
-   "link": "https://tim.org.tr/tr/ihracat-rehberi",
+   "baslik": "6 / 2026-06-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2026/6/2026-06-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=64200a",
    "tarih": null,
    "konular": [
     "dis_denge"
@@ -861,15 +292,15 @@
     "TOASO",
     "ARCLK"
    ],
-   "anahtar": "668ba4b211b1bd4f",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "9b6972bfe9771479",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "TİM ihracat rakamları",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "İhracatçılar İçin Mevzuat",
-   "link": "https://tim.org.tr/tr/ihracatcilar-icin-mevzuat",
+   "baslik": "5 / 2026-05-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2026/5/2026-05-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=9d178e",
    "tarih": null,
    "konular": [
     "dis_denge"
@@ -879,15 +310,15 @@
     "TOASO",
     "ARCLK"
    ],
-   "anahtar": "031c43cf6e7b9830",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "b415c404f8bbb34d",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "TİM ihracat rakamları",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "İhracat Türleri",
-   "link": "https://tim.org.tr/tr/ihracat-turleri",
+   "baslik": "4 / 2026-04-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2026/4/2026-04-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=2cb673",
    "tarih": null,
    "konular": [
     "dis_denge"
@@ -897,31 +328,15 @@
     "TOASO",
     "ARCLK"
    ],
-   "anahtar": "69d5013b137f502f",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "49b2ace4cd1cf4eb",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "TİM ihracat rakamları",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "Üyelik Sorgulama",
-   "link": "https://tim.org.tr/tr/ihracat-uyelik-sorgulama",
-   "tarih": null,
-   "konular": [],
-   "hisseler": [
-    "FROTO",
-    "TOASO",
-    "ARCLK"
-   ],
-   "anahtar": "460ad73d057c2e6e",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "TİM ihracat rakamları",
-   "katman": "mikro",
-   "teyit": "birincil",
-   "baslik": "İhracat Destekleri",
-   "link": "https://ticaret.gov.tr/destekler/ihracat-destekleri",
+   "baslik": "3 / 2026-03-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2026/3/2026-03-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=afd7da",
    "tarih": null,
    "konular": [
     "dis_denge"
@@ -931,15 +346,15 @@
     "TOASO",
     "ARCLK"
    ],
-   "anahtar": "45f24cd0a027ef9d",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "f99f261a342212df",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "TİM ihracat rakamları",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "E-İhracat Destekleri",
-   "link": "https://ticaret.gov.tr/destekler/e-ihracat-destekleri",
+   "baslik": "2 / 2026-02-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2026/2/2026-02-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=61877b",
    "tarih": null,
    "konular": [
     "dis_denge"
@@ -949,15 +364,15 @@
     "TOASO",
     "ARCLK"
    ],
-   "anahtar": "7c7491d863b905d9",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "3fcadc096aa6600e",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "TİM ihracat rakamları",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "Yenilenen İhracat Destekleri",
-   "link": "https://tim.org.tr/files/downloads/ihracat_destekleri/İhracat Destekleri Hakkında Karar 20220818-16.pdf",
+   "baslik": "1 / 2026-01-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2026/1/2026-01-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=b9e366",
    "tarih": null,
    "konular": [
     "dis_denge"
@@ -967,15 +382,15 @@
     "TOASO",
     "ARCLK"
    ],
-   "anahtar": "675fe55147ac9ab7",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "837f022fe085e57c",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "TİM ihracat rakamları",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "Yıllık İhracat Raporu",
-   "link": "https://tim.org.tr/tr/yillik-ihracat-raporu",
+   "baslik": "12 / 2025-12-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2025/12/2025-12-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=f04702",
    "tarih": null,
    "konular": [
     "dis_denge"
@@ -985,15 +400,15 @@
     "TOASO",
     "ARCLK"
    ],
-   "anahtar": "f39c40ae8c010cf5",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "10f18d8491d32756",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "TİM ihracat rakamları",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "İhracatta Rekabetçiliğin Geliştirilmesi Sektör Raporları",
-   "link": "https://tim.org.tr/tr/ihracatta-rekabetciligin-gelistirilmesi-sektor-raporlari",
+   "baslik": "11 / 2025-11-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2025/11/2025-11-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=58e30c",
    "tarih": null,
    "konular": [
     "dis_denge"
@@ -1003,15 +418,15 @@
     "TOASO",
     "ARCLK"
    ],
-   "anahtar": "f57a5606c6c3d760",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "e14afa90fdb907c2",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "TİM ihracat rakamları",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "Türkiye'nin İlk 1000 İhracatçı Araştırması",
-   "link": "https://tim.org.tr/tr/turkiyenin-ilk-1000-ihracatci-arastirmasi",
+   "baslik": "10 / 2025-10-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2025/10/2025-10-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=8f9b75",
    "tarih": null,
    "konular": [
     "dis_denge"
@@ -1021,15 +436,15 @@
     "TOASO",
     "ARCLK"
    ],
-   "anahtar": "cc246db6bf5ec044",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "4efdfcf8644b6e00",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "TİM ihracat rakamları",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "TİM İhracat Pazar Monitörü",
-   "link": "https://tim.org.tr/tr/raporlar-yayinlar-tim-ihracat-pazar-monitoru",
+   "baslik": "9 / 2025-09-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2025/9/2025-09-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=9a78d2",
    "tarih": null,
    "konular": [
     "dis_denge"
@@ -1039,15 +454,15 @@
     "TOASO",
     "ARCLK"
    ],
-   "anahtar": "0eaa900167b3f835",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "3b6ef6075ef8ba10",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "TİM ihracat rakamları",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "TİM Bölgesel Sürdürülebilir İhracat Seferberliği Eğitim Programı",
-   "link": "https://tim.org.tr/tr/faaliyetlerimiz-tim-ekolojik-ihracat-akademisi-tim-bolgesel-surdurulebilir--1",
+   "baslik": "8 / 2025-08-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2025/8/2025-08-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=796bb2",
    "tarih": null,
    "konular": [
     "dis_denge"
@@ -1057,15 +472,15 @@
     "TOASO",
     "ARCLK"
    ],
-   "anahtar": "5c3eb611619c2d54",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "91c89ab221d16bb9",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "TİM ihracat rakamları",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "İhracatta Kadını Destekleme Projesi",
-   "link": "https://tim.org.tr/tr/ihracatta-kadini-destekleme-projesi",
+   "baslik": "7 / 2025-07-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2025/7/2025-07-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=193893",
    "tarih": null,
    "konular": [
     "dis_denge"
@@ -1075,15 +490,15 @@
     "TOASO",
     "ARCLK"
    ],
-   "anahtar": "8f276dd80a14a6cd",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "fc32720ecd060fd5",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "TİM ihracat rakamları",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "Yurt Dışı Pazar Araştırması Desteğinde Kadın İhracatçılara İlave Puan Uygulaması",
-   "link": "https://tim.org.tr/tr/yurt-disi-pazar-arastirmasi-desteginde-kadin-ihracatcilara-ilave-puan-uygul",
+   "baslik": "6 / 2025-06-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2025/6/2025-06-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=c57962",
    "tarih": null,
    "konular": [
     "dis_denge"
@@ -1093,15 +508,15 @@
     "TOASO",
     "ARCLK"
    ],
-   "anahtar": "79fe205bf7d24e53",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "d40d56aa702d8ad1",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "TİM ihracat rakamları",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "İhracatta Sınırları Aş Eğitimleri",
-   "link": "https://tim.org.tr/tr/ihracatta-sinirlari-as-egitimleri",
+   "baslik": "5 / 2025-05-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2025/5/2025-05-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=8f0e2d",
    "tarih": null,
    "konular": [
     "dis_denge"
@@ -1111,15 +526,15 @@
     "TOASO",
     "ARCLK"
    ],
-   "anahtar": "7fa332437dd5f3de",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "e132f09979ae2b9d",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "TİM ihracat rakamları",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "Türkiye'nin İhracat Şampiyonları Ödül Töreni",
-   "link": "https://tim.org.tr/tr/ihracatin-sampiyonlari-odullerini-cumhurbaskani-erdogandan-aldi",
+   "baslik": "4 / 2025-04-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2025/4/2025-04-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=6f74e2",
    "tarih": null,
    "konular": [
     "dis_denge"
@@ -1129,31 +544,15 @@
     "TOASO",
     "ARCLK"
    ],
-   "anahtar": "0a9ebe4664819900",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "721fa03105f39047",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "TİM ihracat rakamları",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "Dış Ticaret Verileri Basın Açıklamaları",
-   "link": "https://tim.org.tr/tr/dis-ticaret-rakamlari-basin-aciklamalari",
-   "tarih": null,
-   "konular": [],
-   "hisseler": [
-    "FROTO",
-    "TOASO",
-    "ARCLK"
-   ],
-   "anahtar": "8c83122abce0ac2d",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "TİM ihracat rakamları",
-   "katman": "mikro",
-   "teyit": "birincil",
-   "baslik": "E-İhracat Sekretaryası",
-   "link": "https://eihracatsekretaryasi.org.tr/tr",
+   "baslik": "3 / 2025-03-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2025/3/2025-03-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=14716f",
    "tarih": null,
    "konular": [
     "dis_denge"
@@ -1163,47 +562,87 @@
     "TOASO",
     "ARCLK"
    ],
-   "anahtar": "8065f0897723664c",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "c8755f07cfe2f54b",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "TİM ihracat rakamları",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "İl Bazında Sektör Rakamları",
-   "link": "https://tim.org.tr/files/downloads/rakamlar/2026/11/2026-11-il-bazinda-sektor-rakamlari.xlsx?v=1&l=fb83e5",
+   "baslik": "2 / 2025-02-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2025/2/2025-02-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=811314",
    "tarih": null,
-   "konular": [],
+   "konular": [
+    "dis_denge"
+   ],
    "hisseler": [
     "FROTO",
     "TOASO",
     "ARCLK"
    ],
-   "anahtar": "eefba92d8c8fe479",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "51fa9d1421c1889a",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "TİM ihracat rakamları",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "İl Bazında Ülke Rakamları",
-   "link": "https://tim.org.tr/files/downloads/rakamlar/2026/11/2026-11-il-bazinda-ulke-rakamlari.xlsx?v=1&l=97cc07",
+   "baslik": "1 / 2025-01-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2025/1/2025-01-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=0bc748",
    "tarih": null,
-   "konular": [],
+   "konular": [
+    "dis_denge"
+   ],
    "hisseler": [
     "FROTO",
     "TOASO",
     "ARCLK"
    ],
-   "anahtar": "f664c3dc56e07baa",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "cf82d9f3beca0f88",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
-   "kaynak": "OSD üretim-ihracat",
+   "kaynak": "TİM ihracat rakamları",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "Sürdürülebilirlik",
-   "link": "https://www.osd.org.tr/kurumsal/surdurulebilirlik-raporlari",
+   "baslik": "12 / 2024-12-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2024/12/2024-12-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=fcb2b7",
+   "tarih": null,
+   "konular": [
+    "dis_denge"
+   ],
+   "hisseler": [
+    "FROTO",
+    "TOASO",
+    "ARCLK"
+   ],
+   "anahtar": "3a5bba4fbd83c7ad",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "TİM ihracat rakamları",
+   "katman": "mikro",
+   "teyit": "birincil",
+   "baslik": "11 / 2024-11-ulkeler-konsolide-ihracat-rakamlari.xlsx",
+   "link": "https://tim.org.tr/files/downloads/rakamlar/2024/11/2024-11-ulkeler-konsolide-ihracat-rakamlari.xlsx?v=1&l=4b55da",
+   "tarih": null,
+   "konular": [
+    "dis_denge"
+   ],
+   "hisseler": [
+    "FROTO",
+    "TOASO",
+    "ARCLK"
+   ],
+   "anahtar": "18bfa6bff11deaab",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "OSD üretim bültenleri",
+   "katman": "mikro",
+   "teyit": "birincil",
+   "baslik": "14 / Otomotiv_Sanayii_Uretim_Bulteni-2026..11.pdf",
+   "link": "https://www.osd.org.tr/saved-files\\PDF\\2026\\12\\14\\Otomotiv_Sanayii_Uretim_Bulteni-2026..11.pdf",
    "tarih": null,
    "konular": [],
    "hisseler": [
@@ -1211,15 +650,15 @@
     "TOASO",
     "OTKAR"
    ],
-   "anahtar": "95923c6cdc892cfb",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "06157df9fc47faa2",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
-   "kaynak": "OSD üretim-ihracat",
+   "kaynak": "OSD üretim bültenleri",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "Otomotiv Sektörü Aylık Değerlendirme Raporları",
-   "link": "https://www.osd.org.tr/osd-yayinlari/otomotiv-sektoru-aylik-degerlendirme-raporlari",
+   "baslik": "19 / Otomotiv_Sanayii_Uretim_Bulteni-2025.12.pdf",
+   "link": "https://www.osd.org.tr/saved-files\\PDF\\2026\\01\\19\\Otomotiv_Sanayii_Uretim_Bulteni-2025.12.pdf",
    "tarih": null,
    "konular": [],
    "hisseler": [
@@ -1227,15 +666,15 @@
     "TOASO",
     "OTKAR"
    ],
-   "anahtar": "5e219f913f1b0e60",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "229f1da082cfdd9f",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
-   "kaynak": "OSD üretim-ihracat",
+   "kaynak": "OSD üretim bültenleri",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "Otomotiv Sanayii Üretim Bültenleri",
-   "link": "https://www.osd.org.tr/osd-yayinlari/otomotiv-sanayii-uretim-bultenleri",
+   "baslik": "12 / Otomotiv_Sanayii_Uretim_Bulteni-2024.12.pdf",
+   "link": "https://www.osd.org.tr/saved-files\\PDF\\2025\\01\\12\\Otomotiv_Sanayii_Uretim_Bulteni-2024.12.pdf",
    "tarih": null,
    "konular": [],
    "hisseler": [
@@ -1243,15 +682,15 @@
     "TOASO",
     "OTKAR"
    ],
-   "anahtar": "5535ebaa986b7d86",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "44dc40fec1e4a323",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
-   "kaynak": "OSD üretim-ihracat",
+   "kaynak": "OSD üretim bültenleri",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "Basın Bültenleri",
-   "link": "https://www.osd.org.tr/osd-yayinlari/basin-bultenleri",
+   "baslik": "14 / Otomotiv_Sanayii_Uretim_Bulteni-2023.12.pdf",
+   "link": "https://www.osd.org.tr/saved-files\\PDF\\2024\\01\\14\\Otomotiv_Sanayii_Uretim_Bulteni-2023.12.pdf",
    "tarih": null,
    "konular": [],
    "hisseler": [
@@ -1259,15 +698,15 @@
     "TOASO",
     "OTKAR"
    ],
-   "anahtar": "4d1e3ae16c5fa8ae",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "6f307bdb5bcf34d9",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
-   "kaynak": "OSD üretim-ihracat",
+   "kaynak": "OSD üretim bültenleri",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "Dış Ticaret Raporları",
-   "link": "https://www.osd.org.tr/osd-yayinlari/dis-ticaret-raporlari",
+   "baslik": "16 / Otomotiv_Sanayii_Uretim_Bulteni_2022.12.pdf",
+   "link": "https://www.osd.org.tr/saved-files\\PDF\\2023\\01\\16\\Otomotiv_Sanayii_Uretim_Bulteni_2022.12.pdf",
    "tarih": null,
    "konular": [],
    "hisseler": [
@@ -1275,15 +714,15 @@
     "TOASO",
     "OTKAR"
    ],
-   "anahtar": "6099fd96053dbeb1",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "72ff7a22add1559d",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
-   "kaynak": "OSD üretim-ihracat",
+   "kaynak": "OSD üretim bültenleri",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "Küresel Otomotiv Sektörü Değerlendirme Raporları",
-   "link": "https://www.osd.org.tr/osd-yayinlari/kuresel-otomotiv-sektoru-degerlendirme-raporlari",
+   "baslik": "02 / Üretim Bülteni _2021.pdf",
+   "link": "https://www.osd.org.tr/saved-files\\PDF\\2022\\02\\02\\Üretim Bülteni _2021.pdf",
    "tarih": null,
    "konular": [],
    "hisseler": [
@@ -1291,15 +730,15 @@
     "TOASO",
     "OTKAR"
    ],
-   "anahtar": "b46d1f31edea2d61",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "898b8b51a5f15ca7",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
-   "kaynak": "OSD üretim-ihracat",
+   "kaynak": "OSD üretim bültenleri",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "OSD Araştırma Raporları",
-   "link": "https://www.osd.org.tr/bilgi-bankasi/osd-arastirma-raporlari",
+   "baslik": "02 / Üretim Bülteni _2020.pdf",
+   "link": "https://www.osd.org.tr/saved-files\\PDF\\2022\\02\\02\\Üretim Bülteni _2020.pdf",
    "tarih": null,
    "konular": [],
    "hisseler": [
@@ -1307,15 +746,239 @@
     "TOASO",
     "OTKAR"
    ],
-   "anahtar": "3afeca75500209ee",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "1a7de5ea4ed34697",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
-   "kaynak": "DHMİ havalimanı istatistikleri",
+   "kaynak": "OSD üretim bültenleri",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "DHMİ İstatistikle​r",
-   "link": "https://www.dhmi.gov.tr/Sayfalar/Istatistikler.aspx",
+   "baslik": "02 / Üretim Bülteni _2019.pdf",
+   "link": "https://www.osd.org.tr/saved-files\\PDF\\2022\\02\\02\\Üretim Bülteni _2019.pdf",
+   "tarih": null,
+   "konular": [],
+   "hisseler": [
+    "FROTO",
+    "TOASO",
+    "OTKAR"
+   ],
+   "anahtar": "4155bcd8b73fb515",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "OSD üretim bültenleri",
+   "katman": "mikro",
+   "teyit": "birincil",
+   "baslik": "02 / Üretim Bülteni _2018.pdf",
+   "link": "https://www.osd.org.tr/saved-files\\PDF\\2022\\02\\02\\Üretim Bülteni _2018.pdf",
+   "tarih": null,
+   "konular": [],
+   "hisseler": [
+    "FROTO",
+    "TOASO",
+    "OTKAR"
+   ],
+   "anahtar": "e3851b0e3ac68c36",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "OSD üretim bültenleri",
+   "katman": "mikro",
+   "teyit": "birincil",
+   "baslik": "02 / Üretim Bülteni _2017.pdf",
+   "link": "https://www.osd.org.tr/saved-files\\PDF\\2022\\02\\02\\Üretim Bülteni _2017.pdf",
+   "tarih": null,
+   "konular": [],
+   "hisseler": [
+    "FROTO",
+    "TOASO",
+    "OTKAR"
+   ],
+   "anahtar": "c8713702ba3fadda",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "OSD üretim bültenleri",
+   "katman": "mikro",
+   "teyit": "birincil",
+   "baslik": "02 / Üretim Bülteni _2016.pdf",
+   "link": "https://www.osd.org.tr/saved-files\\PDF\\2022\\02\\02\\Üretim Bülteni _2016.pdf",
+   "tarih": null,
+   "konular": [],
+   "hisseler": [
+    "FROTO",
+    "TOASO",
+    "OTKAR"
+   ],
+   "anahtar": "c62391ba78395c05",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "OSD üretim bültenleri",
+   "katman": "mikro",
+   "teyit": "birincil",
+   "baslik": "02 / Üretim Bülteni _2015.pdf",
+   "link": "https://www.osd.org.tr/saved-files\\PDF\\2022\\02\\02\\Üretim Bülteni _2015.pdf",
+   "tarih": null,
+   "konular": [],
+   "hisseler": [
+    "FROTO",
+    "TOASO",
+    "OTKAR"
+   ],
+   "anahtar": "38df0425ad10df82",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "OSD üretim bültenleri",
+   "katman": "mikro",
+   "teyit": "birincil",
+   "baslik": "02 / Üretim Bülteni _2014.pdf",
+   "link": "https://www.osd.org.tr/saved-files\\PDF\\2022\\02\\02\\Üretim Bülteni _2014.pdf",
+   "tarih": null,
+   "konular": [],
+   "hisseler": [
+    "FROTO",
+    "TOASO",
+    "OTKAR"
+   ],
+   "anahtar": "3223635ed998e192",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "OSD üretim bültenleri",
+   "katman": "mikro",
+   "teyit": "birincil",
+   "baslik": "02 / Üretim Bülteni _2013.pdf",
+   "link": "https://www.osd.org.tr/saved-files\\PDF\\2022\\02\\02\\Üretim Bülteni _2013.pdf",
+   "tarih": null,
+   "konular": [],
+   "hisseler": [
+    "FROTO",
+    "TOASO",
+    "OTKAR"
+   ],
+   "anahtar": "4e5af2d70b0be15c",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "OSD üretim bültenleri",
+   "katman": "mikro",
+   "teyit": "birincil",
+   "baslik": "02 / Üretim Bülteni _2012.pdf",
+   "link": "https://www.osd.org.tr/saved-files\\PDF\\2022\\02\\02\\Üretim Bülteni _2012.pdf",
+   "tarih": null,
+   "konular": [],
+   "hisseler": [
+    "FROTO",
+    "TOASO",
+    "OTKAR"
+   ],
+   "anahtar": "a32dacedcbb8e22c",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "OSD üretim bültenleri",
+   "katman": "mikro",
+   "teyit": "birincil",
+   "baslik": "02 / Üretim Bülteni _2011.pdf",
+   "link": "https://www.osd.org.tr/saved-files\\PDF\\2022\\02\\02\\Üretim Bülteni _2011.pdf",
+   "tarih": null,
+   "konular": [],
+   "hisseler": [
+    "FROTO",
+    "TOASO",
+    "OTKAR"
+   ],
+   "anahtar": "1bf8822fa1d6a923",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "OSD üretim bültenleri",
+   "katman": "mikro",
+   "teyit": "birincil",
+   "baslik": "02 / Üretim Bülteni _2010.pdf",
+   "link": "https://www.osd.org.tr/saved-files\\PDF\\2022\\02\\02\\Üretim Bülteni _2010.pdf",
+   "tarih": null,
+   "konular": [],
+   "hisseler": [
+    "FROTO",
+    "TOASO",
+    "OTKAR"
+   ],
+   "anahtar": "9fd65c935f6b5c9a",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "OSD üretim bültenleri",
+   "katman": "mikro",
+   "teyit": "birincil",
+   "baslik": "02 / Üretim Bülteni _2009.pdf",
+   "link": "https://www.osd.org.tr/saved-files\\PDF\\2022\\02\\02\\Üretim Bülteni _2009.pdf",
+   "tarih": null,
+   "konular": [],
+   "hisseler": [
+    "FROTO",
+    "TOASO",
+    "OTKAR"
+   ],
+   "anahtar": "0a54a57d0129e3c5",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "OSD üretim bültenleri",
+   "katman": "mikro",
+   "teyit": "birincil",
+   "baslik": "02 / Üretim Bülteni _2008.pdf",
+   "link": "https://www.osd.org.tr/saved-files\\PDF\\2022\\02\\02\\Üretim Bülteni _2008.pdf",
+   "tarih": null,
+   "konular": [],
+   "hisseler": [
+    "FROTO",
+    "TOASO",
+    "OTKAR"
+   ],
+   "anahtar": "3bf96e09f4019c44",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "OSD üretim bültenleri",
+   "katman": "mikro",
+   "teyit": "birincil",
+   "baslik": "02 / Üretim Bülteni _2007.pdf",
+   "link": "https://www.osd.org.tr/saved-files\\PDF\\2022\\02\\02\\Üretim Bülteni _2007.pdf",
+   "tarih": null,
+   "konular": [],
+   "hisseler": [
+    "FROTO",
+    "TOASO",
+    "OTKAR"
+   ],
+   "anahtar": "1f186136d601fb5b",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "OSD üretim bültenleri",
+   "katman": "mikro",
+   "teyit": "birincil",
+   "baslik": "02 / Üretim Bülteni _2006.pdf",
+   "link": "https://www.osd.org.tr/saved-files\\PDF\\2022\\02\\02\\Üretim Bülteni _2006.pdf",
+   "tarih": null,
+   "konular": [],
+   "hisseler": [
+    "FROTO",
+    "TOASO",
+    "OTKAR"
+   ],
+   "anahtar": "2406c79cc187983b",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "DHMİ yolcu istatistikleri",
+   "katman": "mikro",
+   "teyit": "birincil",
+   "baslik": "431 / YOLCU.pdf",
+   "link": "https://www.dhmi.gov.tr/Lists/Istatislikler/Attachments/431/YOLCU.pdf",
    "tarih": null,
    "konular": [],
    "hisseler": [
@@ -1323,917 +986,183 @@
     "PGSUS",
     "TAVHL"
    ],
-   "anahtar": "d6f6f1fdce11011f",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "494c2291c7588ac4",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
-   "kaynak": "Türkiye Çelik Üreticileri Derneği",
+   "kaynak": "DHMİ yolcu istatistikleri",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "TÇÜD Genel Sekreteri Yayan: Türkiye çelik sektöründe hedef pazar haline geldi",
-   "link": "https://www.celik.org.tr/tr/medya/basinda-tcud/tc-ue-d-genel-sekreteri-yayan-tuerkiye-celik-sektoeruende-hedef-pazar-haline-geldi",
+   "baslik": "432 / YOLCU.pdf",
+   "link": "https://www.dhmi.gov.tr/Lists/Istatislikler/Attachments/432/YOLCU.pdf",
    "tarih": null,
    "konular": [],
    "hisseler": [
-    "EREGL",
-    "KRDMD",
-    "ISDMR"
+    "THYAO",
+    "PGSUS",
+    "TAVHL"
    ],
-   "anahtar": "44dd31a293fce5d5",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "13e8aa953625bff4",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
-   "kaynak": "Türkiye Çelik Üreticileri Derneği",
+   "kaynak": "DHMİ yolcu istatistikleri",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "Ekim 2026 Basın Bülteni Ekim 2026",
-   "link": "https://www.celik.org.tr/tr/bilgi-merkezi/basin-bulteni/basin-buelteni-ekim-2026",
+   "baslik": "434 / YOLCU.pdf",
+   "link": "https://www.dhmi.gov.tr/Lists/Istatislikler/Attachments/434/YOLCU.pdf",
    "tarih": null,
    "konular": [],
    "hisseler": [
-    "EREGL",
-    "KRDMD",
-    "ISDMR"
+    "THYAO",
+    "PGSUS",
+    "TAVHL"
    ],
-   "anahtar": "6b1a36bb41ff3eab",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "03d6de0001ce0490",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
-   "kaynak": "Türkiye Çelik Üreticileri Derneği",
+   "kaynak": "DHMİ yolcu istatistikleri",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "Sanayiciler AB'deki \"Sınırda Karbon Düzenleme Mekanizması\"nın yeni dönemine odaklandı",
-   "link": "https://www.celik.org.tr/tr/medya/basinda-tcud/sanayiciler-ab-deki-sinirda-karbon-duezenleme-mekanizmasi-nin-yeni-doenemine-odaklandi",
+   "baslik": "435 / YOLCU.pdf",
+   "link": "https://www.dhmi.gov.tr/Lists/Istatislikler/Attachments/435/YOLCU.pdf",
    "tarih": null,
    "konular": [],
    "hisseler": [
-    "EREGL",
-    "KRDMD",
-    "ISDMR"
+    "THYAO",
+    "PGSUS",
+    "TAVHL"
    ],
-   "anahtar": "166948ad75c09c69",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "9c2b8a2e802e39f0",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
-   "kaynak": "Türkiye Çelik Üreticileri Derneği",
+   "kaynak": "DHMİ yolcu istatistikleri",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "Türkiye çelik üretimiyle Avrupa'da başı çekiyor Ekim 2025 Devamını oku",
-   "link": "https://www.celik.org.tr/tr/medya/basinda-tcud/tuerkiye-celik-ueretimiyle-avrupa-da-basi-cekiyor",
+   "baslik": "436 / YOLCU.pdf",
+   "link": "https://www.dhmi.gov.tr/Lists/Istatislikler/Attachments/436/YOLCU.pdf",
    "tarih": null,
    "konular": [],
    "hisseler": [
-    "EREGL",
-    "KRDMD",
-    "ISDMR"
+    "THYAO",
+    "PGSUS",
+    "TAVHL"
    ],
-   "anahtar": "5ba2279455e1d55f",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "5676d90bcce217be",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
-   "kaynak": "Türkiye Çelik Üreticileri Derneği",
+   "kaynak": "DHMİ yolcu istatistikleri",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "DİR Düzenlenmesi hakkında konuşan Veysel Yayan: Sonuçlara göre, daha ileri adımların atılması ve dış ticaret dengesinin korunması ana hedef olacak Ekim 2025 Devamını oku",
-   "link": "https://www.celik.org.tr/tr/medya/basinda-tcud/dir-duezenlenmesi-hakkinda-konusan-veysel-yayan-sonuclara-goere-daha-ileri-adimlarin-atilmasi-ve-dis-ticaret-dengesinin-korunmasi-ana-hedef-olacak",
+   "baslik": "437 / YOLCU.pdf",
+   "link": "https://www.dhmi.gov.tr/Lists/Istatislikler/Attachments/437/YOLCU.pdf",
    "tarih": null,
    "konular": [],
    "hisseler": [
-    "EREGL",
-    "KRDMD",
-    "ISDMR"
+    "THYAO",
+    "PGSUS",
+    "TAVHL"
    ],
-   "anahtar": "07afbffeac8c8f08",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "2f285f9752924dac",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
-   "kaynak": "Türkiye Çelik Üreticileri Derneği",
+   "kaynak": "DHMİ yolcu istatistikleri",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "Türk Çelik Sektöründen Dampingli Ürünlere Karşı Önlem Çağrısı Eylül 2025 Devamını oku",
-   "link": "https://www.celik.org.tr/tr/medya/basinda-tcud/tuerk-celik-sektoeruenden-dampingli-ueruenlere-karsi-oenlem-cagrisi",
+   "baslik": "440 / YOLCU.pdf",
+   "link": "https://www.dhmi.gov.tr/Lists/Istatislikler/Attachments/440/YOLCU.pdf",
    "tarih": null,
    "konular": [],
    "hisseler": [
-    "EREGL",
-    "KRDMD",
-    "ISDMR"
+    "THYAO",
+    "PGSUS",
+    "TAVHL"
    ],
-   "anahtar": "0eeecef19ff1428f",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "ad87fe0d7c44a5c5",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
-   "kaynak": "Türkiye Çelik Üreticileri Derneği",
+   "kaynak": "DHMİ yolcu istatistikleri",
    "katman": "mikro",
    "teyit": "birincil",
-   "baslik": "Türkiye’nin 60 milyon ton seviyesindeki üretim kapasitesi büyük oranda atıl kaldı Eylül 2025 Devamını oku",
-   "link": "https://www.celik.org.tr/tr/medya/basinda-tcud/tuerkiye-nin-60-milyon-ton-seviyesindeki-ueretim-kapasitesi-bueyuek-oranda-atil-kaldi",
+   "baslik": "442 / YOLCU.pdf",
+   "link": "https://www.dhmi.gov.tr/Lists/Istatislikler/Attachments/442/YOLCU.pdf",
    "tarih": null,
    "konular": [],
    "hisseler": [
-    "EREGL",
-    "KRDMD",
-    "ISDMR"
+    "THYAO",
+    "PGSUS",
+    "TAVHL"
    ],
-   "anahtar": "3723d48bb2eb7b9a",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "13e3e7bdc8a21467",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "DHMİ yolcu istatistikleri",
+   "katman": "mikro",
+   "teyit": "birincil",
+   "baslik": "443 / YOLCU.pdf",
+   "link": "https://www.dhmi.gov.tr/Lists/Istatislikler/Attachments/443/YOLCU.pdf",
+   "tarih": null,
+   "konular": [],
+   "hisseler": [
+    "THYAO",
+    "PGSUS",
+    "TAVHL"
+   ],
+   "anahtar": "993ab5bc1ffe13f7",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "DHMİ yolcu istatistikleri",
+   "katman": "mikro",
+   "teyit": "birincil",
+   "baslik": "444 / YOLCU.pdf",
+   "link": "https://www.dhmi.gov.tr/Lists/Istatislikler/Attachments/444/YOLCU.pdf",
+   "tarih": null,
+   "konular": [],
+   "hisseler": [
+    "THYAO",
+    "PGSUS",
+    "TAVHL"
+   ],
+   "anahtar": "3b331eeec242899b",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "DHMİ yolcu istatistikleri",
+   "katman": "mikro",
+   "teyit": "birincil",
+   "baslik": "445 / YOLCU.pdf",
+   "link": "https://www.dhmi.gov.tr/Lists/Istatislikler/Attachments/445/YOLCU.pdf",
+   "tarih": null,
+   "konular": [],
+   "hisseler": [
+    "THYAO",
+    "PGSUS",
+    "TAVHL"
+   ],
+   "anahtar": "3aeb661699fc3ca7",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "Google News",
    "katman": "ekonomist_haber",
    "teyit": "ikincil",
    "ekonomist": "Hakan Kara",
-   "baslik": "Hakan Kara ekonomideki tehlikeyi anlattı: Artık iş ciddiye girdi, bugünleri de ararız - Ekonomim",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT3E5aTZvRllGVl80SDdRYTRic0Y0bUpmeUZFdzhIdEtmcjI3RXJUalVnVU1MYjgteUcyc3dDMlUxR2JKTW9KU1RMZGg5R21KbzM3Y3lKbnRPeEprZ0ZhZXVmTlZDRXFLRk5oR2VrcXctQmtYRkpKMy1XZWlXN3ViR3lSTTNDaGVFWi01RUg5ampMYXN6cmJ3YXk0THZLU1lvN1BJTGZyZi04T3pfQjFRVmtBMXVwci1UREo5dWZpS1lnTTBGNTRJbDln?oc=5",
+   "baslik": "Faiz indirimleri için bekleyiş uzayacak mı? Erhan Aslanoğlu, Burak Arzova, Ali Ağaoğlu tarih verdi - Ekonomim",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkp0LURka29YOFZsSW9xcDh1WnprY2FPQmktcDQ1dC1uX2piWlpUSTFkaGhpRFRrRDI0QVlVZGdneTBPbkN2Y2ozZ0Z3Rk9IMFFSajYzMFZPZ1VnMDE2X1VUM3otTDBFR2N1NnpsaGVFdUlzeTRtaXFsaWQyTEtRdHY1cldDMXNINUlxc2o0bkVjRUd4S2d2SF9lYVREOGlJOXRDMDdYYU1vaVR5dVE?oc=5",
    "tarih": "2026-12-09",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "26023b30aa26ddb8",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Hakan Kara",
-   "baslik": "Eski Merkez Bankası Başekonomisti Hakan Kara'dan ekonomi değerlendirmesi: 'Yılın ikinci yarısında seçim sürecine girildiğinde...' - Cumhuriyet",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNalJVenFXODQ0NzE5QWFYVFlsdF83LTV6VE9DdktzLWFiVG1RLUoxM09sWktoOERrdHFlYjJiQ2NEZ2N1ME01UjNSdV90RXByLWRKaFN6RU54M3Vkek1idUhZa3R4bGxEeXZ5bzJmTGVYSFREeUFTbzVJelVBMVZYckFmR29uUDJUSkQwYWdjQ0piNWFHVnpvLUw2UUh4WjRxUXdnSm85czRVcFJoalhzaVZsUnNpMnkzTVV0MkRNb2ZITjFPSmlaWEY4Wl9OQVVxNVFzLUNYTHRIQkV0NC1adHUzQ0dhWkl0R2lDUzgyV0ZZYmZjYW44b2l2OWNVUQ?oc=5",
-   "tarih": "2026-12-10",
-   "konular": [
-    "banka_kredi"
-   ],
-   "hisseler": [],
-   "anahtar": "a4e13cde4739d4bf",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Hakan Kara",
-   "baslik": "Eski Merkez Bankası Başekonomisti Hakan Kara: KKM yeniden gündeme gelebilir - Gazete Pencere",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRTgtNjNqU0RCT0lFdmxzcnk0dk9IY08xTkVZUGtOSjE0bS1LVVZfV0diS3hrUVpTLUxXQThENHhFX1BUX2lDVFRWZGhab1dsblg2NE9uaU5mVTN3RWsyanNwcS0yMldBQU9DbG5OVkR0emx3elk3dFhlLTRyUGd2aHBUc1NRT3BJWThrd2N3RTNPWVNoaFRGUGptMUc2LTh3aVFTMFY3eVdNcHVPZTdXXzFES3N2TWZCLWRReQ?oc=5",
-   "tarih": "2026-12-10",
-   "konular": [
-    "banka_kredi"
-   ],
-   "hisseler": [],
-   "anahtar": "8b6e6394cc522000",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Hakan Kara",
-   "baslik": "Prof. Dr. Hakan Kara'dan dikkat çeken uyarı: Bugünleri de arayabiliriz - Dünya Gazetesi",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMHRZYWlXd3NhTEoyZWlkOWtwSFA4WVJlY0N3eV82bG1qQ2huZUcxZmt2a09CUVFadEJLVU1nZ2pEcl8yejI2aXM5QWRpcmZPMzBpTXYtZnpoSTFRX3J1N0g2cUs3S2w3Uzd6VGtvRnQ2QU1kbzg5X0NWaXNnN1hhSElCMGs1Z3RocmNoTnlBaS13ZmloZ2NmT21EZ2tCSmdLNFczWHZYZFBSWFFaY2xV?oc=5",
-   "tarih": "2026-12-10",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "878f26fa60d59846",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Hakan Kara",
-   "baslik": "Merkez Bankası eski başekonomisti Hakan Kara’dan dolar uyarısı: KKM yeniden gündeme gelebilir - KARAR",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaEZuREF6MlZHTnotdDcxSUptbG5OZTRMM0F2c2I5RG1MbzhsQmdMQVVFZF9DTUhFcjBFQlY4TGE3aDF1S1dyTlliS1FZQzNqVmxmVkRmWEoxM2xjUTZkQXpuRS15dzVTdTcxeEEzRlNfYzVuZ0ZPbmJLT3RfNVFlYWxhWHVQN2dIeDg4ems4Y3hsVV9JLWlsVnZPZkttQW5nU0dYQUJuNFdyNDY5ekVhQlFRVQ?oc=5",
-   "tarih": "2026-12-10",
-   "konular": [
-    "kur",
-    "banka_kredi"
-   ],
-   "hisseler": [],
-   "anahtar": "199829caae506820",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Hakan Kara",
-   "baslik": "Hakan Kara’dan dolar ve enflasyon uyarısı: KKM yeniden gündeme gelebilir - Paratic Haber",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWGUyR25zV2VGckZkemVya3lMMTROLWw1TUlRcWVNMU5vRUtEOHB2ZlNySXY0UWlOWnN1RldhR3BNOXpVeGtOaFI3QVpaMkNBZmczOTFQdWJOQm5BNHg0elRCTlNkSXo5dE53dmRCT1k1TUU4YUhINDJNb2s4M21PVXJqZUY0WTJWbU9pbFBDdHJaQVNuV1E?oc=5",
-   "tarih": "2026-12-10",
-   "konular": [
-    "enflasyon",
-    "kur"
-   ],
-   "hisseler": [],
-   "anahtar": "46e95ed3d2ec23a7",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Hakan Kara",
-   "baslik": "Hakan Kara’dan KKM uyarısı: Enflasyonu düşüremezsek bugünleri de ararız - Velev",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOHo2TnVmWm5kZlpBTTlBZjNtckhHQV90RWJGd0N5VHJoQTc1TjduZnRMdVVPY0FfelRxT2JXcHVlUWhSSFVqRlAtZ2UwekszUUJLSDd6Q3V6b0g4UDJPY3FRWDJkaTJ5anFENlI0SExFRlVXRlFWd29zMjFpWDM5RFF0UE02MVFmUk1zXzAxbTdKS25NOWUyMTIzdk1iOG8?oc=5",
-   "tarih": "2026-12-11",
-   "konular": [
-    "enflasyon"
-   ],
-   "hisseler": [],
-   "anahtar": "5b455d19fbb6fc48",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Hakan Kara",
-   "baslik": "Hakan Kara uyardı: KKM ve benzeri uygulamalar yeniden gündeme gelebilir - Doviz.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZHRjdzJaRUNaTW1jZGtBSE96aUNsQVY4NGVVZkNvdjgwVGlfOFQ3RHU2bEs0RGRheC16RG44MHRSVjRGbUkxb0lnY042M3hFaXliU2dlemVxSVdWYmZ6cFo0aldkeVltUi1MT3FsaHZ0Yk8tZENHcm9sc0E0cXl2MVZOT19TZUc2SEpSLXJpYWJLOU5maTZYY3dCS0NaZnV6MzZ3dGM4U3VoMU9ydExXZDZTWmF0WTNR0gHAAUFVX3lxTFBkZThkWW9JblBrTTl4dzdpRW9PcWxKQTBjMXEwZWw1ZUZOZ19JaVBaODhEbm9RLXg4RWYwMjlmaGF6LTgyWVR3eE1sa1VDRmJHam1NdmZoS2FTakxyVFM2X2tNNVhsWGpabFV4QTBFZHJjQjItQ3lXUmN0NnREMGFOaEpxU24xb2M0LUFmSENPWXIwMGhiV3Z1UTUwUTVEYWNnWDB1Ump0M1ZBNVFhWF91UV9nSHlZMUx0dkxULVRQTQ?oc=5",
-   "tarih": "2026-12-10",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "d88222fbc1229ee4",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Hakan Kara",
-   "baslik": "Hakan Kara’dan döviz kuru ve enflasyon uyarısı: KKM yeniden gündeme gelebilir - Ekonomim",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS3NNTC1DZGxGbm9vdGZ4dVo5d21wYUlGSTVRRUU2V1hYYmhXbWlfcXZ3NFBka0I2UGVwdnl1WjR3RkhXdU1sS0Mtd19mR1g4STcteENURHdDbTlWaDByQW56R0RoNDI5cWJwWkhzTUR0aUhfcnc0VlgyN3U0WEhlbWpZX3dTZ3BPbWFqYVRKNmM4WmJOU3lnbkFSWGtrYWVKSkZKOG1QTGN0M25SbHdmN250OG9CWlJBdGhzcXRpcw?oc=5",
-   "tarih": "2026-12-10",
-   "konular": [
-    "enflasyon",
-    "kur"
-   ],
-   "hisseler": [],
-   "anahtar": "0828d85975cce377",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Hakan Kara",
-   "baslik": "Hakan Kara’dan kritik uyarı: Enflasyonu düşüremezsek bugünleri de ararız, KKM geri gelebilir - Para Analiz",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN3l5d05SakZVWWwtZGIyMzdVdm1lNEQ1NlcybEVwMkJ0WUwtUGxJalFRbDUxOFJVTnBsUm9rel9wWWtEdWlDV3RYOHhVRmxFZWFlN2IweEFTbDNzNFdQaHg2TVBNejR3d1FVaGJNMFRqZm0ybjA3SDZCOThWYUFJaHhNWDNzYW54WmJlNU91M0NjVFFuRnViU3JWb2NwX0xoMHYzU00xQ1dQWDhFNGxrT0l3?oc=5",
-   "tarih": "2026-12-11",
-   "konular": [
-    "enflasyon"
-   ],
-   "hisseler": [],
-   "anahtar": "c88d9f5cfa6b6af4",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Hakan Kara",
-   "baslik": "Merkez Bankası faiz kararını açıkladı - Gazete Pencere",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdDl5dUhGa2JjRGpQa2d1a3hUcW5WRXhGMmlNRXJxa1dQdFBnNGwyRk5iTE1KcGxJZ0tUaWF4UXZOYjBnV0xjRWdfOUFITzE5VUFpWVpaZjFsYm5VVldtUk50R0ptcmRqNzVESlI4X1U4YVViYnJRMERXSEt1Q183anRVWlZtdGx0Vkxr?oc=5",
-   "tarih": "2026-12-10",
-   "konular": [
-    "faiz",
-    "banka_kredi"
-   ],
-   "hisseler": [],
-   "anahtar": "5c54d1d3b4c8e592",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Hakan Kara",
-   "baslik": "Türkiye Cumhuriyet Merkez Bankası aralık ayı faiz kararını açıkladı - Son Dakika Ekonomi Haberleri | Cumhuriyet - Cumhuriyet",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcGlsTW5ab2E4OGFSb1Z5OEdleW44VWNqcy02aWZJd1pmWlpfSTdwWUlQeHdhelotMmlWVnFvYXBpUV9pS3pabUl4WkV2RGllVHVWZmRCQjVMSjROMXRXV0VzWm9DaF9lcUpYWHJDazVOQllaWWg3WmJFYnpkc0VWeEhxcWhHV3FsMXEydVNoX3Q4TnJyX0huVWJ5VXZhYzZDNVpnX1pyVldYQlF3TmFNbHk5WQ?oc=5",
-   "tarih": "2026-12-10",
-   "konular": [
-    "faiz",
-    "banka_kredi"
-   ],
-   "hisseler": [],
-   "anahtar": "60d78c546fe65522",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Mahfi Eğilmez",
-   "baslik": "Mahfi Eğilmez’den negatif servet etkisi uyarısı: Tüketim ve büyüme baskı altında - Ekonomim",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaHlTVE5qSHBlNHctcjNVcFBmaHdpU1hYTUZPcFdwNEtzMFJrSkhhYlNSZ0lZbDlnYXEwQnhEZC1KRmQ2NDV3dEkwTUdsSDZGMXNVN2RkUUszaWlHajRpMHZVOGVWX0JRek5BZGt3TmtYZWhoQ2RmU3hxS25MUFpwSkF6eWQ5djg2WW5tZkNmU2dmbmVFLWdIdHBMQ2R0LWtDVjZqMVFUN3ZZU253R0pYZU9DRWl3V1c1RjhnV1JrUjUtZjQ?oc=5",
-   "tarih": "2026-12-11",
-   "konular": [
-    "buyume"
-   ],
-   "hisseler": [],
-   "anahtar": "4cd86612a7e07ec9",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Mahfi Eğilmez",
-   "baslik": "Mahfi Eğilmez'den dikkat çeken tespit: Türkiye'nin en büyüğü oldu! 2 senede 2 kat büyüdü - CNBC-e",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNUxZMjBfRmhLSWFjSHVVa3dOaFRjZnRIRjVPSTNOSnY4SjJESHJfSER4d25FSWw2V055YXptRUNWR255eUxBbThYMzN4aDVPblZkSjE2ZE9oTzVwaXVIbkxKNXhUYU1iQjdja3pDQW5NbEo3T3ZMTlZFYUx1YW02N2xtOXlzd1BpOVloY3FHZXR4YVotVGhMRnVZNVM1amx2MzJZcXhnZXdad1RPNVZWMUpqVExtTVFFelNabGktaXlUWDEwV2RWc0lB?oc=5",
-   "tarih": "2026-12-13",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "e1c171b2f29ec5bd",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Mahfi Eğilmez",
-   "baslik": "Mahfi Eğilmez'den 'Made in EU' uyarısı: Türkiye otomotivde dışarıda kalabilir - Foreks.com",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdGM3RGpKMk41WHg4dkdrZmtJazdLeU11Z21sMEotN1p2UUJSZ2M4V29PNWJEYkdCSFRaNU42RnZraFo4d1JTSExRMzYwcVpzdjVQUXNqM2xyLXpqNkc0alNmT016dlhCV0tBS2NVSUVjaWhETE9JOWJYYkRNbkZJX1YzT2h0ZUZJTlpfT1M5TmJOWTZqNHBURk5RNEoxVjhRUkdYQ2NLbXNlZ0dXOTV1MGl2b2VoQWQxUno2TWkwX0JZS2o5SW1KSGlSdGZlbmRyM1c3RHBmeEd1amh6Z3RJWmVmQXdwMkRaLVdJ?oc=5",
-   "tarih": "2026-12-15",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "6820f8bd42567261",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Mahfi Eğilmez",
-   "baslik": "Mahfi Eğilmez TVF ve TMSF'ye dikkat çekti: Kayyım atanan şirket sayısı 1404'e çıktı - Cumhuriyet",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRUhpTl9mSjlyb1pJNWhzRjlyR1FTZm9Oa1EtVGExSDN1NFI5VnRUUFZHSjZDNnlRcE1oejUyU0Z4cjBDMXNsRFlGd2hfdlQ1d295eG1Iak01eERlaEdfcGxweTh0eDI4SDVxN1NYNy12Y2d6bmZRZ2M2aFhueTJMRDllU3JNXzJkb29GV2VmTE5NUFU0OTFOY3FVbmNCT0Rac1k0SkZLaldMVGxBbXlDQllMQTd6VjVhbGRDckU2cjgzaHVIem5Z?oc=5",
-   "tarih": "2026-12-14",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "777b0928374b63f6",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Mahfi Eğilmez",
-   "baslik": "Mahfi Eğilmez’den asgari ücret için açlık sınırı uyarısı - Paratic Haber",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQenJidGkxeElQQ0RmVm80akhpYmU2WnBkRm9hRTd1Y3lLLVZZekpiaUhQUDJVZ1NUc0hrcFhjZVRJb1l2anJidjFSY3NZS0RmNkdtakUwRmRZUmNzcV9Na0M4UzVDcHJScnNGTzJtTlF2N1l1dDk2NW5ERkt2aUY0Uk9R?oc=5",
-   "tarih": "2026-12-10",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "bfd67d99aa97efc0",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Mahfi Eğilmez",
-   "baslik": "Mahfi Eğilmez'den TMSF analizi: İki yılda iki kattan fazla büyüdü - Doviz.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMlR2YnJsajNBY3JwNzhYX1d6S2NObmt1OE9HQlBvamZkT2x1c1I3Y3N5bUx6aEZSeFdNVHRpRmd5dU5LLTU4b1dydC1qTC1kNThBREg4bWs1ZHNYclJRbVpIVWhTQ1pSVDZfSzg2MWIxWHRNNC1QQU1GVXRTbmZkbFExeGs5bXJ1b002WVg5TWRuUjBjUVlhSGdmVjlHRm5BbEZUVmxORlE3QUxHM2xpNGln0gG6AUFVX3lxTFAyUVRWZ1BMZU81dkw5bzVwVW1HQ1ZJV3pvTjljb2ZkZXVrV3B5enJHSVFlQ2l5Ui1ILTFXanZ4NWx6ZXplWHI4SmExcVEzMHNNNDhVMEtuLWtqTFF3UGtkTTRxYXoyNFFZaV9CYVE5T0I2X2NEd19pTHc5dC0xblQ5c0prc3lDZG10bUxSVFV4azktdThhZV80YURwT1M4WHJNdVRqbGJ2dzFvbkZRZUpqSWJTZnlFMHVIQQ?oc=5",
-   "tarih": "2026-12-14",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "570bfb263514c435",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Mahfi Eğilmez",
-   "baslik": "Mahfi Eğilmez Türkiye'nin en büyük holdingini açıkladı - Manşet Haber",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSWVaUjhyWHlYN0NwVWVZY0xGRkdlQzZ4VFYyeVlZRnJRdHpzT0t0YkxqcjVjNjR3bnZxeHk4bDhWdmg3ZTNSTVZkb2tTN1pOQ1FlTjJSWWJtX2ctb29OcU1rdmZfUTN3YzlvQ1RfLWVJcUUxbEhBZ19ieFVpTGpMX0x2czZFdWJTYklKWg?oc=5",
-   "tarih": "2026-12-14",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "aabe21ca9b510da4",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Mahfi Eğilmez",
-   "baslik": "Mahfi Eğilmez'den çarpıcı TVF ve TMSF açıklaması - Ege Saati",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVVc3eE5JMDhOazctVXJaMEJwdXlLQWhMMXRvZHR6d1lzQVJTRC1fN0lfU1k5OXIzVFR6MHZkT1FhbjllTzI4bFMtNXIycUNjM2Z2cXNGNnQ2WUQ0Sk9iTTgzRG5kcUM0TzVxQUlRd3BBRlAzVVI2NnZZQmlGLVZXaw?oc=5",
-   "tarih": "2026-12-14",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "113800488e88b44f",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Mahfi Eğilmez",
-   "baslik": "Mahfi Eğilmez'den çok konuşulacak asgari ücret analizi! - Ekonomi Dünya",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeEdoQnJiUGVjRHk1Mlg0Q1N2VEk2dGhsUWVfdUVoNW14YnluRU9RUGFMOVdTOGM1YlNQblA1NUZGT0dzM1ZGSFU3TVY1TjVnTWFrdXBVZTcxa3ptd0pfVjJRRzRRcnpoR3hncFlMbXJUT1hZMVN1bWh2THhIWXZ4MUY0UHNLVHpVckdNcW1UTURkc00?oc=5",
-   "tarih": "2026-12-10",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "8e8c4a7d8cce7178",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Mahfi Eğilmez",
-   "baslik": "Mahfi Eğilmez: Asgari ücret açlık sınırının neresinde? - T24",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSHl3N25UVi1oeEhrZUQxY3kyLXBHWWt1aFlXc1FudXJMWGJZdV9wNm5LT3Nsam1FZDBMQlJPTmdmWElTcDdsdXlnTUVnMV9YRWF2dXhfdGgzWFdQX0R6aHNyWXBCRmdkaUhCZUJjM2U4Z1l1UjN6cW5uQXVjSkJfWEJYaUR2N2FCR3VLdFl6NGY?oc=5",
-   "tarih": "2026-12-10",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "06d1b9a644871308",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Mahfi Eğilmez",
-   "baslik": "Mahfi Eğilmez Türkiye'nin en büyük holdingini açıkladı: İki yılda iki kattan fazla büyüdü - Ekonomim",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMUdPUUQwS2R4Y3BzR3dQb2FneWs3cHI1dDNOcFFpV2xXVXROdXozdHdLSk5pTHZON1RLX0xsMDhteTlHcXJKNkd6dFFmbHRNZHFYRUQyX0VrUWs5d1FEdDBuTVJ6VWRtVTRaYndodEczZ0s4RzZRbFkwTnp3T2VBVTFjQUlKcmM3cmdxXzhwSE4xVjNITnNfbTNyUWM2Wk0wSHBjd20teDZtR1ZMRG12SkU2WFMwQ0ZmajlUT3QyRkgzcTBJTHl2NWhoeEc4WUE?oc=5",
-   "tarih": "2026-12-13",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "64063b5ea1ef5a2c",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Mahfi Eğilmez",
-   "baslik": "Mahfi Eğilmez Türkiye’nin en büyük holdingini yazdı: TVF bütün özel sektörü geride bıraktı - Velev",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTFBaeV9TNzF1cXY5VnB4NXF4Ykd0Q2tkQzNSVEktYzB0Rl9VemtNSUVGU0d1RE82RTBXN1VGOHVVTFZmY3Rqdldqcl9yQ1ZjQk1XYzByaWk0ZHFkZl9URk9RcEVrLXNReGZBamllcU04eFdGdXIteDRvSkl3TTV3R1RpLXBjWHJDdTZCM3BUZFNzNGRUSWFaaUJ5RzV5UGxNcnNxekIwX0M2NEpKd3dzbmVLVjN2QVBC?oc=5",
-   "tarih": "2026-12-14",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "cf5b0d6ce77cfb1e",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Haluk Bürümcekçi",
-   "baslik": "Haluk Bürümcekçi’den son çeyrek uyarısı: Büyüme yavaşlıyor, bütçe açığı hedefi aşıyor - Ekonomim",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYjRLOVpzd0NwV3ZDU0VsbVRNQmpOWmFaeW9MM3Y0TFNnU3o5NVhHTWNtRzlDZXJtMGU5c2tPc1NqUzF6ZlVyMGdJMUU3S0pGYUw5ZmxvaXZSLUxrbXowdDNMaDdaZk1IQjVXeGJhWTNGN25oU3lSQjV6ZHpGN2ZDU2JrSWhTbks3WWdBcjIyZk11LTNxRVhZdVYzdzZoNHVHV1NZclVTUTd5YUJTSU05aHRpWDg1NXRNd3hacjN4U1ZvbzN6d3RFdg?oc=5",
-   "tarih": "2026-12-16",
-   "konular": [
-    "buyume",
-    "maliye"
-   ],
-   "hisseler": [],
-   "anahtar": "496c219105a43048",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Haluk Bürümcekçi",
-   "baslik": "Asgari ücret ve emekli maaşlarında 2027 hesabı: İki kritik ihtimal gündemde - CNBC-e",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdkpKcmM1XzhoM19JNFBXSHZkSGhkSE9zNWJudzlhT2hUMVpFakowV29WZ0JhYzdyQlNaRE9BeHZhMVhnUEtXY1Uwa0FvdFJZTnFUQ2ZzOGJIeVRiTE4zWDgtWEw5Zm15RzFYS0FfREZBSzZ1R2hiTDVYaF92ZEZxNlFXMXpkMmp1MHRRR3MydlpTRjBVLXBHWVpVYm5qSGFoY3ZVQTYtc2NfUVpod2hpZnBB?oc=5",
-   "tarih": "2026-12-15",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "09b4f03950ff72ee",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Haluk Bürümcekçi",
-   "baslik": "Dezenflasyon için alan var kullanmaya irade var mı? - Gazete Oksijen",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT0pCNDVueVc2ek9GemNhWkpZTmRvQWgzNjJiN1lWNWQ2a2V3MVBPVGQzUko1OXkyYV93a05ZSldubnc1M0Y0MDNrekJyS1ZUdjZodlV0UjgtbFFFcjRoQi1iTE1id1ZSZWl5TFQ5WWdpTElPNS1UOXg3cURCeGhJcFlmOFpuNHp2Tkp6VDFRak9vbnRLYnBIVE1uSUJTYTV4ZzlvVm1BWVZWbGhUQUE?oc=5",
-   "tarih": "2026-12-11",
-   "konular": [
-    "enflasyon"
-   ],
-   "hisseler": [],
-   "anahtar": "bf9a8df6283e327a",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Haluk Bürümcekçi",
-   "baslik": "Asgari ücret zam tahminini açıkladı! Ekonomist Haluk Bürümcekçi: Bu artış son olmayabilir - Ekonomim",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZFRSSHRTakpralZHOTBVcHZjc1VvdGVUMU1YblVtckx6ejBqRTRpY3lRVUhvWTlDdUFldlNLTUNESmNjeWhQTHJVTU1XcTdHZFFDakRzbjh5MkJFYTRJekl1cDNKMi1nczRiSGlfb0Z6R2dka3M3S0hRNmFFSGp2eUhQeG9NNzFuYUxwcXA1SFlRb1hRUnpjRDRqU2ZtYnZNb1JmUmJaM3BNYVROLXpoVGsxQTVZMkQ0SnltLU96eGhpMlpPdWpSVFVNbVF3Sms?oc=5",
-   "tarih": "2026-12-15",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "93b42d745ffa6b19",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Haluk Bürümcekçi",
-   "baslik": "2027 asgari ücret zam beklentisi: %25-30 tahmin - Yeni Alanya",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZRlAxU0lCejNjemRlalZyMncwSlJzMFRyX3YwUG1lOGZGY1FQR09VRUd6Y2I5eHE5Z1BoR2J6d2tWSE5keDdGWng5YW1CWGNnV1dkNVhHd19XYXBSdVlhSFpoaWJwcFFZeS01cURHS0REUXk4QU9nbg?oc=5",
-   "tarih": "2026-12-15",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "3e0f16a56ae98a6e",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Haluk Bürümcekçi",
-   "baslik": "Faiz indirimi ne zaman başlayacak? Uzmanlar değerlendirdi - Ege Saati",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjdDeUJBNzNHZ0dXWURXZmNkNnZ2OXN1eF90ZENkMEMwTlN4THNSWWtFN2FvN21tQXJlQXNjUjlMVzdyQkRWRmZGOWh4bVBvZXVMLUdrMmZZU0tGbmxTakNDWHBKWGgtVXFQQnZ4RlNNd1gtcFItYzNTSTI4aEFSVzhyNVBjZFRjQTI5dQ?oc=5",
-   "tarih": "2026-12-10",
    "konular": [
     "faiz"
    ],
    "hisseler": [],
-   "anahtar": "3b49adc76544de9f",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Haluk Bürümcekçi",
-   "baslik": "Uzmanlar, Merkez Bankasının faiz kararını değerlendirdi - Çanakkale Biganın Sesi",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc3RhZm9KbjBPb3VxaGdNYzM3MGM2Q0h4MlRFV0dyMVpselBOS1RSdTNQbWpKTThET1BMdm8xeGx1NnVHai16aXZ2dVdsYTFmbXNSRW9GaE1pa3l3Tkh3eGxmSnFoTHN3cjFRSzdmM3pqQWRsbUhKV0F1SDQ3RC0tZy0yVjNnUnp2Y2p2UA?oc=5",
-   "tarih": "2026-12-10",
-   "konular": [
-    "faiz",
-    "banka_kredi"
-   ],
-   "hisseler": [],
-   "anahtar": "bbd6be2f98f4a4f8",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Haluk Bürümcekçi",
-   "baslik": "Merkez Bankası'nın faiz rotası nasıl olacak? Uzmanlardan 2027 öngörüsü - CNBC-e",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOME1vVTdDV1ZmVDZNUVJjTzRLMUNDT3dFTnJUcURxZlRsczJuSFpqUFB1bmRIT1ZwMG5TNXRDRDd5YmR3Mk5NdU5NNGthVm1JSDM1ZkFmSnFZckNROFNYbGJnVl9fWWpvYnVUdWJYaEY1bzY2UmVYN2hRVkQtUnQxY1hLR1J3d0k2bVhmbFhwNjhsMTc3SHFQcjZlNDdsY3dPc2dlamhLQmt6V3M?oc=5",
-   "tarih": "2026-12-10",
-   "konular": [
-    "faiz",
-    "banka_kredi"
-   ],
-   "hisseler": [],
-   "anahtar": "87b12fe8800e3842",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Haluk Bürümcekçi",
-   "baslik": "Ekonomist Haluk Bürümcekçi 2027 asgari ücret tahminini açıkladı - Gaziantep Time",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFAyNEYzMHpqTTZYRGY4bmhIaFNSa2YtdFBjUlo4R205Z0gyZHpCUEN3TEV0OUV5Y0x0RnBDWDBFal9TQXczU01VcElfN1RtTVg3V25PM2Zpd2tSd1VIeGlZMGRkNDJNeWtOM3BmekN3WW84dkRhaTV4NnBWYWU5Nmhub0M0WFBuQ3JlQ3F5WTRneVA5MC1jWlZqNWJGSVJrUXYyT3VnbkpDZG_SAbABQVVfeXFMUFZ4cjJ0UFp3a3dvRU1DZ0lFajRJbkc1TU1LcWkxNmRyQlo4dzZ2bUwwd1ZIZ3ZYVTFrYVU1eGVNSDdPZ2V5OFhrZ1plbzhycmpHbWI1OXpqZ25tMDJnZmVya3dMNGh3NjdlZ3M4UDNicnVnNFhPVF9CaUlrYUlJYXJqN0JjX28yRVVaU214a2JRaDVvWk1NVFFrUF96WkllOHk2cHRyZnZuRU9GeTJSNVg?oc=5",
-   "tarih": "2026-12-15",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "b953092f35203ee7",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Haluk Bürümcekçi",
-   "baslik": "Asgari ücret ve emekli maaşları için dikkat çeken tahmin: Ara zam da gelebilir - ABC Haber",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVUpzSTdZcVhSMnhGU0Ztd05tbmNYNHQ0T2VRZGw3SHBkMDhqSkVDYWxQSlhEOElWWTBvRzNoNi1KMTZGS3VYRTZuZEQ2Vi0wdERwanNINHNWVVN1N05RQThyNG5SbHFJbWdXdTVtMnZwNE5oaDA4aUk5T2V1Vmh3cW41Vy0tTzJiV3JSa0lhQm1ITU95N3pvd1hiclAzaFVOanhWc3MwWGx4eTVRdGVFa2d5OGd4UmJKQjNn?oc=5",
-   "tarih": "2026-12-15",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "092fc627bf760c75",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Selva Demiralp",
-   "baslik": "Küresel Perspektiften Sağlık Sistemine Bakış Semineri Düzenlendi - Türk Eczacıları Birliği",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ3R5NTU1NUxaOG1MNGhhV3F3Ym8telFaSm5COXd6SVU4R0tyRDRYRF96YWxNM040S1NxNXFWS0lSSUlYVkpkX280azctNkZscncwRVpCSzRrN2dlTnVOb0RvalF1UlcxQ2tpcE9CWmNZX3c1R3hqMndwZHZId1BrNllfY0ZZU2luYjVhdHN0UUV2Z0F3WEV4ZW9HekZQTEQzajVPdk1VTlNWWU5ISzVpQ3FzM3BxN0hFQmlCMThPb2U5NTFpeXF6VQ?oc=5",
-   "tarih": "2026-12-09",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "91600a8aec6e71ff",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Selva Bahar Baziki",
-   "baslik": "Ekonomistler TCMB'nin faiz kararını nasıl değerlendirdi? - Ekonomim",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjNGZEpLeWY3anh1ejdqY2RuWlFJM09RM3h1eXloeWxzTzUybnhlRDlkeDN2WFo4WXZjREtGellsTnBpRVdNNDhHdlBZRHp2RG1ncFU4djRuZWFWa29NdXZKeWZhRi1QajNzV0RXZk41VEJnY3c1cl9YY0Z5a19BcVhFZ2ROakg4dEd2NWdQUWJRSUZKQ0FwMnc0VTVscVoyMVZ3?oc=5",
-   "tarih": "2026-12-10",
-   "konular": [
-    "faiz",
-    "kur"
-   ],
-   "hisseler": [],
-   "anahtar": "d73283bc7f3d764c",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Selva Bahar Baziki",
-   "baslik": "TCMB frene bastı, Fitch büyümeyi %2,5’e indirdi: Borsa için kritik hafta - Investing.com Türkiye",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS1BFNldZUmNwR0NnZnl4OHo2ZlRudWV2SUZkam5McnZ1SVhlUXV1UkRHMUlGeFNrRDVZdWRTN0dSUTBTcGFfNDZ0a2JlRjBuZUVCOXB5MnZRcUREU3V6ZGQ0NHlHODVadDRubmhkWEx6SXpxTk5YeDdDMkwtU2lyZGhXaDBRakdHbEpjRVIxR3NmTjZvM2VnOFpJTVpRTzFkSUtEdGpTb0NTekRfLURkT1B3V0FBX0NH?oc=5",
-   "tarih": "2026-12-14",
-   "konular": [
-    "buyume"
-   ],
-   "hisseler": [],
-   "anahtar": "fd8d50f5eeb93a2d",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Selva Bahar Baziki",
-   "baslik": "TCMB faiz indirimlerine ne zaman başlayacak? Finans devleri beklentilerini açıkladı - İstanbul Ticaret Gazetesi",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYV9UZFJJY3Bpc191TjlzNkxDaHd3enI3Q05lNFVTVzhKcHBFSWtWSWRQSVoyVTIxOWVRdHg5c2ZodmZUTVJPcmRfR19QRlpZTzhWNm5LTmlKNnVVV2F4TVE4cTdmUV9zQVRwMjR0OVlsT25obUN2aTJYV2F0Q0s0OEhaQ0oxLUYyNzR4eDBUMHRZa0E0VHkzcXZJTE4tVDV1aEpPRmhyRzNYQ0tRbl82V2doOWRONXJ0Z0E?oc=5",
-   "tarih": "2026-12-10",
-   "konular": [
-    "faiz"
-   ],
-   "hisseler": [],
-   "anahtar": "d230d0d23c968229",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Selva Bahar Baziki",
-   "baslik": "Ekonomistler TCMB'nin kararını yorumladı! Faiz indirimi... - Hisse.net",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXFLQ2ZZSm1DQzFsb0RRM09HaDdBNGxsWE5Jc1JXaHJTb29oLTFodHU0RW9JT3lQZEgxYlp6RmhSaVV0T3AtajJQZk9PTDlsV1k0NUhpT3V6TlJNZ0pIcExWblV6V1lhRUF3eV8xSWVMMjlqWndaMnVhQkhnemg0cnM2d21Vd3RNcDdnbGNMMC1IdU94YjFtcFo3cTFPTzA4MWFsVzJoMDlxbHlm0gGyAUFVX3lxTE5EeUxkUDlfMmdOdFJjOWhfdmN4YUVoWWFrVFRtNk1BelpxY19aZ2tUampOMFZhUGlNRlF0azJoRU9TdWFhdlM4bVRseG1lT1RmZXluR2ZmRGI5QjdTSmFHSWxmM0xiMEV4X0lDMGpOc3h0WWhRd1ZwVnpxd2RsN3dyZ09oM1lFRGZ3N2otU1BZSUJKN3JnUUE3SDd3OTY3cXg5emMwQnEtSmJjZjk5djFPemc?oc=5",
-   "tarih": "2026-12-10",
-   "konular": [
-    "faiz",
-    "kur"
-   ],
-   "hisseler": [],
-   "anahtar": "966ff90e05ed4887",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Selva Bahar Baziki",
-   "baslik": "Ekonomistler TCMB Faiz Kararını Nasıl Değerlendirdi? - Haber Ege",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQm15VEczZUh4V0tmZ3JCX3c0Y0d4RmZIellmVl91THVoc2RsVVZySVAwX2FOZUYtaVF6UUxYdjlndlB4RjBRMzJoYUcyWExUcjRDaDlsNEtUUjNtUHRmQ2JtLVdfVUtSWkV3RXFyTmpUbEV5TlFocHdNckhzTTV5bWpJd05NOWNjYVdlWlZCdzY?oc=5",
-   "tarih": "2026-12-10",
-   "konular": [
-    "faiz",
-    "kur"
-   ],
-   "hisseler": [],
-   "anahtar": "bb05936177a7d469",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Şebnem Turhan (derleme)",
-   "baslik": "Ekonomik stres endeksi en yüksek seviyesinde! - Ekonomim",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYTctSXE4QjJ6SE9ScmpQNENTYkVTWm5Gemx0SmlfZUJKRTBndk5jaUJIaW05R0FlOVo0emtycGNqbzJQcGVITW9jLWV6cGlsemFrMkFBMVRJUkZHallDajNhZDBIV2pDTkZyUXNnOHZwWUlmQTZmTDZOV3ZzTGpyZWFQXy1PX084ZVdITmNodnNHOUo2WkE?oc=5",
-   "tarih": "2026-12-13",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "fcda517cda41a2d4",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Şebnem Turhan (derleme)",
-   "baslik": "Ekonomik stres 8 yılın zirvesine çıktı - Foreks.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZm5fd1JMSjVoZEl3bVdBNklOUHpFd0NNTEE0YkVrX0dkbGNDV2Zpb0Fzc01QVTJKYVRDMTZRRU5tYllXX20yUWhXVjQ5dXU3UndKSzRzYVZNYndQZ1FhY3Z0dm56UkQ4MHdlSHhJQ1VaNWg3dVFRUUNQNXdSNVZiNnR1UnRLRUdEY0tTRXNqNTI3b3FIcnNudEJYV25iZEtabEZCaVVDb3RkZ1B2WlprYzFoQnZDVWxVR3Zr?oc=5",
-   "tarih": "2026-12-14",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "58f6effaa458afe0",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Şebnem Turhan (derleme)",
-   "baslik": "Ticari kredi faizleri yeniden yüzde 40'ın üzerine çıktı - Ekonomim",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQV9aWkYyOGFqOTdPUmN1OHJzTjVWN211SmtNejM2dGdxZDNHYUJwWkFrc3JoTkFQelBETEstdG1qSUFMenlYT0R0eGN4eXRURWFqREpoVlVhZnVkdFVrM3BraWdmWWNmbFQyRHNVdjkxcndmUnQwdGhPRVRMMV9VamNGVGZrdnFhMTNsMUI3OHkzVmNJV0xQMk1tTjBfcDVtejE4?oc=5",
-   "tarih": "2026-12-09",
-   "konular": [
-    "faiz",
-    "banka_kredi",
-    "dis_denge"
-   ],
-   "hisseler": [],
-   "anahtar": "b10a411960b596dd",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Şebnem Turhan (derleme)",
-   "baslik": "Ekonomik stres endeksi 2018'den bu yana en yüksek seviyeye çıktı: Bireysel ve şirket borçları alarm veriyor - Herbir Emlak",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZHRuNHBtNGR1QklnM2NHcnJSN1N6UnJaY2R2SFR6d3E5XzMtbVBhT0ZhTTFFS2IyVVJFbWZVaXZYZmhobjNVaHo4NDM2UGcwMEppNWFmRlE4YlVTRHBVSzd3SnZlVmhpeWRMOWRTVWdMR2tMdDhYSkFfOWVlM1hGWjk5ajBwS1M1eGVGOTFFM1BBQnd1clUtTTIzRk5PMXhkWUlsRVVjNFVnMDhCN1Nyd05EbkFzeVJCQnpTNEMwRWJwS2VOcUpIOEp0eG9BRWk1NldGWGVHUlU?oc=5",
-   "tarih": "2026-12-14",
-   "konular": [
-    "maliye"
-   ],
-   "hisseler": [],
-   "anahtar": "9e2d1fd96ae9750a",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Şebnem Turhan (derleme)",
-   "baslik": "Temerrütler tahvil kapısını daraltıyor - Ekonomi Gazetesi",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWmJRam92TmhzUWNsM3R0V3p2UVlDTGpFTHJqd3lfU1B1ZkRfVWZvRG40aXdQUEN2Q2JnSlc4VHVxeHJLcVdDZTVKUnZ5elpvSEpLcFR5NlVmMjcyTENHc2ctODVOdTlUcFpndDJDUlN5Q1FQR3BDOEJONm15X1EzM2I0M2hvUVAzdGZUZQ?oc=5",
-   "tarih": "2026-12-09",
-   "konular": [
-    "kur"
-   ],
-   "hisseler": [],
-   "anahtar": "b6d9efd62fc82ef7",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Şebnem Turhan (derleme)",
-   "baslik": "TCMB'ye göre bir numaralı suçlu \"küresel piyasalar\" - Ekonomim",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTmgydkI3T0RvV2ZnMUp3UTlyTkt5Z1BQNThyal9KTEJZOFpDcnJORDBkYTF1WVV0TGc4UnpHcVhMcTdQdzctTmttWXdRMS1BTVhoUklqUzh2VkFIbUF1cUFxOVFLQ2lpQU4xZ2pYbVEtR3JSZHF5SnlERWd6U3hxWmRQRlNIWV92MjJVZ3VzUjRwcTEtcnpRcEY3Zw?oc=5",
-   "tarih": "2026-12-10",
-   "konular": [],
-   "hisseler": [],
-   "anahtar": "d2c9d77b833d8c92",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Şebnem Turhan (derleme)",
-   "baslik": "Bankaların risk maliyeti artışında alarm sinyalleri - Ekonomim",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ1g1UzBGWElaYlZuME5iWU12bXlZWVRINkhwODN3S0hQeE1PVUlJa0NNMXJ5S2t6QjluVHFnZG1TUWJYOXpxRGRJbDk4T1RKQUctRnp1dy1TWVJueHZaUkZDQ3k4aVVMWkpfVHF2MW1pejByOWxpZHZBbXN3ZjFOVUluMzZ1eFVnRGNCZFl5WXpHMmMtVTdkWkUyU1Byd3c?oc=5",
-   "tarih": "2026-12-14",
-   "konular": [
-    "banka_kredi"
-   ],
-   "hisseler": [],
-   "anahtar": "e8ab2e5b349aabd6",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Ekonomist anketleri",
-   "baslik": "Merkez Bankası yılın son faiz kararını yarın açıklayacak - Ekonomi Haberleri - A Para",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORG1COWYyWlNIcnVUb0JqWllTZjZocFIySVZEdnFCTVVnU0pKa250cGx2LTM4aDJBck45RkdYeklpcVBXZ1RlX0V0NEVURE1tclNYMWdKUVRjWXhmUllCNklaVmN2WTVDNzdQRFhEOVNETG5xSWhDREFxOWpxMWxTWlJCSFpna2MtZlBtOEpWaEd1dkpSU1RkRmpLY1Z6dExveEE?oc=5",
-   "tarih": "2026-12-09",
-   "konular": [
-    "faiz",
-    "banka_kredi"
-   ],
-   "hisseler": [],
-   "anahtar": "f0f586e7b72e2035",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Ekonomist anketleri",
-   "baslik": "Piyasanın yıl sonu enflasyon beklentisi gerilese de OVP'nin üstünde - Bloomberght",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYl9LQlZmVXBBS0dRZkE2MkMtbTNsZlMwU2dWNjhIcFUyN0YyejFrWVRzV2txYm1tNGNiYkJDOThBRW9waE1XRUVHX0dlX2x2OC02YnlObU04SkxkbUlhVGlZMDNDUUtibEN4Ylh3TkJDTFZNX2RZcEZaM3VOWnMweA?oc=5",
-   "tarih": "2026-12-11",
-   "konular": [
-    "enflasyon"
-   ],
-   "hisseler": [],
-   "anahtar": "3dada921cc6a9229",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Ekonomist anketleri",
-   "baslik": "Merkez Bankası anketi açıklandı: Yıl sonu enflasyon beklentisi geriledi! - Haber 7",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd19lNktsV3ppZEFLSS1yUzh5SkRPYk8zaWlEVHR6cWlBT1VwTV8xbk5ZZnNUaGNjOTBYMURoOER5eG5XZXpUZ0NHUFpQSUprRFhqa3p2SWpCcWpjWWVpc1JNUDFPTHFvcVU2Y3pPYXhSLXctVmYyV2lNZllULTRXNWtjX2U1RnozWHFpcnFFemtsRmFzZEIyRVFmLVpmQlJ0TnN2TW10NUdudzBsU2lWRzNGZGFFZERreWpV0gG-AUFVX3lxTE00ckdqVG1uU2FFOC1odkhPcHVCU3lILVMtY2xqMzdYTWJ0Zzh4Unhnc184aDhhclVQR0xYN0FQUUZNTUdQUTc1RW90OU9YTW0yaDVaUG55cVJGYUlMWTVqaFlxUDhjLVpsYW5OUm1QUDVPdlFkalFldVYtY2Rzb1AtTE1aSjlkUFBBN21RQmdQelBVbHRfOFZyanMya3NFSVVHbHF1R1pBeGx6ZW54VWtWQjVKQ1R3dWRRWHRTZEE?oc=5",
-   "tarih": "2026-12-11",
-   "konular": [
-    "enflasyon",
-    "banka_kredi"
-   ],
-   "hisseler": [],
-   "anahtar": "8a2111c2e380ebc8",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Ekonomist anketleri",
-   "baslik": "Küresel piyasalar Fed'in faiz artırımlarını sürdüreceği beklentisi ve yapay zeka endişeleriyle negatif seyrediyor - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNLWJZallWTmJ1a0pkREJKVENlejJEak96OWRhMG81TWJ4aFZmS3Zwdm5rcnZjY1VoYzcxMHU0NWwxX1lKcDBGYWFqeDBTTTdHNUFudm5tLVhseWZmQW94ZnhzVm9MSjhjRElWSFR1Q2duTUlLS3lLb1laWGVtWDRCeUVONVI0dWlLeEI3YVBZR0NYWWktSFNHNE9DZWJOdGhvX1ZOdWFXSk9JLTdfbjlrREFTRGMwWkpzVHREdkxJNjNUdUNyV0Y4ZWwyZDROOFJMSWJGbW8wYVBhclo0WjRZaV9zNTE3cjJ5?oc=5",
-   "tarih": "2026-12-11",
-   "konular": [
-    "faiz"
-   ],
-   "hisseler": [],
-   "anahtar": "b83aeb134a4e7575",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Ekonomist anketleri",
-   "baslik": "Merkez Bankası enflasyon anketini yayımladı! Yıl sonu beklentisi yüzde 29,93’e indi - A Haber",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaVB0Qnc2MmlMM1VBV2JaZjZqQ3FJQ0h2VzlHWnE2WldBWUJrMXo3ZGlDUHB4MENULTdWZWhsLUtOZG93N0NoTFVScVZvVHZDNDVNeHUxVGR3REsyZ3FzckhvTVQ5SGx5blkwMFFxZ3pwSWNxaF9zOTMzT3dBaVNhZjVJU0xLR2pnSHVfeDZWVURhNVlmNThNZDVHemlmTmZ0eHppZVlITl9aNG1hRFE?oc=5",
-   "tarih": "2026-12-11",
-   "konular": [
-    "enflasyon",
-    "banka_kredi"
-   ],
-   "hisseler": [],
-   "anahtar": "57e7935998ba512e",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Ekonomist anketleri",
-   "baslik": "Merkez Bankası ne zaman faiz indirecek? Üç anketten benzer sonuç çıktı - Dünya Gazetesi",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON0hiMHpkS1NuTlZ4OEViazVIaGR4YThWVVVnNzh2MWRDQXdFMDY2d3lpbWNwMVZ2Y1M3amhWalpTbTZ6dzFLT2lJcEZwQ3pHWWx6S3JNeUw2TmNJLWV1dkhNMk9lZzV4cUpMVkRXRW5MWS1uZkI5dlZmd05MS0NFSW4wRURDeHktUjk1Ukx0MnNKY29BUm04c2VUMVhlNTVkbTNwb1Fn?oc=5",
-   "tarih": "2026-12-09",
-   "konular": [
-    "faiz",
-    "banka_kredi"
-   ],
-   "hisseler": [],
-   "anahtar": "342de4ddba226356",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Ekonomist anketleri",
-   "baslik": "Piyasanın yıl sonu enflasyon beklentisi düştü - Habertürk",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYTl1YXRGWmJ4UzhxdS1lSTJzaW40R3o2eGx4NWZmazEycklIbmhwVzBuajIzbTF6SHg1dlRUcHlDbG1qMFhWd2trbk9YSUVtb05UYWpOSDJpVERyRXhyalhHODlUeGRxSFBFUGlRRWhTNEt2bG1Qb3NSb1JhanZaeU9BbDJiY2lLbnZ1bTNQUEM?oc=5",
-   "tarih": "2026-12-11",
-   "konular": [
-    "enflasyon"
-   ],
-   "hisseler": [],
-   "anahtar": "ed4c49be78abc4b4",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Ekonomist anketleri",
-   "baslik": "Merkez Bankası'nın anketinde dikkat çeken tahmin: Dolar ne kadar olacak? - Cumhuriyet",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMnJpeUEtc1I1OVgwdDBUNWx6d3VaSDVuaURLbXhnb2stdUFKNnpDeFliR1BKcmItX21IN1ZOZkFqY19ZcldZVTZ5UVJIX09RZEF3YS11Z2EtOHRNaGd0ckdXem43al9hX1pKalZCTlJXaEZiQnVWMDgzZVJja1JyWGRtbUZ3X2pKY3gwRVJBVmZtaU9KSnVEUmZBM1dVbDlIaE5vcnFzdk91LTBpSDdQcUlnYmRwU00?oc=5",
-   "tarih": "2026-12-11",
-   "konular": [
-    "kur",
-    "banka_kredi"
-   ],
-   "hisseler": [],
-   "anahtar": "2cbc8639e0fdaf1f",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "06818d9765454d19",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "Google News",
@@ -2241,62 +1170,416 @@
    "teyit": "ikincil",
    "ekonomist": "Ekonomist anketleri",
    "baslik": "Yıl sonu enflasyon beklentisi yüzde 29,93'e geriledi, 12 ay sonrası için yükseldi - Forbes Türkiye",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbzZ1aW1GUVh6ZlJKVUJfSE9PMEhIc3NybFpoOE80a3l0Ui1wdEhZenBtdzFLaVNnM1lqd0NQMnVSYXF5bGdnX05vODVBUkw5Uzc3b243OVdTVFRZd3FCTFYtUHZhbVlXa0ZXNXhfenN1Uk5rTHJEZXpza3FCQjFIVXd1WVpEbzRlYjB6cnlCcnFPdTJ6ZnNuOWluY01NLXBzY2lOZHBWV1lTYVRXREdXWS1qT2E?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclRCcTBoTkJ1YUhjT1dBSFdQc3oxMjBmcmpwVkxETWZYOXZ1TzVfajI4Y0MySDk4QnRudGQ2dVhNNUR3VnZYMjlLTk15TnRnenpjX2gwa1hQZ1AxQXZxU19sZzM5TXNkQUk5cHoyOTVUN09aZXY4Y2duVmhnN0dYLWNwdy1uTGh6SjdTSk9ja1hSZE5SU3BJV0pWdWhQN2d1YzRlLWEyQTVENk00bmZvd1lpSk5fZw?oc=5",
    "tarih": "2026-12-11",
    "konular": [
     "enflasyon"
    ],
    "hisseler": [],
-   "anahtar": "2f771ee046fbddde",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "4f8717d764c78a43",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "Google News",
    "katman": "ekonomist_haber",
    "teyit": "ikincil",
    "ekonomist": "Ekonomist anketleri",
-   "baslik": "TCMB anketi: Piyasanın yıl sonu enflasyon tahmini geriledi, dolar beklentisi yükseldi - BirGün Gazetesi",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR1NpeDctNDh1Rm1FSnZpZEtwTGtObVM0MDc2dmNlelg3bEZhV2FiVE1OREd2dHM3bFVqajVqYVZJc0xUS1Fla212Wk5ib2NpTjZyLWNSOS1JM2ZoNlpRRV9kMURCQ01oN3U4TFJaVW5xbjlYSWQ4bDdhVm9JTm1mcHhMQ3hVWHYzQTRxcHJkQlBqcXluSDVVb1ZrNHVpbTZURjM2bmlkSVVHdHpBRWlwcEJXNmQ4SGUzdFlz?oc=5",
-   "tarih": "2026-12-11",
+   "baslik": "Gözler Merkez Bankası'nda. Ekonomistler ne bekliyor? - NTV Haber",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQUFGYW5QYnpkWWZ2Z0JyU29abFhmc0p6VksyY21sR3FDSGdTV21FTlloZXc4RWtZaURkNmhuSHMwd3N0QkJRMGdKcF8zaGJ1YzNBcG0zbk5nWWR0R0hGR2xXMEVHTkRLM1VsaW5fN1h5YTk2amJKMk9kemxLeElFQk9DTDdvOFZPWFhxMl9ldlh3eS1Ic2hRd0J2TGpMQW44OHh6THRn?oc=5",
+   "tarih": "2026-12-10",
    "konular": [
-    "enflasyon",
-    "kur"
-   ],
-   "hisseler": [],
-   "anahtar": "a45284199f112418",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
-  },
-  {
-   "kaynak": "Google News",
-   "katman": "ekonomist_haber",
-   "teyit": "ikincil",
-   "ekonomist": "Ekonomist anketleri",
-   "baslik": "Merkez Bankası anketi: Enflasyon düştü, dolar beklentisi yükseldi - Manşet Haber",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa2FqSXRUSmxuR2kyY0dMSkFlZU9FdlJQTkdaSWVFZEFJTjdqdnNjRHZCS3BNUFpXVkFXZk5HSTRQLUhBQl9oNmpveGFkdENwVXBJdzU1ZHRvWlJ3WjFXeERJT1pQU050WHIzY1JWY0xJeVlLV1N0QmZ6dlNKSy1zWEo5NVMwN2xVMlBxV3NONGtjNTRUOHdhUHpSVQ?oc=5",
-   "tarih": "2026-12-11",
-   "konular": [
-    "enflasyon",
     "kur",
     "banka_kredi"
    ],
    "hisseler": [],
-   "anahtar": "9143192c91b35b1f",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "23e12a05baf4e94a",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   },
   {
    "kaynak": "Google News",
    "katman": "ekonomist_haber",
    "teyit": "ikincil",
    "ekonomist": "Ekonomist anketleri",
-   "baslik": "Piyasanın enflasyon beklentisi geriledi - Bigpara",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVzJsTEl3M1JZSkNXa1E0RDgtTHZMekZNVU9BUnREZnkwMGtUcDJ6bHVsREtpNXpZc0tvUG9CTVhMMkFxTjYybGpHUUNRWXVieDR1cnNwZ0llWUp2S2c3bWJzNVhPRlVIUFU1X3ducFczVUdsUUdKUEVfbW9LTjE5YmlMTXpFejdPSVppakp6bDVOd2VqUTlra2xxemJGWnJXUkFaOXp2M3M0N0pDRlNybw?oc=5",
-   "tarih": "2026-12-12",
+   "baslik": "Reuters anketi: 34 ekonomist BOE’den faiz artışı bekliyor - Paratic Haber",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcF83eGtqRnJ0MHpYUjZveTRzajZrOHVlWWM0aUpiYUNxVzVaNEljbm5DbmdfaTh4SnRKUG5RX09oY2lEQm9QcHQyWjJIWTV6VzNMTGdqaV9sMzdMc3lKMGJuSUFkbVQwQThMc0JBOUVLTHVucGgtOTZVaEI5elQ5ejJn?oc=5",
+   "tarih": "2026-12-11",
    "konular": [
-    "enflasyon"
+    "faiz"
    ],
    "hisseler": [],
-   "anahtar": "76d2eb526cb2f35b",
-   "ilk_gorulme_utc": "2026-12-16T06:54"
+   "anahtar": "2f9d5881956672d5",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "dusunce_haber",
+   "teyit": "ikincil",
+   "ekonomist": "TÜSİAD",
+   "baslik": "TÜSİAD’ın 2027 raporu: Türkiye’nin stratejik önemi artıyor, ekonomik kırılganlıkları sürüyor - Habere Güven",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaVpKRC1rNTNKRF9rWDBKS2NzYjlOcGp0RFNLZzdCWjl0NnBicVpPSV9Ob0MtcDM3LVRYcHEyUVVWWDkwbk5MbnVrMEZoclhKTGhmQ3AySGx0cUlrU0FkemctWnRMR2xZaFdnajFXNzF6ejZ1bEpmUmNjaENWTlFrMXB6QjBTWUJTb0JUSURnel9XaklhMEpDaEZoYnRHM1lESF9fN0JIMlYycnJRdENWZ0NtZnktQXM?oc=5",
+   "tarih": "2026-12-12",
+   "konular": [
+    "faiz"
+   ],
+   "hisseler": [],
+   "anahtar": "83d812d61e2ad6f7",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "dusunce_haber",
+   "teyit": "ikincil",
+   "ekonomist": "TÜSİAD",
+   "baslik": "TÜSİAD raporu: Türkiye için 2027'nin en olası senaryosu “tedrici aşınma” - Gazeteciler Platformu",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN3BmU1JfRGM2NnpuWnZkckVET0ppVEdaXzluUURTWUl6MEQwN1YtOW1ZSkZhcVNhVWNLdUhZWEtPWWdyNlNXQ0FqYXU0RGFHMXVIQU40a3RpOUxweEpVZFNUS21zZ1dTY1VIWk1LZWRYSk5maldGTWM4dEYyX3RaQWNwTzB5amJKY2dNaG1TOVJ5emZRU3hKZDY2RDhjS1VCMEhWeTdJd1FySnBTWFFrTWJyYnYtMzZ0eTNhZWxB?oc=5",
+   "tarih": "2026-12-15",
+   "konular": [],
+   "hisseler": [],
+   "anahtar": "dd8c1e7044df2ec4",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "dusunce_haber",
+   "teyit": "ikincil",
+   "ekonomist": "TÜSİAD",
+   "baslik": "TÜSİAD’dan İhracatçıya Geçici Destek Çağrısı: Tek Haneli Enflasyona Kadar - RayHaber",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNmlWWldHRzZoRlJESTdtNng2NjYtZjZpMk9KYThxTml1THdaQVlQWmNvSWdQaE51VG82cHVtQ3VVVVVJd24wNExWaUMzaFBIMERQeVRQRzdJQ2NlcmJGUTVDY05lWXZVUWFTRnoxaDNfb3otSmxtRTFVY3Z6THVkNHZQc1RCWWZ0Q3lyRmMzYzFHUkYxcjZvYw?oc=5",
+   "tarih": "2026-12-10",
+   "konular": [
+    "enflasyon",
+    "dis_denge"
+   ],
+   "hisseler": [],
+   "anahtar": "72d62889b529a900",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "dusunce_haber",
+   "teyit": "ikincil",
+   "ekonomist": "TÜSİAD",
+   "baslik": "Doğal Gaz Faturalarında Kademe İtirazı: Sayaç Okuma Dönemi Neden Önemli? - RayHaber",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2UtUkozWEpXOVo5OHNYRUZPcXNhcXpYdWttdEhwNDJVUlFiQ2REV1g2XzZ6ZnRKQ2Q2aDNPOV9ZTzRqdFRIOWhNTHJzTlpUT0xYQ0gtd291NGJmMkpFa2d5b2lwVF9yWVJnNG5UZFVaeHA3d18xam9GSk4yZExrc05zc1RMWW9uYnZ4TVhlYUt0ZTFx?oc=5",
+   "tarih": "2026-12-10",
+   "konular": [],
+   "hisseler": [],
+   "anahtar": "d2cd10970845944c",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "uluslararasi_haber",
+   "teyit": "ikincil",
+   "ekonomist": "IMF",
+   "baslik": "IMF'den Fed'in faiz artırımına destek - Bloomberght",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16Rndlc1VIUV9PRVJzSWFaU0ZNT3lMeEdweWMzTnBnbGZWdHFGTGhxZnV3QW1NTE9JRi1EVEMzWXZZMWtqd2NuZlFpOWhFdnNHOXNlMEtMTDVHcTZvX3VjWVR0Uk9CT1pPQ1Y5OVdSdm52RG4td2hCZktzNkxZdw?oc=5",
+   "tarih": "2026-12-10",
+   "konular": [
+    "faiz"
+   ],
+   "hisseler": [],
+   "anahtar": "8935e81c0fe2cc97",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "uluslararasi_haber",
+   "teyit": "ikincil",
+   "ekonomist": "IMF",
+   "baslik": "2026'da müslüman dünyasının en büyük 10 ekonomisi belli oldu! İşte Türkiye'nin yeri - Ekonomim",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWmFRbkxUeENMS21CcVF5bGVraUN2aHo0N1NBRGp6MHpTUzdpclliN0F2QTNFcG5DdHhkSEZLN1QtMXl4WDRHY2wxbVRGTWRkLUdrQlpESFVYMnplT1p0U3YyWlhtMXZoaFY0UXlxakxwT2Z4NmVMYVV5aExISm5nR2dNLUNlSlctLUpSS2JfQ3RFbjNJT2NJdFNhaUp3ak9pM3ZpRm9aYXFKSHNFTHcyRGFTb2liTDNMNUpxelJ5dldSMHR6NUtXZDJXS0dIZ2RHaEpVbQ?oc=5",
+   "tarih": "2026-12-14",
+   "konular": [],
+   "hisseler": [],
+   "anahtar": "3dbecdd84326997f",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "uluslararasi_haber",
+   "teyit": "ikincil",
+   "ekonomist": "IMF",
+   "baslik": "2026’da Dünyanın En Büyük 20 Ekonomisi Listesinde Türkiye - etvturkiye.com",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUGU2Ry1CZVB4LUlXS2VuYjdCbUIwN1daMkY4QkM2dWlZbkNIQ1dYMWIyVDJ1UU9LaWdpQUJiUWxNT3JuQjBBVi1mYURsaml0b2ZIOHJzWHdsMFBkVS02a2Jjb2tnOTh1WjE0MDlJY3ZmSE0xdl9TX1MzZ01VOHFSckI0eW8zdjhGYUllSG5n?oc=5",
+   "tarih": "2026-12-12",
+   "konular": [],
+   "hisseler": [],
+   "anahtar": "2f4aac71a71bdf3e",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "uluslararasi_haber",
+   "teyit": "ikincil",
+   "ekonomist": "IMF",
+   "baslik": "Milei adım adım... 91 yıllık sistem gitti - Odatv",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa2swbkNoTHJKajhHWjFJUEJnenZkc0VSQ0VFSmZKZDlodVRaSVozX1Z3RWVvQ3RNY0thNkF6UWhieHR5Q09ic21WcEpRTFNOSjl5U2ViX05uVm5hcTRjckp4OXRvbkR3bFNsXzhHLUVFeWd6bnlIc3E4clZmdTBRVGdCcy1KRHNZZWZqdXduUXVjR2Npb0J2Um1sdw?oc=5",
+   "tarih": "2026-12-11",
+   "konular": [],
+   "hisseler": [],
+   "anahtar": "aa67640f892f5992",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "uluslararasi_haber",
+   "teyit": "ikincil",
+   "ekonomist": "IMF",
+   "baslik": "IMF'den Fed'e Faiz Artırımı Desteği: Küresel Ekonomiye Etkileri - Finans Hattı",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfSFZqYVFGZVI5TDBXbV9ld0MtMkxGY2tPTzdob0xHUzZrWGdVRVhXOFRpbHFjVHhnaXBtbVM5R3NoQzI5dnYzeDN1V3VUSHN3U2U2QVJvUnFyMEwyanR5aENkTWtuQ0g3dmNnWTlJWnZHZkVtTlUwSzI4WXZnQQ?oc=5",
+   "tarih": "2026-12-10",
+   "konular": [
+    "faiz"
+   ],
+   "hisseler": [],
+   "anahtar": "9eae541a83fada0e",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "uluslararasi_haber",
+   "teyit": "ikincil",
+   "ekonomist": "IMF",
+   "baslik": "Hazine ve Maliye Bakanı Mehmet Şimşek, Turkuvaz Medya’nın düzenlediği Para Sohbetleri’nde 2027 ekonomi gündemini açıkladı - Para Dergi",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYVd4VjhQa2xpQnBIZml3RmFtUnN3NlFJTW1pSjF6bXdjYldyRUNFZmI1blF5UGdDcGZxeWVZbGI5WFYwLWgyVjJFc2NYSkRSU25mZmdfclpzRUxNa2R4SWFrcW1LZzJsZFVoY1djZ1FBOFVGcDFHaEhvOTREYjIyWE51VTk4eTlXV2ZmemdiTHpMMVVRbG94WWJHamZ1Wmw0a0RSbTEteDVhWGczYldWLVVHMHd0aWEycXp3TGdPczR0bS1FLXJGaWN6TFVyWjZGeU5NQ0RIWkJnSFRPaklYZW13T1NSeURwVVhKcmhLRXRjOWlrb0dyOEtXbw?oc=5",
+   "tarih": "2026-12-11",
+   "konular": [
+    "kur"
+   ],
+   "hisseler": [],
+   "anahtar": "27653170a6cc18b9",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "uluslararasi_haber",
+   "teyit": "ikincil",
+   "ekonomist": "IMF",
+   "baslik": "Hayat Pahalılığının Faturası Vatandaşın Sırtında - Analiz Gazetesi",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbUR5QmVSSExLaTlmdWxJR1M3OGxLSWcxdjhJZjloaGloWmdBLVNfRU1rU0tBeDB5TlIzNTZ2R3JYUlFWeVM2SkZiRkYyS2dPOFJCdDVDdE9lZlkzU3gzMU5mMWJJVzNyZkxET1g4TGR1dHl0SE4xQ3VGMVlUd0VBSzFQVG5sTlkya1VNbk84bmxELVpxbFR0dWRB?oc=5",
+   "tarih": "2026-12-13",
+   "konular": [],
+   "hisseler": [],
+   "anahtar": "a2ac704e1ce1312d",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "uluslararasi_haber",
+   "teyit": "ikincil",
+   "ekonomist": "IMF",
+   "baslik": "IMF'den Fed'e faiz mesajı: Sıkılaşma politikasını destekliyoruz - Ekonomim",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY25UWkRIZ0swTG5Wa082S0wwWUlUYTFudkFwTGVGbG81R1YzYk53Q3M2dWYzOVZwRjZfcV9fNEYxYU56UnZQTC1ySjQweFFTQldLcU41ZlZFT2VYXzU1NVl6amZFM21DWUlYa2xJS2hHWG91SGlZRzlTd0Y2d1YwMmNTcDlLUlp2dEVrUHpHak9iZ1Z4cEdhQmRTbW0tOG1hWDFtR0pIZklvQmM?oc=5",
+   "tarih": "2026-12-10",
+   "konular": [
+    "faiz"
+   ],
+   "hisseler": [],
+   "anahtar": "0047f4315ef12753",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "uluslararasi_haber",
+   "teyit": "ikincil",
+   "ekonomist": "IMF",
+   "baslik": "Türkiye Cumhuriyet Merkez Bankası politika faizini yüzde 36'da sabit bıraktı - Patronlar Dünyası",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWEY5eXpwdmlzS0x3RVNlWXRpZEtzT3E4VHFxYWRfbDBEVnVKa1FBcHNXVmRMTHNWWVExa2ZqdXc4SnhOZlplajNPRFBZQ19xa051N0RXcWNGMU92c2h5Si1KUW5ocTdTMi1pT2duUzJId0hnRWNzYzBQSlFxTE84UWZjanJycnhXWlpyWFdJM3R1UGlvaE41S0paREFpZHp4V3N4UkkxeUlFX05i?oc=5",
+   "tarih": "2026-12-10",
+   "konular": [
+    "faiz",
+    "banka_kredi"
+   ],
+   "hisseler": [],
+   "anahtar": "fdf4451ab64822b0",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "uluslararasi_haber",
+   "teyit": "ikincil",
+   "ekonomist": "IMF",
+   "baslik": "Bloomberg açıkladı: 2027’de küresel ekonomiyi bekleyen 8 büyük risk - Velev",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVVR4WDNpcUVVVnFsNkJqd25JSWwzZTg5d0NUNk9lU0kzam5LS1gyV3I4cFREQ21welU2NzFPSFlhVkpTLURmbFVNM3o4TnFTVG81R1d2elhENC1qRGRYZ00tSVRtTnkzWjBycGxVOWs0UDNMZXJjcnltdXYtcWhyMjBTbkIzMlV1eGpkb0dvNHNTczZfVlF4YjFn?oc=5",
+   "tarih": "2026-12-14",
+   "konular": [],
+   "hisseler": [],
+   "anahtar": "465d61e7948b602c",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "uluslararasi_haber",
+   "teyit": "ikincil",
+   "ekonomist": "IMF",
+   "baslik": "Programa ince ayar - Yeni Şafak",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CazBIOFdjbjB1bzk2NlR6RlZjTU9HTndNR0RPWE5VS0l5cVBkeWhTRW0wZ0kzcy1EcFVPNVY5N3VtbmJ6Rlc1Ul9LRWtvQktydWRvbXJvVW14QnI1cHRfeEMySVFYSnNYLVE?oc=5",
+   "tarih": "2026-12-15",
+   "konular": [],
+   "hisseler": [],
+   "anahtar": "2ecc07c2b79b92d3",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "uluslararasi_haber",
+   "teyit": "ikincil",
+   "ekonomist": "IMF",
+   "baslik": "IMF, Fed’in 25 Baz Puanlık Faiz Artırımını Destekledi - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBlUVJ2LWhjUDIyd3FqM252TWViYTJYRHRJU0t6clBoUXFtbXhHYjdtbHNiTlMzd1NUdGhJ?oc=5",
+   "tarih": "2026-12-10",
+   "konular": [
+    "faiz"
+   ],
+   "hisseler": [],
+   "anahtar": "3136cea7dad75846",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "mikro_haber",
+   "teyit": "ikincil",
+   "ekonomist": "İSO PMI",
+   "baslik": "ANALİZ: Manşete bakmayın, sanayi üretimi durma noktasında - Para Analiz",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb21ncU5PaG5MOHlCenVvLThYVkt6NnFjMlBXNGEzYWIwbjBpUFkzUl8teWRTNGpGZXhad0s5QWNzbVd0ZGJtQ1Y2RUk3eFhtamFmMWpfeXFZRnBNOFpSR2ViNzFWZzk5NDdoaWxUVzBuODNNaHJtNmp6X0tJZE9SX1p5RXFNR05WN2ZENkR3UG0?oc=5",
+   "tarih": "2026-12-12",
+   "konular": [],
+   "hisseler": [],
+   "anahtar": "359d17e971a57fb9",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "mikro_haber",
+   "teyit": "ikincil",
+   "ekonomist": "İSO PMI",
+   "baslik": "Bakan Kacır'dan ekim ayı sanayi üretimi ve yüksek teknoloji açıklaması - Yorumla",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWdMa2JtY3RVQzJYOEl6bHRxck5kVkxRWjhReWR6M2RmTWlvaXUteGlObm1JSURWNW5qYlRZSTYzOEpSaDQwTTd0OWg5WVFELTVXVDlUWmZUbU5ZR0cyR2NhYWxJbDdiX19FSWdKZ0JoeUI0VUVnSzczMVE1SjFVREZTOGlxMHEzcWZ3eW1VOW92VzU4dlgxeXRZOER0THRWNlVqTWRYSEZJaHFhbW9LSXdTQVlyQQ?oc=5",
+   "tarih": "2026-12-10",
+   "konular": [],
+   "hisseler": [],
+   "anahtar": "8d5774c77bba82b5",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "mikro_haber",
+   "teyit": "ikincil",
+   "ekonomist": "ODMD",
+   "baslik": "Lüks otomobil pazarı da daralmadan nasibini aldı: E segmentinde yüzde 32,4 düşüş - Yeni Birlik",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUHFvUXowTGFmeE5MTHBraldhOHhJZzd1OWlrWE5aTS1fd0hEU3g2U3kyUFNCd3BrM2NnY0lybXA2YTRUOHgtcERNeXNIZHZhYzN0ZWRLUXFVaVhmMDQtNlpySGlCN3VPcE5peHhYNnBoU2NFQkhrTkF6OWE5RTlSaVdUZzFwaVpZZEJoNnNfamplSUNOTXlpdHpIOUpFZlM5MllGdWVKeHAtRjZRMHBHNGlqVlUwOXJFV25GWk54YXpzdw?oc=5",
+   "tarih": "2026-12-15",
+   "konular": [],
+   "hisseler": [],
+   "anahtar": "2aa1f3be3cc4a64c",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "mikro_haber",
+   "teyit": "ikincil",
+   "ekonomist": "ODMD",
+   "baslik": "Manuel vitesli otomobil satışlarında şaşırtan rakam - Kesin Karar",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeFNDVHhGQnpZMjdWZlJHWFd4VzZuaU5aUnBpaG9EOWYyRFNTS0hUR0FVaFNFb0F5ckZha1ZhNVBET3FkN3p5YmdCb2luSUNDRDBicWhZVnhFcUdsQWJJcnY0cjlEWTVtMmJ4UkZMdGtGTy1rUk5jNjhRTy0wT2dobGlBNDVjQW_SAYwBQVVfeXFMTjFrcDk5ODJvTEdlTi0yTzJ0LXZnU181NXc3ME1CUlZWOE16WHBGOGk1ZXBGMVo4SnBSX2ljeV83ZWJ5UEpyTGNZa2UyZVc5Vkw2UDU0dUp4QlNJQnZQdXJGOE1aTlVqeUdhMDNYOG9wOHhMVkNnbFhDVmJ4WXljMTZMTF9xUmIyZUJqTEE?oc=5",
+   "tarih": "2026-12-09",
+   "konular": [],
+   "hisseler": [],
+   "anahtar": "e93bcfe1d7a32854",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "mikro_haber",
+   "teyit": "ikincil",
+   "ekonomist": "ODMD",
+   "baslik": "Türkiye otomatik vites seviyor: Pazar payı yüzde 98'i aştı - Ensonhaber",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWEpBTFBoYVJpY0RacjByc3VJbVBDQTlmWUR5eVBYdUZEQ2xkWFpjbDQ0bmtSYS1ZTzlaemFpVGRUUDBWX3BCNmkyWnB4RUs1WVp5dUlLc01wMkEzRE5kRzQyTlV4Y1pIbW1jeDliTldSZnFKeW9CZHZSWGpvdGRaQVQ4NmZsSG5wSFlQSXBNbnNrWW5GRFBF?oc=5",
+   "tarih": "2026-12-11",
+   "konular": [],
+   "hisseler": [],
+   "anahtar": "53d84c14bdd79a5c",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "mikro_haber",
+   "teyit": "ikincil",
+   "ekonomist": "ODMD",
+   "baslik": "Türkiye'de kasımda 128 bin 723 yeni taşıt kaydedildi, devirler 817 bin 813 oldu - Yeniçağ Gazetesi",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR3VTalJtX292SlRiaTFvc1RLbnNpSUFmWnFhejZNYWd6T3BiNXVMSDZ4Qy1iazdEQlk0cmJ1bGxCa3RnbE16NU5HajBQNXNOMVludmc5aUVjNzNwOHNDLWhjYVhHeWJGajhrbVBWZzBWeDlvT3FpX3dMMjgxcmdxNDVxcVZ0eFdtWEE4WldlY0ZJdE93NTFvZjhOT2hSQjA3RFIzalU0ellwdW1GYnlENHdCeFF1VHctUDU0Ui1ISQ?oc=5",
+   "tarih": "2026-12-15",
+   "konular": [],
+   "hisseler": [],
+   "anahtar": "43883fa32810389f",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "mikro_haber",
+   "teyit": "ikincil",
+   "ekonomist": "ODMD",
+   "baslik": "Türkiye'de 11 ayda kaç elektrikli otomobil satıldı? İşte 2026 ODMD verileri - Yeni Birlik",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMG1IdTliT0FOU0MzUllNMkhjZXhoOUpZR1RyMllZXzh6aWFwb2Z2UGFhLTRtQ2k1RXlBTUZUOEhxSHdyZk52UVdmazgtTDFxUDcyYXlfdWVwcDVFaTB3LXREV0hxeHJuUDZGcWtfLUdtWnJtM21ZSGRjNDVhYm9laWtPSkJrWkVuQ09OLTFaUlNjT3RrSEFESzV5bnhqUGZzUDd3T0xKdVc5SVd2Q2psMmhwTHRHV1Jtd1g0?oc=5",
+   "tarih": "2026-12-10",
+   "konular": [],
+   "hisseler": [],
+   "anahtar": "14bf4349e3ccc50c",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "mikro_haber",
+   "teyit": "ikincil",
+   "ekonomist": "ODMD",
+   "baslik": "Yıl Sonu Otomobil Kampanyaları: Corolla’da Liste ile Kampanya Arasında 580 Bin Lira - RayHaber",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ2RhX0VtSzY0cGVqRUpSM1lrSjdGa1FJd3Q5VWp4UWFlQ3lTbHIzVUxQSFM2ZDY5cnFOY1BBei1qdHJFTFVhWlE2VExTMkJFSzhjc1RNS1kyaXV3UHpUYTRJMFFybWVVLVpiZF9WUWw0LXdkNGNiTHRIaDhoSlZPSzNBTkNZZ05uUXFVZVVrMm8?oc=5",
+   "tarih": "2026-12-11",
+   "konular": [
+    "kur"
+   ],
+   "hisseler": [],
+   "anahtar": "3322900d4cfe1dea",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "mikro_haber",
+   "teyit": "ikincil",
+   "ekonomist": "ODMD",
+   "baslik": "Türkiye'de sedan otomobil devri kapanıyor mu? Kasım 2026 satış verileri açıklandı - Yeni Birlik",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb18yNG5Fb2xIMC1nNXRJZkxaLTlYdjZUX2QySFFuSjJRSjJsVFRsMmNnUVdJazNVZ2Q0V2JYYmF5WUZhRTBMN1E1cmdwMUg3aXBrLWtxaUhSQTlsNzNGVVVVYURXMVlaN0VTMjdwSnRLNmR1b3RIOTV0ajJfOXJ3a2ZYS3lXQ2F5MmRrMjRIUGRYWEFUVzA3cHJNVm9xeGFjRV9nSlVaM0I2a3BpX1JiVFp2VzFvazZoWUFMVllyUUJPMWc?oc=5",
+   "tarih": "2026-12-11",
+   "konular": [],
+   "hisseler": [],
+   "anahtar": "1b38bd3681842129",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "mikro_haber",
+   "teyit": "ikincil",
+   "ekonomist": "ODMD",
+   "baslik": "Kasım 2026 otomobil pazarında en büyük kayıp hatchback sınıfında yaşandı - Yeni Birlik",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWFJOdlc2QUxGUTlwb2FDYTNzOXlxS0V0WHNHelJSYWpULWFGcWhOZDV0cnI1NWlrTVd2cFVGYjEzZEFTNVhyc2NtMzBLYzFwaEdsNkVlUUJ6Tm9NcTNMYTQtY1UwbjloT1M4ZzhaRW56SjVMQU1Gbks3ZExPWVk3S3dlVGRrNWJCX3UtMndRdlBvVmhobXdEa1dlRUpyV2R6Q3JoWFdIc2R6RTdhOTJkWlpZV2htVEdZN1E?oc=5",
+   "tarih": "2026-12-11",
+   "konular": [],
+   "hisseler": [],
+   "anahtar": "e33f4e00572fdc8b",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
+  },
+  {
+   "kaynak": "Google News",
+   "katman": "mikro_haber",
+   "teyit": "ikincil",
+   "ekonomist": "ODMD",
+   "baslik": "Benzinli ve hibrit otomobiller arasında zirve yarışı: Fark 771 adede düştü - Yeni Birlik",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVTNGU184YUJjbGtpbjlDalM4TXhvZHVVS050MlNhZEtYYTJVWkdCS0hieVZQc1ZUcVYwNWduUGFqSU5Md1Z0REhMbUxmSTNUdXRWVExoMWtqV0FyVThmQ1Zob2pEbTdGTE5jNDBjV2pXc0VKcUM0eno4X0UzUEFIdGdvMFV4YzNpWHlIbzRCVVd4NFZNTUlRX2tXXy10RnBic3FsQy1HNU9vSDR4cTJmZXkzSXhnUjZxeFFr?oc=5",
+   "tarih": "2026-12-10",
+   "konular": [],
+   "hisseler": [],
+   "anahtar": "3acbda38560d03d2",
+   "ilk_gorulme_utc": "2026-12-16T07:10"
   }
  ],
  "hatalar": []

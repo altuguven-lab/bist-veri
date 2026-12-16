@@ -1,12 +1,12 @@
 {
- "uretim_utc": "2026-12-16T06:54",
+ "uretim_utc": "2026-12-16T07:10",
  "kaynaklar": [
   {
    "ad": "Mahfi Eğilmez (blog)",
    "katman": "ekonomist",
    "url": "https://www.mahfiegilmez.com/feeds/posts/default?alt=rss",
    "robots": "IZINLI",
-   "robots_aciklama": "robots.txt yok (HTTP 404)",
+   "robots_aciklama": "robots.txt izin veriyor",
    "robots_16_12": "izinli (/search, /share-widget yasak)",
    "sayfa": "OK",
    "baslik_sayisi": 25
@@ -35,18 +35,18 @@
    "ad": "Koç Üniv. EAF",
    "katman": "dusunce",
    "url": "https://eaf.ku.edu.tr/",
-   "robots": "IZINLI",
-   "robots_aciklama": "robots.txt yok (HTTP 404)",
+   "robots": "DEVRE_DISI",
+   "robots_aciklama": "16.12 ilk calisma SAYFA_OKUNAMADI (HTTPError; site baska alana yonleniyor). Haber sorgusuna tasindi.",
    "robots_16_12": "okunamadi (yonlendirme)",
-   "sayfa": "SAYFA_OKUNAMADI: HTTPError",
+   "sayfa": "ISTENMEDI",
    "baslik_sayisi": 0
   },
   {
    "ad": "TÜSİAD",
    "katman": "dusunce",
    "url": "https://tusiad.org/tr/yayinlar",
-   "robots": "YASAK",
-   "robots_aciklama": "robots.txt HTTP 403 (tumu yasak sayilir)",
+   "robots": "DEVRE_DISI",
+   "robots_aciklama": "16.12 robots.txt HTTP 403 (tumu yasak sayilir) ⛔. Haber sorgusuna tasindi.",
    "robots_16_12": "okunamadi",
    "sayfa": "ISTENMEDI",
    "baslik_sayisi": 0
@@ -54,41 +54,41 @@
   {
    "ad": "Dünya Bankası - Türkiye",
    "katman": "uluslararasi",
-   "url": "https://www.worldbank.org/en/country/turkiye",
+   "url": "https://www.worldbank.org/en/country/turkey",
    "robots": "IZINLI",
    "robots_aciklama": "robots.txt izin veriyor",
    "robots_16_12": "izinli (arama, arsiv yasak)",
-   "sayfa": "SAYFA_OKUNAMADI: HTTPError",
-   "baslik_sayisi": 0
+   "sayfa": "OK",
+   "baslik_sayisi": 3
   },
   {
    "ad": "IMF - Türkiye",
    "katman": "uluslararasi",
    "url": "https://www.imf.org/en/Countries/TUR",
-   "robots": "IZINLI",
-   "robots_aciklama": "robots.txt yok (HTTP 404)",
+   "robots": "DEVRE_DISI",
+   "robots_aciklama": "16.12 ilk calisma BASLIK_YOK (sayfa icerigi betikle yukleniyor). Haber sorgusuna tasindi.",
    "robots_16_12": "okunamadi",
-   "sayfa": "BASLIK_YOK",
+   "sayfa": "ISTENMEDI",
    "baslik_sayisi": 0
   },
   {
    "ad": "EBRD - Türkiye",
    "katman": "uluslararasi",
    "url": "https://www.ebrd.com/home/what-we-do/where-we-invest/turkiye.html",
-   "robots": "IZINLI",
-   "robots_aciklama": "robots.txt izin veriyor",
+   "robots": "DEVRE_DISI",
+   "robots_aciklama": "16.12 ilk calisma yalniz menu baglantilari (kurumsal belgeler, Transition Report) dondu; Turkiye haberi yok. Haber sorgusuna tasindi.",
    "robots_16_12": "okunamadi",
-   "sayfa": "OK",
-   "baslik_sayisi": 4
+   "sayfa": "ISTENMEDI",
+   "baslik_sayisi": 0
   },
   {
    "ad": "İSO Türkiye İmalat PMI",
    "katman": "mikro",
    "url": "https://www.iso.org.tr/projeler/turkiye-imalat-pmi/",
-   "robots": "IZINLI",
-   "robots_aciklama": "robots.txt izin veriyor",
+   "robots": "DEVRE_DISI",
+   "robots_aciklama": "16.12 ilk calisma SAYFA_OKUNAMADI (HTTPError); bulten PDF'leri iso.org.tr/file/ altinda ama listeleyen sayfa bulunamadi. Haber sorgusuna tasindi.",
    "robots_16_12": "bakilamadi",
-   "sayfa": "SAYFA_OKUNAMADI: HTTPError",
+   "sayfa": "ISTENMEDI",
    "baslik_sayisi": 0
   },
   {
@@ -97,7 +97,7 @@
    "url": "https://tim.org.tr/tr/ihracat-rakamlari",
    "robots": "IZINLI",
    "robots_aciklama": "robots.txt izin veriyor",
-   "robots_16_12": "bakilamadi",
+   "robots_16_12": "izinli (16.12 ilk calisma)",
    "sayfa": "OK",
    "baslik_sayisi": 25
   },
@@ -105,31 +105,31 @@
    "ad": "ODMD otomotiv pazarı",
    "katman": "mikro",
    "url": "https://www.odmd.org.tr/",
-   "robots": "IZINLI",
-   "robots_aciklama": "robots.txt yok (HTTP 404)",
+   "robots": "DEVRE_DISI",
+   "robots_aciklama": "16.12 ilk calisma BASLIK_YOK (ana sayfada bulten baglantisi yok); bulten sayfasi aramada bulunamadi. Haber sorgusuna tasindi.",
    "robots_16_12": "okunamadi",
-   "sayfa": "BASLIK_YOK",
+   "sayfa": "ISTENMEDI",
    "baslik_sayisi": 0
   },
   {
-   "ad": "OSD üretim-ihracat",
+   "ad": "OSD üretim bültenleri",
    "katman": "mikro",
-   "url": "https://www.osd.org.tr/",
+   "url": "https://www.osd.org.tr/osd-yayinlari/otomotiv-sanayii-uretim-bultenleri",
    "robots": "IZINLI",
    "robots_aciklama": "robots.txt yok (HTTP 404)",
-   "robots_16_12": "okunamadi",
+   "robots_16_12": "izinli (16.12 ilk calisma)",
    "sayfa": "OK",
-   "baslik_sayisi": 7
+   "baslik_sayisi": 21
   },
   {
-   "ad": "DHMİ havalimanı istatistikleri",
+   "ad": "DHMİ yolcu istatistikleri",
    "katman": "mikro",
-   "url": "https://www.dhmi.gov.tr/",
+   "url": "https://www.dhmi.gov.tr/Sayfalar/Istatistikler.aspx",
    "robots": "IZINLI",
    "robots_aciklama": "robots.txt yok (HTTP 404)",
-   "robots_16_12": "okunamadi",
+   "robots_16_12": "izinli (16.12 ilk calisma)",
    "sayfa": "OK",
-   "baslik_sayisi": 1
+   "baslik_sayisi": 11
   },
   {
    "ad": "Türkiye Çelik Üreticileri Derneği",
