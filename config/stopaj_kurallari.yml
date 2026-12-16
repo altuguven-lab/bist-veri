@@ -1,0 +1,55 @@
+# STOPAJ KURALLARI (16.12.2026, paket141) - TAM MUKELLEF GERCEK KISI. Bilgi amaclidir; vergi danismanligi degildir.
+# Kaynak: Yapi Kredi "2026 Menkul Kiymet Vergilendirme Tablosu v4" (10.09.2026'da yururlukteki mevzuat; banka belgesi ◐) ve
+#   haberler (◐). Asil kaynak Resmi Gazete'deki Cumhurbaskani Kararlaridir (2006/10731 BKK eki, GVK gecici 67); her kural
+#   icin teyit alani tutulur. Bir kuralin bitis tarihine 30 gun kala sabit_getiri.py UYARI uretir.
+# oran: yuzde. bitis: o oranin gecerli oldugu SON tarih (yoksa null). sonra: bitisten sonra varsayilan oran (bilinmiyorsa null).
+kurallar:
+  dibs_tl:
+    ad: "Devlet tahvili / hazine bonosu (TL), 22.12.2021-31.12.2026 arasi edinilen"
+    oran: 0
+    bitis: "2026-12-31"
+    sonra: 10
+    teyit: "◐ Yapi Kredi tablosu (10.09.2026); suresi 20.06.2026 kararla 31.12.2026'ya uzatildi (haber ◐)"
+    not: "Bitisten sonra edinilenlere varsayilan %10 uygulanir; uzatma karari cikarsa burasi guncellenir."
+  kira_sertifikasi_kamu_tl:
+    ad: "Hazine (4749) kira sertifikasi (TL)"
+    oran: 0
+    bitis: "2026-12-31"
+    sonra: 10
+    teyit: "◐ Yapi Kredi tablosu (10.09.2026)"
+  mevduat_tl_6ay:
+    ad: "TL mevduat, vadesiz ve 6 aya kadar"
+    oran: 17.5
+    bitis: "2026-12-31"
+    sonra: null
+    teyit: "◐ Yapi Kredi tablosu; 09.07.2025'ten beri. %15'e indirim ihtimali haberlerde (◐), karar yok"
+  mevduat_tl_1yil:
+    ad: "TL mevduat, 1 yila kadar"
+    oran: 15
+    bitis: "2026-12-31"
+    sonra: null
+    teyit: "◐ Yapi Kredi tablosu"
+  mevduat_tl_1yil_ustu:
+    ad: "TL mevduat, 1 yildan uzun"
+    oran: 10
+    bitis: "2026-12-31"
+    sonra: null
+    teyit: "◐ Yapi Kredi tablosu"
+  mevduat_doviz:
+    ad: "Doviz tevdiat hesabi (tum vadeler)"
+    oran: 25
+    bitis: null
+    sonra: null
+    teyit: "◐ Yapi Kredi tablosu (28.06.2023'ten beri %25)"
+  para_piyasasi_fonu:
+    ad: "Para piyasasi fonu (bireysel)"
+    oran: 17.5
+    bitis: null
+    sonra: null
+    teyit: "◐ Yapi Kredi tablosunda bireysel oran belirsiz (05.09.2026 sonrasi %10 kurumsal icin olabilir); varsayilan %17,5 kullanildi"
+  eurobond_hazine:
+    ad: "Hazine eurobondu (yurt disi ihrac) faizi"
+    oran: null
+    bitis: null
+    sonra: null
+    teyit: "✖ belirsiz: Yapi Kredi tablosu 'faiz %7 (<=1 yil), %3 (1-3 yil), %0 (3+ yil)' gosteriyor ama bu satirin Hazine mi ozel sektor mu oldugu okunamadi; 400.000 TL ustu beyan. Teyit edilene kadar hesaba net degil BRUT girer."

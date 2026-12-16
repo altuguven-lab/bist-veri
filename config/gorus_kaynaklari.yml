@@ -58,6 +58,8 @@ ekonomistler:
   - {ad: "EBRD", katman: uluslararasi_haber, sorgu: 'EBRD Türkiye büyüme tahmini OR yatırım'}
   - {ad: "İSO PMI", katman: mikro_haber, sorgu: '"İSO Türkiye İmalat PMI"'}
   - {ad: "ODMD", katman: mikro_haber, sorgu: 'ODMD otomobil hafif ticari pazar'}
+  # 16.12 (paket141): stopaj/tevkifat kararlari (sabit getiri karsilastirmasindaki kurallar 31.12.2026'da bitiyor)
+  - {ad: "Stopaj kararları", katman: mevzuat_haber, sorgu: 'stopaj OR tevkifat "Cumhurbaşkanı Kararı" mevduat OR tahvil OR fon'}
 
 # Konu etiketleri (baslikta aranir; bilgi). Yon (sahin/guvercin, iyimser/kotumser) otomatik SINIFLANMAZ; brifingde ◐ yazilir.
 konular:

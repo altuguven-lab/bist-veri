@@ -1,0 +1,23 @@
+# SABIT GETIRI KARSILASTIRMASI (16.12.2026, paket141). Bilgi katmani; olcum ve siralama, kisisel tavsiye degildir.
+# kaynak: evds (TCMB haftalik akim faizi, birincil) | piyasa_gunluk (TL gosterge tahvil getirisi; TradingView TVC, kullanicinin
+#   aboneligi, Cloudflare kopru) | evds_gunluk (TLREF)
+# kotasyon: basit (mevduat akim faizi, vade gun sayisiyla bilesige cevrilir) | yillik_bilesik (tahvil getirisi kabaca)
+# ucret_pct: fon yonetim ucreti vb. (yillik, brut getiriden dusulur). para_birimi: TRY | USD | EUR
+# Seriler veriye bakilmadan kapsam gerekcesiyle secildi; esik/agirlik yok.
+araclar:
+  - {ad: "TL DİBS 2 yıl (gösterge)", kaynak: piyasa_gunluk, seri: TR02Y, kotasyon: yillik_bilesik, vade_gun: 730, para_birimi: TRY, stopaj: dibs_tl}
+  - {ad: "TL DİBS 5 yıl (gösterge)", kaynak: piyasa_gunluk, seri: TR05Y, kotasyon: yillik_bilesik, vade_gun: 1825, para_birimi: TRY, stopaj: dibs_tl}
+  - {ad: "TL DİBS 10 yıl (gösterge)", kaynak: piyasa_gunluk, seri: TR10Y, kotasyon: yillik_bilesik, vade_gun: 3650, para_birimi: TRY, stopaj: dibs_tl}
+  - {ad: "TL mevduat 3 aya kadar", kaynak: evds, seri: TP.TRY.MT02, kotasyon: basit, vade_gun: 91, para_birimi: TRY, stopaj: mevduat_tl_6ay}
+  - {ad: "TL mevduat 1 yıla kadar", kaynak: evds, seri: TP.TRY.MT04, kotasyon: basit, vade_gun: 365, para_birimi: TRY, stopaj: mevduat_tl_1yil}
+  - {ad: "TL mevduat 1 yıldan uzun", kaynak: evds, seri: TP.TRY.MT05, kotasyon: basit, vade_gun: 400, para_birimi: TRY, stopaj: mevduat_tl_1yil_ustu}
+  - {ad: "Para piyasası fonu (TLREF − %1,5 ücret varsayımı)", kaynak: evds, seri: TP.BISTTLREF.ORAN, kotasyon: basit, vade_gun: 1, para_birimi: TRY, stopaj: para_piyasasi_fonu, ucret_pct: 1.5}
+  - {ad: "USD mevduat 3 aya kadar", kaynak: evds, seri: TP.USD.MT02, kotasyon: basit, vade_gun: 91, para_birimi: USD, stopaj: mevduat_doviz}
+  - {ad: "USD mevduat 1 yıldan uzun", kaynak: evds, seri: TP.USD.MT05, kotasyon: basit, vade_gun: 400, para_birimi: USD, stopaj: mevduat_doviz}
+  - {ad: "EUR mevduat 3 aya kadar", kaynak: evds, seri: TP.EUR.MT02, kotasyon: basit, vade_gun: 91, para_birimi: EUR, stopaj: mevduat_doviz}
+# Veri bulunamayan araclar (tabloda acikca yazilir; uydurulmaz):
+eksik:
+  - {ad: "Hazine eurobondu (USD)", neden: "Ucretsiz birincil getiri kaynagi yok (EVDS yalniz stok ve piyasa degeri veriyor). Kesif: TradingView'de bir TR eurobond getiri sembolu varsa kopru ile tasinabilir."}
+  - {ad: "Hazine kira sertifikası (TL)", neden: "Ayri getiri serisi yok; stopaji DIBS ile ayni (%0, 31.12.2026'ya kadar), getirisi ayni vadeli DIBS'e yakindir (◐)."}
+  - {ad: "Özel sektör tahvili / finansman bonosu", neden: "Ihraca gore degisir; toplu getiri serisi yok."}
+  - {ad: "Döviz cinsi DİBS (Hazine yurt ici USD/EUR)", neden: "Ihale sonuclari HMB'de; okuyucu yok, stopaj satiri teyit edilmedi."}

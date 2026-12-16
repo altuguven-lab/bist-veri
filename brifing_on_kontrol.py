@@ -583,6 +583,14 @@ def main():
               ", ".join(f"{k.replace('_', ' ')} %{v}" for k, v in (g_.get("reel_faiz_pct") or {}).items()),
               f"- Taşıma primi: vadeli yıllık değer kaybı %{t_.get('vadeli_ima_yillik_deger_kaybi_pct')} vs anket %{t_.get('anket_ima_deger_kaybi_pct')} "
               f"→ {t_.get('fark_puan')} puan. Vadeli kur beklenen kur değildir."]
+    sg = oku("data/sabit_getiri.json")                                # 16.12 (paket141): sabit getiri, stopaj sonrasi (bilgi)
+    if sg:
+        L += ["", "## Sabit getiri karşılaştırması (stopaj sonrası; ölçüm, tavsiye değildir)", "",
+              f"- Üretim {str(sg.get('uretim_utc'))[:16]} UTC; ayrıntı data/sabit_getiri.md."] + [f"- ⚠ {u}" for u in sg.get("uyarilar") or []]
+        for ad_, sira in (sg.get("siralama") or {}).items():
+            L.append(f"- {ad_} senaryosunda TL net sıralama: " + " > ".join(sira[:4]))
+        L += [f"- {r['ad']}: net yıllık %{r['net_yillik_pct']}; başabaş değer kaybı %{r['basabas_deger_kaybi_pct']}"
+              for r in sg.get("araclar") or [] if r.get("basabas_deger_kaybi_pct") is not None][:3]
     ga = oku("data/gorus_akisi.json")                                 # 16.12 (paket138): gorus akisi (Katman B)
     if ga:
         ks = ga.get("kaynaklar") or []
