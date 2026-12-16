@@ -33,8 +33,9 @@ def test_kayip_olayi_onceki_seanstan_tasinan():
 
 def test_resmi_bakis_kaydi_sabit_ve_atlanan(tmp_path):
     kok = str(tmp_path)
-    x = [1.0] * 20                                          # z_fn sabit 5 -> ilk resmi bakista (15) erken gecis
-    r = ak.kayitli_karar("ADAY_TABLOSU", 5.0, 16, ek_kosul=True, gozlem=x, z_fn=lambda o: 5.0, ek_fn=lambda o: True,
+    x = [1.0] * 20                                          # z_fn sabit 20 -> ilk resmi bakista (15) erken gecis
+    # 16.12 (paket158d): z 5 -> 20; EK2 onayliyken aday ilk esigi 7,63 (kalibrasyon), test esikten bagimsiz olmali
+    r = ak.kayitli_karar("ADAY_TABLOSU", 20.0, 16, ek_kosul=True, gozlem=x, z_fn=lambda o: 20.0, ek_fn=lambda o: True,
                          kok=kok, onay=True, tarihler=[f"g{i}" for i in range(1, 21)])
     satir = [json.loads(s) for s in open(f"{kok}/ADAY_TABLOSU.jsonl")]
     assert [s["bakis_n"] for s in satir] == [15] and satir[0]["kaynak"] == "yeniden_kuruldu" and satir[0]["veri_kesimi"] == "g15"
