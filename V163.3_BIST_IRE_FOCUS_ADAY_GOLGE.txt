@@ -19,6 +19,11 @@
 //       (GUNLUK_OZET'te seans sonunda bildirilmemis olay). acil_ilk_utc / poz_ilk_utc = baslangic barinin time_close'u.
 //  [G7] (paket92) Gercek (MANUAL) pozisyonda ACIL_CIK ortak bekleme suresine takilmaz (ilk teyitli kapanista gider).
 //       Yeni sinyal degil; mevcut alarmin bastirilma hatasi.
+//  [G6c] (16.12.2026, paket145) Telemetri sayaclari (ham / gonderilen / sonen / gercek_kayip) YALNIZ barstate.isrealtime iken artar.
+//       Neden: alarm seans icinde yeniden kuruldugunda TradingView o gunun gecmis barlarini yeniden hesapliyor; gecmis barda
+//       alert() hicbir sey gondermedigi halde sayac artiyordu (11.12 TRMET/TRALT POZ_AZALT farki; GECIS_V163_3.md 14.12 notu).
+//       Yeni alan tel_bas_utc = sayimin basladigi ilk gercek zamanli barin acilis zamani (alarm seans icinde kurulduysa o an).
+//       Sinyal mantigi, mandallar ve alarm kosullari DEGISMEDI; yalniz sayim ve bir webhook alani.
 // ==========================================================================================================
 indicator("V163.3 BIST IRE FOCUS ADAY GOLGE", overlay=true, max_labels_count=100, max_lines_count=100, max_bars_back=150)
 // V163.2 ADAY 11.11.2026 (yalniz alarm iletimi; sinyal tanimlari ve mesaj alanlari V163.1 ile ayni):
@@ -2790,7 +2795,10 @@ var int _acilIlkT = na
 var int _pozIlkT = na
 var bool _acilPozG = false      // [G6b] olay BASLADIGINDA gercek (MANUAL) pozisyon var miydi
 var bool _pozPozG = false
+var int _telBasT = na           // [G6c] sayimin basladigi ilk gercek zamanli bar (seans basinda sifirlanir)
+_telRT = barstate.isrealtime    // [G6c] sayaclar yalniz gercek zamanli barda artar
 if session.isfirstbar_regular
+    _telBasT := na
     _tAcilHam := 0
     _tAcilGon := 0
     _tAcilKayip := 0
@@ -2798,20 +2806,22 @@ if session.isfirstbar_regular
     _tPozGon := 0
     _tPozKayip := 0
     _tKayipGercek := 0
+if _telRT and na(_telBasT)
+    _telBasT := time
 _acilOnceBekliyor = _urgentBekliyor
 _pozOnceBekliyor = _pozAzaltBekliyor
-if _acilOnceBekliyor and not _urgentExitRaw
+if _telRT and _acilOnceBekliyor and not _urgentExitRaw
     _tAcilKayip += 1
     _tKayipGercek += _acilPozG ? 1 : 0
-if _pozOnceBekliyor and not _pozAzaltRaw
+if _telRT and _pozOnceBekliyor and not _pozAzaltRaw
     _tPozKayip += 1
     _tKayipGercek += _pozPozG ? 1 : 0
 if _urgentExitRaw and not _urgentExitRaw[1]
-    _tAcilHam += 1
+    _tAcilHam += _telRT ? 1 : 0
     _acilIlkT := time_close       // [G6b] teyitli baslangic = baslangic barinin KAPANISI (alarm bariyla ayni olcek)
     _acilPozG := portfolioPosition
 if _positionManaged and _pozAzaltRaw and not _pozAzaltRaw[1]
-    _tPozHam += 1
+    _tPozHam += _telRT ? 1 : 0
     _pozIlkT := time_close
     _pozPozG := portfolioPosition
 if _urgentExitRaw and not _urgentExitRaw[1]
@@ -2827,7 +2837,7 @@ _urgentExitAlert = (canAlert or (portfolioPosition and barstate.isconfirmed)) an
 _pozAzaltAlert = canAlert and _positionManaged and _pozAzaltRaw and _pozAzaltBekliyor
 if _urgentExitAlert
     _urgentBekliyor := false
-    _tAcilGon += 1
+    _tAcilGon += _telRT ? 1 : 0
 // LOOP TURU (kullanici gozlemi - ASELS ekrani): waitReasonTxt artik ACTION hucresinin
 // (_kararTxt) UYGULADIGI AYNI yasam-dongusu gecersiz kilmasini kontrol ediyor. Eger
 // ham karar AL-benzeriyken ACTION zaten TUT/IZLE'ye cevrilmisse, NOTE de bunu
@@ -2845,7 +2855,7 @@ var int _lastReduceAlertBar = 0
 _pozAzaltAlertDebounced = _pozAzaltAlert and (_lastReduceAlertBar == 0 or bar_index - _lastReduceAlertBar >= reduceAlertGapBars)
 if _pozAzaltAlertDebounced
     _pozAzaltBekliyor := false   // [G3] mandal yalniz gercekten gonderilince temizlenir (debounce'ta kaybolmaz)
-    _tPozGon += 1
+    _tPozGon += _telRT ? 1 : 0
     _lastReduceAlertBar := bar_index
 _finalBuyRaw = _finalDecision == "AL" or _finalDecision == "TEYITLI AL"
 _finalEarlyRaw = _finalDecision == "ERKEN AL"
@@ -3540,7 +3550,8 @@ _alP3 = '", "schemaVersion": "v163.3-golge", "carrierLagBars": 1, "interval": "'
      '|poz:' + str.tostring(_tPozHam) + '/' + str.tostring(_tPozGon) + '/' + str.tostring(_tPozKayip) + '/' + (_pozAzaltBekliyor ? "1" : "0") +
      '|gercek_kayip:' + str.tostring(_tKayipGercek) + '|gercek_bekleyen:' + str.tostring((_urgentBekliyor and _acilPozG ? 1 : 0) + (_pozAzaltBekliyor and _pozPozG ? 1 : 0)) +
      '", "acil_ilk_utc": "' + (na(_acilIlkT) ? "" : str.format_time(_acilIlkT, "yyyy-MM-dd'T'HH:mm:ss'Z'", "UTC")) +
-     '", "poz_ilk_utc": "' + (na(_pozIlkT) ? "" : str.format_time(_pozIlkT, "yyyy-MM-dd'T'HH:mm:ss'Z'", "UTC")) + '", "bar_kapanis_utc": "' + str.format_time(time_close, "yyyy-MM-dd'T'HH:mm:ss'Z'", "UTC") + '", "manuel_poz": "' + (portfolioPosition ? "1" : "0") +
+     '", "poz_ilk_utc": "' + (na(_pozIlkT) ? "" : str.format_time(_pozIlkT, "yyyy-MM-dd'T'HH:mm:ss'Z'", "UTC")) +
+     '", "tel_bas_utc": "' + (na(_telBasT) ? "" : str.format_time(_telBasT, "yyyy-MM-dd'T'HH:mm:ss'Z'", "UTC")) + '", "bar_kapanis_utc": "' + str.format_time(time_close, "yyyy-MM-dd'T'HH:mm:ss'Z'", "UTC") + '", "manuel_poz": "' + (portfolioPosition ? "1" : "0") +
      '", "poz_kaynak": "' + positionSource + '", "karar": "' + _finalDecision + '", "faktor": "' + f_topFactor(scoreTrend, scoreRsIndex, scoreSectorLead, scoreFlow, scoreObv, scoreInstF) + '"}'
 // 10.11 TOKEN (2. tur): tek alert() cagri noktasi - 22 sinyal dizide, dongude gonderilir.
 // Kapanis teyidi dongunun basinda (barstate.isconfirmed) - her sinyal bar kapanisinda BIR KEZ
