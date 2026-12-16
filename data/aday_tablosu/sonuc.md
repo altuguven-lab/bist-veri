@@ -1,6 +1,6 @@
 # Gunluk aday tablosu (golge olcum; tavsiye degildir)
 
-Uretim 2026-12-15T17:37 UTC | ileri kayit 3 gun (veri eksik 0, temiz bos liste 0) | olculen 0/60 | ort. fark None | NW t None | bootstrap None | plasebo p None | **BEKLIYOR**
+Uretim 2026-12-16T08:09 UTC | ileri kayit 3 gun (veri eksik 0, temiz bos liste 0) | olculen 0/60 | ort. fark None | NW t None | bootstrap None | plasebo p None | **BEKLIYOR**
 
 Bagliyici olcum: gerceklesebilir (d+1 acilis -> d+10 kapanis). Bilgi: kapanistan kapanisa None; kombinasyon kirilimi -; tekrar orani None; T+10 fiyati olmadigi icin dislanan 0.
 Gun sayaci: adayli 3, olgun (T+10 doldu) 0, olculemeyen (tum adaylar dislandi) 0, gec yayin (d+1 acilisindan sonra yazildi; olcume girmez) 0.
