@@ -17,4 +17,7 @@ seriler:
   - {kod: TP.HPBITABLO6.16, ad: "Kredi stoku, bireysel kredi karti", tur: stok, grup: kredi, hisseler: [AKBNK, GARAN, YKBNK, ISCTR]}
   - {kod: TP.HPBITABLO6.20, ad: "Kredi stoku, ticari krediler", tur: stok, grup: kredi, hisseler: [AKBNK, GARAN, YKBNK, ISCTR, VAKBN, HALKB]}
   - {kod: TP.HPBITABLO6.55, ad: "Takipteki ticari ve diger krediler", tur: stok, grup: kredi_riski, hisseler: [AKBNK, GARAN, YKBNK, ISCTR, VAKBN, HALKB]}
+  # 16.12 (paket137): dolarizasyon - yurt ici gercek kisilerin YP mevduati (haftalik, milyon USD; parite etkisi dahil)
+  - {kod: TP.HPBITABLO4.3,  ad: "YP mevduat, yurt ici gercek kisiler (milyon USD)", tur: stok, grup: dolarizasyon, reel: false, hisseler: []}
+  - {kod: TP.HPBITABLO4.8,  ad: "YP mevduat, yurt ici tuzel kisiler (milyon USD)", tur: stok, grup: dolarizasyon, reel: false, hisseler: []}
 enflasyon: {kod: TP.TUKFIY2025.GENEL, ad: "TUFE genel endeks (2025=100)"}

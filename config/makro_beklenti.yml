@@ -1,0 +1,67 @@
+# MAKRO BEKLENTI VE GENIS GERCEKLESEN (bilgi katmani) - 16.12.2026, paket137. SALT OLCUM; sinyal/hukum uretmez.
+# Butun kodlar 15.12.2026'da EVDS'te (EVDS-MCP) goruldu. Kaynak TCMB EVDS (birincil ✅).
+# Seriler veriye bakilmadan, kapsam gerekcesiyle secildi; esik/agirlik YOK.
+# DIBS'ten enflasyon telafisi (breakeven): ⛔ EVDS bie_pydibs yalniz ISIN bazli kupon oranlari veriyor (getiri egrisi yok);
+#   bu nedenle eklenmedi. Piyasanin ima ettigi faiz yolu icin PKA toplanti beklentileri + fonlama maliyeti kullanilir.
+
+beklenti:   # aylik; son, onceki anket, revizyon, 12 ay once
+  - {kod: TP.PKAUO.S01.A.U, ad: "PKA: cari ay aylik TUFE beklentisi (%)", konu: enflasyon}
+  - {kod: TP.PKAUO.S01.D.U, ad: "PKA: cari yil sonu TUFE beklentisi (%)", konu: enflasyon}
+  - {kod: TP.PKAUO.S01.E.U, ad: "PKA: 12 ay sonrasi TUFE beklentisi (%)", konu: enflasyon}
+  - {kod: TP.PKAUO.S01.I.U, ad: "PKA: gelecek yil sonu TUFE beklentisi (%)", konu: enflasyon}
+  - {kod: TP.PKAUO.S01.F.U, ad: "PKA: 24 ay sonrasi TUFE beklentisi (%)", konu: enflasyon}
+  - {kod: TP.PKAUO.S01.G.U, ad: "PKA: 5 yil sonrasi TUFE beklentisi (%)", konu: enflasyon}
+  - {kod: TP.PKAUO.S04.C.U, ad: "PKA: ilk PPK toplantisi politika faizi beklentisi (%)", konu: faiz}
+  - {kod: TP.PKAUO.S04.F.U, ad: "PKA: ikinci PPK toplantisi politika faizi beklentisi (%)", konu: faiz}
+  - {kod: TP.PKAUO.S04.G.U, ad: "PKA: ucuncu PPK toplantisi politika faizi beklentisi (%)", konu: faiz}
+  - {kod: TP.PKAUO.S04.H.U, ad: "PKA: cari yil sonu politika faizi beklentisi (%)", konu: faiz}
+  - {kod: TP.PKAUO.S04.I.U, ad: "PKA: gelecek yil sonu politika faizi beklentisi (%)", konu: faiz}
+  - {kod: TP.PKAUO.S05.B.U, ad: "PKA: cari yil sonu USD/TRY beklentisi", konu: kur}
+  - {kod: TP.PKAUO.S05.C.U, ad: "PKA: 12 ay sonrasi USD/TRY beklentisi", konu: kur}
+  - {kod: TP.PKAUO.S06.B.U, ad: "PKA: gelecek yil cari islemler dengesi beklentisi (milyar USD)", konu: dis_denge}
+  - {kod: TP.PKAUO.S07.A.U, ad: "PKA: cari yil GSYH buyume beklentisi (%)", konu: buyume}
+  - {kod: TP.PKAUO.S07.B.U, ad: "PKA: gelecek yil GSYH buyume beklentisi (%)", konu: buyume}
+  - {kod: TP.ENFBEK.PKA12ENF, ad: "Sektorel: piyasa katilimcilari 12 ay TUFE beklentisi (%)", konu: enflasyon_sektorel}
+  - {kod: TP.ENFBEK.IYA12ENF, ad: "Sektorel: reel sektor 12 ay TUFE beklentisi (%)", konu: enflasyon_sektorel}
+  - {kod: TP.ENFBEK.HBA12ENF, ad: "Sektorel: hanehalki 12 ay TUFE beklentisi (%)", konu: enflasyon_sektorel}
+  - {kod: TP.ENFBEK.HBA1ENF, ad: "Hanehalki: enflasyonun dusecegini bekleyen pay (%)", konu: enflasyon_yon}
+  - {kod: TP.ENFBEK.HBA3ENF, ad: "Hanehalki: enflasyonun artacagini bekleyen pay (%)", konu: enflasyon_yon}
+
+dagilim:    # hanehalki 12 ay enflasyon beklentisi dagilimi (aralik alt sinirlari, %)
+  kodlar: [TP.HANEBEKDAG.D01, TP.HANEBEKDAG.D02, TP.HANEBEKDAG.D03, TP.HANEBEKDAG.D04, TP.HANEBEKDAG.D05, TP.HANEBEKDAG.D06,
+           TP.HANEBEKDAG.D07, TP.HANEBEKDAG.D08, TP.HANEBEKDAG.D09, TP.HANEBEKDAG.D10, TP.HANEBEKDAG.D11]
+  alt_sinir: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+
+kredi_anketi:   # ucaylik, net yuzde (+ = siki / talep artisi)
+  - {kod: TP.BKEA.S056, ad: "BKEA: konut kredisi standartlari, gecen 3 ay"}
+  - {kod: TP.BKEA.S057, ad: "BKEA: tasit kredisi standartlari, gecen 3 ay"}
+  - {kod: TP.BKEA.S058, ad: "BKEA: diger bireysel kredi standartlari, gecen 3 ay"}
+  - {kod: TP.BKEA.S092, ad: "BKEA: konut kredisi talebi, gecen 3 ay"}
+  - {kod: TP.BKEA.S094, ad: "BKEA: diger bireysel kredi talebi, gecen 3 ay"}
+  - {kod: TP.BKEA.S119, ad: "BKEA: diger bireysel kredi standartlari beklentisi, gelecek 3 ay"}
+
+gerceklesen:    # aylik; tur: endeks (yillik %, aylik %) | akim (yillik %, 12 ay toplam) | oran (duzey, 12 ay farki puan)
+  - {kod: TP.TSANAYMT2021.BCD, ad: "Sanayi uretimi (MA-TA)", tur: endeks, grup: uretim, hisseler: [EREGL, KRDMD, SISE, ARCLK, FROTO]}
+  - {kod: TP.TICSATENDMTEA.G47, ad: "Perakende satis hacmi (MA-TA)", tur: endeks, grup: tuketim, hisseler: [BIMAS, MGROS, SOKM, MAVI]}
+  - {kod: TP.TICSATENDMTEA.G4791, ad: "Internet perakende satis hacmi (MA-TA)", tur: endeks, grup: tuketim, hisseler: []}
+  - {kod: TP.MEA.TOPLAM.TIG08, ad: "Issizlik orani (MA, %)", tur: oran, grup: istihdam, hisseler: []}
+  - {kod: TP.AKONUTSAT1.KTRTOPLAM, ad: "Konut satislari (adet)", tur: akim, grup: konut, hisseler: [EKGYO, ENKAI]}
+  - {kod: TP.ODANA6.Q01, ad: "Cari islemler dengesi (milyon USD)", tur: akim, grup: dis_denge, hisseler: []}
+  - {kod: TP.IHRACATBEC.9999, ad: "Ihracat (bin USD)", tur: akim, grup: dis_denge, hisseler: [FROTO, TOASO, ARCLK]}
+  - {kod: TP.ITHALATBEC.9999, ad: "Ithalat (bin USD)", tur: akim, grup: dis_denge, hisseler: []}
+  - {kod: TP.TURIZMGELGIT.GK178635, ad: "Turizm geliri (bin USD)", tur: akim, grup: turizm, hisseler: [THYAO, PGSUS, TAVHL]}
+  - {kod: TP.KB.GEN35, ad: "Genel butce dengesi (bin TL)", tur: akim, grup: maliye, hisseler: []}
+  - {kod: TP.KB.GEN34, ad: "Genel butce faiz disi dengesi (bin TL)", tur: akim, grup: maliye, hisseler: []}
+  - {kod: TP.FE25.OKTG04, ad: "TUFE C cekirdek endeksi", tur: endeks, grup: fiyat, hisseler: []}
+  - {kod: TP.FE25.OKTG03, ad: "TUFE B cekirdek endeksi", tur: endeks, grup: fiyat, hisseler: []}
+  - {kod: TP.FE25.OKTG23, ad: "TUFE hizmet endeksi", tur: endeks, grup: fiyat, hisseler: []}
+  - {kod: TP.FE25.OKTG24, ad: "TUFE kira endeksi", tur: endeks, grup: fiyat, hisseler: [EKGYO]}
+  - {kod: TP.TUFE1YI.T1, ad: "Yurt ici UFE genel endeksi", tur: endeks, grup: fiyat, hisseler: []}
+
+surpriz:    # beklenti (ayin anketi) ile o ayin gerceklesmesi; aylik TUFE %
+  beklenti: TP.PKAUO.S01.A.U
+  gerceklesen_endeks: TP.TUKFIY2025.GENEL
+
+ima_faiz:   # PKA ilk toplanti beklentisi - guncel fonlama maliyeti
+  beklenti: TP.PKAUO.S04.C.U
+  guncel: TP.APIFON4
