@@ -8,9 +8,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 30 |
-| haber | OK | 59 |
+| haber | OK | 57 |
 | kurum_yayin_sayfalari | OK | 46 |
-| kuresel_gorunum | OK | 23 |
+| kuresel_gorunum | OK | 22 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -93,6 +93,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
+- 2026-12-15 **S&P Global**: [S&P'nin Türkiye raporu açıklandı: Şirketleri 2027'de hangi riskler bekliyor? haberi - Finans Gündem](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNk1TUzA3ajd4T2Rma0FZMGJINDl2N3NFdDAzQmt5VWhpTm9qRDJXSlVOOWU4elhnU1RLekVLalFmODRJdF9LWHZCQ0RQUC1BYUQ3X2ppZEFhWlJ4eHRNdHBIc0c4TGJQeHN4QjhjQmlWTXN1eVBJTHQ3WWZRMlNfWHhybV9zVVgySUVQYTFRbUpRYklDMHZscC04MjNvaUN5VllqSEJSSEpTY1p0c2JrNUdTWkJZY1RF?oc=5)
 - 2026-12-15 **Citi**: [Citi'nin 2027 Türkiye stratejisi değişti: Türk lirası ve faiz için yeni senaryo - CNBC-e](https://news.google.com/rss/articles/CBMitgFBVV95cUxOSEI2ejhxanVMYWc5LTNaXzdBV3dzeE94VEh2N2ZLLTZ3MmQ1amE3Z3V6VXNrc0wwUmxENjgyWkxIVTJoOUNxbnVaOEZXWE5teGI0MlNQWXdHWUxwRi1fb0l2eS1DcEVmT1lmWnRGQ1IwOW1MWVJnSVFxX093dndVZUpxcmZkZTZjZXZ0WjBfRmZyV29SdkZacllZU3pWaFFzNFp6YUpOQXlvM2g5cTN3ZktyY0p1Zw?oc=5)
 - 2026-12-15 **S&P Global**: [S&P’den Türk şirketlerine 2027 uyarısı: Borç ve faiz baskısı sürecek! - Haberiniz](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRFcwOE5MWFNpUGotNC1yUVFNUmsxVndrQS1nU3pVX1JyZE5BcWttb3V2dFRQTmY0YzdNbTkyTGRnMUF2SU10a29OX1BmX05BMXc2MlBNbTZ0RTFJcVlOd3F0TDQtZXlGSFdLRmJraG1QdnlGT0NCSmRiMk1TYzFzWlllTVpKMDNvQmFXbHpDenl0TUJk?oc=5)
 - 2026-12-15 **S&P Global**: [S&P’den Türk şirketleri için 2027 uyarısı: Derecelendirilenlerin yüzde 31’i negatif görünümde - 12punto](https://news.google.com/rss/articles/CBMixgFBVV95cUxPZnNtdXdad1FfbW1RdjdVRWtuNjNZYUJEMG41NTNSWlRVa0hQQ1NURGdyRDNrVWQwNmVYZGhqUFVXczVvdWV2MHlreDBCck9RbnNTUGw5LXA4V2dBVEtTTlNqaXBud0RaaTJoOWw1M05aWWtRNTd3TElJWVpJT0dKcmhrRkpLd081RWxONFIyU0lQR3NKZmxXVXItSEVmZ21HZDFGVV80b01VTXV3bTg4UDhPTkJ2SWpMMHdUcWdHYlFMWnk3N3c?oc=5)
@@ -117,7 +118,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-14 **HSBC**: [HSBC’den YKBNK, ASELS, TOASO’da Yoğun Alım - Finans Hattı](https://news.google.com/rss/articles/CBMicEFVX3lxTE5tQnBxYURzNUcyX1l5WmNCaEpZSHpNQzJCRXNNOGttTUZ4RDdjQTk2RFQyY0VfSmVScVFXcURqeVdMWkR4cTZOeFM1V09fdU01WHZvSUJ2MjI5alNYckhHZjVsMVJnS2JQY2NfdVpqMmg?oc=5)
 - 2026-12-14 **Morgan Stanley**: [Morgan Stanley Türk bankacılığındaki pozitif görüşünü geri çekti - Investing.com Türkiye](https://news.google.com/rss/articles/CBMisgFBVV95cUxQN1pTSVl2LS1jQk1IRmtJeVBwRmJ1cm9tTU1pSVY3RzhRZXZSWUN6TE1JNTZQSDA3VWNzdDF4NDlGdm9VRzIzZWtVUzNyTDVwa1ZiMUlNeVJiTy11ZjYtcTFsandwM0VtRXdOVjlTZEc4VngzeW85NzQxNjRJSXItSWloUVlGODdJZ2VCcld0STMtMEl6Q0x3cF85TE0yZ21DMlp0TzVydjV2b3NwUHBuTmRR?oc=5)
 - 2026-12-14 **Morgan Stanley**: [Morgan Stanley, Türk bankalarına yönelik olumlu görüşünü geri çekti - EKOTÜRK](https://news.google.com/rss/articles/CBMiogFBVV95cUxPc1VuVkthdHVnV283bzNZYk1CUklkUkZrYmJZMDlVcWd1Z2ROZksxcmlOaEh5WVZHbE81WTh4S0w5bE5MTGRFcGpZa1dmTkZBV1ZKU3dMVm5vcWxUVVFmVTBmd0FGYWRrdENTRFRVaE4wQjE5LWphTFYyQVhIandNQ2hYeU41T1FvM01Dc3lENVkySHNCUEVDZ0M0dF9rVU9PMXc?oc=5)
-- 2026-12-14 **Morgan Stanley**: [Morgan Stanley'den Türk bankalarına kârlılık uyarısı: Hedef fiyatlar revize edildi - Forbes Türkiye](https://news.google.com/rss/articles/CBMivAFBVV95cUxQd0dWRzVqa3M1X00xMkpsRWdGV1pzZjFKOUszUi16d2E2WnNKUGNkYWs2WkhSUjgxQXh5dUtna0NKbkxQUmtjVGc1cGF2aEt2X3VwTF8yVVk0Y0liUE9zbzBRR0QxNTBsTjNOYmwzY3Bud0lNcVk1TWgxZ2xCZFlRZGt3aXRHR2hWdjVoRHRpNzJ4aFRZNHA4bklCTVdWWmVfU1psajR5ZUU3cjhvYVU5V0hPTk5KVHpESDdBNw?oc=5)
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
