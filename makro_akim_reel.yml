@@ -1,0 +1,53 @@
+# MAKRO AKIM VE REEL FAIZ (19.11.2026) - SALT OLCUM. Ayrintilar makro_akim_reel.py basinda.
+# TCMB menkul kiymet istatistikleri Persembe yayimlanir; anket aylik. Hafta ici her gun 16:15 TR'de bakar,
+# veri degismediyse commit olusmaz.
+name: Makro Akim Reel
+# 20.11 (paket53): Bu depoda GUNDUZ `schedule:` tetikleri ~9 saat gecikiyor. Asil tetik Cloudflare kopru
+# (bist-kopru) zamanlayicisindan gelen repository_dispatch "makro_tetikle"; saatler cloudflare_kopru.js ZAMANLI tablosunda.
+# schedule yalniz gecikmeli yedek olarak durur.
+on:
+  schedule:
+    - cron: "15 13 * * 1-5"
+  repository_dispatch:
+    types: [makro_tetikle]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: EVDS
+        env:
+          TCMB_EVDS_API_KEY: ${{ secrets.TCMB_EVDS_API_KEY }}
+        run: python makro_akim_reel.py
+      - name: Makro aktivite (15.12 paket136; kartli harcama, kredi, ilk yayin arsivi)
+        continue-on-error: true
+        env:
+          TCMB_EVDS_API_KEY: ${{ secrets.TCMB_EVDS_API_KEY }}
+        run: pip install PyYAML==6.0.2 && python makro_aktivite.py
+      - name: Makro beklenti (16.12 paket137; PKA, hanehalki dagilimi, surpriz, genis aylik veri)
+        continue-on-error: true
+        env:
+          TCMB_EVDS_API_KEY: ${{ secrets.TCMB_EVDS_API_KEY }}
+        run: pip install PyYAML==6.0.2 && python makro_beklenti.py
+      - name: Commit
+        run: |
+          git config user.name "makro-akim-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/makro_akim_reel.json data/makro_akim_reel.md || true
+          for y in data/makro_aktivite.json data/makro_aktivite.md data/makro_beklenti.json data/makro_beklenti.md data/arsiv/makro_vintage; do [ -e "$y" ] && git add "$y"; done; true
+          # yalniz uretim zamani degistiyse commit atma: serilerde ya da ilk yayin arsivinde degisiklik var mi bak
+          if git diff --staged --quiet -- data/makro_akim_reel.md data/arsiv/makro_vintage; then git reset -q; exit 0; fi
+          git commit -m "Makro akim reel $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
+          for i in 1 2 3 4 5; do
+            if git push; then exit 0; fi
+            sleep $(( (RANDOM % 8) + 3 ))
+            git pull --rebase origin main || git rebase --abort
+          done
+          exit 1

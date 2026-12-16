@@ -555,6 +555,24 @@ def main():
              [f"- {r['ad']} ({r.get('son_donem')}): yıllık %{r.get('yillik_nominal_pct')}, 4 hafta ort. %{r.get('yillik_4hafta_ort_pct')}, "
               f"ivme {r.get('ivme_puan')}, reel %{r.get('yillik_reel_4hafta_pct')} · {', '.join(r.get('hisseler') or [])}"
               if r.get("durum") == "OK" else f"- {r['ad']}: {r.get('durum')}" for r in ma.get("seriler") or []]
+    mb = oku("data/makro_beklenti.json")                              # 16.12 (paket137): beklentiler ve surprizler (bilgi)
+    if mb:
+        L += ["", "## Beklentiler ve sürprizler (anket; bilgi, sinyal değildir)", "",
+              f"- Üretim {str(mb.get('uretim_utc'))[:16]} UTC (TCMB EVDS ✅). Revizyon = son anket − önceki anket."]
+        L += [f"- {r['ad']} ({r.get('son_donem')}): {r.get('son')} (önceki {r.get('onceki')}, revizyon {r.get('revizyon')})"
+              for r in mb.get("beklenti") or [] if r.get("durum") == "OK" and r.get("konu") in ("faiz", "enflasyon", "buyume", "enflasyon_sektorel")]
+        d = mb.get("dagilim") or {}
+        if d.get("durum") == "OK":
+            L.append(f"- Hanehalkı dağılımı ({d['son_donem']}): medyan %{d['medyan_aralik']}, %50+ bekleyen %{d['pay_50_ve_ustu']}")
+        if mb.get("ima_faiz"):
+            im = mb["ima_faiz"]
+            L.append(f"- İlk PPK beklentisi %{im['ilk_toplanti_beklenti_pct']} vs fonlama %{im['fonlama_pct']} → {im['beklenen_degisim_bp']} bp")
+        if mb.get("surpriz"):
+            sp = mb["surpriz"][-1]
+            L.append(f"- Son TÜFE sürprizi {sp['ay']}: gerçekleşen %{sp['gerceklesen']} − beklenti %{sp['beklenti']} = {sp['surpriz_puan']} puan")
+        L += [f"- {r['ad']} ({r['son_donem']}): yıllık %{r.get('yillik_pct', '-')}"
+              + (f", 12 ay farkı {r.get('fark_12ay_puan')} puan" if r.get("tur") == "oran" else "")
+              for r in mb.get("gerceklesen") or [] if r.get("durum") == "OK"]
     try:                                                               # 15.12 (paket134): karar panosu
         import karar_panosu
         kp = karar_panosu.satirlar()

@@ -60,7 +60,7 @@ def ozet_seri(tanim, ham, tufe):
     son4 = [v for v in (f(seri, j) for j in range(max(0, i - 3), i + 1)) if v is not None]
     once4 = [v for v in (f(seri, j) for j in range(max(0, i - 7), max(0, i - 3))) if v is not None]
     yil = f(seri, i)
-    enf = tufe_yillik(tufe, seri[i]["t"]) if tufe else None
+    enf = tufe_yillik(tufe, seri[i]["t"]) if tufe and tanim.get("reel", True) else None   # 16.12: USD serilerde reel yok
     ort4 = sum(son4) / len(son4) if son4 else None
     out = {"kod": tanim["kod"], "ad": tanim["ad"], "tur": tanim["tur"], "grup": tanim.get("grup"), "hisseler": tanim.get("hisseler", []),
            "son_donem": seri[i]["t"].isoformat(), "son_deger": seri[i]["deger"],
