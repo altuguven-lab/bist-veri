@@ -1,10 +1,10 @@
-# Akşam denetimi — 2026-12-16 (üretim 2026-12-16 19:57 TR)
+# Akşam denetimi — 2026-12-16 (üretim 2026-12-17 02:15 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
-## (a) Cloudflare zamanlı tetikleri: {'BEKLIYOR': 3, 'CALISIYOR': 1, 'OK': 42}
+## (a) Cloudflare zamanlı tetikleri: {'OK': 46}
 
-- 19:56 aksam_denetim_tetikle → Aksam Denetimi: **CALISIYOR** (in_progress, 19:57) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/49852661713)
+- Sorun yok.
 
 ## (b) Başarısız çalışmalar (7)
 
@@ -16,7 +16,7 @@ Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir
 - 11:04 Makro Akim Reel (workflow_dispatch): cek / Commit [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/49749644390)
 - 05:33 Risk ve Saglik Paketi (schedule): saglik / Saglik kontrolu [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/49702577464)
 
-Bilgi: schedule / workflow_run çalışmaları: Aday tablosu (schedule) 1, Aksam Denetimi (schedule) 3, Alarm Karnesi (schedule) 1, Arastirma Akisi (schedule) 4, Açığa Satış Topla (schedule) 2, BIST Resmi Veri (schedule) 1, BIST Veri Guncelleme (schedule) 1, Bilanco Takvimi (schedule) 2, Dusuk Teyit x Yuksek Hareket Gozlem (schedule) 1, Gunluk Gozlem Cetveli (schedule) 1, H12 P4 Hacimli (schedule) 1, H4 Golge Izleme (schedule) 1, H5 Alarm Filtresi (schedule) 1, H6 Golge Izleme (schedule) 1, Haber Akisi Guncelle (schedule) 1, IP8 gunluk sinyal arsivi (schedule) 1, KAP Bildirim Guncelle (schedule) 2, KAP Finansal Rapor Tarihleri (schedule) 1, KAP PDF Ozet (schedule) 1, Konsensus Topla (schedule) 1, Kopru Nabiz (schedule) 1, Kopru Sessizlik Izleyici (schedule) 3, Kopru oz testi (schedule) 1, Kuresel Gosterge (schedule) 3, Kurum Taramasi (schedule) 4, Makro Akim Reel (schedule) 1, Makro Guncel Durum (workflow_run) 7, Paket83 Olcum (schedule) 1, Paket83 Olcum (workflow_run) 2, Risk ve Saglik Paketi (schedule) 1, SQZ Skoru (VIOP Sikisma Radari) (schedule) 1, Sabah Veri Paketi (schedule) 1, Seans Kapanisi Paketi (schedule) 1, Senaryo Esik Kontrolu (schedule) 1, TCMB EVDS Veri (schedule) 1, TCMB EVDS Veri (workflow_run) 5, TCMB Yayin Takibi (schedule) 3, TV Arsiv Birlestir (schedule) 1, VIOP Hisse Vadeli Özet (schedule) 2, Veri Arsivi Gunluk (schedule) 1, Veri Arsivi Haber (schedule) 3, Yabanci Oran Arsiv (schedule) 1
+Bilgi: schedule / workflow_run çalışmaları: Aday tablosu (schedule) 1, Aksam Denetimi (schedule) 3, Alarm Karnesi (schedule) 1, Arastirma Akisi (schedule) 5, Açığa Satış Topla (schedule) 3, BIST Resmi Veri (schedule) 1, BIST Veri Guncelleme (schedule) 2, Bilanco Takvimi (schedule) 2, Dusuk Teyit x Yuksek Hareket Gozlem (schedule) 1, Gunluk Gozlem Cetveli (schedule) 2, H12 P4 Hacimli (schedule) 1, H4 Golge Izleme (schedule) 1, H5 Alarm Filtresi (schedule) 1, H6 Golge Izleme (schedule) 2, Haber Akisi Guncelle (schedule) 2, IP8 gunluk sinyal arsivi (schedule) 1, KAP Bildirim Guncelle (schedule) 2, KAP Finansal Rapor Tarihleri (schedule) 1, KAP PDF Ozet (schedule) 2, Konsensus Topla (schedule) 1, Kopru Nabiz (schedule) 2, Kopru Sessizlik Izleyici (schedule) 4, Kopru oz testi (schedule) 1, Kuresel Gosterge (schedule) 5, Kurum Taramasi (schedule) 4, Makro Akim Reel (schedule) 1, Makro Guncel Durum (workflow_run) 8, Paket83 Olcum (schedule) 1, Paket83 Olcum (workflow_run) 2, Risk ve Saglik Paketi (schedule) 2, SQZ Skoru (VIOP Sikisma Radari) (schedule) 1, Sabah Veri Paketi (schedule) 2, Seans Kapanisi Paketi (schedule) 1, Senaryo Esik Kontrolu (schedule) 1, TCMB EVDS Veri (schedule) 2, TCMB EVDS Veri (workflow_run) 5, TCMB Yayin Takibi (schedule) 5, TV Arsiv Birlestir (schedule) 2, VIOP Hisse Vadeli Özet (schedule) 3, Veri Arsivi Gunluk (schedule) 1, Veri Arsivi Haber (schedule) 4, Yabanci Oran Arsiv (schedule) 2
 
 ## (c) Köprü ve alarmlar
 
@@ -28,12 +28,15 @@ Bilgi: schedule / workflow_run çalışmaları: Aday tablosu (schedule) 1, Aksam
 ## (d) Veri tazeliği ve tutarlılık (brifing_on_kontrol.py, akşam)
 
 - Bayat dosya yok.
-- Açık çelişki: MAVI hedef (Ak Yatırım): 51.0 TL (2026-12-11), 63.0 TL (2026-12-11) ↔ ayni kurum, 7 gun
+- Açık çelişki: MAVI hedef (Ak Yatırım): 63.0 TL (2026-12-11), 51.0 TL (2026-12-11) ↔ ayni kurum, 7 gun
 - Açık çelişki: MAVI hedef (İş Yatırım): 57.0 TL (2026-12-10), 57.14 TL (2026-12-10) ↔ ayni kurum, 7 gun
 - Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: 2026-12-17 ECB para politikasi karari (toplanti 16-17.12) - birincil kaynakla teyit edilmedi
 - Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: 2026-12-17 TCMB PPK toplanti ozeti - birincil kaynakla teyit edilmedi
-- Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
-- Erişilemeyen: arastirma/kurum_yayin_sayfalari: BOS
+- Erişilemeyen: arastirma/hedeffiyat: Page.goto: Timeout 90000ms exceeded.
+Call log:
+  - navigating to "https://hedeffiyat.com.tr/", waiting until "networkidle"
+
+- Erişilemeyen: TÜİK takvimi (Actions): durum KESIF (ayristirici kesif asamasinda)
 - Hedef/fiyat oranı tuhaf: MGROS İş Yatırım 2026-12-15 (oran 2.35)
 - Hedef/fiyat oranı tuhaf: SOKM İş Yatırım 2026-12-15 (oran 2.7)
 - Hedef/fiyat oranı tuhaf: MAVI Ak Yatırım 2026-12-11 (oran 2.4)
