@@ -1,6 +1,6 @@
 # Beklentiler, sürprizler ve geniş gerçekleşen veri (bilgi katmanı)
 
-Üretim 2026-12-16T06:54 UTC. Kaynak TCMB EVDS (birincil ✅). Gözlem amaçlıdır, tavsiye değildir; hiçbir satır hisse sinyali değildir.
+Üretim 2026-12-16T08:05 UTC. Kaynak TCMB EVDS (birincil ✅). Gözlem amaçlıdır, tavsiye değildir; hiçbir satır hisse sinyali değildir.
 
 ## Beklentiler (anket)
 
@@ -30,7 +30,7 @@
 
 Hanehalkı dağılımı (2026-11): medyan aralık %30-39.99, %50 ve üstü bekleyen pay %29.8, %30 altı bekleyen pay %18.5.
 
-Piyasa katılımcılarının ilk PPK beklentisi %36.0 (2026-12 anketi); fonlama maliyeti %39.0 (2026-12-15) → beklenen değişim -300 baz puan.
+Piyasa katılımcılarının ilk PPK beklentisi %36.0 (2026-12 anketi); politika faizi %36.0 (2026-12-10 kararı) → beklenen değişim 0 baz puan. Fiili fonlama %39.0 (2026-12-15); fonlama − politika farkı 300 baz puan.
 
 ## Enflasyon sürprizi (aylık TÜFE, gerçekleşen − PKA beklentisi)
 
@@ -69,8 +69,8 @@ Piyasa katılımcılarının ilk PPK beklentisi %36.0 (2026-12 anketi); fonlama 
 | Issizlik orani (MA, %) | 2026-10 | 8.3 | - | -0.1 | - | -0.1 |  |
 | Konut satislari (adet) | 2026-10 | 131072.0 | -23.33 | - | - | 1636203.0 (1729997.0) | EKGYO, ENKAI |
 | Cari islemler dengesi (milyon USD) | 2026-10 | 1043.0 | 132.29 | - | - | -38435.0 (-27096.0) |  |
-| Ihracat (bin USD) | 2026-10 | 25873616.838 | 8.03 | - | - | 285641375.42 (270072815.06) | FROTO, TOASO, ARCLK |
-| Ithalat (bin USD) | 2026-10 | 32579997.004 | 3.39 | - | - | 380758727.93 (361117228.11) |  |
+| Ihracat (bin USD) | 2026-10 | 25873616.838 | 8.03 | - | - | 285641375.42 (270072815.05) | FROTO, TOASO, ARCLK |
+| Ithalat (bin USD) | 2026-10 | 32579997.004 | 3.39 | - | - | 380758727.93 (361117227.57) |  |
 | Turizm geliri (bin USD) | 2026-09 | 8022680.0 | 5.9 | - | - | 66429979.0 (63866941.0) | THYAO, PGSUS, TAVHL |
 | Genel butce dengesi (bin TL) | 2026-10 | -458557678.0 | None | - | - | -2641210418.9 (-2449110448.0) |  |
 | Genel butce faiz disi dengesi (bin TL) | 2026-10 | -157608801.0 | None | - | - | 142920328.1 (-410353633.0) |  |
@@ -80,5 +80,5 @@ Piyasa katılımcılarının ilk PPK beklentisi %36.0 (2026-12 anketi); fonlama 
 | TUFE kira endeksi | 2026-11 | 162.716 | 38.61 | 1.69 | 33.62 | - | EKGYO |
 | Yurt ici UFE genel endeksi | 2026-11 | 6076.82 | 28.0 | 1.31 | 22.03 | - |  |
 
-İlk yayın arşivi: 1498 yeni gözlem, 0 revizyon.
+İlk yayın arşivi: 0 yeni gözlem, 32 revizyon.
 Not: DİBS'ten enflasyon telafisi hesaplanmadı (⛔ EVDS'te getiri eğrisi yok, yalnız ISIN bazlı kupon oranı var).
