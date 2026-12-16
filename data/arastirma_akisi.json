@@ -1,17 +1,17 @@
 {
- "uretim_utc": "2026-12-16T07:08:16.805062+00:00",
+ "uretim_utc": "2026-12-16T07:32:14.558419+00:00",
  "kaynak_durumu": {
   "is_yatirim_rss": {
    "durum": "OK",
    "adet": 10
   },
   "hedeffiyat": {
-   "durum": "ERISILEMEDI",
-   "hata": "Page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://hedeffiyat.com.tr/\", waiting until \"networkidle\"\n"
+   "durum": "OK",
+   "adet": 30
   },
   "haber": {
    "durum": "OK",
-   "adet": 58
+   "adet": 57
   },
   "kurum_yayin_sayfalari": {
    "durum": "OK",
@@ -19,10 +19,10 @@
   },
   "kuresel_gorunum": {
    "durum": "OK",
-   "adet": 22
+   "adet": 23
   }
  },
- "yeni_kayit": 1,
+ "yeni_kayit": 2,
  "kayitlar_7gun": [
   {
    "kaynak": "İş Yatırım RSS",
@@ -3257,7 +3257,7 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tTk1HQzlRVW8zOEJvWFRyelVnZmc4VDRWLWVVZ3FnSTE4d3R5V2pZQnZwc0lDdXA3eUFfbFBZd1VPaTBkbndnSWlKNWdteUNabHc?oc=5",
    "sorgu": "Türkiye kredi notu Moody's OR Fitch OR S&P",
    "anahtar": "2f5995c09bf5a489",
-   "ilk_gorulme": "2026-12-16T07:08+00:00",
+   "ilk_gorulme": "2026-12-16T07:32+00:00",
    "takip_setinde": false,
    "revizyon": null
   },
@@ -4306,6 +4306,25 @@
    "sorgu": "outlook 2027 UBS OR \"Morgan Stanley\" OR \"Goldman Sachs\" OR \"JPMorgan\" OR BlackRock",
    "anahtar": "0357d911f70e38b3",
    "ilk_gorulme": "2026-12-11T05:21+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "Google News",
+   "teyit": "ikincil",
+   "kurum": "Barclays",
+   "kademe": null,
+   "grup": "yabanci",
+   "tarih": "2026-12-10",
+   "tip": "kuresel_gorunum",
+   "baslik": "OUTLOOK RAISED: Barclays Raises 2027 Brent Crude Outlook to $88/bbl on Tight Supply Outlook - EnergyNow.com",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNGJSSV9HYkVNbUhKcHg3VWpjRk9zTjRyNS03cFBybVROd0g2RjV2QlFja1hfUWFZRjBibnZVSmxkVkJzVzl1OHFhd2VnaTgteHJWdTkzMGVXQkVjSWtvSjBlTDR3OFF4RS1XM1d6YXowX3VXbXZidEhhSFpsZVpWTS0xdTNaczBEOTdKcHVhanlaQVY5aDVQMi1nM2pVemdfeEJKTkpveU4?oc=5",
+   "sorgu": "outlook 2027 ING OR \"ABN AMRO\" OR Santander OR EFG OR Barclays OR HSBC OR Amundi",
+   "anahtar": "88cbe85afcd64e24",
+   "ilk_gorulme": "2026-12-16T07:32+00:00",
    "takip_setinde": false,
    "revizyon": null
   },

@@ -7,13 +7,10 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | Kaynak | Durum | Adet |
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
-| hedeffiyat | ERISILEMEDI | Page.goto: Timeout 90000ms exceeded.
-Call log:
-  - navigating to "https://hedeffiyat.com.tr/", waiting until "networkidle"
- |
-| haber | OK | 58 |
+| hedeffiyat | OK | 30 |
+| haber | OK | 57 |
 | kurum_yayin_sayfalari | OK | 46 |
-| kuresel_gorunum | OK | 22 |
+| kuresel_gorunum | OK | 23 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
