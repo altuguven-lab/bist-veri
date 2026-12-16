@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-16 23:45
+# Kurum taramasi - 2026-12-17 01:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -10,7 +10,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-14 | 2 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 0 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-16 | 3 |
-| KAP arsivi | **OK** | 2026-12-16 | 62 kurum bildirimi |
+| KAP arsivi | **OK** | 2026-12-16 | 50 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -115,20 +115,18 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
-- ANELE: 12-09: 1, 12-10: 17, 12-14: 6, 12-15: 1, 12-16: 2
-- DSTKF: 12-09: 1, 12-10: 7, 12-11: 5, 12-14: 2, 12-15: 6, 12-16: 2
+- ANELE: 12-10: 17, 12-14: 6, 12-15: 1, 12-16: 2
+- DSTKF: 12-10: 7, 12-11: 5, 12-14: 2, 12-15: 6, 12-16: 2
 - IEYHO: 12-10: 3, 12-11: 1, 12-14: 1, 12-15: 6, 12-16: 2
-- KTLEV: 12-09: 1, 12-10: 8, 12-11: 4, 12-15: 2, 12-16: 1
-- ODINE: 12-09: 1, 12-10: 6, 12-11: 6, 12-14: 2, 12-15: 2, 12-16: 1
-- OZATD: 12-09: 1, 12-10: 4, 12-14: 1, 12-15: 1
+- KTLEV: 12-10: 8, 12-11: 4, 12-15: 2, 12-16: 1
+- ODINE: 12-10: 6, 12-11: 6, 12-14: 2, 12-15: 2, 12-16: 1
+- OZATD: 12-10: 4, 12-14: 1, 12-15: 1
 - SELEC: 12-10: 1, 12-11: 1, 12-14: 1, 12-15: 1
-- TEHOL: 12-09: 3, 12-10: 3, 12-16: 22
+- TEHOL: 12-10: 3, 12-16: 22
 - VSNMD: 12-14: 1
 
 ## Takvim (bugun-1 .. +14 gun)
 
-- 2026-12-15 16:30 ABD UFE (Kasim) (teyitli)
-- 2026-12-15 saat ? Takasbank yeni risk parametreleri yururlukte (teyitli)
 - 2026-12-16 10:00 TCMB Konut Fiyat Endeksi (Kasim) (teyitli)
 - 2026-12-16 saat ? Takasbank KYK gerekce alani yururlukte (teyitli)
 - 2026-12-17 10:00 TCMB kisa vadeli dis borc (Ekim) (teyitli)
@@ -146,12 +144,12 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 2026-12-22 14:30 TCMB finansal kesim disi firmalarin doviz varlik/yukumlulukleri (Ekim) (teyitli)
 - 2026-12-23 10:00 TCMB hanehalki beklenti anketi ve sektorel enflasyon beklentileri (Aralik) (teyitli)
 - 2026-12-24 16:30 ABD haftalik issizlik basvurulari (kurala gore)
-- UYARI: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
+- 2026-12-31 16:30 ABD haftalik issizlik basvurulari (kurala gore)
+- 2026-12-31 saat ? SPK kredili islem tedbirinin bitisi (teyitli)
 
 ## Kontrol edilemeyenler
 
 - takvim: 2026-12-17 ECB para politikasi karari (toplanti 16-17.12) - birincil kaynakla teyit edilmedi
 - takvim: 2026-12-17 TCMB PPK toplanti ozeti - birincil kaynakla teyit edilmedi
-- takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
 
 Gozlem amaclidir, tavsiye degildir.
