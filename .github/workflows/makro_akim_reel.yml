@@ -31,12 +31,17 @@ jobs:
         env:
           TCMB_EVDS_API_KEY: ${{ secrets.TCMB_EVDS_API_KEY }}
         run: pip install PyYAML==6.0.2 && python makro_aktivite.py
+      - name: Makro beklenti (16.12 paket137; PKA, hanehalki dagilimi, surpriz, genis aylik veri)
+        continue-on-error: true
+        env:
+          TCMB_EVDS_API_KEY: ${{ secrets.TCMB_EVDS_API_KEY }}
+        run: pip install PyYAML==6.0.2 && python makro_beklenti.py
       - name: Commit
         run: |
           git config user.name "makro-akim-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/makro_akim_reel.json data/makro_akim_reel.md || true
-          for y in data/makro_aktivite.json data/makro_aktivite.md data/arsiv/makro_vintage; do [ -e "$y" ] && git add "$y"; done; true
+          for y in data/makro_aktivite.json data/makro_aktivite.md data/makro_beklenti.json data/makro_beklenti.md data/arsiv/makro_vintage; do [ -e "$y" ] && git add "$y"; done; true
           # yalniz uretim zamani degistiyse commit atma: serilerde ya da ilk yayin arsivinde degisiklik var mi bak
           if git diff --staged --quiet -- data/makro_akim_reel.md data/arsiv/makro_vintage; then git reset -q; exit 0; fi
           git commit -m "Makro akim reel $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
