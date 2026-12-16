@@ -7,8 +7,11 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | Kaynak | Durum | Adet |
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
-| hedeffiyat | OK | 30 |
-| haber | OK | 57 |
+| hedeffiyat | ERISILEMEDI | Page.goto: Timeout 90000ms exceeded.
+Call log:
+  - navigating to "https://hedeffiyat.com.tr/", waiting until "networkidle"
+ |
+| haber | OK | 58 |
 | kurum_yayin_sayfalari | OK | 46 |
 | kuresel_gorunum | OK | 22 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
@@ -77,6 +80,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-16 [Günlük Açığa Satış Bilgileri 16/12/2026](https://arastirma.isyatirim.com.tr/2026/12/16/gunluk-aciga-satis-bilgileri-16-12-2026/) (diger)
 - 2026-12-15 [Uluslararası Piyasalar Kapanış Raporu – 15.12.2026](https://arastirma.isyatirim.com.tr/2026/12/16/uluslararasi-piyasalar-kapanis-raporu-15-12-2026-2/) (diger)
 - 2026-12-15 [En Çok Önerilenler Listesinde Değişiklikler](https://arastirma.isyatirim.com.tr/2026/12/15/en-cok-onerilenler-listesinde-degisiklikler-52/) (diger)
 - 2026-12-15 [İş Varant | İtfalar 15.12.2026](https://arastirma.isyatirim.com.tr/2026/12/15/is-varant-itfalar-15-12-2026/) (diger)

@@ -1,17 +1,17 @@
 {
- "uretim_utc": "2026-12-16T04:34:50.210407+00:00",
+ "uretim_utc": "2026-12-16T05:21:47.283503+00:00",
  "kaynak_durumu": {
   "is_yatirim_rss": {
    "durum": "OK",
    "adet": 10
   },
   "hedeffiyat": {
-   "durum": "OK",
-   "adet": 30
+   "durum": "ERISILEMEDI",
+   "hata": "Page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://hedeffiyat.com.tr/\", waiting until \"networkidle\"\n"
   },
   "haber": {
    "durum": "OK",
-   "adet": 57
+   "adet": 58
   },
   "kurum_yayin_sayfalari": {
    "durum": "OK",
@@ -22,8 +22,33 @@
    "adet": 22
   }
  },
- "yeni_kayit": 4,
+ "yeni_kayit": 2,
  "kayitlar_7gun": [
+  {
+   "kaynak": "İş Yatırım RSS",
+   "teyit": "birincil",
+   "kurum": "İş Yatırım",
+   "kademe": "A",
+   "grup": "yerli",
+   "tarih": "2026-12-16",
+   "tip": "diger",
+   "baslik": "Günlük Açığa Satış Bilgileri 16/12/2026",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kategoriler": [
+    "Genel",
+    "Yurtiçi Piyasalar",
+    "Günlük Raporlar",
+    "Günlük Açığa Satış Raporu"
+   ],
+   "link": "https://arastirma.isyatirim.com.tr/2026/12/16/gunluk-aciga-satis-bilgileri-16-12-2026/",
+   "anahtar": "d1fb03e8d472a7f4",
+   "ilk_gorulme": "2026-12-16T05:21+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
   {
    "kaynak": "Google News",
    "teyit": "ikincil",
@@ -2963,7 +2988,7 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tTk1HQzlRVW8zOEJvWFRyelVnZmc4VDRWLWVVZ3FnSTE4d3R5V2pZQnZwc0lDdXA3eUFfbFBZd1VPaTBkbndnSWlKNWdteUNabHc?oc=5",
    "sorgu": "Türkiye kredi notu Moody's OR Fitch OR S&P",
    "anahtar": "2f5995c09bf5a489",
-   "ilk_gorulme": "2026-12-16T04:34+00:00",
+   "ilk_gorulme": "2026-12-16T05:21+00:00",
    "takip_setinde": false,
    "revizyon": null
   },
