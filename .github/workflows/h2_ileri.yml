@@ -24,4 +24,4 @@ jobs:
       - name: Yayinla
         env:
           YAYIN_AD: h2-ileri-bot
-        run: bash yayinla.sh "H2 ileri $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/h2_ileri/sonuc.json data/h2_ileri/sonuc.md data/h2_ileri/deneme_kaydi.json
+        run: bash yayinla.sh "H2 ileri $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/h2_ileri/sonuc.json data/h2_ileri/sonuc.md data/h2_ileri/deneme_kaydi.json data/ardisik/H2_ILERI.jsonl
