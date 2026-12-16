@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-16 15:45
+# Kurum taramasi - 2026-12-16 17:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -120,7 +120,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - ODINE: 12-09: 1, 12-10: 6, 12-11: 6, 12-14: 2, 12-15: 2, 12-16: 1
 - OZATD: 12-09: 1, 12-10: 4, 12-14: 1, 12-15: 1
 - SELEC: 12-10: 1, 12-11: 1, 12-14: 1, 12-15: 1
-- TEHOL: 12-09: 3, 12-10: 3, 12-16: 10
+- TEHOL: 12-09: 3, 12-10: 3, 12-16: 16
 - VSNMD: 12-14: 1
 
 ## Takvim (bugun-1 .. +14 gun)
