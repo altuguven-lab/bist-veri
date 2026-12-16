@@ -1,9 +1,9 @@
 # Gunluk aday tablosu (golge olcum; tavsiye degildir)
 
-Uretim 2026-12-16T17:37 UTC | ileri kayit 4 gun (veri eksik 0, temiz bos liste 0) | olculen 0/60 | ort. fark None | NW t None | bootstrap None | plasebo p None | **BEKLIYOR**
+Uretim 2026-12-16T23:30 UTC | ileri kayit 4 gun (veri eksik 0, temiz bos liste 0) | olculen 0/60 | ort. fark None | NW t None | bootstrap None | plasebo p None | **BEKLIYOR**
 
 Bagliyici olcum: gerceklesebilir (d+1 acilis -> d+10 kapanis). Bilgi: kapanistan kapanisa None; kombinasyon kirilimi -; tekrar orani None; T+10 fiyati olmadigi icin dislanan 0.
-Gun sayaci: adayli 4, olgun (T+10 doldu) 0, olculemeyen (tum adaylar dislandi) 0, gec yayin (d+1 acilisindan sonra yayimlandi; olcume girmez) 0. Yayin zamani kaynagi: depoya ilk commit 3 gun, uretim zamani (commit bulunamadi) 1 gun.
+Gun sayaci: adayli 4, olgun (T+10 doldu) 0, olculemeyen (tum adaylar dislandi) 0, gec yayin (d+1 acilisindan sonra yayimlandi; olcume girmez) 0. Yayin zamani kaynagi: depoya ilk commit 4 gun, uretim zamani (commit bulunamadi) 0 gun.
 Grup-ardisik (ONAYLI): durum VERI_YOK, sonraki resmi bakis 15. olculen gunde z >= 7.626, kosullu guc None.
 
 ## 2026-12-16 - durum TAMAM
