@@ -1,12 +1,12 @@
 # Görüş akışı (Katman B: ekonomist, düşünce kuruluşu, uluslararası kurum, sektör bültenleri)
 
-Üretim 2026-12-16T09:52 UTC. Yalnız başlık ve bağlantı; metin kopyalanmaz. Konu etiketi başlıktan; görüşün yönü otomatik sınıflanmaz. Gözlem amaçlıdır, tavsiye değildir.
+Üretim 2026-12-16T15:52 UTC. Yalnız başlık ve bağlantı; metin kopyalanmaz. Konu etiketi başlıktan; görüşün yönü otomatik sınıflanmaz. Gözlem amaçlıdır, tavsiye değildir.
 
 ## Kaynak durumu (robots.txt bu çalışmada okundu)
 
 | Kaynak | Katman | robots | Sayfa | Başlık | 16.12 elle bakış |
 |---|---|---|---|---|---|
-| Mahfi Eğilmez (blog) | ekonomist | ✅ IZINLI (robots.txt yok (HTTP 404)) | OK | 25 | izinli (/search, /share-widget yasak) |
+| Mahfi Eğilmez (blog) | ekonomist | ✅ IZINLI (robots.txt izin veriyor) | OK | 25 | izinli (/search, /share-widget yasak) |
 | TEPAV | dusunce | ✅ IZINLI (robots.txt izin veriyor) | OK | 15 | izinli (/api/ ve _rsc yasak) |
 | BETAM (Bahçeşehir Üniv.) | dusunce | ✅ IZINLI (robots.txt izin veriyor) | OK | 5 | izinli (/wp-admin/ yasak) |
 | Koç Üniv. EAF | dusunce | ◐ haber sorgusu DEVRE_DISI (16.12 ilk calisma SAYFA_OKUNAMADI (HTTPError; site baska alana yonleniyor). Haber sorgusuna tasindi.) | ISTENMEDI | 0 | okunamadi (yonlendirme) |
@@ -21,19 +21,14 @@
 | DHMİ yolcu istatistikleri | mikro | ✅ IZINLI (robots.txt yok (HTTP 404)) | OK | 11 | izinli (16.12 ilk calisma) |
 | Türkiye Çelik Üreticileri Derneği | mikro | ✅ IZINLI (robots.txt izin veriyor) | OK | 7 | bakilamadi |
 
-## Bu çalışmada yeni görülen (12)
+## Bu çalışmada yeni görülen (7)
 
-- [TEPAV] - [01 Rapor PDF "Made in Europe" Sektörel Çalışma Programı | Çelik Sektörü Raporu TEPAV · 16 Aralık 2026](https://www.tepav.org.tr/tr/yayin/s/2415) · birincil
-- [TEPAV] - [02 Rapor PDF "Made in Europe" Sektörel Çalışma Programı | Otomotiv Sektörü Raporu TEPAV · 16 Aralık 2026](https://www.tepav.org.tr/tr/yayin/s/2414) · birincil
-- [TEPAV] - [03 Rapor PDF "Made in Europe" Sektörel Çalışma Programı | Alüminyum Sektörü Raporu TEPAV · 16 Aralık 2026](https://www.tepav.org.tr/tr/yayin/s/2413) · birincil
-- [Mahfi Eğilmez] 2026-12-11 [Mahfi Eğilmez'den servet uyarısı. Tehlikeyi açıkladı - Nefes Gazetesi](https://news.google.com/rss/articles/CBMisgFBVV95cUxNSjdKeFlDdnlzSXpTQzRzdHhfVVRVZmlDdXNmVVdBLXVBak5CQnVOcWJITDVtSUhSRFVVN2NrYnU0QW9DNG4ydUFEY3NOVU5vUG5mRkMxSThtQ2F0b181UDlLcDBkdHJnbEdmSUFINHlMNy1VYkJoWk15cGlTNEt0bmlWcm8waWhiczRTOHlwMV9UN0lYbkNMWkRrSE5qU3lzdmh6bEFmNnAzaURLNHY5OHlR?oc=5) · ikincil
-- [Selva Demiralp] 2026-12-09 [Küresel Perspektiften Sağlık Sistemine Bakış Semineri - WinAlly](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZDRRLXVTVE9FRFRqMXdXQXN3eVM0cS1CN3gzR2dfV0s3WnMyRlBxTzdKcVNHN1JGdEM1SkR3UkVPeVdqVXBUOGlhTFZNdkx3OUU2dHhGY0s0M1JMYnROZ0IzdUp1SkpyS1lXdFpmSFYxTW92Rk00SXFIQUxVTkZ6VFRVUTI?oc=5) · ikincil
-- [Şebnem Turhan (derleme)] 2026-12-15 [Aselsan; Sabancı'yı 10'a Koç Holding'i 3'e katladı - Ekonomim](https://news.google.com/rss/articles/CBMilwFBVV95cUxOeFFhRXQ2eWFnWjZHdkVnN1pyQXNmcG84QWpqeUVHY2VfM0lVbjI2UjY3TnhxQXdtSzMwNmtwOFpZQ2RWVjkzMC1BWllCNTd3NmdHNjBraVpRclJOVVY5Y2JGR3Rsck9IbFR5bUlqOXQyMk5QRWw0TXF2RXkzU0lSZWZLR1ZoNlh6QW0taVBiQmVuMld4WEpj?oc=5) · ikincil · konu: kur
-- [Ekonomist anketleri] 2026-12-11 [TCMB anketinde yıl sonu enflasyon tahmini yüzde 30’un altına indi - Paratic Haber](https://news.google.com/rss/articles/CBMijgFBVV95cUxNU2NUeDFwcndzSW5fRmhORlNmbkpQTFpvUllIQ1dZMnRZRWZGeE1Zcm1TUExyTm5tdG9zaUlIRWpCbzNyd3lnTHl1bjZyeUthbEUyVEFaSXRUeGdfSnFDRmwwOUpydlRnZk12UlJ0cmxsa0lwMmVqNHdlc29vWThYbjZ3OTZRaGlpT2haUXd3?oc=5) · ikincil · konu: enflasyon
-- [IMF] 2026-12-16 [ING’den Türkiye değerlendirmesi: Dolar, faiz ve enflasyon tahminlerini açıkladı - Paratic Haber](https://news.google.com/rss/articles/CBMingFBVV95cUxNeUhFMVJRb0xiSk1zN0JKNDhOeVVBazNLUkxLU3NtZE56dzhHX1oyZlNKZ2VENFRYSEpkUlRJS1J1cy13dXctM1EtMmpCd2VtUi0tNDBsSVhXYTk5bXB6R21qWEt2dDR1MjNNcmNLdkk3VDlidS1aeExFaDY3R3p5QndNYmY3OFFPX2lhRUJ6VmE3UDF3ZDNqQTJid1F5QQ?oc=5) · ikincil · konu: faiz, enflasyon, kur
-- [İSO PMI] 2026-12-16 [İSO Başkanı Dalgakıran, iç talep ve yatırımlarda iyileşme için 2027'nin ikinci yarısına işaret etti - Anadolu Ajansı](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNb21ZcXJLbUVWa18yQXRRcVFxTXROVEhQenEyN0pKNXFuZF9xdzBDUVNTY1ptZ2V6aVlRTWhwVzhuSTdXeVdKZXdNbno1WHVYZTNHRDFUZGZTREpHVExNREJrZ290VEdRNDljdEQtaFUzOWh3VE1ULUJyaEdRbUNSaXh5eWxSOVhVa1pmOGs5VktxMjRWZU9ZbVhBLUNVcXZxSUtBSTdTdmJfcnhUd2pPVm91NnJ4bTBlMXRsYzBmSFdEQlIwcVFsZU5KS09ubFVzYU9DWQ?oc=5) · ikincil · konu: buyume
-- [İSO PMI] 2026-12-12 [ANALİZ: Manşete bakmayın, sanayi üretimi durma noktasında - Para Analiz](https://news.google.com/rss/articles/CBMilgFBVV95cUxNaXVHU0JLREtMbjNTT29wd3Y1SEo0VFJ6aVNsNUxYajVtdHA2aGJ6aXdQTDZGa0FQRGZfV0lERDU3V3NiUEN3Q3FqSXZJRWQ5TzA3SmN5d1hFWkUwdmdVWjkzN282ZFAzUll2bjYxZWxLdm0xaTRpazdvcG1pVWhONWtlZ2NneG9QXzFpRFUzdTlEVmoxQ0E?oc=5) · ikincil
-- [İSO PMI] 2026-12-16 [İSO Başkanı Dalgakıran, 2027'de yüzde 4,2 büyümeye temkinli iyimserlikle bakıyor - Son Dakika](https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2NHZk5XZm5jVy11NlViV2hJdWdMSXlUQlZWRC1KOTBHcFVSOXBsd2tyX0VxcHFKaHV1ZlpxcDNxcGsxZTR3MUl6bWp6SUZZRi1ab3dPVTJpaVcwTWVVdE5Gd21ydEFEY1dBWlpEdmJWRmYyV05QZkxKZlAxQTRNbUs2Q2RZZ3FMOGtYUzVUQWIzc2d4NDFmWFBZLWxXZ0ZX?oc=5) · ikincil · konu: buyume
-- [İSO PMI] 2026-12-16 [İSO Başkanı Dalgakıran: Yatırımda toparlanma 2027 ortasını bulabilir - Dosya Haber](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMmdPb0IzdHBEcktaVW9nb0prV3g2MW1tOUQyNkl1TlNORXNHUWt3dkhVLWlhVXZLWnFVNmRMcnNfdUZxVURBdkF6RlFQZ2VzaTA0NEl0RDhHTGFqOElYMHBkME9TcUJnOUx2OUpzREZNX1ZvUDNLRkphcC0tQ2FuME1aNEVyUmg2SjgxMDdfam9CU0hjMmZpejJKQmoyN1psRlN4N0JyTzQ5QQ?oc=5) · ikincil
+- [Dünya Bankası - Türkiye] - [https://www.worldbank.org/en/news/press-release/2026/12/15/world-bank-to-help-turkiye-expand-manufacturing-exports-and-create-better-jobs](https://www.worldbank.org/en/news/press-release/2026/12/15/world-bank-to-help-turkiye-expand-manufacturing-exports-and-create-better-jobs) · birincil · konu: banka_kredi, dis_denge
+- [Mahfi Eğilmez] 2026-12-11 [Mahfi Eğilmez: Negatif servet etkisi tüketimi ve büyümeyi zorluyor - Ekonomi Dünya](https://news.google.com/rss/articles/CBMiowFBVV95cUxPcW15TW9nREpvV3JIV1h4ZE13bkZhOFd5NGdvSWxDcHJqTU1GLVM0cF9TUjduSXZFck5fdW1RVEZDMXFqY0JOZ3VUT09WTl96Q1U0cTlZVmplQmRha092RTBxQTM2blNsWV9GMjJGQVFIMmNzSVk5dUdjUmdEVUtDX3VJc1lwSFRJbmwxXzBhb3dRRlZQWTJpYmlEV0tuYVh0TUpB?oc=5) · ikincil · konu: buyume
+- [Haluk Bürümcekçi] 2026-12-15 [Haluk Bürümcekçi: Asgari Ücrete Geçen Senekine Paralel %25 Zam Olabilir! - Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5QRlI4UWJXNUZhSGktQnBQWUlmNmFZN2hJWUZ1LWFGMERUYVhwTGFBdnRuUFdJYktjYjlz?oc=5) · ikincil
+- [Ekonomist anketleri] 2026-12-11 [Piyasalarda Fed ve yapay zeka korkusu - Ekonomi Haberleri - A Para](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcW5HaG94eFJGTmt3alZrckRhNWp1ZWI4WDZpRGtCV3plbFZGQ1R4VWJpaXFuOVA0TUNlWlMtcnVaU2tOZ3luanBNc0xBSndvbFFIM2RFM211aXVELWlZWlVfc29MXzA4TkxYMjZSOUQ1dXpwalI0OXZsa1dTWURlWmZ6WUtZQ3dS?oc=5) · ikincil
+- [IMF] 2026-12-16 [IMF Dünyanın En Büyük Müslüman Ekonomilerini Açıkladı, İlk Sırada Türkiye Var - Stratejik Düşünce Enstitüsü](https://news.google.com/rss/articles/CBMiugFBVV95cUxQVzdiYzZ5NjMyUTJDYVpPdFcxM3ZUcl9mTkRoRjFGY1FsRjNlaTluXzNadHNoT2xVQXgzcTl5T3BHNmFzeDlfQWNwdDI0Z2psdlBwV2F0NVV3WUxmR01hYWZJU2ctUkpqTEhMT0RlTkZGLVE2VFpLSXNrT0w5TktEd3pUZGRVN0Myai1UM3djRDRNZlQwdnpOUDJZWXVPZ0Myc0dPV0ZTVi1HU3FMa2pFaE5pTXpQZUs4dEE?oc=5) · ikincil · konu: faiz
+- [IMF] 2026-12-16 [IMF’den Zambiya’ya 1,43 milyar dolarlık kredi - Haber 7](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUVHU3BfX0E0VUpkdVk0QXRfSnlDMDNYbHcyczdVaG5JWTJNSnVNN3ZmaDZZb1QzSk1ZT3FIS0JQV3RWNFdSYzRHZFZwT2t2MFVYdlhma2wtcm44aW9ESzFhRzZrbk51cFpLWWg5OHM3VXpRaEJ2T0lYUkx1QjVJd0V1U05WNFd0d01oN2x0bXNiQ3Y1dWfSAZgBQVVfeXFMT3lvLXh0UW5yUC00QmRvX1cweFNBekJTMmVCREFtazNfQU1pYjFxeTFnMUo1eElzWDBIRWtlVWFYTnZkUUd6VVhVQjlzQmF4TjFIbEFnX1dvRHc5WjhKUTlRc29OZ1JmQ29aY2FLOE1fYVc2dXRUVkozQXRkX2RBQnpDbmhackZXYXBpd2dPMGpmRnJiZi1mS3o?oc=5) · ikincil · konu: kur, banka_kredi
+- [ODMD] 2026-12-10 [Otomobil pazarının yarısından fazlası hibrit ve elektrikli oldu - Yeni Birlik](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTjNtT3M4dDNlV095S09kalVkS19JTnYxYWVOLVBWYTJOTmVuWnhsN0luZWRza2Q1dlZZeE1sRUVGR2hObmEya3hvV2doSFBfZDlaRFFybmYxaHZtUzZ3Y0xKNDd0enRsQkN0d0ZCRU05Nko4OU9jSVFqWFM4UlR6MEEyV3Zfa0dEcUZsSS12bE9IZ0FRZ3ZLSEN5RklBNkx5dW1xVld5TmpwY2QtYnc?oc=5) · ikincil
 
 X/Twitter doğrudan okunmaz; ekonomistlerin paylaşımları yalnız basına yansıdığı kadarıyla (◐).

@@ -8,9 +8,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 30 |
-| haber | OK | 59 |
+| haber | OK | 45 |
 | kurum_yayin_sayfalari | OK | 46 |
-| kuresel_gorunum | OK | 22 |
+| kuresel_gorunum | OK | 21 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -79,6 +79,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-16 [İş Varant Raporu: İş Varant 16/12/2026](https://arastirma.isyatirim.com.tr/2026/12/16/is-varant-raporu-is-varant-16-12-2026/) (diger)
 - 2026-12-16 [FX Teknik Analiz Raporu 16/12/2026](https://arastirma.isyatirim.com.tr/2026/12/16/fx-teknik-analiz-raporu-16-12-2026/) (diger)
 - 2026-12-16 [İş Varant | İtfalar 16.12.2026](https://arastirma.isyatirim.com.tr/2026/12/16/is-varant-itfalar-16-12-2026/) (diger)
 - 2026-12-16 [Piyasalarda Bugün 16/12/2026](https://arastirma.isyatirim.com.tr/2026/12/16/piyasalarda-bugun-16-12-2026/) (diger)
@@ -98,7 +99,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-15 [Sermaye Artırımları/Azaltımları ve Temettü Ödemeleri 15/12/2026](https://arastirma.isyatirim.com.tr/2026/12/15/sermaye-artirimlari-azaltimlari-ve-temettu-odemeleri-15-12-2026/) (diger)
 - 2026-12-15 [Pay Geri Alımları 15/12/2026](https://arastirma.isyatirim.com.tr/2026/12/15/pay-geri-alimlari-15-12-2026/) (diger)
 - 2026-12-15 [Günlük Yabancı Oranları 15/12/2026](https://arastirma.isyatirim.com.tr/2026/12/15/gunluk-yabanci-oranlari-15-12-2026/) (diger)
-- 2026-12-15 [Teknik Bülten 15/12/2026](https://arastirma.isyatirim.com.tr/2026/12/15/teknik-bulten-15-12-2026/) (diger)
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
@@ -141,6 +141,8 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Küresel kurum görünümleri ve yayınları (son 14 gün; haber ◐, kurum sayfası ✅)
 
+- 2026-12-16 **ING**: [Real Estate, Housing & Construction The Netherlands 16 December Dutch housing market in 2027: less tight, house prices broadly stable ING Research expects house prices in the Netherlands to be around ](https://think.ing.com/articles/dutch-housing-market-2027-less-tight-house-prices-stable/)
+- 2026-12-16 **ING**: [The Netherlands 16 December Dutch growth set to remain modest in 2027 despite budget reprieve Recent data suggests that Dutch GDP continues to grow, but at a moderate pace](https://think.ing.com/articles/dutch-growth-set-to-remain-modest-despite-budget-reprieve/)
 - 2026-12-16 **ING**: [Healthcare 16 December What’s on the Christmas menu in the age of weight loss drugs? Weight loss drugs could change the Christmas menu significantly](https://think.ing.com/articles/whats-on-the-christmas-menu-in-the-age-of-weight-loss-drugs/)
 - 2026-12-16 **ING**: [Commodities daily 16 December The Commodities Feed: Oil under pressure as Persian Gulf supply recovers Oil struggles as supply concerns ease](https://think.ing.com/articles/the-commodities-feed-lme-aluminium-inventories-rise-as-tightness-eases/)
 - 2026-12-16 **ING**: [16 December FX Daily: Currency weakness to enter policy equation We expect a hawkish hold by Sweden's Riksbank today](https://think.ing.com/articles/fx-daily-currency-weakness-to-enter-policy-equation/)
@@ -159,8 +161,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-15 **Barclays**: [Barclays Lowers Its Outlook for LVMH and Hermès in 2027 - Luxus Plus](https://news.google.com/rss/articles/CBMiigFBVV95cUxOOHBrbGJMb054a2JFSVJZekp5MVFqZHNzdk1INjJfSm54bVVWQW8zVWJVdVd0R3ZhdXNHSVdwRzhHUVZ1NmxZY1lkUmVadXRWNW5yQzN4YUthc0ZkenFMSEhqZlBZYVBUYVRDdWhHcDdxbnRjNEU3V3loT3dRY2JsbDUtM3NYTGktUXc?oc=5)
 - 2026-12-15 **ING**: [China 15 December Chinese data comes in soft amid auto sector weakness Growth momentum looks to be waning in homestretch of 2026, upping case for stimulus](https://think.ing.com/articles/china-november-data/)
 - 2026-12-14 **Goldman Sachs**: [Goldman Sachs Cuts 2027 US Growth Forecast After Market Wobbles - Bloomberg.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxNTkxQVVIyUC0tNDRfTmZZcVdDd1Fxb2pidDZfbi12bkd2SE1mQVkwUGpnaC1yVmRfOUVJbHlGRjM4bFVnMnJsZDM3dHpfVVlzQUx6bzAxbUdHUW9XTTlidnlTcmZFWHA5bm5zVlVKS053cEtZeUYwbUQzbUgwU0JLbFRDYzNsRTAxV0RNdzNMNTBja25RLUdaa1I3U095QVlMQzJrRFpJWkd3bVV5Ujl3RU55UjE?oc=5)
-- 2026-12-14 **BlackRock**: [BlackRock’s 2027 Global Outlook: Bouncing Between Scarcity and Abundance - The Dark Side Of The Boom](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOXJpQ0J2Ty1GWUFJWUYzNjBqUmE2NC1IM3RXNkFEUFFKaV9WOHBjMUtMdjJVTHJEeWZWemZGNkF3OElFUy13STVZOVJIRmQ4WFk1SXI1Z1ZSd2F0ZlA5VjZscjllSkhrOTFDX213NkFFOEdBeUtsRXk1eWpSYTRNVDgyYXhJcGl2NDh3?oc=5)
-- 2026-12-14 **Morgan Stanley**: [Morgan Stanley's Tom Miles shares his M&A outlook for 2027 - CNBC](https://news.google.com/rss/articles/CBMioAFBVV95cUxNbWFiS1c1aUMyWE4xbF9iM0pFLVhWQXpYV0tua3JQRWUxRjNOX2kyZ1pwWTQ4MFZJdGlaeDhWUllGcGxhTHcxTFladmR6MVFUbUk1NUtaWkc5UTl6LXNuemZaWUNtWUR4cUpuQk5RaVBhSkJYZHNVeUxxWlZCVm5vM1BfZFFIZU5QLU5Ta1NuMnJMUE5vem1BMEJPX1NEdDJ4?oc=5)
 
 ## Yabancı aracı kurum takas haberleri (son 7 gün, ◐; araştırma değil, işlem akışı)
 
