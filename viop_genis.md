@@ -1,47 +1,47 @@
-# VİOP geniş özet — 2026-12-15
+# VİOP geniş özet — 2026-12-16
 
 Betimleyicidir; alarm/karar girdisi değildir. Gözlem amaçlıdır, tavsiye değildir.
 
-Arşivdeki gün: 2454 (2017-03-06 → 2026-12-15). z-skor penceresi 60 gün, en az 20 gün gerekir.
+Arşivdeki gün: 2455 (2017-03-06 → 2026-12-16). z-skor penceresi 60 gün, en az 20 gün gerekir.
 
 ## Endeks vadelileri
 
 | Endeks | Yakın vade | Kalan gün | Uzlaşma | Baz % | Baz yıllık % | Baz z | Toplam AP | AP Δ | Hacim mlr TL | Takvim faizi % |
 |---|---|---|---|---|---|---|---|---|---|---|
-| XU030 | F_XU0301226 | 16 | 13928 | 1.518 | 34.64 | 0.2 | 635,037 | +1,944 | 41.32 | 30.94 |
-| XLBNK | F_XLBNK1226 | 16 | 12901 | – | – | VERI_YETERSIZ | 14,628 | +1,086 | 1.92 | 32.91 |
+| XU030 | F_XU0301226 | 15 | 13664 | 1.529 | 37.21 | 0.34 | 685,501 | +50,464 | 34.87 | 31.02 |
+| XLBNK | F_XLBNK1226 | 15 | 12763 | – | – | VERI_YETERSIZ | 14,311 | -317 | 0.76 | 33.82 |
 
 ## USD/TRY vadeli eğrisi
 
-Yakın→~3 ay ima yıllık faiz: **31.46%** (z 0.91) · toplam AP 3,944,946
+Yakın→~3 ay ima yıllık faiz: **31.36%** (z 0.76) · toplam AP 4,142,909
 
 | Vade | Kalan gün | Uzlaşma | AP |
 |---|---|---|---|
-| 2026-12-31 | 16 | 51.881 | 2,522,883 |
-| 2027-01-29 | 45 | 53.175 | 976,006 |
-| 2027-02-26 | 73 | 54.426 | 112,871 |
-| 2027-03-31 | 106 | 55.906 | 198,018 |
-| 2027-04-30 | 136 | 57.199 | 46,175 |
-| 2027-05-31 | 167 | 58.573 | 35,104 |
-| 2027-06-30 | 197 | 59.834 | 12,676 |
-| 2027-07-30 | 227 | 61.15 | 14,945 |
+| 2026-12-31 | 15 | 51.869 | 2,487,171 |
+| 2027-01-29 | 44 | 53.17 | 1,207,620 |
+| 2027-02-26 | 72 | 54.402 | 112,825 |
+| 2027-03-31 | 105 | 55.88 | 198,385 |
+| 2027-04-30 | 135 | 57.189 | 46,481 |
+| 2027-05-31 | 166 | 58.525 | 35,109 |
+| 2027-06-30 | 196 | 59.845 | 12,756 |
+| 2027-07-30 | 226 | 61.144 | 16,116 |
 
 ## Opsiyonlar
 
-XU030 endeks opsiyonu: put/call AP **0.765** (z -0.21), put/call hacim 0.661 · call AP 80,884, put AP 61,869
-Hisse opsiyonları toplam: put/call AP 0.779 (call 966,651, put 753,001)
+XU030 endeks opsiyonu: put/call AP **0.754** (z -0.29), put/call hacim 0.809 · call AP 83,272, put AP 62,753
+Hisse opsiyonları toplam: put/call AP 0.772 (call 980,453, put 756,753)
 
 | Dayanak | Call AP | Put AP | P/C |
 |---|---|---|---|
-| EKGYO | 216,576 | 317,527 | 1.466 |
-| YKBNK | 255,268 | 28,298 | 0.111 |
-| ISCTR | 116,398 | 130,959 | 1.125 |
-| AKBNK | 105,464 | 60,477 | 0.573 |
-| SAHOL | 70,498 | 20,765 | 0.295 |
-| TTKOM | 40,843 | 24,946 | 0.611 |
-| KCHOL | 28,054 | 19,493 | 0.695 |
-| EREGL | 19,279 | 23,155 | 1.201 |
-| PETKM | 16,471 | 16,932 | 1.028 |
-| SISE | 10,060 | 23,016 | 2.288 |
+| EKGYO | 216,576 | 317,567 | 1.466 |
+| YKBNK | 246,258 | 27,798 | 0.113 |
+| ISCTR | 128,398 | 131,009 | 1.02 |
+| AKBNK | 106,382 | 60,512 | 0.569 |
+| SAHOL | 70,558 | 20,765 | 0.294 |
+| TTKOM | 41,489 | 24,946 | 0.601 |
+| KCHOL | 28,054 | 20,861 | 0.744 |
+| EREGL | 21,631 | 23,065 | 1.066 |
+| PETKM | 16,771 | 17,242 | 1.028 |
+| SISE | 10,601 | 23,012 | 2.171 |
 
 Notlar: AP = açık pozisyon (sözleşme adedi). Baz = yakın vade uzlaşma / spot kapanış − 1; uzlaşma ile spot kapanışı aynı anı göstermeyebilir, küçük farklar gürültüdür. USD/TRY için spot→yakın ima faiz rapora alınmaz (Yahoo kur kapanışı ile VİOP uzlaşma saati farklı, vade yaklaştıkça gürültü büyür); spot gerektirmeyen yakın→3 ay ölçüsü kullanılır. Put/call oranı korunma talebini betimler, yön söylemez. Hiçbir satır sinyal değildir.
