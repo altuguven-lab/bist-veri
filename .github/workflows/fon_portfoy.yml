@@ -1,9 +1,11 @@
 # FON PORTFOY OKUYUCUSU (16.12.2026, paket147). Ayrintilar fon_portfoy.py basinda. Aylik raporlar ayin ilk gunlerinde yayimlanir;
 # her is gunu bir kez bakilir, yeni donem yoksa commit olusmaz.
 name: Fon Portfoy
+# 16.12 (paket150): otomatik indirme kapali; yuklenen PDF gelince calisir (push), elle de baslatilabilir. Zamanlanmis istek yok.
 on:
-  schedule:
-    - cron: "15 14 * * 1-5"
+  push:
+    paths:
+      - "data/fon_portfoy/girdi/**"
   workflow_dispatch:
 permissions:
   contents: write
