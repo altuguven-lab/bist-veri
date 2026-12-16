@@ -37,7 +37,8 @@ def test_veri_yok_ve_belirsiz_stopaj():
     r = s.arac_hesapla({"ad": "E", "seri": "e", "kotasyon": "basit", "vade_gun": 91, "para_birimi": "USD", "stopaj": "yok"}, None, None, KURAL, B)
     assert r["durum"] == "VERI_YOK"
     r2 = s.arac_hesapla({"ad": "E", "seri": "e", "kotasyon": "yillik_bilesik", "vade_gun": 365, "para_birimi": "USD", "stopaj": "yok"}, 6.0, "x", KURAL, B)
-    assert r2["net_yillik_pct"] == 6.0 and "belirsiz" in r2["not"]
+    # 16.12 (paket155): belirsiz stopajda net hesaplanmaz, siralama disi; brut yalniz bilgi
+    assert r2["durum"] == "STOPAJ_BELIRSIZ" and r2["brut_yillik_pct"] == 6.0 and "belirsiz" in r2["not"]
 
 
 def test_config_tutarli():

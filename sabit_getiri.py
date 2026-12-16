@@ -61,8 +61,16 @@ def arac_hesapla(a, brut, tarih, kurallar, bugun):
     net = brut * (1 - (s or 0) / 100) - ucret if s is not None else brut - ucret
     out["net_basit_pct"] = round(net, 2)
     out["net_yillik_pct"] = round(yillik_bilesik(net, a["kotasyon"], a["vade_gun"]), 2)
+    out["fiyat_turu"] = a.get("fiyat_turu") or {"piyasa_gunluk": "gosterge", "evds": "ortalama"}.get(a.get("kaynak"), "bilinmiyor")
+    if a.get("ucret_pct"):
+        out["fiyat_turu"] = "varsayim"
     if s is None:
-        out["not"] = "stopaj belirsiz: brut getiri kullanildi"
+        # 16.12 (paket155; dis inceleme): stopaj belirsizse brut deger net siralamaya GIRMEZ. Brut bilgi olarak kalir.
+        out["durum"] = "STOPAJ_BELIRSIZ"
+        out["brut_yillik_pct"] = out.pop("net_yillik_pct")
+        out.pop("net_basit_pct", None)
+        out["not"] = "stopaj belirsiz: net hesaplanmadi, siralama disi (brut yalniz bilgi)"
+        return out
     b = k.get("bitis")
     if b and (dt.date.fromisoformat(b) - bugun).days <= UYARI_GUN:
         s2 = stopaj_orani(k, bugun, sonrasi=True)
@@ -126,19 +134,27 @@ def md(out):
     sen = out.get("senaryolar") or {}
     L += ["Kur senaryoları: " + "; ".join(f"{k}: TL yılda %{v['deger_kaybi_pct']} değer kaybı ({v['kaynak']})" for k, v in sen.items())
           + (f". Enflasyon beklentisi (PKA 12 ay): %{out['enflasyon']['pct']} ({out['enflasyon']['donem']})." if out.get("enflasyon") else ""), "",
-          "| Araç | Son veri | Brüt % | Stopaj % | Net yıllık % | " + " | ".join(f"TL ({k}) % | TL reel ({k}) % | USD ({k}) %" for k in sen) + " | Başabaş değer kaybı % |",
-          "|---|---|---|---|---|" + "---|---|---|" * len(sen) + "---|"]
+          "| Araç | Son veri | Brüt % | Stopaj % | Net yıllık % | " + " | ".join(f"TL ({k}) % | TL reel ({k}) % | USD ({k}) %" for k in sen) + " | Başabaş değer kaybı % | Fiyat türü |",
+          "|---|---|---|---|---|" + "---|---|---|" * len(sen) + "---|---|"]
     for r in out["araclar"]:
+        if r.get("durum") == "STOPAJ_BELIRSIZ":
+            L.append(f"| {r['ad']} | {r['son_tarih']} | {r['brut_pct']} | belirsiz | SIRALAMA DIŞI (brüt yıllık %{r.get('brut_yillik_pct')}) |"
+                     + " - |" * (3 * len(sen) + 1) + f" {r.get('fiyat_turu')} |")
+            continue
         if r.get("durum") != "OK":
-            L.append(f"| {r['ad']} | {r.get('durum')} |" + " - |" * (4 + 3 * len(sen)))
+            L.append(f"| {r['ad']} | {r.get('durum')} |" + " - |" * (4 + 3 * len(sen)) + " - |")
             continue
         hucre = " | ".join(f"{r['senaryo'][k]['tl_pct']} | {r['senaryo'][k]['tl_reel_pct']} | {r['senaryo'][k]['usd_pct']}" for k in sen)
         ek = ""
         if r.get("stopaj_bitis"):
             ek = (f" (bitiş {r['stopaj_bitis']}; sonrası %{r['bitis_sonrasi_stopaj_pct']} → net %{r['bitis_sonrasi_net_yillik_pct']})"
                   if r.get("bitis_sonrasi_stopaj_pct") is not None else f" (bitiş {r['stopaj_bitis']}; sonrası belirsiz)")
-        L.append(f"| {r['ad']} | {r['son_tarih']} | {r['brut_pct']} | {r['stopaj_pct']}{ek} | {r['net_yillik_pct']} | {hucre} | {r.get('basabas_deger_kaybi_pct', '-')} |")
+        L.append(f"| {r['ad']} | {r['son_tarih']} | {r['brut_pct']} | {r['stopaj_pct']}{ek} | {r['net_yillik_pct']} | {hucre} | {r.get('basabas_deger_kaybi_pct', '-')} | {r.get('fiyat_turu')} |")
     L += ["", "Sıralama (TL nominal net, senaryoya göre): " + " · ".join(f"{k}: " + " > ".join(v[:4]) for k, v in (out.get("siralama") or {}).items())]
+    L += ["", "Fiyat türü: **gösterge** = piyasa gösterge getirisi (gerçek alım kotasyonu farklı olabilir; aracı kurumda alış fiyatı ve komisyon); "
+          "**ortalama** = TCMB haftalık yeni hesap ortalaması (bankanın size vereceği oran farklıdır); **varsayım** = ücret varsayımlı tahmin. "
+          "Alım kararı için banka/aracı kurum kotasyonu ve net nakit akışı ayrıca alınmalıdır; bu tablo karşılaştırma altyapısıdır.",
+          "Stopajı belirsiz araçlar net sıralamaya girmez (16.12 kuralı); kural Resmî Gazete ile netleşince otomatik geri girer."]
     L += ["", "Veri bulunamayan araçlar: " + "; ".join(f"{e['ad']} ({e['neden']})" for e in out.get("eksik") or [])]
     L += ["", "Notlar: EUR araçları USD kur senaryosuyla çevrilir (yaklaşık). Kısa vadeli mevduat ve fon aynı faizle yenileme varsayar. "
           "EVDS mevduat faizi hacim ağırlıklıdır; büyük tutarlı hesapların yüksek faizi ortalamayı yukarı çeker. Tahvil getirileri vadeye kadar tutma varsayar; fiyat riski "

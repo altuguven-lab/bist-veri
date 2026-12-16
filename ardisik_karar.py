@@ -148,6 +148,25 @@ PLANLAR = {
 }
 _SINIR = {}
 
+# 16.12.2026 (paket157): ON_KAYIT_ARDISIK_EK1.md onayliysa (1) P2 ailesi 4 kol icin Bonferroni: kol basina alfa 0,05/4 = 0,0125;
+# (2) H2 etkinlik esikleri sifir-etki simulasyonu kalibrasyonuyla 1,138 carpaniyla yukseltilir. Onaysizken plan aynen kalir.
+EK1 = "ON_KAYIT_ARDISIK_EK1.md"
+P2_KOLLAR = ("P2a", "P2b", "P3", "P3_E100")
+EK1_DEGISIKLIK = {"P2": {"alfa": 0.0125}, "H2_ILERI": {"carpan": 1.138}}
+
+
+def ek1_onayli(yol=EK1):
+    try:
+        from arastirma_defteri import durum_onay_tarihi
+        return durum_onay_tarihi(yol) is not None
+    except Exception:                                                  # noqa: BLE001
+        return False
+
+
+if ek1_onayli():
+    for _t, _d in EK1_DEGISIKLIK.items():
+        PLANLAR[_t].update(_d)
+
 
 def onayli(yol=ON_KAYIT):
     from arastirma_defteri import durum_onay_tarihi
@@ -157,7 +176,7 @@ def onayli(yol=ON_KAYIT):
 def plan_sinirlari(test):
     if test not in _SINIR:
         p = PLANLAR[test]
-        _SINIR[test] = sinirlar([x / p["N"] for x in p["bakislar"]], p["alfa"])
+        _SINIR[test] = [round(b * p.get("carpan", 1.0), 3) for b in sinirlar([x / p["N"] for x in p["bakislar"]], p["alfa"])]
     return _SINIR[test]
 
 

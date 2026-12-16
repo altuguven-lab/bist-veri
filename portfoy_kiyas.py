@@ -350,6 +350,11 @@ def ardisik_durum(p2nav, p1nav, pl=None, kol=None):
     # plasebo onekte hesaplanmadigi icin yeniden kurulan bakista erken gecis verilmez.
     if kol is None:
         return ak.test_karari("P2", z, n, ek_kosul=ek)
+    if kol not in ak.P2_KOLLAR:
+        # 16.12 (paket157): P5-P8 ON_KAYIT_ARDISIK kapsaminda degil (kendi on kayitlari: ON_KAYIT_TEST_PORTFOYLERI) -> yalniz bilgi, kayit yok
+        r = ak.test_karari("P2", z, n, ek_kosul=ek)
+        r.update({"onayli": False, "not": "grup-ardisik kapsami disi (yalniz P2a, P2b, P3, P3_E100); bilgi"})
+        return r
     gozlem = list(fark.values)
 
     def _z(o):
