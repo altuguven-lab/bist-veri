@@ -13,6 +13,11 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+# 16.12 (paket142): 08:04 ve 08:04:37'deki iki elle tetikleme ayni dosyalara (makro_vintage, makro_beklenti, sabit_getiri) yazip
+# rebase catismasina dustu. Kosular artik sirayla calisir; ikincisi birincinin commit'inden sonra basladigi icin catisma olmaz.
+concurrency:
+  group: makro-akim-reel
+  cancel-in-progress: false
 jobs:
   cek:
     runs-on: ubuntu-latest
