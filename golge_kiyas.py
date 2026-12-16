@@ -126,6 +126,54 @@ def yeniden_kurulum_gunleri(golge):
     return out
 
 
+def kayip_olaylari(golge, kurulum=None, test_semboller=()):
+    """16.12 (paket152; dis inceleme P0): gercek pozisyon kaybi / bekleyeni OLAY bazinda acar (toplu sayac yetmiyor).
+    Her (sembol, seans) icin risk_tel tasiyan kayitlar zaman sirasiyla okunur; gercek_kayip ya da gercek_bekleyen'in ilk arttigi
+    kayit olayin goruldugu bardir. Alanlar: sembol, seans, olay turu (hangi sonen sayaci artti), ilk teyitli risk bari (acil/poz_ilk_utc),
+    olayin goruldugu bar ve bir onceki kayit (aralik), pozisyon kaynagi (manuel_poz/poz_kaynak), ayni seansta ACIL gonderildi mi,
+    onceki seanstan tasinma, seans ici yeniden kurulum, test amacli manuel pozisyon. Gonderilmeme NEDENI Pine kaydinda yoktur
+    (bekleme suresi / azaltma araligi / pozisyon yonetimi ayrimi yapilamaz) -> 'KAYITTA_YOK'."""
+    kurulum = kurulum or {}
+    grup = {}
+    for k in golge:
+        t = risk_tel(k.get("risk_tel"))
+        if t and k.get("sembol"):
+            grup.setdefault((k["sembol"], _gun(k)), []).append((str(k.get("bar_kapanis_utc") or k.get("zaman_utc") or ""), str(k.get("zaman_utc", "")), k, t))
+    out = []
+    for (sm, g), v in sorted(grup.items()):
+        v.sort(key=lambda x: (x[0], x[1]))
+        onceki = None
+        for _, _, k, t in v:
+            o = onceki[1] if onceki else {"acil": [0] * 4, "poz": [0] * 4, "gercek_kayip": 0, "gercek_bekleyen": 0}
+            artis = {a: t[a] - o[a] for a in ("gercek_kayip", "gercek_bekleyen")}
+            if any(x > 0 for x in artis.values()):
+                turler = [ad for ad, i in (("ACIL_CIK", "acil"), ("POZ_AZALT", "poz")) if t[i][2] > o[i][2] or t[i][3] > o[i][3]]
+                ilk = {"ACIL_CIK": k.get("acil_ilk_utc"), "POZ_AZALT": k.get("poz_ilk_utc")}
+                acik = next((x for x in out if (x["sembol"], x["seans"], x["olay"]) == (sm, g, turler or ["BELIRLENEMEDI"])
+                             and x["durum"] == "BEKLIYOR"), None)
+                if acik and artis["gercek_kayip"] > 0:          # ayni olay: once bekleyen, sonra gonderilmeden sondu -> tek satir
+                    acik.update({"durum": "KAYIP", "kayip_artis": acik["kayip_artis"] + artis["gercek_kayip"],
+                                 "kayip_goruldugu_bar_utc": k.get("bar_kapanis_utc"), "kayip_onceki_kayit_bar_utc": onceki[0].get("bar_kapanis_utc"),
+                                 "risk_tel": k.get("risk_tel")})
+                    onceki = (k, t)
+                    continue
+                out.append({
+                    "durum": "KAYIP" if artis["gercek_kayip"] > 0 else "BEKLIYOR",
+                    "sembol": sm, "seans": g, "olay": turler or ["BELIRLENEMEDI"],
+                    "kayip_artis": max(artis["gercek_kayip"], 0),
+                    "ilk_teyitli_bar_utc": {a: ilk[a] for a in (turler or ilk)},
+                    "goruldugu_bar_utc": k.get("bar_kapanis_utc"), "onceki_kayit_bar_utc": onceki[0].get("bar_kapanis_utc") if onceki else None,
+                    "risk_tel": k.get("risk_tel"), "manuel_poz": k.get("manuel_poz"), "poz_kaynak": k.get("poz_kaynak"),
+                    "ayni_seans_acil_gonderildi": t["acil"][1] > 0,
+                    "ayni_bar_acil_ve_poz": bool(k.get("acil_ilk_utc")) and k.get("acil_ilk_utc") == k.get("poz_ilk_utc"),
+                    "onceki_seanstan_tasindi": any(str(ilk[a] or "")[:10] not in ("", g) for a in (turler or ilk)),
+                    "yeniden_kurulum": kurulum.get((sm, g)),
+                    "test_amacli_manuel_poz": sm in set(test_semboller),
+                    "gonderilmeme_nedeni": "KAYITTA_YOK (Pine nedeni yazmiyor)"})
+            onceki = (k, t)
+    return out
+
+
 def islem_gunleri(bas, son, tatiller=()):
     from datetime import date, timedelta
     g, s_, out = date.fromisoformat(bas), date.fromisoformat(son), []
@@ -296,6 +344,9 @@ def kiyasla(canli, golge, ilk_commit=None, semboller=None, tatiller=(), son_gun=
         "teslim_fazla_sayi": sum(1 for x in teslim_eksik if x["yon"] == "FAZLA" and not x.get("yeniden_kurulum")),
         "teslim_kurulum_seansi": [x for x in teslim_eksik if x.get("yeniden_kurulum")],
         "yeniden_kurulum": {f"{a}|{b}": v for (a, b), v in sorted(kurulum.items())},
+        # 16.12 (paket152): gercek pozisyon kaybi olay bazinda (yalniz ortak seanslar; toplu T4a sayaciyla ayni kapsam)
+        "kayip_olaylari": kayip_olaylari([k for k in golge if (k.get("sembol"), _gun(k)) in ortak], kurulum,
+                                         [x.get("sembol") for x in kurulum_notlari()[0]]),
         "risk_gecikme_dk_medyan": med(risk_gecikme),
         "rejim0_farkli": sum(1 for k in gk_ if k.get("rejim0") not in (None, "", "NaN") and k.get("rejim0") != k.get("rejim")),
         "ek_alan_eksik": eksik_alan,
@@ -401,6 +452,21 @@ def md(s):
          "| Risk alarmi (bilgi) | canli | golge | yalniz golge | yalniz canli |", "|---|---|---|---|---|"]
     for k, v in s["risk"].items():
         r.append(f"| {k} | {v['canli']} | {v['golge']} | {v['yalniz_golge']} | {v['yalniz_canli']} |")
+    ko = s.get("kayip_olaylari") or []
+    r += ["", f"## Gercek pozisyon kaybi / bekleyen - olay bazinda ({len(ko)})", ""]
+    if ko:
+        r += ["| Sembol | Seans | Olay | Ilk teyitli bar (UTC) | Bekleyen/kayip goruldugu bar (onceki kayit) | Poz kaynagi | Ayni seans ACIL gonderildi | Tasinan | Yeniden kurulum | Test poz | Neden |",
+              "|---|---|---|---|---|---|---|---|---|---|---|"]
+        for x in ko:
+            r.append(f"| {x['sembol']} | {x['seans']} | {', '.join(x['olay'])} - {x['durum']} | "
+                     f"{', '.join(f'{a} {b}' for a, b in x['ilk_teyitli_bar_utc'].items())} | {x['goruldugu_bar_utc']} ({x['onceki_kayit_bar_utc']})"
+                     + (f"; kayip {x['kayip_goruldugu_bar_utc']} ({x['kayip_onceki_kayit_bar_utc']})" if x.get('kayip_goruldugu_bar_utc') else "") + " | "
+                     f"{x['poz_kaynak']} (manuel_poz {x['manuel_poz']}) | {'evet' if x['ayni_seans_acil_gonderildi'] else 'hayir'}"
+                     f"{' (ayni bar)' if x['ayni_bar_acil_ve_poz'] else ''} | {'evet' if x['onceki_seanstan_tasindi'] else 'hayir'} | "
+                     f"{x['yeniden_kurulum'] or '-'} | {'evet' if x['test_amacli_manuel_poz'] else 'hayir'} | {x['gonderilmeme_nedeni']} |")
+        r += ["", "Olay bazli tablo bilgidir; T4a olcutunu degistirmez. Neden alani Pine'a gecisle birlikte eklenecek telemetriyle dolar (GECIS notu 16.12)."]
+    else:
+        r += ["- Yok."]
     r += ["", "'Yalniz canli/golge' kosul farkini da icerir (HTF duzeltmesi, mandal); kayip olcusu degildir. Kayip T4a/T4b'dir."]
     return "\n".join(r) + "\n"
 

@@ -60,9 +60,50 @@ def d1_acilis_utc(gun):
     return f"{d1}T07:00"
 
 
-def yayin_durumu(k):
+YAYIN_ZAMANI = "data/aday_tablosu/yayin_zamani.json"
+
+
+def ilk_commit_utc(yol):
+    """16.12 (paket152; dis inceleme): dosyanin depoya ILK girdigi commit'in zamani (UTC, 'YYYY-MM-DDTHH:MM'); yoksa None.
+    Is akisi tam gecmisle (fetch-depth 0, blob'suz) calisir. Commit zamani push'tan birkac saniye-dakika once olabilir (yeniden deneme)."""
+    import subprocess
+    try:
+        r = subprocess.run(["git", "log", "--diff-filter=A", "--no-renames", "--format=%cI", "--", yol], capture_output=True, text=True, timeout=60)
+        satir = [x for x in r.stdout.split() if x]
+        if r.returncode or not satir:
+            return None
+        t = dt.datetime.fromisoformat(satir[-1]).astimezone(dt.timezone.utc)
+        return t.strftime("%Y-%m-%dT%H:%M")
+    except Exception:                                                  # noqa: BLE001
+        return None
+
+
+def yayin_zamanlari(gunler, kok="data/aday_tablosu/gunluk", yol=None, bul=ilk_commit_utc):
+    """{gun: ilk commit UTC}. Bulunan zaman kalici dosyada saklanir (bir kez yazilir, degismez); bulunamayan sonraki calismada denenir."""
+    yol = yol or YAYIN_ZAMANI
+    try:
+        kayit = json.load(open(yol, encoding="utf-8"))
+    except Exception:                                                  # noqa: BLE001
+        kayit = {}
+    degisti = False
+    for g in gunler:
+        if g not in kayit:
+            z = bul(f"{kok}/{g}.json")
+            if z:
+                kayit[g] = z
+                degisti = True
+    if degisti:
+        os.makedirs(os.path.dirname(yol), exist_ok=True)
+        json.dump(dict(sorted(kayit.items())), open(yol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return kayit
+
+
+def yayin_durumu(k, yz=None):
     """14.12 (paket132; dis inceleme): kayit d+1 acilisindan ONCE yazildiysa ZAMANINDA, sonra yazildiysa GEC_YAYIN.
     GEC_YAYIN gunleri gerceklesebilir (d+1 acilis) olcume girmez; ayrica sayilir. Eski kayitlarda uretim_utc'den turetilir."""
+    # 16.12 (paket152): once DEPOYA ILK COMMIT zamani (gercek yayin); yoksa uretim zamani (eski davranis, 'uretim' kaynakli sayilir).
+    if yz and k.get("gun") in yz:
+        return "ZAMANINDA" if yz[k["gun"]] < d1_acilis_utc(k["gun"]) else "GEC_YAYIN"
     if k.get("yayin"):
         return k["yayin"]
     u = k.get("uretim_utc")
@@ -275,19 +316,20 @@ def gun_farki(secim, i, seri, gunler, havuz, sektor, gercek, kodlu=False):
     return (f, dislanan, kod_fark) if kodlu else (f, dislanan)
 
 
-def olc(kayitlar, seri, sektor, bas=None, sayac=None):
+def olc(kayitlar, seri, sektor, bas=None, sayac=None, yz=None):
     """14.12 (paket132; dis inceleme): aday bazinda fark saklanir (kombinasyon kirilimi aday bazinda); butun adaylari
     dislanan gun satir uretmez ama 'olculemeyen' olarak sayilir; GEC_YAYIN gunleri olcume girmez, ayrica sayilir."""
     gunler = list(seri)
     satir = []
     sayac = sayac if sayac is not None else {}
-    for k_ in ("adayli", "olgun", "olculemeyen", "gec_yayin"):
+    for k_ in ("adayli", "olgun", "olculemeyen", "gec_yayin", "yayin_commit", "yayin_uretim"):
         sayac.setdefault(k_, 0)
     for gun, k in sorted(kayitlar.items()):
         if gun not in seri or k.get("durum") == "VERI_EKSIK" or not k.get("arastir") or (bas and gun < bas):
             continue
         sayac["adayli"] += 1
-        if yayin_durumu(k) == "GEC_YAYIN":
+        sayac["yayin_commit" if yz and gun in yz else "yayin_uretim"] += 1
+        if yayin_durumu(k, yz) == "GEC_YAYIN":
             sayac["gec_yayin"] += 1
             continue
         i = gunler.index(gun)
@@ -389,7 +431,11 @@ def ozet_kur(kayit, s, bas, p, simdi, sayac=None):
                                                    "TERS" if (t_ or 0) <= -2 else "KENAR_YOK")
     # 15.12 (paket134): grup-ardisik karar (ON_KAYIT_ARDISIK.md). Onayliysa resmi bakislarda erken hukum/beyhudelik; onaysizsa bilgi.
     import ardisik_karar as ak
-    ard = ak.test_karari("ADAY_TABLOSU", t_, len(s), ek_kosul=bool(ort is not None and ort > 0 and p is not None and p < 0.05))
+    # 16.12 (paket152): resmi bakislar data/ardisik/ADAY_TABLOSU.jsonl'e yalniz ekleme ile yazilir; ilk sonlandiran hukum sabittir;
+    # atlanan bakis ilk n olculen gunle yeniden kurulur (plasebo onekte hesaplanmaz -> erken gecis verilmez, beyhudelik verilebilir).
+    ard = ak.kayitli_karar("ADAY_TABLOSU", t_, len(s), ek_kosul=bool(ort is not None and ort > 0 and p is not None and p < 0.05),
+                           gozlem=x, z_fn=nw_t, ek_fn=lambda o: False if (not o or float(np.mean(o)) <= 0) else None,
+                           veri_kesimi=s[-1]["gun"] if s else None, tarihler=[r["gun"] for r in s])
     if ard.get("onayli") and hk != "TERS":
         if ard.get("durum") in ("ERKEN_GECTI", "SON_GECTI"):
             hk = "GECTI" + (" (erken)" if ard["durum"] == "ERKEN_GECTI" else "")
@@ -438,7 +484,8 @@ def main():
     kayit = {os.path.basename(f)[:10]: json.load(open(f, encoding="utf-8")) for f in sorted(glob.glob(f"{CIKTI}/gunluk/*.json"))}
     bas = onay_tarihi()
     sayac = {}
-    s = olc(kayit, seri, sektor, bas=bas, sayac=sayac)
+    yz = yayin_zamanlari(sorted(kayit))
+    s = olc(kayit, seri, sektor, bas=bas, sayac=sayac, yz=yz)
     ort = float(np.mean([r["fark_pct"] for r in s])) if s else None
     p = plasebo(s, kayit, seri, sektor, ort) if len(s) >= 10 else None
     ozet = ozet_kur(kayit, s, bas, p, simdi, sayac)
@@ -452,7 +499,8 @@ def main():
          f"Bagliyici olcum: {ozet['olcum']}. Bilgi: kapanistan kapanisa {ozet['bilgi_kapanis_kapanis_ort_pct']}; kombinasyon kirilimi "
          f"{ozet['kombinasyon'] or '-'}; tekrar orani {ozet['tekrar_orani']}; T+10 fiyati olmadigi icin dislanan {ozet['t10_dislanan']}.",
          f"Gun sayaci: adayli {sayac.get('adayli', 0)}, olgun (T+10 doldu) {sayac.get('olgun', 0)}, olculemeyen (tum adaylar dislandi) "
-         f"{sayac.get('olculemeyen', 0)}, gec yayin (d+1 acilisindan sonra yazildi; olcume girmez) {sayac.get('gec_yayin', 0)}.",
+         f"{sayac.get('olculemeyen', 0)}, gec yayin (d+1 acilisindan sonra yayimlandi; olcume girmez) {sayac.get('gec_yayin', 0)}. "
+         f"Yayin zamani kaynagi: depoya ilk commit {sayac.get('yayin_commit', 0)} gun, uretim zamani (commit bulunamadi) {sayac.get('yayin_uretim', 0)} gun.",
          f"Grup-ardisik ({'ONAYLI' if ozet['ardisik'].get('onayli') else 'bilgi; ON_KAYIT_ARDISIK onaysiz'}): durum {ozet['ardisik'].get('durum')}, "
          f"sonraki resmi bakis {ozet['ardisik'].get('sonraki_bakis_n')}. olculen gunde z >= {ozet['ardisik'].get('sonraki_esik')}, "
          f"kosullu guc {ozet['ardisik'].get('kosullu_guc')}.", ""]

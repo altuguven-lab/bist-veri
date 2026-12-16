@@ -186,3 +186,110 @@ def test_karari(test, z, n, ek_kosul=True):
         r["not"] = "z sinirin ustunde ama ek kosul (plasebo/ortalama/getiri/dusus) saglanmadi"
     out.update(r)
     return out
+
+
+# ---------------------------------------------------------------------------------------------------------------------------
+# 16.12.2026 (paket152; dis inceleme): RESMI BAKIS KAYDI. Hukum her calismada yeniden hesaplaniyordu; ilk resmi hukmu sabitleyen kayit
+# yoktu ve is akisi planlanan n'yi atlarsa (ör. 14 -> 16 olculen gun) o resmi bakis 'RESMI_BAKIS_DEGIL' olup kayboluyordu.
+# Kural: (1) ON_KAYIT_ARDISIK onayliyken her resmi bakis data/ardisik/<TEST>.jsonl dosyasina YALNIZ EKLEME ile bir kez yazilir
+#   (bakis_n, veri kesimi, girdi parmak izi, z, esik, ek kosul, durum). (2) Ilk SONLANDIRAN hukum (ERKEN_GECTI, BEYHUDE, SON_GECTI,
+#   SON_GECMEDI) sabittir; sonraki calismalar ayni hukmu dondurur, guncel z yalniz bilgi olarak eklenir. (3) Atlanan bakis ilk n gozlemle
+#   yeniden kurulur (z_fn verilmisse). Ek kosul onek uzerinde hesaplanamiyorsa (ör. plasebo) SAGLANMADI sayilir: erken gecis verilmez,
+#   beyhudelik (yalniz z'ye bagli) verilebilir. Bu temkinli secim yanlis pozitifi artirmaz.
+import hashlib
+import json as _json
+import os as _os
+
+KAYIT_KOK = "data/ardisik"
+SONLANDIRAN = ("ERKEN_GECTI", "BEYHUDE", "SON_GECTI", "SON_GECMEDI")
+
+
+def parmak_izi(gozlem):
+    def _n(x):
+        try:
+            return None if x is None else round(float(x), 6)
+        except (TypeError, ValueError):
+            return str(x)
+    return hashlib.sha256(_json.dumps([_n(x) for x in gozlem], default=str).encode()).hexdigest()[:16]
+
+
+def kayit_yolu(test, kok=None):
+    return _os.path.join(kok or KAYIT_KOK, f"{test}.jsonl")
+
+
+def kayit_oku(test, kol=None, kok=None):
+    yol = kayit_yolu(test, kok)
+    if not _os.path.exists(yol):
+        return []
+    out = []
+    for satir in open(yol, encoding="utf-8"):
+        if satir.strip():
+            r = _json.loads(satir)
+            if r.get("kol") == kol:
+                out.append(r)
+    return out
+
+
+def _kayit_ekle(test, rec, kok=None):
+    _os.makedirs(kok or KAYIT_KOK, exist_ok=True)
+    with open(kayit_yolu(test, kok), "a", encoding="utf-8") as f:
+        f.write(_json.dumps(rec, ensure_ascii=False) + "\n")
+
+
+def kayitli_karar(test, z, n, ek_kosul=True, kol=None, gozlem=None, z_fn=None, ek_fn=None, veri_kesimi=None, kok=None,
+                  onay=None, simdi=None, tarihler=None):
+    """test_karari + resmi bakis kaydi. gozlem: sirali gozlem listesi (parmak izi ve onek icin; len(gozlem) >= n olmali);
+    z_fn(onek) -> z; ek_fn(onek) -> bool|None (None = hesaplanamadi -> saglanmadi). tarihler: gozlemlerin tarihleri (bakisin veri kesimi
+    tarihler[b-1] olur; verilmezse veri_kesimi). Donus test_karari sozlugu + 'kayit' alanlari."""
+    import datetime as _dt
+    out = test_karari(test, z, n, ek_kosul)
+    if onay is not None:
+        out["onayli"] = onay
+    out["kol"] = kol
+    if not out.get("onayli"):
+        return out
+    p = PLANLAR[test]
+    sinir = plan_sinirlari(test)
+    gecmis = kayit_oku(test, kol, kok)
+    sabit = next((r for r in gecmis if r["durum"] in SONLANDIRAN), None)
+    yazilan = {r["bakis_n"] for r in gecmis}
+    zaman = (simdi or _dt.datetime.now(_dt.timezone.utc)).strftime("%Y-%m-%dT%H:%M")
+    yeni = []
+    for b in p["bakislar"]:
+        if sabit or b > n or b in yazilan:
+            continue
+        if b == n:
+            zb, ekb, kaynak, ek_not = z, ek_kosul, "canli", None
+            onek = gozlem[:b] if gozlem is not None and len(gozlem) >= b else None
+        else:
+            onek = gozlem[:b] if gozlem is not None and len(gozlem) >= b else None
+            if onek is None or z_fn is None:
+                rec = {"test": test, "kol": kol, "bakis_n": b, "durum": "KACIRILDI_YENIDEN_KURULAMADI", "kayit_utc": zaman,
+                       "veri_kesimi": str(tarihler[b - 1]) if tarihler is not None and len(tarihler) >= b else veri_kesimi}
+                _kayit_ekle(test, rec, kok)
+                yeni.append(rec)
+                continue
+            zb = z_fn(onek)
+            e = ek_fn(onek) if ek_fn else None
+            ekb, ek_not = bool(e), (None if e is not None else "ek kosul onekte hesaplanamadi -> saglanmadi sayildi")
+            kaynak = "yeniden_kuruldu"
+        r = karar(zb, b, p["N"], p["bakislar"], p["alfa"], sinir=sinir) if zb is not None else {"durum": "VERI_YOK"}
+        if r["durum"] in ("ERKEN_GECTI", "SON_GECTI") and not ekb:
+            r["durum"] = "DEVAM" if r["durum"] == "ERKEN_GECTI" else "SON_GECMEDI"
+        rec = {"test": test, "kol": kol, "bakis_n": b, "bakis_no": p["bakislar"].index(b) + 1, "N": p["N"],
+               "z": None if zb is None else round(float(zb), 3), "esik": r.get("esik"), "kosullu_guc": r.get("kosullu_guc"),
+               "ek_kosul": ekb, "ek_not": ek_not, "durum": r["durum"], "kaynak": kaynak, "kayit_utc": zaman,
+               "veri_kesimi": str(tarihler[b - 1]) if tarihler is not None and len(tarihler) >= b else veri_kesimi,
+               "parmak_izi": parmak_izi(onek) if onek is not None else None}
+        _kayit_ekle(test, rec, kok)
+        yeni.append(rec)
+        yazilan.add(b)
+        if rec["durum"] in SONLANDIRAN:
+            sabit = rec
+    out["resmi_bakislar"] = len(gecmis) + len(yeni)
+    out["yeni_kayit"] = [r["bakis_n"] for r in yeni]
+    if sabit:
+        guncel = {k: out.get(k) for k in ("durum", "z", "n")}
+        out.update({"durum": sabit["durum"], "sabit": True, "sabit_bakis_n": sabit["bakis_n"], "sabit_kayit_utc": sabit["kayit_utc"],
+                    "guncel_bilgi": guncel, "esik": sabit.get("esik")})
+    return out

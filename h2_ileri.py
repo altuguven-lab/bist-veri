@@ -68,7 +68,13 @@ def main():
     from golge_kiyas import islem_gunleri, tatil_kumesi
     n_gun = len(islem_gunleri(bas, kesim, tatil_kumesi()))
     tt = ana.get("tum") or {}
-    ard = ak.test_karari("H2_ILERI", tt.get("t"), n_gun, ek_kosul=(tt.get("ort") or 0) > 0.10)
+    # 16.12 (paket152): resmi bakis kaydi (data/ardisik/H2_ILERI.jsonl). Atlanan bakis, pencerenin ilk b islem gunu kesimiyle yeniden kurulur.
+    gunler = islem_gunleri(bas, kesim, tatil_kumesi())
+
+    def _onek(o):
+        return (h2_alarm(bas=bas, son=o[-1], yol=CSV).get("tum") or {}) if o else {}
+    ard = ak.kayitli_karar("H2_ILERI", tt.get("t"), n_gun, ek_kosul=(tt.get("ort") or 0) > 0.10, gozlem=gunler,
+                           z_fn=lambda o: _onek(o).get("t"), ek_fn=lambda o: (_onek(o).get("ort") or 0) > 0.10, veri_kesimi=str(kesim), tarihler=gunler)
     if ard.get("onayli"):
         if ard.get("durum") in ("ERKEN_GECTI", "SON_GECTI"):
             h = "GECTI" + (" (erken)" if ard["durum"] == "ERKEN_GECTI" else "")

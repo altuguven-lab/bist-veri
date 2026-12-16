@@ -333,7 +333,7 @@ def nw_t(x, lag=10):
     return newey_west(list(x), lag)
 
 
-def ardisik_durum(p2nav, p1nav, pl=None):
+def ardisik_durum(p2nav, p1nav, pl=None, kol=None):
     """15.12 (paket134): ON_KAYIT_ARDISIK.md grup-ardisik karar (P2 plani: 40/60/80/100/120 gun, alfa 0,05).
     Erken gecis icin kosul 1, 2 ve 4 o bakista saglanmali. Onaysizken bilgi."""
     import ardisik_karar as ak
@@ -346,11 +346,21 @@ def ardisik_durum(p2nav, p1nav, pl=None):
         a, b = olcu(p2nav), olcu(p1nav)
         ek = (a["toplam_pct"] > b["toplam_pct"] and a["maks_dusus_pct"] >= b["maks_dusus_pct"] * 1.25
               and bool(pl) and pl.get("p") is not None and pl["p"] < PLASEBO_P)
-    return ak.test_karari("P2", z, n, ek_kosul=ek)
+    # 16.12 (paket152): resmi bakis kaydi kol bazinda (data/ardisik/P2.jsonl, kol=P2a/P2b/...). Atlanan bakis ilk b gunle yeniden kurulur;
+    # plasebo onekte hesaplanmadigi icin yeniden kurulan bakista erken gecis verilmez.
+    if kol is None:
+        return ak.test_karari("P2", z, n, ek_kosul=ek)
+    gozlem = list(fark.values)
+
+    def _z(o):
+        return (nw_t(o) or {}).get("t") if len(o) > 12 else None
+    return ak.kayitli_karar("P2", z, n, ek_kosul=ek, kol=kol, gozlem=gozlem, z_fn=_z,
+                            ek_fn=lambda o: None, veri_kesimi=str(p2nav.index[-1])[:10],
+                            tarihler=[str(d)[:10] for d in fark.index])
 
 
-def hukum(p2nav, p1nav, pl=None, islem_sayisi=None):
-    ard = ardisik_durum(p2nav, p1nav, pl)
+def hukum(p2nav, p1nav, pl=None, islem_sayisi=None, kol=None):
+    ard = ardisik_durum(p2nav, p1nav, pl, kol)
     if ard.get("onayli") and ard.get("durum") in ("ERKEN_GECTI", "BEYHUDE") and len(p2nav) - 1 < MIN_GUN_HUKUM:
         return {"hukum": "KATKI_VAR (erken)" if ard["durum"] == "ERKEN_GECTI" else "KATKI_YOK (erken, beyhude)",
                 "gun": len(p2nav) - 1, "islem": islem_sayisi, "ardisik": ard, "plasebo": pl}
@@ -516,7 +526,7 @@ def main():
                      secimler=secimler, ek=ek, ayristir=True)
     if B:
         sonuc["asama_B"] = {"olcu": B["olcu"], "plasebo": B["plasebo"], "kapasite": B.get("kapasite"), "karar_tablosu": B.get("karar_tablosu"),
-                            "hukum": {k: hukum(B["navs"][k], B["navs"]["P1"], B["plasebo"].get(k), None if k[:2] in ("P3", "P5", "P6", "P7", "P8") else len(B["islemler"][k])) for k in ("P2a", "P2b", "P3", "P3_E100", "P5", "P6", "P7", "P8") if k in B["navs"]}}
+                            "hukum": {k: hukum(B["navs"][k], B["navs"]["P1"], B["plasebo"].get(k), None if k[:2] in ("P3", "P5", "P6", "P7", "P8") else len(B["islemler"][k]), kol=k) for k in ("P2a", "P2b", "P3", "P3_E100", "P5", "P6", "P7", "P8") if k in B["navs"]}}
         pd.DataFrame(B["navs"]).to_csv(f"{CIKTI}/nav.csv")
         pd.concat([v.assign(portfoy=k) for k, v in B["islemler"].items() if len(v)] or [pd.DataFrame()]).to_csv(
             f"{CIKTI}/islemler.csv", index=False)
