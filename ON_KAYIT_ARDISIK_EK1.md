@@ -1,6 +1,6 @@
 # Ön kayıt eki: ON_KAYIT_ARDISIK — Ek 1 (P2 aile düzeltmesi, H2 eşik kalibrasyonu)
 
-**Durum: TASLAK 16.12.2026** — Altuğ bu satırdaki "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Onaysızken `ardisik_karar.py` planı aynen uygular (bu ekteki hiçbir değişiklik devreye girmez).
+**Durum: ONAYLANDI 16.12.2026** — Altuğ bu satırdaki "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Onaysızken `ardisik_karar.py` planı aynen uygular (bu ekteki hiçbir değişiklik devreye girmez).
 
 Hazırlayan: Claude, 16.12.2026 (paket157). Dayanak: dış inceleme (16.12) — "P2'nin dört kolu için yanlış pozitif sınırı kol başına mı, aile genelinde mi açık olmalı" ve "alfa harcamasını gerçek ölçüm zinciriyle sınayın". Gözlem amaçlıdır, tavsiye değildir.
 
