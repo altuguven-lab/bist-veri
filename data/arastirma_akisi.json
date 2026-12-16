@@ -1,13 +1,13 @@
 {
- "uretim_utc": "2026-12-16T19:41:25.627557+00:00",
+ "uretim_utc": "2026-12-16T22:48:25.758566+00:00",
  "kaynak_durumu": {
   "is_yatirim_rss": {
    "durum": "OK",
    "adet": 10
   },
   "hedeffiyat": {
-   "durum": "OK",
-   "adet": 30
+   "durum": "ERISILEMEDI",
+   "hata": "Page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://hedeffiyat.com.tr/\", waiting until \"networkidle\"\n"
   },
   "haber": {
    "durum": "OK",
@@ -19,11 +19,55 @@
   },
   "kuresel_gorunum": {
    "durum": "OK",
-   "adet": 18
+   "adet": 17
   }
  },
- "yeni_kayit": 11,
+ "yeni_kayit": 4,
  "kayitlar_7gun": [
+  {
+   "kaynak": "İş Yatırım RSS",
+   "teyit": "birincil",
+   "kurum": "İş Yatırım",
+   "kademe": "A",
+   "grup": "yerli",
+   "tarih": "2026-12-16",
+   "tip": "diger",
+   "baslik": "Günlük Açığa Satış Bilgileri 17/12/2026",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kategoriler": [
+    "Genel",
+    "Yurtiçi Piyasalar",
+    "Günlük Raporlar",
+    "Günlük Açığa Satış Raporu"
+   ],
+   "link": "https://arastirma.isyatirim.com.tr/2026/12/16/gunluk-aciga-satis-bilgileri-17-12-2026/",
+   "anahtar": "0323f8065fb468b4",
+   "ilk_gorulme": "2026-12-16T22:48+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "Google News",
+   "teyit": "ikincil",
+   "kurum": "Fitch",
+   "kademe": null,
+   "grup": "kredi_notu",
+   "tarih": "2026-12-16",
+   "tip": "diger",
+   "baslik": "Fitch, Türkiye’nin büyüme tahminini açıkladı: 2027’de ne bekleniyor? - Paratic Haber",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVER5TnhubHllVGdPcDgzNTRNeE40LUdGMmQ2WDIyX3lkcjZGcnhBcEhKMVJlR0RBUDM1eUNBb0R6ZUZiVXE5aVRUZy1acmtLTVR3RnpNaXRRNGpZWmRiV0M4amNmZEU5MjRQdkV2RUpsQzh2VzBuYWZBZGVucUpiZUNFV2twYXN1M0J6UQ?oc=5",
+   "sorgu": "Türkiye kredi notu Moody's OR Fitch OR S&P",
+   "anahtar": "82aa1fd180fd283e",
+   "ilk_gorulme": "2026-12-16T22:48+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
   {
    "kaynak": "Google News",
    "teyit": "ikincil",
@@ -3670,7 +3714,25 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tTk1HQzlRVW8zOEJvWFRyelVnZmc4VDRWLWVVZ3FnSTE4d3R5V2pZQnZwc0lDdXA3eUFfbFBZd1VPaTBkbndnSWlKNWdteUNabHc?oc=5",
    "sorgu": "Türkiye kredi notu Moody's OR Fitch OR S&P",
    "anahtar": "2f5995c09bf5a489",
-   "ilk_gorulme": "2026-12-16T19:41+00:00",
+   "ilk_gorulme": "2026-12-16T22:48+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "ING THINK - son yayınlar",
+   "teyit": "birincil",
+   "kurum": "ING",
+   "kademe": null,
+   "grup": "yabanci",
+   "tarih": "2026-12-11",
+   "tip": "kurum_yayini",
+   "baslik": "Commodities daily 11 December The Commodities Feed: Supply outlook weighs on oil prices US natural gas surges to multi-month highs",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "link": "https://think.ing.com/articles/the-commodities-feed-supply-outlook-weighs-on-oil-prices/",
+   "anahtar": "e834c398af18d601",
+   "ilk_gorulme": "2026-12-16T22:48+00:00",
    "takip_setinde": false,
    "revizyon": null
   },

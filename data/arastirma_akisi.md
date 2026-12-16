@@ -7,10 +7,13 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | Kaynak | Durum | Adet |
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
-| hedeffiyat | OK | 30 |
+| hedeffiyat | ERISILEMEDI | Page.goto: Timeout 90000ms exceeded.
+Call log:
+  - navigating to "https://hedeffiyat.com.tr/", waiting until "networkidle"
+ |
 | haber | OK | 54 |
 | kurum_yayin_sayfalari | OK | 46 |
-| kuresel_gorunum | OK | 18 |
+| kuresel_gorunum | OK | 17 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -79,6 +82,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-16 [Günlük Açığa Satış Bilgileri 17/12/2026](https://arastirma.isyatirim.com.tr/2026/12/16/gunluk-aciga-satis-bilgileri-17-12-2026/) (diger)
 - 2026-12-16 [İş Varant Raporu: İş Varant 16/12/2026](https://arastirma.isyatirim.com.tr/2026/12/16/is-varant-raporu-is-varant-16-12-2026/) (diger)
 - 2026-12-16 [FX Teknik Analiz Raporu 16/12/2026](https://arastirma.isyatirim.com.tr/2026/12/16/fx-teknik-analiz-raporu-16-12-2026/) (diger)
 - 2026-12-16 [İş Varant | İtfalar 16.12.2026](https://arastirma.isyatirim.com.tr/2026/12/16/is-varant-itfalar-16-12-2026/) (diger)
@@ -98,10 +102,10 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-15 [ELÜS Günlük Bülteni 15/12/2026](https://arastirma.isyatirim.com.tr/2026/12/15/elus-gunluk-bulteni-15-12-2026/) (diger)
 - 2026-12-15 [Sermaye Artırımları/Azaltımları ve Temettü Ödemeleri 15/12/2026](https://arastirma.isyatirim.com.tr/2026/12/15/sermaye-artirimlari-azaltimlari-ve-temettu-odemeleri-15-12-2026/) (diger)
 - 2026-12-15 [Pay Geri Alımları 15/12/2026](https://arastirma.isyatirim.com.tr/2026/12/15/pay-geri-alimlari-15-12-2026/) (diger)
-- 2026-12-15 [Günlük Yabancı Oranları 15/12/2026](https://arastirma.isyatirim.com.tr/2026/12/15/gunluk-yabanci-oranlari-15-12-2026/) (diger)
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
+- 2026-12-16 **Fitch**: [Fitch, Türkiye’nin büyüme tahminini açıkladı: 2027’de ne bekleniyor? - Paratic Haber](https://news.google.com/rss/articles/CBMijAFBVV95cUxPVER5TnhubHllVGdPcDgzNTRNeE40LUdGMmQ2WDIyX3lkcjZGcnhBcEhKMVJlR0RBUDM1eUNBb0R6ZUZiVXE5aVRUZy1acmtLTVR3RnpNaXRRNGpZWmRiV0M4amNmZEU5MjRQdkV2RUpsQzh2VzBuYWZBZGVucUpiZUNFV2twYXN1M0J6UQ?oc=5)
 - 2026-12-16 **Bank of America**: [ASTOR ve BIMAS’ta satış: BofA bugün hangi hisseleri seçti? - YatırımX](https://news.google.com/rss/articles/CBMinAFBVV95cUxOc09KTXYyMFhjLUtodjVoQklZcU1YZzRNYVVKdi0xNkRVUC1LbzVYN3c2UWxtdGtEQllsZTZadFNKZ25wbTdzR0dOdUtRdkpOWUY5ak9GWG5wSUd1ZXF6bzlwS0RmV1BiWjZiUXFUV3FBSk5Pa3pCVkJNMDhISlZTV05HMEk3OGxSZWtqTzhOeDMzS3o4cThXNVNod3U?oc=5)
 - 2026-12-16 **HSBC**: [HSBC'den TOASO Hisse Hedef Fiyat Güncellemesi: 450 TL - Finans Hattı](https://news.google.com/rss/articles/CBMigAFBVV95cUxONV9FWWozUjJiUzFSOW9xZVJQZlFoeWpNUjg5R0RqYklzYkljM2FxZmdvUWhyYUdSOFJBSjNQcU4zaTdCX2VsSWZCTVJLOVdscVozTlV4aVJQajgtUlIwUXcwTjdzdGNhNUd5UUpFaWVZaHBSVFZleFRCR21TQkdqUg?oc=5)
 - 2026-12-16 **HSBC**: [HSBC, Tofaş Otomobil (TOASO) hisseleri için yeni hedef fiyatını açıkladı - Rota Borsa](https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0hvYWwybDVMT2VCUEtrSkF6VmxzOF9qN0U0WVdwYVFLdmt4WE92LThMLS1HT1FVMTZBX0RzemdESHJ6VDVFRlJqaGY5cnlRMGNYMk9HbDk1Z0tQcE1fLWxvYzNVd3hMMHNXLUVueDdBR1NZQ3VadDRZYzV4VnFzajU2eTlzczdjeHlnem1wQzR5SlpQUzFwMFNB?oc=5)
@@ -126,7 +130,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-15 **S&P Global**: [S&P'den Türk şirketlerine 2027 uyarısı: Borç ve finansman riskleri sürüyor - EKOTÜRK](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdzhEYUJUeE1OeVQtNFQwWUN1ZzJHU2dPYlNadC1DS19IYkp3TExpSnRaTjBNSFFpS1ZuZ0x5YWU0RWhxZ0g1V1gyTlhMMk43N3VYLXRyNnZiZ3BZU2dxT2R5b216aENBMUMyNTNSaGFnV0UtUlNIR1VCRlNUUk9LcmEtalZWaXVXdndaWlFhUFBVd29VSU5aMS1kUnN6cGp6VnVtcEhn?oc=5)
 - 2026-12-14 **Bank of America**: [Bank of America bu hisseleri topluyor! 285 milyon TL ile... - Hisse.net](https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2FyUkF5YXBEdk1ZYWx1VmM4dWRzSnpjX1Qwa3VhWHhWclNpTzJSYXFEY3o3MUxDQXBRLTMxSFdRT3JJRjhzUmFEWDFwaWRzSVByM3NfQjM5QkR1SDZCM2F5UGJ2ak5KT2xKUEE3b3JBR29laFpkWGg1amRtYlBFWDFPZTdzRkhlZEplTmp1NXhfaFJsZG5nUHRLWjlsakXSAaQBQVVfeXFMTWFwZG1YcndBLUdGeGh1b0FqcFF3NDQ5bV90THhQeHc2WnlUWDZQekw4VFQ4UXppd2paMC1vY0xGYjdxaWRVUnk1VHo5Nk1rcVpoTWRXTy1hTEd6M05xZmh6Qk1vU3kwRlJWUTNpa1NTNFg5LVVLSUxVY2NjcnZMVVV6ZUF4NkoyT000S2Ewd1RRbE1pRng1ZTZQd045dWp0bTNMU28?oc=5)
 - 2026-12-14 **Bank of America**: [BofA'dan 1.58 Milyar TL Alım: Hangi Hisseler Toplandı? - Finans Hattı](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTnBWZm93YlFodkdYTllyNGZkb3BNQm8xMzQ2ODFnTEtnRFVJWUhxUWNfT3FmWmZQYmJETkN3RFVmaXpObEltYjBDMmJHNzIybWo1UllQaW1YY1pMbXlmN2ROYXlsaDZjVDVGOE1HQnlTaHppbzhkNjU1cndrU1B6b09kSEZGXzhxMGxB?oc=5)
-- 2026-12-14 **Bank of America**: [BofA, THYAO Hisselerindeki Payını %3 Altına Düşürdü - Finans Hattı](https://news.google.com/rss/articles/CBMibEFVX3lxTE5XbmdpWHlNcDBSOUthclgtOW5vcnliR3pxd1F4b0kzemlaeVJVaGlVTXpZWkZpSmhUUThtdno1LTVhcFBkNUZITlNBVUZGQkx3NTVUVW5ySjVCMzgwbXl2MmxMeHFhcUhBLVBUMQ?oc=5)
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
