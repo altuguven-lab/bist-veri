@@ -51,6 +51,9 @@ jobs:
         run: |
           pip install -q yfinance pandas
           python viop_genis.py || echo "viop_genis hata verdi; hisse özeti etkilenmez"
+      - name: Vadeli kurdan piyasa faizi ve reel faiz (16.12 paket140; bilgi katmanı)
+        continue-on-error: true
+        run: python vadeli_reel_faiz.py
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
@@ -58,6 +61,7 @@ jobs:
           git add -A data/viop_hisse_gunluk.json data/viop_inbox   # 04.12 (paket78): 'git add -A data/' yedegi kaldirildi
           [ -f viop_hisse_sinyal.md ] && git add viop_hisse_sinyal.md || true
           git add data/arsiv/viop data/viop_genis viop_genis.md 2>/dev/null || true
+          for y in data/vadeli_reel_faiz.json data/vadeli_reel_faiz.md data/arsiv/vadeli_reel_faiz; do [ -e "$y" ] && git add "$y"; done; true
           git diff --cached --quiet && { echo "değişiklik yok"; exit 0; }
           git commit -m "VIOP hisse vadeli özeti [skip ci]"
           for i in 1 2 3 4 5; do
