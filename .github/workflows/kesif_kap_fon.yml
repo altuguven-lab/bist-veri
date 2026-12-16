@@ -23,7 +23,8 @@ jobs:
         run: |
           git config user.name "kesif-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/kesif/kap_fon_kesif.json data/kesif/kap_fon_kesif.md data/kesif/kap_fon_ornek.txt 2>/dev/null || true
+          # 16.12 (paket146): dosyalar tek tek eklenir; biri yoksa (ornek.txt) digerleri de dusuyordu
+          for y in data/kesif/kap_fon_kesif.json data/kesif/kap_fon_kesif.md data/kesif/kap_fon_ornek.txt; do [ -e "$y" ] && git add "$y"; done; true
           git diff --staged --quiet && exit 0
           git commit -m "Kesif KAP fon $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
           for i in 1 2 3 4 5; do
