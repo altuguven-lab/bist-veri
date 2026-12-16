@@ -1,11 +1,13 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-16 09:03 TR · durum OK · seçilen 19 · yeni 0 · hata 0
+Üretim: 2026-12-16 12:57 TR · durum OK · seçilen 21 · yeni 2 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 16.12.2026 09:29:50 | BIMAS,NTHOL | [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1712072) | tur=kar_payi · BIMAS.E Pay Başına Brüt Temettü: 2,5 TL Teorik Fiyat: 393,25 TL (Teorik fiyat, fiyat adımına yuvarlanmamıştır.) NTHOL.E Pay Başına Brüt Temettü: 1 TL Teorik Fiyat: 29,1 TL (Teorik fiyat, fiyat adımına yuva | OK |
+| 16.12.2026 08:57:12 | EYGYO,THYAO,UNLU | [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1712047) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 15.12.2026 21:24:35 | SISE | [Bölünme İşlemlerine İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1712033) | tur=birlesme_bolunme · Yönetim Kurulumuz, 15.12.2026 tarihli toplantısında, Şirketimizin aktif ve pasifinde kayıtlı bulunan "Krom işletmesi ve Mersin Kromsan Fabrikası"nın, sektörel dinamikler ile operasyonel ve strateji | OK |
 | 15.12.2026 21:24:16 | SISE | [Finansal Duran Varlık Edinimi](https://www.kap.org.tr/tr/Bildirim/1712032) | tur=varlik_alim_satim · Şirketimiz Yönetim Kurulunun 02/12/2026 tarihli ve 99 sayılı kararı doğrultusunda, sermayesinin tamamı Türkiye Şişe ve Cam Fabrikaları A.Ş.'ye ait olmak üzere, 250.000 TL kuruluş sermayeli Kromer  | OK |
 | 15.12.2026 20:14:06 | HEKTS | [Esas Sözleşme](https://www.kap.org.tr/tr/Bildirim/1712024) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
@@ -64,5 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 08.12.2026 18:14:12 | TRENJ | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708868) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 08.12.2026 18:10:54 | GARAN,TGB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708860) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 08.12.2026 18:04:29 | AAGYO,ADESE,AHSGY,AKHAN,ALTNY,ANELE,ARFYE,ARMGD,ARZUM,ASTOR,ATATR,BAHKM,BESTE,BINHO,BKRGY,BORLS,CEMZY,CITAS,COSMO,CWENE,DOHOL,ECZYT,EKDMR,EKIM,EKSUN,ENERY,EPLAS,FRMPL,GARAN,GLRMK,GRNYO,HDFGS,HEDEF,HKTM,HOROZ,ISCTR,ISVEA,KGYO,KLSER,KOCMT,KRDMB,LUKSK,LXGYO,MASFN,MCARD,METEN,MEYSU,NETAS,NETCD,NETGL,ORZAX,OYAKC,PATEK,SANKO,SARAE,SASA,SELEC,SILVR,SKTAS,SOHOE,SSAAT,SURGY,SVGYO,TABGD,TEZOL,TKNKA,TUPRS,UCAYM,VEYAS,ZGYO | [SPK İşlem Yasağı Nedeniyle Pay Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708848) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
-| 08.12.2026 17:33:00 | BINHO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708776) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
-| 08.12.2026 17:08:17 | THYAO | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708751) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
