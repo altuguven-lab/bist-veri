@@ -36,3 +36,16 @@ def test_config_kap_kullanmaz():
     import yaml
     c = yaml.safe_load(open("config/fon_izleme.yml", encoding="utf-8"))
     assert all("kap.org.tr" not in (f.get("rapor_url") or "") for f in c["fonlar"])
+
+
+def test_yerel_yukleme_ag_istegi_atmaz(tmp_path, monkeypatch):
+    monkeypatch.setattr(fp, "KOK", str(tmp_path / "k"))
+    monkeypatch.setattr(fp, "GIRDI", str(tmp_path / "g"))
+    (tmp_path / "g").mkdir()
+    (tmp_path / "g" / "AFT_2026-11.pdf").write_bytes(b"x")
+    monkeypatch.setattr(fp, "metne_cevir", lambda ham, tip: KASIM)
+    cagri = []
+    k = fp.fon_isle({"kod": "AFT", "ad": "a", "rapor_url": "https://x"}, lambda u: cagri.append(u), lambda u: cagri.append(u), otomatik=False)
+    assert k["durum"] == "OK" and k["donem"] == "2026-11" and not cagri and "yerel" in k["kaynak"]
+    k2 = fp.fon_isle({"kod": "ICZ", "ad": "i", "rapor_url": "https://x"}, otomatik=False)
+    assert k2["durum"].startswith("BEKLIYOR")

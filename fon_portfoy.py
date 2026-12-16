@@ -6,6 +6,9 @@ Kaynak: portfoy yonetim sirketinin KENDI sitesi (KAP robots.txt otomatik istekle
 Her calismada robots.txt yeniden okunur; izin yoksa istek atilmaz. Rapor donemi (YYYY-AA) ilk kez gorulunce
 data/fon_portfoy/<KOD>/<YYYY-AA>.json olarak saklanir (sonradan degistirilmez); bir onceki donemle agirlik degisimi hesaplanir.
 Cikti: data/fon_portfoy.json / .md
+16.12 (paket150): GitHub sunucularindan istekler surekli "Connection reset by peer" ile kesildi (3 calisma, 3'er deneme). Bunu sitenin
+  erisim korumasi sayiyoruz ve zorlamiyoruz: otomatik indirme KAPALI (config otomatik_indirme: false). Rapor ayda bir elle indirilip
+  data/fon_portfoy/girdi/<KOD>_<YYYY-AA>.pdf olarak yuklenir; betik ag istegi atmadan ayristirir.
 """
 import datetime as dt
 import glob
@@ -64,21 +67,38 @@ def onceki_donem(kod, donem):
     return json.load(open(yollar[-1], encoding="utf-8")) if yollar else None
 
 
-def fon_isle(f, okuyucu=None, getirici=getir):
+GIRDI = "data/fon_portfoy/girdi"
+
+
+def yerel_dosya(kod):
+    """16.12 (paket150): kullanicinin yukledigi rapor (data/fon_portfoy/girdi/<KOD>_*.pdf); en yenisi (ada gore)."""
+    d = sorted(glob.glob(f"{GIRDI}/{kod}_*.pdf") + glob.glob(f"{GIRDI}/{kod}_*.PDF"))
+    return d[-1] if d else None
+
+
+def fon_isle(f, okuyucu=None, getirici=getir, otomatik=True):
     kayit = {"kod": f["kod"], "ad": f["ad"], "rapor_url": f.get("rapor_url")}
-    if not f.get("rapor_url"):
-        kayit["durum"] = "RAPOR_ADRESI_YOK"
+    yerel = yerel_dosya(f["kod"])
+    if yerel:
+        ham, tip = open(yerel, "rb").read(), "application/pdf"
+        kayit["kaynak"] = f"yerel yukleme {os.path.basename(yerel)} (Ak Portfoy sitesinden elle indirildi)"
+    elif not otomatik:
+        kayit["durum"] = "BEKLIYOR (otomatik indirme kapali; raporu data/fon_portfoy/girdi/ altina yukleyin)"
         return kayit
-    izin, acik = robots_tekrarli(f["rapor_url"], okuyucu)
-    kayit["robots"] = f"{izin} ({acik})"
-    if izin != "IZINLI":
-        kayit["durum"] = "ISTENMEDI"
-        return kayit
-    try:
-        ham, tip = getirici(f["rapor_url"])
-    except Exception as e:                                             # noqa: BLE001
-        kayit["durum"] = f"OKUNAMADI: {type(e).__name__}: {str(e)[:120]}"
-        return kayit
+    else:
+        if not f.get("rapor_url"):
+            kayit["durum"] = "RAPOR_ADRESI_YOK"
+            return kayit
+        izin, acik = robots_tekrarli(f["rapor_url"], okuyucu)
+        kayit["robots"] = f"{izin} ({acik})"
+        if izin != "IZINLI":
+            kayit["durum"] = "ISTENMEDI"
+            return kayit
+        try:
+            ham, tip = getirici(f["rapor_url"])
+        except Exception as e:                                         # noqa: BLE001
+            kayit["durum"] = f"OKUNAMADI: {type(e).__name__}: {str(e)[:120]}"
+            return kayit
     metin = metne_cevir(ham, tip)
     r = kfp.ayristir(metin)
     kayit.update({k: r[k] for k in ("donem", "toplam_deger", "satir_sayisi", "kapsama_pct", "durum")})
@@ -92,7 +112,7 @@ def fon_isle(f, okuyucu=None, getirici=getir):
     yol = f"{KOK}/{f['kod']}/{r['donem']}.json"
     kayit["yeni_donem"] = not os.path.exists(yol)
     if kayit["yeni_donem"]:
-        r["kaynak"] = f["rapor_url"]
+        r["kaynak"] = kayit.get("kaynak") or f["rapor_url"]
         r["okuma_utc"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M")
         json.dump(r, open(yol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     on = onceki_donem(f["kod"], r["donem"])
@@ -129,9 +149,9 @@ def main():
     import time
     fonlar = []
     for i, f in enumerate(cfg.get("fonlar") or []):
-        if i:
+        if i and cfg.get("otomatik_indirme", False):
             time.sleep(20)   # 16.12 (paket149): ICZ isteginde "Connection reset by peer"; fonlar arasi bekleme
-        fonlar.append(fon_isle(f))
+        fonlar.append(fon_isle(f, otomatik=bool(cfg.get("otomatik_indirme", False))))
     out = {"uretim_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M"), "fonlar": fonlar}
     os.makedirs("data", exist_ok=True)
     json.dump(out, open("data/fon_portfoy.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)

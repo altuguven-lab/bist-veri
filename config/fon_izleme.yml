@@ -2,8 +2,22 @@
 # bilgi katmani, tavsiye degildir. KAP kullanilmaz (robots.txt otomatik isteklere HTTP 666; 16.12 kesif).
 # rapor_url: fon sayfasindaki "Son Varlik Dagilim Raporu" baglantisi (16.12'de sayfadan alindi; ayni adres her ay guncel raporu verir varsayimi
 #   ilk iki ayda dogrulanir - donem degismezse kurul notu dusulur).
+# 16.12 (paket150): GitHub sunucularindan istekler "Connection reset by peer" ile kesiliyor -> erisim korumasi sayildi, zorlanmaz.
+# Raporlar ayda bir elle indirilip data/fon_portfoy/girdi/<KOD>_<YYYY-AA>.pdf olarak yuklenir (or. AFT_2026-11.pdf).
+otomatik_indirme: false
+
+# EVREN KURALI (on kayit, 16.12.2026 - veriler gorulmeden yazildi; degisiklik ancak tarihli yeni madde ile)
+# Amac: farkli portfoy yonetim sirketlerinin hisse yogun fonlarinin ayni BIST hisselerinde ayni yone gidip gitmedigini izlemek (KMS cekirdegi).
+#  K1 Aday: SPK/TEFAS turu "Hisse Senedi Yogun" olan, BIST hissesi agirlikli fonlar (yabanci hisse fonlari haric).
+#  K2 Siralama: en guncel resmi fon buyuklugu (kaynak kesif ile belirlenir: SPK bulteni veya SPK web servisi).
+#  K3 Cesitlilik: her portfoy yonetim sirketinden yalniz en buyuk 1 fon.
+#  K4 Kapsam: buyukluk sirasina gore ilk 12 sirket.
+#  K5 Erisim: rapor sirket sitesinden robots.txt izniyle otomatik alinabiliyorsa otomatik; alinamiyorsa listede "ERISILEMEDI" kalir.
+#     Elle yukleme en fazla 4 fonla sinirli; hangileri oldugu kurulda secilir. Koruma asilmaz.
+#  K6 Guncelleme: evren her ceyrek basinda (Ocak/Nisan/Temmuz/Ekim) ayni kuralla yeniden kurulur; cikan/giren fon kayitla belirtilir.
+evren_kurali: {tur: hisse_senedi_yogun_bist, sirket_basina: 1, sirket_sayisi: 12, elle_yukleme_azami: 4, yenileme: ceyreklik}
 fonlar:
-  - {kod: AFT, ad: "Ak Portföy Yeni Teknolojiler Yabancı Hisse Senedi Fonu", tur: yabanci_hisse,
+  - {kod: AFT, ad: "Ak Portföy Yeni Teknolojiler Yabancı Hisse Senedi Fonu", tur: yabanci_hisse, rol: kisisel_izleme,
      sayfa: "https://www.akportfoy.com.tr/tr/fon/AFT", rapor_url: "https://www.akportfoy.com.tr/doc/6085"}
-  - {kod: ICZ, ad: "Ak Portföy Teknoloji Şirketleri Hisse Senedi (TL) Fonu (Hisse Senedi Yoğun Fon)", tur: bist_hisse,
+  - {kod: ICZ, ad: "Ak Portföy Teknoloji Şirketleri Hisse Senedi (TL) Fonu (Hisse Senedi Yoğun Fon)", tur: bist_hisse, rol: evren_adayi,
      sayfa: "https://www.akportfoy.com.tr/tr/fon/ICZ", rapor_url: "https://www.akportfoy.com.tr/doc/5953"}
