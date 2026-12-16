@@ -8,9 +8,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 30 |
-| haber | OK | 45 |
-| kurum_yayin_sayfalari | OK | 46 |
-| kuresel_gorunum | OK | 21 |
+| haber | OK | 52 |
+| kurum_yayin_sayfalari | BOS | 0 |
+| kuresel_gorunum | OK | 19 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -102,6 +102,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
+- 2026-12-16 **Bank of America**: [ASTOR ve BIMAS’ta satış: BofA bugün hangi hisseleri seçti? - YatırımX](https://news.google.com/rss/articles/CBMinAFBVV95cUxOc09KTXYyMFhjLUtodjVoQklZcU1YZzRNYVVKdi0xNkRVUC1LbzVYN3c2UWxtdGtEQllsZTZadFNKZ25wbTdzR0dOdUtRdkpOWUY5ak9GWG5wSUd1ZXF6bzlwS0RmV1BiWjZiUXFUV3FBSk5Pa3pCVkJNMDhISlZTV05HMEk3OGxSZWtqTzhOeDMzS3o4cThXNVNod3U?oc=5)
+- 2026-12-16 **HSBC**: [HSBC'den TOASO Hisse Hedef Fiyat Güncellemesi: 450 TL - Finans Hattı](https://news.google.com/rss/articles/CBMigAFBVV95cUxONV9FWWozUjJiUzFSOW9xZVJQZlFoeWpNUjg5R0RqYklzYkljM2FxZmdvUWhyYUdSOFJBSjNQcU4zaTdCX2VsSWZCTVJLOVdscVozTlV4aVJQajgtUlIwUXcwTjdzdGNhNUd5UUpFaWVZaHBSVFZleFRCR21TQkdqUg?oc=5)
+- 2026-12-16 **HSBC**: [HSBC, Tofaş Otomobil (TOASO) hisseleri için yeni hedef fiyatını açıkladı - Rota Borsa](https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0hvYWwybDVMT2VCUEtrSkF6VmxzOF9qN0U0WVdwYVFLdmt4WE92LThMLS1HT1FVMTZBX0RzemdESHJ6VDVFRlJqaGY5cnlRMGNYMk9HbDk1Z0tQcE1fLWxvYzNVd3hMMHNXLUVueDdBR1NZQ3VadDRZYzV4VnFzajU2eTlzczdjeHlnem1wQzR5SlpQUzFwMFNB?oc=5)
 - 2026-12-16 **Bank of America**: [Bank of America'dan Türk Hava Yolları hisselerinde dev alım - Hisse.net](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUHRvemNtTl9Vb1lxMXFZWjN3NVhXRnAxeFVSYzJ6U3ZubVBUSHR2cy0tYzBMS01kN3phZ1FFcW1FZlJKTnlubUxyMGQ4RS1Qa3lBY29UZzltWDJfUlR5ck9EZ29xS21rVXhWek9aUEtuWVZUZTRPUy1EeTNUTktweFUtMzljUF9rYlFtYmgtQmdXaUt4NkJZck5n0gGfAUFVX3lxTE9DcGlodDVicG1iSkdxSFpDbjItVHFZdlBveC1IV1B2d3VxaGFnT3hLenNtQ2Q5c09nRkVGZzEySENjM1RibVh1TGxCY1hmenFVX2tZLTlmbHNQOVZhUDhPQTlMT0dlTTd3VWQxUEZnY1RNbmpjOXkxQjJhNW9RSmRvLXZwZ0dFN0VLOUVYeFE5MjBKd3k5OGRHYmhKUlhCWQ?oc=5)
 - 2026-12-16 **Bank of America**: [Bank of America'dan THY Hisselerine Yeni Alım - Turizm Gazetesi](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUzUxa0NVUFZQZlFRWk9lMVJJMlEtR2c2bVZHME9EUmdpbFJMcF9hQzRIaXZfUW03VGZRZjBralJ3eHc1a1hkeHlTa0lkbVA3TDdJM0xwNWpIUGctREtvbnYwVUNSUDRjejk5S3pwcldCZ1BIMXBIMXV2UUZJcXRob2lQT1NDU3pKRDA5Ukx1a3Brdw?oc=5)
 - 2026-12-16 **Bank of America**: [Bank of America, THY’deki Payını Artırdı - HavaSosyalMedya](https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZaVFEN2laZm9LOWtobGc4SWMzcmZwMkszZlFEY05KZU1mX19mR2NlQW96LTJHZDhNODhRRmZ5QUhlSlgwU2dBc29tc3U3T3FldW0tSE1FUU84N3Y1N3g0ajlvdk5pcEpvemtYaWtQSnhCa1JsYXc?oc=5)
@@ -124,9 +127,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-14 **Bank of America**: [Bank of America bu hisseleri topluyor! 285 milyon TL ile... - Hisse.net](https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2FyUkF5YXBEdk1ZYWx1VmM4dWRzSnpjX1Qwa3VhWHhWclNpTzJSYXFEY3o3MUxDQXBRLTMxSFdRT3JJRjhzUmFEWDFwaWRzSVByM3NfQjM5QkR1SDZCM2F5UGJ2ak5KT2xKUEE3b3JBR29laFpkWGg1amRtYlBFWDFPZTdzRkhlZEplTmp1NXhfaFJsZG5nUHRLWjlsakXSAaQBQVVfeXFMTWFwZG1YcndBLUdGeGh1b0FqcFF3NDQ5bV90THhQeHc2WnlUWDZQekw4VFQ4UXppd2paMC1vY0xGYjdxaWRVUnk1VHo5Nk1rcVpoTWRXTy1hTEd6M05xZmh6Qk1vU3kwRlJWUTNpa1NTNFg5LVVLSUxVY2NjcnZMVVV6ZUF4NkoyT000S2Ewd1RRbE1pRng1ZTZQd045dWp0bTNMU28?oc=5)
 - 2026-12-14 **Bank of America**: [BofA'dan 1.58 Milyar TL Alım: Hangi Hisseler Toplandı? - Finans Hattı](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTnBWZm93YlFodkdYTllyNGZkb3BNQm8xMzQ2ODFnTEtnRFVJWUhxUWNfT3FmWmZQYmJETkN3RFVmaXpObEltYjBDMmJHNzIybWo1UllQaW1YY1pMbXlmN2ROYXlsaDZjVDVGOE1HQnlTaHppbzhkNjU1cndrU1B6b09kSEZGXzhxMGxB?oc=5)
 - 2026-12-14 **Bank of America**: [BofA, THYAO Hisselerindeki Payını %3 Altına Düşürdü - Finans Hattı](https://news.google.com/rss/articles/CBMibEFVX3lxTE5XbmdpWHlNcDBSOUthclgtOW5vcnliR3pxd1F4b0kzemlaeVJVaGlVTXpZWkZpSmhUUThtdno1LTVhcFBkNUZITlNBVUZGQkx3NTVUVW5ySjVCMzgwbXl2MmxMeHFhcUhBLVBUMQ?oc=5)
-- 2026-12-14 **Bank of America**: [BofA THY hisselerinde 817 bin lot sattı, payı yüzde 3’ün altına indi - Paratic Haber](https://news.google.com/rss/articles/CBMikAFBVV95cUxQOXBwMkF4UkI4X254WVpzZE5scERZQm5HcWFGZGRNNUNYM2hvdmJNOTE1Z19xN1dMN0xfR3RjbXkxTl9EMzRXUG5TTjZZVjRRU1JzbTBHamsyNEpEZHBSSzh1eFdqMVdDS2VZa3BwN1Myc3ZyUTd6TTBUcWZJTzdWYkhWbjd5TG8tSnNrN3phSzY?oc=5)
-- 2026-12-14 **Citi**: [Citi'den Türkiye İçin Cari Açık Tahmini: 2027'de Artış Bekliyor - Paranın Yönü](https://news.google.com/rss/articles/CBMipgFBVV95cUxQUU1xNG5UNm1HczBLVGtUbnF5LUlRektRM1hKdk5QekFYbG9sSUNYQ19rVG9QVmhaWThDZDg5ZmdBdVN3VVBicEl3S1REN0FyOWJhcVdFTExSaWV5NWxsNmJGYWJ3T05SZmFKSDhqSVJlQ1hPR3pydWxCNHhRcHM1bGd3dENDUkhkVnB6YnM3dTlOdUdvNkQ4bnF3M3BIb1NDWHk3b0Vn?oc=5)
-- 2026-12-14 **Morgan Stanley**: [Morgan Stanley dört Türk bankası için hedef fiyatlarını güncelledi - OGÜN Haber](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbUZCRjJ0ZXpsMTNINmNtaWlpLWlLSk1RM25YSlA3ZnBBX2k2bXJGWHpSdkhoR204allDUktGNnRnaDRydV9EUEp0MWZmdHhSNWo4ZDQ3NV82TlZmQXZlbThtZFRrYjJwNk5ZblBacU1xR3plVkZZak9kSnl3N29lVmlNVTFqWUVFV1A0c2tZX1M5dWtHYWNlcWRSMkk3VHo2WVE1bjQxSVk2bTlHWDAzd0owZ2w?oc=5)
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
