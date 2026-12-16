@@ -1,11 +1,17 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-16 18:57 TR · durum OK · seçilen 26 · yeni 5 · hata 0
+Üretim: 2026-12-16 20:00 TR · durum OK · seçilen 32 · yeni 6 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 16.12.2026 19:44:43 | SAHOL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1712823) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
+| 16.12.2026 19:15:22 | VESTL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1712797) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 16.12.2026 18:44:47 | PGSUS | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1712772) | derecelendirme_notu=AA+ (tr), tur=derecelendirme · Bankacılık Düzenleme ve Denetleme Kurulu'nun 27.05.2021 tarih ve 9590 sayılı Kararı ve Sermaye Piyasası Kurulu kredi derecelendirme mevzuatı kapsamında JCR Avrasya Derec | OK |
+| 16.12.2026 18:22:48 | GWIND | [Kar Payı Dağıtım İşlemlerine İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1712682) | tur=kar_payi · Şirketimizin 02.04.2026 tarihinde yapılan Olağan Genel Kurul Toplantısı'nda onaylanan kar payı dağıtımına 25.12.2026 tarihinde başlanılacak olup; kar payı, halka açık pay sahibi hissedarlarımızın hesabına  | OK |
+| 16.12.2026 18:16:29 | YKB,YKBNK | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1712673) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 16.12.2026 18:15:17 | JCRAV,PGSUS | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1712669) | tur=derecelendirme · Pegasus Hava Taşımacılığı A.Ş. JCR Avrasya Derecelendirme Anonim Şirketi tarafından değerlendirilmiştir. Ayrıntılı bilgilere ekteki PDF dosyasından ulaşabilirsiniz. Kredi Derecelendirmesi | OK |
 | 16.12.2026 17:04:43 |  | [Hak Kullanımı](https://www.kap.org.tr/tr/Bildirim/1712504) | BORSA İSTANBUL A.Ş. [kişi] KAP'ta yayınlanma tarihi ve saati: 16.12.2026 17:03:31 https://www.kap.org.tr/tr/Bildirim/1712504 Yapılan Açıklama Düzeltme mi ? Hayır 17.12.2026 tarihinde hak kullanımı işlemleri nedeniyle ilg | OK |
 | 16.12.2026 15:59:46 | ODAS | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1712458) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 16.12.2026 15:57:58 | ODAS | [Kar Payı Dağıtım İşlemlerine İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1712453) | tur=kar_payi · Date and time of publication on KAP: 16.12.2026 15:57:57 https://www.kap.org.tr/en/Bildirim/1712453 [kişi] A.Ş. Notification Regarding Dividend Payment Notification Regarding Dividend Payment Summary Info  | OK |
@@ -60,9 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 09.12.2026 18:21:43 | SISE | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1709513) | tur=derecelendirme · Uluslararası Kredi Derecelendirme kuruluşu Fitch Ratings, 9/12/2026 tarihli yıllık değerlendirmesi sonucunda Şirketimiz'in uzun vadeli yabancı ve yerel para cinsinden kredi notlarını "B"den "B-"ye in | OK |
 | 09.12.2026 18:15:06 | AGHOL | [Ortaklık Aleyhine Dava Açılması veya Davaya İlişki](https://www.kap.org.tr/tr/Bildirim/1709506) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 09.12.2026 18:13:53 | GARAN,TGB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1709502) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 09.12.2026 18:13:47 | MAVI | [Geleceğe Dönük Değerlendirmeler](https://www.kap.org.tr/tr/Bildirim/1709501) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 09.12.2026 17:30:27 | AHGAZ | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1709450) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 09.12.2026 17:30:13 | ENERY | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1709449) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 09.12.2026 15:53:59 | TCKRC | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1709328) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 09.12.2026 09:35:15 | KRDMA,KRDMB,KRDMD | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1709020) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 09.12.2026 09:09:18 | ISMEN,IYM | [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1709008) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
