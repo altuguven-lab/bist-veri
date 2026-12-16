@@ -1,0 +1,27 @@
+# YAKALAMA ORANI (16.12.2026, paket153). Bilgi katmani; ON_KAYIT_YAKALAMA.md onaysizken hukum yazmaz. Ayrintilar yakalama.py basinda.
+name: Yakalama orani
+on:
+  schedule:
+    - cron: "20 18 * * 1-5"          # aday tablosundan (17:36 UTC) sonra
+    - cron: "20 8 * * 6"             # P2 portfoy kiyasindan (07:41 UTC Cumartesi) sonra
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: yakalama
+  cancel-in-progress: false
+jobs:
+  olc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy PyYAML==6.0.2
+      - run: python yakalama.py
+      - name: Yayinla
+        env:
+          YAYIN_AD: yakalama-bot
+        run: bash yayinla.sh "Yakalama orani $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/yakalama/sonuc.json data/yakalama/sonuc.md
