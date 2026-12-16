@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-16 09:45
+# Kurum taramasi - 2026-12-16 11:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -9,8 +9,8 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-16 | 2 |
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-14 | 2 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 0 |
-| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-04 | 0 |
-| KAP arsivi | **OK** | 2026-12-16 | 52 kurum bildirimi |
+| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-16 | 1 |
+| KAP arsivi | **OK** | 2026-12-16 | 57 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -30,8 +30,17 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
   - PDF yururluk: 15.12.2026 Salı günü, gün içi ilk risk hesaplama anından itibaren geçerli olacak değişen risk parametreleri ile merkezi karşı taraf ve teminat yönetimi hizmeti verilen piyasalarda risk hesaplamasında kullanılan tüm değer
   - Evren kodlari: AKBNK 660, YKBNK 380, GARAN 1,480, ISCTR 110, SAHOL 730, KCHOL 1,795, THYAO 3,245, TAVHL 3,240, EREGL 320, ASELS 4,145, ASTOR 1,900, MGROS 4,250
 
+## bist (son 7 gun)
+
+- 2026-12-16 [16 Aralık 2026 2027 Yılı Üye Temsilcisi ve İşlem Öncesi Risk Yönetimi Uygulama Eğitimleri Hk](https://www.borsaistanbul.com/duyuru/15656/2027-yili-uye-temsilcisi-ve-islem-oncesi-risk-yonetimi-uygulama-egitimleri-hk)
+
 ## KAP: kurum bildirimleri (SPK, BIST, Takasbank, MKK, KAP)
 
+- 16.12.2026 09:30:27 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1712074) İşleme Açılan Varantlar
+- 16.12.2026 09:29:50 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1712072) Hak Kullanımı
+- 16.12.2026 08:57:25 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1712049) Yatırım Fonlarına İlişkin Rehberin 9.8. maddesi gereğince yapılan açıklama
+- 16.12.2026 08:57:12 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1712047) Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama
+- **[KRITIK]** 16.12.2026 08:56:48 KAMUYU AYDINLATMA PLATFORMU - [Sermaye Piyasası Kurulu Tedbir Kararı](https://www.kap.org.tr/tr/Bildirim/1712046) Sermaye Piyasası Kurulu Tedbir Kararı
 - 16.12.2026 01:38:19 SERMAYE PİYASASI KURULU - [SPK Bülteni](https://www.kap.org.tr/tr/Bildirim/1712039) SPK Bülteni
 - **[KRITIK]** 15.12.2026 18:21:42 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1711972) Pay Piyasasında Volatilite Bazlı Tedbir Sistemi
 - **[KRITIK]** 15.12.2026 17:44:52 BORSA İSTANBUL A.Ş. - [İşlem İptali](https://www.kap.org.tr/tr/Bildirim/1711919) BAP İşlem İptali
@@ -67,11 +76,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - **[KRITIK]** 10.12.2026 17:39:50 BORSA İSTANBUL A.Ş. - [İşlem İptali](https://www.kap.org.tr/tr/Bildirim/1710065) BAP İşlem İptali
 - 10.12.2026 17:32:44 MERKEZİ KAYIT KURULUŞU A.Ş. - [Merkezi Kayıt Kuruluşu A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710055) Gerçekleşmeyen İtfa/Kupon/Getiri Ödemesi
 - 10.12.2026 16:51:52 MERKEZİ KAYIT KURULUŞU A.Ş. - [Borsada İşlem Gören Tipe Dönüşüm Duyurusu](https://www.kap.org.tr/tr/Bildirim/1709998) DÖNÜŞÜM
-- 10.12.2026 09:32:59 KAMUYU AYDINLATMA PLATFORMU - [Finansal Rapor Ek Süre Taleplerine İlişkin SPK Değerlendirmesi](https://www.kap.org.tr/tr/Bildirim/1709635) Finansal Rapor Ek Süre Taleplerine İlişkin SPK Değerlendirmesi
-- 10.12.2026 09:21:12 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1709631) Yeni Açılan Yeni Pay Alma Hakkı
-- 10.12.2026 09:18:46 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1709629) Hak Kullanımı
-- 10.12.2026 09:14:21 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1709626) Yatırım Fonlarına İlişkin Rehberin 9.8. maddesi gereğince yapılan açıklama
-- 10.12.2026 09:14:09 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1709625) Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama
 
 ## KAP: tasfiye / tedbir / kayyum gecen diger bildirimler
 
@@ -109,14 +113,14 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
-- ANELE: 12-09: 1, 12-10: 17, 12-14: 6, 12-15: 1
+- ANELE: 12-09: 1, 12-10: 17, 12-14: 6, 12-15: 1, 12-16: 1
 - DSTKF: 12-09: 1, 12-10: 7, 12-11: 5, 12-14: 2, 12-15: 6
 - IEYHO: 12-10: 3, 12-11: 1, 12-14: 1, 12-15: 6
 - KTLEV: 12-09: 1, 12-10: 8, 12-11: 4, 12-15: 2
-- ODINE: 12-09: 1, 12-10: 6, 12-11: 6, 12-14: 2, 12-15: 2
+- ODINE: 12-09: 1, 12-10: 6, 12-11: 6, 12-14: 2, 12-15: 2, 12-16: 1
 - OZATD: 12-09: 1, 12-10: 4, 12-14: 1, 12-15: 1
 - SELEC: 12-10: 1, 12-11: 1, 12-14: 1, 12-15: 1
-- TEHOL: 12-09: 3, 12-10: 3
+- TEHOL: 12-09: 3, 12-10: 3, 12-16: 2
 - VSNMD: 12-14: 1
 
 ## Takvim (bugun-1 .. +14 gun)
