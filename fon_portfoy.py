@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.request
 
 import kap_fon_portfoy as kfp
@@ -24,9 +25,30 @@ UA = "bist-veri/1.0 (kisisel arastirma amacli)"
 KOK = "data/fon_portfoy"
 
 
-def getir(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60) as f:
-        return f.read(), f.headers.get("Content-Type", "")
+def getir(url, deneme=3):
+    """16.12 (paket148): ilk calismada URLError (ICZ) ve robots okunamadi (AFT) - gecici ag hatasi olabilir; 3 deneme, artan bekleme."""
+    import time
+    son = None
+    for i in range(deneme):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60) as f:
+                return f.read(), f.headers.get("Content-Type", "")
+        except urllib.error.HTTPError:
+            raise
+        except Exception as e:                                         # noqa: BLE001
+            son = e
+            time.sleep(5 * (i + 1))
+    raise son
+
+
+def robots_tekrarli(url, okuyucu=None, deneme=3):
+    import time
+    for i in range(deneme):
+        izin, acik = robots_izin(url, okuyucu)
+        if izin != "OKUNAMADI" or okuyucu:
+            return izin, acik
+        time.sleep(5 * (i + 1))
+    return izin, acik
 
 
 def metne_cevir(ham, tip):
@@ -47,7 +69,7 @@ def fon_isle(f, okuyucu=None, getirici=getir):
     if not f.get("rapor_url"):
         kayit["durum"] = "RAPOR_ADRESI_YOK"
         return kayit
-    izin, acik = robots_izin(f["rapor_url"], okuyucu)
+    izin, acik = robots_tekrarli(f["rapor_url"], okuyucu)
     kayit["robots"] = f"{izin} ({acik})"
     if izin != "IZINLI":
         kayit["durum"] = "ISTENMEDI"
@@ -55,7 +77,7 @@ def fon_isle(f, okuyucu=None, getirici=getir):
     try:
         ham, tip = getirici(f["rapor_url"])
     except Exception as e:                                             # noqa: BLE001
-        kayit["durum"] = f"OKUNAMADI: {type(e).__name__}"
+        kayit["durum"] = f"OKUNAMADI: {type(e).__name__}: {str(e)[:120]}"
         return kayit
     r = kfp.ayristir(metne_cevir(ham, tip))
     kayit.update({k: r[k] for k in ("donem", "toplam_deger", "satir_sayisi", "kapsama_pct", "durum")})
@@ -104,7 +126,7 @@ def main():
     os.makedirs("data", exist_ok=True)
     json.dump(out, open("data/fon_portfoy.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     open("data/fon_portfoy.md", "w", encoding="utf-8").write(md(out) + "\n")
-    print("Fon portfoy: " + "; ".join(f"{k['kod']} {k.get('durum')} {k.get('donem')} {k.get('satir_sayisi')}" for k in fonlar))
+    print("Fon portfoy: " + "; ".join(f"{k['kod']} {k.get('durum')} {k.get('donem')} {k.get('satir_sayisi')} robots={k.get('robots')}" for k in fonlar))
     return 0
 
 
