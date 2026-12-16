@@ -79,9 +79,14 @@ def fon_isle(f, okuyucu=None, getirici=getir):
     except Exception as e:                                             # noqa: BLE001
         kayit["durum"] = f"OKUNAMADI: {type(e).__name__}: {str(e)[:120]}"
         return kayit
-    r = kfp.ayristir(metne_cevir(ham, tip))
+    metin = metne_cevir(ham, tip)
+    r = kfp.ayristir(metin)
     kayit.update({k: r[k] for k in ("donem", "toplam_deger", "satir_sayisi", "kapsama_pct", "durum")})
+    kayit["icerik"] = {"tip": tip, "bayt": len(ham), "pdf": ham[:4] == b"%PDF", "metin_karakter": len(metin)}
     if r["durum"] != "OK" or not r["donem"]:
+        # 16.12 (paket149): AFT Kasim raporu indirildi ama 0 satir ayristi; metin cikarimi bicimini gormek icin ornek yazilir
+        os.makedirs("data/kesif", exist_ok=True)
+        open(f"data/kesif/fon_portfoy_ornek_{f['kod']}.txt", "w", encoding="utf-8").write("\n".join(metin.splitlines()[:150]) + "\n")
         return kayit
     os.makedirs(f"{KOK}/{f['kod']}", exist_ok=True)
     yol = f"{KOK}/{f['kod']}/{r['donem']}.json"
@@ -121,7 +126,12 @@ def md(out):
 def main():
     import yaml
     cfg = yaml.safe_load(open("config/fon_izleme.yml", encoding="utf-8"))
-    fonlar = [fon_isle(f) for f in cfg.get("fonlar") or []]
+    import time
+    fonlar = []
+    for i, f in enumerate(cfg.get("fonlar") or []):
+        if i:
+            time.sleep(20)   # 16.12 (paket149): ICZ isteginde "Connection reset by peer"; fonlar arasi bekleme
+        fonlar.append(fon_isle(f))
     out = {"uretim_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M"), "fonlar": fonlar}
     os.makedirs("data", exist_ok=True)
     json.dump(out, open("data/fon_portfoy.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
