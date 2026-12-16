@@ -102,6 +102,7 @@ def fon_isle(f, okuyucu=None, getirici=getir, otomatik=True):
     metin = metne_cevir(ham, tip)
     r = kfp.ayristir(metin)
     kayit.update({k: r[k] for k in ("donem", "toplam_deger", "satir_sayisi", "kapsama_pct", "durum")})
+    kayit["hisse_fpd_pct"] = r.get("hisse_fpd_pct")
     kayit["icerik"] = {"tip": tip, "bayt": len(ham), "pdf": ham[:4] == b"%PDF", "metin_karakter": len(metin)}
     if r["durum"] != "OK" or not r["donem"]:
         # 16.12 (paket149): AFT Kasim raporu indirildi ama 0 satir ayristi; metin cikarimi bicimini gormek icin ornek yazilir
@@ -128,7 +129,8 @@ def md(out):
          f"Üretim {out['uretim_utc'][:16]} UTC. Bilgi katmanı; hisse sinyali ya da tavsiye değildir.", ""]
     for k in out["fonlar"]:
         L += [f"## {k['kod']} — {k['ad']}", "", f"- Durum: {k.get('durum')} · dönem {k.get('donem') or '-'} · satır {k.get('satir_sayisi', '-')} · "
-              f"kapsama %{k.get('kapsama_pct', '-')} · robots {k.get('robots', '-')} · [rapor]({k.get('rapor_url')})"]
+              f"kapsama %{k.get('kapsama_pct', '-')} · hisse toplamı %{k.get('hisse_fpd_pct', '-')} (raporun hisse grup toplamıyla karşılaştırın) · "
+              f"kaynak {k.get('kaynak') or 'site'} · robots {k.get('robots', '-')} · [rapor]({k.get('rapor_url')})"]
         if k.get("ilk10"):
             L.append("- İlk 10: " + ", ".join(f"{x['kod']} %{x['pct']}" for x in k["ilk10"]))
         d = k.get("degisim")
