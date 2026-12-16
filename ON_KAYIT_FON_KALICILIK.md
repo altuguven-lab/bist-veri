@@ -1,6 +1,6 @@
 # Ön kayıt: Fon performansında kalıcılık (FON_KALICILIK)
 
-**Durum: TASLAK 16.12.2026** — Altuğ bu satırdaki "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Onaysızken `fon_getiri.py` yalnız bilgi üretir.
+**Durum: ONAYLANDI 16.12.2026** — Altuğ bu satırdaki "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Onaysızken `fon_getiri.py` yalnız bilgi üretir.
 
 Hazırlayan: Claude, 16.12.2026 (paket158). Dayanak: Altuğ'un sorusu (16.12) — "büyük banka fonlarında nasıl seçici olunabilir". 16.12 kesitinde fonların 6–12 ay önceki sırası ile son 6 aydaki sırası arasında ilişki yoktu (Spearman −0,02); tek kesit kanıt değildir. Bu ön kayıt soruyu ileriye dönük sınar. Gözlem amaçlıdır, tavsiye değildir.
 
