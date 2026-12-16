@@ -1,0 +1,34 @@
+# KESIF - KAP FON BILDIRIMLERI (16.12.2026, paket143). Tek seferlik, yalniz elle tetiklenir. Ayrintilar kesif_kap_fon.py basinda.
+name: Kesif KAP Fon
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kesif-kap-fon
+  cancel-in-progress: false
+jobs:
+  kesif:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q pypdf PyYAML==6.0.2
+      - name: Kesif
+        run: python kesif_kap_fon.py
+      - name: Commit
+        run: |
+          git config user.name "kesif-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/kesif/kap_fon_kesif.json data/kesif/kap_fon_kesif.md data/kesif/kap_fon_ornek.txt 2>/dev/null || true
+          git diff --staged --quiet && exit 0
+          git commit -m "Kesif KAP fon $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((RANDOM % 8 + 3))
+          done
+          exit 1
