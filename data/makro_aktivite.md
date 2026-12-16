@@ -1,6 +1,6 @@
 # Makro ruzgar (gerceklesen faaliyet; bilgi katmani)
 
-Uretim 2026-12-15T08:18 UTC. Kaynak TCMB EVDS (birincil). Haftalik veriler Cuma tarihlidir, TCMB'nin Persembe 14:30 yayiniyla gelir. Gozlem amaclidir, tavsiye degildir; hicbir satir hisse sinyali degildir.
+Uretim 2026-12-16T06:35 UTC. Kaynak TCMB EVDS (birincil). Haftalik veriler Cuma tarihlidir, TCMB'nin Persembe 14:30 yayiniyla gelir. Gozlem amaclidir, tavsiye degildir; hicbir satir hisse sinyali degildir.
 
 Yillik: ayni haftanin bir yil oncesine gore (akim) ya da 52 hafta onceki bakiyeye gore (stok). 4 haftalik ortalama gurultuyu azaltir. Ivme: son 4 haftanin ortalamasi eksi onceki 4 haftanin (puan). Reel: 4 haftalik nominal / yayimlanmis son TUFE yillik.
 
@@ -22,4 +22,4 @@ Yillik: ayni haftanin bir yil oncesine gore (akim) ya da 52 hafta onceki bakiyey
 | Kredi stoku, ticari krediler | 2026-12-04 | 33.4 (13 hafta yilliklandirilmis 25.2) | 33.7 | -0.1 | 3.1 | AKBNK, GARAN, YKBNK, ISCTR, VAKBN, HALKB |
 | Takipteki ticari ve diger krediler | 2026-12-04 | 86.8 (13 hafta yilliklandirilmis 139.5) | 86.3 | 1.3 | 43.5 | AKBNK, GARAN, YKBNK, ISCTR, VAKBN, HALKB |
 
-Ilk yayin arsivi: bu calismada 1721 yeni gozlem, 0 revizyon (data/arsiv/makro_vintage).
+Ilk yayin arsivi: bu calismada 0 yeni gozlem, 0 revizyon (data/arsiv/makro_vintage).
