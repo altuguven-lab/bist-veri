@@ -27,8 +27,8 @@ jobs:
           git config user.name "fon-portfoy-bot"
           git config user.email "actions@users.noreply.github.com"
           for y in data/fon_portfoy data/fon_portfoy.json data/fon_portfoy.md; do [ -e "$y" ] && git add "$y"; done; true
-          # yalniz uretim zamani degistiyse commit atma
-          if git diff --staged --quiet -- data/fon_portfoy; then git reset -q; exit 0; fi
+          # yeni donem yoksa yalniz durum dosyasi gunde bir kez yazilir (hata nedenleri depoda gorunsun diye)
+          git diff --staged --quiet && exit 0
           git commit -m "Fon portfoy $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
           for i in 1 2 3 4 5; do
             git pull --rebase origin main && git push && exit 0
