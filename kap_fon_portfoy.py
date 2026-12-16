@@ -13,7 +13,8 @@ import re
 SAYI = r"-?\d{1,3}(?:\.\d{3})*(?:,\d+)?"
 YUZDE = r"-?\d+(?:,\d+)?"
 ISIN = r"[A-Z]{2}[A-Z0-9]{9}\d"
-SATIR = re.compile(rf"({ISIN})\s+({SAYI})\s+({SAYI})\s+(\d{{2}}/\d{{2}}/\d{{2}})\s+({SAYI})\s+({SAYI})\s+({YUZDE})\s+({YUZDE})\s+({YUZDE})")
+# 16.12 (paket147): ISIN istege bagli - Ak Portfoy Kasim-2026 raporunda bazi satirlarda ISIN yok (ADI US, ANT US).
+SATIR = re.compile(rf"(?:({ISIN})\s+)?({SAYI})\s+({SAYI})\s+(\d{{2}}/\d{{2}}/\d{{2}})\s+({SAYI})\s+({SAYI})\s+({YUZDE})\s+({YUZDE})\s+({YUZDE})")
 TOPLAM = re.compile(rf"FON PORTF[ÖO]Y DE[ĞG]ER[İI]\s+({SAYI})")
 DONEM = re.compile(r"(\d{4})\s*-\s*(\d{1,2})\.\s*Ayl[ıi]k Bildirim")
 AY_YIL = re.compile(r"\b(Ocak|Şubat|Mart|Nisan|Mayıs|Haziran|Temmuz|Ağustos|Eylül|Ekim|Kasım|Aralık)-(\d{4})\b")
@@ -65,13 +66,13 @@ def ayristir(metin):
 
 def degisim(onceki, simdi):
     """Iki ayin satirlarindan ISIN bazinda FPD agirlik degisimi: yeni giren, cikan, en cok artan/azalan."""
-    a = {s["isin"]: s for s in onceki.get("satirlar") or []}
-    b = {s["isin"]: s for s in simdi.get("satirlar") or []}
+    a = {s.get("isin") or s.get("kod"): s for s in onceki.get("satirlar") or []}
+    b = {s.get("isin") or s.get("kod"): s for s in simdi.get("satirlar") or []}
     giren = [b[i] for i in b if i not in a]
     cikan = [a[i] for i in a if i not in b]
-    ortak = [{"isin": i, "kod": b[i]["kod"], "onceki_pct": a[i]["fpd_pct"], "simdi_pct": b[i]["fpd_pct"],
+    ortak = [{"isin": b[i].get("isin"), "kod": b[i]["kod"], "onceki_pct": a[i]["fpd_pct"], "simdi_pct": b[i]["fpd_pct"],
               "fark_puan": round(b[i]["fpd_pct"] - a[i]["fpd_pct"], 2)} for i in b if i in a]
     ortak.sort(key=lambda x: x["fark_puan"])
-    return {"giren": [{"kod": s["kod"], "isin": s["isin"], "pct": s["fpd_pct"]} for s in giren],
-            "cikan": [{"kod": s["kod"], "isin": s["isin"], "onceki_pct": s["fpd_pct"]} for s in cikan],
+    return {"giren": [{"kod": s["kod"], "isin": s.get("isin"), "pct": s["fpd_pct"]} for s in giren],
+            "cikan": [{"kod": s["kod"], "isin": s.get("isin"), "onceki_pct": s["fpd_pct"]} for s in cikan],
             "en_cok_azalan": ortak[:5], "en_cok_artan": list(reversed(ortak[-5:]))}

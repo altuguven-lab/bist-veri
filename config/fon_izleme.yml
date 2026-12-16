@@ -1,7 +1,9 @@
-# IZLENEN FONLAR (16.12.2026, paket143). Aylik Portfoy Dagilim Raporu'ndan agirlik degisimi izlenir; bilgi katmani, tavsiye degildir.
-# Altug 16.12: AFT ve ICZ. Liste kullanicinin istegiyle genisler; BIST hisse fonlarinin toplu sahiplik analizi icin buyuk hisse fonlari
-# ileride eklenebilir (once kesif sonucu ve ilk ay ayristirma kontrolu).
+# IZLENEN FONLAR (16.12.2026, paket143; paket147 ile kaynak Ak Portfoy sitesi). Aylik portfoy raporundan agirlik degisimi izlenir;
+# bilgi katmani, tavsiye degildir. KAP kullanilmaz (robots.txt otomatik isteklere HTTP 666; 16.12 kesif).
+# rapor_url: fon sayfasindaki "Son Varlik Dagilim Raporu" baglantisi (16.12'de sayfadan alindi; ayni adres her ay guncel raporu verir varsayimi
+#   ilk iki ayda dogrulanir - donem degismezse kurul notu dusulur).
 fonlar:
   - {kod: AFT, ad: "Ak Portföy Yeni Teknolojiler Yabancı Hisse Senedi Fonu", tur: yabanci_hisse,
-     sayfa: "https://kap.org.tr/tr/fon-bilgileri/genel/aft-ak-portfoy-yeni-teknolojiler-yabanci-hisse-senedi-fonu"}
-  - {kod: ICZ, ad: "Ak Portföy Teknoloji Şirketleri Hisse Senedi (TL) Fonu (Hisse Senedi Yoğun Fon)", tur: bist_hisse, sayfa: null}
+     sayfa: "https://www.akportfoy.com.tr/tr/fon/AFT", rapor_url: "https://www.akportfoy.com.tr/doc/6085"}
+  - {kod: ICZ, ad: "Ak Portföy Teknoloji Şirketleri Hisse Senedi (TL) Fonu (Hisse Senedi Yoğun Fon)", tur: bist_hisse,
+     sayfa: "https://www.akportfoy.com.tr/tr/fon/ICZ", rapor_url: "https://www.akportfoy.com.tr/doc/5953"}
