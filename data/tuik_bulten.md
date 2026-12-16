@@ -1,6 +1,6 @@
 # TÜİK haber bültenleri
 
-Üretim: 2026-12-16 08:17 TR · liste: OK · içerik: OK
+Üretim: 2026-12-16 08:24 TR · liste: HATA · içerik: OK
 
 Kaynak: www.tuik.gov.tr ana sayfa bülten listesi ve veriportali.tuik.gov.tr bülten sayfaları (birincil). Salt veri, tavsiye değildir.
 
@@ -12,5 +12,10 @@ Kaynak: www.tuik.gov.tr ana sayfa bülten listesi ve veriportali.tuik.gov.tr bü
 | [Motorlu Kara Taşıtları](https://veriportali.tuik.gov.tr/tr/press/58047) | Kasım 2026 |  |  |  |  | ATLANDI |
 | [Kümes Hayvancılığı Üretimi](https://veriportali.tuik.gov.tr/tr/press/58060) | Ekim 2026 |  |  |  |  | ATLANDI |
 | [Süt ve Süt Ürünleri Üretimi](https://veriportali.tuik.gov.tr/tr/press/58074) | Ekim 2026 |  |  |  |  | ATLANDI |
+
+## Notlar
+
+- Ana sayfa okunamadi: The read operation timed out
+- Liste okunamadi; 2026-12-16T05:17:48.035780+00:00 tarihli son basarili liste gosteriliyor.
 
 Gözlem amaçlıdır, tavsiye değildir.
