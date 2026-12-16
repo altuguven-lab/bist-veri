@@ -1,0 +1,62 @@
+# GORUS KAYNAKLARI (16.12.2026, paket138) - Katman B: bagimsiz ekonomist, dusunce kurulusu, uluslararasi kurum ve
+# sektor (mikro) veri yayinlari. Yalniz BASLIK + BAGLANTI + ilk gorulme zamani saklanir; metin kopyalanmaz.
+# Her calismada once robots.txt okunur (gorus_akisi.robots_izin): YASAK ya da OKUNAMADI ise sayfa HIC istenmez (⛔).
+# url_teyit: 16.12'de adres tarayicidan dogrulanabildi mi. "hayir" olanlar ilk calismada durum tablosunda dogrulanir;
+# SAYFA_OKUNAMADI ya da 0 baslik gelirse adres kurul bakiminda duzeltilir (tahminle baska adres denenmez).
+# robots_16_12: WebFetch ile 16.12'de bakilan sonuc (bilgi; asil karar calisma anindaki kontroldur).
+# tur: rss (RSS/Atom) | sayfa (sayfadaki baglantilar, desen = baglanti yolu deseni)
+# katman: ekonomist | dusunce | uluslararasi | mikro
+
+kaynaklar:
+  - {ad: "Mahfi Eğilmez (blog)", katman: ekonomist, tur: rss, url: "https://www.mahfiegilmez.com/feeds/posts/default?alt=rss",
+     robots_16_12: "izinli (/search, /share-widget yasak)", url_teyit: hayir}
+  - {ad: "TEPAV", katman: dusunce, tur: sayfa, url: "https://www.tepav.org.tr/tr/yayin", desen: "/(tr|en)/(haberler|yayin)/s/",
+     robots_16_12: "izinli (/api/ ve _rsc yasak)", url_teyit: hayir}
+  - {ad: "BETAM (Bahçeşehir Üniv.)", katman: dusunce, tur: rss, url: "https://betam.bahcesehir.edu.tr/feed/",
+     robots_16_12: "izinli (/wp-admin/ yasak)", url_teyit: hayir}
+  - {ad: "Koç Üniv. EAF", katman: dusunce, tur: sayfa, url: "https://eaf.ku.edu.tr/", desen: "/(tr/)?(politika-notu|arastirma-notu|yayin|publication|policy-brief|research-note)",
+     robots_16_12: "okunamadi (yonlendirme)", url_teyit: hayir}
+  - {ad: "TÜSİAD", katman: dusunce, tur: sayfa, url: "https://tusiad.org/tr/yayinlar", desen: "/tr/yayinlar/",
+     robots_16_12: "okunamadi", url_teyit: hayir}
+  - {ad: "Dünya Bankası - Türkiye", katman: uluslararasi, tur: sayfa, url: "https://www.worldbank.org/en/country/turkiye",
+     desen: "/en/(news|publication)/", robots_16_12: "izinli (arama, arsiv yasak)", url_teyit: hayir}
+  - {ad: "IMF - Türkiye", katman: uluslararasi, tur: sayfa, url: "https://www.imf.org/en/Countries/TUR",
+     desen: "/en/(Publications|News/Articles)/", robots_16_12: "okunamadi", url_teyit: hayir}
+  - {ad: "EBRD - Türkiye", katman: uluslararasi, tur: sayfa, url: "https://www.ebrd.com/home/what-we-do/where-we-invest/turkiye.html",
+     desen: "/(news|publications)/", robots_16_12: "okunamadi", url_teyit: hayir}
+  # --- mikro / sektor verisi: yeni bulten yayimlandi mi (baslik); sayi ayristirma YOK ---
+  - {ad: "İSO Türkiye İmalat PMI", katman: mikro, tur: sayfa, url: "https://www.iso.org.tr/projeler/turkiye-imalat-pmi/",
+     desen: "(pmi|PMI).*(\\.pdf|bulten|sonuc)", robots_16_12: "bakilamadi", url_teyit: hayir, hisseler: [EREGL, SISE, ARCLK]}
+  - {ad: "TİM ihracat rakamları", katman: mikro, tur: sayfa, url: "https://tim.org.tr/tr/ihracat-rakamlari", desen: "(ihracat|rakam)",
+     robots_16_12: "bakilamadi", url_teyit: hayir, hisseler: [FROTO, TOASO, ARCLK]}
+  - {ad: "ODMD otomotiv pazarı", katman: mikro, tur: sayfa, url: "https://www.odmd.org.tr/", desen: "(basin|bulten|pazar|istatistik)",
+     robots_16_12: "okunamadi", url_teyit: hayir, hisseler: [FROTO, TOASO, DOAS]}
+  - {ad: "OSD üretim-ihracat", katman: mikro, tur: sayfa, url: "https://www.osd.org.tr/", desen: "(basin|bulten|istatistik|rapor)",
+     robots_16_12: "okunamadi", url_teyit: hayir, hisseler: [FROTO, TOASO, OTKAR]}
+  - {ad: "DHMİ havalimanı istatistikleri", katman: mikro, tur: sayfa, url: "https://www.dhmi.gov.tr/", desen: "(istatistik|Istatistik)",
+     robots_16_12: "okunamadi", url_teyit: hayir, hisseler: [THYAO, PGSUS, TAVHL]}
+  - {ad: "Türkiye Çelik Üreticileri Derneği", katman: mikro, tur: sayfa, url: "https://www.celik.org.tr/", desen: "(istatistik|uretim|basin)",
+     robots_16_12: "bakilamadi", url_teyit: hayir, hisseler: [EREGL, KRDMD, ISDMR]}
+
+# Ekonomist yorumlari (◐ ikincil): Google News RSS (fetch_news.py ile ayni yontem), son 7 gun, baslikta isim aranir.
+# X/Twitter dogrudan okunmaz (resmi API ucretli; kazima erisim korumasini asmak sayilir). Paylasimlar yalniz basina yansidigi kadar.
+ekonomistler:
+  - {ad: "Hakan Kara", sorgu: '"Hakan Kara" ekonomi'}
+  - {ad: "Mahfi Eğilmez", sorgu: '"Mahfi Eğilmez"'}
+  - {ad: "Haluk Bürümcekçi", sorgu: '"Bürümcekçi"'}
+  - {ad: "Selva Demiralp", sorgu: '"Selva Demiralp"'}
+  - {ad: "Refet Gürkaynak", sorgu: '"Refet Gürkaynak"'}
+  - {ad: "Murat Üçer", sorgu: '"Murat Üçer"'}
+  - {ad: "Selva Bahar Baziki", sorgu: '"Bahar Baziki"'}
+  - {ad: "Şebnem Turhan (derleme)", sorgu: '"Şebnem Turhan" ekonomist'}
+  - {ad: "Ekonomist anketleri", sorgu: 'ekonomistler beklenti anketi faiz OR enflasyon OR büyüme'}
+
+# Konu etiketleri (baslikta aranir; bilgi). Yon (sahin/guvercin, iyimser/kotumser) otomatik SINIFLANMAZ; brifingde ◐ yazilir.
+konular:
+  faiz: "faiz|PPK|para politikası|rate|monetary|indirim|artırım"
+  enflasyon: "enflasyon|TÜFE|fiyat|inflation|CPI|dezenflasyon"
+  buyume: "büyüme|GSYH|resesyon|growth|GDP|aktivite|talep"
+  kur: "kur|TL|lira|dolar|rezerv|currency|reserve"
+  banka_kredi: "kredi|banka|takipteki|NPL|loan|bank"
+  maliye: "bütçe|vergi|borç|fiscal|budget|deficit"
+  dis_denge: "cari|ihracat|ithalat|turizm|current account|export"

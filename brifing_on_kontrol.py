@@ -573,6 +573,15 @@ def main():
         L += [f"- {r['ad']} ({r['son_donem']}): yıllık %{r.get('yillik_pct', '-')}"
               + (f", 12 ay farkı {r.get('fark_12ay_puan')} puan" if r.get("tur") == "oran" else "")
               for r in mb.get("gerceklesen") or [] if r.get("durum") == "OK"]
+    ga = oku("data/gorus_akisi.json")                                 # 16.12 (paket138): gorus akisi (Katman B)
+    if ga:
+        ks = ga.get("kaynaklar") or []
+        L += ["", "## Görüş akışı (ekonomist, düşünce kuruluşu, uluslararası kurum, sektör bültenleri; bilgi)", "",
+              f"- Üretim {str(ga.get('uretim_utc'))[:16]} UTC. robots.txt izinli {sum(1 for k in ks if k.get('robots') == 'IZINLI')}/{len(ks)}; "
+              "⛔ olanlar: " + (", ".join(f"{k['ad']} ({k['robots']})" for k in ks if k.get("robots") != "IZINLI") or "yok")]
+        L += [f"- [{o.get('ekonomist') or o['kaynak']}] {o.get('tarih') or '-'} [{o['baslik']}]({o['link']}) · {o['teyit']}"
+              + (f" · konu: {', '.join(o['konular'])}" if o.get("konular") else "") for o in (ga.get("yeni") or [])[:15]]
+        L.append("- Brifing kuralı: her makro başlıkta en az bir karşı görüş verilir; bulunamazsa 'karşı görüş bulunamadı' yazılır.")
     try:                                                               # 15.12 (paket134): karar panosu
         import karar_panosu
         kp = karar_panosu.satirlar()
