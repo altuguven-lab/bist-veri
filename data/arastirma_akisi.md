@@ -8,9 +8,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 30 |
-| haber | OK | 52 |
-| kurum_yayin_sayfalari | BOS | 0 |
-| kuresel_gorunum | OK | 19 |
+| haber | OK | 54 |
+| kurum_yayin_sayfalari | OK | 46 |
+| kuresel_gorunum | OK | 18 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -141,6 +141,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Küresel kurum görünümleri ve yayınları (son 14 gün; haber ◐, kurum sayfası ✅)
 
+- 2026-12-16 **ING**: [Commodities, Food & Agri 16 December What Australia's gold sale tells us about central bank demand Australia's gold sale is not, on its own, a bearish signal](https://think.ing.com/articles/what-australias-gold-sale-tells-us-about-central-bank-demand/)
+- 2026-12-16 **ING**: [Czech Republic 16 December Czech producer prices firm, but oil outlook points to lower inflation Pricing have firmed across production sectors, which we interpret as evidence of second-round effects f](https://think.ing.com/articles/czech-produer-prices-firm-but-oil-outlook-points-to-lower-inflation/)
+- 2026-12-16 **ING**: [Commodities, Food & Agri Healthcare 16 December What’s on the Christmas menu in the age of weight loss drugs? Weight loss drugs could change the Christmas menu significantly](https://think.ing.com/articles/whats-on-the-christmas-menu-in-the-age-of-weight-loss-drugs/)
 - 2026-12-16 **ING**: [Real Estate, Housing & Construction The Netherlands 16 December Dutch housing market in 2027: less tight, house prices broadly stable ING Research expects house prices in the Netherlands to be around ](https://think.ing.com/articles/dutch-housing-market-2027-less-tight-house-prices-stable/)
 - 2026-12-16 **ING**: [The Netherlands 16 December Dutch growth set to remain modest in 2027 despite budget reprieve Recent data suggests that Dutch GDP continues to grow, but at a moderate pace](https://think.ing.com/articles/dutch-growth-set-to-remain-modest-despite-budget-reprieve/)
 - 2026-12-16 **ING**: [Healthcare 16 December What’s on the Christmas menu in the age of weight loss drugs? Weight loss drugs could change the Christmas menu significantly](https://think.ing.com/articles/whats-on-the-christmas-menu-in-the-age-of-weight-loss-drugs/)
@@ -158,9 +161,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-15 **ING**: [Commodities, Food & Agri 15 December The Commodities Feed: Oil and copper slide while aluminium squeeze persists Oil shrugs off shipping risks](https://think.ing.com/articles/the-commodities-feed-oil-and-copper-slide-while-aluminium-squeeze-persists/)
 - 2026-12-15 **ING**: [FX 15 December FX Daily: Relentless dollar strength The dollar had another strong session to start the week, with activity currencies hit by a flattening yield curve and shaky risk sentiment](https://think.ing.com/articles/fx-daily-relentless-dollar-strength/)
 - 2026-12-15 **ING**: [Rates Spark 15 December Rates Spark: The end of year is nigh Sentiment remains fickle and year-end dynamics can add strain](https://think.ing.com/articles/rates-spark-the-end-of-year-is-nigh/)
-- 2026-12-15 **Barclays**: [Barclays Lowers Its Outlook for LVMH and Hermès in 2027 - Luxus Plus](https://news.google.com/rss/articles/CBMiigFBVV95cUxOOHBrbGJMb054a2JFSVJZekp5MVFqZHNzdk1INjJfSm54bVVWQW8zVWJVdVd0R3ZhdXNHSVdwRzhHUVZ1NmxZY1lkUmVadXRWNW5yQzN4YUthc0ZkenFMSEhqZlBZYVBUYVRDdWhHcDdxbnRjNEU3V3loT3dRY2JsbDUtM3NYTGktUXc?oc=5)
-- 2026-12-15 **ING**: [China 15 December Chinese data comes in soft amid auto sector weakness Growth momentum looks to be waning in homestretch of 2026, upping case for stimulus](https://think.ing.com/articles/china-november-data/)
-- 2026-12-14 **Goldman Sachs**: [Goldman Sachs Cuts 2027 US Growth Forecast After Market Wobbles - Bloomberg.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxNTkxQVVIyUC0tNDRfTmZZcVdDd1Fxb2pidDZfbi12bkd2SE1mQVkwUGpnaC1yVmRfOUVJbHlGRjM4bFVnMnJsZDM3dHpfVVlzQUx6bzAxbUdHUW9XTTlidnlTcmZFWHA5bm5zVlVKS053cEtZeUYwbUQzbUgwU0JLbFRDYzNsRTAxV0RNdzNMNTBja25RLUdaa1I3U095QVlMQzJrRFpJWkd3bVV5Ujl3RU55UjE?oc=5)
 
 ## Yabancı aracı kurum takas haberleri (son 7 gün, ◐; araştırma değil, işlem akışı)
 
@@ -170,6 +170,8 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Diğer kurum haberleri (son 7 gün, ◐)
 
+- 2026-12-16 : [THYAO Ve TOASO Hisseleri İçin Hedef Fiyat Güncellemesi - Finans Hattı](https://news.google.com/rss/articles/CBMid0FVX3lxTE5sd3VxVnRaMWF3ZmM1REpQTFhqNlY5WTBGSmYwT25JM2tfUlpyV09zZHREYzNINEZUTWtlNzdkVnVLeGliRXVPSUh6Y292RXdmNENBZHVTZERGZ3ZLNmlYYlN2RUlfcGJMb3NQdGpBOXk0OVA0SVVJ?oc=5)
+- 2026-12-16 : [Scope Ratings, Türkiye'nin 2027 yılı kredi notu değerlendirme takvimini açıkladı - EKOTÜRK](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORXJWa0FWdk9PMDFray1lMFUyTm9VeTdIazBMNFFGeVlPOGtfN3o1dVRPV2ZCeDY3X2FZOUlBSWxNM1AwWHF2d3p4Z0hWaUUzZm5QdUY3TEJwZzk4VHBRNHY5QmRQdU45ZFNsanh4ZHc0Q1Jqci1FeWdGY3dtWkdNZzhVekpFYmFRUEhjS2Uwdklhc0duSklieHF5NkxyV21uMGFJZy1kSjU5b1hialBXYkU3dWs0ODNhaWxV?oc=5)
 - 2026-12-13 QNB Yatırım: [QNB Türkiye Döviz Ekstre: Dolar, Euro ve Sterlin Kur Farkı Olmadan - Banka Dünyası](https://news.google.com/rss/articles/CBMiakFVX3lxTE05LXNqMzBaT1RpZUd4Yk1zdWgyeFk5VWI5QXowYWlUU21Zb1lqbzlLWndoc3Q4SWR4Uk1Nek5mYnY5WVRtRl83V3diQllFMzJfWjZyMEI1SzBwODh4cVhHbmFpblFpUTRlQnc?oc=5)
 - 2026-12-12 : [ABD'li yatırım bankası THY hisseleri için hedef fiyatını yükseltti! - AirportHaber](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNEdsQnRvOV9ubzU3eWJOVUdrUllHYTRFQWNxTXI3Ylc2M2FHbU16ZURlQ3VjSXJVRjFuYmtWb0VhdXpzVW1Bek9IU3pFeTlkeHVsbkEwSEdUX0wyeU5uRlk0anFqZlYtU01TUTRYNENRcXJkNGg5WTVFellGQ1RQZGN6dlhQLXJJenlNOWxrLURyZkRGQS1haDQ5UEtXMk4wTUI1MGFfNDJ4MGhJQVJoaG40THc0QmFnY3pIcw?oc=5)
 - 2026-12-11 Ak Yatırım: [THYAO Hisselerinde Ak Yatırım Ve BofA'dan Yüklü Alım - Finans Hattı](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZR0g1MVA1bmZSUjV0b3FWN0lPWmdqVy1RZWhhNVFWME9mNGIyaElpWXA5U3A5ODY4X2VOOWhZWkFOMHI5cjVzTTZFZ3Jkc240RTNxSnRIRm1OLUZpZnFLNTIwYlhnR3I2SzBQZURpYTVfX19yaWJB?oc=5)
