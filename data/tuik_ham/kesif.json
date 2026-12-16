@@ -1,5 +1,5 @@
 {
- "tarih": "2026-12-16T07:04:13.479976+00:00",
+ "tarih": "2026-12-16T07:21:55.106591+00:00",
  "kesif": [
   {
    "url": "https://veriportali.tuik.gov.tr/",
@@ -13,11 +13,8 @@
   },
   {
    "url": "https://www.tuik.gov.tr/",
-   "durum": 200,
-   "son_url": "https://www.tuik.gov.tr/Direct",
-   "tur": "text/html",
-   "boyut": 5743,
-   "baglantilar": []
+   "durum": "HATA",
+   "hata": "The read operation timed out"
   },
   {
    "url": "https://data.tuik.gov.tr/Takvim",
@@ -53,8 +50,8 @@
    "json_adresleri": [
     "https://veriportali.tuik.gov.tr/config.json",
     "https://giris.tuik.gov.tr/realms/web/.well-known/openid-configuration",
-    "https://veriportali.tuik.gov.tr/api/tr/indicators",
     "https://veriportali.tuik.gov.tr/api/tr/data/autocomplete?text=",
+    "https://veriportali.tuik.gov.tr/api/tr/indicators",
     "https://veriportali.tuik.gov.tr/api/tr/press/latest"
    ],
    "olay": 20
@@ -82,9 +79,9 @@
     "https://takvim.tuik.gov.tr/Home/BilgilendirmeDuyurular?value=0",
     "https://takvim.tuik.gov.tr/Home/GetPopUp",
     "https://takvim.tuik.gov.tr/Home/BilgilendirmeDuyurular?value=1",
+    "https://takvim.tuik.gov.tr/Home/IlNufuslari",
     "https://takvim.tuik.gov.tr/Home/GetVeriPortaliGostergeler",
-    "https://takvim.tuik.gov.tr/Home/GetTuketiciFiyatEndeksiGrafik",
-    "https://takvim.tuik.gov.tr/Home/IlNufuslari"
+    "https://takvim.tuik.gov.tr/Home/GetTuketiciFiyatEndeksiGrafik"
    ],
    "olay": 16
   }
