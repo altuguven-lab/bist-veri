@@ -1,19 +1,127 @@
 {
- "uretim_utc": "2026-12-16T11:34",
+ "uretim_utc": "2026-12-16T13:12",
  "fonlar": [
   {
    "kod": "AFT",
    "ad": "Ak Portföy Yeni Teknolojiler Yabancı Hisse Senedi Fonu",
    "rapor_url": "https://www.akportfoy.com.tr/doc/6085",
-   "robots": "IZINLI (robots.txt izin veriyor)",
-   "durum": "OKUNAMADI: URLError: <urlopen error [Errno 104] Connection reset by peer>"
+   "kaynak": "yerel yukleme AFT_2026-11.pdf (Ak Portfoy sitesinden elle indirildi)",
+   "donem": "2026-11",
+   "toplam_deger": 13441452731.21,
+   "satir_sayisi": 33,
+   "kapsama_pct": 99.5,
+   "durum": "OK",
+   "hisse_fpd_pct": 99.3,
+   "icerik": {
+    "tip": "application/pdf",
+    "bayt": 69884,
+    "pdf": true,
+    "metin_karakter": 8379
+   },
+   "yeni_donem": true,
+   "ilk10": [
+    {
+     "kod": "MSFT US",
+     "pct": 12.58
+    },
+    {
+     "kod": "MU US",
+     "pct": 9.95
+    },
+    {
+     "kod": "NVDA US",
+     "pct": 9.27
+    },
+    {
+     "kod": "AMZN US",
+     "pct": 8.47
+    },
+    {
+     "kod": "GOOGL US",
+     "pct": 8.03
+    },
+    {
+     "kod": "SKHY US",
+     "pct": 6.02
+    },
+    {
+     "kod": "SMSN LI",
+     "pct": 5.9
+    },
+    {
+     "kod": "META US",
+     "pct": 5.0
+    },
+    {
+     "kod": "TSM US",
+     "pct": 3.28
+    },
+    {
+     "kod": "AVGO US",
+     "pct": 2.47
+    }
+   ]
   },
   {
    "kod": "ICZ",
    "ad": "Ak Portföy Teknoloji Şirketleri Hisse Senedi (TL) Fonu (Hisse Senedi Yoğun Fon)",
    "rapor_url": "https://www.akportfoy.com.tr/doc/5953",
-   "robots": "OKUNAMADI (URLError: <urlopen error [Errno 104] Connection reset by peer>)",
-   "durum": "ISTENMEDI"
+   "kaynak": "yerel yukleme ICZ_2026-11.pdf (Ak Portfoy sitesinden elle indirildi)",
+   "donem": "2026-11",
+   "toplam_deger": 572270049.21,
+   "satir_sayisi": 23,
+   "kapsama_pct": 88.5,
+   "durum": "OK",
+   "hisse_fpd_pct": 87.83,
+   "icerik": {
+    "tip": "application/pdf",
+    "bayt": 67204,
+    "pdf": true,
+    "metin_karakter": 7236
+   },
+   "yeni_donem": true,
+   "ilk10": [
+    {
+     "kod": "ASELS",
+     "pct": 19.63
+    },
+    {
+     "kod": "FONET",
+     "pct": 11.53
+    },
+    {
+     "kod": "INDES",
+     "pct": 8.56
+    },
+    {
+     "kod": "FORTE",
+     "pct": 8.34
+    },
+    {
+     "kod": "KRONT",
+     "pct": 5.85
+    },
+    {
+     "kod": "ARDYZ",
+     "pct": 5.39
+    },
+    {
+     "kod": "VBTYZ",
+     "pct": 5.11
+    },
+    {
+     "kod": "DGATE",
+     "pct": 4.74
+    },
+    {
+     "kod": "ALTNY",
+     "pct": 4.01
+    },
+    {
+     "kod": "NETCD",
+     "pct": 3.44
+    }
+   ]
   }
  ]
 }
