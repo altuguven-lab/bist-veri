@@ -578,7 +578,9 @@ def main():
         ks = ga.get("kaynaklar") or []
         L += ["", "## Görüş akışı (ekonomist, düşünce kuruluşu, uluslararası kurum, sektör bültenleri; bilgi)", "",
               f"- Üretim {str(ga.get('uretim_utc'))[:16]} UTC. robots.txt izinli {sum(1 for k in ks if k.get('robots') == 'IZINLI')}/{len(ks)}; "
-              "⛔ olanlar: " + (", ".join(f"{k['ad']} ({k['robots']})" for k in ks if k.get("robots") != "IZINLI") or "yok")]
+              "⛔ olanlar: " + (", ".join(f"{k['ad']} ({k['robots']})" for k in ks if k.get("robots") in ("YASAK", "OKUNAMADI")) or "yok")
+              + "; haber sorgusuyla izlenenler (◐): " + (", ".join(k["ad"] for k in ks if k.get("robots") == "DEVRE_DISI") or "yok")
+              + "; sayfası okunamayan: " + (", ".join(k["ad"] for k in ks if k.get("robots") == "IZINLI" and k.get("sayfa") != "OK") or "yok")]
         L += [f"- [{o.get('ekonomist') or o['kaynak']}] {o.get('tarih') or '-'} [{o['baslik']}]({o['link']}) · {o['teyit']}"
               + (f" · konu: {', '.join(o['konular'])}" if o.get("konular") else "") for o in (ga.get("yeni") or [])[:15]]
         L.append("- Brifing kuralı: her makro başlıkta en az bir karşı görüş verilir; bulunamazsa 'karşı görüş bulunamadı' yazılır.")

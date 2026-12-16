@@ -14,27 +14,28 @@ kaynaklar:
      robots_16_12: "izinli (/api/ ve _rsc yasak)", url_teyit: hayir}
   - {ad: "BETAM (Bahçeşehir Üniv.)", katman: dusunce, tur: rss, url: "https://betam.bahcesehir.edu.tr/feed/",
      robots_16_12: "izinli (/wp-admin/ yasak)", url_teyit: hayir}
-  - {ad: "Koç Üniv. EAF", katman: dusunce, tur: sayfa, url: "https://eaf.ku.edu.tr/", desen: "/(tr/)?(politika-notu|arastirma-notu|yayin|publication|policy-brief|research-note)",
-     robots_16_12: "okunamadi (yonlendirme)", url_teyit: hayir}
-  - {ad: "TÜSİAD", katman: dusunce, tur: sayfa, url: "https://tusiad.org/tr/yayinlar", desen: "/tr/yayinlar/",
-     robots_16_12: "okunamadi", url_teyit: hayir}
-  - {ad: "Dünya Bankası - Türkiye", katman: uluslararasi, tur: sayfa, url: "https://www.worldbank.org/en/country/turkiye",
-     desen: "/en/(news|publication)/", robots_16_12: "izinli (arama, arsiv yasak)", url_teyit: hayir}
-  - {ad: "IMF - Türkiye", katman: uluslararasi, tur: sayfa, url: "https://www.imf.org/en/Countries/TUR",
-     desen: "/en/(Publications|News/Articles)/", robots_16_12: "okunamadi", url_teyit: hayir}
-  - {ad: "EBRD - Türkiye", katman: uluslararasi, tur: sayfa, url: "https://www.ebrd.com/home/what-we-do/where-we-invest/turkiye.html",
-     desen: "/(news|publications)/", robots_16_12: "okunamadi", url_teyit: hayir}
+  - {ad: "Koç Üniv. EAF", katman: dusunce, tur: sayfa, url: "https://eaf.ku.edu.tr/", aktif: false,
+     not: "16.12 ilk calisma SAYFA_OKUNAMADI (HTTPError; site baska alana yonleniyor). Haber sorgusuna tasindi.", robots_16_12: "okunamadi (yonlendirme)", url_teyit: hayir}
+  - {ad: "TÜSİAD", katman: dusunce, tur: sayfa, url: "https://tusiad.org/tr/yayinlar", aktif: false,
+     not: "16.12 robots.txt HTTP 403 (tumu yasak sayilir) ⛔. Haber sorgusuna tasindi.", robots_16_12: "okunamadi", url_teyit: hayir}
+  - {ad: "Dünya Bankası - Türkiye", katman: uluslararasi, tur: sayfa, url: "https://www.worldbank.org/en/country/turkey",
+     desen: "/(en|tr)/news/(press-release|feature|statement)/20[0-9]{2}/", robots_16_12: "izinli (arama, arsiv yasak)", url_teyit: "evet (16.12 arama sonucu; /turkiye adresi HTTPError verdi)"}
+  - {ad: "IMF - Türkiye", katman: uluslararasi, tur: sayfa, url: "https://www.imf.org/en/Countries/TUR", aktif: false,
+     not: "16.12 ilk calisma BASLIK_YOK (sayfa icerigi betikle yukleniyor). Haber sorgusuna tasindi.", robots_16_12: "okunamadi", url_teyit: hayir}
+  - {ad: "EBRD - Türkiye", katman: uluslararasi, tur: sayfa, url: "https://www.ebrd.com/home/what-we-do/where-we-invest/turkiye.html", aktif: false,
+     not: "16.12 ilk calisma yalniz menu baglantilari (kurumsal belgeler, Transition Report) dondu; Turkiye haberi yok. Haber sorgusuna tasindi.", robots_16_12: "okunamadi", url_teyit: hayir}
   # --- mikro / sektor verisi: yeni bulten yayimlandi mi (baslik); sayi ayristirma YOK ---
-  - {ad: "İSO Türkiye İmalat PMI", katman: mikro, tur: sayfa, url: "https://www.iso.org.tr/projeler/turkiye-imalat-pmi/",
-     desen: "(pmi|PMI).*(\\.pdf|bulten|sonuc)", robots_16_12: "bakilamadi", url_teyit: hayir, hisseler: [EREGL, SISE, ARCLK]}
-  - {ad: "TİM ihracat rakamları", katman: mikro, tur: sayfa, url: "https://tim.org.tr/tr/ihracat-rakamlari", desen: "(ihracat|rakam)",
-     robots_16_12: "bakilamadi", url_teyit: hayir, hisseler: [FROTO, TOASO, ARCLK]}
-  - {ad: "ODMD otomotiv pazarı", katman: mikro, tur: sayfa, url: "https://www.odmd.org.tr/", desen: "(basin|bulten|pazar|istatistik)",
-     robots_16_12: "okunamadi", url_teyit: hayir, hisseler: [FROTO, TOASO, DOAS]}
-  - {ad: "OSD üretim-ihracat", katman: mikro, tur: sayfa, url: "https://www.osd.org.tr/", desen: "(basin|bulten|istatistik|rapor)",
-     robots_16_12: "okunamadi", url_teyit: hayir, hisseler: [FROTO, TOASO, OTKAR]}
-  - {ad: "DHMİ havalimanı istatistikleri", katman: mikro, tur: sayfa, url: "https://www.dhmi.gov.tr/", desen: "(istatistik|Istatistik)",
-     robots_16_12: "okunamadi", url_teyit: hayir, hisseler: [THYAO, PGSUS, TAVHL]}
+  - {ad: "İSO Türkiye İmalat PMI", katman: mikro, tur: sayfa, url: "https://www.iso.org.tr/projeler/turkiye-imalat-pmi/", aktif: false,
+     not: "16.12 ilk calisma SAYFA_OKUNAMADI (HTTPError); bulten PDF'leri iso.org.tr/file/ altinda ama listeleyen sayfa bulunamadi. Haber sorgusuna tasindi.",
+     robots_16_12: "bakilamadi", url_teyit: hayir, hisseler: [EREGL, SISE, ARCLK]}
+  - {ad: "TİM ihracat rakamları", katman: mikro, tur: sayfa, url: "https://tim.org.tr/tr/ihracat-rakamlari", desen: "files/downloads/rakamlar/.*ulkeler-konsolide",
+     baslik: href, robots_16_12: "izinli (16.12 ilk calisma)", url_teyit: "evet (16.12; aylik xlsx dosyalari files/downloads/rakamlar/YYYY/M/)", hisseler: [FROTO, TOASO, ARCLK]}
+  - {ad: "ODMD otomotiv pazarı", katman: mikro, tur: sayfa, url: "https://www.odmd.org.tr/", aktif: false,
+     not: "16.12 ilk calisma BASLIK_YOK (ana sayfada bulten baglantisi yok); bulten sayfasi aramada bulunamadi. Haber sorgusuna tasindi.", robots_16_12: "okunamadi", url_teyit: hayir, hisseler: [FROTO, TOASO, DOAS]}
+  - {ad: "OSD üretim bültenleri", katman: mikro, tur: sayfa, url: "https://www.osd.org.tr/osd-yayinlari/otomotiv-sanayii-uretim-bultenleri", desen: "saved-files.*\\.pdf",
+     baslik: href, robots_16_12: "izinli (16.12 ilk calisma)", url_teyit: "evet (16.12; PDF'ler saved-files altinda)", hisseler: [FROTO, TOASO, OTKAR]}
+  - {ad: "DHMİ yolcu istatistikleri", katman: mikro, tur: sayfa, url: "https://www.dhmi.gov.tr/Sayfalar/Istatistikler.aspx", desen: "Attachments/[0-9]+/YOLCU",
+     baslik: href, robots_16_12: "izinli (16.12 ilk calisma)", url_teyit: "evet (16.12; aylik klasor no artar, kumulatif)", hisseler: [THYAO, PGSUS, TAVHL]}
   - {ad: "Türkiye Çelik Üreticileri Derneği", katman: mikro, tur: sayfa, url: "https://www.celik.org.tr/", desen: "(istatistik|uretim|basin)",
      robots_16_12: "bakilamadi", url_teyit: hayir, hisseler: [EREGL, KRDMD, ISDMR]}
 
@@ -50,6 +51,13 @@ ekonomistler:
   - {ad: "Selva Bahar Baziki", sorgu: '"Bahar Baziki"'}
   - {ad: "Şebnem Turhan (derleme)", sorgu: '"Şebnem Turhan" ekonomist'}
   - {ad: "Ekonomist anketleri", sorgu: 'ekonomistler beklenti anketi faiz OR enflasyon OR büyüme'}
+  # 16.12 (paket139): sayfasi okunamayan kurumlar haber sorgusuyla (◐) izlenir
+  - {ad: "Koç Üniv. EAF", katman: dusunce_haber, sorgu: '"Ekonomik Araştırma Forumu" OR "Koç Üniversitesi" enflasyon beklenti'}
+  - {ad: "TÜSİAD", katman: dusunce_haber, sorgu: 'TÜSİAD ekonomi rapor OR değerlendirme'}
+  - {ad: "IMF", katman: uluslararasi_haber, sorgu: 'IMF Türkiye ekonomi'}
+  - {ad: "EBRD", katman: uluslararasi_haber, sorgu: 'EBRD Türkiye büyüme tahmini OR yatırım'}
+  - {ad: "İSO PMI", katman: mikro_haber, sorgu: '"İSO Türkiye İmalat PMI"'}
+  - {ad: "ODMD", katman: mikro_haber, sorgu: 'ODMD otomobil hafif ticari pazar'}
 
 # Konu etiketleri (baslikta aranir; bilgi). Yon (sahin/guvercin, iyimser/kotumser) otomatik SINIFLANMAZ; brifingde ◐ yazilir.
 konular:

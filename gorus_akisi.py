@@ -91,11 +91,19 @@ def tarih_coz(s):
     return m.group(1) if m else None
 
 
-def sayfa_ayristir(metin, taban, desen, en_fazla=25):
+def href_baslik(href):
+    """16.12 (paket139): baglanti metni bos/kisa olan dosya listeleri (OSD, TIM, DHMI) icin baslik = dosya yolunun son iki parcasi."""
+    yol = urllib.parse.unquote(href.split("?")[0])
+    parca = [p for p in re.split(r"[/\\]", yol) if p]
+    return " / ".join(parca[-2:])
+
+
+def sayfa_ayristir(metin, taban, desen, en_fazla=25, baslik_kaynagi="metin"):
     out, gor = [], set()
     for m in re.finditer(r'<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', metin, re.S):
-        href, baslik = m.group(1), temiz(m.group(2))
-        if not re.search(desen, href) or len(baslik) < 15 or href in gor:
+        href = html.unescape(m.group(1))
+        baslik = href_baslik(href) if baslik_kaynagi == "href" else temiz(m.group(2))
+        if not re.search(desen, href) or (baslik_kaynagi != "href" and len(baslik) < 15) or href in gor:
             continue
         gor.add(href)
         out.append((baslik, urllib.parse.urljoin(taban, href), None))
@@ -109,6 +117,9 @@ def konu_bul(baslik, konular):
 
 
 def kaynak_topla(k, konular, okuyucu=None, getirici=getir):
+    if k.get("aktif") is False:                                        # 16.12 (paket139): okunamayan/yasak kaynak, haber sorgusuna tasindi
+        return {"ad": k["ad"], "katman": k["katman"], "url": k["url"], "robots": "DEVRE_DISI", "robots_aciklama": k.get("not", "-"),
+                "robots_16_12": k.get("robots_16_12"), "sayfa": "ISTENMEDI", "baslik_sayisi": 0}, []
     durum, aciklama = robots_izin(k["url"], okuyucu)
     kayit = {"ad": k["ad"], "katman": k["katman"], "url": k["url"], "robots": durum, "robots_aciklama": aciklama,
              "robots_16_12": k.get("robots_16_12"), "sayfa": None, "baslik_sayisi": 0}
@@ -120,7 +131,8 @@ def kaynak_topla(k, konular, okuyucu=None, getirici=getir):
     except Exception as e:                                             # noqa: BLE001
         kayit["sayfa"] = f"SAYFA_OKUNAMADI: {type(e).__name__}"
         return kayit, []
-    ogeler = rss_ayristir(metin) if k["tur"] == "rss" else sayfa_ayristir(metin, k["url"], k.get("desen", "."))
+    ogeler = rss_ayristir(metin) if k["tur"] == "rss" else sayfa_ayristir(metin, k["url"], k.get("desen", "."),
+                                                                         baslik_kaynagi=k.get("baslik", "metin"))
     kayit["sayfa"] = "OK" if ogeler else "BASLIK_YOK"
     kayit["baslik_sayisi"] = len(ogeler)
     teyit = "birincil"                                                 # kaynagin kendi yayini
@@ -143,7 +155,7 @@ def ekonomist_haber(ekonomistler, konular):
             if not baslik or n in gor or (pp and (simdi - dt.datetime(*pp[:6], tzinfo=dt.timezone.utc)).days > 7):
                 continue
             gor.add(n)
-            out.append({"kaynak": "Google News", "katman": "ekonomist_haber", "teyit": "ikincil", "ekonomist": e_["ad"],
+            out.append({"kaynak": "Google News", "katman": e_.get("katman", "ekonomist_haber"), "teyit": "ikincil", "ekonomist": e_["ad"],
                         "baslik": baslik[:200], "link": getattr(e, "link", ""), "tarih": dt.date(*pp[:3]).isoformat() if pp else None,
                         "konular": konu_bul(baslik, konular), "hisseler": []})
     return out
@@ -177,7 +189,7 @@ def md(out):
          f"Üretim {out['uretim_utc'][:16]} UTC. Yalnız başlık ve bağlantı; metin kopyalanmaz. Konu etiketi başlıktan; "
          "görüşün yönü otomatik sınıflanmaz. Gözlem amaçlıdır, tavsiye değildir.", "",
          "## Kaynak durumu (robots.txt bu çalışmada okundu)", "", "| Kaynak | Katman | robots | Sayfa | Başlık | 16.12 elle bakış |", "|---|---|---|---|---|---|"]
-    isaret = {"IZINLI": "✅", "YASAK": "⛔", "OKUNAMADI": "⛔"}
+    isaret = {"IZINLI": "✅", "YASAK": "⛔", "OKUNAMADI": "⛔", "DEVRE_DISI": "◐ haber sorgusu"}
     for k in out["kaynaklar"]:
         L.append(f"| {k['ad']} | {k['katman']} | {isaret.get(k['robots'], '?')} {k['robots']} ({k['robots_aciklama']}) | {k['sayfa']} | "
                  f"{k['baslik_sayisi']} | {k.get('robots_16_12') or '-'} |")
