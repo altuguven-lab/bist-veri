@@ -1,4 +1,4 @@
-# Akşam denetimi — 2026-12-15 (üretim 2026-12-16 10:48 TR)
+# Akşam denetimi — 2026-12-15 (üretim 2026-12-16 18:30 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
@@ -23,7 +23,7 @@ Bilgi: schedule / workflow_run çalışmaları: Aday tablosu (schedule) 1, Aksam
 
 - Bayat dosya yok.
 - Açık çelişki: MAVI hedef (Ak Yatırım): 63.0 TL (2026-12-11), 51.0 TL (2026-12-11) ↔ ayni kurum, 7 gun
-- Açık çelişki: MAVI hedef (İş Yatırım): 57.14 TL (2026-12-10), 57.0 TL (2026-12-10) ↔ ayni kurum, 7 gun
+- Açık çelişki: MAVI hedef (İş Yatırım): 57.0 TL (2026-12-10), 57.14 TL (2026-12-10) ↔ ayni kurum, 7 gun
 - Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: 2026-12-17 ECB para politikasi karari (toplanti 16-17.12) - birincil kaynakla teyit edilmedi
 - Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: 2026-12-17 TCMB PPK toplanti ozeti - birincil kaynakla teyit edilmedi
 - Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
