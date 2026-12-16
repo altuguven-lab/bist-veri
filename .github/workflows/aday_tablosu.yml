@@ -18,6 +18,9 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0        # 16.12 (paket152): yayin zamani = dosyanin ilk commit'i (git log); blob'suz tam gecmis yeterli
+          filter: blob:none
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -26,4 +29,4 @@ jobs:
       - name: Yayinla
         env:
           YAYIN_AD: aday-tablosu-bot
-        run: bash yayinla.sh "Aday tablosu $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/aday_tablosu/gunluk data/aday_tablosu/sonuc.json data/aday_tablosu/sonuc.md data/aday_tablosu/deneme_kaydi.json
+        run: bash yayinla.sh "Aday tablosu $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/aday_tablosu/gunluk data/aday_tablosu/sonuc.json data/aday_tablosu/sonuc.md data/aday_tablosu/deneme_kaydi.json data/aday_tablosu/yayin_zamani.json data/ardisik/ADAY_TABLOSU.jsonl
