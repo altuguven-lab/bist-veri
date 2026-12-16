@@ -1,6 +1,6 @@
 # H6 Golge Izleme
 
-Guncelleme 2026-12-15T06:11 UTC | on kayit `61524f5007f50f2f`
+Guncelleme 2026-12-16T02:39 UTC | on kayit `61524f5007f50f2f`
 
 Salt olcum, tavsiye degildir. G1 bilesik ust %20, G2 bilanco surprizi ust %20, G3 bilanco surprizi alt %20.
 Degerler: evren esit agirlikli ortalamasina gore aylik net (G3'te maliyet yok).
