@@ -1,0 +1,238 @@
+"""
+YAKALAMA ORANI VE GETIRI AYRISTIRMASI (16.12.2026, paket153). SALT OLCUM; sinyal ya da islem uretmez. Gozlem amaclidir, tavsiye degildir.
+On kayit: ON_KAYIT_YAKALAMA.md (ONAYLANDI degilse yalniz bilgi uretir; hukum satiri yazilmaz).
+
+Soru (Altug, 16.12): "Dogru hisseyi dogru zamanda alabilirsek faiz + 20 puan dusuk kalir." Bunun on kosulu sistemin ZAMANLAMA ve SECIM
+katkisinin piyasadan ayri olarak olculmesidir. Olculen yalniz sistemin SECTIGI hisselerdir; BIST 100 yalniz karsilastirma havuzudur.
+
+Olaylar:
+  A) Aday tablosu: her ARASTIR hissesi; giris d+1 acilis, cikis d+10 kapanis (aday tablosunun baglayici olcumuyle ayni pencere).
+  B) P2 kollari (P2a, P2b): data/portfoy_kiyas/islemler.csv'deki kapanmis islemler; giris ve cikis acilis fiyatiyla (P2 simulasyonu gibi).
+Her olay icin (getiriler maliyet sonrasi; gidis-donus %0,25):
+  R  = sistemin getirisi.
+  Kaydirilmis pencereler: ayni hisse, ayni elde tutma suresi, giris gunu j = -J..+J (j != 0, J = 10 islem gunu) kaydirilarak.
+  Z (zamanlama katkisi) = R - ortalama(R_kaydirilmis)                -> giris ANININ degeri
+  S (secim katkisi)     = ortalama(R_kaydirilmis) - ortalama(piyasa_kaydirilmis) -> HISSENIN degeri (yakin zamanlarda ortalama)
+  P (piyasa)            = ortalama(piyasa_kaydirilmis); piyasa = o ceyregin BIST 100 uyelerinin esit agirlikli getirisi (maliyetsiz)
+  Ozdeslik: R = P + S + Z (maliyet S'nin icindedir).
+  Tavan = pencere icinde en iyi tek alis-satis (en dusuk girise en yuksek cikis) getirisi; yakalama orani = R / Tavan (Tavan > 0 iken).
+Plasebo (Z icin): her olaya rastgele bir kaydirma secilir, ortalama getiri hesaplanir; 10.000 tekrar, tohum 20261216. p = plasebo ortalamasinin
+  gercek ortalamaya esit ya da ustunde oldugu oran. Gun kumelenmis t: ayni giris gunundeki olaylarin Z ortalamasi uzerinden.
+Cikti: data/yakalama/sonuc.json, sonuc.md
+"""
+import csv
+import datetime as dt
+import json
+import os
+import sys
+
+import numpy as np
+
+import aday_tablosu as A
+
+KOK = "data/yakalama"
+ON_KAYIT = "ON_KAYIT_YAKALAMA.md"
+J, SIM, TOHUM = 10, 10000, 20261216
+MALIYET_PCT = 0.25
+MIN_OLAY = {"ADAY": 60, "P2a": 40, "P2b": 40}
+
+
+def onay_tarihi(yol=ON_KAYIT):
+    try:
+        from arastirma_defteri import durum_onay_tarihi
+        return durum_onay_tarihi(yol)
+    except Exception:                                                  # noqa: BLE001
+        return None
+
+
+def fiyat(seri, gun, kod, tip):
+    v = seri.get(gun, {}).get(kod)
+    if not v:
+        return None
+    x = v[0] if tip == "O" else v[1]
+    return x if x and x > 0 else None
+
+
+def getiri(seri, gunler, kod, i_g, i_c, cikis_tip):
+    """i_g acilis -> i_c (acilis ya da kapanis), maliyet sonrasi %; fiyat yoksa None."""
+    if i_g < 0 or i_c >= len(gunler) or i_c < i_g:
+        return None
+    a, b = fiyat(seri, gunler[i_g], kod, "O"), fiyat(seri, gunler[i_c], kod, cikis_tip)
+    return None if a is None or b is None else (b / a - 1) * 100 - MALIYET_PCT
+
+
+def piyasa(seri, gunler, uyeler, i_g, i_c, cikis_tip):
+    v = []
+    for k in uyeler:
+        a, b = fiyat(seri, gunler[i_g], k, "O"), fiyat(seri, gunler[i_c], k, cikis_tip) if i_c < len(gunler) else None
+        if a and b:
+            v.append((b / a - 1) * 100)
+    return float(np.mean(v)) if len(v) >= 20 else None
+
+
+def tavan(seri, gunler, kod, i_g, i_c):
+    """Pencere icinde en iyi tek long: min(acilis/kapanis) sonrasinda max(kapanis) (maliyet sonrasi %)."""
+    en_dusuk, en_iyi = None, None
+    for i in range(i_g, i_c + 1):
+        o, c = fiyat(seri, gunler[i], kod, "O"), fiyat(seri, gunler[i], kod, "C")
+        for alis in (o, c):
+            if alis and (en_dusuk is None or alis < en_dusuk):
+                en_dusuk = alis
+        if c and en_dusuk:
+            g = (c / en_dusuk - 1) * 100 - MALIYET_PCT
+            en_iyi = g if en_iyi is None or g > en_iyi else en_iyi
+    return en_iyi
+
+
+def uyeler_icin(uyelik, gun):
+    return (uyelik.get("donemler", {}).get(A.ceyrek(gun), {}) or {}).get("uyeler", [])
+
+
+def olay_ayristir(seri, gunler, uyelik, kod, i_g, i_c, cikis_tip, R=None):
+    R = getiri(seri, gunler, kod, i_g, i_c, cikis_tip) if R is None else R
+    if R is None:
+        return None
+    L = i_c - i_g
+    uy = uyeler_icin(uyelik, gunler[i_g])
+    kay, pyk = {}, []
+    for j in range(-J, J + 1):
+        if j == 0:
+            continue
+        r = getiri(seri, gunler, kod, i_g + j, i_g + j + L, cikis_tip)
+        p = piyasa(seri, gunler, uy, i_g + j, i_g + j + L, cikis_tip) if i_g + j >= 0 and i_g + j + L < len(gunler) else None
+        if r is not None and p is not None:
+            kay[j] = r
+            pyk.append(p)
+    if len(kay) < 2 * J:                    # olgunluk: 20 kaydirmanin hepsi hesaplanabilmeli (sonuc sonradan degismesin)
+        return {"olgun": False}
+    ort_k, ort_p = float(np.mean(list(kay.values()))), float(np.mean(pyk))
+    t = tavan(seri, gunler, kod, i_g, i_c)
+    return {"olgun": True, "kod": kod, "giris": gunler[i_g], "cikis": gunler[i_c], "gun": L, "R": round(R, 3), "P": round(ort_p, 3),
+            "S": round(ort_k - ort_p, 3), "Z": round(R - ort_k, 3), "tavan": None if t is None else round(t, 3),
+            "yakalama": round(R / t, 3) if t and t > 0 else None, "kaydirilmis": {str(k): round(v, 3) for k, v in kay.items()}}
+
+
+def aday_olaylari(seri, gunler, uyelik, kayitlar, bas=None):
+    out = []
+    for gun, k in sorted(kayitlar.items()):
+        if gun not in seri or k.get("durum") == "VERI_EKSIK" or not k.get("arastir") or (bas and gun < bas):
+            continue
+        if A.yayin_durumu(k) == "GEC_YAYIN":
+            continue
+        i = gunler.index(gun)
+        if i + A.H >= len(gunler):
+            out += [{"olgun": False, "kod": kod, "kayit_gunu": gun} for kod in k["arastir"]]
+            continue
+        for kod in k["arastir"]:
+            out.append(olay_ayristir(seri, gunler, uyelik, kod, i + 1, i + A.H, "C") or {"olgun": False, "fiyat_yok": True})
+    return out
+
+
+def p2_olaylari(seri, gunler, uyelik, yol="data/portfoy_kiyas/islemler.csv"):
+    out = {}
+    if not os.path.exists(yol):
+        return out
+    for r in csv.DictReader(open(yol, encoding="utf-8")):
+        if not r.get("sembol") or r.get("portfoy") not in ("P2a", "P2b") or r["giris"] not in gunler or r["cikis"] not in gunler:
+            continue
+        i_g, i_c = gunler.index(r["giris"]), gunler.index(r["cikis"])
+        R = float(r["getiri_pct"]) if r.get("getiri_pct") else None
+        o = olay_ayristir(seri, gunler, uyelik, r["sembol"], i_g, i_c, "O", R=R) or {"olgun": False, "fiyat_yok": True}
+        o["sinyal"] = r.get("sinyal")
+        out.setdefault(r["portfoy"], []).append(o)
+    return out
+
+
+def ozet(tum, ad, onayli):
+    olaylar = [o for o in tum if o.get("olgun")]
+    bekleyen = len(tum) - len(olaylar)
+    if not olaylar:
+        return {"olay": 0, "bekleyen": bekleyen, "hukum": "VERI_YOK"}
+    R, P, S, Z = (np.array([o[k] for o in olaylar]) for k in ("R", "P", "S", "Z"))
+    yk = [o["yakalama"] for o in olaylar if o["yakalama"] is not None]
+    # gun kumelenmis t (Z)
+    gun = {}
+    for o in olaylar:
+        gun.setdefault(o["giris"], []).append(o["Z"])
+    gz = np.array([np.mean(v) for v in gun.values()])
+    t = float(gz.mean() / (gz.std(ddof=1) / np.sqrt(len(gz)))) if len(gz) >= 3 and gz.std(ddof=1) > 0 else None
+    # plasebo: her olaya rastgele kaydirma
+    rng = np.random.default_rng(TOHUM)
+    kay = [np.array(list(o["kaydirilmis"].values())) for o in olaylar]
+    sim = np.array([np.mean([k[rng.integers(len(k))] for k in kay]) for _ in range(SIM)])
+    p = float((sim >= R.mean()).mean())
+    out = {"olay": len(olaylar), "bekleyen": bekleyen, "gun": len(gun), "R_ort": round(float(R.mean()), 3), "P_ort": round(float(P.mean()), 3),
+           "S_ort": round(float(S.mean()), 3), "Z_ort": round(float(Z.mean()), 3), "Z_gun_t": None if t is None else round(t, 2),
+           "Z_plasebo_p": round(p, 4), "yakalama_medyan": round(float(np.median(yk)), 3) if yk else None,
+           "tavan_ort": round(float(np.mean([o["tavan"] for o in olaylar if o["tavan"] is not None])), 3),
+           "gereken_olay": MIN_OLAY.get(ad)}
+    if len(olaylar) < MIN_OLAY.get(ad, 60):
+        out["hukum"] = "BEKLIYOR"
+    elif not onayli:
+        out["hukum"] = "BILGI (on kayit onaysiz)"
+    else:
+        out["hukum"] = ("ZAMANLAMA_KATKISI_VAR" if out["Z_ort"] > 0 and (t or 0) >= 2 and p < 0.05 else "ZAMANLAMA_KATKISI_YOK")
+    return out
+
+
+SONLANDIRAN = ("ZAMANLAMA_KATKISI_VAR", "ZAMANLAMA_KATKISI_YOK")
+
+
+def sabitle(sonuc, onceki_yol):
+    """Ilk hukum sabittir (on kayit): onceki sonucta sonlandiran hukum varsa korunur; guncel olcum yalniz bilgi olarak kalir."""
+    try:
+        onceki = json.load(open(onceki_yol, encoding="utf-8")).get("ozet", {})
+    except Exception:                                                  # noqa: BLE001
+        onceki = {}
+    for ad, o in sonuc["ozet"].items():
+        e = onceki.get(ad) or {}
+        if e.get("hukum") in SONLANDIRAN:
+            o["guncel_hukum_bilgi"] = o.get("hukum")
+            o["hukum"], o["hukum_ilk_utc"] = e["hukum"], e.get("hukum_ilk_utc") or e.get("uretim_utc")
+        elif o.get("hukum") in SONLANDIRAN:
+            o["hukum_ilk_utc"] = sonuc["uretim_utc"]
+    return sonuc
+
+
+def md(sonuc):
+    L = ["# Yakalama orani ve getiri ayristirmasi (bilgi katmani; tavsiye degildir)", "",
+         f"Uretim {sonuc['uretim_utc']} UTC | on kayit: {sonuc['on_kayit'] or 'TASLAK (onaysiz; yalniz bilgi)'}", "",
+         "R = P (piyasa, BIST 100 esit agirlik) + S (secim: ayni hissenin yakin pencerelerdeki ortalamasi - piyasa) + Z (zamanlama: secilen "
+         "giris aninin yakin girislere ustunlugu). Yakalama = R / pencere icindeki en iyi tek alis-satis. Birim: olay basina %, maliyet sonrasi.", "",
+         "Olay, kaydirilmis 20 pencerenin hepsi (giris -10..+10 islem gunu) fiyatlanabildiginde olgunlasir; oncesinde 'bekleyen' sayilir.", "",
+         "| Grup | Olay (gun) / bekleyen | R | P | S | Z | Z gun-t | Z plasebo p | Yakalama medyan | Tavan ort. | Hukum |",
+         "|---|---|---|---|---|---|---|---|---|---|---|"]
+    for ad, o in sonuc["ozet"].items():
+        if not o.get("olay"):
+            L.append(f"| {ad} | 0 / {o.get('bekleyen', 0)} | - | - | - | - | - | - | - | - | {o['hukum']} |")
+            continue
+        L.append(f"| {ad} | {o['olay']} ({o['gun']}) / {o['bekleyen']} | {o['R_ort']} | {o['P_ort']} | {o['S_ort']} | {o['Z_ort']} | {o['Z_gun_t']} | "
+                 f"{o['Z_plasebo_p']} | {o['yakalama_medyan']} | {o['tavan_ort']} | {o['hukum']} (gereken {o['gereken_olay']}) |")
+    L += ["", "Hukum yalniz on kayit onayliyken ve olay sayisi yeterliyken yazilir. Az olayla ortalamalar cok oynaktir; yorumlanmaz.",
+          "", "Gozlem amaclidir, tavsiye degildir."]
+    return "\n".join(L) + "\n"
+
+
+def main():
+    seri = A.gunluk_seri(son_n=400)
+    gunler = list(seri)
+    uyelik = json.load(open(A.UYELIK, encoding="utf-8"))
+    kayitlar = {os.path.basename(f)[:10]: json.load(open(f, encoding="utf-8"))
+                for f in sorted(__import__("glob").glob(f"{A.CIKTI}/gunluk/*.json"))}
+    onay = onay_tarihi()
+    aday = aday_olaylari(seri, gunler, uyelik, kayitlar, bas=A.onay_tarihi())
+    p2 = p2_olaylari(seri, gunler, uyelik)
+    gruplar = {"ADAY": aday, "P2a": p2.get("P2a", []), "P2b": p2.get("P2b", [])}
+    simdi = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M")
+    sonuc = {"uretim_utc": simdi, "on_kayit": onay,
+             "ozet": {ad: ozet(v, ad, bool(onay)) for ad, v in gruplar.items()}, "olaylar": gruplar}
+    sabitle(sonuc, f"{KOK}/sonuc.json")
+    os.makedirs(KOK, exist_ok=True)
+    json.dump(sonuc, open(f"{KOK}/sonuc.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    open(f"{KOK}/sonuc.md", "w", encoding="utf-8").write(md(sonuc))
+    print("Yakalama:", json.dumps({k: (v.get("olay"), v.get("hukum")) for k, v in sonuc["ozet"].items()}, ensure_ascii=False))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
