@@ -7,13 +7,10 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | Kaynak | Durum | Adet |
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
-| hedeffiyat | ERISILEMEDI | Page.goto: Timeout 90000ms exceeded.
-Call log:
-  - navigating to "https://hedeffiyat.com.tr/", waiting until "networkidle"
- |
-| haber | OK | 58 |
+| hedeffiyat | OK | 30 |
+| haber | OK | 59 |
 | kurum_yayin_sayfalari | OK | 46 |
-| kuresel_gorunum | OK | 22 |
+| kuresel_gorunum | OK | 23 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -22,6 +19,8 @@ Call log:
 
 | Tarih | Sembol | Kurum (kademe) | Hedef TL | Tavsiye | Revizyon | Kaynak |
 |---|---|---|---|---|---|---|
+| 2026-12-16 | TOASO | HSBC (-) | 450.0 | AL | YUKARI (380.0 → 18.4%) | ✅ (toplayıcı) |
+| 2026-12-16 | THYAO | Gedik Yatırım (B) | 483.0 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
 | 2026-12-15 | MGROS | İş Yatırım (A) | 957.2 | AL | ASAGI (1057.19 → -9.5%) | ✅ (toplayıcı) |
 | 2026-12-15 | BIMAS | İş Yatırım (A) | 594.6 | AL | YUKARI (492.38 → 20.8%) | ✅ (toplayıcı) |
 | 2026-12-15 | FROTO | Deniz Yatırım (B) | 102.93 | TUT | AYNI | ✅ (toplayıcı) |
@@ -80,6 +79,12 @@ Call log:
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-16 [İş Varant | İtfalar 16.12.2026](https://arastirma.isyatirim.com.tr/2026/12/16/is-varant-itfalar-16-12-2026/) (diger)
+- 2026-12-16 [Piyasalarda Bugün 16/12/2026](https://arastirma.isyatirim.com.tr/2026/12/16/piyasalarda-bugun-16-12-2026/) (diger)
+- 2026-12-16 [Sermaye Artırımları/Azaltımları ve Temettü Ödemeleri 16/12/2026](https://arastirma.isyatirim.com.tr/2026/12/16/sermaye-artirimlari-azaltimlari-ve-temettu-odemeleri-16-12-2026/) (diger)
+- 2026-12-16 [Pay Geri Alımları 16/12/2026](https://arastirma.isyatirim.com.tr/2026/12/16/pay-geri-alimlari-16-12-2026/) (diger)
+- 2026-12-16 [Teknik Bülten 16/12/2026](https://arastirma.isyatirim.com.tr/2026/12/16/teknik-bulten-16-12-2026/) (diger)
+- 2026-12-16 [Günlük Yabancı Oranları 16/12/2026](https://arastirma.isyatirim.com.tr/2026/12/16/gunluk-yabanci-oranlari-16-12-2026/) (diger)
 - 2026-12-16 [Günlük Açığa Satış Bilgileri 16/12/2026](https://arastirma.isyatirim.com.tr/2026/12/16/gunluk-aciga-satis-bilgileri-16-12-2026/) (diger)
 - 2026-12-15 [Uluslararası Piyasalar Kapanış Raporu – 15.12.2026](https://arastirma.isyatirim.com.tr/2026/12/16/uluslararasi-piyasalar-kapanis-raporu-15-12-2026-2/) (diger)
 - 2026-12-15 [En Çok Önerilenler Listesinde Değişiklikler](https://arastirma.isyatirim.com.tr/2026/12/15/en-cok-onerilenler-listesinde-degisiklikler-52/) (diger)
@@ -97,6 +102,8 @@ Call log:
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
+- 2026-12-16 **Bank of America**: [Bank of America, THY’deki Payını Artırdı - HavaSosyalMedya](https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZaVFEN2laZm9LOWtobGc4SWMzcmZwMkszZlFEY05KZU1mX19mR2NlQW96LTJHZDhNODhRRmZ5QUhlSlgwU2dBc29tc3U3T3FldW0tSE1FUU84N3Y1N3g0ajlvdk5pcEpvemtYaWtQSnhCa1JsYXc?oc=5)
+- 2026-12-16 **Bank of America**: [BofA Türk Hava Yolları (THYAO) Hisselerinde Payını Artırdı - Finans Hattı](https://news.google.com/rss/articles/CBMibEFVX3lxTE9wQTQ2UkJyUTFvbHc4NHp4QXVqREs1YXU0eFF6c1hySFZrUjA3SS1yZGdiNTN6aTNIRWdTM0lETXFQTjB4S21nWDkxNzhQV3lrVDkxbDk2SGZjMDN5MU1ZQjdIT29KMzlWTXZDRg?oc=5)
 - 2026-12-15 **S&P Global**: [S&P'nin Türkiye raporu açıklandı: Şirketleri 2027'de hangi riskler bekliyor? haberi - Finans Gündem](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNk1TUzA3ajd4T2Rma0FZMGJINDl2N3NFdDAzQmt5VWhpTm9qRDJXSlVOOWU4elhnU1RLekVLalFmODRJdF9LWHZCQ0RQUC1BYUQ3X2ppZEFhWlJ4eHRNdHBIc0c4TGJQeHN4QjhjQmlWTXN1eVBJTHQ3WWZRMlNfWHhybV9zVVgySUVQYTFRbUpRYklDMHZscC04MjNvaUN5VllqSEJSSEpTY1p0c2JrNUdTWkJZY1RF?oc=5)
 - 2026-12-15 **Citi**: [Citi'nin 2027 Türkiye stratejisi değişti: Türk lirası ve faiz için yeni senaryo - CNBC-e](https://news.google.com/rss/articles/CBMitgFBVV95cUxOSEI2ejhxanVMYWc5LTNaXzdBV3dzeE94VEh2N2ZLLTZ3MmQ1amE3Z3V6VXNrc0wwUmxENjgyWkxIVTJoOUNxbnVaOEZXWE5teGI0MlNQWXdHWUxwRi1fb0l2eS1DcEVmT1lmWnRGQ1IwOW1MWVJnSVFxX093dndVZUpxcmZkZTZjZXZ0WjBfRmZyV29SdkZacllZU3pWaFFzNFp6YUpOQXlvM2g5cTN3ZktyY0p1Zw?oc=5)
 - 2026-12-15 **S&P Global**: [S&P’den Türk şirketlerine 2027 uyarısı: Borç ve faiz baskısı sürecek! - Haberiniz](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRFcwOE5MWFNpUGotNC1yUVFNUmsxVndrQS1nU3pVX1JyZE5BcWttb3V2dFRQTmY0YzdNbTkyTGRnMUF2SU10a29OX1BmX05BMXc2MlBNbTZ0RTFJcVlOd3F0TDQtZXlGSFdLRmJraG1QdnlGT0NCSmRiMk1TYzFzWlllTVpKMDNvQmFXbHpDenl0TUJk?oc=5)
@@ -120,8 +127,6 @@ Call log:
 - 2026-12-14 **Bank of America**: [BofA'dan Yüklü Satışlar: AKBNK, TRALT, GARAN Dikkat Çekti - Finans Hattı](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ016V0dBTm1nNVVVaFp2cExnMGo3U0RPMEdVSzN4eWpzdnZlY29TZmFQeWc1V2VYcThPTzQtM0x4MEpYY1dheUEwN2JPaTFpSHN0T2xORTRpTFR1Q0hIODV5cFRENWxoV0dJWUUyT3hmOEViRlVpTFI5Sl9fQWF2NWpFR2Q?oc=5)
 - 2026-12-14 **HSBC**: [HSBC'nin Borsa İstanbul'da öne çıkan işlemleri - borsagundem.com.tr](https://news.google.com/rss/articles/CBMigAFBVV95cUxPbko5VjF6TUJuenNweTZYRFEwdDF0cnJ6R1RoXzU1TXQtUGRpWk5ZeHIyQ0NSRlNmajF3NzBHWWRQb0tZZHJubjAxZS1hUV9hYkJ4d1NTS0pOWkRDT3k4d2VkMlFQSTB4OENoOVVrbS1iYi1uaEd6TVp6STE1Q2hreQ?oc=5)
 - 2026-12-14 **HSBC**: [HSBC’den YKBNK, ASELS, TOASO’da Yoğun Alım - Finans Hattı](https://news.google.com/rss/articles/CBMicEFVX3lxTE5tQnBxYURzNUcyX1l5WmNCaEpZSHpNQzJCRXNNOGttTUZ4RDdjQTk2RFQyY0VfSmVScVFXcURqeVdMWkR4cTZOeFM1V09fdU01WHZvSUJ2MjI5alNYckhHZjVsMVJnS2JQY2NfdVpqMmg?oc=5)
-- 2026-12-14 **Morgan Stanley**: [Morgan Stanley Türk bankacılığındaki pozitif görüşünü geri çekti - Investing.com Türkiye](https://news.google.com/rss/articles/CBMisgFBVV95cUxQN1pTSVl2LS1jQk1IRmtJeVBwRmJ1cm9tTU1pSVY3RzhRZXZSWUN6TE1JNTZQSDA3VWNzdDF4NDlGdm9VRzIzZWtVUzNyTDVwa1ZiMUlNeVJiTy11ZjYtcTFsandwM0VtRXdOVjlTZEc4VngzeW85NzQxNjRJSXItSWloUVlGODdJZ2VCcld0STMtMEl6Q0x3cF85TE0yZ21DMlp0TzVydjV2b3NwUHBuTmRR?oc=5)
-- 2026-12-14 **Morgan Stanley**: [Morgan Stanley, Türk bankalarına yönelik olumlu görüşünü geri çekti - EKOTÜRK](https://news.google.com/rss/articles/CBMiogFBVV95cUxPc1VuVkthdHVnV283bzNZYk1CUklkUkZrYmJZMDlVcWd1Z2ROZksxcmlOaEh5WVZHbE81WTh4S0w5bE5MTGRFcGpZa1dmTkZBV1ZKU3dMVm5vcWxUVVFmVTBmd0FGYWRrdENTRFRVaE4wQjE5LWphTFYyQVhIandNQ2hYeU41T1FvM01Dc3lENVkySHNCUEVDZ0M0dF9rVU9PMXc?oc=5)
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
