@@ -1,9 +1,9 @@
 {
- "uretim_utc": "2026-12-15T16:57:17.854904+00:00",
- "uretim_tr": "2026-12-15 19:57",
+ "uretim_utc": "2026-12-16T00:35:38.043379+00:00",
+ "uretim_tr": "2026-12-16 03:35",
  "denetlenen_gun": "2026-12-15",
  "not": "Yalniz okur. Salt veri, tavsiye degildir.",
- "calisma_sayisi": 161,
+ "calisma_sayisi": 170,
  "cf_slotlari": [
   {
    "slot_utc": "05:00",
@@ -517,8 +517,8 @@
     "Aksam Denetimi"
    ],
    "baslangic_tr": "19:57",
-   "sonuc": "in_progress",
-   "durum": "CALISIYOR",
+   "sonuc": "success",
+   "durum": "OK",
    "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/49595934847"
   },
   {
@@ -528,7 +528,10 @@
    "workflow": [
     "H5 Alarm Filtresi"
    ],
-   "durum": "BEKLIYOR"
+   "baslangic_tr": "20:11",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/49599033545"
   },
   {
    "slot_utc": "17:30",
@@ -537,7 +540,10 @@
    "workflow": [
     "Konsensus Topla"
    ],
-   "durum": "BEKLIYOR"
+   "baslangic_tr": "20:31",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/49603333507"
   },
   {
    "slot_utc": "17:36",
@@ -546,13 +552,14 @@
    "workflow": [
     "Aday tablosu"
    ],
-   "durum": "BEKLIYOR"
+   "baslangic_tr": "20:37",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/49604612942"
   }
  ],
  "cf_ozet": {
-  "BEKLIYOR": 3,
-  "CALISIYOR": 1,
-  "OK": 42
+  "OK": 46
  },
  "basarisiz": [
   {
@@ -617,7 +624,7 @@
   "cloudflare_tv_sinyal": 32,
   "cloudflare_kayit": 180,
   "piyasa_gunluk_cf": 1,
-  "toplam_commit": 227
+  "toplam_commit": 237
  },
  "gunluk_ozet_kapsama": {
   "durum": "TAM",
@@ -678,7 +685,32 @@
   "uyari": "7 gunden eski"
  },
  "hazirlik": {
-  "bayat_ya_da_yok": [],
+  "bayat_ya_da_yok": [
+   {
+    "dosya": "data/tcmb_yayin.json",
+    "ad": "TCMB yayin akisi",
+    "uretim_tr": "2026-12-15 17:22",
+    "yas_saat": 10.2,
+    "izin_saat": 8,
+    "durum": "BAYAT"
+   },
+   {
+    "dosya": "data/tcmb_duyuru.json",
+    "ad": "TCMB duyuru metinleri",
+    "uretim_tr": "2026-12-15 17:22",
+    "yas_saat": 10.2,
+    "izin_saat": 8,
+    "durum": "BAYAT"
+   },
+   {
+    "dosya": "data/tcmb_ppk.json",
+    "ad": "TCMB PPK karar gecmisi",
+    "uretim_tr": "2026-12-15 17:22",
+    "yas_saat": 10.2,
+    "izin_saat": 8,
+    "durum": "BAYAT"
+   }
+  ],
   "acik_celiskiler": [
    {
     "konu": "MAVI hedef (Ak Yatırım)",
@@ -695,7 +727,20 @@
     "durum": "acik"
    }
   ],
-  "erisilemeyen": [],
+  "erisilemeyen": [
+   {
+    "kaynak": "kurum_taramasi/kontrol_edilemeyen",
+    "neden": "takvim: 2026-12-17 ECB para politikasi karari (toplanti 16-17.12) - birincil kaynakla teyit edilmedi"
+   },
+   {
+    "kaynak": "kurum_taramasi/kontrol_edilemeyen",
+    "neden": "takvim: 2026-12-17 TCMB PPK toplanti ozeti - birincil kaynakla teyit edilmedi"
+   },
+   {
+    "kaynak": "kurum_taramasi/kontrol_edilemeyen",
+    "neden": "takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)"
+   }
+  ],
   "hedef_fiyat_tuhaf": [
    {
     "sembol": "MGROS",

@@ -1,4 +1,4 @@
-# Brifing hazırlık (2026-12-15 19:57 TR)
+# Brifing hazırlık (2026-12-16 03:35 TR)
 
 Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
@@ -6,6 +6,12 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 - MAVI hedef (Ak Yatırım): 63.0 TL (2026-12-11), 51.0 TL (2026-12-11) ↔ ayni kurum, 7 gun
 - MAVI hedef (İş Yatırım): 57.0 TL (2026-12-10), 57.14 TL (2026-12-10) ↔ ayni kurum, 7 gun
+- kurum_taramasi/kontrol_edilemeyen: takvim: 2026-12-17 ECB para politikasi karari (toplanti 16-17.12) - birincil kaynakla teyit edilmedi
+- kurum_taramasi/kontrol_edilemeyen: takvim: 2026-12-17 TCMB PPK toplanti ozeti - birincil kaynakla teyit edilmedi
+- kurum_taramasi/kontrol_edilemeyen: takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
+- Bayat dosya: TCMB yayin akisi (son uretim 2026-12-15 17:22)
+- Bayat dosya: TCMB duyuru metinleri (son uretim 2026-12-15 17:22)
+- Bayat dosya: TCMB PPK karar gecmisi (son uretim 2026-12-15 17:22)
 
 ## Çelişkiler ve kararlar
 
@@ -19,25 +25,25 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 | Kaynak | Üretim (TR) | Yaş (sa) | İzin (sa) | Durum |
 |---|---|---|---|---|
-| TCMB yayin akisi | 2026-12-15 17:22 | 2.6 | 8 | GUNCEL |
-| TCMB duyuru metinleri | 2026-12-15 17:22 | 2.6 | 8 | GUNCEL |
-| TCMB PPK karar gecmisi | 2026-12-15 17:22 | 2.6 | 8 | GUNCEL |
-| TCMB EVDS (kur, politika faizi) | 2026-12-15 16:18 | 3.6 | 26 | GUNCEL |
-| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2026-12-15 19:46 | 0.2 | 26 | GUNCEL |
-| KAP PDF ozetleri | 2026-12-15 18:57 | 1.0 | 26 | GUNCEL |
-| Arastirma akisi | 2026-12-15 18:51 | 1.1 | 26 | GUNCEL |
-| Kurum kumesi | 2026-12-15 19:45 | 0.2 | 26 | GUNCEL |
-| TUIK takvimi | 2026-12-15 17:23 | 2.6 | 26 | GUNCEL |
-| TUIK bultenleri | 2026-12-15 17:24 | 2.5 | 26 | GUNCEL |
-| TCMB faiz tablolari | 2026-12-15 17:25 | 2.5 | 26 | GUNCEL |
-| Endeks/kur (Yahoo) | 2026-12-15 18:35 | 1.4 | 18 | GUNCEL |
-| BIST resmi | 2026-12-15 19:31 | 0.4 | 26 | GUNCEL |
-| TL tahvil | 2026-12-15 18:12 | 1.7 | 26 | GUNCEL |
-| Likidite panosu (haftalik) | 2026-12-12 10:49 | 81.1 | 240 | GUNCEL |
-| Takvim (takvim.json) | 2026-12-14 00:00 | 44.0 | 168 | GUNCEL |
-| Kuresel asya | 2026-12-15 08:21 | 11.6 | 26 | GUNCEL |
-| Kuresel avrupa | 2026-12-15 12:21 | 7.6 | 26 | GUNCEL |
-| Kuresel amerika | 2026-12-15 17:51 | 2.1 | 26 | GUNCEL |
+| TCMB yayin akisi | 2026-12-15 17:22 | 10.2 | 8 | BAYAT |
+| TCMB duyuru metinleri | 2026-12-15 17:22 | 10.2 | 8 | BAYAT |
+| TCMB PPK karar gecmisi | 2026-12-15 17:22 | 10.2 | 8 | BAYAT |
+| TCMB EVDS (kur, politika faizi) | 2026-12-15 16:18 | 11.3 | 26 | GUNCEL |
+| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2026-12-16 01:45 | 1.8 | 26 | GUNCEL |
+| KAP PDF ozetleri | 2026-12-15 18:57 | 8.6 | 26 | GUNCEL |
+| Arastirma akisi | 2026-12-15 18:51 | 8.7 | 26 | GUNCEL |
+| Kurum kumesi | 2026-12-16 01:45 | 1.8 | 26 | GUNCEL |
+| TUIK takvimi | 2026-12-15 17:23 | 10.2 | 26 | GUNCEL |
+| TUIK bultenleri | 2026-12-15 17:24 | 10.2 | 26 | GUNCEL |
+| TCMB faiz tablolari | 2026-12-15 17:25 | 10.2 | 26 | GUNCEL |
+| Endeks/kur (Yahoo) | 2026-12-15 18:35 | 9.0 | 18 | GUNCEL |
+| BIST resmi | 2026-12-15 19:31 | 8.1 | 26 | GUNCEL |
+| TL tahvil | 2026-12-15 18:12 | 9.4 | 26 | GUNCEL |
+| Likidite panosu (haftalik) | 2026-12-12 10:49 | 88.8 | 240 | GUNCEL |
+| Takvim (takvim.json) | 2026-12-14 00:00 | 51.6 | 168 | GUNCEL |
+| Kuresel asya | 2026-12-15 08:21 | 19.2 | 26 | GUNCEL |
+| Kuresel avrupa | 2026-12-15 12:21 | 15.2 | 26 | GUNCEL |
+| Kuresel amerika | 2026-12-15 17:51 | 9.7 | 26 | GUNCEL |
 
 ## TCMB duyuruları (son 7 gün)
 
@@ -87,14 +93,13 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Alarm sayımı (aylık arşiv, eventId tekil)
 
-- 2026-12-14 (onceki_is_gunu): 110 alarm (GUNLUK_OZET hariç: 32)
-  - AKSİYON (karne KALİTELİ): - · İZLE (karne ADAY): IC_STOP 8
-  - BİLGİ (işlem sinyali sayılmaz): EKLEME_ADAYI 1, P2_ADAY 6, P3_HACIM_BEKLE 36, P3_RADAR 6, P3_SKOR_AL 12, P4_HAZIRLIK 41
-  - SPK süzgecindeki sembollerde alarm (BİLGİ): ASTOR P3_HACIM_BEKLE 1, ASTOR P4_HAZIRLIK 1
-- 2026-12-15 (bugun): 148 alarm (GUNLUK_OZET hariç: 32)
+- 2026-12-15 (onceki_is_gunu): 148 alarm (GUNLUK_OZET hariç: 32)
   - AKSİYON (karne KALİTELİ): - · İZLE (karne ADAY): IC_STOP 20
   - BİLGİ (işlem sinyali sayılmaz): P2_ADAY 5, P3_HACIM_BEKLE 30, P3_RADAR 7, P3_SKOR_AL 5, P4_HAZIRLIK 43, SEKTOR_ROTASYONU 32, TASIMA 6
   - SPK süzgecindeki sembollerde alarm (BİLGİ): ASTOR P4_HAZIRLIK 1, ASTOR SEKTOR_ROTASYONU 3, TRALT IC_STOP 1, TRALT P4_HAZIRLIK 1, TRALT SEKTOR_ROTASYONU 1
+- 2026-12-16 (bugun): 0 alarm (GUNLUK_OZET hariç: 0)
+  - AKSİYON (karne KALİTELİ): - · İZLE (karne ADAY): -
+  - BİLGİ (işlem sinyali sayılmaz): -
 - Son alarm: 2026-12-15 18:11 TR · tekil kayıt 4077
 - Not: Sayim aylik arsiv + latest, eventId tekil. 'karar' giris motorunun durumudur; cikis alarmlarinda celiski sayilmaz.
 - Etiket kuralı (alarm_etiket.py): karne KALİTELİ → AKSİYON (giriş türünde ayrıca portföy kıyası KATKI_VAR; yoksa İZLE), ADAY → İZLE, diğerleri BİLGİ; SPK süzgecindeki sembolde her tür BİLGİ.
@@ -126,13 +131,13 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 ## Aday tablosu (gölge, ölçümde; işlem önerisi değildir)
 
 - **KANIT YOK:** bu liste henüz doğrulanmadı (0/60 gün ölçüldü, hüküm BEKLIYOR). Yalnız inceleme sırası; alım/satım gerekçesi olarak kullanılamaz.
-- 2026-12-14 (veri kesimi 2026-12-14): ARAŞTIR BIMAS, TOASO, CCOLA · İZLE THYAO, TKFEN, ALARK, SAHOL, VAKBN, YKBNK, AKBNK
-- Çelişkili (güçlü görünen ama aynı gün risk/çıkış sinyali olan): THYAO
+- 2026-12-15 (veri kesimi 2026-12-15): ARAŞTIR DOHOL, CCOLA, ALARK · İZLE TOASO, THYAO, BIMAS, KCHOL, TTKOM
+- Çelişkili (güçlü görünen ama aynı gün risk/çıkış sinyali olan): TOASO, THYAO, BIMAS
 
 ## SPK bültenleri (son 7 gün)
 
+- 2026/91: OK · karar türleri {'islem_yasagi': 2, 'tedbir': 3, 'suc_duyurusu': 1, 'idari_para_cezasi': 12, 'tasfiye': 1, 'ilke_karari': 6, 'halka_arz_onayi': 1} · BIST100 geçen []
 - 2026/90: OK · karar türleri {'islem_yasagi': 2, 'tedbir': 3, 'suc_duyurusu': 1, 'idari_para_cezasi': 1} · BIST100 geçen []
-- 2026/89: OK · karar türleri {'ilke_karari': 5, 'halka_arz_onayi': 2} · BIST100 geçen []
 
 ## Düzenleme takvimi ve SPK süzgeci (spk_suzgec.py)
 
@@ -151,8 +156,7 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## İleri tarihli teyitsiz takvim maddeleri (haftalık bakım; bugünün açığı değil)
 
-- takvim: 2026-12-17 ECB para politikasi karari (toplanti 16-17.12) - birincil kaynakla teyit edilmedi
-- takvim: 2026-12-17 TCMB PPK toplanti ozeti - birincil kaynakla teyit edilmedi
+- (yok)
 
 ## Çelişki kuralları
 

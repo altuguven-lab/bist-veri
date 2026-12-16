@@ -1,10 +1,10 @@
-# Akşam denetimi — 2026-12-15 (üretim 2026-12-15 19:57 TR)
+# Akşam denetimi — 2026-12-15 (üretim 2026-12-16 03:35 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
-## (a) Cloudflare zamanlı tetikleri: {'BEKLIYOR': 3, 'CALISIYOR': 1, 'OK': 42}
+## (a) Cloudflare zamanlı tetikleri: {'OK': 46}
 
-- 19:56 aksam_denetim_tetikle → Aksam Denetimi: **CALISIYOR** (in_progress, 19:57) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/49595934847)
+- Sorun yok.
 
 ## (b) Başarısız çalışmalar (1)
 
@@ -21,9 +21,14 @@ Bilgi: schedule / workflow_run çalışmaları: Aday tablosu (schedule) 1, Aksam
 
 ## (d) Veri tazeliği ve tutarlılık (brifing_on_kontrol.py, akşam)
 
-- Bayat dosya yok.
+- Bayat/yok: TCMB yayin akisi (son 2026-12-15 17:22)
+- Bayat/yok: TCMB duyuru metinleri (son 2026-12-15 17:22)
+- Bayat/yok: TCMB PPK karar gecmisi (son 2026-12-15 17:22)
 - Açık çelişki: MAVI hedef (Ak Yatırım): 63.0 TL (2026-12-11), 51.0 TL (2026-12-11) ↔ ayni kurum, 7 gun
 - Açık çelişki: MAVI hedef (İş Yatırım): 57.0 TL (2026-12-10), 57.14 TL (2026-12-10) ↔ ayni kurum, 7 gun
+- Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: 2026-12-17 ECB para politikasi karari (toplanti 16-17.12) - birincil kaynakla teyit edilmedi
+- Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: 2026-12-17 TCMB PPK toplanti ozeti - birincil kaynakla teyit edilmedi
+- Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
 - Hedef/fiyat oranı tuhaf: MGROS İş Yatırım 2026-12-15 (oran 2.28)
 - Hedef/fiyat oranı tuhaf: SOKM İş Yatırım 2026-12-15 (oran 2.6)
 - Hedef/fiyat oranı tuhaf: MAVI Ak Yatırım 2026-12-11 (oran 2.4)
