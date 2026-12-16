@@ -1,15 +1,14 @@
-# SPK suzgeci ve duzenleme takvimi (2026-12-15)
+# SPK suzgeci ve duzenleme takvimi (2026-12-16)
 
 ## Takvim
 
-- 2026-12-31 (16 gun): Kredili islemlerde ozkaynak oraninin esnek uygulanmasi seans sonunda sona erer (yeni karar yoksa) - etki: Uzatilmazsa Ocak basinda teminat tamamlama satislari; kaldiracli alimin yogun oldugu kucuk hisseler [teyit: birincil]
-- 2027-01-31 (47 gun): Yatirim fonlarinda portfoy ve yatirim sinirlamalarina nihai ve tam uyum (kademeli uyum yok) - etki: Fonlarin yogunlastigi hisselerde Ocak sonuna kadar satis baskisi olasiligi [teyit: birincil]
+- 2026-12-31 (15 gun): Kredili islemlerde ozkaynak oraninin esnek uygulanmasi seans sonunda sona erer (yeni karar yoksa) - etki: Uzatilmazsa Ocak basinda teminat tamamlama satislari; kaldiracli alimin yogun oldugu kucuk hisseler [teyit: birincil]
+- 2027-01-31 (46 gun): Yatirim fonlarinda portfoy ve yatirim sinirlamalarina nihai ve tam uyum (kademeli uyum yok) - etki: Fonlarin yogunlastigi hisselerde Ocak sonuna kadar satis baskisi olasiligi [teyit: birincil]
 
 ## SPK yaptirim bolumlerinde gecen (90 gun ya da tedbir suresi)
 
 - ALKLC: 2026/73 suc_duyurusu [diger]; 2026/73 islem_yasagi+tedbir [diger] 6 ay (varsayilan)
 - ANELE: 2026/73 suc_duyurusu [diger]; 2026/73 islem_yasagi+tedbir [diger] 6 ay (varsayilan)
-- BARMA: 2026/40 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay
 - BAYRK: 2026/52 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay
 - BIGEN: 2026/86 suc_duyurusu [diger]
 - BTCIM: 2026/83 idari_para_cezasi+suc_duyurusu+tedbir [islem_bazli_manipulasyon] 6 ay
@@ -53,7 +52,7 @@
 - VSNMD: 2026/70 suc_duyurusu [islem_bazli_manipulasyon]; 2026/70 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay (varsayilan)
 
 ## Pay satis bilgi formu (14 gun): -
-## Gercek para suzgeci (haric): 49 kod; yalniz uyari (gerekce agir degil): -
+## Gercek para suzgeci (haric): 48 kod; yalniz uyari (gerekce agir degil): -
 ## Sure kapsamasi (arsiv): {'sure_okundu': 225, 'sure_tasimayan_tur': 285, 'tedbir_suresiz': 45, 'diger_suresiz': 45} - suresi okunamayan tedbire 6 ay uygulanir
 
 ## Son secimlerde uyari
