@@ -1,11 +1,16 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-16 12:57 TR · durum OK · seçilen 21 · yeni 2 · hata 0
+Üretim: 2026-12-16 18:57 TR · durum OK · seçilen 26 · yeni 5 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 16.12.2026 17:04:43 |  | [Hak Kullanımı](https://www.kap.org.tr/tr/Bildirim/1712504) | BORSA İSTANBUL A.Ş. [kişi] KAP'ta yayınlanma tarihi ve saati: 16.12.2026 17:03:31 https://www.kap.org.tr/tr/Bildirim/1712504 Yapılan Açıklama Düzeltme mi ? Hayır 17.12.2026 tarihinde hak kullanımı işlemleri nedeniyle ilg | OK |
+| 16.12.2026 15:59:46 | ODAS | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1712458) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 16.12.2026 15:57:58 | ODAS | [Kar Payı Dağıtım İşlemlerine İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1712453) | tur=kar_payi · Date and time of publication on KAP: 16.12.2026 15:57:57 https://www.kap.org.tr/en/Bildirim/1712453 [kişi] A.Ş. Notification Regarding Dividend Payment Notification Regarding Dividend Payment Summary Info  | OK |
+| 16.12.2026 15:30:34 | AHGAZ | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1712438) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
+| 16.12.2026 15:30:12 | ENERY | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1712436) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 16.12.2026 09:29:50 | BIMAS,NTHOL | [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1712072) | tur=kar_payi · BIMAS.E Pay Başına Brüt Temettü: 2,5 TL Teorik Fiyat: 393,25 TL (Teorik fiyat, fiyat adımına yuvarlanmamıştır.) NTHOL.E Pay Başına Brüt Temettü: 1 TL Teorik Fiyat: 29,1 TL (Teorik fiyat, fiyat adımına yuva | OK |
 | 16.12.2026 08:57:12 | EYGYO,THYAO,UNLU | [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1712047) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 15.12.2026 21:24:35 | SISE | [Bölünme İşlemlerine İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1712033) | tur=birlesme_bolunme · Yönetim Kurulumuz, 15.12.2026 tarihli toplantısında, Şirketimizin aktif ve pasifinde kayıtlı bulunan "Krom işletmesi ve Mersin Kromsan Fabrikası"nın, sektörel dinamikler ile operasyonel ve strateji | OK |
@@ -61,8 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 09.12.2026 15:53:59 | TCKRC | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1709328) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 09.12.2026 09:35:15 | KRDMA,KRDMB,KRDMD | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1709020) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 09.12.2026 09:09:18 | ISMEN,IYM | [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1709008) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 09.12.2026 09:05:59 | TCELL | [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1709006) | brut_kar_payi_tl=4, baz_fiyat_tl=77,55, tur=kar_payi · TCELL.E Pay Başına Brüt Temettü: 4 TL Teorik Fiyat: 77,55 TL (Teorik fiyat, fiyat adımına yuvarlanmamıştır.) BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu | OK |
-| 08.12.2026 19:40:09 | HEKTS | [Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bi](https://www.kap.org.tr/tr/Bildirim/1708956) | tur=bedelli_sermaye_artirimi · Tahsisli sermaye artırımı kapsamında Şirketimiz esas sözleşmesinin "Sermaye" başlıklı 7. maddesinin tadil edilmesi için uygun görüş alınmak üzere 23.10.2026 tarihinde Sermaye Piyasası Kurul | OK |
-| 08.12.2026 18:14:12 | TRENJ | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708868) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 08.12.2026 18:10:54 | GARAN,TGB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1708860) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
-| 08.12.2026 18:04:29 | AAGYO,ADESE,AHSGY,AKHAN,ALTNY,ANELE,ARFYE,ARMGD,ARZUM,ASTOR,ATATR,BAHKM,BESTE,BINHO,BKRGY,BORLS,CEMZY,CITAS,COSMO,CWENE,DOHOL,ECZYT,EKDMR,EKIM,EKSUN,ENERY,EPLAS,FRMPL,GARAN,GLRMK,GRNYO,HDFGS,HEDEF,HKTM,HOROZ,ISCTR,ISVEA,KGYO,KLSER,KOCMT,KRDMB,LUKSK,LXGYO,MASFN,MCARD,METEN,MEYSU,NETAS,NETCD,NETGL,ORZAX,OYAKC,PATEK,SANKO,SARAE,SASA,SELEC,SILVR,SKTAS,SOHOE,SSAAT,SURGY,SVGYO,TABGD,TEZOL,TKNKA,TUPRS,UCAYM,VEYAS,ZGYO | [SPK İşlem Yasağı Nedeniyle Pay Duyurusu](https://www.kap.org.tr/tr/Bildirim/1708848) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
