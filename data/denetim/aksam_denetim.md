@@ -1,4 +1,4 @@
-# Akşam denetimi — 2026-12-15 (üretim 2026-12-16 03:35 TR)
+# Akşam denetimi — 2026-12-15 (üretim 2026-12-16 10:48 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
@@ -17,27 +17,26 @@ Bilgi: schedule / workflow_run çalışmaları: Aday tablosu (schedule) 1, Aksam
 - Köprü commit'leri (Cloudflare tek köprü; Pipedream 08.12'den beri kapalı): TV sinyal CF 32 commit / 180 kayıt, Piyasa günlük CF 1
 - GUNLUK_OZET kapsaması: {'durum': 'TAM', 'beklenen': 32, 'gelen': 32, 'eksik': [], 'ana_surum': 'v163.2', 'denetim_tr': '15.12 18:31'}
 - Alarm sayımı (aylık arşiv, eventId tekil): 148 (GUNLUK_OZET hariç), IC_STOP 20, P2_ADAY 5, P3_HACIM_BEKLE 30, P3_RADAR 7, P3_SKOR_AL 5, P4_HAZIRLIK 43, SEKTOR_ROTASYONU 32, TASIMA 6
-- Portföy kaydı: son güncelleme 2026-08-26T06:50:00.787081+00:00 (111 gün) ⚠ 7 günden eski
+- Portföy kaydı: son güncelleme 2026-08-26T06:50:00.787081+00:00 (112 gün) ⚠ 7 günden eski
 
 ## (d) Veri tazeliği ve tutarlılık (brifing_on_kontrol.py, akşam)
 
-- Bayat/yok: TCMB yayin akisi (son 2026-12-15 17:22)
-- Bayat/yok: TCMB duyuru metinleri (son 2026-12-15 17:22)
-- Bayat/yok: TCMB PPK karar gecmisi (son 2026-12-15 17:22)
+- Bayat dosya yok.
 - Açık çelişki: MAVI hedef (Ak Yatırım): 63.0 TL (2026-12-11), 51.0 TL (2026-12-11) ↔ ayni kurum, 7 gun
-- Açık çelişki: MAVI hedef (İş Yatırım): 57.0 TL (2026-12-10), 57.14 TL (2026-12-10) ↔ ayni kurum, 7 gun
+- Açık çelişki: MAVI hedef (İş Yatırım): 57.14 TL (2026-12-10), 57.0 TL (2026-12-10) ↔ ayni kurum, 7 gun
 - Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: 2026-12-17 ECB para politikasi karari (toplanti 16-17.12) - birincil kaynakla teyit edilmedi
 - Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: 2026-12-17 TCMB PPK toplanti ozeti - birincil kaynakla teyit edilmedi
 - Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
-- Hedef/fiyat oranı tuhaf: MGROS İş Yatırım 2026-12-15 (oran 2.28)
-- Hedef/fiyat oranı tuhaf: SOKM İş Yatırım 2026-12-15 (oran 2.6)
-- Hedef/fiyat oranı tuhaf: MAVI Ak Yatırım 2026-12-11 (oran 2.4)
-- Hedef/fiyat oranı tuhaf: AKGRT Deniz Yatırım 2026-12-11 (oran 2.48)
-- Hedef/fiyat oranı tuhaf: ANSGR Deniz Yatırım 2026-12-11 (oran 2.37)
-- Hedef/fiyat oranı tuhaf: ANHYT Deniz Yatırım 2026-12-11 (oran 2.27)
-- Hedef/fiyat oranı tuhaf: MAVI Ziraat Yatırım 2026-12-10 (oran 2.57)
-- Hedef/fiyat oranı tuhaf: MAVI Deniz Yatırım 2026-12-10 (oran 2.4)
-- Hedef/fiyat oranı tuhaf: MGROS J. P. Morgan 2026-12-10 (oran 2.45)
+- Hedef/fiyat oranı tuhaf: MGROS İş Yatırım 2026-12-15 (oran 2.31)
+- Hedef/fiyat oranı tuhaf: SOKM İş Yatırım 2026-12-15 (oran 2.61)
+- Hedef/fiyat oranı tuhaf: MAVI Ak Yatırım 2026-12-11 (oran 2.39)
+- Hedef/fiyat oranı tuhaf: AKGRT Deniz Yatırım 2026-12-11 (oran 2.46)
+- Hedef/fiyat oranı tuhaf: ANSGR Deniz Yatırım 2026-12-11 (oran 2.3)
+- Hedef/fiyat oranı tuhaf: ANHYT Deniz Yatırım 2026-12-11 (oran 2.21)
+- Hedef/fiyat oranı tuhaf: MAVI Ziraat Yatırım 2026-12-10 (oran 2.56)
+- Hedef/fiyat oranı tuhaf: MAVI Deniz Yatırım 2026-12-10 (oran 2.39)
+- Hedef/fiyat oranı tuhaf: MGROS J. P. Morgan 2026-12-10 (oran 2.48)
+- Hedef/fiyat oranı tuhaf: SOKM J. P. Morgan 2026-12-10 (oran 2.2)
 - Hedef/fiyat oranı tuhaf: MAVI Gedik Yatırım 2026-12-10 (oran 2.4)
 
 Gözlem amaçlıdır, tavsiye değildir.
