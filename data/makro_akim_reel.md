@@ -23,10 +23,11 @@ Salt olcum, tavsiye degildir.
 ## Reel faiz
 
 - TCMB agirlikli ortalama fonlama maliyeti: %39.0 (15-12-2026)
+- Politika faizi (PPK 2026-12-10): %36.0
 - BIST TLREF: %38.9912 (15-12-2026)
 - 12 ay sonrasi TUFE beklentisi: %24.11 (2026-12)
 - Ex-ante reel faiz: **14.89 puan**
-- 12 ay sonrasi politika faizi beklentisi: %29.23 (ima edilen degisim -9.77 puan)
+- 12 ay sonrasi politika faizi beklentisi: %29.23 (ima edilen degisim -6.77 puan; taban: PPK politika faizi)
 
 ## TCMB brut rezervleri (milyon USD)
 

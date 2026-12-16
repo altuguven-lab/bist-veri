@@ -1,6 +1,6 @@
 # Beklentiler, sürprizler ve geniş gerçekleşen veri (bilgi katmanı)
 
-Üretim 2026-12-16T08:05 UTC. Kaynak TCMB EVDS (birincil ✅). Gözlem amaçlıdır, tavsiye değildir; hiçbir satır hisse sinyali değildir.
+Üretim 2026-12-16T13:18 UTC. Kaynak TCMB EVDS (birincil ✅). Gözlem amaçlıdır, tavsiye değildir; hiçbir satır hisse sinyali değildir.
 
 ## Beklentiler (anket)
 
@@ -80,5 +80,5 @@ Piyasa katılımcılarının ilk PPK beklentisi %36.0 (2026-12 anketi); politika
 | TUFE kira endeksi | 2026-11 | 162.716 | 38.61 | 1.69 | 33.62 | - | EKGYO |
 | Yurt ici UFE genel endeksi | 2026-11 | 6076.82 | 28.0 | 1.31 | 22.03 | - |  |
 
-İlk yayın arşivi: 0 yeni gözlem, 32 revizyon.
+İlk yayın arşivi: 0 yeni gözlem, 0 revizyon.
 Not: DİBS'ten enflasyon telafisi hesaplanmadı (⛔ EVDS'te getiri eğrisi yok, yalnız ISIN bazlı kupon oranı var).

@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-12-16T08:05:11.842957+00:00",
+ "uretim_utc": "2026-12-16T13:17:59.308653+00:00",
  "kaynak": "TCMB EVDS (birincil)",
  "seriler": {
   "yabanci_hisse_net_mn_usd": {
@@ -9355,13 +9355,17 @@
    }
   },
   "reel_faiz": {
-   "politika_faizi": {
+   "fonlama_maliyeti": {
     "tarih": "15-12-2026",
     "deger": 39.0
    },
    "tufe_beklenti_12ay": {
     "tarih": "2026-12",
     "deger": 24.11
+   },
+   "politika_faizi_ppk": {
+    "tarih": "2026-12-10",
+    "deger": 36.0
    },
    "ex_ante_reel_faiz_pct": 14.89,
    "tlref": {
@@ -9379,7 +9383,8 @@
     "tarih": "2026-12",
     "deger": 29.23
    },
-   "ima_edilen_degisim_puan": -9.77
+   "karsilastirma_tabani": "PPK politika faizi",
+   "ima_edilen_degisim_puan": -6.77
   },
   "tcmb_rezerv": {
    "son": {
