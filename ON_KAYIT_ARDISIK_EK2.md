@@ -1,6 +1,6 @@
 # Ön kayıt eki: ON_KAYIT_ARDISIK — Ek 2 (aday tablosu eşik kalibrasyonu)
 
-**Durum: TASLAK 16.12.2026** — Altuğ bu satırdaki "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Onaysızken `ardisik_karar.py` aday tablosu planını aynen uygular.
+**Durum: ONAYLANDI 16.12.2026** — Altuğ bu satırdaki "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Onaysızken `ardisik_karar.py` aday tablosu planını aynen uygular.
 
 Hazırlayan: Claude, 16.12.2026 (paket158). Dayanak: `sifir_etki.py` GitHub çalışması 16.12 (run 49807572555). Gözlem amaçlıdır, tavsiye değildir.
 
