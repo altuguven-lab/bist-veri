@@ -1,6 +1,6 @@
 # Ön kayıt: Yakalama oranı ve getiri ayrıştırması (YAKALAMA)
 
-**Durum: TASLAK 16.12.2026** — Altuğ bu satırdaki "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Onaysızken `yakalama.py` yalnız bilgi üretir, hüküm yazmaz.
+**Durum: ONAYLANDI 16.12.2026** — Altuğ bu satırdaki "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Onaysızken `yakalama.py` yalnız bilgi üretir, hüküm yazmaz.
 
 Hazırlayan: Claude, 16.12.2026 (paket153). Dayanak: Altuğ'un sorusu (16.12) — "Doğru hisseyi doğru zamanda alabilirsek faiz + 20 puan bile düşük kalır." Bu ön kayıt, sistemin getirisinin ne kadarının **zamanlamadan**, ne kadarının **hisse seçiminden**, ne kadarının **piyasadan** geldiğini ölçer. Veri görülmeden yazıldı (16.12 itibarıyla olgun olay sayısı 0). Gözlem amaçlıdır, tavsiye değildir.
 
