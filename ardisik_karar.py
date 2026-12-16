@@ -167,6 +167,14 @@ if ek1_onayli():
     for _t, _d in EK1_DEGISIKLIK.items():
         PLANLAR[_t].update(_d)
 
+# 16.12.2026 (paket158): ON_KAYIT_ARDISIK_EK2.md onayliysa ADAY_TABLOSU etkinlik esikleri sifir-etki kalibrasyonuyla 1,701 ile carpilir
+# (ortusen 10 gunluk pencereler; 16.12 simulasyonunda kalibrasyonsuz yanlis gecis %13-14, hedef %2,5).
+EK2 = "ON_KAYIT_ARDISIK_EK2.md"
+EK2_DEGISIKLIK = {"ADAY_TABLOSU": {"carpan": 1.701}}
+if ek1_onayli(EK2):
+    for _t, _d in EK2_DEGISIKLIK.items():
+        PLANLAR[_t].update(_d)
+
 
 def onayli(yol=ON_KAYIT):
     from arastirma_defteri import durum_onay_tarihi
