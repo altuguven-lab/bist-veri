@@ -1,13 +1,10 @@
 {
- "tarih": "2026-12-15T14:23:03.535122+00:00",
+ "tarih": "2026-12-16T02:59:12.488281+00:00",
  "kesif": [
   {
    "url": "https://veriportali.tuik.gov.tr/",
-   "durum": 200,
-   "son_url": "https://veriportali.tuik.gov.tr/",
-   "tur": "text/html",
-   "boyut": 3946,
-   "baglantilar": []
+   "durum": "HATA",
+   "hata": "The read operation timed out"
   },
   {
    "url": "https://data.tuik.gov.tr/",
@@ -96,7 +93,7 @@
    "yontem": "playwright",
    "durum": "ACILDI",
    "son_url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
-   "metin_karakter": 459359,
+   "metin_karakter": 459802,
    "json_yanit": 1,
    "json_adresleri": [
     "https://www.tuik.gov.tr/Kurumsal/GetYillikHaberBulteniListesi?yil=2026"
@@ -114,9 +111,9 @@
     "https://takvim.tuik.gov.tr/Home/BilgilendirmeDuyurular?value=1",
     "https://takvim.tuik.gov.tr/Home/BilgilendirmeDuyurular?value=0",
     "https://takvim.tuik.gov.tr/Home/GetPopUp",
+    "https://takvim.tuik.gov.tr/Home/IlNufuslari",
     "https://takvim.tuik.gov.tr/Home/GetVeriPortaliGostergeler",
-    "https://takvim.tuik.gov.tr/Home/GetTuketiciFiyatEndeksiGrafik",
-    "https://takvim.tuik.gov.tr/Home/IlNufuslari"
+    "https://takvim.tuik.gov.tr/Home/GetTuketiciFiyatEndeksiGrafik"
    ],
    "olay": 16
   }
