@@ -26,7 +26,7 @@ jobs:
         run: |
           git config user.name "fon-portfoy-bot"
           git config user.email "actions@users.noreply.github.com"
-          for y in data/fon_portfoy data/fon_portfoy.json data/fon_portfoy.md; do [ -e "$y" ] && git add "$y"; done; true
+          for y in data/fon_portfoy data/fon_portfoy.json data/fon_portfoy.md data/kesif/fon_portfoy_ornek_AFT.txt data/kesif/fon_portfoy_ornek_ICZ.txt; do [ -e "$y" ] && git add "$y"; done; true
           # yeni donem yoksa yalniz durum dosyasi gunde bir kez yazilir (hata nedenleri depoda gorunsun diye)
           git diff --staged --quiet && exit 0
           git commit -m "Fon portfoy $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
