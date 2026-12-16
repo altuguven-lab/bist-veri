@@ -249,6 +249,17 @@ def fiyat_cek(kod, bas):
                          "HamClose": ham, "HamHigh": df["High"], "HamLow": df["Low"]}), olay
 
 
+ATLANAN_TABAN = {}   # 16.12 (paket144): fiyat serisinde cubugu olmayan islem gunlerindeki alarm sayisi (rapora yazilir)
+
+
+def _tatiller(yol="config/market_calendar.yml"):
+    import re
+    try:
+        return set(re.findall(r'date:\s*"(\d{4}-\d{2}-\d{2})"', open(yol, encoding="utf-8").read()))
+    except OSError:
+        return set()
+
+
 # ---------------------------------------------------------------- olcum
 def olaylari_kur(alarmlar, fiyatlar, xu, hk=None):
     """hk: {sembol: [hak kullanim gunu]} (hak_kullanimi.py). 14.12 (paket129; kurul W50 K3): olay, taban gunu ile T+10 arasinda
@@ -258,8 +269,16 @@ def olaylari_kur(alarmlar, fiyatlar, xu, hk=None):
     gun_poz = {g: i for i, g in enumerate(gunler)}
     kriz = pd.Timestamp(KRIZ)
 
+    tatil = _tatiller()
+
     def taban_poz(gun):
+        # 16.12 (paket144): 16.12 07:47 kosusunda XU100 serisinde 15.12 cubugu yoktu; 15.12'nin 89 alarmi 16.12'ye kaydi
+        # (H14/H16 gunlerini bozar). Alarm gunu bir ISLEM GUNU ise ve fiyat serisinde yoksa olay ATLANIR (ileri kaydirilmaz);
+        # yalniz islem gunu olmayan gunlerdeki alarmlar (hafta sonu/tatil) bir sonraki islem gunune tasinir.
         g = pd.Timestamp(gun)
+        if g.weekday() < 5 and g.date().isoformat() not in tatil and g not in gun_poz:
+            ATLANAN_TABAN[g.date().isoformat()] = ATLANAN_TABAN.get(g.date().isoformat(), 0) + 1
+            return None
         for i in range(len(gunler)):
             if gunler[i] >= g:
                 return i
@@ -848,6 +867,7 @@ def main():
            "h14_ara_bakis": {"sonuc": h14, "resmi_kayit_haftasi": h14_hafta},
            "seans_kirilimi": kirilim(olaylar, "seans"), "faktor_kirilimi": kirilim(olaylar, "faktor"),
            "fiyat_uyusmazligi": uyusmazlik, "fiyat_hatalari": hatalar, "bolunme_olaylari": bolunme,
+           "taban_fiyati_olmayan_gun_alarmlari": ATLANAN_TABAN,
            "notlar": ["P2_ADAY CHANGELOG'da ISLEM, sinyal_arsiv_gunluk.py'de IZLEME siniflanmis; burada ISLEM.",
                       "P4_HAZIRLIK ve SEKTOR_ROTASYONU icin yon YUKARI varsayimdir.",
                       "11.11: P2_DESTEK_DONUS, P3_HACIM_BEKLE, EKLEME_ADAYI, TASIMA (YUKARI) ve KAR_KORU (ASAGI) yonleri varsayimdir.",
