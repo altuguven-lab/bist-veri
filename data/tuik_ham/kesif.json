@@ -1,10 +1,13 @@
 {
- "tarih": "2026-12-16T07:21:55.106591+00:00",
+ "tarih": "2026-12-16T11:52:12.287638+00:00",
  "kesif": [
   {
    "url": "https://veriportali.tuik.gov.tr/",
-   "durum": "HATA",
-   "hata": "The read operation timed out"
+   "durum": 200,
+   "son_url": "https://veriportali.tuik.gov.tr/",
+   "tur": "text/html",
+   "boyut": 3946,
+   "baglantilar": []
   },
   {
    "url": "https://data.tuik.gov.tr/",
@@ -13,8 +16,32 @@
   },
   {
    "url": "https://www.tuik.gov.tr/",
-   "durum": "HATA",
-   "hata": "The read operation timed out"
+   "durum": 200,
+   "son_url": "https://www.tuik.gov.tr/",
+   "tur": "text/html",
+   "boyut": 440117,
+   "baglantilar": [
+    {
+     "url": "https://www.tuik.gov.tr/Kurumsal/Haber_Bulteni_Hazirlama_El_Kitabi",
+     "yazi": "Haber B&#xFC;lteni Haz&#x131;rlama El Kitab&#x131;"
+    },
+    {
+     "url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
+     "yazi": "VER&#x130; YAYIMLAMA TAKV&#x130;M&#x130;"
+    },
+    {
+     "url": "https://www.tuik.gov.tr/Kurumsal/Haber_Bulteni_Hazirlama_El_Kitabi",
+     "yazi": "Haber B&#xFC;lteni Haz&#x131;rlama El Kitab&#x131;"
+    },
+    {
+     "url": "https://biruni.tuik.gov.tr/yayin/views/visitorPages/index.zul",
+     "yazi": "T&#xDC;&#x130;K Yay&#x131;nlar"
+    },
+    {
+     "url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
+     "yazi": "VER&#x130; YAYIMLAMA TAKV&#x130;M&#x130;"
+    }
+   ]
   },
   {
    "url": "https://data.tuik.gov.tr/Takvim",
@@ -41,6 +68,14 @@
    "baglantilar": []
   },
   {
+   "url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
+   "durum": 200,
+   "son_url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
+   "tur": "text/html",
+   "boyut": 2897,
+   "baglantilar": []
+  },
+  {
    "url": "https://data.tuik.gov.tr/Takvim",
    "yontem": "playwright",
    "durum": "ACILDI",
@@ -61,12 +96,12 @@
    "yontem": "playwright",
    "durum": "ACILDI",
    "son_url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
-   "metin_karakter": 459802,
+   "metin_karakter": 460292,
    "json_yanit": 1,
    "json_adresleri": [
     "https://www.tuik.gov.tr/Kurumsal/GetYillikHaberBulteniListesi?yil=2026"
    ],
-   "olay": 487
+   "olay": 488
   },
   {
    "url": "https://takvim.tuik.gov.tr/tr/",
@@ -76,12 +111,12 @@
    "metin_karakter": 4446,
    "json_yanit": 6,
    "json_adresleri": [
+    "https://takvim.tuik.gov.tr/Home/BilgilendirmeDuyurular?value=1",
     "https://takvim.tuik.gov.tr/Home/BilgilendirmeDuyurular?value=0",
     "https://takvim.tuik.gov.tr/Home/GetPopUp",
-    "https://takvim.tuik.gov.tr/Home/BilgilendirmeDuyurular?value=1",
-    "https://takvim.tuik.gov.tr/Home/IlNufuslari",
     "https://takvim.tuik.gov.tr/Home/GetVeriPortaliGostergeler",
-    "https://takvim.tuik.gov.tr/Home/GetTuketiciFiyatEndeksiGrafik"
+    "https://takvim.tuik.gov.tr/Home/GetTuketiciFiyatEndeksiGrafik",
+    "https://takvim.tuik.gov.tr/Home/IlNufuslari"
    ],
    "olay": 16
   }
