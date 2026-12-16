@@ -1,7 +1,7 @@
 {
- "uretim_utc": "2026-12-15T16:43:32.875764+00:00",
- "karne_uretim_utc": "2026-12-15T16:42:33.400885+00:00",
- "suzgec_tarih": "2026-12-15",
+ "uretim_utc": "2026-12-16T07:48:25.308927+00:00",
+ "karne_uretim_utc": "2026-12-16T07:47:48.135880+00:00",
+ "suzgec_tarih": "2026-12-16",
  "p2_hukum": {
   "P2a": "BEKLIYOR",
   "P2b": "BEKLIYOR",
@@ -43,8 +43,8 @@
    "aksiyon_karar_kosulu": null,
    "hukum": "ADAY",
    "yon": "ASAGI",
-   "olay": 173,
-   "net_T3": 0.014,
+   "olay": 174,
+   "net_T3": 0.013,
    "t_kume": 0.06,
    "aciklama": "isaret dogru, anlamli degil (karne ADAY)"
   },
@@ -54,8 +54,8 @@
    "hukum": "KENAR_YOK",
    "yon": "YUKARI",
    "olay": 163,
-   "net_T3": -0.308,
-   "t_kume": -0.84,
+   "net_T3": -0.316,
+   "t_kume": -0.86,
    "aciklama": "islem sinyali sayilmaz (karnede kenar kaniti yok)"
   },
   "P2_DIP_DONUS": {
@@ -74,8 +74,8 @@
    "hukum": "KENAR_YOK",
    "yon": "YUKARI",
    "olay": 354,
-   "net_T3": -0.634,
-   "t_kume": -3.73,
+   "net_T3": -0.637,
+   "t_kume": -3.76,
    "aciklama": "islem sinyali sayilmaz (karnede kenar kaniti yok)"
   },
   "P3_RADAR": {
@@ -93,9 +93,9 @@
    "aksiyon_karar_kosulu": null,
    "hukum": "KENAR_YOK",
    "yon": "YUKARI",
-   "olay": 389,
-   "net_T3": -0.634,
-   "t_kume": -2.26,
+   "olay": 390,
+   "net_T3": -0.628,
+   "t_kume": -2.24,
    "aciklama": "islem sinyali sayilmaz (karnede kenar kaniti yok)"
   },
   "P4_HAZIRLIK": {
@@ -103,9 +103,9 @@
    "aksiyon_karar_kosulu": null,
    "hukum": "KENAR_YOK",
    "yon": "YUKARI",
-   "olay": 746,
+   "olay": 747,
    "net_T3": -0.422,
-   "t_kume": -3.49,
+   "t_kume": -3.48,
    "aciklama": "islem sinyali sayilmaz (karnede kenar kaniti yok)"
   },
   "POZ_AZALT": {
@@ -124,8 +124,8 @@
    "hukum": "KENAR_YOK",
    "yon": "YUKARI",
    "olay": 611,
-   "net_T3": -0.249,
-   "t_kume": -1.62,
+   "net_T3": -0.254,
+   "t_kume": -1.66,
    "aciklama": "islem sinyali sayilmaz (karnede kenar kaniti yok)"
   },
   "STOP_KIRILDI": {
@@ -144,8 +144,8 @@
    "hukum": "KENAR_YOK",
    "yon": "YUKARI",
    "olay": 45,
-   "net_T3": -0.407,
-   "t_kume": -0.91,
+   "net_T3": -0.358,
+   "t_kume": -0.8,
    "aciklama": "islem sinyali sayilmaz (karnede kenar kaniti yok)"
   }
  },
@@ -160,9 +160,6 @@
   ],
   "ASTOR": [
    "fon_krizi_ya_da_kapsam_disi_listesi"
-  ],
-  "BARMA": [
-   "islem_bazli_manipulasyon"
   ],
   "BAYRK": [
    "islem_bazli_manipulasyon"
@@ -347,8 +344,8 @@
   "P3_SKOR_AL": {
    "olay": 371,
    "cikarilan": 7,
-   "net_T3_tum": -0.634,
-   "net_T3_suzgecli": -0.673
+   "net_T3_tum": -0.628,
+   "net_T3_suzgecli": -0.667
   },
   "STOP_KIRILDI": {
    "olay": 3,
@@ -365,8 +362,8 @@
   "P2_ADAY": {
    "olay": 151,
    "cikarilan": 4,
-   "net_T3_tum": -0.308,
-   "net_T3_suzgecli": -0.381
+   "net_T3_tum": -0.316,
+   "net_T3_suzgecli": -0.389
   },
   "P3_RADAR": {
    "olay": 292,
@@ -377,8 +374,8 @@
   "SEKTOR_ROTASYONU": {
    "olay": 569,
    "cikarilan": 39,
-   "net_T3_tum": -0.249,
-   "net_T3_suzgecli": -0.191
+   "net_T3_tum": -0.254,
+   "net_T3_suzgecli": -0.196
   },
   "P4_HAZIRLIK": {
    "olay": 683,
@@ -395,20 +392,20 @@
   "P3_HACIM_BEKLE": {
    "olay": 310,
    "cikarilan": 8,
-   "net_T3_tum": -0.634,
-   "net_T3_suzgecli": -0.602
+   "net_T3_tum": -0.637,
+   "net_T3_suzgecli": -0.605
   },
   "IC_STOP": {
    "olay": 152,
    "cikarilan": 10,
-   "net_T3_tum": 0.014,
-   "net_T3_suzgecli": 0.0
+   "net_T3_tum": 0.013,
+   "net_T3_suzgecli": -0.004
   },
   "TASIMA": {
    "olay": 38,
    "cikarilan": 3,
-   "net_T3_tum": -0.407,
-   "net_T3_suzgecli": -0.36
+   "net_T3_tum": -0.358,
+   "net_T3_suzgecli": -0.308
   }
  },
  "not": "Gosterim kurali; karne hukmu ve Pine degismez. Gozlem amaclidir, tavsiye degildir."
