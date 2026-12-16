@@ -1,0 +1,38 @@
+# FON PORTFOY OKUYUCUSU (16.12.2026, paket147). Ayrintilar fon_portfoy.py basinda. Aylik raporlar ayin ilk gunlerinde yayimlanir;
+# her is gunu bir kez bakilir, yeni donem yoksa commit olusmaz.
+name: Fon Portfoy
+on:
+  schedule:
+    - cron: "15 14 * * 1-5"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: fon-portfoy
+  cancel-in-progress: false
+jobs:
+  oku:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q pypdf PyYAML==6.0.2
+      - name: Fon portfoy
+        run: python fon_portfoy.py
+      - name: Commit
+        run: |
+          git config user.name "fon-portfoy-bot"
+          git config user.email "actions@users.noreply.github.com"
+          for y in data/fon_portfoy data/fon_portfoy.json data/fon_portfoy.md; do [ -e "$y" ] && git add "$y"; done; true
+          # yalniz uretim zamani degistiyse commit atma
+          if git diff --staged --quiet -- data/fon_portfoy; then git reset -q; exit 0; fi
+          git commit -m "Fon portfoy $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((RANDOM % 8 + 3))
+          done
+          exit 1
