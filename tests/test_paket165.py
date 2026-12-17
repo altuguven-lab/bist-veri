@@ -115,3 +115,29 @@ def test_blok_topla_robots_yasak(monkeypatch):
     monkeypatch.setattr(GA, "getir", lambda url: (_ for _ in ()).throw(AssertionError("istek atildi")))
     kayit, o, m = KI.blok_topla({"ad": "x", "katman": "ikincil", "url": "https://finans.cnnturk.com/kap-haberleri"})
     assert kayit["sayfa"] == "ISTENMEDI" and o == [] and m is None
+
+
+def test_bayat_basliklar_tabloya_girmez(monkeypatch, tmp_path):
+    import gorus_akisi as GA
+    HTB = '<a href="/ekonomi/borsa/hisse/kaphaber/1-x">' + HT + "</a>"
+
+    def getir(url):
+        return CNN if "cnnturk" in url else HTB
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / "config").mkdir()
+    (tmp_path / "config" / "kap_ikincil.yml").write_text(
+        'kaynaklar:\n  - {ad: "HT", katman: ikincil, tur: sayfa, url: "https://www.haberturk.com/k", desen: "/kaphaber/[0-9]+-"}\n'
+        '  - {ad: "CNN", katman: ikincil, tur: sayfa, url: "https://finans.cnnturk.com/kap-haberleri", desen: "^/kap-haberi/", ayristirici: blok}\n',
+        encoding="utf-8")
+    monkeypatch.setattr(GA, "robots_izin", lambda url, okuyucu=None: ("IZINLI", "t"))
+    monkeypatch.setattr(GA, "getir", getir)
+    monkeypatch.setattr(KI, "izlenenler", lambda: {})
+
+    class Sabit(dt.datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return dt.datetime(2026, 12, 17, 13, 0, tzinfo=dt.timezone.utc)
+    monkeypatch.setattr(KI.dt, "datetime", Sabit)
+    assert KI.main() == 0
+    md = (tmp_path / "data" / "kap_ikincil.md").read_text(encoding="utf-8")
+    assert "OFSYM" in md and "BIENY" not in md and "Listelenmeyen: 2" in md   # HT eski + CNN tarihsiz alt bilgi

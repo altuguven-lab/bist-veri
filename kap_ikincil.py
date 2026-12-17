@@ -204,7 +204,16 @@ def main():
          "| Kaynak | robots | Sayfa | Baslik | En yeni | Tazelik |", "|---|---|---|---|---|---|"]
     L += [f"| {d['ad']} | {d['robots']} | {d['sayfa']} | {d['baslik_sayisi']} | {d.get('en_yeni') or '-'} | {d.get('tazelik', '-')} |"
           for d in durum]
-    sirali = sorted(ogeler, key=lambda x: x.get("baslik_tarihi") or x.get("tarih") or "", reverse=True)   # en yeni once
+    # paket168: tek tek baslik tazeligi. Bir kaynak taze olsa bile baska kaynagin eski basliklari tabloya GIRMEZ (brifing
+    # bayat basligi bugunun bildirimi sanmasin). Tarihsiz baslik da taze sayilmaz.
+    for x in ogeler:
+        t = x.get("baslik_tarihi") or x.get("tarih")
+        x["taze"] = bool(t) and (simdi.date() - dt.date.fromisoformat(t[:10])).days <= TAZE_GUN
+    bayat = [x for x in ogeler if not x["taze"]]
+    if bayat:
+        kay = sorted({x["kaynak"] for x in bayat})
+        L += ["", f"Listelenmeyen: {len(bayat)} baslik {TAZE_GUN} gunden eski ya da tarihsiz ({', '.join(kay)}); json'da 'taze': false."]
+    sirali = sorted([x for x in ogeler if x["taze"]], key=lambda x: x.get("baslik_tarihi") or x.get("tarih") or "", reverse=True)
     sirali = sorted(sirali, key=lambda x: (not x["izlenen"], not x["onemli"]))                               # kararli
     L += ["", "| Izlenen | Onemli | Kodlar | Tarih | Kaynak | Baslik |", "|---|---|---|---|---|---|"]
     L += [f"| {', '.join(f'{c} ({v})' for c, v in x['izlenen'].items()) or '-'} | {'●' if x['onemli'] else ''} | {', '.join(x['kodlar']) or '-'} | "
