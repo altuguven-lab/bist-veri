@@ -1,10 +1,13 @@
 {
- "tarih": "2026-12-17T05:22:05.993576+00:00",
+ "tarih": "2026-12-17T07:21:59.069151+00:00",
  "kesif": [
   {
    "url": "https://veriportali.tuik.gov.tr/",
-   "durum": "HATA",
-   "hata": "The read operation timed out"
+   "durum": 200,
+   "son_url": "https://veriportali.tuik.gov.tr/",
+   "tur": "text/html",
+   "boyut": 2201,
+   "baglantilar": []
   },
   {
    "url": "https://data.tuik.gov.tr/",
@@ -16,7 +19,7 @@
    "durum": 200,
    "son_url": "https://www.tuik.gov.tr/",
    "tur": "text/html",
-   "boyut": 439793,
+   "boyut": 438290,
    "baglantilar": [
     {
      "url": "https://www.tuik.gov.tr/Kurumsal/Haber_Bulteni_Hazirlama_El_Kitabi",
@@ -77,23 +80,23 @@
    "yontem": "playwright",
    "durum": "ACILDI",
    "son_url": "https://veriportali.tuik.gov.tr/Takvim",
-   "metin_karakter": 1700,
+   "metin_karakter": 1715,
    "json_yanit": 5,
    "json_adresleri": [
     "https://veriportali.tuik.gov.tr/config.json",
     "https://giris.tuik.gov.tr/realms/web/.well-known/openid-configuration",
-    "https://veriportali.tuik.gov.tr/api/tr/data/autocomplete?text=",
     "https://veriportali.tuik.gov.tr/api/tr/indicators",
+    "https://veriportali.tuik.gov.tr/api/tr/data/autocomplete?text=",
     "https://veriportali.tuik.gov.tr/api/tr/press/latest"
    ],
-   "olay": 20
+   "olay": 18
   },
   {
    "url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
    "yontem": "playwright",
    "durum": "ACILDI",
    "son_url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
-   "metin_karakter": 460746,
+   "metin_karakter": 461014,
    "json_yanit": 1,
    "json_adresleri": [
     "https://www.tuik.gov.tr/Kurumsal/GetYillikHaberBulteniListesi?yil=2026"
@@ -105,15 +108,15 @@
    "yontem": "playwright",
    "durum": "ACILDI",
    "son_url": "https://takvim.tuik.gov.tr/Home/Index",
-   "metin_karakter": 4466,
+   "metin_karakter": 4496,
    "json_yanit": 6,
    "json_adresleri": [
     "https://takvim.tuik.gov.tr/Home/BilgilendirmeDuyurular?value=1",
-    "https://takvim.tuik.gov.tr/Home/BilgilendirmeDuyurular?value=0",
     "https://takvim.tuik.gov.tr/Home/GetPopUp",
-    "https://takvim.tuik.gov.tr/Home/IlNufuslari",
+    "https://takvim.tuik.gov.tr/Home/BilgilendirmeDuyurular?value=0",
     "https://takvim.tuik.gov.tr/Home/GetVeriPortaliGostergeler",
-    "https://takvim.tuik.gov.tr/Home/GetTuketiciFiyatEndeksiGrafik"
+    "https://takvim.tuik.gov.tr/Home/GetTuketiciFiyatEndeksiGrafik",
+    "https://takvim.tuik.gov.tr/Home/IlNufuslari"
    ],
    "olay": 16
   }
