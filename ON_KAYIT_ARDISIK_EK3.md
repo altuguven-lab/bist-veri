@@ -1,6 +1,6 @@
 # Ön kayıt eki: ON_KAYIT_ARDISIK — Ek 3 (aday tablosu: takvim zamanlı portföy ölçümü)
 
-**Durum: TASLAK 17.12.2026** — Altuğ bu satırdaki "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Onaysızken aday tablosu mevcut kuralla (Ek 2) sürer; takvim zamanlı ölçüm yalnız bilgi olarak raporlanır.
+**Durum: ONAYLANDI 17.12.2026** — Altuğ bu satırdaki "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Onaysızken aday tablosu mevcut kuralla (Ek 2) sürer; takvim zamanlı ölçüm yalnız bilgi olarak raporlanır.
 
 Hazırlayan: Claude, 17.12.2026 (paket162). Dayanak: tam zincir sıfır-etki simülasyonu 17.12 (run 49999621897). Ek 2 eşikleriyle yanlış geçiş %1,7 (hedef %2,5) ama güç çok düşük: aday başına 10 günde 2 puanlık gerçek etki yalnız %12,7 olasılıkla yakalanıyor, gerçek etkilerin %86'sında erken beyhudelik. Neden: örtüşen 10 günlük pencereler. Veri görülmeden yazıldı (ölçülen gün 0/60). Gözlem amaçlıdır, tavsiye değildir.
 
