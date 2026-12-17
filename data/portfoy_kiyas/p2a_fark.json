@@ -1,0 +1,272 @@
+{
+ "ozet": {
+  "eski_ref": "ac6df3402",
+  "donem": [
+   "2026-07-08",
+   "2026-12-03"
+  ],
+  "ayni_fiyat_paneli": true,
+  "eski": {
+   "alarm_donem": 2005,
+   "islem": 52,
+   "toplam_pct": 3.566,
+   "ort_pay": 0.226
+  },
+  "yeni": {
+   "alarm_donem": 2373,
+   "islem": 60,
+   "toplam_pct": 2.18,
+   "ort_pay": 0.2667
+  },
+  "sadece_eski": 10,
+  "sadece_yeni": 18,
+  "getirisi_degisen": 0
+ },
+ "sadece_eski": [
+  {
+   "sembol": "ASTOR",
+   "sinyal": "P2_DIP_DONUS",
+   "giris": "2026-09-22",
+   "cikis": "2026-10-05",
+   "neden": "zaman_stopu",
+   "getiri_pct": -25.045
+  },
+  {
+   "sembol": "ENKAI",
+   "sinyal": "P2_ADAY",
+   "giris": "2026-10-27",
+   "cikis": "2026-11-10",
+   "neden": "cikis_alarmi",
+   "getiri_pct": 7.245
+  },
+  {
+   "sembol": "TUPRS",
+   "sinyal": "P2_ADAY",
+   "giris": "2026-10-27",
+   "cikis": "2026-11-10",
+   "neden": "zaman_stopu",
+   "getiri_pct": -9.287
+  },
+  {
+   "sembol": "AKBNK",
+   "sinyal": "P3_SKOR_AL",
+   "giris": "2026-10-27",
+   "cikis": "2026-11-10",
+   "neden": "zaman_stopu",
+   "getiri_pct": 8.749
+  },
+  {
+   "sembol": "EKGYO",
+   "sinyal": "P3_SKOR_AL",
+   "giris": "2026-10-28",
+   "cikis": "2026-11-11",
+   "neden": "cikis_alarmi",
+   "getiri_pct": 8.136
+  },
+  {
+   "sembol": "HALKB",
+   "sinyal": "P3_SKOR_AL",
+   "giris": "2026-10-28",
+   "cikis": "2026-11-11",
+   "neden": "cikis_alarmi",
+   "getiri_pct": 0.948
+  },
+  {
+   "sembol": "BIMAS",
+   "sinyal": "P3_SKOR_AL",
+   "giris": "2026-11-10",
+   "cikis": "2026-11-13",
+   "neden": "cikis_alarmi",
+   "getiri_pct": 0.008
+  },
+  {
+   "sembol": "ISCTR",
+   "sinyal": "P2_ADAY",
+   "giris": "2026-11-13",
+   "cikis": "2026-11-16",
+   "neden": "cikis_alarmi",
+   "getiri_pct": -1.204
+  },
+  {
+   "sembol": "PETKM",
+   "sinyal": "P2_ADAY",
+   "giris": "2026-11-13",
+   "cikis": "2026-11-26",
+   "neden": "cikis_alarmi",
+   "getiri_pct": -11.392
+  },
+  {
+   "sembol": "VAKBN",
+   "sinyal": "P2_ADAY",
+   "giris": "2026-11-23",
+   "cikis": "2026-11-30",
+   "neden": "cikis_alarmi",
+   "getiri_pct": -8.602
+  }
+ ],
+ "sadece_yeni": [
+  {
+   "sembol": "ASTOR",
+   "sinyal": "P2_DIP_DONUS",
+   "giris": "2026-09-22",
+   "cikis": "2026-10-02",
+   "neden": "cikis_alarmi",
+   "getiri_pct": -20.616,
+   "alarm_kaynagi": "eski arsivde VAR"
+  },
+  {
+   "sembol": "ULKER",
+   "sinyal": "P2_ADAY",
+   "giris": "2026-10-02",
+   "cikis": "2026-10-15",
+   "neden": "zaman_stopu",
+   "getiri_pct": -6.237,
+   "alarm_kaynagi": "eski arsivde YOK (kurtarilan alarm)"
+  },
+  {
+   "sembol": "THYAO",
+   "sinyal": "P3_SKOR_AL",
+   "giris": "2026-10-05",
+   "cikis": "2026-10-16",
+   "neden": "zaman_stopu",
+   "getiri_pct": -6.649,
+   "alarm_kaynagi": "eski arsivde YOK (kurtarilan alarm)"
+  },
+  {
+   "sembol": "YKBNK",
+   "sinyal": "P3_SKOR_AL",
+   "giris": "2026-10-06",
+   "cikis": "2026-10-19",
+   "neden": "zaman_stopu",
+   "getiri_pct": 0.418,
+   "alarm_kaynagi": "eski arsivde YOK (kurtarilan alarm)"
+  },
+  {
+   "sembol": "ISCTR",
+   "sinyal": "P3_SKOR_AL",
+   "giris": "2026-10-06",
+   "cikis": "2026-10-19",
+   "neden": "zaman_stopu",
+   "getiri_pct": -0.327,
+   "alarm_kaynagi": "eski arsivde YOK (kurtarilan alarm)"
+  },
+  {
+   "sembol": "TAVHL",
+   "sinyal": "P2_ADAY",
+   "giris": "2026-10-06",
+   "cikis": "2026-10-19",
+   "neden": "zaman_stopu",
+   "getiri_pct": -0.793,
+   "alarm_kaynagi": "eski arsivde YOK (kurtarilan alarm)"
+  },
+  {
+   "sembol": "ASTOR",
+   "sinyal": "P2_DIP_DONUS",
+   "giris": "2026-10-20",
+   "cikis": "2026-11-03",
+   "neden": "zaman_stopu",
+   "getiri_pct": -4.429,
+   "alarm_kaynagi": "eski arsivde YOK (kurtarilan alarm)"
+  },
+  {
+   "sembol": "GARAN",
+   "sinyal": "P3_SKOR_AL",
+   "giris": "2026-10-21",
+   "cikis": "2026-11-04",
+   "neden": "cikis_alarmi",
+   "getiri_pct": -0.847,
+   "alarm_kaynagi": "eski arsivde YOK (kurtarilan alarm)"
+  },
+  {
+   "sembol": "YKBNK",
+   "sinyal": "P2_ADAY",
+   "giris": "2026-10-21",
+   "cikis": "2026-11-04",
+   "neden": "zaman_stopu",
+   "getiri_pct": -1.836,
+   "alarm_kaynagi": "eski arsivde YOK (kurtarilan alarm)"
+  },
+  {
+   "sembol": "OTKAR",
+   "sinyal": "P2_ADAY",
+   "giris": "2026-10-21",
+   "cikis": "2026-11-04",
+   "neden": "zaman_stopu",
+   "getiri_pct": 1.354,
+   "alarm_kaynagi": "eski arsivde YOK (kurtarilan alarm)"
+  },
+  {
+   "sembol": "THYAO",
+   "sinyal": "P2_ADAY",
+   "giris": "2026-10-21",
+   "cikis": "2026-11-04",
+   "neden": "zaman_stopu",
+   "getiri_pct": 7.402,
+   "alarm_kaynagi": "eski arsivde YOK (kurtarilan alarm)"
+  },
+  {
+   "sembol": "EKGYO",
+   "sinyal": "P3_SKOR_AL",
+   "giris": "2026-11-05",
+   "cikis": "2026-11-11",
+   "neden": "cikis_alarmi",
+   "getiri_pct": 4.571,
+   "alarm_kaynagi": "eski arsivde VAR"
+  },
+  {
+   "sembol": "SAHOL",
+   "sinyal": "P3_SKOR_AL",
+   "giris": "2026-11-05",
+   "cikis": "2026-11-11",
+   "neden": "cikis_alarmi",
+   "getiri_pct": -0.135,
+   "alarm_kaynagi": "eski arsivde VAR"
+  },
+  {
+   "sembol": "SISE",
+   "sinyal": "P2_ADAY",
+   "giris": "2026-11-04",
+   "cikis": "2026-11-11",
+   "neden": "cikis_alarmi",
+   "getiri_pct": 1.964,
+   "alarm_kaynagi": "eski arsivde VAR"
+  },
+  {
+   "sembol": "ENJSA",
+   "sinyal": "P3_SKOR_AL",
+   "giris": "2026-11-04",
+   "cikis": "2026-11-12",
+   "neden": "cikis_alarmi",
+   "getiri_pct": 3.943,
+   "alarm_kaynagi": "eski arsivde VAR"
+  },
+  {
+   "sembol": "OTKAR",
+   "sinyal": "P3_SKOR_AL",
+   "giris": "2026-11-05",
+   "cikis": "2026-11-12",
+   "neden": "cikis_alarmi",
+   "getiri_pct": 2.575,
+   "alarm_kaynagi": "eski arsivde VAR"
+  },
+  {
+   "sembol": "BIMAS",
+   "sinyal": "P3_SKOR_AL",
+   "giris": "2026-11-13",
+   "cikis": "2026-11-16",
+   "neden": "cikis_alarmi",
+   "getiri_pct": 1.293,
+   "alarm_kaynagi": "eski arsivde VAR"
+  },
+  {
+   "sembol": "HALKB",
+   "sinyal": "P2_DIP_DONUS",
+   "giris": "2026-11-12",
+   "cikis": "2026-11-25",
+   "neden": "zaman_stopu",
+   "getiri_pct": -14.519,
+   "alarm_kaynagi": "eski arsivde VAR"
+  }
+ ],
+ "getirisi_degisen": []
+}
