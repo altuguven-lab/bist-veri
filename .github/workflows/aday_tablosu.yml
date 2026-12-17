@@ -26,7 +26,8 @@ jobs:
           python-version: "3.11"
       - run: pip install numpy PyYAML==6.0.2
       - run: python aday_tablosu.py
+      - run: python fta_kiyas.py || echo "FTA kiyas hatasi (aday tablosu yayini etkilenmez)"   # 17.12 paket171; bilgi
       - name: Yayinla
         env:
           YAYIN_AD: aday-tablosu-bot
-        run: bash yayinla.sh "Aday tablosu $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/aday_tablosu/gunluk data/aday_tablosu/sonuc.json data/aday_tablosu/sonuc.md data/aday_tablosu/deneme_kaydi.json data/aday_tablosu/yayin_zamani.json data/ardisik/ADAY_TABLOSU.jsonl data/ardisik/ADAY_TAKVIM.jsonl
+        run: bash yayinla.sh "Aday tablosu $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/aday_tablosu/gunluk data/aday_tablosu/sonuc.json data/aday_tablosu/sonuc.md data/aday_tablosu/deneme_kaydi.json data/aday_tablosu/yayin_zamani.json data/ardisik/ADAY_TABLOSU.jsonl data/ardisik/ADAY_TAKVIM.jsonl data/fta_kiyas
