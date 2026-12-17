@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-12-17T13:18",
+ "uretim_utc": "2026-12-17T18:27",
  "kaynak": "TCMB EVDS",
  "beklenti": [
   {
@@ -531,15 +531,7 @@
   {
    "kod": "TP.TUFE1YI.T1",
    "ad": "Yurt ici UFE genel endeksi",
-   "tur": "endeks",
-   "grup": "fiyat",
-   "hisseler": [],
-   "son_donem": "2026-11",
-   "son": 6076.82,
-   "durum": "OK",
-   "yillik_pct": 28.0,
-   "aylik_pct": 1.31,
-   "uc_ay_yilliklandirilmis_pct": 22.03
+   "durum": "VERI_YOK"
   }
  ],
  "surpriz": [
@@ -614,13 +606,15 @@
   "anket_donemi": "2026-12",
   "ilk_toplanti_beklenti_pct": 36.0,
   "fonlama_pct": 39.0,
-  "fonlama_tarihi": "2026-12-16",
+  "fonlama_tarihi": "2026-12-17",
   "politika_faizi_pct": 36.0,
   "politika_karar_tarihi": "2026-12-10",
   "beklenen_degisim_bp": 0,
   "fonlama_politika_farki_bp": 300
  },
- "hatalar": [],
+ "hatalar": [
+  "TP.TUFE1YI.T1: HTTP Error 400: Bad Request"
+ ],
  "vintage": {
   "yeni": 0,
   "revizyon": 0
