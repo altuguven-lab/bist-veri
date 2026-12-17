@@ -1,136 +1,93 @@
+# kesif ornegi (paket166): toplam 5379126 karakter, <a> 1028, 'kap-haberi' 20, ipucu var @156546; bolum 154546-166546
+hisse-senetleri/ziraat-portfoy-tlrefk-katilim-byf-ztlrk">ZTLRK - ZIRAAT PORTFOY TLREFK KATILIM BYF </a>
+                        <a href="/borsa/hisse-senetleri/ziraat-portfoy-bist-temettu-25-endeks-hsy-byf-ztm25">ZTM25 - ZIRAAT PORTFOY BIST TEMETTU 25 ENDEKS HSY BYF </a>
+
+            </div>
+        </div>
+    </div>
+</div>
 
 
-<!DOCTYPE html>
-<html lang="tr">
-<head>
-    <meta charset="UTF-8" />
-    <script>
-        var dataLayer = [{
-                "infinite": "0",
-                "amp": "0",
-                "cauthor": "",
-                "ccat1": "finans",
-                "ccat2": "kap-haberleri",
-                "ccat3": "",
-                "ccat4": "",
-                "catreklam": "EKONOMI",
-                "ccharactercount": "",
-                "ccreateddate": "",
-                "ccreatedtime": "",
-                "cday": "Perşembe",
-                "ceditor": "",
-                "cfoto": "",
-                "cfotocount": "",
-                "cfotoindex": "",
-                "cfromURL": "https://finans.cnnturk.com/kap-haberleri",
-                "clasteditor": "",
-                "cmonth": "Aralık",
-                "cnewsid": "",
-                "mnewstype": "",
-                "cpagetype": "listing",
-                "cparagraph": "",
-                "cpublishdate": "",
-                "cpublishtime": "",
-                "cseotype": "",
-                "cserviceprovider": "",
-                "csubdom": "finans",
-                "ctag": "Ekonomi, Finans, Ekonomi Haberleri, Finans Haberleri, Piyasa Haberleri, Döviz Kurları, Altın Haberleri, Kripto Para Haberleri, Döviz, Dolar, Euro, Sterlin, Tahvil, Bono, Repo, Banka, Faiz, Altın, Çeyrek Altın, Cumhuriyet Altını, Gram Altın, Kripto Para, Borsa, Borsa Haberleri, Canlı Borsa",
-                "ctitle": "Kap Haberleri - Tüm Halka Arz - BIST ve KAP Haberleri",
-                "vvideocount": "",
-                "vvideo": ""
-                }];
-    </script>
-    <!-- Google Tag Manager -->
-    <script>
-        (function (w, d, s, l, i) {
-            w[l] = w[l] || []; w[l].push({
-                'gtm.start':
-                    new Date().getTime(), event: 'gtm.js'
-            }); var f = d.getElementsByTagName(s)[0],
-                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
-                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-        })(window, document, 'script', 'dataLayer', 'GTM-52H24B3');</script>
-    <!-- End Google Tag Manager -->
+<script>
 
-    <meta http-equiv="x-dns-prefetch-control" content="on">
-    <!-- preconnect -->
-    <link rel="dns-prefetch" href="https://www.cnnturk.com">
-    <link rel="preconnect" href="https://www.cnnturk.com">
-    <link rel="dns-prefetch" href="https://s.cnnturk.com/">
-    <link rel="preconnect" href="https://s.cnnturk.com/">
-    <link rel="dns-prefetch" href="https://i.cnnturk.com/">
-    <link rel="preconnect" href="https://i.cnnturk.com/">
-    <link rel="dns-prefetch" href="http://cmsapi.cnnturk.com">
-    <link rel="preconnect" href="http://cmsapi.cnnturk.com">
-    <link rel="dns-prefetch" href="https://cnnturk.api.useinsider.com/">
-    <link rel="dns-prefetch" href="https://connect.facebook.net">
-    <link rel="dns-prefetch" href="https://ad.medyanetads.com">
-    <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
-    <link rel="dns-prefetch" href="https://securepubads.g.doubleclick.net">
-    <link rel="dns-prefetch" href="https://mc.yandex.ru">
-    <link rel="dns-prefetch" href="https://cdn.cookielaw.org/">
-    <link rel="dns-prefetch" href="https://cdn.medyanetads.com">
-    <link rel="dns-prefetch" href="http://www.google-analytics.com">
-    <link rel="dns-prefetch" href="https://cdn.ampproject.org/">
-    <link rel="dns-prefetch" href="https://static.criteo.net/">
-    <link rel="dns-prefetch" href="https://script.4dex.io/">
-    <!-- preload -->
+    function filterFunctionCusyomHead2() {
 
-        <title>Kap Haberleri - Tüm Halka Arz - BIST ve KAP Haberleri</title>
-    <link rel="icon" type="image/x-icon" href="/favicon.ico">
-        <meta name="description" content="CnnTürk KAP Haberleri - Tüm Halka Arz - BIST ve KAP Haberlerini hemen inceleyebilirsiniz.">
+        $("#searchFormInput").on("keyup", function (ev) {
 
-    <meta name="vers" content="?r=_0_264116712">
+            var texto = $(this).val();
+            if (texto.length > 2 && texto != ' - ') {
+                filtro(texto.toUpperCase());
+            }
+            else {
+                $("#myDropdown").removeClass("show");
+            }
+
+        });
+    }
+
+
+    function filtro(texto) {
+
+        if ($("#myDropdown").hasClass("show")) {
+
+        }
+        else {
+            document.getElementById("myDropdown").classList.toggle("show");
+        }
+
+        var lista = $("#myDropdown a").hide()
+            .filter(function () {
+                var item = $(this).text();
+                var padrao = new RegExp(texto, "i");
+
+                return padrao.test(item);
+            }).closest("a").show();
+    }
+
+</script>
 
 
 
 
+<div  class="col-lg-12 mt-4 mb-1 p-0 breadcrumb-index">
+
+                <a href="https://finans.cnnturk.com"><b> Finans  <span>&gt;</span></b></a>
+                <a href="https://finans.cnnturk.com/kap-haberleri"><b> Kap Haberleri  <span></span></b></a>
+
+</div>
 
 
 
+        </div>
+
+        
 
 
 
+<link href="/Content/assets/Haberler.css" rel="stylesheet" />
+<link href="/Content/assets/KapHaber.css" rel="stylesheet" />
 
 
+<div class="container">
+    <div class="row">
 
-                <link rel="canonical" href="https://finans.cnnturk.com/kap-haberleri" />
-
-
-    <meta name="tagCategory" content="Ekonomi" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0, shrink-to-fit=no">
-
-    <meta name="twitter:creator" content="@cnnturk" />
-    <meta name="facebook-domain-verification" content="1x9a69hcu3p67dg5ulmtrbqvy2rbmv" />
-    <meta name='Petal-Search-site-verification' content='29031fe4e2' />
-
-    <script>
-        var isMobile = function () {
-            return /iPhone|iPod|Windows Phone|Opera Mini|BlackBerry|webOS|Android.+Mobile/i.test(navigator.userAgent)
-                || window.innerWidth < 1000;
-        };
-    </script>
-
-
-    
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css?v=_0_264116712" />
-    <link async rel="stylesheet" href="/Content/assets/bootstrap.min.css">
-    <link async rel="stylesheet" href="/Content/assets/all.min.css">
-    <link async rel="stylesheet" href="/Content/assets/bootstrap.css">
-    <link async href="/Content/assets/bundle.css?v=_0_264116712" rel="stylesheet" />
-    <link async href="/Content/assets/homepage-bundle.css?v=_0_264116712" rel="stylesheet" />
-    <link async href="/Content/assets/Site.css" rel="stylesheet" />
-    <link async href="/Content/assets/customSiteStyle.css?v=_0_264116712" rel="stylesheet" />
-    <script type="text/javascript" src='/Content/assets/vendor_bundle.js'></script>
-
-
-    <!-- Owl Stylesheets -->
-    <link rel="stylesheet" href="/Content/assets/owl.carousel.min.css">
-    <link rel="stylesheet" href="/Content/assets/owl.theme.default.min.css">
-    <!--CUSTOM-->
-    <script src="/Content/jquery.js"></script>
-    <link async rel="stylesheet" href="/Content/assets/jquery-ui.css">
-    <script async src="/Content/assets/jquery-ui.js"></script>
-    <script async src="/Content/popper.min.js"></script>
-    <
+        <div class="col-lg-8 ">
+            <h1 class="custom-title ">Tüm Kap Haberleri</h1>
+            <div class="widget-card-xl kap-border p-0">
+                <div class="listed-news-wrapper search-results ">
+                    <div class="kap-title">
+                        <h5>Bildirimler</h5>
+                    </div>
+                    <ul>
+                                <li>
+                                    <a class="position-absolute w-100 h-100 href" href="/kap-haberi/ozel-durum-aciklamasi-genel-6b23d8535623134edb2de041">
+                                    </a>
+                                    <div class="col-2 col-lg-1">
+                                        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                                            <rect x="5.28906" y="7.94141" width="25.4118" height="20.1991" fill="url(#pattern0)" />
+                                            <rect x="0.5" y="0.5" width="35" height="35" rx="17.5" stroke="#F4F4F4" />
+                                            <defs>
+                                                <pattern id="pattern0" patternContentUnits="objectBoundingBox" width="1" height="1">
+                                                    <use xlink:href="#image0_3062_47311" transform="matrix(0.00192308 0 0 0.00241935 -0.594231 -0.225806)" />
+                                                </pattern>
+                                                <image id="image0_3062_47311" width="1138" height="600" xlink:href="data:image/png;base64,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96Q4AlCPmImxiH0BgGOIGq9GciM6MRJFeALYzk6u07Pv5Jw+IVjki2WP9wTd3xzcDP4hUzP8d33/04KJrPbgn/ZfXrAHY8QHl90AAAA4ZVhJZk1NACoAAAAIAAGHaQAEAAAAAQAAABoAAAAAAAKgAgAEAAAAAQAABHKgAwAEAAAAAQAAAlgAAAAAnqfxhAAAQABJREFUeAHsvXeQHPed5Zk+s3x1VXW174ZteDQ8QIJeJEVSjvKUNJRmRqPZ1bqIibmLu9i/5uLiLi7iLm5jZm73pJG0ojTyEuUpUfQeJOF9oxtooL035dPnvV+B4mondjdu1SRHGL4S2SiX7pPZQj6+7/d95SiKJD5IgARIgARIgARIgARIgARIgAR+XwLK77sglyMBEiABEiABEiABEiABEiABEhAEKKt4HZAACZAACZAACZAACZAACZDAqghQVq0KHxcmARIgARIgARIgARIgARIgAcoqXgMkQAIkQAIkQAIkQAIkQAIksCoClFWrwseFSYAESIAESIAESIAESIAESICyitcACZAACZAACZAACZAACZAACayKAGXVqvBxYRIgARIgARIgARIgARIgARKgrOI1QAIkQAIkQAIkQAIkQAIkQAKrIkBZtSp8XJgESIAESIAESIAESIAESIAEKKt4DZAACZAACZAACZAACZAACZDAqghQVq0KHxcmARIgARIgARIgARIgARIgAcoqXgMkQAIkQAIkQAIkQAIkQAIksCoClFWrwseFSYAESIAESIAESIAESIAESICyitcACZAACZAACZAACZAACZAACayKAGXVqvBxYRIgARIgARIgARIgARIgARKgrOI1QAIkQAIkQAIkQAIkQAIkQAKrIkBZtSp8XJgESIAESIAESIAESIAESIAEKKt4DZAACZAACZAACZAACZAACZDAqghQVq0KHxcmARIgARIgARIgARIgARIgAcoqXgMkQAIkQAIkQAIkQAIkQAIksCoClFWrwseFSYAESIAESIAESIAESIAESICyitcACZAACZAACZAACZAACZAACayKAGXVqvBxYRIgARIgARIgARIgARIgARKgrOI1QAIkQAIkQAIkQAIkQAIkQAKrIkBZtSp8XJgESIAESIAESIAESIAESIAEKKt4DZAACZAACZAACZAACZAACZDAqghQVq0KHxcmARIgARIgARIgARIgARIgAcoqXgMkQAIkQAIkQAIkQAIkQAIksCoClFWrwseFSYAESIAESIAESIAESIAESICyitcACZAACZAACZAACZAACZAACayKAGXVqvBxYRIgARIgARIgARIgARIgARKgrOI1QAIkQAIkQAIkQAIkQAIkQAKrIkBZtSp8XJgESIAESIAESIAESIAESIAEKKt4DZAACZAACZAACZAACZAACZDAqghQVq0KHxcmARIgARIgARIgARIgARIgAcoqXgMkQAIkQAIkQAIkQAIkQAIksCoClFWrwseFSYAESIAESIAESIAESIAESICyitcACZAACZAACZAACZAACZAACayKAGXVqvBxYRIgARIgARIgARIgARIgARKgrOI1QAIkQAIkQAIkQAIkQAIkQAKrIkBZtSp8XJgESIAESIAESIAESIAESIAEKKt4DZAACZAACZAACZAACZAACZDAqghQVq0KHxcmARIgARIgARIgARIgARIgAcoqXgMkQAIkQAIkQAIkQAIkQAIksCoClFWrwseFSYAESIAESIAESIAESIAESICyitcACZAACZAACZAACZAACZAACayKAGXVqvBxYRIgARIgARIgARIgARIgARKgrOI1QAIkQAIkQAIkQAIkQAIkQAKrIkBZtSp8XJgESIAESIAESIAESIAESIAEKKt4DZAACZAACZAACZAACZAACZDAqghQVq0KHxcmARIgARIgARIgARIgARIgAcoqXgMkQAIkQAIkQAIkQAIkQAIksCoClFWrwseFSYAESIAESIAESIAESIAESICyitcACZAACZAACZAACZAACZAACayKAGXVqvBxYRIgARIgARIgARIgARIgARKgrOI1QAIkQAIkQAIkQAIkQAIkQAKrIkBZtSp8XJgESIAESIAESIAESIAESIAEKKt4DZAACZAACZAACZAACZAACZDAqghQVq0KHxcmARIgARIgARIgARIgARIgAcoqXgMkQAIkQAIkQAIkQAIkQAIksCoClFWrwseFSYAESIAESIAESIAESIAESICyitcACZAACZAACZAACZAACZAACayKAGXVqvBxYRIgARIgARIgARIgARIgARKgrOI1QAIkQAIkQAIkQAIkQAIkQAKrIkBZtSp8XJgESIAESIAESIAESIAESIAEKKt4DZAACZAACZAACZAACZAACZDAqghQVq0KHxcmARIgARIgARIgARIgARIgAcoqXgMkQAIkQAIkQAIkQAIkQAIksCoClFWrwseFSYAESIAESIAESIAESIAESICyitcACZAACZAACZAACZAACZAACayKAGXVqvBxYRIgARIgARIgARIgARIgARKgrOI1QAIkQAIkQAIkQAIkQAIkQAKrIkBZtSp8XJgESIAESIAESIAESIAESIAEKKt4DZAACZAACZAACZAACZAACZDAqghQVq0KHxcmARIgARIgARIgARIgARIgAcoqXgMkQAIkQAIkQAIkQAIkQAIksCoClFWrwseFSYAESIAESIAESIAESIAESICyitcACZAACZAACZAACZAACZAACayKAGXVqvBxYRIgARIgARIgARIgARIgARKgrOI1QAIkQAIkQAIkQAIkQAIkQAKrIkBZtSp8XJgESIAESIAESIAESIAESIAEKKt4DZAACZAACZAACZAACZAACZDAqghQVq0KHxcmARIgARIgARIgARIgARIgAcoqXgMkQAIkQAIkQAIkQAIkQAIksCoClFWrwseFSYAESIAESIAESIAESIAESICyitcACZAACZAACZAACZAACZAACayKAGXVqvBxYRIgARIgARIgARIgARIgARLQiIAESIAESIAE/n8RiCRJlvAjbH4b/1lODiM8ZPm3/4VOwUcRPm1+UVbF18UjwmsJXxOvxEdi+SiQI6X5MX7gzUgsqOK5WC0+bz4iKcR31UARH+LbsiwWv74AvoD14mOxgCx5YrFAlVQljKRAllTsCX6K1WDVkVhaLCv+bT7BSsQXI0lWXC1UJQVfxRseNiJJevOboYw1iH3BCvATy4rFFbEyrBHPcQieOBhZl8TBNndF/MEHCZAACZDAu5CAjL8R34WHzUMmARIgARL4/QhcF05vCKlQqIs3ZZV4IUSX+AkVpUGVCE0iHtf/qmkKK0nyXUlTIX38MMBHuqwoWAk0TQR1I4WqjHevyyUlFEtA+OAH3vSb+qi5PvHDjDTFF1rMVyRNkh0pcoWw8sxIh4TDGqBzoIuwYvyrCskmYSX4QwklbFlVpUiRnEAyokBoJXyC/Veasq6553gDf0ZCJ2If8L54EkZhhGVlRbwjS64UupGHI8UOaArkGB8kQAIkQALvUgJ0q96lJ56HTQIkQAK/HwFhT/1WLClQPcL8EZ4V1nbd24E2wUvhDjUNKvFlfNj8QtNdwteE8sJaAvEVsS4N4ghfhjWFFTZ9KQgsaC0hZISlpMoqhA+WCVUFagbrFg9Xliy8rwix1HxAlkUxRwkNoZLEDomtin0LmyuTQyeQhVLDSgLPDUMl1DRXhehS1UDSIMqELAyaa8NmdNmHmsLewv+KwsDHZoVb1ty22Bnf98PQh6OlYR8U+F78C/X6aeBPEiABEnh3EqBb9e487zxqEiABEvh9CAiNIuwbIZjEo1mRh5d4CEkCZdXUMW+sWoaEuf528xtCa0GUhAp8rCAIFTVQVScKsCzECz6QFRhIom4P/wjxct1mEvJJxVOoLMgpFT/hNEHEBF5DDSxJb3h+w6nHIsm04qqZgBILDJTvvbELYjXNukTopEB4SxF2StdMaCeUDfpN5Zdofqm5SRwXlmyKObwZ6UL+CanV/B/ewQFAusGIw4EGoed5eEfV8Qp7F+EPfIUPEiABEiCBdycB/se1d+d551GTAAmQwO9PoKmCfquXhAoJm9aUgrfedLKE/rhezYfPmnIDlXjCzkJ1Hr4OgyhSIZN8UU8n5Ai+5QhrCv8Lw8AVzlXoogMLLwI7qFXLsuvJnmeXlr1KOWg0nFq15riqK9ccp7RcTmnmxoMH2w8dlBMJNG3h2LAzzc0KZ0xtKsCgVpk9f9kenyu2tBqtWSmTNHQNLlmo1iMjFhiJSItJmq7CzIL2g23V3C3sL3qn4JdBX0GMwWHD7oUqShcl3TSaKkzsNb5xfXu/P1YuSQIkQAIkcCMToKy6kc8e950ESIAE3lkCwqGCiIDCaEoWaIzr24dQgrxCeZ54KZ6j9agpkvB1udmchLcgu+A1SaofRJoQXcJFMvEauqzekMolt1KzXbtRKddLy+7KcrhcCsqlsGbbS1OV0opr1wOnXl8pQR1Jnus5bqMRhQ5K97RarVZobSuaSue+bQ05DqUE86iZIYGdamqsZkGhMTdy9ruPnH30idZ4Usmn/JyVasmm4zGtJaGlclq+08p3JFvaWvKt2VxLLBkLYxVN01ANCB0o1B4cNVXDwVmq7kWBB5tNUQ3ILS8MQ09FzgX/RhWnnw8SIAESeJcS4F8C79ITz8MmARIggVURQL8R8vAgndB79EbVHNqWEOggFAgUFFQT7Bw8DxDxIPwoIcBE7AP+xKcazCB0SgV6GNSvXJ1//UR9eHRxbtzznGqlUl5YaCwuhaVqVG6Eju17y2EYec3GLOg3KB1d11HU51qmocaMRFwtZtrW9Ga7i5JpWJJcbW5IlyUDm2zKv+s/IbXS+XxrX3cxmYgSaiVy/MqCXdWU+USgzkT6iGYYhh6fhKJKp81USmozE4mEYcUV3TRT2ZaO9ng+h1pDSY0bcLlUhFcIxYg9Ecf6hsBcFVQuTAIkQAIkcOMSYG/VjXvuuOckQAIk8E4TED5VM1QdG0aQxPVWpGabEt

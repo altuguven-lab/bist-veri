@@ -1,6 +1,6 @@
 # KAP ikincil baslik takibi (ikincil - KAP'tan teyit edilmeli; tavsiye degildir)
 
-Uretim 2026-12-17 13:01 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 0.
+Uretim 2026-12-17 13:12 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 0.
 
 **Tazelik: BAYAT (61 gun)** — en yeni baslik 2026-10-17T16:16 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
 
