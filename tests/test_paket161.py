@@ -1,0 +1,54 @@
+import numpy as np
+import pandas as pd
+
+import sifir_etki as S
+import sifir_etki_aday as SA
+
+
+def _panel(T=700, n=40, seed=0):
+    rng = np.random.default_rng(seed)
+    idx = pd.bdate_range("2019-01-01", periods=T)
+    cols = [f"S{i}" for i in range(n)]
+    C = pd.DataFrame(100 * np.exp(np.cumsum(rng.standard_normal((T, n)) * 0.02, 0)), index=idx, columns=cols)
+    O = C.shift(1).fillna(C) * (1 + rng.standard_normal((T, n)) * 0.002)
+    V = pd.DataFrame(rng.uniform(1e5, 1e6, (T, n)), index=idx, columns=cols)
+    uy = {"donemler": {f"{y}Q{q}": {"uyeler": cols} for y in (2019, 2020, 2021) for q in (1, 2, 3, 4)}}
+    sek = {c: f"G{i % 5}" for i, c in enumerate(cols)}
+    return O, C, V, uy, sek
+
+
+def test_matrisler_ve_null_guc():
+    O, C, V, uy, sek = _panel()
+    M = SA.matrisler(O, C, V, uy, sek)
+    assert M["F"].sum() > 0 and np.isfinite(M["Fk"][M["havuz"]]).all()
+    rng = np.random.default_rng(1)
+    gun = [d for d in range(SA.RS, len(C) - SA.H) if M["F"][d].sum() >= 3]
+    PL = SA.plasebo_havuzu(M, gun, rng)
+    muF = float(np.nanmean(np.where(M["F"], M["Fk"], np.nan)[gun]))
+    muH = float(np.nanmean(np.where(M["havuz"], M["Fk"], np.nan)[gun]))
+    s0 = SA.simule(M, gun, PL, muF, muH, 0.0, 120, rng, S.karar_dizisi)
+    s3 = SA.simule(M, gun, PL, muF, muH, 4.0, 120, rng, S.karar_dizisi)
+    g0 = sum(d in ("ERKEN_GECTI", "SON_GECTI") for d, _ in s0) / len(s0)
+    g3 = sum(d in ("ERKEN_GECTI", "SON_GECTI") for d, _ in s3) / len(s3)
+    assert g0 <= 0.08 and g3 > g0
+
+
+def test_cikis_bilanco_isaret():
+    import pandas as pd
+    import cikis_bilanco as CB
+    d = pd.DataFrame({"sinyal": ["ACIL_CIK"] * 6, "taban_gun": [f"2026-11-0{i}" for i in range(1, 7)],
+                      **{f"rel_T{h}": [-2, -2, -2, 1, -2, -2] for h in CB.UFUK}, **{f"net_T{h}": [1.9] * 6 for h in CB.UFUK}})
+    b = CB.bilanco(d.astype(str))
+    x = b["ACIL_CIK"]["T5"]
+    assert x["onlenen"] > x["kacirilan"] and x["net_brut"] == round((10 - 1) / 6, 3) and x["isabet"] == round(5 / 6, 3)
+
+
+def test_2x2_maliyetsiz_alan():
+    import p2_2x2 as T
+    idx = pd.bdate_range("2026-07-01", periods=40)
+    xu = pd.Series(np.linspace(100, 104, 40), index=idx)
+    C = pd.DataFrame({"X": np.linspace(50, 55, 40)}, index=idx)
+    gf = pd.Series(0.001, index=idx)
+    c0, _, _ = T.sabit_secim(C, xu, gf, [["X"]] * 40, 0, 39, w=0.3, yon=0.0)
+    c1, _, _ = T.sabit_secim(C, xu, gf, [["X"]] * 40, 0, 39, w=0.3, yon=0.01)
+    assert c0[-1] >= c1[-1]

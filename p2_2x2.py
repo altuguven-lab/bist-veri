@@ -100,10 +100,16 @@ def tablo(pk, alarm, C, O, xu, takvim, gf, bas, son, sektor, w=W):
     kar = {"B-A zamanlama": r["B"] - r["A"], "C-A secim (sabit pay)": r["C"] - r["A"], "D-B secim (dinamik pay)": r["D"] - r["B"],
            "D-B-C+A etkilesim": r["D"] - r["B"] - r["C"] + r["A"]}
     tops = {"A": _top(A), "B": _top(B), "C": _top(Cn), "D": _top(D)}
+    # 17.12 (paket161): C - A maliyetsiz (dengeleme maliyetinin payi ayrilir; bilgi)
+    A0 = sabit_pasif(xc, gf, bas, son, w, 0.0)
+    C0, _, _ = sabit_secim(C, xc, gf, tut, bas, son, w, 0.0)
+    ca0 = np.diff(C0) / C0[:-1] - np.diff(A0) / A0[:-1]
     return {"seans": son - bas, "w": w, "ort_dinamik_pay": round(float(np.mean(maruz)), 4) if maruz else None,
             "toplam_pct": tops,
             "karsit": {k: {"toplam_fark_puan": round(float(np.sum(v)) * 100, 3), "nw_t": nw_t(v)} for k, v in kar.items()},
-            "C_xu030_dolgu_gun": dolgu, "C_dengeleme": deng}
+            "C_xu030_dolgu_gun": dolgu, "C_dengeleme": deng,
+            "C_A_maliyetsiz": {"toplam_fark_puan": round(float(np.sum(ca0)) * 100, 3), "nw_t": nw_t(ca0),
+                               "C_maliyetsiz_toplam_pct": _top(C0), "A_maliyetsiz_toplam_pct": _top(A0)}}
 
 
 def md(t, gecmis=False):
@@ -115,5 +121,10 @@ def md(t, gecmis=False):
          f"| Sistemin hisseleri | C %{t['toplam_pct']['C']} | D (P2a) %{t['toplam_pct']['D']} |", "",
          "| Karsit | Toplam fark (puan, gunluk farklarin toplami) | NW t |", "|---|---|---|"]
     L += [f"| {k} | {v['toplam_fark_puan']} | {v['nw_t']} |" for k, v in t["karsit"].items()]
+    m0 = t.get("C_A_maliyetsiz")
+    if m0:
+        L += [f"| (bilgi) C-A maliyetsiz | {m0['toplam_fark_puan']} | {m0['nw_t']} |",
+              "", f"Maliyetsiz: C %{m0['C_maliyetsiz_toplam_pct']}, A %{m0['A_maliyetsiz_toplam_pct']}. "
+              "C-A ile maliyetsiz C-A arasindaki fark, C'nin sepet degisimlerindeki dengeleme maliyetidir."]
     L += ["", "Ana karsitlar C-A (secim) ve B-A (zamanlama); hukum yalniz Asama B'de, 120. seansta (ON_KAYIT_2X2). Gozlem amaclidir.", ""]
     return L

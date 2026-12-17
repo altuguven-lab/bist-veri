@@ -247,7 +247,11 @@ def md(out):
           "arada SINIRDA. ADAY'da plasebo kosulu simule edilmedigi icin oran UST SINIRDIR (gercek kural daha az yanlis gecis verir).",
           "Esik degisikligi yalniz Altug onayi ve ON_KAYIT_ARDISIK'a tarihli ek ile yapilir; bu rapor otomatik degisiklik yapmaz.",
           "P2: gercek duzen icin veri yok (5/120 gun); 40. gun bakisindan once P2 gunluk farkiyla tekrar edilecek.", "",
-          "Notlar: " + "; ".join(out.get("notlar") or []), "", "Gozlem amaclidir, tavsiye degildir."]
+          "Notlar: " + "; ".join(out.get("notlar") or []), ""]
+    if out.get("aday_tam_zincir"):
+        import sifir_etki_aday as SA
+        L += SA.md(out["aday_tam_zincir"])
+    L += ["Gozlem amaclidir, tavsiye degildir."]
     return "\n".join(L) + "\n"
 
 
@@ -292,6 +296,16 @@ def main():
             out["sonuclar"].append(r)
     except Exception as e:                                             # noqa: BLE001
         out["sonuclar"].append({"test": "ADAY_TABLOSU", "hata": f"{type(e).__name__}: {str(e)[:150]}"})
+    # 17.12 (paket161; kurul P0): aday tablosu tam zincir (plasebo kapisi dahil) + guc
+    try:
+        import sifir_etki_aday as SA
+        uy = json.load(open("data/arsiv/endeks_uyelik_geri/bist100.json", encoding="utf-8"))
+        import aday_tablosu as _A
+        harita = json.load(open(_A.HARITA, encoding="utf-8"))["harita"]
+        sem = sorted({s for k, v in uy["donemler"].items() if k >= "2018Q1" for s in v.get("uyeler", [])})
+        out["aday_tam_zincir"] = SA.calistir(sem, uy, {k: v.get("sektor") for k, v in harita.items()})
+    except Exception as e:                                             # noqa: BLE001
+        out["aday_tam_zincir"] = {"hata": f"{type(e).__name__}: {str(e)[:150]}"}
     os.makedirs(KOK, exist_ok=True)
     json.dump(out, open(f"{KOK}/sonuc.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     open(f"{KOK}/sonuc.md", "w", encoding="utf-8").write(md(out))
