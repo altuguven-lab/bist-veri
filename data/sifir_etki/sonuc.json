@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-12-17T07:19",
+ "uretim_utc": "2026-12-17T07:35",
  "tohum": 20261216,
  "sonuclar": [
   {
@@ -109,7 +109,7 @@
     "10": 3
    },
    "karar": "UYUMLU",
-   "merkezlenen_ort": 0.1599
+   "merkezlenen_ort": 0.1598
   },
   {
    "test": "ADAY_TABLOSU",
@@ -136,7 +136,7 @@
     "10": 1
    },
    "karar": "UYUMLU",
-   "merkezlenen_ort": 0.0245
+   "merkezlenen_ort": 0.0243
   }
  ],
  "notlar": [
@@ -151,7 +151,7 @@
    "2018-01-01",
    "2026-12-17"
   ],
-  "mu_F": -0.1407,
+  "mu_F": -0.1408,
   "mu_havuz": -0.2231,
   "esikler": [
    7.626,
@@ -223,6 +223,68 @@
     "beyhude": 0.862
    }
   ],
+  "takvim": {
+   "mu_F_gun": -0.01672,
+   "mu_havuz_gun": -0.02287,
+   "lag": 5,
+   "izgara": {
+    "0.0": {
+     "yol": 1000,
+     "N60_beyhude": 0.031,
+     "N60_beyhudesiz": 0.031,
+     "N120_beyhude": 0.014,
+     "N120_beyhudesiz": 0.015,
+     "N180_beyhude": 0.01,
+     "N180_beyhudesiz": 0.01,
+     "N250_beyhude": 0.006,
+     "N250_beyhudesiz": 0.006
+    },
+    "0.5": {
+     "yol": 1000,
+     "N60_beyhude": 0.07,
+     "N60_beyhudesiz": 0.07,
+     "N120_beyhude": 0.056,
+     "N120_beyhudesiz": 0.056,
+     "N180_beyhude": 0.055,
+     "N180_beyhudesiz": 0.055,
+     "N250_beyhude": 0.064,
+     "N250_beyhudesiz": 0.066
+    },
+    "1.0": {
+     "yol": 1000,
+     "N60_beyhude": 0.114,
+     "N60_beyhudesiz": 0.114,
+     "N120_beyhude": 0.138,
+     "N120_beyhudesiz": 0.139,
+     "N180_beyhude": 0.169,
+     "N180_beyhudesiz": 0.169,
+     "N250_beyhude": 0.212,
+     "N250_beyhudesiz": 0.216
+    },
+    "1.5": {
+     "yol": 1000,
+     "N60_beyhude": 0.206,
+     "N60_beyhudesiz": 0.206,
+     "N120_beyhude": 0.27,
+     "N120_beyhudesiz": 0.27,
+     "N180_beyhude": 0.361,
+     "N180_beyhudesiz": 0.364,
+     "N250_beyhude": 0.427,
+     "N250_beyhudesiz": 0.431
+    },
+    "2.0": {
+     "yol": 1000,
+     "N60_beyhude": 0.3,
+     "N60_beyhudesiz": 0.3,
+     "N120_beyhude": 0.472,
+     "N120_beyhudesiz": 0.475,
+     "N180_beyhude": 0.611,
+     "N180_beyhudesiz": 0.612,
+     "N250_beyhude": 0.71,
+     "N250_beyhudesiz": 0.712
+    }
+   }
+  },
   "karar": "UYUMLU"
  }
 }
