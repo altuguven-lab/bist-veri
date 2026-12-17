@@ -78,3 +78,9 @@ def test_ekonomist_haber_robots(monkeypatch):
 def test_cikis_bilanco_kuruldan_once():
     s = open(".github/workflows/cikis_bilanco.yml", encoding="utf-8").read()
     assert '"57 7 * * 6"' in s and '"47 8 * * 6"' not in s
+
+
+def test_kesif_ornegi_govde():
+    html = "<head>" + "x" * 9000 + "</head><body>" + "y" * 3000 + '<a href="/kap-haberi/1">Özel Durum Açıklaması (Genel)</a>' + "z" * 500
+    o = KI.kesif_ornegi(html)
+    assert "kap-haberi/1" in o and o.startswith("# kesif ornegi") and "'kap-haberi' 1" in o

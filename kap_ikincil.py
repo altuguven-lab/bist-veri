@@ -94,6 +94,22 @@ def tazelik(ogeler, simdi):
     return en_yeni, ("TAZE" if gun <= TAZE_GUN else f"BAYAT ({gun} gun)")
 
 
+KESIF_IPUCU = re.compile(r"kap-haberi|Devre Kesici|[ÖO]zel Durum A[çc][ıi]klamas|Bildirim", re.I)
+
+
+def kesif_ornegi(metin, boy=12000):
+    """paket166: sayfanin basi (head) yerine bildirim listesinin oldugu bolum. Govdedeki ilk ipucunun 2000 karakter oncesinden
+    baslar; ozet satirinda bagnti sayilari yazilir. Ipucu yoksa <body> baslangici, o da yoksa sayfa sonu."""
+    govde = metin.find("<body")
+    m = KESIF_IPUCU.search(metin, max(govde, 0))
+    bas = max((m.start() if m else (govde if govde >= 0 else max(len(metin) - boy, 0))) - 2000, 0)
+    a_sayi = len(re.findall(r"<a\b", metin))
+    kh_sayi = len(re.findall(r"kap-haberi", metin))
+    ozet = (f"# kesif ornegi (paket166): toplam {len(metin)} karakter, <a> {a_sayi}, 'kap-haberi' {kh_sayi}, "
+            f"ipucu {'var @' + str(m.start()) if m else 'YOK (liste JS ile yukleniyor olabilir)'}; bolum {bas}-{bas + boy}\n")
+    return ozet + metin[bas:bas + boy]
+
+
 def _ad_dosya(ad):
     return re.sub(r"[^a-z0-9]+", "_", ad.lower().translate(str.maketrans("çğıöşü", "cgiosu"))).strip("_")[:40]
 
@@ -114,7 +130,7 @@ def main():
         kayit, o = ga.kaynak_topla(k, {}, getirici=getirici)
         if kayit.get("sayfa") == "BASLIK_YOK" and son.get("metin"):
             os.makedirs(KESIF, exist_ok=True)
-            open(f"{KESIF}/kap_ikincil_{_ad_dosya(k['ad'])}.txt", "w", encoding="utf-8").write(son["metin"][:6000])
+            open(f"{KESIF}/kap_ikincil_{_ad_dosya(k['ad'])}.txt", "w", encoding="utf-8").write(kesif_ornegi(son["metin"]))
             kayit["kesif"] = f"{KESIF}/kap_ikincil_{_ad_dosya(k['ad'])}.txt"
         kayit["en_yeni"], kayit["tazelik"] = tazelik([{"baslik_tarihi": baslik_tarihi(x["baslik"]), "tarih": x.get("tarih")} for x in o], simdi)
         durum.append(kayit)
