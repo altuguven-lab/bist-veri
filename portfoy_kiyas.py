@@ -126,7 +126,7 @@ def p1(xu, bas, son, gf, hedef):
     return pd.Series(nav, index=c.index[bas:son + 1])
 
 
-def p2(alarm, C, O, takvim, gf, bas, son, sektor, sadece_al=False, maruz=None, red=None):
+def p2(alarm, C, O, takvim, gf, bas, son, sektor, sadece_al=False, maruz=None, red=None, tutulan=None):
     """Gunluk simulasyon. alarm: sembol, sinyal, taban_gun, zaman_utc, karar sutunlu DataFrame.
     07.12 (paket85): maruz (liste) verilirse her gun kapanista hisse payi (1 - nakit / deger) eklenir; NAV DEGISMEZ.
     09.12 (paket99, Asama 2 P5): red (liste) verilirse kapasite/sinir yuzunden YAPILAMAYAN girisler nedenleriyle eklenir; NAV DEGISMEZ."""
@@ -197,6 +197,8 @@ def p2(alarm, C, O, takvim, gf, bas, son, sektor, sadece_al=False, maruz=None, r
         nav.append(deger)
         if maruz is not None:
             maruz.append(1 - nakit / deger if deger else 0.0)
+        if tutulan is not None:                  # 17.12 (paket160): 2x2 deneyi icin kapanista tutulan hisseler; NAV DEGISMEZ
+            tutulan.append(sorted(poz))
         nakit *= 1 + gf.iat[i]
         # 4) bugunun alarmlari -> yarinin acilisi
         for sembol, sinyal in gune.get(str(takvim[i].date()), ()):
@@ -478,8 +480,15 @@ def calistir(xu, C, O, alarm, kararlar, sektor, bas_tarih, son_tarih=None, plase
         kt_tablo = p2_karar_tablosu.tablo(_s.modules[__name__], alarm, C, O, xu, takvim, gf, bas, son, sektor)
     except Exception as e:           # noqa: BLE001
         kt_tablo = {"hata": f"{type(e).__name__}: {str(e)[:160]}"}
+    iki = None
+    try:                             # 17.12 (paket160): 2x2 secim/zamanlama deneyi (ON_KAYIT_2X2)
+        import sys as _s
+        import p2_2x2
+        iki = p2_2x2.tablo(_s.modules[__name__], alarm, C, O, xu, takvim, gf, bas, son, sektor)
+    except Exception as e:           # noqa: BLE001
+        iki = {"hata": f"{type(e).__name__}: {str(e)[:160]}"}
     return {"hedef_vol": round(hedef, 4), "navs": navs, "islemler": islemler, "plasebo": pl, "ayristirma": ayr, "kapasite": kapasite,
-            "karar_tablosu": kt_tablo,
+            "karar_tablosu": kt_tablo, "iki_iki": iki,
             "olcu": {k: olcu(v, islem=islemler.get(k)) for k, v in navs.items()}}
 
 
@@ -506,7 +515,7 @@ def main():
                                     eksik=sm.eksik_orani(C))
     A = calistir(xu, C, O, alarm, kararlar, sektor, ASAMA_A_BAS, kt, ayristir=True)
     sonuc["asama_A"] = {"bas": ASAMA_A_BAS, "son": kt, "hedef_vol": A and A["hedef_vol"], "olcu": A and A["olcu"],
-                        "plasebo": A and A["plasebo"], "karar_tablosu": A and A.get("karar_tablosu"),
+                        "plasebo": A and A["plasebo"], "karar_tablosu": A and A.get("karar_tablosu"), "iki_iki": A and A.get("iki_iki"),
                         "not": "Betimleyici; hukum verilmez (alarm karnesi bu donemi gordu)."}
     B = None
     ek = []
@@ -531,6 +540,7 @@ def main():
                      secimler=secimler, ek=ek, ayristir=True)
     if B:
         sonuc["asama_B"] = {"olcu": B["olcu"], "plasebo": B["plasebo"], "kapasite": B.get("kapasite"), "karar_tablosu": B.get("karar_tablosu"),
+                            "iki_iki": B.get("iki_iki"),
                             "hukum": {k: hukum(B["navs"][k], B["navs"]["P1"], B["plasebo"].get(k), None if k[:2] in ("P3", "P5", "P6", "P7", "P8") else len(B["islemler"][k]), kol=k) for k in ("P2a", "P2b", "P3", "P3_E100", "P5", "P6", "P7", "P8") if k in B["navs"]}}
         pd.DataFrame(B["navs"]).to_csv(f"{CIKTI}/nav.csv")
         pd.concat([v.assign(portfoy=k) for k, v in B["islemler"].items() if len(v)] or [pd.DataFrame()]).to_csv(
@@ -577,6 +587,12 @@ def main():
             L += p2_karar_tablosu.md(kt_x, gecmis=X is A)
         elif kt_x:
             L += [f"- Karar tablosu hesaplanamadi: {kt_x['hata']}", ""]
+        ii = X.get("iki_iki")                   # 17.12 (paket160)
+        if ii and "hata" not in ii:
+            import p2_2x2
+            L += p2_2x2.md(ii, gecmis=X is A)
+        elif ii:
+            L += [f"- 2x2 tablosu hesaplanamadi: {ii['hata']}", ""]
     if B:
         L += ["## Hukum (Asama B)", ""] + [f"- {k}: **{v['hukum']}** {json.dumps({x: y for x, y in v.items() if x != 'hukum'}, ensure_ascii=False)}"
                                           for k, v in sonuc["asama_B"]["hukum"].items()]

@@ -54,6 +54,7 @@ aileler:
   - {id: ARDISIK_EK2, on_kayit: ON_KAYIT_ARDISIK_EK2.md, deneme: 0, bekleyen: 0, not: "TASLAK 16.12. Yeni soru degil: aday tablosu esiklerinin sifir-etki simulasyonuyla kalibrasyonu (x1,701)."}
   - {id: H2_ILERI, on_kayit: ON_KAYIT_H2_ILERI.md, bekleyen: 1, not: "TASLAK. H2 (kapanis girisi avantaji) ileri donem teyidi; 28.10.2026 -> 60. islem gunu (21.01.2027). 1 deneme; data/h2_ileri/deneme_kaydi.json."}
   - {id: ADAY_TABLOSU, on_kayit: ON_KAYIT_ADAY_TABLOSU.md, bekleyen: 1, not: "TASLAK. Gunluk aday tablosu golge olcum (dis kurul 11.12). Yalniz ileri; 60 olculen gun. 1 deneme; data/aday_tablosu/deneme_kaydi.json."}
+  - {id: IKI_IKI, on_kayit: ON_KAYIT_2X2.md, deneme: 0, bekleyen: 2, not: "TASLAK 17.12. P2a 2x2: C-A secim ve B-A zamanlama (Bonferroni, NW t >= 1,96); w = 0,226; tek bakis 120. seans."}
   - {id: YAKALAMA, on_kayit: ON_KAYIT_YAKALAMA.md, deneme: 0, bekleyen: 3, not: "TASLAK 16.12. Getiri ayristirmasi R = piyasa + secim + zamanlama; ADAY (esas), P2a, P2b ayri hukum; yalniz ileri, tek bakis (60/40/40 olgun olay)."}
   - {id: YAKALAMA_EK1, on_kayit: ON_KAYIT_YAKALAMA_EK1.md, deneme: 0, bekleyen: 0, not: "TASLAK 16.12. Yeni soru degil: yakalama olcum duzeltmeleri (ayni fiyat kaynagi/maliyet, ortak yayin kaydi, gun bloklu plasebo, ilk N olay)."}
   - {id: FON_KALICILIK, on_kayit: ON_KAYIT_FON_KALICILIK.md, deneme: 0, bekleyen: 1, not: "TASLAK 16.12. TEFAS aktif BIST hisse fonlarinda 6 ay ust/alt ucte bir -> sonraki 3 ay; yalniz ileri, 9 olusum, tek bakis."}
