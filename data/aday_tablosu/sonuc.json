@@ -1,7 +1,7 @@
 {
  "ozet": {
-  "uretim_utc": "2026-12-16T23:30",
-  "kayit_gunu": 4,
+  "uretim_utc": "2026-12-17T17:37",
+  "kayit_gunu": 5,
   "veri_eksik_gunu": 0,
   "temiz_bos_liste_gunu": 0,
   "olculen_gun": 0,
@@ -17,12 +17,12 @@
   "tekrar_orani": null,
   "kombinasyon": {},
   "gun_sayaci": {
-   "adayli": 4,
+   "adayli": 5,
    "olgun": 0,
    "olculemeyen": 0,
    "gec_yayin": 0,
    "yayin_commit": 4,
-   "yayin_uretim": 0
+   "yayin_uretim": 1
   },
   "ardisik": {
    "test": "ADAY_TABLOSU",
@@ -37,7 +37,33 @@
    "kol": null,
    "resmi_bakislar": 0,
    "yeni_kayit": []
+  },
+  "ardisik_takvim": {
+   "test": "ADAY_TAKVIM",
+   "n": 0,
+   "N": 250,
+   "birim": "aktif gun",
+   "onayli": true,
+   "z": null,
+   "sonraki_bakis_n": 83,
+   "sonraki_esik": 3.697,
+   "durum": "VERI_YOK",
+   "kol": null,
+   "resmi_bakislar": 0,
+   "yeni_kayit": [],
+   "etiket": "DUSUK GUC (1 puanda ~%22; KENAR_YOK = olculemedi)",
+   "eski_olcum_hukmu_bilgi": "BEKLIYOR"
   }
  },
- "olcum": []
+ "olcum": [],
+ "takvim": {
+  "aktif_gun": 0,
+  "kesinlesmemis_gun": 0,
+  "ort_gunluk_pct": null,
+  "nw_t_lag5": null,
+  "ilk_gun": null,
+  "son_gun": null,
+  "seri": [],
+  "plasebo_p": null
+ }
 }
