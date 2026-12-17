@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2026-12-17T20:45:51.689711+00:00",
- "uretim_tr": "2026-12-17 23:45",
+ "uretim_utc": "2026-12-17T22:45:56.562965+00:00",
+ "uretim_tr": "2026-12-18 01:45",
  "pencere_gun": 7,
  "not": "Salt veri toplama; tavsiye degildir. Brifing bu dosyayi kurum_kumesi.json ile birlikte okur. Durumu OK olmayan kaynak icin 'yok' denmez.",
  "kaynaklar": [
@@ -10,19 +10,13 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-16",
-   "kontrol_tr": "2026-12-17 23:45",
+   "kontrol_tr": "2026-12-18 01:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-16",
      "baslik": "Bülten No : 2026/91 Yayımlanma : 16 Aralık 2026 Çarşamba",
      "url": "https://spk.gov.tr/data/6b21b2748f95db085cb3c92e/2026-91.pdf",
      "bulten_no": "2026/91"
-    },
-    {
-     "tarih": "2026-12-10",
-     "baslik": "Bülten No : 2026/90 Yayımlanma : 10 Aralık 2026 Perşembe",
-     "url": "https://spk.gov.tr/data/6b1ae1258f95db15987e3afa/2026-90.pdf",
-     "bulten_no": "2026/90"
     }
    ],
    "son_bulten_ozet": {
@@ -73,45 +67,6 @@
      "not": "Sayimlar metinde gecen ifadelerdir; karar ayrintisi icin PDF okunmalidir. Bultende adi gecmek ilgili sirket hakkinda hukum degildir.",
      "tarih": "2026-12-16",
      "pdf": "https://spk.gov.tr/data/6b21b2748f95db085cb3c92e/2026-91.pdf"
-    },
-    "2026/90": {
-     "durum": "OK",
-     "bulten_no": "2026/90",
-     "sayfa_karakter": 1774,
-     "sayfa_sayisi": 1,
-     "metin_yetersiz": false,
-     "karar_turleri": {
-      "islem_yasagi": 2,
-      "tedbir": 3,
-      "suc_duyurusu": 1,
-      "idari_para_cezasi": 1
-     },
-     "karar_kodlari": {
-      "islem_yasagi+tedbir": [
-       "EGEGY"
-      ]
-     },
-     "bist100_gecen": [],
-     "gecen_kodlar": [
-      "EGEGY"
-     ],
-     "pay_satis_kodlari": [],
-     "kod_gerekce": {
-      "EGEGY": {
-       "gerekce": [
-        "islem_bazli_manipulasyon"
-       ],
-       "sure_ay": 6,
-       "maddeler": [
-        "104",
-        "107/1",
-        "128/1-a"
-       ]
-      }
-     },
-     "not": "Sayimlar metinde gecen ifadelerdir; karar ayrintisi icin PDF okunmalidir. Bultende adi gecmek ilgili sirket hakkinda hukum degildir.",
-     "tarih": "2026-12-10",
-     "pdf": "https://spk.gov.tr/data/6b1ae1258f95db15987e3afa/2026-90.pdf"
     }
    }
   },
@@ -121,7 +76,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-14",
-   "kontrol_tr": "2026-12-17 23:45",
+   "kontrol_tr": "2026-12-18 01:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-14",
@@ -205,7 +160,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-07",
-   "kontrol_tr": "2026-12-17 23:45",
+   "kontrol_tr": "2026-12-18 01:45",
    "son_7_gun": []
   },
   {
@@ -214,7 +169,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-16",
-   "kontrol_tr": "2026-12-17 23:45",
+   "kontrol_tr": "2026-12-18 01:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-16",
@@ -699,127 +654,6 @@
     "ilgili": "BUCIM, ONCSM, OZSUB, TGSAS",
     "kritik": false,
     "url": "https://www.kap.org.tr/tr/Bildirim/1710206"
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 20:59:47",
-    "kurum": "KAMUYU AYDINLATMA PLATFORMU",
-    "konu": "Sermaye Piyasası Kurulu Tedbir Kararı",
-    "ozet": "Sermaye Piyasası Kurulu Tedbir Kararı",
-    "kod": "",
-    "ilgili": "EGEGY",
-    "kritik": true,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1710189"
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 20:34:45",
-    "kurum": "SERMAYE PİYASASI KURULU",
-    "konu": "SPK Bülteni",
-    "ozet": "SPK BÜLTENİ",
-    "kod": "",
-    "ilgili": "",
-    "kritik": false,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1710186"
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 18:23:17",
-    "kurum": "BORSA İSTANBUL A.Ş.",
-    "konu": "BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu",
-    "ozet": "Pay Piyasasında Volatilite Bazlı Tedbir Sistemi",
-    "kod": "",
-    "ilgili": "FZLGY",
-    "kritik": true,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1710130"
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 17:39:50",
-    "kurum": "BORSA İSTANBUL A.Ş.",
-    "konu": "İşlem İptali",
-    "ozet": "BAP İşlem İptali",
-    "kod": "",
-    "ilgili": "",
-    "kritik": true,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1710065"
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 17:32:44",
-    "kurum": "MERKEZİ KAYIT KURULUŞU A.Ş.",
-    "konu": "Merkezi Kayıt Kuruluşu A.Ş. Duyurusu",
-    "ozet": "Gerçekleşmeyen İtfa/Kupon/Getiri Ödemesi",
-    "kod": "",
-    "ilgili": "BLSMD",
-    "kritik": false,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1710055"
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 16:51:52",
-    "kurum": "MERKEZİ KAYIT KURULUŞU A.Ş.",
-    "konu": "Borsada İşlem Gören Tipe Dönüşüm Duyurusu",
-    "ozet": "DÖNÜŞÜM",
-    "kod": "",
-    "ilgili": "AYES, BERA, MERIT, YBTAS",
-    "kritik": false,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1709998"
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 09:32:59",
-    "kurum": "KAMUYU AYDINLATMA PLATFORMU",
-    "konu": "Finansal Rapor Ek Süre Taleplerine İlişkin SPK Değerlendirmesi",
-    "ozet": "Finansal Rapor Ek Süre Taleplerine İlişkin SPK Değerlendirmesi",
-    "kod": "",
-    "ilgili": "TEHOL",
-    "kritik": false,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1709635"
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 09:21:12",
-    "kurum": "BORSA İSTANBUL A.Ş.",
-    "konu": "BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu",
-    "ozet": "Yeni Açılan Yeni Pay Alma Hakkı",
-    "kod": "",
-    "ilgili": "BUCIM",
-    "kritik": false,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1709631"
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 09:18:46",
-    "kurum": "BORSA İSTANBUL A.Ş.",
-    "konu": "BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu",
-    "ozet": "Hak Kullanımı",
-    "kod": "",
-    "ilgili": "BUCIM, ONCSM, PSDTC",
-    "kritik": false,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1709629"
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 09:14:21",
-    "kurum": "KAMUYU AYDINLATMA PLATFORMU",
-    "konu": "Kamuyu Aydınlatma Platformu Duyurusu",
-    "ozet": "Yatırım Fonlarına İlişkin Rehberin 9.8. maddesi gereğince yapılan açıklama",
-    "kod": "",
-    "ilgili": "AN1, BBS, BSD, DAP, FPK, GKF, LKT, LTL, NSH, NZT, PIP, PIS, RGH, UP2, ZTV",
-    "kritik": false,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1709626"
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 09:14:09",
-    "kurum": "KAMUYU AYDINLATMA PLATFORMU",
-    "konu": "Kamuyu Aydınlatma Platformu Duyurusu",
-    "ozet": "Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama",
-    "kod": "",
-    "ilgili": "OZSUB",
-    "kritik": false,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1709625"
    }
   ],
   "portfoy_sirketleri": [
@@ -901,81 +735,15 @@
     "ilgili": "",
     "kritik": true,
     "url": "https://www.kap.org.tr/tr/Bildirim/1711313"
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 19:41:22",
-    "kurum": "VERUSATURK GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
-    "konu": "Özel Durum Açıklaması (Genel)",
-    "ozet": "Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi",
-    "kod": "VERTU",
-    "ilgili": "",
-    "kritik": true,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1710177"
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 19:40:53",
-    "kurum": "VERUSA HOLDİNG A.Ş.",
-    "konu": "Özel Durum Açıklaması (Genel)",
-    "ozet": "Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi",
-    "kod": "VERUS",
-    "ilgili": "",
-    "kritik": true,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1710175"
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 19:38:36",
-    "kurum": "PAMEL YENİLENEBİLİR ELEKTRİK ÜRETİM A.Ş.",
-    "konu": "Özel Durum Açıklaması (Genel)",
-    "ozet": "Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi",
-    "kod": "PAMEL",
-    "ilgili": "",
-    "kritik": true,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1710173"
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 19:38:05",
-    "kurum": "INVESTCO HOLDİNG A.Ş.",
-    "konu": "Özel Durum Açıklaması (Genel)",
-    "ozet": "Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi",
-    "kod": "INVES",
-    "ilgili": "",
-    "kritik": true,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1710171"
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 19:37:33",
-    "kurum": "İNNOSA TEKNOLOJİ A.Ş.",
-    "konu": "Özel Durum Açıklaması (Genel)",
-    "ozet": "Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi",
-    "kod": "INTEK",
-    "ilgili": "",
-    "kritik": true,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1710169"
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 19:37:00",
-    "kurum": "ACISELSAN ACIPAYAM SELÜLOZ SANAYİ VE TİCARET A.Ş.",
-    "konu": "Özel Durum Açıklaması (Genel)",
-    "ozet": "Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi",
-    "kod": "ACSEL",
-    "ilgili": "",
-    "kritik": true,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1710167"
    }
   ],
   "rutin_sayim": {
-   "Pay Alım Satım Bildirimi": 104,
-   "Takasbank Ödünç Pay Piyasası Günlük Bülten": 5,
-   "Borçlanma Araçlarının / Kira Sertifikalarının İşlem Görmeye Başlaması": 5,
-   "Borçlanma Araçları, Yatırım Fonları ve Varant İtfa/Kupon/Getiri/ Nakdi Uzlaşı Ödeme İşlemleri": 5,
-   "Hak Kullanımı": 5,
-   "Takasbank Para Piyasası Günlük Bülten": 5,
+   "Pay Alım Satım Bildirimi": 82,
+   "Takasbank Ödünç Pay Piyasası Günlük Bülten": 4,
+   "Borçlanma Araçlarının / Kira Sertifikalarının İşlem Görmeye Başlaması": 4,
+   "Borçlanma Araçları, Yatırım Fonları ve Varant İtfa/Kupon/Getiri/ Nakdi Uzlaşı Ödeme İşlemleri": 4,
+   "Hak Kullanımı": 4,
+   "Takasbank Para Piyasası Günlük Bülten": 4,
    "Varantların veya Sertifikaların İşlem Görmeye Başlaması": 2,
    "Pay Mali Hak Kullanım İşlemi - Nakit Ödeme": 1
   }
@@ -1179,144 +947,16 @@
     "eslesen": [
      "GUNDG"
     ]
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 19:41:22",
-    "kurum": "VERUSATURK GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
-    "konu": "Özel Durum Açıklaması (Genel)",
-    "ozet": "Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi",
-    "kod": "VERTU",
-    "ilgili": "",
-    "kritik": true,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1710177",
-    "eslesen": [
-     "kayyım"
-    ]
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 19:40:53",
-    "kurum": "VERUSA HOLDİNG A.Ş.",
-    "konu": "Özel Durum Açıklaması (Genel)",
-    "ozet": "Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi",
-    "kod": "VERUS",
-    "ilgili": "",
-    "kritik": true,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1710175",
-    "eslesen": [
-     "kayyım"
-    ]
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 19:38:36",
-    "kurum": "PAMEL YENİLENEBİLİR ELEKTRİK ÜRETİM A.Ş.",
-    "konu": "Özel Durum Açıklaması (Genel)",
-    "ozet": "Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi",
-    "kod": "PAMEL",
-    "ilgili": "",
-    "kritik": true,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1710173",
-    "eslesen": [
-     "kayyım"
-    ]
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 19:38:05",
-    "kurum": "INVESTCO HOLDİNG A.Ş.",
-    "konu": "Özel Durum Açıklaması (Genel)",
-    "ozet": "Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi",
-    "kod": "INVES",
-    "ilgili": "",
-    "kritik": true,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1710171",
-    "eslesen": [
-     "kayyım"
-    ]
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 19:37:33",
-    "kurum": "İNNOSA TEKNOLOJİ A.Ş.",
-    "konu": "Özel Durum Açıklaması (Genel)",
-    "ozet": "Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi",
-    "kod": "INTEK",
-    "ilgili": "",
-    "kritik": true,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1710169",
-    "eslesen": [
-     "kayyım"
-    ]
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 19:37:00",
-    "kurum": "ACISELSAN ACIPAYAM SELÜLOZ SANAYİ VE TİCARET A.Ş.",
-    "konu": "Özel Durum Açıklaması (Genel)",
-    "ozet": "Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi",
-    "kod": "ACSEL",
-    "ilgili": "",
-    "kritik": true,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1710167",
-    "eslesen": [
-     "kayyım"
-    ]
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 19:17:35",
-    "kurum": "BİRLEŞİK İPOTEK FİNANSMANI A.Ş.",
-    "konu": "Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)",
-    "ozet": "TMKŞ Fair Finansman İkinci Varlık Finansmanı Fonu VDMK Kupon Oranı Bildirimi",
-    "kod": "TMKS",
-    "ilgili": "FAIRF",
-    "kritik": false,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1710162",
-    "eslesen": [
-     "Fair Finansman"
-    ]
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 19:14:58",
-    "kurum": "ANEL ELEKTRİK PROJE TAAHHÜT VE TİCARET A.Ş.",
-    "konu": "TTK'nın 376. Maddesi Kapsamında Yapılan İşlemler",
-    "ozet": "TTK 376 Bilançosu hakkında",
-    "kod": "ANELE",
-    "ilgili": "",
-    "kritik": false,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1710159",
-    "eslesen": [
-     "ANELE"
-    ]
-   },
-   {
-    "gun": "2026-12-10",
-    "zaman": "10.12.2026 09:32:59",
-    "kurum": "KAMUYU AYDINLATMA PLATFORMU",
-    "konu": "Finansal Rapor Ek Süre Taleplerine İlişkin SPK Değerlendirmesi",
-    "ozet": "Finansal Rapor Ek Süre Taleplerine İlişkin SPK Değerlendirmesi",
-    "kod": "",
-    "ilgili": "TEHOL",
-    "kritik": false,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1709635",
-    "eslesen": [
-     "TEHOL"
-    ]
    }
   ],
   "devre_kesici_sayim": {
    "ANELE": {
-    "2026-12-10": 17,
     "2026-12-14": 6,
     "2026-12-15": 1,
     "2026-12-16": 2,
     "2026-12-17": 1
    },
    "DSTKF": {
-    "2026-12-10": 7,
     "2026-12-11": 5,
     "2026-12-14": 2,
     "2026-12-15": 6,
@@ -1324,41 +964,35 @@
     "2026-12-17": 1
    },
    "IEYHO": {
-    "2026-12-10": 3,
     "2026-12-11": 1,
     "2026-12-14": 1,
     "2026-12-15": 6,
     "2026-12-16": 2
    },
    "KTLEV": {
-    "2026-12-10": 8,
     "2026-12-11": 4,
     "2026-12-15": 2,
     "2026-12-16": 1,
     "2026-12-17": 2
    },
    "ODINE": {
-    "2026-12-10": 6,
     "2026-12-11": 6,
     "2026-12-14": 2,
     "2026-12-15": 2,
     "2026-12-16": 1
    },
    "OZATD": {
-    "2026-12-10": 4,
     "2026-12-14": 1,
     "2026-12-15": 1,
     "2026-12-17": 1
    },
    "SELEC": {
-    "2026-12-10": 1,
     "2026-12-11": 1,
     "2026-12-14": 1,
     "2026-12-15": 1,
     "2026-12-17": 1
    },
    "TEHOL": {
-    "2026-12-10": 3,
     "2026-12-16": 22,
     "2026-12-17": 5
    },
@@ -1372,22 +1006,6 @@
   "durum": "OK",
   "dosya_guncelleme": "2026-12-14 (paket129; kurul W50 takvim onerisi + K8 duzeltme notu)",
   "olaylar": [
-   {
-    "tarih": "2026-12-16",
-    "saat_tr": "10:00",
-    "olay": "TCMB Konut Fiyat Endeksi (Kasim)",
-    "teyit": "birincil",
-    "kaynak": "data/tcmb_yayin.json (TCMB takvim API)",
-    "aciklama": "Depo TCMB takvim okuyucusu; tcmb.gov.tr takvim sayfasi 12.12 kurulunda acilamadi."
-   },
-   {
-    "tarih": "2026-12-16",
-    "saat_tr": null,
-    "olay": "Takasbank KYK gerekce alani yururlukte",
-    "teyit": "birincil",
-    "kaynak": "data/kurum_taramasi.json (Takasbank 08.12 duyurusu)",
-    "aciklama": "Kurul W50."
-   },
    {
     "tarih": "2026-12-17",
     "saat_tr": "10:00",

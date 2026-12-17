@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-17 23:45
+# Kurum taramasi - 2026-12-18 01:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -6,17 +6,15 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 | Kaynak | Durum | En son kayit | Son 7 gun |
 |---|---|---|---|
-| [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-16 | 2 |
+| [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-16 | 1 |
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-14 | 2 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 0 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-16 | 3 |
-| KAP arsivi | **OK** | 2026-12-17 | 53 kurum bildirimi |
+| KAP arsivi | **OK** | 2026-12-17 | 42 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
 - 2026-12-16 [Bülten No : 2026/91 Yayımlanma : 16 Aralık 2026 Çarşamba](https://spk.gov.tr/data/6b21b2748f95db085cb3c92e/2026-91.pdf)
-- 2026-12-10 [Bülten No : 2026/90 Yayımlanma : 10 Aralık 2026 Perşembe](https://spk.gov.tr/data/6b1ae1258f95db15987e3afa/2026-90.pdf)
-- Bulten 2026/90 (2026-12-10): karar turleri {'islem_yasagi': 2, 'tedbir': 3, 'suc_duyurusu': 1, 'idari_para_cezasi': 1}; gecen kodlar EGEGY
 - Son bulten 2026/91: karar turleri {'islem_yasagi': 2, 'tedbir': 3, 'suc_duyurusu': 1, 'idari_para_cezasi': 12, 'tasfiye': 1, 'ilke_karari': 6, 'halka_arz_onayi': 1}; gecen kodlar -
 
 ## takasbank (son 7 gun)
@@ -83,12 +81,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 - 15.12.2026 19:57:57 VESTEL ELEKTRONİK SANAYİ VE TİCARET - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1712021) Gruppo Industriale Vesit S.p.A.?nın gönüllü tasfiye sürecinin başlatılması hakkı
 - 14.12.2026 18:18:17 GEZİNOMİ SEYAHAT TURİZM TİCARET A.Ş - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1711313) Bağlı Ortaklığın Tasfiyesi Hakkında
-- 10.12.2026 19:41:22 VERUSATURK GİRİŞİM SERMAYESİ YATIRI - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710177) Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi
-- 10.12.2026 19:40:53 VERUSA HOLDİNG A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710175) Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi
-- 10.12.2026 19:38:36 PAMEL YENİLENEBİLİR ELEKTRİK ÜRETİM - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710173) Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi
-- 10.12.2026 19:38:05 INVESTCO HOLDİNG A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710171) Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi
-- 10.12.2026 19:37:33 İNNOSA TEKNOLOJİ A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710169) Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi
-- 10.12.2026 19:37:00 ACISELSAN ACIPAYAM SELÜLOZ SANAYİ V - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710167) Şirketimiz Hakkında Uygulanan Kayyımlık Tedbirinin Değiştirilmesi
 
 ## Izleme listesi eslesmeleri
 
@@ -106,29 +98,21 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 11.12.2026 14:45:09 GÜNDOĞDU GIDA SÜT ÜRÜNLERİ SANAYİ V - [Şirket Genel Bilgi Formu](https://www.kap.org.tr/tr/Bildirim/1710392) eslesen: GUNDG
 - 11.12.2026 14:44:53 GÜNDOĞDU GIDA SÜT ÜRÜNLERİ SANAYİ V - [Kurumsal Yönetim Bilgi Formu (Güncelleme) - Yönetim Kurulu-2](https://www.kap.org.tr/tr/Bildirim/1710391) eslesen: GUNDG
 - 11.12.2026 14:44:36 GÜNDOĞDU GIDA SÜT ÜRÜNLERİ SANAYİ V - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710390) eslesen: GUNDG
-- 10.12.2026 19:41:22 VERUSATURK GİRİŞİM SERMAYESİ YATIRI - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710177) eslesen: kayyım
-- 10.12.2026 19:40:53 VERUSA HOLDİNG A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710175) eslesen: kayyım
-- 10.12.2026 19:38:36 PAMEL YENİLENEBİLİR ELEKTRİK ÜRETİM - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710173) eslesen: kayyım
-- 10.12.2026 19:38:05 INVESTCO HOLDİNG A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710171) eslesen: kayyım
-- 10.12.2026 19:37:33 İNNOSA TEKNOLOJİ A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710169) eslesen: kayyım
-- 10.12.2026 19:37:00 ACISELSAN ACIPAYAM SELÜLOZ SANAYİ V - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710167) eslesen: kayyım
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
-- ANELE: 12-10: 17, 12-14: 6, 12-15: 1, 12-16: 2, 12-17: 1
-- DSTKF: 12-10: 7, 12-11: 5, 12-14: 2, 12-15: 6, 12-16: 2, 12-17: 1
-- IEYHO: 12-10: 3, 12-11: 1, 12-14: 1, 12-15: 6, 12-16: 2
-- KTLEV: 12-10: 8, 12-11: 4, 12-15: 2, 12-16: 1, 12-17: 2
-- ODINE: 12-10: 6, 12-11: 6, 12-14: 2, 12-15: 2, 12-16: 1
-- OZATD: 12-10: 4, 12-14: 1, 12-15: 1, 12-17: 1
-- SELEC: 12-10: 1, 12-11: 1, 12-14: 1, 12-15: 1, 12-17: 1
-- TEHOL: 12-10: 3, 12-16: 22, 12-17: 5
+- ANELE: 12-14: 6, 12-15: 1, 12-16: 2, 12-17: 1
+- DSTKF: 12-11: 5, 12-14: 2, 12-15: 6, 12-16: 2, 12-17: 1
+- IEYHO: 12-11: 1, 12-14: 1, 12-15: 6, 12-16: 2
+- KTLEV: 12-11: 4, 12-15: 2, 12-16: 1, 12-17: 2
+- ODINE: 12-11: 6, 12-14: 2, 12-15: 2, 12-16: 1
+- OZATD: 12-14: 1, 12-15: 1, 12-17: 1
+- SELEC: 12-11: 1, 12-14: 1, 12-15: 1, 12-17: 1
+- TEHOL: 12-16: 22, 12-17: 5
 - VSNMD: 12-14: 1
 
 ## Takvim (bugun-1 .. +14 gun)
 
-- 2026-12-16 10:00 TCMB Konut Fiyat Endeksi (Kasim) (teyitli)
-- 2026-12-16 saat ? Takasbank KYK gerekce alani yururlukte (teyitli)
 - 2026-12-17 10:00 TCMB kisa vadeli dis borc (Ekim) (teyitli)
 - 2026-12-17 14:30 TCMB haftalik para-banka istatistikleri ve uluslararasi rezervler (teyitli)
 - 2026-12-17 16:30 ABD Philadelphia Fed imalat endeksi (Aralik) (teyitli)
