@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-17 11:45
+# Kurum taramasi - 2026-12-17 13:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -92,6 +92,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Izleme listesi eslesmeleri
 
+- 17.12.2026 09:57:46 IŞIKLAR ENERJİ VE YAPI HOLDİNG A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1712886) eslesen: IEYHO
 - 16.12.2026 18:17:27 TUKAŞ GIDA SANAYİ VE TİCARET A.Ş. - [Payların Geri Alınmasına İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1712678) eslesen: TUKAS
 - 16.12.2026 18:14:38 GÜNDOĞDU GIDA SÜT ÜRÜNLERİ SANAYİ V - [Şirket Genel Bilgi Formu](https://www.kap.org.tr/tr/Bildirim/1712668) eslesen: GUNDG
 - 16.12.2026 18:14:01 GÜNDOĞDU GIDA SÜT ÜRÜNLERİ SANAYİ V - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1712666) eslesen: GUNDG
@@ -111,18 +112,17 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 10.12.2026 19:38:05 INVESTCO HOLDİNG A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710171) eslesen: kayyım
 - 10.12.2026 19:37:33 İNNOSA TEKNOLOJİ A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710169) eslesen: kayyım
 - 10.12.2026 19:37:00 ACISELSAN ACIPAYAM SELÜLOZ SANAYİ V - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1710167) eslesen: kayyım
-- 10.12.2026 19:17:35 BİRLEŞİK İPOTEK FİNANSMANI A.Ş. - [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)](https://www.kap.org.tr/tr/Bildirim/1710162) eslesen: Fair Finansman
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
-- ANELE: 12-10: 17, 12-14: 6, 12-15: 1, 12-16: 2
-- DSTKF: 12-10: 7, 12-11: 5, 12-14: 2, 12-15: 6, 12-16: 2
+- ANELE: 12-10: 17, 12-14: 6, 12-15: 1, 12-16: 2, 12-17: 1
+- DSTKF: 12-10: 7, 12-11: 5, 12-14: 2, 12-15: 6, 12-16: 2, 12-17: 1
 - IEYHO: 12-10: 3, 12-11: 1, 12-14: 1, 12-15: 6, 12-16: 2
-- KTLEV: 12-10: 8, 12-11: 4, 12-15: 2, 12-16: 1
+- KTLEV: 12-10: 8, 12-11: 4, 12-15: 2, 12-16: 1, 12-17: 2
 - ODINE: 12-10: 6, 12-11: 6, 12-14: 2, 12-15: 2, 12-16: 1
-- OZATD: 12-10: 4, 12-14: 1, 12-15: 1
-- SELEC: 12-10: 1, 12-11: 1, 12-14: 1, 12-15: 1
-- TEHOL: 12-10: 3, 12-16: 22
+- OZATD: 12-10: 4, 12-14: 1, 12-15: 1, 12-17: 1
+- SELEC: 12-10: 1, 12-11: 1, 12-14: 1, 12-15: 1, 12-17: 1
+- TEHOL: 12-10: 3, 12-16: 22, 12-17: 5
 - VSNMD: 12-14: 1
 
 ## Takvim (bugun-1 .. +14 gun)
