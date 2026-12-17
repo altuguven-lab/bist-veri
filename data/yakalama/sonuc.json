@@ -1,0 +1,105 @@
+{
+ "uretim_utc": "2026-12-17T00:21",
+ "on_kayit": "2026-12-16",
+ "ozet": {
+  "ADAY": {
+   "olay": 0,
+   "bekleyen": 12,
+   "hukum": "VERI_YOK"
+  },
+  "P2a": {
+   "olay": 0,
+   "bekleyen": 2,
+   "hukum": "VERI_YOK"
+  },
+  "P2b": {
+   "olay": 0,
+   "bekleyen": 2,
+   "hukum": "VERI_YOK"
+  }
+ },
+ "olaylar": {
+  "ADAY": [
+   {
+    "olgun": false,
+    "kod": "TOASO",
+    "kayit_gunu": "2026-12-11"
+   },
+   {
+    "olgun": false,
+    "kod": "TKFEN",
+    "kayit_gunu": "2026-12-11"
+   },
+   {
+    "olgun": false,
+    "kod": "GUBRF",
+    "kayit_gunu": "2026-12-11"
+   },
+   {
+    "olgun": false,
+    "kod": "BIMAS",
+    "kayit_gunu": "2026-12-14"
+   },
+   {
+    "olgun": false,
+    "kod": "TOASO",
+    "kayit_gunu": "2026-12-14"
+   },
+   {
+    "olgun": false,
+    "kod": "CCOLA",
+    "kayit_gunu": "2026-12-14"
+   },
+   {
+    "olgun": false,
+    "kod": "DOHOL",
+    "kayit_gunu": "2026-12-15"
+   },
+   {
+    "olgun": false,
+    "kod": "CCOLA",
+    "kayit_gunu": "2026-12-15"
+   },
+   {
+    "olgun": false,
+    "kod": "ALARK",
+    "kayit_gunu": "2026-12-15"
+   },
+   {
+    "olgun": false,
+    "kod": "DOHOL",
+    "kayit_gunu": "2026-12-16"
+   },
+   {
+    "olgun": false,
+    "kod": "THYAO",
+    "kayit_gunu": "2026-12-16"
+   },
+   {
+    "olgun": false,
+    "kod": "ALARK",
+    "kayit_gunu": "2026-12-16"
+   }
+  ],
+  "P2a": [
+   {
+    "olgun": false,
+    "sinyal": "P2_ADAY"
+   },
+   {
+    "olgun": false,
+    "sinyal": "P3_SKOR_AL"
+   }
+  ],
+  "P2b": [
+   {
+    "olgun": false,
+    "sinyal": "P2_ADAY"
+   },
+   {
+    "olgun": false,
+    "sinyal": "P3_SKOR_AL"
+   }
+  ]
+ }
+}
