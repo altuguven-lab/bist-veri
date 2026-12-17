@@ -13,6 +13,12 @@ Gozlem amaclidir, tavsiye degildir.
      doner; maliyet = tek yon x islem goren tutar. Getiriler kapanistan kapanisa (C fiyatlari, duzeltilmemis).
 Karsitlar (gunluk getiri farklari; toplam ve NW t, gecikme 10):
   B - A zamanlama (pasif sepette dinamik pay) | C - A secim (sabit payda) | D - B secim (dinamik payda) | D - B - C + A etkilesim.
+
+paket170 (17.12; dis degerlendirme 17.12, BILGI - on kayitli hukmu degistirmez):
+  A' (kontrol kolu): A ile ayni (w XU030 + nakit) ama C'nin dengelendigi GUNLERIN AYNISINDA w'ya dengelenir. C - A' farki, C - A'dan
+     dengeleme sikligi ve maruziyet kaymasi etkisini ayirir (kalan fark hisse secimi + fiyat zamanlamasi).
+  Iki olcek yan yana: gunluk farklarin toplami (karsitlarin NW t'si bununla) ve bilesik portfoy getirisi farki (toplam % farki).
+  Kalan bilinen fark: D (P2a motoru) acilista islem yapar; A, A', B, C kapanistan kapanisa hesaplanir.
 """
 import numpy as np
 import pandas as pd
@@ -26,13 +32,14 @@ def _r(seri, i):
     return float(b / a - 1) if np.isfinite(a) and np.isfinite(b) and a > 0 else 0.0
 
 
-def sabit_pasif(xu_close, gf, bas, son, w=W, yon=0.0):
-    """A: w XU030 + (1-w) nakit; ayin ilk islem gununde (onceki kapanista) w'ya dengeleme."""
+def sabit_pasif(xu_close, gf, bas, son, w=W, yon=0.0, dengele_gunleri=None):
+    """A: w XU030 + (1-w) nakit; ayin ilk islem gununde (onceki kapanista) w'ya dengeleme.
+    paket170: dengele_gunleri (gun indeksleri kumesi) verilirse yalniz o gunlerde dengelenir (A' kontrol kolu)."""
     takvim = xu_close.index
     h, n = w, 1 - w
     nav = [1.0]
     for i in range(bas + 1, son + 1):
-        if takvim[i].month != takvim[i - 1].month:
+        if (i in dengele_gunleri) if dengele_gunleri is not None else (takvim[i].month != takvim[i - 1].month):
             top = h + n
             top -= yon * abs(w * top - h)
             h, n = w * top, (1 - w) * top
@@ -42,8 +49,9 @@ def sabit_pasif(xu_close, gf, bas, son, w=W, yon=0.0):
     return np.array(nav)
 
 
-def sabit_secim(C, xu_close, gf, tutulan, bas, son, w=W, yon=0.0):
-    """C: hisse dilimi P2a'nin onceki kapanista tuttugu sepette esit agirlik (bossa XU030). Donus: (nav, xu_dolgu_gun, dengeleme_sayisi)."""
+def sabit_secim(C, xu_close, gf, tutulan, bas, son, w=W, yon=0.0, gunler_out=None):
+    """C: hisse dilimi P2a'nin onceki kapanista tuttugu sepette esit agirlik (bossa XU030). Donus: (nav, xu_dolgu_gun, dengeleme_sayisi).
+    paket170: gunler_out (kume) verilirse dengeleme gun indeksleri eklenir (A' icin)."""
     takvim = xu_close.index
     dilim = {}                      # varlik -> deger ("_XU" = XU030 dolgusu)
     n = 1.0 - w
@@ -63,6 +71,8 @@ def sabit_secim(C, xu_close, gf, tutulan, bas, son, w=W, yon=0.0):
             n = (1 - w) * top
             onceki = hedef
             dengeleme += 1
+            if gunler_out is not None:
+                gunler_out.add(i)
         if hedef == ("_XU",):
             dolgu += 1
         for a in dilim:
@@ -95,21 +105,30 @@ def tablo(pk, alarm, C, O, xu, takvim, gf, bas, son, sektor, w=W):
     xc = xu["Close"].reindex(takvim)
     A = sabit_pasif(xc, gf, bas, son, w, yon)
     B = p2_ayristirma.esit_maruziyet(xc, gf, list(maruz), bas, son, yon)
-    Cn, dolgu, deng = sabit_secim(C, xc, gf, tut, bas, son, w, yon)
-    r = {k: np.diff(v) / v[:-1] for k, v in (("A", A), ("B", B), ("C", Cn), ("D", D))}
+    cgun = set()
+    Cn, dolgu, deng = sabit_secim(C, xc, gf, tut, bas, son, w, yon, gunler_out=cgun)
+    Ap = sabit_pasif(xc, gf, bas, son, w, yon, dengele_gunleri=cgun)            # paket170: A' (C ile ayni dengeleme gunleri)
+    r = {k: np.diff(v) / v[:-1] for k, v in (("A", A), ("B", B), ("C", Cn), ("D", D), ("Ap", Ap))}
     kar = {"B-A zamanlama": r["B"] - r["A"], "C-A secim (sabit pay)": r["C"] - r["A"], "D-B secim (dinamik pay)": r["D"] - r["B"],
            "D-B-C+A etkilesim": r["D"] - r["B"] - r["C"] + r["A"]}
     tops = {"A": _top(A), "B": _top(B), "C": _top(Cn), "D": _top(D)}
+    bil = {"B-A zamanlama": tops["B"] - tops["A"], "C-A secim (sabit pay)": tops["C"] - tops["A"],
+           "D-B secim (dinamik pay)": tops["D"] - tops["B"], "D-B-C+A etkilesim": tops["D"] - tops["B"] - tops["C"] + tops["A"]}
     # 17.12 (paket161): C - A maliyetsiz (dengeleme maliyetinin payi ayrilir; bilgi)
     A0 = sabit_pasif(xc, gf, bas, son, w, 0.0)
     C0, _, _ = sabit_secim(C, xc, gf, tut, bas, son, w, 0.0)
     ca0 = np.diff(C0) / C0[:-1] - np.diff(A0) / A0[:-1]
+    cap = r["C"] - r["Ap"]
     return {"seans": son - bas, "w": w, "ort_dinamik_pay": round(float(np.mean(maruz)), 4) if maruz else None,
             "toplam_pct": tops,
-            "karsit": {k: {"toplam_fark_puan": round(float(np.sum(v)) * 100, 3), "nw_t": nw_t(v)} for k, v in kar.items()},
+            "karsit": {k: {"toplam_fark_puan": round(float(np.sum(v)) * 100, 3), "nw_t": nw_t(v), "bilesik_fark_puan": round(bil[k], 3)}
+                       for k, v in kar.items()},
             "C_xu030_dolgu_gun": dolgu, "C_dengeleme": deng,
             "C_A_maliyetsiz": {"toplam_fark_puan": round(float(np.sum(ca0)) * 100, 3), "nw_t": nw_t(ca0),
-                               "C_maliyetsiz_toplam_pct": _top(C0), "A_maliyetsiz_toplam_pct": _top(A0)}}
+                               "C_maliyetsiz_toplam_pct": _top(C0), "A_maliyetsiz_toplam_pct": _top(A0)},
+            "A_ayni_gun": {"Ap_toplam_pct": _top(Ap), "dengeleme": len(cgun), "C_Ap_toplam_fark_puan": round(float(np.sum(cap)) * 100, 3),
+                           "C_Ap_nw_t": nw_t(cap), "C_Ap_bilesik_fark_puan": round(_top(Cn) - _top(Ap), 3),
+                           "A_Ap_bilesik_fark_puan": round(_top(A) - _top(Ap), 3)}}
 
 
 def md(t, gecmis=False):
@@ -119,12 +138,22 @@ def md(t, gecmis=False):
          "| | Sabit pay | Dinamik pay |", "|---|---|---|",
          f"| Pasif XU030 | A %{t['toplam_pct']['A']} | B (P1e) %{t['toplam_pct']['B']} |",
          f"| Sistemin hisseleri | C %{t['toplam_pct']['C']} | D (P2a) %{t['toplam_pct']['D']} |", "",
-         "| Karsit | Toplam fark (puan, gunluk farklarin toplami) | NW t |", "|---|---|---|"]
-    L += [f"| {k} | {v['toplam_fark_puan']} | {v['nw_t']} |" for k, v in t["karsit"].items()]
+         "| Karsit | Gunluk farklarin toplami (puan) | NW t | Bilesik getiri farki (puan) |", "|---|---|---|---|"]
+    L += [f"| {k} | {v['toplam_fark_puan']} | {v['nw_t']} | {v.get('bilesik_fark_puan', '-')} |" for k, v in t["karsit"].items()]
+    ap = t.get("A_ayni_gun")
+    if ap:
+        L += [f"| (bilgi) C-A' (A, C ile ayni gunlerde dengelenir) | {ap['C_Ap_toplam_fark_puan']} | {ap['C_Ap_nw_t']} | {ap['C_Ap_bilesik_fark_puan']} |"]
     m0 = t.get("C_A_maliyetsiz")
     if m0:
-        L += [f"| (bilgi) C-A maliyetsiz | {m0['toplam_fark_puan']} | {m0['nw_t']} |",
+        L += [f"| (bilgi) C-A maliyetsiz | {m0['toplam_fark_puan']} | {m0['nw_t']} | - |",
               "", f"Maliyetsiz: C %{m0['C_maliyetsiz_toplam_pct']}, A %{m0['A_maliyetsiz_toplam_pct']}. "
               "C-A ile maliyetsiz C-A arasindaki fark, C'nin sepet degisimlerindeki dengeleme maliyetidir."]
-    L += ["", "Ana karsitlar C-A (secim) ve B-A (zamanlama); hukum yalniz Asama B'de, 120. seansta (ON_KAYIT_2X2). Gozlem amaclidir.", ""]
+    if ap:
+        L += ["", f"A' kontrol kolu: %{ap['Ap_toplam_pct']} ({ap['dengeleme']} dengeleme; A ayda bir). A - A' bilesik {ap['A_Ap_bilesik_fark_puan']} puan = "
+              "yalniz dengeleme sikligi ve maruziyet kaymasinin etkisi. C-A' farki bu etkiden arindirilmis secim farkidir (bilgi; hukum C-A ile)."]
+    L += ["", "Olcekler: 'gunluk farklarin toplami' karsitlarin NW t testinin olcegidir; 'bilesik getiri farki' iki kolun donem sonu toplam "
+          "getirilerinin farkidir. Ikisi bilesiklesme nedeniyle ayrisabilir. D (P2a) acilista, diger kollar kapanistan kapanisa hesaplanir.",
+          f"w kaynagi: ON_KAYIT_2X2 (onay 17.12.2026), P2a'nin Asama A ortalama hisse payi; alarm arsivi kurtarilmadan onceki surumle "
+          f"(12.12.2026 alarm karnesi, Ekim 97 olay) hesaplandi. Bu tablonun doneminde P2a ortalama payi {t['ort_dinamik_pay']}; on kayit geregi w degismez.",
+          "", "Ana karsitlar C-A (secim) ve B-A (zamanlama); hukum yalniz Asama B'de, 120. seansta (ON_KAYIT_2X2). Gozlem amaclidir.", ""]
     return L

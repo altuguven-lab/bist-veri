@@ -492,6 +492,19 @@ def calistir(xu, C, O, alarm, kararlar, sektor, bas_tarih, son_tarih=None, plase
             "olcu": {k: olcu(v, islem=islemler.get(k)) for k, v in navs.items()}}
 
 
+def alarm_kaynagi(alarm, bas, son):
+    """paket170: alarm arsivinin parmak izi ve donem dagilimi (ayni sonuc hangi veriyle uretildi?)."""
+    import hashlib
+    g = alarm["zaman_utc"].astype(str).str[:10]
+    p = alarm[(g >= str(bas)) & (g <= str(son))]
+    giris = p["sinyal"].isin(GIRIS)
+    return {"dosya": ALARM_CSV, "satir": int(len(alarm)),
+            "sha256": hashlib.sha256(open(ALARM_CSV, "rb").read()).hexdigest()[:16] if os.path.exists(ALARM_CSV) else None,
+            "donem_satir": int(len(p)), "donem_giris": int(giris.sum()), "donem_cikis": int(p["sinyal"].isin(CIKIS).sum()),
+            "aylik": {k: int(v) for k, v in p["zaman_utc"].astype(str).str[:7].value_counts().sort_index().items()},
+            "git_sha": os.environ.get("GITHUB_SHA")}
+
+
 def main():
     from alarm_karne import SEKTOR
     from h_testleri import _cek, evren_oku, panel_kur, sha256
@@ -514,6 +527,12 @@ def main():
     sonuc["meta"] = sm.meta_guvenli(fiyat_paneller=(C, xu[["Close"]]), aile="PORTFOY_KIYAS", evren="32 hisse + XU030",
                                     eksik=sm.eksik_orani(C))
     A = calistir(xu, C, O, alarm, kararlar, sektor, ASAMA_A_BAS, kt, ayristir=True)
+    # 17.12 (paket170; dis degerlendirme): Asama A sonuclarinin hangi alarm arsivi surumunden geldigi ve islem listesi kaydedilir;
+    # sonraki surum farklari (ör. 52 -> 60 islem) islem duzeyinde izlenebilsin.
+    sonuc["alarm_kaynagi"] = alarm_kaynagi(alarm, ASAMA_A_BAS, kt)
+    if A and A.get("islemler"):
+        pd.concat([v.assign(portfoy=k) for k, v in A["islemler"].items() if len(v) and "sembol" in v.columns] or [pd.DataFrame()]).to_csv(
+            f"{CIKTI}/islemler_asamaA.csv", index=False)
     sonuc["asama_A"] = {"bas": ASAMA_A_BAS, "son": kt, "hedef_vol": A and A["hedef_vol"], "olcu": A and A["olcu"],
                         "plasebo": A and A["plasebo"], "karar_tablosu": A and A.get("karar_tablosu"), "iki_iki": A and A.get("iki_iki"),
                         "not": "Betimleyici; hukum verilmez (alarm karnesi bu donemi gordu)."}
@@ -561,6 +580,11 @@ def main():
     L = ["# Portfoy kiyasi: XU030 + risk kurali <-> alarm sistemi", "",
          f"Uretim {sonuc['uretim_utc'][:16]} UTC | on kayit `{sha[:16]}` | kayit tarihi {kt}", "",
          "Salt olcum, tavsiye degildir, emir uretmez. Kurallar ON_KAYIT_PORTFOY_KIYAS.md'de.", ""]
+    ak_ = sonuc.get("alarm_kaynagi") or {}
+    if ak_:
+        L += [f"Alarm arsivi (Asama A donemi): {ak_.get('donem_satir')} olay ({ak_.get('donem_giris')} giris, {ak_.get('donem_cikis')} cikis); "
+              f"aylik {ak_.get('aylik')}; dosya {ak_.get('satir')} satir, sha256 `{ak_.get('sha256')}`. Asama A islemleri: islemler_asamaA.csv. "
+              "Surumler arasi islem farki: p2a_fark.md (elle calisan 'P2a surum farki' is akisi).", ""]
     for ad, X in (("Asama A (gecmis, betimleyici)", A), ("Asama B (ileri, baglayici)", B)):
         L += [f"## {ad}", ""]
         if not X:
