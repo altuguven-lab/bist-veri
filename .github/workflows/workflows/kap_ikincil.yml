@@ -1,0 +1,28 @@
+# KAP IKINCIL BASLIK TAKIBI (17.12.2026, paket164). KAP'a istek yok; haber kaynaklarindan baslik (robots.txt'e uyar).
+name: KAP ikincil
+on:
+  schedule:
+    - cron: "43 5 * * 1-5"           # 08:43 TSI (sabah brifinginden once)
+    - cron: "43 9 * * 1-5"           # 12:43 TSI (ogle brifinginden once)
+    - cron: "43 15 * * 1-5"          # 18:43 TSI (kapanis sonrasi)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kap-ikincil
+  cancel-in-progress: false
+jobs:
+  oku:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install PyYAML==6.0.2
+      - run: python kap_ikincil.py
+      - name: Yayinla
+        env:
+          YAYIN_AD: kap-ikincil-bot
+        run: bash yayinla.sh "KAP ikincil $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/kap_ikincil.json data/kap_ikincil.md data/arsiv/kap_ikincil

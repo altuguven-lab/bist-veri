@@ -1,0 +1,27 @@
+# KAP BILDIRIM LISTESI - ELLE YUKLEME (17.12.2026, paket164). KAP'a otomatik istek yok. Yukleme olunca calisir.
+name: KAP liste
+on:
+  push:
+    paths:
+      - "data/kap_liste/girdi/**"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kap-liste
+  cancel-in-progress: false
+jobs:
+  oku:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install openpyxl xlrd==2.0.1
+      - run: python kap_liste.py
+      - name: Yayinla
+        env:
+          YAYIN_AD: kap-liste-bot
+        run: bash yayinla.sh "KAP liste $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/kap_liste/arsiv data/kap_liste/sonuc.json data/kap_liste/sonuc.md data/kesif/kap_liste_ornek.txt
