@@ -8,9 +8,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 30 |
-| haber | OK | 59 |
+| haber | OK | 54 |
 | kurum_yayin_sayfalari | OK | 46 |
-| kuresel_gorunum | OK | 11 |
+| kuresel_gorunum | OK | 17 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -150,6 +150,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Küresel kurum görünümleri ve yayınları (son 14 gün; haber ◐, kurum sayfası ✅)
 
+- 2026-12-17 **ING**: [FX Czech Republic 17 December Czech National Bank review: Core inflation is the key to rate stability The CNB has decided unanimously to keep the base rate unchanged at 4%](https://think.ing.com/articles/cnb-review-core-inflation-is-the-key-to-rate-stability/)
 - 2026-12-17 **ING**: [17 December ECB press conference sends hawkish signals The ECB strikes a hawkish tone for 2027, but questions remain](https://think.ing.com/articles/ecb-press-conference-sends-hawkish-signals/)
 - 2026-12-17 **ING**: [France 17 December French business confidence edges up, but a recovery remains out of sight A meaningful recovery remains elusive](https://think.ing.com/articles/french-business-confidence-edges-up-but-a-recovery-remains-out-of-sight/)
 - 2026-12-17 **ING**: [Manufacturing and Retail 17 December Chipmaking boom to fuel Dutch manufacturing growth in 2027 AI, defence and electrification are set to drive another strong year ahead for Dutch manufacturing](https://think.ing.com/articles/chipmaking-boom-to-fuel-dutch-manufacturing-growth-2027/)
@@ -169,7 +170,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-16 **ING**: [Turkey 16 December Monitoring Turkey: Reserve pressures delay monetary easing Monitoring Turkey on monthly economic developments](https://think.ing.com/articles/monitoring-turkey-reserve-pressures-delay-monetary-easing/)
 - 2026-12-16 **ING**: [16 December Rates Spark: Inflation first but growth a close second Disappointing eurozone PMIs would make a dovish turn in markets more likely](https://think.ing.com/articles/rates-spark-inflation-first-but-growth-a-close-second/)
 - 2026-12-15 **ING**: [Hungary 15 December National Bank of Hungary review: The central bank votes off the drama We're back to a hawkish tone from the National Bank of Hungary in December](https://think.ing.com/articles/national-bank-of-hungary-review-the-central-bank-votes-the-drama-off/)
-- 2026-12-15 **ING**: [FX Sweden 15 December Riksbank can still look through inflation undershoots Krona depreciation remains a hawkish argument](https://think.ing.com/articles/riksbank-can-still-look-through-inflation-undershoots/)
 
 ## Yabancı aracı kurum takas haberleri (son 7 gün, ◐; araştırma değil, işlem akışı)
 
@@ -178,6 +178,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Diğer kurum haberleri (son 7 gün, ◐)
 
+- 2026-12-17 : [Tofaş'ta 64 Fon Pay Artırdı, 19 Al Tavsiyesi Geldi - Paranın Yönü](https://news.google.com/rss/articles/CBMimAFBVV95cUxPd2JuSGZGRnNzZjloY1lMN0g4SS1xTTRwS0xOWldYbjIwbXkwTFZEWFpubkhRdHFOWTN1a3pENm9Ib19VUm9lWlJITUF1cWNucGp0QjJucjMyRWxvOFUzaG9MVExhazVLVUhoUWg3bFVtMThPSHpvZ25ZSlc3Y0FlTlhQQXdVSHVTaHhKbDRKV3RrakhNZlJESQ?oc=5)
 - 2026-12-17 : [THYAO için Aralık’ta açıklanan hedef fiyatlar: 585 TL’ye ulaşabilir - Paratic Haber](https://news.google.com/rss/articles/CBMijgFBVV95cUxQLURhT3N5a2lzU0hlUGhZMUJSWjBucWMyVS1YVF82N2dRcVR5LW1BMUxERUhVd3NsMEY2WHJpMmZEZWlXQzRzTmUwTXl4QjZlQWZKZXRQZVlteG1KQ1llbmpuUU1LUm9HUVpObFNxbk1Fc1NFS0ZJSDE0cFU5d1lCaEpLRlk0WGZrVTdybFhR?oc=5)
 - 2026-12-17 : [Scope Ratings, Türkiye'nin 2027 yılı kredi notu değerlendirme takvimini açıkladı - EKOTÜRK](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORXJWa0FWdk9PMDFray1lMFUyTm9VeTdIazBMNFFGeVlPOGtfN3o1dVRPV2ZCeDY3X2FZOUlBSWxNM1AwWHF2d3p4Z0hWaUUzZm5QdUY3TEJwZzk4VHBRNHY5QmRQdU45ZFNsanh4ZHc0Q1Jqci1FeWdGY3dtWkdNZzhVekpFYmFRUEhjS2Uwdklhc0duSklieHF5NkxyV21uMGFJZy1kSjU5b1hialBXYkU3dWs0ODNhaWxV?oc=5)
 - 2026-12-17 : [BRSAN: İntegral Yatırım'dan 980,50 TL Hedef Fiyat Ve %40 Prim Potansiyeli - Finans Hattı](https://news.google.com/rss/articles/CBMiggFBVV95cUxOZTAxV0xuUG1RVE84NTRnZlBSRXRvbzRXeHRReS01ZEZnbGllTGpkdF9CTHVXX0VDRkVoV21CLWVwV0pMT1M3T0JqazRneElJZ3pmcUdDVkhBTUpvTUNTdHpocHk1SUFocHhDcDJINHA3M1I4emtTeDF1SzVvOGVDTzVB?oc=5)
@@ -192,7 +193,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-16 : [THYAO Ve TOASO Hisseleri İçin Hedef Fiyat Güncellemesi - Finans Hattı](https://news.google.com/rss/articles/CBMid0FVX3lxTE5sd3VxVnRaMWF3ZmM1REpQTFhqNlY5WTBGSmYwT25JM2tfUlpyV09zZHREYzNINEZUTWtlNzdkVnVLeGliRXVPSUh6Y292RXdmNENBZHVTZERGZ3ZLNmlYYlN2RUlfcGJMb3NQdGpBOXk0OVA0SVVJ?oc=5)
 - 2026-12-13 : [Borsada 13 hisse için yeni hedef fiyat! ABD'li devler de... - Hisse.net](https://news.google.com/rss/articles/CBMipAFBVV95cUxPYzJnaUh2OWRKSEV5N3RzM2xMbkMyb3ppbUdXcXhkM19zbUdHVXJJZXM5Yk1ST0xhSnBsaGNsNkdjd0p3LXpPYnpJeXFFbFpTQ2paQlJGd0NBdmFDSmZrUW82bTlMZjg4WUVacGxnUHFHRUNuOHkyN1JMbGdSVVVGM3RoRDBrR3VsT2xlcC13VExJSkRreVR6TjRrdTNUaWtLc09sLdIBqgFBVV95cUxQM256bmZsajVqNkZnUXI3VmVTVE1ySHg5VVd5VEpVVVdHN3lsS2lkNFZwX2tFMUhoVS1BcTBZZjdyNFJNSUsyV1pUdEJzekpIVFBwSEMwUnB6RGkwV0RwajhPNFdpMzhLemI2RG4tYVNiNG1vZEdUZ0x3WndWY0owYW5qaFozdjZGWmJTc29Mck5WSjE1cGtMSEc0SjBpai01WjVjSHBwOEdCQQ?oc=5)
 - 2026-12-13 QNB Yatırım: [QNB Türkiye Döviz Ekstre: Dolar, Euro ve Sterlin Kur Farkı Olmadan - Banka Dünyası](https://news.google.com/rss/articles/CBMiakFVX3lxTE05LXNqMzBaT1RpZUd4Yk1zdWgyeFk5VWI5QXowYWlUU21Zb1lqbzlLWndoc3Q4SWR4Uk1Nek5mYnY5WVRtRl83V3diQllFMzJfWjZyMEI1SzBwODh4cVhHbmFpblFpUTRlQnc?oc=5)
-- 2026-12-12 : [ABD'li yatırım bankası THY hisseleri için hedef fiyatını yükseltti! - AirportHaber](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNEdsQnRvOV9ubzU3eWJOVUdrUllHYTRFQWNxTXI3Ylc2M2FHbU16ZURlQ3VjSXJVRjFuYmtWb0VhdXpzVW1Bek9IU3pFeTlkeHVsbkEwSEdUX0wyeU5uRlk0anFqZlYtU01TUTRYNENRcXJkNGg5WTVFellGQ1RQZGN6dlhQLXJJenlNOWxrLURyZkRGQS1haDQ5UEtXMk4wTUI1MGFfNDJ4MGhJQVJoaG40THc0QmFnY3pIcw?oc=5)
 
 Revizyon yönü yalnız bu arşivdeki önceki kayıtla karşılaştırmadır; arşiv 20.11.2026'da başladı.
 Gözlem amaçlıdır, tavsiye değildir.
