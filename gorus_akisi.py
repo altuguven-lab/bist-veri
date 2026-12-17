@@ -140,14 +140,24 @@ def kaynak_topla(k, konular, okuyucu=None, getirici=getir):
                     "konular": konu_bul(b, konular), "hisseler": k.get("hisseler", [])} for b, l, t in ogeler[:25]]
 
 
-def ekonomist_haber(ekonomistler, konular):
+EKONOMIST_ROBOTS = {}                                                  # 17.12 (paket165): son calismanin robots sonucu (rapor icin)
+
+
+def ekonomist_haber(ekonomistler, konular, robots=None):
     import feedparser
+    from robots_onbellek import RobotsOnbellek
+    robots = robots or RobotsOnbellek(UA)
     out, gor = [], set()
     simdi = dt.datetime.now(dt.timezone.utc)
     for e_ in ekonomistler:
+        url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(e_["sorgu"] + " when:7d") +
+               "&hl=tr&gl=TR&ceid=TR:tr")
+        durum, aciklama = robots.izin(url)                             # robots.txt'e uy: YASAK/OKUNAMADI -> istek yok
+        EKONOMIST_ROBOTS[e_["ad"]] = durum
+        if durum != "IZINLI":
+            continue
         time.sleep(0.8)
-        f = feedparser.parse("https://news.google.com/rss/search?q=" + urllib.parse.quote(e_["sorgu"] + " when:7d") +
-                             "&hl=tr&gl=TR&ceid=TR:tr", agent=UA)
+        f = feedparser.parse(url, agent=UA)
         for e in f.entries[:12]:
             baslik = temiz(getattr(e, "title", ""))
             n = re.sub(r"\W+", "", baslik.lower())[:70]
@@ -201,6 +211,11 @@ def md(out):
                  + (f" · ilgili: {', '.join(o['hisseler'])}" if o.get("hisseler") else ""))
     if not out["yeni"]:
         L.append("- (yeni başlık yok)")
+    er = out.get("ekonomist_robots") or {}
+    if er:
+        engel = sorted(a for a, d in er.items() if d != "IZINLI")
+        L += ["", f"Ekonomist haber sorguları (Google Haberler RSS): {len(er) - len(engel)}/{len(er)} izinli"
+              + (f"; robots.txt gereği istek atılmayan: {', '.join(engel)}" if engel else "") + "."]
     L += ["", "X/Twitter doğrudan okunmaz; ekonomistlerin paylaşımları yalnız basına yansıdığı kadarıyla (◐)."]
     if out.get("hatalar"):
         L += ["", "Hatalar: " + "; ".join(out["hatalar"])]
@@ -226,7 +241,8 @@ def main():
     except Exception as e:                                             # noqa: BLE001
         hatalar.append(f"ekonomist haberleri: {str(e)[:80]}")
     yeni = arsive_ekle(ogeler, simdi)
-    out = {"uretim_utc": simdi, "kaynaklar": kaynaklar, "toplam_baslik": len(ogeler), "yeni": yeni, "hatalar": hatalar}
+    out = {"uretim_utc": simdi, "kaynaklar": kaynaklar, "toplam_baslik": len(ogeler), "yeni": yeni, "hatalar": hatalar,
+           "ekonomist_robots": dict(EKONOMIST_ROBOTS)}
     os.makedirs("data", exist_ok=True)
     json.dump({"uretim_utc": simdi, "kaynaklar": kaynaklar}, open(ROBOTS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(out, open(f"{CIKTI}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)

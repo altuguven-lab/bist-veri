@@ -31,6 +31,13 @@ import sys
 import time
 from urllib.parse import quote
 
+from robots_onbellek import RobotsOnbellek
+
+# 17.12.2026 (paket165): her RSS isteginden once robots.txt kontrolu (gorus_akisi / kap_ikincil ile ayni kural).
+# YASAK ya da OKUNAMADI olan adrese istek ATILMAZ; kaynak_detay'a "robots" alani yazilir. Erisim korumasi asilmaz.
+HABER_UA = "Mozilla/5.0 (bist-veri haber botu)"
+ROBOTS = RobotsOnbellek(HABER_UA)
+
 # 20.08 DUZELTME (C3, mimari inceleme): evren ARTIK BURADA TASINMIYOR.
 # config/universe.yml TEK OTORITE - fetch_bist.py da AYNI dosyayi okur.
 # Sessiz dusme YOK: dosya eksikse universe.yukle_evren() hata verir.
@@ -147,9 +154,13 @@ def kaynak_cek(isim, url_veya_liste, taban):
     urller = url_veya_liste if isinstance(url_veya_liste, list) else [url_veya_liste]
     hata = None
     for url in urller:
+        r_durum, r_aciklama = ROBOTS.izin(url)
+        if r_durum != "IZINLI":
+            hata = f"ROBOTS_{r_durum}: {r_aciklama}"          # istek atilmadi
+            continue
         try:
             time.sleep(0.6)  # GN hiz siniri nezaketi
-            feed = feedparser.parse(url, agent="Mozilla/5.0 (bist-veri haber botu)")
+            feed = feedparser.parse(url, agent=HABER_UA)
             if feed.bozo and not feed.entries:
                 hata = str(getattr(feed, "bozo_exception", "bos"))
                 continue
@@ -217,7 +228,8 @@ def main():
         kaynak_kayitlari, ham_adet, hata = kaynak_cek(isim, url, taban)
         kaynak_sagligi[isim] = ham_adet
         kaynak_detay[isim] = {"ham": ham_adet, "suzulen": len(kaynak_kayitlari),
-                              "hata": hata}
+                              "hata": hata,
+                              "robots": "YASAK/OKUNAMADI - istek atilmadi" if (hata or "").startswith("ROBOTS_") else "IZINLI"}
         for kayit in kaynak_kayitlari:
             b_norm = kayit["baslik"].lower()[:80]
             if kayit["link"] not in bilinen_linkler and b_norm not in bilinen_basliklar:
@@ -241,6 +253,7 @@ def main():
         "kaynak_sayisi": len(KAYNAKLAR),
         "yeni_haber": len(yeniler),
         "kaynak_sagligi": kaynak_sagligi,
+        "robots_engelli": sorted(k for k, d in kaynak_detay.items() if (d["hata"] or "").startswith("ROBOTS_")),
         "kaynak_detay": kaynak_detay,
         "toplam_haber": len(hepsi),
         "haberler": hepsi,

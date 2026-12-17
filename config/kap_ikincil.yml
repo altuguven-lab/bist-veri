@@ -10,3 +10,11 @@ kaynaklar:
   - {ad: "Google Haberler - KAP özel durum", katman: ikincil, tur: rss,
      url: "https://news.google.com/rss/search?q=KAP%20%C3%B6zel%20durum%20a%C3%A7%C4%B1klamas%C4%B1%20when%3A2d&hl=tr&gl=TR&ceid=TR:tr",
      url_teyit: "sorgu (17.12)"}
+  # paket165 (17.12): taze kaynak. robots.txt 17.12'de WebFetch ile okundu: "User-agent: * / Disallow: /Home/ /kap-haberi/ /analizler/"
+  # -> liste sayfasi /kap-haberleri/ izinli; bildirim detay sayfalari (/kap-haberi/) ISTENMEZ, yalniz baglantisi saklanir.
+  # Sayfa sembol yolunda olsa da tum sirketlerin son bildirimlerini listeliyor (17.12 14:59 kayitlari goruldu).
+  # Ayristirma deseni HTML gorulmeden yazildi: BASLIK_YOK cikarsa ornek data/kesif/kap_ikincil_cnn_turk_finans_kap_haberleri.txt'ye yazilir.
+  - {ad: "CNN Türk Finans KAP haberleri", katman: ikincil, tur: sayfa, url: "https://finans.cnnturk.com/kap-haberleri/ALKLC",
+     desen: "/kap-haberi/", url_teyit: "evet (17.12; liste guncel, robots /kap-haberleri/ izinli)"}
+# Degerlendirilip EKLENMEYEN (17.12): Bigpara KAP haberleri - robots.txt genel botlara izinli ama yapay zeka botlarini
+# (anthropic-ai, ClaudeBot, GPTBot vb.) tamamen yasakliyor; ciktisi Claude ajanlarinca okunacagindan kapsam disi birakildi.
