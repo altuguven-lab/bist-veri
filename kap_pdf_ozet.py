@@ -276,6 +276,9 @@ def ozetle(b, tur, ham):
 
 
 def main():
+    import kap_erisim                           # 17.12 (paket164): KAP erisim kapisi
+    if kap_erisim.durdur("KAP PDF ozet"):
+        return 0
     bugun = simdi_tr().date()
     try:
         eski = json.load(open(CIKTI, encoding="utf-8"))

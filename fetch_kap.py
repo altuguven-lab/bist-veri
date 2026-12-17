@@ -77,6 +77,8 @@ def kap_bildirimlerini_cek(from_date, to_date):
     }).encode("utf-8")
     istek = urllib.request.Request(
         KAP_URL, data=govde, headers=KAP_HEADERS, method="POST")
+    import kap_erisim
+    kap_erisim.kontrol(istek.full_url)       # 17.12 (paket164)
     with urllib.request.urlopen(istek, timeout=20) as yanit:
         return json.loads(yanit.read().decode("utf-8"))
 
@@ -132,6 +134,9 @@ def birlestir_ve_budama(eski_kayitlar, yeni_kayitlar):
 
 
 def main():
+    import kap_erisim                           # 17.12 (paket164): KAP erisim kapisi
+    if kap_erisim.durdur("KAP bildirim"):
+        return 0
     try:
         evren, _ = yukle_evren()
     except Exception as e:

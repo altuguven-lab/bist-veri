@@ -118,6 +118,9 @@ _robots = {}
 
 
 def izinli(url):
+    import kap_erisim                           # 17.12 (paket164): KAP kapaliysa izin yok (robots istenmez)
+    if kap_erisim.kap_mi(url) and kap_erisim.kapali():
+        return False
     p = urllib.parse.urlparse(url)
     kok = f"{p.scheme}://{p.netloc}"
     if kok not in _robots:

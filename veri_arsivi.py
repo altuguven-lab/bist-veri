@@ -51,6 +51,9 @@ def oku_json(yol, varsayilan):
 
 
 def izinli(url):
+    import kap_erisim                           # 17.12 (paket164)
+    if kap_erisim.kap_mi(url) and kap_erisim.kapali():
+        return False
     p = urllib.parse.urlparse(url)
     rp = urllib.robotparser.RobotFileParser()
     try:
@@ -62,6 +65,8 @@ def izinli(url):
 
 
 def getir(url, basliklar, govde=None, zaman=60):
+    import kap_erisim                           # 17.12 (paket164)
+    kap_erisim.kontrol(url)
     son = None
     for d in range(3):
         try:

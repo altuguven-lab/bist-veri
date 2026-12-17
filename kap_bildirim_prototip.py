@@ -65,6 +65,8 @@ def kap_bildirimlerini_cek(from_date, to_date, subject_list=None):
     }).encode("utf-8")
     istek = urllib.request.Request(
         KAP_URL, data=govde, headers=KAP_HEADERS, method="POST")
+    import kap_erisim
+    kap_erisim.kontrol(istek.full_url)       # 17.12 (paket164)
     with urllib.request.urlopen(istek, timeout=15) as yanit:
         return json.loads(yanit.read().decode("utf-8"))
 
@@ -86,6 +88,9 @@ def tur_beyaz_listesi(bildirimler):
 
 
 def main():
+    import kap_erisim                           # 17.12 (paket164): KAP erisim kapisi
+    if kap_erisim.durdur("KAP prototip"):
+        return 0
     ap = argparse.ArgumentParser()
     ap.add_argument("--gun", type=int, default=1,
                     help="Kac gunluk pencere (bugunden geriye, "

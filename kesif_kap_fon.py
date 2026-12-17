@@ -33,6 +33,8 @@ CIKTI = "data/kesif/kap_fon_kesif"
 
 
 def getir(url, ikili=False):
+    import kap_erisim                           # 17.12 (paket164)
+    kap_erisim.kontrol(url)
     time.sleep(BEKLE)
     try:
         with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=30) as f:
@@ -43,6 +45,9 @@ def getir(url, ikili=False):
 
 
 def main():
+    import kap_erisim                           # 17.12 (paket164): KAP erisim kapisi
+    if kap_erisim.durdur("Kesif KAP fon"):
+        return 0
     import yaml
     out = {"adimlar": {}}
     durum, aciklama = robots_izin(KOK + "/tr/fon-bildirimleri/x")

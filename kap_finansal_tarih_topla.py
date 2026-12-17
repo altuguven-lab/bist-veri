@@ -68,6 +68,8 @@ def sorgu(gun):
     req = urllib.request.Request(KAP_URL, data=govde, headers=KAP_HEADERS, method="POST")
     for deneme in range(3):
         try:
+            import kap_erisim
+            kap_erisim.kontrol(req.full_url)   # 17.12 (paket164)
             with urllib.request.urlopen(req, timeout=30) as r:
                 return json.loads(r.read().decode("utf-8"))
         except Exception as e:
@@ -134,6 +136,9 @@ def ata(bildirimler, bugun):
 
 
 def main():
+    import kap_erisim                           # 17.12 (paket164): KAP erisim kapisi
+    if kap_erisim.durdur("KAP finansal tarih"):
+        return 0
     bugun = date.today()
     d = json.load(open(DOSYA, encoding="utf-8")) if os.path.exists(DOSYA) else {}
     if d.get("surum") != SURUM:          # v1 dosyasi: bildirimlerin tamami saklanmamisti -> bastan topla

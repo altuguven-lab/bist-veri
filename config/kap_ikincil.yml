@@ -1,0 +1,12 @@
+# KAP IKINCIL BASLIK TAKIBI (17.12.2026, paket164). KAP bildirimlerini yeniden yayimlayan haber kaynaklari.
+# IKINCIL: brifingde "ikincil - KAP'tan teyit edilmeli" etiketiyle; olcum/hukum verisi olarak KULLANILMAZ (birincil kaynak kurali).
+# Her calismada once robots.txt (gorus_akisi.robots_izin): YASAK ya da OKUNAMADI ise sayfa istenmez. Yalniz baslik + baglanti saklanir.
+kaynaklar:
+  - {ad: "Habertürk KAP haberleri", katman: ikincil, tur: sayfa, url: "https://www.haberturk.com/ekonomi/borsa/kap-haberleri",
+     desen: "/ekonomi/borsa/hisse/kaphaber/[0-9]+-", url_teyit: "evet (17.12; baglanti deseni /ekonomi/borsa/hisse/kaphaber/<no>-<baslik>)"}
+  - {ad: "Google Haberler - KAP bildirimi", katman: ikincil, tur: rss,
+     url: "https://news.google.com/rss/search?q=%22KAP%27a%20yap%C4%B1lan%20a%C3%A7%C4%B1klamaya%20g%C3%B6re%22%20when%3A2d&hl=tr&gl=TR&ceid=TR:tr",
+     url_teyit: "sorgu (17.12)"}
+  - {ad: "Google Haberler - KAP özel durum", katman: ikincil, tur: rss,
+     url: "https://news.google.com/rss/search?q=KAP%20%C3%B6zel%20durum%20a%C3%A7%C4%B1klamas%C4%B1%20when%3A2d&hl=tr&gl=TR&ceid=TR:tr",
+     url_teyit: "sorgu (17.12)"}

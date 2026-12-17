@@ -26,6 +26,10 @@ _rp = urllib.robotparser.RobotFileParser()
 
 
 def robots():
+    import kap_erisim                           # 17.12 (paket164): KAP erisim kapisi
+    if kap_erisim.kapali():
+        _rp.parse(["User-agent: *", "Disallow: /"])
+        return
     try:
         with urllib.request.urlopen(urllib.request.Request(KOK + "/robots.txt", headers=UA), timeout=20) as r:
             _rp.parse(r.read().decode("utf-8", errors="replace").splitlines())
@@ -34,6 +38,8 @@ def robots():
 
 
 def getir(url, govde=None):
+    import kap_erisim                           # 17.12 (paket164)
+    kap_erisim.kontrol(url)
     if govde is None and not (_rp.can_fetch(UA_AD, url) and _rp.can_fetch("*", url)):
         raise PermissionError("robots_yasak")
     h = dict(UA, **({"Content-Type": "application/json", "Referer": KOK + "/tr/bildirim-sorgu"} if govde else {}))
@@ -133,6 +139,9 @@ def ekleri_indir(d):
 
 
 def main():
+    import kap_erisim                           # 17.12 (paket164): KAP erisim kapisi
+    if kap_erisim.durdur("Endeks KAP"):
+        return 0
     os.makedirs(f"{CIKTI}/ekler", exist_ok=True)
     import glob
     for f in glob.glob(f"{CIKTI}/sayfa_*.html"):          # v1 ham sayfalari (artik metin saklaniyor)
