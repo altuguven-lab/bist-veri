@@ -1,6 +1,6 @@
 # Ön kayıt: 2×2 seçim ve zamanlama deneyi (IKI_IKI)
 
-**Durum: TASLAK 17.12.2026** — Altuğ bu satırdaki "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Onaysızken tablo yalnız bilgi olarak raporlanır.
+**Durum: ONAYLANDI 17.12.2026** — Altuğ bu satırdaki "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Onaysızken tablo yalnız bilgi olarak raporlanır.
 
 Hazırlayan: Claude, 17.12.2026 (paket160). Dayanak: dış kurul incelemesi 16.12 ("Kayıp hisse seçiminden mi, giriş-çıkış anlarından mı, işlem devrinden mi geliyor?"). Altuğ 17.12'de sabit hisse payını %22,6 olarak onayladı. Gözlem amaçlıdır, tavsiye değildir.
 
