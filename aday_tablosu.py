@@ -349,6 +349,45 @@ def olc(kayitlar, seri, sektor, bas=None, sayac=None, yz=None):
     return satir
 
 
+def takvim_olcum(kayitlar, seri, sektor, bas=None, yz=None):
+    """17.12 (paket162; Ek 3 adayi, BILGI): takvim zamanli portfoy. Her ARASTIR adayi d+1 acilis -> d+10 kapanis tutulur, eslesmis
+    kontrolle (ayni kural) gunluk goreli getiri; maliyet %0,25 gidis-donus (giris ve cikis gunune yari yari). Her takvim gunu o gun
+    tutulan pozisyonlarin esit agirlikli ortalamasi -> tek gunluk seri (pencereler ortusmez). Gec yayin / yayin kaniti yok gunler girmez."""
+    gunler = list(seri)
+    top, say = {}, {}
+    for gun, k in sorted(kayitlar.items()):
+        if gun not in seri or k.get("durum") == "VERI_EKSIK" or not k.get("arastir") or (bas and gun < bas):
+            continue
+        if yz is not None and gun not in yz or yayin_durumu(k, yz) == "GEC_YAYIN":
+            continue
+        i = gunler.index(gun)
+        if i + H >= len(gunler):
+            continue
+        havuz = uygun_havuz(k)
+        for kod in k["arastir"]:
+            kon = eslesmis(kod, i, seri, gunler, havuz, sektor, set(k["arastir"]))
+            if not kon:
+                continue
+            for j in range(1, H + 1):
+                g, g0 = gunler[i + j], gunler[i + j - 1]
+                try:
+                    if j == 1:
+                        r = seri[g][kod][1] / seri[g][kod][0] - seri[g][kon][1] / seri[g][kon][0]
+                    else:
+                        r = seri[g][kod][1] / seri[g0][kod][1] - seri[g][kon][1] / seri[g0][kon][1]
+                except (KeyError, ZeroDivisionError):
+                    continue
+                r = r * 100 - (MALIYET / 2 if j in (1, H) else 0.0)
+                top[g] = top.get(g, 0.0) + r
+                say[g] = say.get(g, 0) + 1
+    seri_g = [(g, top[g] / say[g]) for g in sorted(top)]
+    x = [v for _, v in seri_g]
+    return {"aktif_gun": len(x), "ort_gunluk_pct": round(float(np.mean(x)), 4) if x else None,
+            "nw_t_lag5": round(nw_t(x, lag=5), 2) if len(x) >= 10 and nw_t(x, lag=5) is not None else None,
+            "ilk_gun": seri_g[0][0] if seri_g else None, "son_gun": seri_g[-1][0] if seri_g else None,
+            "seri": [[g, round(v, 4)] for g, v in seri_g]}
+
+
 def nw_t(x, lag=H - 1):
     x = np.asarray(x, dtype=float)
     n = len(x)
@@ -490,13 +529,19 @@ def main():
     p = plasebo(s, kayit, seri, sektor, ort) if len(s) >= 10 else None
     ozet = ozet_kur(kayit, s, bas, p, simdi, sayac)
     hk = ozet["hukum"]
-    json.dump({"ozet": ozet, "olcum": s}, open(f"{CIKTI}/sonuc.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    try:                              # 17.12 (paket162): takvim zamanli olcum (bilgi; Ek 3 onaylanana kadar hukme girmez)
+        tk = takvim_olcum(kayit, seri, sektor, bas=bas, yz=yz)
+    except Exception as e:            # noqa: BLE001
+        tk = {"hata": f"{type(e).__name__}: {str(e)[:120]}"}
+    json.dump({"ozet": ozet, "olcum": s, "takvim": tk}, open(f"{CIKTI}/sonuc.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     son = kayit.get(gun) if gun else None
     import ardisik_karar as _ak
     L = ["# Gunluk aday tablosu (golge olcum; tavsiye degildir)", "",
          f"Uretim {ozet['uretim_utc']} UTC | ileri kayit {ozet['kayit_gunu']} gun (veri eksik {ozet['veri_eksik_gunu']}, temiz bos liste "
          f"{ozet['temiz_bos_liste_gunu']}) | olculen {len(s)}/{MIN_GUN_HUKUM} | ort. fark {ozet['ort_fark_pct']} | NW t {ozet['nw_t']} | "
          f"bootstrap {ozet['bootstrap95']} | plasebo p {p} | **{hk}**", "",
+         f"Takvim zamanli olcum (Ek 3 adayi, bilgi): aktif gun {tk.get('aktif_gun')}, gunluk ort. {tk.get('ort_gunluk_pct')} puan, "
+         f"NW t (gecikme 5) {tk.get('nw_t_lag5')}" + (f" | HATA {tk['hata']}" if tk.get("hata") else "") + ".", "",
          f"Bagliyici olcum: {ozet['olcum']}. Bilgi: kapanistan kapanisa {ozet['bilgi_kapanis_kapanis_ort_pct']}; kombinasyon kirilimi "
          f"{ozet['kombinasyon'] or '-'}; tekrar orani {ozet['tekrar_orani']}; T+10 fiyati olmadigi icin dislanan {ozet['t10_dislanan']}.",
          f"Gun sayaci: adayli {sayac.get('adayli', 0)}, olgun (T+10 doldu) {sayac.get('olgun', 0)}, olculemeyen (tum adaylar dislandi) "

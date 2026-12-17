@@ -79,6 +79,11 @@ def matrisler(O, C, V, uyelik, sektor):
             F[d] = m & (rs[d] >= np.quantile(rs[d][m], 1 - F_DILIM))
     sek = np.array([sektor.get(s, "_" + s) for s in cols])
     Fk = np.full((T, S), np.nan)
+    # 17.12 (paket162): takvim zamanli olcum icin pozisyon gunluk goreli getirileri (d+1 acilis->kapanis, sonra kapanis->kapanis), %
+    gun_r = np.full((T, S), np.nan)
+    gun_r[1:] = c[1:] / c[:-1] - 1
+    ac_r = c / o - 1
+    REL = np.full((T, S, H), np.nan, dtype=np.float32)
     for d in range(RS, T - H):
         m = gecerli[d] & np.isfinite(adv[d]) & (adv[d] > 0)
         idx = np.flatnonzero(m)
@@ -91,7 +96,12 @@ def matrisler(O, C, V, uyelik, sektor):
             aday = np.flatnonzero(ayni) if ayni.any() else np.flatnonzero(np.arange(len(idx)) != j)
             kj = aday[np.argmin(np.abs(la[aday] - la[j]))]
             Fk[d, s] = (R[d, s] - R[d, idx[kj]]) * 100 - MALIYET
-    return {"Fk": Fk, "F": F & np.isfinite(Fk), "havuz": gecerli & np.isfinite(Fk)}
+            k_ = idx[kj]
+            gr = np.r_[ac_r[d + 1, s] - ac_r[d + 1, k_], gun_r[d + 2:d + H + 1, s] - gun_r[d + 2:d + H + 1, k_]] * 100
+            gr[0] -= MALIYET / 2
+            gr[-1] -= MALIYET / 2
+            REL[d, s] = np.nan_to_num(gr)
+    return {"Fk": Fk, "F": F & np.isfinite(Fk), "havuz": gecerli & np.isfinite(Fk), "REL": REL}
 
 
 def plasebo_havuzu(M, gunler, rng):
@@ -160,6 +170,17 @@ def calistir(semboller, uyelik, sektor, n_yol=YOL):
         se = math.sqrt(max(g * (1 - g), 1e-12) / len(s))
         out["sonuc"].append({"delta_puan": dl, "yol": len(s), "gecis_orani": round(g, 4), "mc_95": [round(max(g - 1.96 * se, 0), 4), round(g + 1.96 * se, 4)],
                              "erken": sum(1 for d_, _ in s if d_ == "ERKEN_GECTI"), "beyhude": round(sum(1 for d_, _ in s if d_ == "BEYHUDE") / len(s), 3)})
+    # 17.12 (paket162): takvim zamanli olcum izgarasi (Ek 3 adayi). Merkezleme: pozisyon-gun basina surec ortalamasi.
+    F_ = M["F"][gunler]
+    H_ = M["havuz"][gunler]
+    rel = M["REL"][gunler]
+    muF_gun = float(rel[F_].mean())
+    muH_gun = float(rel[H_].mean())
+    try:
+        out["takvim"] = {"mu_F_gun": round(muF_gun, 5), "mu_havuz_gun": round(muH_gun, 5), "lag": TK_LAG,
+                         "izgara": takvim_sim(M, gunler, muF_gun, muH_gun, rng)}
+    except Exception as e:                                             # noqa: BLE001
+        out["takvim"] = {"hata": f"{type(e).__name__}: {str(e)[:150]}"}
     sifir = out["sonuc"][0]
     hedef = ak.PLANLAR["ADAY_TABLOSU"]["alfa"]
     out["karar"] = "UYUMLU" if sifir["mc_95"][0] <= hedef else ("KALIBRASYON_GEREKLI" if sifir["gecis_orani"] > 1.5 * hedef else "SINIRDA")
@@ -174,6 +195,93 @@ def md(r):
          f"esikler {r['esikler']}. Surec ortalamalari (merkezleme): secim {r['mu_F']}, havuz {r['mu_havuz']} puan.", "",
          "| Gercek etki (puan / 10 gun / aday) | Yol | GECTI orani | MC %95 | Erken | Beyhude |", "|---|---|---|---|---|---|"]
     L += [f"| {s['delta_puan']} | {s['yol']} | {s['gecis_orani']} | {s['mc_95']} | {s['erken']} | {s['beyhude']} |" for s in r["sonuc"]]
+    tk = r.get("takvim") or {}
+    if tk.get("izgara"):
+        anah = [f"N{N}_{b}" for N in TK_N for b in ("beyhude", "beyhudesiz")]
+        L += ["", "### Takvim zamanli olcum (Ek 3 adayi): GECTI orani; N = aktif gun, satir = gercek etki (puan / 10 gun / aday)", "",
+              "| Etki | " + " | ".join(anah) + " |", "|---|" + "---|" * len(anah)]
+        L += [f"| {dl} | " + " | ".join(str(v.get(a)) for a in anah) + " |" for dl, v in tk["izgara"].items()]
+        L += ["", f"Merkezleme (pozisyon-gun basina): secim {tk['mu_F_gun']}, havuz {tk['mu_havuz_gun']}. NW gecikme {tk['lag']}. "
+              "Ilk satir yanlis gecis (hedef <= 0,025), digerleri guc."]
+    elif tk.get("hata"):
+        L += ["", f"Takvim zamanli olcum: HATA {tk['hata']}"]
     L += ["", f"Sifir etkide karar: **{r['karar']}** (hedef %2,5). Ilk satir yanlis gecis, digerleri guctur.",
           "Gecmise uygulanamayan: T (temel), A (canli alarm), risk/celiski vetosu, SPK listesi, yayin saati (zamaninda varsayildi).", ""]
     return L
+
+
+# ---------------------------------------------------------------------------------------------------------------------------
+# 17.12.2026 (paket162): TAKVIM ZAMANLI PORTFOY OLCUMU (Ek 3 adayi). Her takvim gunu, o gun elde tutulan butun aday pozisyonlarinin
+# (giris d+1 acilis, cikis d+10 kapanis) gunluk goreli getirisinin (aday - eslesmis kontrol) esit agirlikli ortalamasi = tek gunluk seri.
+# Pencereler ortusmez; istatistik gunluk serinin NW t'si (gecikme 5). Birim "aktif gun" (en az bir pozisyonun tutuldugu gun).
+# Izgara: N in {60, 120, 180, 250} aktif gun; bakislar N x {1/3, 1/2, 2/3, 5/6, 1}; alfa 0,025 (OBF); beyhudelik ACIK ve KAPALI.
+TK_N = [60, 120, 180, 250]
+TK_ORAN = [1 / 3, 1 / 2, 2 / 3, 5 / 6, 1.0]
+TK_LAG = 5
+
+
+def takvim_havuzu(M, gunler, rng):
+    """Plasebo: her gun ve k icin PL_HAVUZ rastgele havuz secimi; pozisyon gunluk goreli getiri TOPLAMI (PL_HAVUZ x H)."""
+    out = {}
+    for d in gunler:
+        h = np.flatnonzero(M["havuz"][d])
+        out[d] = {k: np.array([M["REL"][d, rng.choice(h, k, replace=False)].sum(axis=0) for _ in range(PL_HAVUZ)]) for k in (1, 2, 3)}
+    return out
+
+
+def takvim_yolu(M, gunler, PLT, muF, muH, delta, rng, N_maks):
+    """Bir yol: (gercek gunluk seri [aktif gunler], plasebo gunluk seri matris [tekrar x aktif gun])."""
+    i = int(rng.integers(0, len(gunler) - 4 * N_maks))
+    T = 4 * N_maks + H + 2
+    top, say = np.zeros(T), np.zeros(T)
+    pl = np.zeros((PL_TEKRAR, T))
+    j = 0
+    while j < T - H - 1 and i + j < len(gunler):
+        d = gunler[i + j]
+        k = int(rng.choice(K_DAGILIM))
+        f = np.flatnonzero(M["F"][d])
+        if k and len(f) >= k:
+            sec = rng.choice(f, k, replace=False)
+            top[j + 1:j + 1 + H] += M["REL"][d, sec].sum(axis=0) - k * muF + k * delta / H
+            say[j + 1:j + 1 + H] += k
+            pl[:, j + 1:j + 1 + H] += PLT[d][k][rng.permutation(PL_HAVUZ)[:PL_TEKRAR]] - k * muH
+        j += 1
+        if (say > 0).sum() >= N_maks + H:
+            break
+    a = say > 0
+    return top[a] / say[a], pl[:, a] / say[a]
+
+
+def takvim_karar(x, plm, N, futility):
+    bak = [max(int(round(N * o)), 15) for o in TK_ORAN]
+    sinir = ak.sinirlar([b / N for b in bak], 0.025)
+    for b in bak:
+        xb = x[:b]
+        z = nw_t(xb, lag=TK_LAG)
+        ort = float(np.mean(xb))
+        pp = float((plm[:, :b].mean(axis=1) >= ort).mean())
+        r = ak.karar(z, b, N, bak, 0.025, futility_cp=0.10 if futility else -1.0, sinir=sinir)
+        d = r["durum"]
+        if d in ("ERKEN_GECTI", "SON_GECTI") and not (ort > 0 and pp < 0.05):
+            d = "DEVAM" if d == "ERKEN_GECTI" else "SON_GECMEDI"
+        if d in ("ERKEN_GECTI", "SON_GECTI", "BEYHUDE", "SON_GECMEDI"):
+            return d
+    return "SON_GECMEDI"
+
+
+def takvim_sim(M, gunler, muF_gun, muH_gun, rng, n_yol=YOL):
+    PLT = takvim_havuzu(M, gunler, rng)
+    sonuc = {}
+    for dl in DELTA:
+        say = {(N, f): 0 for N in TK_N for f in (True, False)}
+        n = 0
+        for _ in range(n_yol):
+            x, plm = takvim_yolu(M, gunler, PLT, muF_gun, muH_gun, dl, rng, max(TK_N))
+            if len(x) < max(TK_N):
+                continue
+            n += 1
+            for N in TK_N:
+                for f in (True, False):
+                    say[(N, f)] += takvim_karar(x, plm, N, f) in ("ERKEN_GECTI", "SON_GECTI")
+        sonuc[str(dl)] = {"yol": n, **{f"N{N}_{'beyhude' if f else 'beyhudesiz'}": round(v / max(n, 1), 4) for (N, f), v in say.items()}}
+    return sonuc

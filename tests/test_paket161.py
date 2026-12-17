@@ -52,3 +52,27 @@ def test_2x2_maliyetsiz_alan():
     c0, _, _ = T.sabit_secim(C, xu, gf, [["X"]] * 40, 0, 39, w=0.3, yon=0.0)
     c1, _, _ = T.sabit_secim(C, xu, gf, [["X"]] * 40, 0, 39, w=0.3, yon=0.01)
     assert c0[-1] >= c1[-1]
+
+
+def test_takvim_zamanli_null_ve_guc(monkeypatch):
+    monkeypatch.setattr(SA, "TK_N", [60])
+    monkeypatch.setattr(SA, "DELTA", [0.0, 6.0])
+    monkeypatch.setattr(SA, "PL_HAVUZ", 100)
+    monkeypatch.setattr(SA, "PL_TEKRAR", 100)
+    O, C, V, uy, sek = _panel(T=900, n=40, seed=3)
+    M = SA.matrisler(O, C, V, uy, sek)
+    gun = [d for d in range(SA.RS, len(C) - SA.H) if M["F"][d].sum() >= 3]
+    muF = float(M["REL"][gun][M["F"][gun]].mean())
+    muH = float(M["REL"][gun][M["havuz"][gun]].mean())
+    r = SA.takvim_sim(M, gun, muF, muH, np.random.default_rng(2), n_yol=80)
+    assert r["0.0"]["N60_beyhudesiz"] <= 0.1 and r["6.0"]["N60_beyhudesiz"] > r["0.0"]["N60_beyhudesiz"]
+
+
+def test_aday_takvim_olcum_sentetik():
+    import aday_tablosu as A
+    gun = [f"2026-12-{d:02d}" for d in range(1, 29)]
+    seri = {g: {"X": (100.0 + i, 101.0 + i, 1e6), "Y": (50.0, 50.0, 1e6)} for i, g in enumerate(gun)}
+    kay = {gun[2]: {"gun": gun[2], "arastir": ["X"], "satirlar": [{"kod": "X", "neden": "", "C": 0}, {"kod": "Y", "neden": "", "C": 0}],
+                    "uretim_utc": gun[2] + "T17:37"}}
+    r = A.takvim_olcum(kay, seri, {"X": "s", "Y": "s"}, yz={gun[2]: gun[2] + "T17:37"})
+    assert r["aktif_gun"] == A.H and r["ort_gunluk_pct"] > 0
