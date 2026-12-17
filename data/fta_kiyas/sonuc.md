@@ -1,6 +1,6 @@
 # F+T ve F+T+A sepet karsilastirmasi (bilgi; tavsiye degildir)
 
-Uretim 2026-12-17T17:37 UTC | olculen gun 0/60 | ort. fark (FTA - FT) None puan | NW t None | plasebo p None | **BEKLIYOR**
+Uretim 2026-12-17T21:27 UTC | olculen gun 0/60 | ort. fark (FTA - FT) None puan | NW t None | plasebo p None | **BEKLIYOR**
 
 Gun sayaci: FTA yok 2, FT yok 0, gec yayin 0, T+10 bekleyen 3, fiyat yok 0.
 
