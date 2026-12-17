@@ -13,8 +13,8 @@ kaynaklar:
   # paket165 (17.12): taze kaynak. robots.txt 17.12'de WebFetch ile okundu: "User-agent: * / Disallow: /Home/ /kap-haberi/ /analizler/"
   # -> liste sayfasi /kap-haberleri/ izinli; bildirim detay sayfalari (/kap-haberi/) ISTENMEZ, yalniz baglantisi saklanir.
   # paket166: sayfanin kendi canonical adresi /kap-haberleri (17.12 ornekte goruldu). Sembol yolu da tum sirketlerin son bildirimlerini listeliyor (17.12 14:59 kayitlari goruldu).
-  # Ayristirma deseni HTML gorulmeden yazildi: BASLIK_YOK cikarsa ornek data/kesif/kap_ikincil_cnn_turk_finans_kap_haberleri.txt'ye yazilir.
+  # paket167: 17.12 orneginde baglanti bos, bilgi arkasindaki bloklarda -> 'blok' ayristirici. Eski not: deseni HTML gorulmeden yazildi: BASLIK_YOK cikarsa ornek data/kesif/kap_ikincil_cnn_turk_finans_kap_haberleri.txt'ye yazilir.
   - {ad: "CNN Türk Finans KAP haberleri", katman: ikincil, tur: sayfa, url: "https://finans.cnnturk.com/kap-haberleri",
-     desen: "/kap-haberi/", url_teyit: "evet (17.12; liste guncel, robots /kap-haberleri/ izinli)"}
+     desen: "^/kap-haberi/", ayristirici: blok, url_teyit: "evet (17.12; liste guncel, robots /kap-haberleri/ izinli)"}
 # Degerlendirilip EKLENMEYEN (17.12): Bigpara KAP haberleri - robots.txt genel botlara izinli ama yapay zeka botlarini
 # (anthropic-ai, ClaudeBot, GPTBot vb.) tamamen yasakliyor; ciktisi Claude ajanlarinca okunacagindan kapsam disi birakildi.

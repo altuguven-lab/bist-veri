@@ -84,3 +84,34 @@ def test_kesif_ornegi_govde():
     html = "<head>" + "x" * 9000 + "</head><body>" + "y" * 3000 + '<a href="/kap-haberi/1">Özel Durum Açıklaması (Genel)</a>' + "z" * 500
     o = KI.kesif_ornegi(html)
     assert "kap-haberi/1" in o and o.startswith("# kesif ornegi") and "'kap-haberi' 1" in o
+
+
+CNN = """<ul>
+<li><a class="position-absolute w-100 h-100 href" href="/kap-haberi/ozel-durum-aciklamasi-genel-6b23"></a>
+<div class="col-2"><svg><image xlink:href="data:image/png;base64,AAAA"/></svg></div>
+<div><h6>Özel Durum Açıklaması (Genel)</h6><p>Çorum GES Projesinin Devreye Alınması</p></div>
+<div><span>17 Aralık 2026 14:57</span><b>OFSYM</b></div></li>
+<li><a class="position-absolute" href="/kap-haberi/pay-bazinda-devre-kesici-1"></a>
+<div><svg>x</svg></div><div><h6>Pay Bazında Devre Kesici Bildirimi</h6><p>AKSEN.E işlem sırasında devreye girmiştir</p>
+<span>17 Aralık 2026 14:57</span><b>AKSEN</b></div></li>
+</ul><div>footer <a href="/kap-haberi/baska">reklam metni uzun bir alt bilgi</a></div>"""
+
+
+def test_blok_ayristir_cnn():
+    o = KI.blok_ayristir(CNN, "https://finans.cnnturk.com/kap-haberleri", "^/kap-haberi/")
+    assert len(o) >= 2
+    a, b = o[0], o[1]
+    assert a["link"] == "https://finans.cnnturk.com/kap-haberi/ozel-durum-aciklamasi-genel-6b23"
+    assert "Çorum GES" in a["baslik"] and "base64" not in a["baslik"]
+    assert KI.baslik_tarihi(a["baslik"]) == "2026-12-17T14:57"
+    assert KI.kodlar(a["baslik"], "", {}, set()) == ["OFSYM"]
+    assert KI.kodlar(b["baslik"], "", {}, set()) == ["AKSEN"]
+    assert "footer" not in b["baslik"]
+
+
+def test_blok_topla_robots_yasak(monkeypatch):
+    import gorus_akisi as GA
+    monkeypatch.setattr(GA, "robots_izin", lambda url, okuyucu=None: ("YASAK", "test"))
+    monkeypatch.setattr(GA, "getir", lambda url: (_ for _ in ()).throw(AssertionError("istek atildi")))
+    kayit, o, m = KI.blok_topla({"ad": "x", "katman": "ikincil", "url": "https://finans.cnnturk.com/kap-haberleri"})
+    assert kayit["sayfa"] == "ISTENMEDI" and o == [] and m is None

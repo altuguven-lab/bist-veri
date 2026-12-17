@@ -8,6 +8,7 @@ paket165 (17.12): (a) KOD AYIKLAMA: once basliktaki "/" isaretinden onceki kod(l
 "/" yoksa yalniz bilinen kodlar (izlenen + config/universe.yml + config/bist100_uyeler.txt), "XXXXX.E" pay kodu ve basligin
 sonundaki tek kod. Sirket adindaki SANAYI, DURUM, GENEL gibi kelimeler artik kod sayilmaz. (b) TARIH: basliktaki
 "Guncelleme GG.AA.YYYY SS:DD" ya da "GG Ay YYYY SS:DD" okunur; dosyaya en yeni baslik tarihi ve TAZE/BAYAT (2 gun) yazilir.
+(d) paket167: "ayristirici: blok" kaynaklarda (CNN Turk) baslik baglantinin ARKASINDAKI bloktan okunur.
 (c) Sayfa acilip baslik cikmazsa ayristirma icin ornek data/kesif/kap_ikincil_<kaynak>.txt dosyasina yazilir (ilk 6000 karakter).
 """
 import datetime as dt
@@ -98,6 +99,7 @@ KESIF_IPUCU = re.compile(r"kap-haberi|Devre Kesici|[ÖO]zel Durum A[çc][ıi]kla
 
 
 def kesif_ornegi(metin, boy=12000):
+    metin = SVG.sub("<svg/>", metin)                                    # paket167: gomulu base64 gorseller ornegi doldurmasin
     """paket166: sayfanin basi (head) yerine bildirim listesinin oldugu bolum. Govdedeki ilk ipucunun 2000 karakter oncesinden
     baslar; ozet satirinda bagnti sayilari yazilir. Ipucu yoksa <body> baslangici, o da yoksa sayfa sonu."""
     govde = metin.find("<body")
@@ -108,6 +110,52 @@ def kesif_ornegi(metin, boy=12000):
     ozet = (f"# kesif ornegi (paket166): toplam {len(metin)} karakter, <a> {a_sayi}, 'kap-haberi' {kh_sayi}, "
             f"ipucu {'var @' + str(m.start()) if m else 'YOK (liste JS ile yukleniyor olabilir)'}; bolum {bas}-{bas + boy}\n")
     return ozet + metin[bas:bas + boy]
+
+
+SVG = re.compile(r"<svg\b.*?</svg>|<script\b.*?</script>|<style\b.*?</style>", re.S | re.I)
+
+
+def blok_ayristir(metin, taban, desen, en_fazla=25):
+    """paket167 (CNN Turk bicimi): baglanti (<a href=desen>) bos, bildirim bilgisi ARKASINDAKI bloklarda (tur, baslik, tarih, kod).
+    Her baglantidan bir sonrakine kadar olan bolumun duz metni baslik olur. Detay sayfasi ISTENMEZ; yalniz baglanti saklanir."""
+    import html as _html
+    import urllib.parse as _up
+    eslesme = [m for m in re.finditer(r'<a\b[^>]*href="([^"#]+)"[^>]*>', metin) if re.search(desen, m.group(1))]
+    out, gor = [], set()
+    for i, m in enumerate(eslesme):
+        href = _html.unescape(m.group(1))
+        if href in gor:
+            continue
+        son = eslesme[i + 1].start() if i + 1 < len(eslesme) else min(len(metin), m.end() + 200000)
+        parca = SVG.sub(" ", metin[m.end():son])
+        parca = re.split(r"</ul>", parca, maxsplit=1)[0]
+        duz = re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", " ", parca))).strip()
+        if len(duz) < 15:
+            continue
+        gor.add(href)
+        out.append({"baslik": duz[:200], "link": _up.urljoin(taban, href), "tarih": None})
+        if len(out) >= en_fazla:
+            break
+    return out
+
+
+def blok_topla(k):
+    """robots.txt kurali gorus_akisi ile ayni; YASAK/OKUNAMADI -> istek yok."""
+    durum, aciklama = ga.robots_izin(k["url"])
+    kayit = {"ad": k["ad"], "katman": k["katman"], "url": k["url"], "robots": durum, "robots_aciklama": aciklama,
+             "sayfa": None, "baslik_sayisi": 0}
+    if durum != "IZINLI":
+        kayit["sayfa"] = "ISTENMEDI"
+        return kayit, [], None
+    try:
+        metin = ga.getir(k["url"])
+    except Exception as e:                                             # noqa: BLE001
+        kayit["sayfa"] = f"SAYFA_OKUNAMADI: {type(e).__name__}"
+        return kayit, [], None
+    o = blok_ayristir(metin, k["url"], k.get("desen", "."))
+    kayit["sayfa"] = "OK" if o else "BASLIK_YOK"
+    kayit["baslik_sayisi"] = len(o)
+    return kayit, [dict(x, kaynak=k["ad"], katman=k["katman"]) for x in o], metin
 
 
 def _ad_dosya(ad):
@@ -127,7 +175,10 @@ def main():
             _son["metin"] = ga.getir(url)
             return _son["metin"]
 
-        kayit, o = ga.kaynak_topla(k, {}, getirici=getirici)
+        if k.get("ayristirici") == "blok":
+            kayit, o, son["metin"] = blok_topla(k)
+        else:
+            kayit, o = ga.kaynak_topla(k, {}, getirici=getirici)
         if kayit.get("sayfa") == "BASLIK_YOK" and son.get("metin"):
             os.makedirs(KESIF, exist_ok=True)
             open(f"{KESIF}/kap_ikincil_{_ad_dosya(k['ad'])}.txt", "w", encoding="utf-8").write(kesif_ornegi(son["metin"]))
