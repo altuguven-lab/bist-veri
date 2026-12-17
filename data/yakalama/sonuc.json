@@ -1,105 +1,242 @@
 {
- "uretim_utc": "2026-12-17T00:21",
- "on_kayit": "2026-12-16",
+ "uretim_utc": "2026-12-17T22:15",
+ "on_kayit": null,
  "ozet": {
   "ADAY": {
    "olay": 0,
-   "bekleyen": 12,
+   "bekleyen": 15,
+   "olculemez": 0,
    "hukum": "VERI_YOK"
   },
   "P2a": {
    "olay": 0,
-   "bekleyen": 2,
+   "bekleyen": 3,
+   "olculemez": 0,
    "hukum": "VERI_YOK"
   },
   "P2b": {
    "olay": 0,
    "bekleyen": 2,
+   "olculemez": 0,
    "hukum": "VERI_YOK"
   }
  },
  "olaylar": {
   "ADAY": [
    {
-    "olgun": false,
+    "kimlik": "TOASO|2026-12-11",
     "kod": "TOASO",
-    "kayit_gunu": "2026-12-11"
+    "kayit_gunu": "2026-12-11",
+    "giris": "2026-12-14",
+    "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false
    },
    {
-    "olgun": false,
+    "kimlik": "TKFEN|2026-12-11",
     "kod": "TKFEN",
-    "kayit_gunu": "2026-12-11"
+    "kayit_gunu": "2026-12-11",
+    "giris": "2026-12-14",
+    "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false
    },
    {
-    "olgun": false,
+    "kimlik": "GUBRF|2026-12-11",
     "kod": "GUBRF",
-    "kayit_gunu": "2026-12-11"
+    "kayit_gunu": "2026-12-11",
+    "giris": "2026-12-14",
+    "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false
    },
    {
-    "olgun": false,
+    "kimlik": "BIMAS|2026-12-14",
     "kod": "BIMAS",
-    "kayit_gunu": "2026-12-14"
+    "kayit_gunu": "2026-12-14",
+    "giris": "2026-12-15",
+    "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false
    },
    {
-    "olgun": false,
+    "kimlik": "TOASO|2026-12-14",
     "kod": "TOASO",
-    "kayit_gunu": "2026-12-14"
+    "kayit_gunu": "2026-12-14",
+    "giris": "2026-12-15",
+    "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false
    },
    {
-    "olgun": false,
+    "kimlik": "CCOLA|2026-12-14",
     "kod": "CCOLA",
-    "kayit_gunu": "2026-12-14"
+    "kayit_gunu": "2026-12-14",
+    "giris": "2026-12-15",
+    "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false
    },
    {
-    "olgun": false,
+    "kimlik": "DOHOL|2026-12-15",
     "kod": "DOHOL",
-    "kayit_gunu": "2026-12-15"
+    "kayit_gunu": "2026-12-15",
+    "giris": "2026-12-16",
+    "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false
    },
    {
-    "olgun": false,
+    "kimlik": "CCOLA|2026-12-15",
     "kod": "CCOLA",
-    "kayit_gunu": "2026-12-15"
+    "kayit_gunu": "2026-12-15",
+    "giris": "2026-12-16",
+    "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false
    },
    {
-    "olgun": false,
+    "kimlik": "ALARK|2026-12-15",
     "kod": "ALARK",
-    "kayit_gunu": "2026-12-15"
+    "kayit_gunu": "2026-12-15",
+    "giris": "2026-12-16",
+    "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false
    },
    {
-    "olgun": false,
+    "kimlik": "DOHOL|2026-12-16",
     "kod": "DOHOL",
-    "kayit_gunu": "2026-12-16"
+    "kayit_gunu": "2026-12-16",
+    "giris": "2026-12-17",
+    "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false
    },
    {
-    "olgun": false,
+    "kimlik": "THYAO|2026-12-16",
     "kod": "THYAO",
-    "kayit_gunu": "2026-12-16"
+    "kayit_gunu": "2026-12-16",
+    "giris": "2026-12-17",
+    "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false
    },
    {
-    "olgun": false,
+    "kimlik": "ALARK|2026-12-16",
     "kod": "ALARK",
-    "kayit_gunu": "2026-12-16"
+    "kayit_gunu": "2026-12-16",
+    "giris": "2026-12-17",
+    "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false
+   },
+   {
+    "kimlik": "ALARK|2026-12-17",
+    "kod": "ALARK",
+    "kayit_gunu": "2026-12-17",
+    "giris": null,
+    "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false
+   },
+   {
+    "kimlik": "DOHOL|2026-12-17",
+    "kod": "DOHOL",
+    "kayit_gunu": "2026-12-17",
+    "giris": null,
+    "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false
+   },
+   {
+    "kimlik": "CCOLA|2026-12-17",
+    "kod": "CCOLA",
+    "kayit_gunu": "2026-12-17",
+    "giris": null,
+    "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false
    }
   ],
   "P2a": [
    {
+    "kimlik": "EREGL|2026-12-08|2026-12-10",
+    "kod": "EREGL",
+    "giris": "2026-12-08",
+    "cikis": "2026-12-10",
     "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false,
     "sinyal": "P2_ADAY"
    },
    {
+    "kimlik": "TRALT|2026-12-10|2026-12-11",
+    "kod": "TRALT",
+    "giris": "2026-12-10",
+    "cikis": "2026-12-11",
     "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false,
+    "sinyal": "P3_SKOR_AL"
+   },
+   {
+    "kimlik": "THYAO|2026-12-07|2026-12-14",
+    "kod": "THYAO",
+    "giris": "2026-12-07",
+    "cikis": "2026-12-14",
+    "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false,
     "sinyal": "P3_SKOR_AL"
    }
   ],
   "P2b": [
    {
+    "kimlik": "EREGL|2026-12-08|2026-12-10",
+    "kod": "EREGL",
+    "giris": "2026-12-08",
+    "cikis": "2026-12-10",
     "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false,
     "sinyal": "P2_ADAY"
    },
    {
+    "kimlik": "TRALT|2026-12-10|2026-12-11",
+    "kod": "TRALT",
+    "giris": "2026-12-10",
+    "cikis": "2026-12-11",
     "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false,
     "sinyal": "P3_SKOR_AL"
    }
   ]
- }
+ },
+ "aday_sayac": {
+  "gec_yayin": 0,
+  "yayin_kaniti_yok": 0
+ },
+ "kural": "YAKALAMA + EK1 (16.12.2026, 17.12 eki): ayni fiyat kaynagi/maliyet, ortak yayin kaydi, gun bloklu plasebo, ilk N olay; kalici kimlik, OLCULEMEZ kurali (bekleme 5 islem gunu)"
 }
