@@ -1,4 +1,4 @@
-# Akşam denetimi — 2026-12-16 (üretim 2026-12-17 02:15 TR)
+# Akşam denetimi — 2026-12-16 (üretim 2026-12-17 14:07 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
@@ -23,7 +23,7 @@ Bilgi: schedule / workflow_run çalışmaları: Aday tablosu (schedule) 1, Aksam
 - Köprü commit'leri (Cloudflare tek köprü; Pipedream 08.12'den beri kapalı): TV sinyal CF 29 commit / 141 kayıt, Piyasa günlük CF 1
 - GUNLUK_OZET kapsaması: {'durum': 'TAM', 'beklenen': 32, 'gelen': 32, 'eksik': [], 'ana_surum': 'v163.2', 'denetim_tr': '16.12 18:31'}
 - Alarm sayımı (aylık arşiv, eventId tekil): 109 (GUNLUK_OZET hariç), IC_STOP 8, P2_ADAY 1, P3_HACIM_BEKLE 16, P3_RADAR 1, P3_SKOR_AL 2, P4_HAZIRLIK 25, SEKTOR_ROTASYONU 55, TASIMA 1
-- Portföy kaydı: son güncelleme 2026-08-26T06:50:00.787081+00:00 (112 gün) ⚠ 7 günden eski
+- Portföy kaydı: son güncelleme 2026-08-26T06:50:00.787081+00:00 (113 gün) ⚠ 7 günden eski
 
 ## (d) Veri tazeliği ve tutarlılık (brifing_on_kontrol.py, akşam)
 
@@ -36,6 +36,7 @@ Bilgi: schedule / workflow_run çalışmaları: Aday tablosu (schedule) 1, Aksam
 Call log:
   - navigating to "https://hedeffiyat.com.tr/", waiting until "networkidle"
 
+- Erişilemeyen: arastirma/kurum_yayin_sayfalari: BOS
 - Erişilemeyen: TÜİK takvimi (Actions): durum KESIF (ayristirici kesif asamasinda)
 - Hedef/fiyat oranı tuhaf: MGROS İş Yatırım 2026-12-15 (oran 2.35)
 - Hedef/fiyat oranı tuhaf: SOKM İş Yatırım 2026-12-15 (oran 2.7)
