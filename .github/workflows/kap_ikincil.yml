@@ -25,4 +25,4 @@ jobs:
       - name: Yayinla
         env:
           YAYIN_AD: kap-ikincil-bot
-        run: bash yayinla.sh "KAP ikincil $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/kap_ikincil.json data/kap_ikincil.md data/arsiv/kap_ikincil data/kesif
+        run: bash yayinla.sh "KAP ikincil $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/kap_ikincil.json data/kap_ikincil.md data/arsiv/kap_ikincil data/kesif/kap_ikincil_*.txt

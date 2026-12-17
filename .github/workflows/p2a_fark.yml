@@ -1,0 +1,32 @@
+# P2a SURUM FARKI (17.12.2026, paket170). ELLE calisir; salt olcum, hukum yok, TAVSIYE DEGILDIR.
+# Asama A P2a'yi eski (git ref) ve yeni alarm arsiviyle ayni fiyat paneliyle yeniden calistirip islem duzeyinde farki yazar.
+name: P2a surum farki
+on:
+  workflow_dispatch:
+    inputs:
+      eski_ref:
+        description: "Eski alarm arsivinin git ref'i (varsayilan: 12.12 alarm karnesi)"
+        required: false
+        default: "ac6df3402"
+permissions:
+  contents: write
+concurrency:
+  group: h-testleri
+  cancel-in-progress: false
+jobs:
+  fark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0          # eski alarm arsivi git gecmisinden okunur
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install yfinance==0.2.66 pandas numpy PyYAML==6.0.2
+      - run: python p2a_fark.py "${{ github.event.inputs.eski_ref || 'ac6df3402' }}"
+      - name: Yayinla
+        env:
+          YAYIN_AD: p2a-fark-bot
+        run: bash yayinla.sh "P2a surum farki $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/portfoy_kiyas/p2a_fark.md data/portfoy_kiyas/p2a_fark.json
