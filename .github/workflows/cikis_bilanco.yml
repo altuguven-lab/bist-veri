@@ -1,0 +1,26 @@
+# CIKIS ALARMLARI BILANCOSU (17.12.2026, paket161). Bilgi; hukum yok. Ayrintilar cikis_bilanco.py basinda.
+name: Cikis bilancosu
+on:
+  schedule:
+    - cron: "47 8 * * 6"            # Cumartesi; alarm karnesinden sonra
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: cikis-bilanco
+  cancel-in-progress: false
+jobs:
+  olc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy pandas
+      - run: python cikis_bilanco.py
+      - name: Yayinla
+        env:
+          YAYIN_AD: cikis-bilanco-bot
+        run: bash yayinla.sh "Cikis bilancosu $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/cikis_bilanco/sonuc.json data/cikis_bilanco/sonuc.md
