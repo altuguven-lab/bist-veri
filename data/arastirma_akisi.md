@@ -8,9 +8,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 30 |
-| haber | OK | 54 |
+| haber | OK | 58 |
 | kurum_yayin_sayfalari | OK | 46 |
-| kuresel_gorunum | OK | 17 |
+| kuresel_gorunum | OK | 16 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -150,6 +150,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Küresel kurum görünümleri ve yayınları (son 14 gün; haber ◐, kurum sayfası ✅)
 
+- 2026-12-17 **Goldman Sachs**: [Goldman Sachs 2027 Outlook Looks Past AI for Income, Growth - ETF Database](https://news.google.com/rss/articles/CBMigwFBVV95cUxQN203MmNNM1ZTZFZHNUVyUVE1Y3FZbG9OODF1OExYNUhSOUFPUUJjdXhJM0habEJETmdyTzdNb1Y1d091RmpqM09HeUQ4aHJVVGp0Rzh5RTNHTEhCaXVjaUxLOFJGQXBHZ2VGVkJteXhydzlKMGVzanN4aE9BOG9lUmtjUQ?oc=5)
 - 2026-12-17 **ING**: [FX Czech Republic 17 December Czech National Bank review: Core inflation is the key to rate stability The CNB has decided unanimously to keep the base rate unchanged at 4%](https://think.ing.com/articles/cnb-review-core-inflation-is-the-key-to-rate-stability/)
 - 2026-12-17 **ING**: [17 December ECB press conference sends hawkish signals The ECB strikes a hawkish tone for 2027, but questions remain](https://think.ing.com/articles/ecb-press-conference-sends-hawkish-signals/)
 - 2026-12-17 **ING**: [France 17 December French business confidence edges up, but a recovery remains out of sight A meaningful recovery remains elusive](https://think.ing.com/articles/french-business-confidence-edges-up-but-a-recovery-remains-out-of-sight/)
@@ -169,7 +170,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-16 **ING**: [16 December FX Daily: Currency weakness to enter policy equation We expect a hawkish hold by Sweden's Riksbank today](https://think.ing.com/articles/fx-daily-currency-weakness-to-enter-policy-equation/)
 - 2026-12-16 **ING**: [Turkey 16 December Monitoring Turkey: Reserve pressures delay monetary easing Monitoring Turkey on monthly economic developments](https://think.ing.com/articles/monitoring-turkey-reserve-pressures-delay-monetary-easing/)
 - 2026-12-16 **ING**: [16 December Rates Spark: Inflation first but growth a close second Disappointing eurozone PMIs would make a dovish turn in markets more likely](https://think.ing.com/articles/rates-spark-inflation-first-but-growth-a-close-second/)
-- 2026-12-15 **ING**: [Hungary 15 December National Bank of Hungary review: The central bank votes off the drama We're back to a hawkish tone from the National Bank of Hungary in December](https://think.ing.com/articles/national-bank-of-hungary-review-the-central-bank-votes-the-drama-off/)
 
 ## Yabancı aracı kurum takas haberleri (son 7 gün, ◐; araştırma değil, işlem akışı)
 
@@ -178,6 +178,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Diğer kurum haberleri (son 7 gün, ◐)
 
+- 2026-12-17 : [63 Hissede Hedef Fiyat Güncellendi: ASELS, TUPRS, ASTOR Dahil - Finans Hattı](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTlpJQjRNaWIyV1RMTjlUYnhleTdWd3JhMXpYSERXTWVHYkttYzROOVdiUlRHTzNhQVFBVVdvd1ZLZHNtYUJVYWhDNFp4TEZJdHY4XzRkektqaWk0ZVNULWVKTHNXNER1YjNrSlVSWVByclZrQmhpUG92czhXUkxXc0Y0ZllpMVJhYjJN?oc=5)
 - 2026-12-17 : [Tofaş'ta 64 Fon Pay Artırdı, 19 Al Tavsiyesi Geldi - Paranın Yönü](https://news.google.com/rss/articles/CBMimAFBVV95cUxPd2JuSGZGRnNzZjloY1lMN0g4SS1xTTRwS0xOWldYbjIwbXkwTFZEWFpubkhRdHFOWTN1a3pENm9Ib19VUm9lWlJITUF1cWNucGp0QjJucjMyRWxvOFUzaG9MVExhazVLVUhoUWg3bFVtMThPSHpvZ25ZSlc3Y0FlTlhQQXdVSHVTaHhKbDRKV3RrakhNZlJESQ?oc=5)
 - 2026-12-17 : [THYAO için Aralık’ta açıklanan hedef fiyatlar: 585 TL’ye ulaşabilir - Paratic Haber](https://news.google.com/rss/articles/CBMijgFBVV95cUxQLURhT3N5a2lzU0hlUGhZMUJSWjBucWMyVS1YVF82N2dRcVR5LW1BMUxERUhVd3NsMEY2WHJpMmZEZWlXQzRzTmUwTXl4QjZlQWZKZXRQZVlteG1KQ1llbmpuUU1LUm9HUVpObFNxbk1Fc1NFS0ZJSDE0cFU5d1lCaEpLRlk0WGZrVTdybFhR?oc=5)
 - 2026-12-17 : [Scope Ratings, Türkiye'nin 2027 yılı kredi notu değerlendirme takvimini açıkladı - EKOTÜRK](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORXJWa0FWdk9PMDFray1lMFUyTm9VeTdIazBMNFFGeVlPOGtfN3o1dVRPV2ZCeDY3X2FZOUlBSWxNM1AwWHF2d3p4Z0hWaUUzZm5QdUY3TEJwZzk4VHBRNHY5QmRQdU45ZFNsanh4ZHc0Q1Jqci1FeWdGY3dtWkdNZzhVekpFYmFRUEhjS2Uwdklhc0duSklieHF5NkxyV21uMGFJZy1kSjU5b1hialBXYkU3dWs0ODNhaWxV?oc=5)
@@ -192,7 +193,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-17 : [Aselsan (ASELS) Hedef Fiyat: İntegral Yatırım 536 TL Dedi - Finans Hattı](https://news.google.com/rss/articles/CBMingFBVV95cUxONzBVbnl3N0xRaFRZd1BrNUV1SUNFUWlrTXE4N0pGYjdSYUhXbF8wM3hBeUVBNFRoS3hLTFdVeEIxNUYwR2IxMjZPWjBjYk4wdHNxRTdjRm9WLUYyTWRFVEo0N1pMelYydjlZMWhfdGF0cHpXY0hpcE5oRTZYVVRNLXZ0cXFCU1IzejBKM1h5WG4yRXhteTVleEtCLUNUQQ?oc=5)
 - 2026-12-16 : [THYAO Ve TOASO Hisseleri İçin Hedef Fiyat Güncellemesi - Finans Hattı](https://news.google.com/rss/articles/CBMid0FVX3lxTE5sd3VxVnRaMWF3ZmM1REpQTFhqNlY5WTBGSmYwT25JM2tfUlpyV09zZHREYzNINEZUTWtlNzdkVnVLeGliRXVPSUh6Y292RXdmNENBZHVTZERGZ3ZLNmlYYlN2RUlfcGJMb3NQdGpBOXk0OVA0SVVJ?oc=5)
 - 2026-12-13 : [Borsada 13 hisse için yeni hedef fiyat! ABD'li devler de... - Hisse.net](https://news.google.com/rss/articles/CBMipAFBVV95cUxPYzJnaUh2OWRKSEV5N3RzM2xMbkMyb3ppbUdXcXhkM19zbUdHVXJJZXM5Yk1ST0xhSnBsaGNsNkdjd0p3LXpPYnpJeXFFbFpTQ2paQlJGd0NBdmFDSmZrUW82bTlMZjg4WUVacGxnUHFHRUNuOHkyN1JMbGdSVVVGM3RoRDBrR3VsT2xlcC13VExJSkRreVR6TjRrdTNUaWtLc09sLdIBqgFBVV95cUxQM256bmZsajVqNkZnUXI3VmVTVE1ySHg5VVd5VEpVVVdHN3lsS2lkNFZwX2tFMUhoVS1BcTBZZjdyNFJNSUsyV1pUdEJzekpIVFBwSEMwUnB6RGkwV0RwajhPNFdpMzhLemI2RG4tYVNiNG1vZEdUZ0x3WndWY0owYW5qaFozdjZGWmJTc29Mck5WSjE1cGtMSEc0SjBpai01WjVjSHBwOEdCQQ?oc=5)
-- 2026-12-13 QNB Yatırım: [QNB Türkiye Döviz Ekstre: Dolar, Euro ve Sterlin Kur Farkı Olmadan - Banka Dünyası](https://news.google.com/rss/articles/CBMiakFVX3lxTE05LXNqMzBaT1RpZUd4Yk1zdWgyeFk5VWI5QXowYWlUU21Zb1lqbzlLWndoc3Q4SWR4Uk1Nek5mYnY5WVRtRl83V3diQllFMzJfWjZyMEI1SzBwODh4cVhHbmFpblFpUTRlQnc?oc=5)
 
 Revizyon yönü yalnız bu arşivdeki önceki kayıtla karşılaştırmadır; arşiv 20.11.2026'da başladı.
 Gözlem amaçlıdır, tavsiye değildir.
