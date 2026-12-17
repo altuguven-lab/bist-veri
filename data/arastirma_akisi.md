@@ -7,10 +7,13 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | Kaynak | Durum | Adet |
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
-| hedeffiyat | OK | 30 |
+| hedeffiyat | ERISILEMEDI | Page.goto: Timeout 90000ms exceeded.
+Call log:
+  - navigating to "https://hedeffiyat.com.tr/", waiting until "networkidle"
+ |
 | haber | OK | 54 |
-| kurum_yayin_sayfalari | OK | 46 |
-| kuresel_gorunum | OK | 17 |
+| kurum_yayin_sayfalari | BOS | 0 |
+| kuresel_gorunum | OK | 19 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -75,6 +78,14 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-17 [Türkiye Hisse Senedi Stratejisi: Aralık 2026](https://arastirma.isyatirim.com.tr/2026/12/17/turkiye-hisse-senedi-stratejisi-aralik-2026/) (strateji)
+- 2026-12-17 [Konut satışları Kasım ayında yıllık bazda %11,4 gerilerken, işyeri satışları %9,8 arttı](https://arastirma.isyatirim.com.tr/2026/12/17/konut-satislari-kasim-ayinda-yillik-bazda-%114-gerilerken-isyeri-satislari-98-artti/) (diger)
+- 2026-12-17 [FX Teknik Analiz Raporu 17/12/2026](https://arastirma.isyatirim.com.tr/2026/12/17/fx-teknik-analiz-raporu-17-12-2026/) (diger)
+- 2026-12-17 [Teknik Bülten 17/12/2026](https://arastirma.isyatirim.com.tr/2026/12/17/teknik-bulten-17-12-2026/) (diger)
+- 2026-12-17 [ELÜS Günlük Bülteni 17/12/2026](https://arastirma.isyatirim.com.tr/2026/12/17/elus-gunluk-bulteni-17-12-2026/) (diger)
+- 2026-12-17 [Günlük Yabancı Oranları 17/12/2026](https://arastirma.isyatirim.com.tr/2026/12/17/gunluk-yabanci-oranlari-17-12-2026/) (diger)
+- 2026-12-17 [Piyasalarda Bugün 17/12/2026](https://arastirma.isyatirim.com.tr/2026/12/17/piyasalarda-bugun-17-12-2026/) (diger)
+- 2026-12-17 [ELÜS Günlük Bülteni 16/12/2026](https://arastirma.isyatirim.com.tr/2026/12/17/elus-gunluk-bulteni-16-12-2026/) (diger)
 - 2026-12-16 [Günlük Açığa Satış Bilgileri 17/12/2026](https://arastirma.isyatirim.com.tr/2026/12/16/gunluk-aciga-satis-bilgileri-17-12-2026/) (diger)
 - 2026-12-16 [İş Varant Raporu: İş Varant 16/12/2026](https://arastirma.isyatirim.com.tr/2026/12/16/is-varant-raporu-is-varant-16-12-2026/) (diger)
 - 2026-12-16 [FX Teknik Analiz Raporu 16/12/2026](https://arastirma.isyatirim.com.tr/2026/12/16/fx-teknik-analiz-raporu-16-12-2026/) (diger)
@@ -88,6 +99,13 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
+- 2026-12-17 **Goldman Sachs**: [Goldman Sachs, yapay zekayla ilgili harcamalardan kaynaklanan endişelerden dolayı ABD ekonomisinin 2027’deki büyüme tahminini düşürdü. 🔗 https://www.fortuneturkey.com/goldman-sachstan-abd-icin-resesyo](https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xX1hjX2lpYk50Q1F1Rk1fenhmWlJ1Z3ptYnRUdHE0WTg2R2RMNVVjQVdvRUNaLXpTRk51cHo0U2dsWkNma09UbUc1OFRlTkI0Rnc?oc=5)
+- 2026-12-17 **Bank of America**: [Bank of America'dan THY Hisselerine Yeni Alım - Turizm Gazetesi](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUzUxa0NVUFZQZlFRWk9lMVJJMlEtR2c2bVZHME9EUmdpbFJMcF9hQzRIaXZfUW03VGZRZjBralJ3eHc1a1hkeHlTa0lkbVA3TDdJM0xwNWpIUGctREtvbnYwVUNSUDRjejk5S3pwcldCZ1BIMXBIMXV2UUZJcXRob2lQT1NDU3pKRDA5Ukx1a3Brdw?oc=5)
+- 2026-12-17 **ING**: [ING’den Türkiye’nin Avrupa ödeme sistemine katılması çağrısı - EKOTÜRK](https://news.google.com/rss/articles/CBMilwFBVV95cUxQckxjTUMweDA3UWZNZjVRemRjVDZLN2hTbi1yTXpZSEtieTVMWGVMRDdkMy15UWdJTlB0cEJENU5tbFROczZNcU5RWmhiTnNDdV9uM1RxQUJfYTRJaU9FV09ZMHUzd1JiYWVfVXA4RjFXaXFCckRsVW1jenh3UzhtZWNFX3E3cC1fSmNCN0hpdldtSndzLVNr?oc=5)
+- 2026-12-17 **S&P Global**: [S&P, Türkiye'nin 2027 kredi notu değerlendirme takvimini açıkladı - Ekonomim](https://news.google.com/rss/articles/CBMirgFBVV95cUxQYktTSDV4ZVZubjR2ZzQ3M3c5QWZ3bHVwYnBDb3lYOE9BMDcyYUNUa3VDcHI4Q2lieTNGU0RmMi1VMW01TWtFZE5PU3I2X1FfSDZIQV9QMzVnbHhSVkZING1LNkNNWjNyd1cwa0VtZmc5YmJPUHJ0ZEZaNGpFM2tYcHBKSUhzOUVtNWctVVpPbndZckZ6QnlvTG0zZExxYkxSM0RjM1hlMmFrNjFzaXc?oc=5)
+- 2026-12-17 **S&P Global**: [S&P Global Türkiye’nin 2027 kredi notu tarihlerini açıkladı - Paratic Haber](https://news.google.com/rss/articles/CBMihAFBVV95cUxPR3hSR0VHQ2VUNmRuLXQxRWFDV2ZhX3Z3dmV0bzBtY1dyVzdRdU9lQy1GRHdiOFAwcll0RjJsQTJPUGl6R284LTQtRFUySU84UjR5SU9EUEdsVzhjR1VaR21TalAzbFQ1cG41YWo3TkhNaXRzTVNWaGs1b2psMXpyQm9fUWE?oc=5)
+- 2026-12-17 **S&P Global**: [S&P'nin 2027 Türkiye takvimi belli oldu: Gözler bu iki tarihte - Dünya Gazetesi](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ3p3SVdqb1JnTFpTWnJoOE1lMThmYmpVUmlySlFCMnhiaXBTMEM2T09uMFlKQTZmck52aGthWHhLSUlWQXQ0em1XcWMxdUlYMHVOblBOMk0xSkRLZHp4YnotTklmak5UbjNaYUdLbDZQOUg0TGZwd0owVnF5UkJjdkR5c2FQc2xudlhDSm1DODNTRE5aOUJSV3VianBuQVVxYTI2cndB?oc=5)
+- 2026-12-17 **S&P Global**: [S&P'den Türkiye için 2027 yılı kredi notu takvimi - 24 Saat Gazetesi Ankara](https://news.google.com/rss/articles/CBMihAFBVV95cUxQbUxfSTlwcE0tVFMyeU1OcGVlc1ZOQmh4MUJFLTctbmd3NHNMOUI4M3RCd3VSNmpOUFl2am16SDltaERSRG9OSy1oVU5NU195eHlNMk5xRG0xMXZ2NkFCTzFBNWtqcnZiZXVRSWRacjRHa3pGRUxaaGdWb0I4SFZiVG5XT3A?oc=5)
 - 2026-12-17 **S&P Global**: [S&P Global, Türkiye'nin 2027 kredi notu takvimini açıkladı - CNBC-e](https://news.google.com/rss/articles/CBMimAFBVV95cUxOVng4Z1lmOHhHeE1FZWhzVEV4dE5waHp3am1YQm1ZVVNzb3RqQ1BCV1R2X0Q1QW1HM2d2QmNydVpjdDA1LVBBM3BMby1MZFVBbTh4N21Td2ZjXzFLQklvcVVyZEQ5NWl6X3l6YnNSQldNYm1jQzhfYWw4dXFNcEs1SGV4N3lwUTBhRHF1VGVJZFpSSTlORWRWaA?oc=5)
 - 2026-12-16 **S&P Global**: [S&P Global, Türkiye'nin 2027 yılı kredi notu değerlendirme takvimini açıkladı - EKOTÜRK](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZHI1cXd3SWk0OUlSR0dCRkNMQ2F6TXJ3c3hIX1Q4c0ZyNzh1bnpjLXhEbWIzM1pIR2FGeWdING1pdUZocEdhbWVaSmpzUkI1OGpMRWVpQ3NYUmRMUFFlRk94c3lxejdWcWxFS3gxVzEyc1I3NFpvZGo0U3U5LS1jd0lhX0k1MFg4Rm82clZGRXA0X1BIWXIwZ2xsclNRak1iMFBEQUNwWWgyXzh0c2lqOXRUWFcyWTQ?oc=5)
 - 2026-12-16 **Fitch**: [Fitch, Türkiye’nin büyüme tahminini açıkladı: 2027’de ne bekleniyor? - Paratic Haber](https://news.google.com/rss/articles/CBMijAFBVV95cUxPVER5TnhubHllVGdPcDgzNTRNeE40LUdGMmQ2WDIyX3lkcjZGcnhBcEhKMVJlR0RBUDM1eUNBb0R6ZUZiVXE5aVRUZy1acmtLTVR3RnpNaXRRNGpZWmRiV0M4amNmZEU5MjRQdkV2RUpsQzh2VzBuYWZBZGVucUpiZUNFV2twYXN1M0J6UQ?oc=5)
@@ -95,7 +113,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-16 **HSBC**: [HSBC'den TOASO Hisse Hedef Fiyat Güncellemesi: 450 TL - Finans Hattı](https://news.google.com/rss/articles/CBMigAFBVV95cUxONV9FWWozUjJiUzFSOW9xZVJQZlFoeWpNUjg5R0RqYklzYkljM2FxZmdvUWhyYUdSOFJBSjNQcU4zaTdCX2VsSWZCTVJLOVdscVozTlV4aVJQajgtUlIwUXcwTjdzdGNhNUd5UUpFaWVZaHBSVFZleFRCR21TQkdqUg?oc=5)
 - 2026-12-16 **HSBC**: [HSBC, Tofaş Otomobil (TOASO) hisseleri için yeni hedef fiyatını açıkladı - Rota Borsa](https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0hvYWwybDVMT2VCUEtrSkF6VmxzOF9qN0U0WVdwYVFLdmt4WE92LThMLS1HT1FVMTZBX0RzemdESHJ6VDVFRlJqaGY5cnlRMGNYMk9HbDk1Z0tQcE1fLWxvYzNVd3hMMHNXLUVueDdBR1NZQ3VadDRZYzV4VnFzajU2eTlzczdjeHlnem1wQzR5SlpQUzFwMFNB?oc=5)
 - 2026-12-16 **Bank of America**: [Bank of America'dan Türk Hava Yolları hisselerinde dev alım - Hisse.net](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUHRvemNtTl9Vb1lxMXFZWjN3NVhXRnAxeFVSYzJ6U3ZubVBUSHR2cy0tYzBMS01kN3phZ1FFcW1FZlJKTnlubUxyMGQ4RS1Qa3lBY29UZzltWDJfUlR5ck9EZ29xS21rVXhWek9aUEtuWVZUZTRPUy1EeTNUTktweFUtMzljUF9rYlFtYmgtQmdXaUt4NkJZck5n0gGfAUFVX3lxTE9DcGlodDVicG1iSkdxSFpDbjItVHFZdlBveC1IV1B2d3VxaGFnT3hLenNtQ2Q5c09nRkVGZzEySENjM1RibVh1TGxCY1hmenFVX2tZLTlmbHNQOVZhUDhPQTlMT0dlTTd3VWQxUEZnY1RNbmpjOXkxQjJhNW9RSmRvLXZwZ0dFN0VLOUVYeFE5MjBKd3k5OGRHYmhKUlhCWQ?oc=5)
-- 2026-12-16 **Bank of America**: [Bank of America'dan THY Hisselerine Yeni Alım - Turizm Gazetesi](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUzUxa0NVUFZQZlFRWk9lMVJJMlEtR2c2bVZHME9EUmdpbFJMcF9hQzRIaXZfUW03VGZRZjBralJ3eHc1a1hkeHlTa0lkbVA3TDdJM0xwNWpIUGctREtvbnYwVUNSUDRjejk5S3pwcldCZ1BIMXBIMXV2UUZJcXRob2lQT1NDU3pKRDA5Ukx1a3Brdw?oc=5)
 - 2026-12-16 **Bank of America**: [Bank of America, THY’deki Payını Artırdı - HavaSosyalMedya](https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZaVFEN2laZm9LOWtobGc4SWMzcmZwMkszZlFEY05KZU1mX19mR2NlQW96LTJHZDhNODhRRmZ5QUhlSlgwU2dBc29tc3U3T3FldW0tSE1FUU84N3Y1N3g0ajlvdk5pcEpvemtYaWtQSnhCa1JsYXc?oc=5)
 - 2026-12-16 **Bank of America**: [BofA Türk Hava Yolları (THYAO) Hisselerinde Payını Artırdı - Finans Hattı](https://news.google.com/rss/articles/CBMibEFVX3lxTE9wQTQ2UkJyUTFvbHc4NHp4QXVqREs1YXU0eFF6c1hySFZrUjA3SS1yZGdiNTN6aTNIRWdTM0lETXFQTjB4S21nWDkxNzhQV3lrVDkxbDk2SGZjMDN5MU1ZQjdIT29KMzlWTXZDRg?oc=5)
 - 2026-12-15 **S&P Global**: [S&P'den Türkiye'deki şirketler için borçluluk ve finansman maliyeti uyarısı - 24 Saat Gazetesi](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRERiNWtFRHViN0J4azNhZ0N0clpOVXZhTDNnX0h5aXF4bmR5RGgyYlpHZFlsb3NQQklPUDZnNG9jdFhTODBKMzhvRnBnUmVzZ0MyTTU5V2h1YXo2dFVVTEJXRWl6MkhHQjVPcWZSWEpuakRuUUczRDJ2SUNhVkR2S3p0dEgxanB2b19lVFlxczY1VEZmVEctNnc1dmxydnQ0Zm40c1lB?oc=5)
@@ -107,12 +124,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-15 **Morgan Stanley**: [BIST 100 geriledi: Morgan Stanley bankalarda hedef düşürdü, gözler asgari ücrette - Investing.com Türkiye](https://news.google.com/rss/articles/CBMiygFBVV95cUxPcG42NzBXVmxoOF9GLXl4b05UYzg2T3RWbTBYLV8tUnRUdGFvUy11UHdOZ1EyRHdxUWMxR3hFSEQ2ejhPWjREV19EMDdxdEJaRjM0NzJGZE5NcEE5czJjVF95MmYtdDZpV0I3QXR2WGtrSWNIWF9OcnFLLTFZR3Q5ZmZkZE9Zb1M4Q3dVUVl2MVl3VDhVb3IwamZjaWRZQk4xV3NsV2NKQlpjWmV5dHRhendKdHN6cWNjUGRaUWNoMnFuN25MVmg3akxR?oc=5)
 - 2026-12-15 **S&P Global**: [S&P'den Türk şirketleri için kredi notu uyarısı - Bloomberght](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWGNLeEJXNnYyOTJ4TGdWZGs3UWpKN2VKVEgwZ3g0allpMGx4YW9EdmFhLTEyNzNUOWxlOE5LTS13RzE1VEZDc1JNRnVPbVJ0N2poVmJIcXM0RXJ3aEZwY2dWRFI5c1VnMC1meWVCM1lrMGdWMmdTU2NjLVFVUjJjWFhrRVgxMEl5dHVj?oc=5)
 - 2026-12-15 **S&P Global**: [S&P, Türk şirketlerinin 2027 karnesini açıkladı: Üçte biri negatif görünümde - Dünya Gazetesi](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONGdpcG16TDhWWFQtOC10Z1BPd25zYUN1VnBlM1VkWW5VU3BYY1lYejhMOG83OHp1c0VtRDZqb3ZJaWpYVTJlN1NXUzZYSF9EVEVHZ0NYbGN5bWduLW1sRnVWdU0xZC1VN3NCdWVZSWJkZFFncG1NMEs2cG0xRExyT2pLcXZPVE83czFNU0VjWXFBdmFobmpONDd3bHR2NWprN1REUWg2dUMyNWppRWNnVEZNVDJBZ1E4?oc=5)
-- 2026-12-15 **S&P Global**: [S&P'nin notladığı Türk şirketlerinin üçte biri negatif görünümde, Arçelik ve Anadolu Efes için 2027'de pahalı refinansman uyarısı geldi - Patronlar Dünyası](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPdXRXNDRPZTVpZ2kteFFaenVVQV92M3JxN2JDRHBNM2RxZm5XY3A3cGFWTkpuX0VpS2RJTE1qaE5Md0JzM1BRaHJSRzgyeXJCeEhvMFpSZWI0X0xFTU5qRXVWd2hjbXFZR2dNS0ZCNkVFWkplUndJejdwRlctYkJtaUpGQmlTWWViNk1Oa3RJMHljeWJrSncwWlNQLXFtd1NWS1A1WnNSTmFVNnAxVkk0T0lRdkRzck1yRm1VbngzaU1vS3pKcGc4ZkxjWjF4U0VtczBFZnE5bnEwcjNJMXRtSkgwa29JVWJaZ3dVajhubTVOYUtYd1dUVw?oc=5)
-- 2026-12-15 **S&P Global**: [S&P'den Türk şirketleri kredi notu uyarısı - Bloomberght](https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ3dqbHJEWDRLdjNKTXZWR1Mtb3hRSXZJUE5mOXNtelRyWjBpd3pZSk5oN1N6bGE5SEVUYW1BdGtrSDc3a3B2NkNlNThjZFRHWGtiQUxOM1gzMlEtNlE1UU5BQ0VFT1dKSmRVUjJUYVhFNnMtVzNiNTFZdUZJS3dqM0M0LXg?oc=5)
-- 2026-12-15 **S&P Global**: [S&P'den Türk şirketleri için 2027 kredi notu uyarısı - Borsa Gundem](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTmNDZkowcHdzVlVaR2FJU0tiNHZWUHdvd19PNkpPRVVpYkJhczU2dkJzSkRnY2VoNGpBX1Rxa3JXTmJmSGZVRU9fWGpLYmlFNjMtU1hWT1lGdjZNMlhPT08ya2paYTJiMDRPS3lxX1ViTU5JUjRCSWZMLUdySzBKMWVVRUtQRzZi?oc=5)
-- 2026-12-15 **S&P Global**: [S&P'den Türk şirketlerine 2027 uyarısı: Üçte biri negatif görünümde - Forbes Türkiye](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYXVvUFh4dGhwYjFkbHhFT25hX21lMG5oQzFEYzRFQ0Jsb2RDR1lsbEZEaTVneUFpVlUzZkY0RXF2MHAyNDdTYmNPY2hpLTBwREpRVGlyaXhRQVlvaG9Gc0s1eGM2TnFvUWpJZnpYSWFOSFhYZVdoWXl6RlczOS1ROVBYc01QdXlDR1B6c05pMXFFcHNhU3pXQkFVdFBhUVVheldnV1lXX2pURFlT?oc=5)
-- 2026-12-15 **S&P Global**: [S&P'den Türk şirketlerine 2027 uyarısı: 6 şirkete borç, 4 şirkete refinansman vurgusu - CNBC-e](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNWFTVE4zRjM5U1hsOFpDdHZUTVVubjR1N1BnWGY0RER0YzFrODdGZ200YVkwN1NZVjNjYU0yMUxzYThNU1hOeGpRY0dtbnVGbnljUlNKUHkwN3U4S1FuT29qbWtYM0hJaXRiU0ZoVkxQcU5qVXIxWUI4N3Jtd3FxU0wtQkhIMjRVZG03SzdpWmlnRkdDWHMtc3RmXzAwRlpXa2FTOWtES1hMS1ZkUXhVSnZUYm9BVWpJcWFB?oc=5)
-- 2026-12-15 **S&P Global**: [S&P'den Türk şirketlerine 2027 uyarısı: Borç ve finansman riskleri sürüyor - EKOTÜRK](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdzhEYUJUeE1OeVQtNFQwWUN1ZzJHU2dPYlNadC1DS19IYkp3TExpSnRaTjBNSFFpS1ZuZ0x5YWU0RWhxZ0g1V1gyTlhMMk43N3VYLXRyNnZiZ3BZU2dxT2R5b216aENBMUMyNTNSaGFnV0UtUlNIR1VCRlNUUk9LcmEtalZWaXVXdndaWlFhUFBVd29VSU5aMS1kUnN6cGp6VnVtcEhn?oc=5)
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
@@ -155,6 +166,8 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Diğer kurum haberleri (son 7 gün, ◐)
 
+- 2026-12-17 : [Türkiye'nin kredi notu için kritik takvim: 2027'de gözler bu 4 tarihte - Sabah](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSE9mRERHVTBpN3I3RV84X2JsNHJhRDRzTG9sT2p4X2ZHZUZDTDJ6VnhEaUk5YzhCcktQcEt5d0h4ckJvSjFUUTk2TGdQaTNXcDZtMVhaR1lITy12eE9hWndVaGtzXzdXaVhhblVQcUVXcGdEU2ZRMXVlQVU3bzZ3NVh2cTlENHlqNkhjWWVJcjBHNWpiV1lpOFdtSS15RzNKR0Y4enhoUm40QmpO0gGvAUFVX3lxTE9lYlNIOTU4eWVLdG9BWFhldU5jdmtkcFFfcDNqTURpUHRnbWZUM3dTSmJ1ZXY1c3lfeGtoaEJWN2h2VzNtdFFQdUlOejJqVW9VZUUyR0tpaHJtLUppZ1NvZF9DOHo0cHhpcUI5N3N0UE5YeVNBWEI5Z1g1SHlsa3p1dFFCNWFtMWpsdTV5ZTFMSFNvNjJ0NElscHVhRWRDdmp3a0VURy1kak43U2VyR2c?oc=5)
+- 2026-12-17 : [Aselsan (ASELS) Hedef Fiyat: İntegral Yatırım 536 TL Dedi - Finans Hattı](https://news.google.com/rss/articles/CBMingFBVV95cUxONzBVbnl3N0xRaFRZd1BrNUV1SUNFUWlrTXE4N0pGYjdSYUhXbF8wM3hBeUVBNFRoS3hLTFdVeEIxNUYwR2IxMjZPWjBjYk4wdHNxRTdjRm9WLUYyTWRFVEo0N1pMelYydjlZMWhfdGF0cHpXY0hpcE5oRTZYVVRNLXZ0cXFCU1IzejBKM1h5WG4yRXhteTVleEtCLUNUQQ?oc=5)
 - 2026-12-16 : [THYAO Ve TOASO Hisseleri İçin Hedef Fiyat Güncellemesi - Finans Hattı](https://news.google.com/rss/articles/CBMid0FVX3lxTE5sd3VxVnRaMWF3ZmM1REpQTFhqNlY5WTBGSmYwT25JM2tfUlpyV09zZHREYzNINEZUTWtlNzdkVnVLeGliRXVPSUh6Y292RXdmNENBZHVTZERGZ3ZLNmlYYlN2RUlfcGJMb3NQdGpBOXk0OVA0SVVJ?oc=5)
 - 2026-12-16 : [Scope Ratings, Türkiye'nin 2027 yılı kredi notu değerlendirme takvimini açıkladı - EKOTÜRK](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORXJWa0FWdk9PMDFray1lMFUyTm9VeTdIazBMNFFGeVlPOGtfN3o1dVRPV2ZCeDY3X2FZOUlBSWxNM1AwWHF2d3p4Z0hWaUUzZm5QdUY3TEJwZzk4VHBRNHY5QmRQdU45ZFNsanh4ZHc0Q1Jqci1FeWdGY3dtWkdNZzhVekpFYmFRUEhjS2Uwdklhc0duSklieHF5NkxyV21uMGFJZy1kSjU5b1hialBXYkU3dWs0ODNhaWxV?oc=5)
 - 2026-12-13 QNB Yatırım: [QNB Türkiye Döviz Ekstre: Dolar, Euro ve Sterlin Kur Farkı Olmadan - Banka Dünyası](https://news.google.com/rss/articles/CBMiakFVX3lxTE05LXNqMzBaT1RpZUd4Yk1zdWgyeFk5VWI5QXowYWlUU21Zb1lqbzlLWndoc3Q4SWR4Uk1Nek5mYnY5WVRtRl83V3diQllFMzJfWjZyMEI1SzBwODh4cVhHbmFpblFpUTRlQnc?oc=5)
