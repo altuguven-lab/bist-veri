@@ -349,12 +349,62 @@ def olc(kayitlar, seri, sektor, bas=None, sayac=None, yz=None):
     return satir
 
 
+_TK_VEK = {}
+
+
+def _takvim_vektor(kod, i, seri, gunler, havuz, sektor, haric):
+    """Pozisyonun H gunluk goreli getiri vektoru (aday - eslesmis kontrol, %, maliyet giris/cikis gunune yari yari) ya da None."""
+    a = (id(seri), kod, i)
+    if a in _TK_VEK:
+        return _TK_VEK[a]
+    kon = eslesmis(kod, i, seri, gunler, havuz, sektor, haric)
+    v = None
+    if kon:
+        v = []
+        for j in range(1, H + 1):
+            g, g0 = gunler[i + j], gunler[i + j - 1]
+            try:
+                if j == 1:
+                    r = seri[g][kod][1] / seri[g][kod][0] - seri[g][kon][1] / seri[g][kon][0]
+                else:
+                    r = seri[g][kod][1] / seri[g0][kod][1] - seri[g][kon][1] / seri[g0][kon][1]
+            except (KeyError, ZeroDivisionError):
+                r = None
+            v.append(None if r is None else r * 100 - (MALIYET / 2 if j in (1, H) else 0.0))
+    _TK_VEK[a] = v
+    return v
+
+
+def takvim_plasebo(girisler, seri, sektor, gercek_ort, n=SIM, tohum=20261217):
+    """17.12 (paket163; Ek 3): her giris gununde havuzdan rastgele ayni sayida hisse, ayni kontrol ve takvim kurali. p = plasebo
+    ortalamasinin (aktif gun ortalamasi) gercek ortalamaya esit ya da ustunde oldugu oran."""
+    gunler = list(seri)
+    rng = np.random.default_rng(tohum)
+    sim = []
+    for _ in range(n):
+        top, say = {}, {}
+        for i, k_say, havuz in girisler:
+            sec = rng.choice(havuz, min(k_say, len(havuz)), replace=False) if havuz else []
+            for kod in sec:
+                v = _takvim_vektor(kod, i, seri, gunler, havuz, sektor, set(sec))
+                if not v:
+                    continue
+                for j, r in enumerate(v, start=1):
+                    if r is not None:
+                        g = gunler[i + j]
+                        top[g] = top.get(g, 0.0) + r
+                        say[g] = say.get(g, 0) + 1
+        if top:
+            sim.append(float(np.mean([top[g] / say[g] for g in top])))
+    return round(float((np.array(sim) >= gercek_ort).mean()), 4) if sim else None
+
+
 def takvim_olcum(kayitlar, seri, sektor, bas=None, yz=None):
     """17.12 (paket162; Ek 3 adayi, BILGI): takvim zamanli portfoy. Her ARASTIR adayi d+1 acilis -> d+10 kapanis tutulur, eslesmis
     kontrolle (ayni kural) gunluk goreli getiri; maliyet %0,25 gidis-donus (giris ve cikis gunune yari yari). Her takvim gunu o gun
     tutulan pozisyonlarin esit agirlikli ortalamasi -> tek gunluk seri (pencereler ortusmez). Gec yayin / yayin kaniti yok gunler girmez."""
     gunler = list(seri)
-    top, say = {}, {}
+    top, say, girisler = {}, {}, []
     for gun, k in sorted(kayitlar.items()):
         if gun not in seri or k.get("durum") == "VERI_EKSIK" or not k.get("arastir") or (bas and gun < bas):
             continue
@@ -364,25 +414,20 @@ def takvim_olcum(kayitlar, seri, sektor, bas=None, yz=None):
         if i + H >= len(gunler):
             continue
         havuz = uygun_havuz(k)
+        girisler.append((i, len(k["arastir"]), havuz))
         for kod in k["arastir"]:
-            kon = eslesmis(kod, i, seri, gunler, havuz, sektor, set(k["arastir"]))
-            if not kon:
+            v = _takvim_vektor(kod, i, seri, gunler, havuz, sektor, set(k["arastir"]))
+            if not v:
                 continue
-            for j in range(1, H + 1):
-                g, g0 = gunler[i + j], gunler[i + j - 1]
-                try:
-                    if j == 1:
-                        r = seri[g][kod][1] / seri[g][kod][0] - seri[g][kon][1] / seri[g][kon][0]
-                    else:
-                        r = seri[g][kod][1] / seri[g0][kod][1] - seri[g][kon][1] / seri[g0][kon][1]
-                except (KeyError, ZeroDivisionError):
+            for j, r in enumerate(v, start=1):
+                if r is None:
                     continue
-                r = r * 100 - (MALIYET / 2 if j in (1, H) else 0.0)
+                g = gunler[i + j]
                 top[g] = top.get(g, 0.0) + r
                 say[g] = say.get(g, 0) + 1
     seri_g = [(g, top[g] / say[g]) for g in sorted(top)]
     x = [v for _, v in seri_g]
-    return {"aktif_gun": len(x), "ort_gunluk_pct": round(float(np.mean(x)), 4) if x else None,
+    return {"aktif_gun": len(x), "_girisler": girisler, "ort_gunluk_pct": round(float(np.mean(x)), 4) if x else None,
             "nw_t_lag5": round(nw_t(x, lag=5), 2) if len(x) >= 10 and nw_t(x, lag=5) is not None else None,
             "ilk_gun": seri_g[0][0] if seri_g else None, "son_gun": seri_g[-1][0] if seri_g else None,
             "seri": [[g, round(v, 4)] for g, v in seri_g]}
@@ -462,7 +507,7 @@ def kayit_kur(gun, seri, uyeler):
     return t
 
 
-def ozet_kur(kayit, s, bas, p, simdi, sayac=None):
+def ozet_kur(kayit, s, bas, p, simdi, sayac=None, takvim=None):
     x = [r["fark_pct"] for r in s]
     ort = float(np.mean(x)) if x else None
     t_ = nw_t(x)
@@ -482,6 +527,25 @@ def ozet_kur(kayit, s, bas, p, simdi, sayac=None):
             hk = "KENAR_YOK (erken, beyhude)"
         elif ard.get("durum") == "SON_GECMEDI":
             hk = "KENAR_YOK"
+    # 17.12 (paket163): Ek 3 onayliysa hukum TAKVIM ZAMANLI olcumle (ADAY_TAKVIM plani: 250 aktif gun, beyhudeliksiz, DUSUK GUC);
+    # eski (ortusen pencere) olcum ve Ek 2 karari bilgi olarak kalir.
+    ard_takvim = None
+    if takvim and ak.ek1_onayli(ak.EK3) and not takvim.get("hata"):
+        xs = [v for _, v in takvim["seri"]]
+        tz = nw_t(xs, lag=5) if len(xs) >= 10 else None
+        to = float(np.mean(xs)) if xs else None
+        tp = takvim.get("plasebo_p")
+        ard_takvim = ak.kayitli_karar("ADAY_TAKVIM", tz, len(xs), ek_kosul=bool(to is not None and to > 0 and tp is not None and tp < 0.05),
+                                      gozlem=xs, z_fn=lambda o: nw_t(o, lag=5), ek_fn=lambda o: False if (not o or float(np.mean(o)) <= 0) else None,
+                                      veri_kesimi=takvim.get("son_gun"), tarihler=[g for g, _ in takvim["seri"]])
+        ard_takvim["etiket"] = "DUSUK GUC (1 puanda ~%22; KENAR_YOK = olculemedi)"
+        hk_eski = hk
+        hk = "BEKLIYOR"
+        if ard_takvim.get("durum") in ("ERKEN_GECTI", "SON_GECTI"):
+            hk = "GECTI" + (" (erken)" if ard_takvim["durum"] == "ERKEN_GECTI" else "")
+        elif ard_takvim.get("durum") == "SON_GECMEDI":
+            hk = "KENAR_YOK (olculemedi; dusuk guc)" if (tz or 0) > -2 else "TERS"
+        ard_takvim["eski_olcum_hukmu_bilgi"] = hk_eski
     ileri = {g: k for g, k in kayit.items() if not bas or g >= bas}
     kmb = sorted({kb for r in s for kb in r["kombinasyon"].values()})
     kf = [r["kapanis_fark_pct"] for r in s if r["kapanis_fark_pct"] is not None]
@@ -496,7 +560,7 @@ def ozet_kur(kayit, s, bas, p, simdi, sayac=None):
             # 14.12 (paket132): kombinasyon ortalamasi ADAY bazinda (ayni gundeki F+T+A ve F+T adaylari ayri gruplara)
             "kombinasyon": {kb: {"ort": round(float(np.mean(v)), 3), "aday": len(v)} for kb in kmb
                             for v in [[f for r in s for kod, f in (r.get("aday_fark") or {}).items() if r["kombinasyon"].get(kod) == kb]] if v},
-            "gun_sayaci": dict(sayac or {}), "ardisik": ard}
+            "gun_sayaci": dict(sayac or {}), "ardisik": ard, "ardisik_takvim": ard_takvim}
 
 
 def main():
@@ -527,12 +591,15 @@ def main():
     s = olc(kayit, seri, sektor, bas=bas, sayac=sayac, yz=yz)
     ort = float(np.mean([r["fark_pct"] for r in s])) if s else None
     p = plasebo(s, kayit, seri, sektor, ort) if len(s) >= 10 else None
-    ozet = ozet_kur(kayit, s, bas, p, simdi, sayac)
-    hk = ozet["hukum"]
-    try:                              # 17.12 (paket162): takvim zamanli olcum (bilgi; Ek 3 onaylanana kadar hukme girmez)
+    try:                              # 17.12 (paket162-163): takvim zamanli olcum; Ek 3 onayliysa hukum bununla
         tk = takvim_olcum(kayit, seri, sektor, bas=bas, yz=yz)
+        tk["plasebo_p"] = (takvim_plasebo(tk["_girisler"], seri, sektor, tk["ort_gunluk_pct"])
+                           if tk["aktif_gun"] >= 10 and tk["ort_gunluk_pct"] is not None else None)
     except Exception as e:            # noqa: BLE001
         tk = {"hata": f"{type(e).__name__}: {str(e)[:120]}"}
+    tk.pop("_girisler", None)
+    ozet = ozet_kur(kayit, s, bas, p, simdi, sayac, takvim=tk)
+    hk = ozet["hukum"]
     json.dump({"ozet": ozet, "olcum": s, "takvim": tk}, open(f"{CIKTI}/sonuc.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     son = kayit.get(gun) if gun else None
     import ardisik_karar as _ak
@@ -541,7 +608,10 @@ def main():
          f"{ozet['temiz_bos_liste_gunu']}) | olculen {len(s)}/{MIN_GUN_HUKUM} | ort. fark {ozet['ort_fark_pct']} | NW t {ozet['nw_t']} | "
          f"bootstrap {ozet['bootstrap95']} | plasebo p {p} | **{hk}**", "",
          f"Takvim zamanli olcum (Ek 3 adayi, bilgi): aktif gun {tk.get('aktif_gun')}, gunluk ort. {tk.get('ort_gunluk_pct')} puan, "
-         f"NW t (gecikme 5) {tk.get('nw_t_lag5')}" + (f" | HATA {tk['hata']}" if tk.get("hata") else "") + ".", "",
+         f"NW t (gecikme 5) {tk.get('nw_t_lag5')}, plasebo p {tk.get('plasebo_p')}" + (f" | HATA {tk['hata']}" if tk.get("hata") else "")
+         + (f" | HUKUM OLCUMU (Ek 3): {ozet['ardisik_takvim'].get('durum')} n {ozet['ardisik_takvim'].get('n')}/250, esik "
+            f"{ozet['ardisik_takvim'].get('esik') or ozet['ardisik_takvim'].get('sonraki_esik')}; {ozet['ardisik_takvim']['etiket']}"
+            if ozet.get("ardisik_takvim") else " (bilgi; Ek 3 onaysiz)") + ".", "",
          f"Bagliyici olcum: {ozet['olcum']}. Bilgi: kapanistan kapanisa {ozet['bilgi_kapanis_kapanis_ort_pct']}; kombinasyon kirilimi "
          f"{ozet['kombinasyon'] or '-'}; tekrar orani {ozet['tekrar_orani']}; T+10 fiyati olmadigi icin dislanan {ozet['t10_dislanan']}.",
          f"Gun sayaci: adayli {sayac.get('adayli', 0)}, olgun (T+10 doldu) {sayac.get('olgun', 0)}, olculemeyen (tum adaylar dislandi) "

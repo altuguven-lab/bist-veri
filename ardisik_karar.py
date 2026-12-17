@@ -145,6 +145,8 @@ PLANLAR = {
     "ADAY_TABLOSU": {"N": 60, "bakislar": list(range(15, 61, 5)), "alfa": 0.025, "birim": "olculen gun"},
     "H2_ILERI": {"N": 60, "bakislar": [32, 37, 42, 46, 51, 56, 60], "alfa": 0.0084, "birim": "islem gunu"},
     "P2": {"N": 120, "bakislar": [40, 60, 80, 100, 120], "alfa": 0.05, "birim": "islem gunu"},
+    # 17.12 (paket163): ON_KAYIT_ARDISIK_EK3 secim kurali (madde 4): hicbir plan 1 puanda %50 guce ulasmadi -> N 250, beyhudeliksiz
+    "ADAY_TAKVIM": {"N": 250, "bakislar": [83, 125, 167, 208, 250], "alfa": 0.025, "birim": "aktif gun", "beyhude": False},
 }
 _SINIR = {}
 
@@ -170,6 +172,7 @@ if ek1_onayli():
 # 16.12.2026 (paket158): ON_KAYIT_ARDISIK_EK2.md onayliysa ADAY_TABLOSU etkinlik esikleri sifir-etki kalibrasyonuyla 1,701 ile carpilir
 # (ortusen 10 gunluk pencereler; 16.12 simulasyonunda kalibrasyonsuz yanlis gecis %13-14, hedef %2,5).
 EK2 = "ON_KAYIT_ARDISIK_EK2.md"
+EK3 = "ON_KAYIT_ARDISIK_EK3.md"
 EK2_DEGISIKLIK = {"ADAY_TABLOSU": {"carpan": 1.701}}
 if ek1_onayli(EK2):
     for _t, _d in EK2_DEGISIKLIK.items():
@@ -205,7 +208,7 @@ def test_karari(test, z, n, ek_kosul=True):
         out["durum"] = f"ILK_BAKIS_BEKLENIYOR ({n}/{p['bakislar'][0]})"
         out["kosullu_guc"] = round(kosullu_guc(z, n / p["N"], sinir[-1], tasarim_drift(p["alfa"])), 3) if n > 0 else None
         return out
-    r = karar(z, n, p["N"], p["bakislar"], p["alfa"], sinir=sinir)
+    r = karar(z, n, p["N"], p["bakislar"], p["alfa"], sinir=sinir, futility_cp=0.10 if p.get("beyhude", True) else -1.0)
     if r["durum"] == "RESMI_BAKIS_DEGIL":
         r["kosullu_guc"] = round(kosullu_guc(z, n / p["N"], sinir[-1], tasarim_drift(p["alfa"])), 3)
     if r["durum"] in ("ERKEN_GECTI", "SON_GECTI") and not ek_kosul:
@@ -300,7 +303,8 @@ def kayitli_karar(test, z, n, ek_kosul=True, kol=None, gozlem=None, z_fn=None, e
             e = ek_fn(onek) if ek_fn else None
             ekb, ek_not = bool(e), (None if e is not None else "ek kosul onekte hesaplanamadi -> saglanmadi sayildi")
             kaynak = "yeniden_kuruldu"
-        r = karar(zb, b, p["N"], p["bakislar"], p["alfa"], sinir=sinir) if zb is not None else {"durum": "VERI_YOK"}
+        r = (karar(zb, b, p["N"], p["bakislar"], p["alfa"], sinir=sinir, futility_cp=0.10 if p.get("beyhude", True) else -1.0)
+             if zb is not None else {"durum": "VERI_YOK"})
         if r["durum"] in ("ERKEN_GECTI", "SON_GECTI") and not ekb:
             r["durum"] = "DEVAM" if r["durum"] == "ERKEN_GECTI" else "SON_GECMEDI"
         rec = {"test": test, "kol": kol, "bakis_n": b, "bakis_no": p["bakislar"].index(b) + 1, "N": p["N"],

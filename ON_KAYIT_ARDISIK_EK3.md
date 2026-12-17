@@ -22,3 +22,21 @@ Hazırlayan: Claude, 17.12.2026 (paket162). Dayanak: tam zincir sıfır-etki sim
 ## Ek 2 ile ilişki
 
 Ek 3 onaylanırsa aday tablosunun hükmü takvim zamanlı ölçümle verilir; Ek 2 çarpanı (1,701) yalnız eski (örtüşen pencere) ölçüm için geçerli kalır ve o ölçüm bilgi olarak raporlanmaya devam eder.
+
+## Not (17.12.2026, paket163) — plan seçimi (madde 5)
+
+Kaynak: `sifir_etki.py` Ek 3 sonrası ilk çalışma, run 50002039095 (data/sifir_etki/sonuc.json, üretim 2026-12-17T07:35 UTC); 1000 yol, tohum 20261217.
+
+| Etki (puan / 10 gün / aday) | N60 | N120 | N180 | N250 (beyhudeliksiz) |
+|---|---|---|---|---|
+| 0 (yanlış geçiş) | 0,031 | 0,015 | 0,010 | **0,006** |
+| 1,0 | 0,114 | 0,139 | 0,169 | **0,216** |
+| 2,0 | 0,300 | 0,475 | 0,612 | **0,712** |
+
+(Beyhudelik açık ve kapalı arasında fark en çok 0,004.)
+
+- Madde 2: dört N de uygun (yanlış geçiş MC %95 alt sınırı ≤ 0,025).
+- Madde 3: hiçbir plan 1 puanda %50 güce ulaşmadı.
+- **Madde 4 uygulandı: N = 250 aktif gün, beyhudelik kapalı, "DÜŞÜK GÜÇ" etiketi.** Bakışlar 83 · 125 · 167 · 208 · 250; tek yönlü α 0,025, O'Brien-Fleming eşikleri 3,697 · 2,971 · 2,538 · 2,252 · 2,040. 250 aktif günde "KENAR_YOK" sonucu "ölçülemedi" diye okunur.
+- Karşılaştırma: Ek 2 ile eski ölçüm 2 puanda %12,7 güç veriyordu; takvim zamanlı ölçüm 250 günde %71.
+- Kodda plan adı `ADAY_TAKVIM`; resmî bakış kaydı `data/ardisik/ADAY_TAKVIM.jsonl`.

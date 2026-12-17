@@ -76,3 +76,24 @@ def test_aday_takvim_olcum_sentetik():
                     "uretim_utc": gun[2] + "T17:37"}}
     r = A.takvim_olcum(kay, seri, {"X": "s", "Y": "s"}, yz={gun[2]: gun[2] + "T17:37"})
     assert r["aktif_gun"] == A.H and r["ort_gunluk_pct"] > 0
+
+
+def test_aday_takvim_plani_beyhudesiz():
+    import ardisik_karar as ak
+    p = ak.PLANLAR["ADAY_TAKVIM"]
+    assert p["N"] == 250 and p["beyhude"] is False and p["bakislar"] == [83, 125, 167, 208, 250]
+    r = ak.test_karari("ADAY_TAKVIM", -3.0, 83)
+    assert r.get("durum") != "BEYHUDE"
+
+
+def test_aday_takvim_plasebo_sentetik():
+    import aday_tablosu as A
+    gun = [f"2026-11-{d:02d}" for d in range(1, 29)] + [f"2026-12-{d:02d}" for d in range(1, 29)]
+    seri = {g: {k: (100.0 + (i if k == "X" else 0), 100.5 + (i if k == "X" else 0), 1e6) for k in ("X", "Y", "Z", "W")} for i, g in enumerate(gun)}
+    sek = {k: "s" for k in "XYZW"}
+    satir = [{"kod": k, "neden": "", "C": 0} for k in "XYZW"]
+    kay = {gun[i]: {"gun": gun[i], "arastir": ["X"], "satirlar": satir, "uretim_utc": gun[i] + "T17:37"} for i in range(2, 30, 3)}
+    yz = {g: g + "T17:37" for g in kay}
+    tk = A.takvim_olcum(kay, seri, sek, yz=yz)
+    p = A.takvim_plasebo(tk["_girisler"], seri, sek, tk["ort_gunluk_pct"], n=200)
+    assert tk["aktif_gun"] > 20 and p is not None and p < 0.5
