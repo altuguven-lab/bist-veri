@@ -7,10 +7,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | Kaynak | Durum | Adet |
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
-| hedeffiyat | ERISILEMEDI | Page.goto: Timeout 90000ms exceeded.
-Call log:
-  - navigating to "https://hedeffiyat.com.tr/", waiting until "networkidle"
- |
+| hedeffiyat | OK | 30 |
 | haber | OK | 54 |
 | kurum_yayin_sayfalari | OK | 46 |
 | kuresel_gorunum | OK | 17 |
@@ -48,9 +45,6 @@ Call log:
 | 2026-12-10 | FROTO | J. P. Morgan (-) | 100.0 | Endeks Üstü Getiri | ASAGI (226.8 → -55.9%) ⚠ buyuk fark: pay/hak duzeltmesi ya da eski kayit olabilir, teyitsiz | ✅ (toplayıcı) |
 | 2026-12-10 | TOASO | J. P. Morgan (-) | 494.0 | Endeks Üstü Getiri | YUKARI (327.6 → 50.8%) ⚠ buyuk fark: pay/hak duzeltmesi ya da eski kayit olabilir, teyitsiz | ✅ (toplayıcı) |
 | 2026-12-10 | BIMAS | J. P. Morgan (-) | 694.0 | Endeks Üstü Getiri | YUKARI (457.0 → 51.9%) ⚠ buyuk fark: pay/hak duzeltmesi ya da eski kayit olabilir, teyitsiz | ✅ (toplayıcı) |
-| 2026-12-09 | PGSUS | Vakıf Yatırım (B) | 220.0 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
-| 2026-12-09 | TAVHL | Vakıf Yatırım (B) | 427.0 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
-| 2026-12-09 | THYAO | Vakıf Yatırım (B) | 450.0 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
 
 ## Diğer BIST100 hedef/tavsiye (son 7 gün)
 
@@ -78,7 +72,6 @@ Call log:
 | 2026-12-10 | ARCLK | J. P. Morgan (-) | 110.0 | Endeks Üstü Getiri | ASAGI (216.0 → -49.1%) ⚠ buyuk fark: pay/hak duzeltmesi ya da eski kayit olabilir, teyitsiz | ✅ (toplayıcı) |
 | 2026-12-10 | SOKM | J. P. Morgan (-) | 81.0 | TUT | YUKARI (77.0 → 5.2%) | ✅ (toplayıcı) |
 | 2026-12-10 | MAVI | KuveytTürk Yatırım (-) | 52.0 | AL | AYNI | ✅ (toplayıcı) |
-| 2026-12-09 | TTRAK | Deniz Yatırım (B) | 564.0 | TUT | AYNI | ✅ (toplayıcı) |
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
@@ -92,19 +85,11 @@ Call log:
 - 2026-12-16 [Teknik Bülten 16/12/2026](https://arastirma.isyatirim.com.tr/2026/12/16/teknik-bulten-16-12-2026/) (diger)
 - 2026-12-16 [Günlük Yabancı Oranları 16/12/2026](https://arastirma.isyatirim.com.tr/2026/12/16/gunluk-yabanci-oranlari-16-12-2026/) (diger)
 - 2026-12-16 [Günlük Açığa Satış Bilgileri 16/12/2026](https://arastirma.isyatirim.com.tr/2026/12/16/gunluk-aciga-satis-bilgileri-16-12-2026/) (diger)
-- 2026-12-15 [Uluslararası Piyasalar Kapanış Raporu – 15.12.2026](https://arastirma.isyatirim.com.tr/2026/12/16/uluslararasi-piyasalar-kapanis-raporu-15-12-2026-2/) (diger)
-- 2026-12-15 [En Çok Önerilenler Listesinde Değişiklikler](https://arastirma.isyatirim.com.tr/2026/12/15/en-cok-onerilenler-listesinde-degisiklikler-52/) (diger)
-- 2026-12-15 [İş Varant | İtfalar 15.12.2026](https://arastirma.isyatirim.com.tr/2026/12/15/is-varant-itfalar-15-12-2026/) (diger)
-- 2026-12-15 [İş Varant Raporu: İş Varant 15/12/2026](https://arastirma.isyatirim.com.tr/2026/12/15/is-varant-raporu-is-varant-15-12-2026/) (diger)
-- 2026-12-15 [FX Teknik Analiz Raporu 15/12/2026](https://arastirma.isyatirim.com.tr/2026/12/15/fx-teknik-analiz-raporu-15-12-2026/) (diger)
-- 2026-12-15 [Piyasalarda Bugün 15/12/2026](https://arastirma.isyatirim.com.tr/2026/12/15/piyasalarda-bugun-15-12-2026/) (diger)
-- 2026-12-15 [Gıda Perakende Sektör Raporu](https://arastirma.isyatirim.com.tr/2026/12/15/gida-perakende-sektor-raporu/) (diger)
-- 2026-12-15 [ELÜS Günlük Bülteni 15/12/2026](https://arastirma.isyatirim.com.tr/2026/12/15/elus-gunluk-bulteni-15-12-2026/) (diger)
-- 2026-12-15 [Sermaye Artırımları/Azaltımları ve Temettü Ödemeleri 15/12/2026](https://arastirma.isyatirim.com.tr/2026/12/15/sermaye-artirimlari-azaltimlari-ve-temettu-odemeleri-15-12-2026/) (diger)
-- 2026-12-15 [Pay Geri Alımları 15/12/2026](https://arastirma.isyatirim.com.tr/2026/12/15/pay-geri-alimlari-15-12-2026/) (diger)
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
+- 2026-12-17 **S&P Global**: [S&P Global, Türkiye'nin 2027 kredi notu takvimini açıkladı - CNBC-e](https://news.google.com/rss/articles/CBMimAFBVV95cUxOVng4Z1lmOHhHeE1FZWhzVEV4dE5waHp3am1YQm1ZVVNzb3RqQ1BCV1R2X0Q1QW1HM2d2QmNydVpjdDA1LVBBM3BMby1MZFVBbTh4N21Td2ZjXzFLQklvcVVyZEQ5NWl6X3l6YnNSQldNYm1jQzhfYWw4dXFNcEs1SGV4N3lwUTBhRHF1VGVJZFpSSTlORWRWaA?oc=5)
+- 2026-12-16 **S&P Global**: [S&P Global, Türkiye'nin 2027 yılı kredi notu değerlendirme takvimini açıkladı - EKOTÜRK](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZHI1cXd3SWk0OUlSR0dCRkNMQ2F6TXJ3c3hIX1Q4c0ZyNzh1bnpjLXhEbWIzM1pIR2FGeWdING1pdUZocEdhbWVaSmpzUkI1OGpMRWVpQ3NYUmRMUFFlRk94c3lxejdWcWxFS3gxVzEyc1I3NFpvZGo0U3U5LS1jd0lhX0k1MFg4Rm82clZGRXA0X1BIWXIwZ2xsclNRak1iMFBEQUNwWWgyXzh0c2lqOXRUWFcyWTQ?oc=5)
 - 2026-12-16 **Fitch**: [Fitch, Türkiye’nin büyüme tahminini açıkladı: 2027’de ne bekleniyor? - Paratic Haber](https://news.google.com/rss/articles/CBMijAFBVV95cUxPVER5TnhubHllVGdPcDgzNTRNeE40LUdGMmQ2WDIyX3lkcjZGcnhBcEhKMVJlR0RBUDM1eUNBb0R6ZUZiVXE5aVRUZy1acmtLTVR3RnpNaXRRNGpZWmRiV0M4amNmZEU5MjRQdkV2RUpsQzh2VzBuYWZBZGVucUpiZUNFV2twYXN1M0J6UQ?oc=5)
 - 2026-12-16 **Bank of America**: [ASTOR ve BIMAS’ta satış: BofA bugün hangi hisseleri seçti? - YatırımX](https://news.google.com/rss/articles/CBMinAFBVV95cUxOc09KTXYyMFhjLUtodjVoQklZcU1YZzRNYVVKdi0xNkRVUC1LbzVYN3c2UWxtdGtEQllsZTZadFNKZ25wbTdzR0dOdUtRdkpOWUY5ak9GWG5wSUd1ZXF6bzlwS0RmV1BiWjZiUXFUV3FBSk5Pa3pCVkJNMDhISlZTV05HMEk3OGxSZWtqTzhOeDMzS3o4cThXNVNod3U?oc=5)
 - 2026-12-16 **HSBC**: [HSBC'den TOASO Hisse Hedef Fiyat Güncellemesi: 450 TL - Finans Hattı](https://news.google.com/rss/articles/CBMigAFBVV95cUxONV9FWWozUjJiUzFSOW9xZVJQZlFoeWpNUjg5R0RqYklzYkljM2FxZmdvUWhyYUdSOFJBSjNQcU4zaTdCX2VsSWZCTVJLOVdscVozTlV4aVJQajgtUlIwUXcwTjdzdGNhNUd5UUpFaWVZaHBSVFZleFRCR21TQkdqUg?oc=5)
@@ -128,8 +113,6 @@ Call log:
 - 2026-12-15 **S&P Global**: [S&P'den Türk şirketlerine 2027 uyarısı: Üçte biri negatif görünümde - Forbes Türkiye](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYXVvUFh4dGhwYjFkbHhFT25hX21lMG5oQzFEYzRFQ0Jsb2RDR1lsbEZEaTVneUFpVlUzZkY0RXF2MHAyNDdTYmNPY2hpLTBwREpRVGlyaXhRQVlvaG9Gc0s1eGM2TnFvUWpJZnpYSWFOSFhYZVdoWXl6RlczOS1ROVBYc01QdXlDR1B6c05pMXFFcHNhU3pXQkFVdFBhUVVheldnV1lXX2pURFlT?oc=5)
 - 2026-12-15 **S&P Global**: [S&P'den Türk şirketlerine 2027 uyarısı: 6 şirkete borç, 4 şirkete refinansman vurgusu - CNBC-e](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNWFTVE4zRjM5U1hsOFpDdHZUTVVubjR1N1BnWGY0RER0YzFrODdGZ200YVkwN1NZVjNjYU0yMUxzYThNU1hOeGpRY0dtbnVGbnljUlNKUHkwN3U4S1FuT29qbWtYM0hJaXRiU0ZoVkxQcU5qVXIxWUI4N3Jtd3FxU0wtQkhIMjRVZG03SzdpWmlnRkdDWHMtc3RmXzAwRlpXa2FTOWtES1hMS1ZkUXhVSnZUYm9BVWpJcWFB?oc=5)
 - 2026-12-15 **S&P Global**: [S&P'den Türk şirketlerine 2027 uyarısı: Borç ve finansman riskleri sürüyor - EKOTÜRK](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdzhEYUJUeE1OeVQtNFQwWUN1ZzJHU2dPYlNadC1DS19IYkp3TExpSnRaTjBNSFFpS1ZuZ0x5YWU0RWhxZ0g1V1gyTlhMMk43N3VYLXRyNnZiZ3BZU2dxT2R5b216aENBMUMyNTNSaGFnV0UtUlNIR1VCRlNUUk9LcmEtalZWaXVXdndaWlFhUFBVd29VSU5aMS1kUnN6cGp6VnVtcEhn?oc=5)
-- 2026-12-14 **Bank of America**: [Bank of America bu hisseleri topluyor! 285 milyon TL ile... - Hisse.net](https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2FyUkF5YXBEdk1ZYWx1VmM4dWRzSnpjX1Qwa3VhWHhWclNpTzJSYXFEY3o3MUxDQXBRLTMxSFdRT3JJRjhzUmFEWDFwaWRzSVByM3NfQjM5QkR1SDZCM2F5UGJ2ak5KT2xKUEE3b3JBR29laFpkWGg1amRtYlBFWDFPZTdzRkhlZEplTmp1NXhfaFJsZG5nUHRLWjlsakXSAaQBQVVfeXFMTWFwZG1YcndBLUdGeGh1b0FqcFF3NDQ5bV90THhQeHc2WnlUWDZQekw4VFQ4UXppd2paMC1vY0xGYjdxaWRVUnk1VHo5Nk1rcVpoTWRXTy1hTEd6M05xZmh6Qk1vU3kwRlJWUTNpa1NTNFg5LVVLSUxVY2NjcnZMVVV6ZUF4NkoyT000S2Ewd1RRbE1pRng1ZTZQd045dWp0bTNMU28?oc=5)
-- 2026-12-14 **Bank of America**: [BofA'dan 1.58 Milyar TL Alım: Hangi Hisseler Toplandı? - Finans Hattı](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTnBWZm93YlFodkdYTllyNGZkb3BNQm8xMzQ2ODFnTEtnRFVJWUhxUWNfT3FmWmZQYmJETkN3RFVmaXpObEltYjBDMmJHNzIybWo1UllQaW1YY1pMbXlmN2ROYXlsaDZjVDVGOE1HQnlTaHppbzhkNjU1cndrU1B6b09kSEZGXzhxMGxB?oc=5)
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
@@ -144,6 +127,8 @@ Call log:
 
 ## Küresel kurum görünümleri ve yayınları (son 14 gün; haber ◐, kurum sayfası ✅)
 
+- 2026-12-17 **ING**: [17 December Dutch construction volumes to stagnate in 2027 ING Research expects Dutch construction output to shrink slightly in 2026 and stay flat in 2027](https://think.ing.com/articles/dutch-construction-volumes-stagnate-2027/)
+- 2026-12-16 **UBS**: [UBS forecast sees gold back above $5,500/oz in 2027 if AI bet fails and economy falters - Kitco](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNGRMZG5CVlY2QzRTX1NYck54X0VhVWZ1Zlc4WlJkZzQwVjgtY2wzdUVibHAzaUNzYmxpRFBJdS12YThiajdGNXRqaUdPUFBNR3hfZ2wxS1p6SnpZa25ZVG1HMV94TEZaYzdyRk5nQjA4dXRJcG9fN3Q2WU05STJHT3BoRnNPSUU2bjJNSXdnTUZzVmQ0TG1HZmdPN3k1S0RvT0VKR2dNbHViNVhBX1QyaTJiUVBfVV9iNVdn?oc=5)
 - 2026-12-16 **ING**: [Commodities, Food & Agri 16 December What Australia's gold sale tells us about central bank demand Australia's gold sale is not, on its own, a bearish signal](https://think.ing.com/articles/what-australias-gold-sale-tells-us-about-central-bank-demand/)
 - 2026-12-16 **ING**: [Czech Republic 16 December Czech producer prices firm, but oil outlook points to lower inflation Pricing have firmed across production sectors, which we interpret as evidence of second-round effects f](https://think.ing.com/articles/czech-produer-prices-firm-but-oil-outlook-points-to-lower-inflation/)
 - 2026-12-16 **ING**: [Commodities, Food & Agri Healthcare 16 December What’s on the Christmas menu in the age of weight loss drugs? Weight loss drugs could change the Christmas menu significantly](https://think.ing.com/articles/whats-on-the-christmas-menu-in-the-age-of-weight-loss-drugs/)
@@ -162,14 +147,11 @@ Call log:
 - 2026-12-15 **ING**: [Spain 15 December Older mortgages drive more than half of Spain's rise in housing… Spanish house prices rose 11.9%, while primary-home foreclosures increased by 15.8%](https://think.ing.com/articles/pre-2009-mortgages-account-for-just-over-half-the-rise-in-spains-housing-foreclosures/)
 - 2026-12-15 **JPMorgan**: [JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook - MarketWatch](https://news.google.com/rss/articles/CBMiywFBVV95cUxPWHJtZ2dRd09jRGN2ZEVCdkYydFFoWHhMMUhDMXU5cUJUTjdoVjRhWEFJMHFoeEVPS1p0REx6VTM2UmltTVFjV3hrbkh2VTlEbkpGRVM1NXplSnNnc25INnI2aFdQaF9VRmhSMEJVTU5VNHlrUUxMamk4RktPeHVGMmJPRzJ4Yk5QQ240dk9rYVJTaVRJNUd0dFMzczQ3NHp5RWZEVDZZSzlZdlZ1ZTdDTzV4QVNGOWtZb0MzLUNieGRweWVSUzJ0azVsVQ?oc=5)
 - 2026-12-15 **ING**: [Commodities, Food & Agri 15 December The Commodities Feed: Oil and copper slide while aluminium squeeze persists Oil shrugs off shipping risks](https://think.ing.com/articles/the-commodities-feed-oil-and-copper-slide-while-aluminium-squeeze-persists/)
-- 2026-12-15 **ING**: [FX 15 December FX Daily: Relentless dollar strength The dollar had another strong session to start the week, with activity currencies hit by a flattening yield curve and shaky risk sentiment](https://think.ing.com/articles/fx-daily-relentless-dollar-strength/)
-- 2026-12-15 **ING**: [Rates Spark 15 December Rates Spark: The end of year is nigh Sentiment remains fickle and year-end dynamics can add strain](https://think.ing.com/articles/rates-spark-the-end-of-year-is-nigh/)
 
 ## Yabancı aracı kurum takas haberleri (son 7 gün, ◐; araştırma değil, işlem akışı)
 
 - 2026-12-14 HSBC: [HSBC İşlem Hacmi: YKBNK, ASELS, TUPRS Alım Satım Verileri - Finans Hattı](https://news.google.com/rss/articles/CBMicEFVX3lxTE5tQnBxYURzNUcyX1l5WmNCaEpZSHpNQzJCRXNNOGttTUZ4RDdjQTk2RFQyY0VfSmVScVFXcURqeVdMWkR4cTZOeFM1V09fdU01WHZvSUJ2MjI5alNYckhHZjVsMVJnS2JQY2NfdVpqMmg?oc=5)
 - 2026-12-11 Bank of America: [BofA Türk Hava Yolları’nda (THYAO) 985 milyon TL’lik alım yaptı - Paratic Haber](https://news.google.com/rss/articles/CBMihwFBVV95cUxOT1ZHWFpMZk1mdExBR21oanc4b2k4R2tXWnBEakhuZi1wNlZJQjdiTWVpT2I5cFhxcVJYNmRmTkc5MVhFNFpWUmxITTJlNkpCZGVfZy1QbndPM2trVDh6Z1BxS3ppZTEwbTBESmtYX0dRM29YNzRkMkg5dzRXQ25iWHRhTWVZX0U?oc=5)
-- 2026-12-09 HSBC: [HSBC Alım Satım Verileri: SASA, THYAO Öne Çıktı (09.12.2026) - Finans Hattı](https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ0RYWHd0UWwtbFVBM1ZJYnJUNzFLRnp2clFwM3ZWbEZCVTZMQ2VuMmVkNHRaeF8xZDBnRDNrbEV3ZHNjeDg1bnNZa19vUFF5MG5naUVKS05LQ0Q1d1hCeU5hYmZpY2kzMzAya083cF9vdnZPel92dnBkdGVweEhrQkdFZEVRdw?oc=5)
 
 ## Diğer kurum haberleri (son 7 gün, ◐)
 

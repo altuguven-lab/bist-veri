@@ -1,6 +1,6 @@
 # Görüş akışı (Katman B: ekonomist, düşünce kuruluşu, uluslararası kurum, sektör bültenleri)
 
-Üretim 2026-12-16T22:50 UTC. Yalnız başlık ve bağlantı; metin kopyalanmaz. Konu etiketi başlıktan; görüşün yönü otomatik sınıflanmaz. Gözlem amaçlıdır, tavsiye değildir.
+Üretim 2026-12-17T05:22 UTC. Yalnız başlık ve bağlantı; metin kopyalanmaz. Konu etiketi başlıktan; görüşün yönü otomatik sınıflanmaz. Gözlem amaçlıdır, tavsiye değildir.
 
 ## Kaynak durumu (robots.txt bu çalışmada okundu)
 
@@ -21,12 +21,13 @@
 | DHMİ yolcu istatistikleri | mikro | ✅ IZINLI (robots.txt yok (HTTP 404)) | OK | 11 | izinli (16.12 ilk calisma) |
 | Türkiye Çelik Üreticileri Derneği | mikro | ✅ IZINLI (robots.txt izin veriyor) | OK | 7 | bakilamadi |
 
-## Bu çalışmada yeni görülen (5)
+## Bu çalışmada yeni görülen (6)
 
-- [Hakan Kara] 2026-12-16 [Hakan Kara'dan Made in EU değerlendirmesi: Türkiye için uzun vadede fırsata dönüşebilir - Dünya Gazetesi](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTHgwWDU3M2dnSFJCU1oxVU1TWFRPRmNRSFZYOURQRlFqTk1nSlFmUWZLYnVJbWhqUFgtNS10cnI5eDdPd3p6SUZvSWk0d0htV21kLVVacFg1VUppeFpZd2FhbldtNW1WUjJZc04tV0J1dmNoSWM2ZjdrQ0hFdXVuRmpCblJfb1g2NGQyS2JUWW10VEExSHVrS19CenN4V19zU0ZUS1MyVHpabktUemw4VVRKR0RCUDdmZS00ZGM0anFaMl9OcjVONQ?oc=5) · ikincil
-- [Hakan Kara] 2026-12-16 [Hakan Kara: Made in EU Türkiye için uzun vadede hayırlı olabilir - Dosya Haber](https://news.google.com/rss/articles/CBMipAFBVV95cUxOVmlJX0VzSm53YThkWGl3UGRJUFAyNmIzalBDRTlUY1QtMW9aWWhVN3Z5eGcyRU5CQXY2UFQ5Tllnbjk1UVJiZ242MGxoalpYUVBETWdoeDJnLWFSRWoydkdkTjBuMG9tdWMxR2pvMGsxY1dMcUtNeWZHdERsZHgyTlVfQlJzXy1vTVk3eERFdXV6Z2lERk5LSldXSXJUY1BNSUNWaQ?oc=5) · ikincil
-- [Mahfi Eğilmez] 2026-12-10 [2027 asgari ücret için ünlü iktisatçı rakam verdi! - Finans haberlerinin doğru adresi - Mynet Finans Haber - Mynet Finans](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOWIwQlBuQ2VmS3ZhVzdiaktPVE5jZFJGZUZSaEpaMnVsLS0yRDJka3hEVkZHNEVxWFJOV25ISEZYMWtnVFE4T2RWUURidE1yTXhaNVFERThvc09yaXcxSjBRd09RZ0VicUVEc1gtakp3MmFZUElTVjFwZ3RvMlNIb056dG5pZkd2X1dBN0ZXZnAyU1lPZTBUMURQTWNrYVZoVHA1SNIBkwFBVV95cUxQaU55SXdrWjdnTTItYXNNZ3FBZXBzU0xwbUNxcnRsVG84dzJ5MEZyN0hoZHNTVlYwRUVXb20wOFQ2RTY3ZlBTeHZ0SWFQRHREQWgzb3ByXzkxelZhYldPWTVOclg5S3VLU3BFNnNGSnFONUkta3N4RXNOTUpsbFpNS255OWJVczAtbVhITF9vUVh2YXM?oc=5) · ikincil
-- [Şebnem Turhan (derleme)] 2026-12-10 [Ticari kredi faizleri yeniden yüzde 40’ın üzerine çıktı - Ekonomi Gazetesi](https://news.google.com/rss/articles/CBMiogFBVV95cUxPS3VUR0FMemtkb3hvbWQzNi0ydDhFa05LM2oxS1ZmRk9MLU1lMnMySExkQVZuaFJtaGl5dGY5ajl1MVlMNXFEMDRYd3lZQU5JQmdwbkJHQ2xsRXFpTnpoNXYxTlJ1R0R4VENYRjNtYWRDUEFvOXVJTHU0QTlYRWF2bjNzZFNRX0xuQ3ZWV1dnSmdqNnQ2M0lMdXN4cU9tbk14MlE?oc=5) · ikincil · konu: faiz, banka_kredi, dis_denge
-- [IMF] 2026-12-10 [Türkiye Nijer'de ilk altını döktü - Patronlar Dünyası](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPYzZTYnpSX3dWY0FPbDc2dTdpbm0tM2kzNWlhaVlSdDE2NDNoSk5ULVpXNl9PbEtaTjBkOE9HaXlOeFAxN1VXN1UyR0tpN3FoWXp4TUwwNm10MXhNaXZUOVRkTEZGbVNiSTdBSmdzTmZfLXdOUmltb1hkNmZlVWxKWDdtc2xoSFRhck0wVHRQOXc4SmVLRUtnNHpHMEdJbm51TXUxM2ZONW45UzU2SGVRYmVyWlQ1bTh5QVpzOWVYUjdPRmpQdWFtQ2xOWldCNWNodElxYWh4dDk1RU5JYUVjbTVKQTg3eXJTc21iYkpEeHU0UDNsVC1zYkJaQXg?oc=5) · ikincil
+- [Hakan Kara] 2026-12-10 [Hakan Kara’dan kritik uyarı: KKM geri gelebilir, bugünleri bile arayabiliriz - Elips Haber](https://news.google.com/rss/articles/CBMiogFBVV95cUxPekNBNEpOMXJ4bW9oNlVGVEhIZVZ3eEU4VEJENkZrTGdYMzNWcDdUWFlob0xkQ25Qdjlxa2txM2RnXzZFaFlEYmtWakVEeVBYaWVGSy15TnpaTzZYTUFNV0hrRzNDY19UMTQ5QVFQcDlJb0cxejFVMnNmM2MzM0hfTTRIdXBzSGxaYnE3NHBzdW9rTnBNZmZxSHFZM29wWUhYRkE?oc=5) · ikincil
+- [Mahfi Eğilmez] 2026-12-10 [Mahfi Eğilmez'den asgari ücret hesabı: "Bu tutar kaybın telafisi! Asıl zam sonra" - CNBC-e](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVXhkRDVVSEpsM1lXNjF0dkZHdm5WRjdzRnFLd2R6MmplbTVzZWpqcTFsS1B5cUZlMFNSdWlRSXBHREFuV0hjSnREWWJoMHh0SW9wNUMzZ05vS2VrbHhNeGo0MmhIZkVZcEctU0wtc2duRVB5M0E5VDFuQk5KaVpVYlNHOWdOUjVhbkZOall0LUZVX1piV2QtZEVCRHdodkl2dnI5S0FDQmxYVWQ0QllpNmIwUjUyYkU3Y2FnT2Jn?oc=5) · ikincil
+- [IMF] 2026-12-17 [IMF hızlı başladı - Yeni Şafak](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtZHExSndEYWFOYUxQbkZaWTlkZXdSSGM2WFVqMzAwRGo4TURJdEVmaURrbEc0T0ZacVNBdG1KYi1xN3E3UHRDMVJxREktNE9EdzJ3cnVMWVAtQUtValoteGE5WE5PQmlU?oc=5) · ikincil
+- [IMF] 2026-12-10 [IMF, Fed’in faiz artırımına destek verdi - Patronlar Dünyası](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNEd4LWRObVJDQy1mWG1BUm5tZHRwWkNULXpOQ2hoR29oZGJqZURZWDZoSUVTYmU0Tjk0YTRlNENEUk5ycF90NDRVbXJTRVdBdV9vdEVYY2h4VkN1SklCWnFWWkVOcDUtNnVUb2ZDNzExLUJYajdKQUFNdVN1U25mcUlVd3RkVlVxVGdrYXF5R2ZwTzR5bEdoU3hIVnV3VklEX2p4VDgxQWlXd2xyOUgxMGlpQXNnQnAyX0ZDTGpNLXpkLWZHTVFfYUpFaHVEZXAyQ2cwTHRWRQ?oc=5) · ikincil · konu: faiz
+- [ODMD] 2026-12-14 [Türkiye'nin en çok satan otomobil markaları belli oldu: İşte ilk 10 - NTV Haber](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYVhfRXp5WHo0UkVWM2FENGdDMWhsekNITnhmZXZDVk9SZlV2d3pQdGp1RWNpTjY2eXpaLXB0amU4TFhMOWNDQTZvTHFtbHd4NFduVmVsb3h4Y2wxYWVWXzlVLUJ2N1JzNkZ6enpocExuUjhLU1RwRE11OXVtSHdTNnY2MGFBSzRUbnJwYmFpcjJSZG5mbkt0ZmtsbVJfekVYQzFxSk8tR3M?oc=5) · ikincil
+- [ODMD] 2026-12-12 [Elektrikli araç sahiplerinin en büyük derdi bitiyor - Gün Haber](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaTRrYUM0ZTU5dHpuWDRBSERyVF81eGlIMTV0dUJDeXExZmRTbnpFVUxJN0pRb0FHM2dlc3otR2FmMGZSUW5Yak1wOF9FbnRWdFVaTzR0R3pSVG5oZkd5V3A2WTJIWXJNTzF6WGs1RU5vZ01qZ3dlMFRFS0tLLW43OVZIcUlNaVVRSFVGWnRsY0ZjM0dQYnVjcA?oc=5) · ikincil
 
 X/Twitter doğrudan okunmaz; ekonomistlerin paylaşımları yalnız basına yansıdığı kadarıyla (◐).
