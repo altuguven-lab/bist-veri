@@ -1,18 +1,23 @@
 # KAP ikincil baslik takibi (ikincil - KAP'tan teyit edilmeli; tavsiye degildir)
 
-Uretim 2026-12-17 13:12 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 0.
+Uretim 2026-12-17 13:21 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 20.
 
-**Tazelik: BAYAT (61 gun)** — en yeni baslik 2026-10-17T16:16 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
+**Tazelik: TAZE** — en yeni baslik 2026-12-17T15:57 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
 
 | Kaynak | robots | Sayfa | Baslik | En yeni | Tazelik |
 |---|---|---|---|---|---|
 | Habertürk KAP haberleri | IZINLI | OK | 25 | 2026-10-17T16:16 | BAYAT (61 gun) |
 | Google Haberler - KAP bildirimi | YASAK | ISTENMEDI | 0 | - | TARIH_YOK |
 | Google Haberler - KAP özel durum | YASAK | ISTENMEDI | 0 | - | TARIH_YOK |
-| CNN Türk Finans KAP haberleri | IZINLI | BASLIK_YOK | 0 | - | TARIH_YOK |
+| CNN Türk Finans KAP haberleri | IZINLI | OK | 20 | 2026-12-17T15:57 | TAZE |
 
 | Izlenen | Onemli | Kodlar | Tarih | Kaynak | Baslik |
 |---|---|---|---|---|---|
+| ODINE (fon krizi) |  | ODINE | 2026-12-17T15:48 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi ODINE.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b23da2d02cc4f6e734a487e) |
+| ANELE (fon krizi) |  | ANELE | 2026-12-17T15:36 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi ANELE.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b23d76b02cc4f6e734a4867) |
+| DSTKF (fon krizi) |  | DSTKF | 2026-12-17T15:25 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi DSTKF.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b23d4cd5623134edb2de021) |
+| - | ● | - | 2026-12-17T15:52 | CNN Türk Finans KAP haberleri | [Fon İhraç Sözleşmesi İhraç Sözleşmesi Hk 17 Aralık 2026 15:52 GEP](https://finans.cnnturk.com/kap-haberi/fon-ihrac-sozlesmesi-6b23db0e02cc4f6e734a488c) |
+| - | ● | MEDTR | 2026-12-17T15:40 | CNN Türk Finans KAP haberleri | [Özel Durum Açıklaması (Genel) Yönetici Sorumluluk Sigortası 17 Aralık 2026 15:40 MEDTR](https://finans.cnnturk.com/kap-haberi/ozel-durum-aciklamasi-genel-6b23d8535623134edb2de041) |
 | - | ● | BIENY | 2026-10-16T22:06 | Habertürk KAP haberleri | [BIENY/BIEN YAPI URUNLERI SAN. TUR. VE TIC. A.S. BİEN YAPI ÜRÜNLERİ SANAYİ TURİZM VE TİCARET A.Ş. - Özel Durum ](https://www.haberturk.com/ekonomi/borsa/hisse/kaphaber/325856-bien-yapi-urunleri-sanayi-turizm-ve-ticaret-as-ozel-durum-aciklamasi-genel) |
 | - | ● | ULUUN | 2026-10-16T22:02 | Habertürk KAP haberleri | [ULUUN/ULUSOY UN SANAYI VE TICARET A.S. ULUSOY UN SANAYİ VE TİCARET A.Ş. - Esas Sözleşme Tadili Güncelleme 16.1](https://www.haberturk.com/ekonomi/borsa/hisse/kaphaber/325858-ulusoy-un-sanayi-ve-ticaret-as-esas-sozlesme-tadili) |
 | - | ● | GOZDE | 2026-10-16T20:44 | Habertürk KAP haberleri | [GOZDE/GOZDE GIRISIM SERMAYESI YATIRIM ORTAKLIGI A.S. GÖZDE GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş. - Özel Dur](https://www.haberturk.com/ekonomi/borsa/hisse/kaphaber/325864-gozde-girisim-sermayesi-yatirim-ortakligi-as-ozel-durum-aciklamasi-genel) |
@@ -24,6 +29,20 @@ Uretim 2026-12-17 13:12 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni 
 | - | ● | UFUK | 2026-10-15T19:59 | Habertürk KAP haberleri | [UFUK/UFUK YATIRIM YONETIM VE GAYRIMENKUL A.S. UFUK YATIRIM YÖNETİM VE GAYRİMENKUL A.Ş. - Özel Durum Açıklaması](https://www.haberturk.com/ekonomi/borsa/hisse/kaphaber/325833-ufuk-yatirim-yonetim-ve-gayrimenkul-as-ozel-durum-aciklamasi-genel) |
 | - | ● | LYDHO | 2026-10-15T19:54 | Habertürk KAP haberleri | [LYDHO/LYDIA HOLDING AS LYDİA HOLDİNG A.Ş. - Özel Durum Açıklaması (Genel) Güncelleme 15.10.2026 19:54](https://www.haberturk.com/ekonomi/borsa/hisse/kaphaber/325835-lydia-holding-as-ozel-durum-aciklamasi-genel) |
 | - | ● | ZOREN | 2026-10-15T19:51 | Habertürk KAP haberleri | [ZOREN/ZORLU ENERJI ELEKTRIK URETIM A.S. ZORLU ENERJİ ELEKTRİK ÜRETİM A.Ş. - Özel Durum Açıklaması (Genel) Günc](https://www.haberturk.com/ekonomi/borsa/hisse/kaphaber/325836-zorlu-enerji-elektrik-uretim-as-ozel-durum-aciklamasi-genel) |
+| - |  | EBEBK | 2026-12-17T15:57 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi EBEBK.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b23dc4b5623134edb2de071) |
+| - |  | - | 2026-12-17T15:53 | CNN Türk Finans KAP haberleri | [Fon Sürekli Bilgilendirme Formu 17 Aralık 2026 15:53 GEP](https://finans.cnnturk.com/kap-haberi/fon-surekli-bilgilendirme-formu-6b23db505a74165cc0946102) |
+| - |  | TCKRC | 2026-12-17T15:49 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi TCKRC.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b23da635623134edb2de05a) |
+| - |  | NETGL | 2026-12-17T15:47 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi NETGL.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b23d9d65623134edb2de056) |
+| - |  | RTALB | 2026-12-17T15:46 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi RTALB.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b23d9be5623134edb2de054) |
+| - |  | ISMDL | 2026-12-17T15:40 | CNN Türk Finans KAP haberleri | [BYF İç Tüzük İç Tüzük 17 Aralık 2026 15:40 ISMDL](https://finans.cnnturk.com/kap-haberi/byf-ic-tuzuk--6b23d8435623134edb2de03f) |
+| - |  | ANGEN | 2026-12-17T15:33 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi ANGEN.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b23d68102cc4f6e734a4862) |
+| - |  | TSGYO | 2026-12-17T15:25 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi TSGYO.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b23d4c25623134edb2de020) |
+| - |  | GRSEL | 2026-12-17T15:22 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi GRSEL.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b23d40a5623134edb2de019) |
+| - |  | ALKLC | 2026-12-17T15:20 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi ALKLC.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b23d3835a74165cc09460be) |
+| - |  | ISSEN | 2026-12-17T15:19 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi ISSEN.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b23d33602cc4f6e734a4846) |
+| - |  | EKOS | 2026-12-17T15:15 | CNN Türk Finans KAP haberleri | [Yatırımcı Raporu Aralık 2026 Yatırımcı Sunumu 17 Aralık 2026 15:15 EKOS](https://finans.cnnturk.com/kap-haberi/yatirimci-raporu-6b23d25102cc4f6e734a4840) |
+| - |  | EGEGY | 2026-12-17T15:08 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi EGEGY.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b23d0d35623134edb2de000) |
+| - |  | - | 2026-12-17T15:07 | CNN Türk Finans KAP haberleri | [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz) TRDZKVKA2629 ISIN kodlu Yurtiçi Kira](https://finans.cnnturk.com/kap-haberi/pay-disinda-sermaye-piyasasi-araci-islemlerine-iliskin-bildirim-faizsiz-6b23d08002cc4f6e734a482c) |
 | - |  | DIRIT | 2026-10-17T16:16 | Habertürk KAP haberleri | [DIRIT/DIRITEKS DIRILIS TEKSTIL SANAYI VE TICARET A.S. DİRİTEKS DİRİLİŞ TEKSTİL SANAYİ VE TİCARET A.Ş. - TTK'nı](https://www.haberturk.com/ekonomi/borsa/hisse/kaphaber/325873-diriteks-dirilis-tekstil-sanayi-ve-ticaret-as-ttknin-376-maddesi-kapsaminda-yapilan-islemler) |
 | - |  | UMPAS | 2026-10-16T23:38 | Habertürk KAP haberleri | [UMPAS/UMPAS HOLDING A.S. UMPAŞ HOLDİNG A.Ş. - Genel Kurul İşlemlerine İlişkin Bildirim Güncelleme 16.10.2026 2](https://www.haberturk.com/ekonomi/borsa/hisse/kaphaber/325851-umpas-holding-as-genel-kurul-islemlerine-iliskin-bildirim) |
 | - |  | LIDER | 2026-10-16T22:44 | Habertürk KAP haberleri | [LIDER/LDR TURIZM A.S. LDR TURİZM A.Ş. - Payların Geri Alınmasına İlişkin Bildirim Güncelleme 16.10.2026 22:44](https://www.haberturk.com/ekonomi/borsa/hisse/kaphaber/325852-ldr-turizm-as-paylarin-geri-alinmasina-iliskin-bildirim) |
@@ -38,6 +57,7 @@ Uretim 2026-12-17 13:12 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni 
 | - |  | GRSEL | 2026-10-16T20:15 | Habertürk KAP haberleri | [GRSEL/GUR-SEL TURIZM TASIMACILIK VE SERVIS TICARET A.S. GÜR-SEL TURİZM TAŞIMACILIK VE SERVİS TİCARET A.Ş. - Pa](https://www.haberturk.com/ekonomi/borsa/hisse/kaphaber/325869-gur-sel-turizm-tasimacilik-ve-servis-ticaret-as-paylarin-geri-alinmasina-iliskin-bildirim) |
 | - |  | SOKE | 2026-10-16T20:03 | Habertürk KAP haberleri | [SOKE/SOKE DEGIRMENCILIK SANAYI VE TICARET A.S. SÖKE DEĞİRMENCİLİK SANAYİ VE TİCARET A.Ş. - Payların Geri Alınm](https://www.haberturk.com/ekonomi/borsa/hisse/kaphaber/325870-soke-degirmencilik-sanayi-ve-ticaret-as-paylarin-geri-alinmasina-iliskin-bildirim) |
 | - |  | AYES | 2026-10-15T23:00 | Habertürk KAP haberleri | [AYES/AYES CELIK HASIR VE CIT SANAYI A.S. AYES ÇELİK HASIR VE ÇİT SANAYİ A.Ş. - Payların Geri Alınmasına İlişki](https://www.haberturk.com/ekonomi/borsa/hisse/kaphaber/325826-ayes-celik-hasir-ve-cit-sanayi-as-paylarin-geri-alinmasina-iliskin-bildirim) |
+| - |  | - | - | CNN Türk Finans KAP haberleri | [<image id="image0_3062_47311" width="1138" height="600" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhE](https://finans.cnnturk.com/kap-haberi/fon-surekli-bilgilendirme-formu-6b23cfb75623134edb2ddfef) |
 
 Ikincil kaynaktir: KAP'taki asil bildirimle (elle) teyit edilmeden brifingde kesin bilgi olarak kullanilmaz.
 
