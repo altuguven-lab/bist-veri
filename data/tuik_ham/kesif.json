@@ -1,13 +1,10 @@
 {
- "tarih": "2026-12-17T07:21:59.069151+00:00",
+ "tarih": "2026-12-17T11:52:10.204458+00:00",
  "kesif": [
   {
    "url": "https://veriportali.tuik.gov.tr/",
-   "durum": 200,
-   "son_url": "https://veriportali.tuik.gov.tr/",
-   "tur": "text/html",
-   "boyut": 2201,
-   "baglantilar": []
+   "durum": "HATA",
+   "hata": "The read operation timed out"
   },
   {
    "url": "https://data.tuik.gov.tr/",
@@ -19,7 +16,7 @@
    "durum": 200,
    "son_url": "https://www.tuik.gov.tr/",
    "tur": "text/html",
-   "boyut": 438290,
+   "boyut": 438403,
    "baglantilar": [
     {
      "url": "https://www.tuik.gov.tr/Kurumsal/Haber_Bulteni_Hazirlama_El_Kitabi",
@@ -80,13 +77,13 @@
    "yontem": "playwright",
    "durum": "ACILDI",
    "son_url": "https://veriportali.tuik.gov.tr/Takvim",
-   "metin_karakter": 1715,
+   "metin_karakter": 1706,
    "json_yanit": 5,
    "json_adresleri": [
     "https://veriportali.tuik.gov.tr/config.json",
     "https://giris.tuik.gov.tr/realms/web/.well-known/openid-configuration",
-    "https://veriportali.tuik.gov.tr/api/tr/indicators",
     "https://veriportali.tuik.gov.tr/api/tr/data/autocomplete?text=",
+    "https://veriportali.tuik.gov.tr/api/tr/indicators",
     "https://veriportali.tuik.gov.tr/api/tr/press/latest"
    ],
    "olay": 18
@@ -96,19 +93,19 @@
    "yontem": "playwright",
    "durum": "ACILDI",
    "son_url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
-   "metin_karakter": 461014,
+   "metin_karakter": 462173,
    "json_yanit": 1,
    "json_adresleri": [
     "https://www.tuik.gov.tr/Kurumsal/GetYillikHaberBulteniListesi?yil=2026"
    ],
-   "olay": 489
+   "olay": 490
   },
   {
    "url": "https://takvim.tuik.gov.tr/tr/",
    "yontem": "playwright",
    "durum": "ACILDI",
    "son_url": "https://takvim.tuik.gov.tr/Home/Index",
-   "metin_karakter": 4496,
+   "metin_karakter": 4426,
    "json_yanit": 6,
    "json_adresleri": [
     "https://takvim.tuik.gov.tr/Home/BilgilendirmeDuyurular?value=1",
