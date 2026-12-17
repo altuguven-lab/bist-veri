@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-12-16T13:27",
+ "uretim_utc": "2026-12-17T07:19",
  "tohum": 20261216,
  "sonuclar": [
   {
@@ -7,173 +7,222 @@
    "varyant": "on kayit: gun kumelenmis t",
    "sim": 4000,
    "hedef_alfa": 0.0084,
-   "yanlis_gecis_orani": 0.0083,
+   "yanlis_gecis_orani": 0.0073,
    "mc_95": [
-    0.0054,
-    0.0111
+    0.0046,
+    0.0099
    ],
-   "erken_yanlis": 32,
+   "erken_yanlis": 28,
    "son_yanlis": 1,
-   "beyhude_orani": 0.987,
+   "beyhude_orani": 0.988,
    "bakis_basina_yanlis": {
-    "1": 7,
-    "2": 6,
-    "3": 6,
-    "4": 2,
-    "5": 5,
-    "6": 6,
+    "1": 6,
+    "2": 3,
+    "3": 3,
+    "4": 4,
+    "5": 7,
+    "6": 5,
     "7": 1
    },
    "karar": "UYUMLU",
-   "olay": 1458,
-   "gun": 103,
-   "merkezlenen_ort": 0.2256
+   "olay": 1485,
+   "gun": 102,
+   "merkezlenen_ort": 0.2197
   },
   {
    "test": "H2_ILERI",
    "varyant": "alternatif: haftalik kumelenmis t",
    "sim": 4000,
    "hedef_alfa": 0.0084,
-   "yanlis_gecis_orani": 0.0163,
+   "yanlis_gecis_orani": 0.0152,
    "mc_95": [
-    0.0123,
-    0.0202
+    0.0115,
+    0.019
    ],
-   "erken_yanlis": 58,
-   "son_yanlis": 7,
-   "beyhude_orani": 0.979,
+   "erken_yanlis": 55,
+   "son_yanlis": 6,
+   "beyhude_orani": 0.98,
    "bakis_basina_yanlis": {
-    "1": 14,
-    "2": 11,
-    "3": 9,
-    "4": 10,
-    "5": 5,
-    "6": 9,
-    "7": 7
+    "1": 21,
+    "2": 10,
+    "3": 7,
+    "4": 6,
+    "5": 4,
+    "6": 7,
+    "7": 6
    },
    "karar": "KALIBRASYON_GEREKLI",
-   "olay": 1458,
-   "gun": 103,
-   "merkezlenen_ort": 0.2256
+   "olay": 1485,
+   "gun": 102,
+   "merkezlenen_ort": 0.2197
   },
   {
    "test": "H2_ILERI",
    "varyant": "alternatif: gun ortalamasi NW(4)",
    "sim": 4000,
    "hedef_alfa": 0.0084,
-   "yanlis_gecis_orani": 0.018,
+   "yanlis_gecis_orani": 0.0187,
    "mc_95": [
-    0.0139,
-    0.0221
+    0.0145,
+    0.023
    ],
-   "erken_yanlis": 62,
+   "erken_yanlis": 65,
    "son_yanlis": 10,
-   "beyhude_orani": 0.973,
+   "beyhude_orani": 0.971,
    "bakis_basina_yanlis": {
     "1": 12,
-    "2": 8,
-    "3": 9,
-    "4": 6,
-    "5": 11,
-    "6": 16,
+    "2": 7,
+    "3": 8,
+    "4": 9,
+    "5": 15,
+    "6": 14,
     "7": 10
    },
    "karar": "KALIBRASYON_GEREKLI",
-   "olay": 1458,
-   "gun": 103,
-   "merkezlenen_ort": 0.2256
+   "olay": 1485,
+   "gun": 102,
+   "merkezlenen_ort": 0.2197
   },
   {
    "test": "ADAY_TABLOSU",
    "varyant": "k=3 sabit",
    "sim": 2000,
    "hedef_alfa": 0.025,
-   "yanlis_gecis_orani": 0.1405,
+   "yanlis_gecis_orani": 0.025,
    "mc_95": [
-    0.1253,
-    0.1557
+    0.0182,
+    0.0318
    ],
-   "erken_yanlis": 266,
-   "son_yanlis": 15,
-   "beyhude_orani": 0.826,
+   "erken_yanlis": 47,
+   "son_yanlis": 3,
+   "beyhude_orani": 0.973,
    "bakis_basina_yanlis": {
-    "1": 57,
-    "2": 44,
-    "3": 30,
-    "4": 35,
-    "5": 23,
-    "6": 21,
-    "7": 27,
-    "8": 7,
-    "9": 22,
-    "10": 15
+    "1": 8,
+    "2": 5,
+    "3": 3,
+    "4": 4,
+    "5": 8,
+    "6": 4,
+    "7": 5,
+    "8": 4,
+    "9": 6,
+    "10": 3
    },
-   "karar": "KALIBRASYON_GEREKLI",
-   "kalibrasyon": {
-    "carpan": 1.701,
-    "oran": 0.025,
-    "kalibre_esikler": [
-     7.624,
-     6.374,
-     5.612,
-     5.129,
-     4.738,
-     4.367,
-     4.126,
-     3.923,
-     3.726,
-     3.575
-    ]
-   },
-   "merkezlenen_ort": 0.1593
+   "karar": "UYUMLU",
+   "merkezlenen_ort": 0.1599
   },
   {
    "test": "ADAY_TABLOSU",
    "varyant": "k 0-3 esit",
    "sim": 2000,
    "hedef_alfa": 0.025,
-   "yanlis_gecis_orani": 0.1265,
+   "yanlis_gecis_orani": 0.0175,
    "mc_95": [
-    0.1119,
-    0.1411
+    0.0118,
+    0.0232
    ],
-   "erken_yanlis": 234,
-   "son_yanlis": 19,
-   "beyhude_orani": 0.837,
+   "erken_yanlis": 34,
+   "son_yanlis": 1,
+   "beyhude_orani": 0.978,
    "bakis_basina_yanlis": {
-    "1": 44,
-    "2": 25,
-    "3": 29,
-    "4": 29,
-    "5": 24,
-    "6": 20,
-    "7": 21,
-    "8": 20,
-    "9": 22,
-    "10": 19
+    "2": 6,
+    "3": 2,
+    "4": 5,
+    "5": 3,
+    "6": 1,
+    "7": 6,
+    "8": 5,
+    "9": 6,
+    "10": 1
    },
-   "karar": "KALIBRASYON_GEREKLI",
-   "kalibrasyon": {
-    "carpan": 1.626,
-    "oran": 0.025,
-    "kalibre_esikler": [
-     7.288,
-     6.093,
-     5.365,
-     4.903,
-     4.529,
-     4.175,
-     3.944,
-     3.75,
-     3.562,
-     3.417
-    ]
-   },
-   "merkezlenen_ort": 0.0239
+   "karar": "UYUMLU",
+   "merkezlenen_ort": 0.0245
   }
  ],
  "notlar": [
   "H2 dogrulamasi: ayni motor olaylar bagimsiz normal cekildiginde yanlis gecis hedefin altinda kalir (motor dogru); fark gercek veri duzeninden (gunler arasi baglilik) gelir. Alternatif istatistikler yalniz bilgi; secim Altug onayi ister",
-  "ADAY verisi: 100 hisse, 2873 gun (2015-09-01 - 2026-12-16); fiyatsiz 0; bugunku BIST 100 listesi gecmise uygulandi (hayatta kalma yanliligi; sifir-etki merkezleme bunu notr kilar)"
- ]
+  "ADAY verisi: 100 hisse, 2873 gun (2015-09-01 - 2026-12-17); fiyatsiz 0; bugunku BIST 100 listesi gecmise uygulandi (hayatta kalma yanliligi; sifir-etki merkezleme bunu notr kilar)"
+ ],
+ "aday_tam_zincir": {
+  "hisse": 240,
+  "fiyatsiz": 13,
+  "gun": 2234,
+  "donem": [
+   "2018-01-01",
+   "2026-12-17"
+  ],
+  "mu_F": -0.1407,
+  "mu_havuz": -0.2231,
+  "esikler": [
+   7.626,
+   6.375,
+   5.613,
+   5.13,
+   4.739,
+   4.368,
+   4.127,
+   3.924,
+   3.727,
+   3.576
+  ],
+  "carpan": 1.701,
+  "sonuc": [
+   {
+    "delta_puan": 0.0,
+    "yol": 1000,
+    "gecis_orani": 0.017,
+    "mc_95": [
+     0.009,
+     0.025
+    ],
+    "erken": 17,
+    "beyhude": 0.981
+   },
+   {
+    "delta_puan": 0.5,
+    "yol": 1000,
+    "gecis_orani": 0.019,
+    "mc_95": [
+     0.0105,
+     0.0275
+    ],
+    "erken": 17,
+    "beyhude": 0.979
+   },
+   {
+    "delta_puan": 1.0,
+    "yol": 1000,
+    "gecis_orani": 0.043,
+    "mc_95": [
+     0.0304,
+     0.0556
+    ],
+    "erken": 38,
+    "beyhude": 0.953
+   },
+   {
+    "delta_puan": 1.5,
+    "yol": 1000,
+    "gecis_orani": 0.08,
+    "mc_95": [
+     0.0632,
+     0.0968
+    ],
+    "erken": 72,
+    "beyhude": 0.913
+   },
+   {
+    "delta_puan": 2.0,
+    "yol": 1000,
+    "gecis_orani": 0.127,
+    "mc_95": [
+     0.1064,
+     0.1476
+    ],
+    "erken": 121,
+    "beyhude": 0.862
+   }
+  ],
+  "karar": "UYUMLU"
+ }
 }
