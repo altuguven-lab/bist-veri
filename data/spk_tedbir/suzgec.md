@@ -1,9 +1,9 @@
-# SPK suzgeci ve duzenleme takvimi (2026-12-16)
+# SPK suzgeci ve duzenleme takvimi (2026-12-17)
 
 ## Takvim
 
-- 2026-12-31 (15 gun): Kredili islemlerde ozkaynak oraninin esnek uygulanmasi seans sonunda sona erer (yeni karar yoksa) - etki: Uzatilmazsa Ocak basinda teminat tamamlama satislari; kaldiracli alimin yogun oldugu kucuk hisseler [teyit: birincil]
-- 2027-01-31 (46 gun): Yatirim fonlarinda portfoy ve yatirim sinirlamalarina nihai ve tam uyum (kademeli uyum yok) - etki: Fonlarin yogunlastigi hisselerde Ocak sonuna kadar satis baskisi olasiligi [teyit: birincil]
+- 2026-12-31 (14 gun): Kredili islemlerde ozkaynak oraninin esnek uygulanmasi seans sonunda sona erer (yeni karar yoksa) - etki: Uzatilmazsa Ocak basinda teminat tamamlama satislari; kaldiracli alimin yogun oldugu kucuk hisseler [teyit: birincil]
+- 2027-01-31 (45 gun): Yatirim fonlarinda portfoy ve yatirim sinirlamalarina nihai ve tam uyum (kademeli uyum yok) - etki: Fonlarin yogunlastigi hisselerde Ocak sonuna kadar satis baskisi olasiligi [teyit: birincil]
 
 ## SPK yaptirim bolumlerinde gecen (90 gun ya da tedbir suresi)
 
@@ -13,7 +13,6 @@
 - BIGEN: 2026/86 suc_duyurusu [diger]
 - BTCIM: 2026/83 idari_para_cezasi+suc_duyurusu+tedbir [islem_bazli_manipulasyon] 6 ay
 - DESPC: 2026/46 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay
-- DSTKF: 2026/59 suc_duyurusu [islem_bazli_manipulasyon]
 - EDATA: 2026/80 suc_duyurusu [islem_bazli_manipulasyon]; 2026/80 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay (varsayilan)
 - EGEGY: 2026/90 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay
 - EPLAS: 2026/88 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay
@@ -23,7 +22,6 @@
 - GOZDE: 2026/50 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay
 - GRTHO: 2026/80 suc_duyurusu [islem_bazli_manipulasyon]
 - GSDDE: 2026/44 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay
-- GUNDG: 2026/59 suc_duyurusu [islem_bazli_manipulasyon]
 - HKTM: 2026/42 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay; 2026/88 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay
 - IEYHO: 2026/70 suc_duyurusu [islem_bazli_manipulasyon] 6 ay
 - ISVEA: 2026/79 suc_duyurusu [islem_bazli_manipulasyon]
