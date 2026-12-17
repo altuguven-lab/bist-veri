@@ -35,7 +35,7 @@ def test_ozet_hukum_kurali():
     assert Y.ozet(olay, "ADAY", False)["hukum"].startswith("BILGI")
     assert Y.ozet(olay, "ADAY", True)["hukum"] == "ZAMANLAMA_KATKISI_VAR"
     assert Y.ozet(olay[:10], "ADAY", True)["hukum"] == "BEKLIYOR"
-    assert Y.ozet([{"olgun": False}], "P2a", True) == {"olay": 0, "bekleyen": 1, "hukum": "VERI_YOK"}
+    assert Y.ozet([{"olgun": False}], "P2a", True) == {"olay": 0, "bekleyen": 1, "olculemez": 0, "hukum": "VERI_YOK"}   # paket169
 
 
 def test_ilk_hukum_sabit(tmp_path):
