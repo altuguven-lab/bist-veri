@@ -2,7 +2,7 @@
 name: Cikis bilancosu
 on:
   schedule:
-    - cron: "47 8 * * 6"            # Cumartesi; alarm karnesinden sonra
+    - cron: "57 7 * * 6"            # Cumartesi 10:57 TR: alarm karnesinden (07:40 UTC) sonra, haftalik kuruldan (11:37 TR) once (paket165, 17.12)
   workflow_dispatch:
 permissions:
   contents: write
