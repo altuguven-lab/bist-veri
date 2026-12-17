@@ -144,31 +144,58 @@ def kalicilik(arsiv):
         kayip = {"ust": len(ust) - len(u), "alt": len(alt) - len(a)}
         if len(u) < 10 or len(a) < 10:
             continue
+        uygun = [k for k, _ in olus if k in ileri]
         satir.append({"olusum": t0, "olcum": t1, "ust_ileri": round(float(np.mean(u)), 3), "alt_ileri": round(float(np.mean(a)), 3),
                       "fark": round(float(np.mean(u) - np.mean(a)), 3), "n_ust": len(u), "n_alt": len(a), "kayip": kayip,
-                      "_u": u, "_a": a})
+                      "_u": u, "_a": a, "_uygun": uygun, "_ileri": {k: ileri[k] for k in uygun}})
     return satir
+
+
+EK1 = "ON_KAYIT_FON_KALICILIK_EK1.md"
+
+
+def ortusmeyen(satir, ara=85):
+    """16.12 (paket159; kurul): en az 85 gun arayla secilen olusumlar (3 aylik ileri pencereler ortusmez)."""
+    out, son = [], None
+    for s_ in sorted(satir, key=lambda x: x["olusum"]):
+        t = dt.date.fromisoformat(s_["olusum"])
+        if son is None or (t - son).days >= ara:
+            out.append(s_)
+            son = t
+    return out
+
+
+def kalici_plasebo(satir, rng, n=SIM):
+    """16.12 (paket159; kurul): fonlara TUM olusumlarda ayni rastgele sira verilir (aylar arasi fon duzeyi baglilik korunur);
+    her olusumda ust/alt grup bu siraya gore, gercek grup buyuklukleriyle secilir."""
+    kodlar = sorted({k for s_ in satir for k in s_["_uygun"]})
+    sim = np.empty(n)
+    for i in range(n):
+        anahtar = dict(zip(kodlar, rng.random(len(kodlar))))
+        v = []
+        for s_ in satir:
+            sira = sorted(s_["_uygun"], key=lambda k: anahtar[k])
+            nu, na = len(s_["_u"]), len(s_["_a"])
+            v.append(np.mean([s_["_ileri"][k] for k in sira[-nu:]]) - np.mean([s_["_ileri"][k] for k in sira[:na]]))
+        sim[i] = np.mean(v)
+    return sim
 
 
 def hukum(satir, onayli):
     if len(satir) < MIN_OLUSUM:
         return {"olusum": len(satir), "gereken": MIN_OLUSUM, "hukum": "BEKLIYOR"}
     farklar = np.array([s["fark"] for s in satir])
-    rng = np.random.default_rng(TOHUM)
-    sim = []
-    for _ in range(SIM):
-        v = []
-        for s in satir:
-            hep = np.array(s["_u"] + s["_a"])
-            rng.shuffle(hep)
-            v.append(hep[:len(s["_u"])].mean() - hep[len(s["_u"]):].mean())
-        sim.append(np.mean(v))
-    p = float((np.array(sim) >= farklar.mean()).mean())
-    out = {"olusum": len(satir), "ort_fark": round(float(farklar.mean()), 3), "pozitif_olusum": int((farklar > 0).sum()), "plasebo_p": round(p, 4)}
+    p = float((kalici_plasebo(satir, np.random.default_rng(TOHUM)) >= farklar.mean()).mean())
+    ort = ortusmeyen(satir)
+    kay_u, kay_a = sum(s_["kayip"]["ust"] for s_ in satir), sum(s_["kayip"]["alt"] for s_ in satir)
+    out = {"olusum": len(satir), "ort_fark": round(float(farklar.mean()), 3), "pozitif_olusum": int((farklar > 0).sum()), "plasebo_p": round(p, 4),
+           "ortusmeyen_olusum": len(ort), "ortusmeyen_ort_fark": round(float(np.mean([s_["fark"] for s_ in ort])), 3),
+           "kayip_fon": {"ust": kay_u, "alt": kay_a}}
     if not onayli:
-        out["hukum"] = "BILGI (on kayit onaysiz)"
+        out["hukum"] = "BILGI (on kayit ya da ek onaysiz)"
     else:
-        out["hukum"] = "KALICILIK_VAR" if out["ort_fark"] > 0 and p < 0.05 and out["pozitif_olusum"] >= 2 * len(satir) / 3 else "KALICILIK_YOK"
+        out["hukum"] = ("KALICILIK_VAR" if out["ort_fark"] > 0 and p < 0.05 and out["pozitif_olusum"] >= 2 * len(satir) / 3
+                        and out["ortusmeyen_ort_fark"] > 0 else "KALICILIK_YOK")
     return out
 
 
@@ -193,7 +220,9 @@ def md(son, k, test, uyari):
     L += ["", "**Bu liste secim onerisi degildir; kaniti yoktur.** Gecmis getiri sirasinin ileriyi tahmin edip etmedigi asagidaki on kayitli "
           "testle olculur.", "", "## Kalicilik testi (ON_KAYIT_FON_KALICILIK)", "",
           f"Olusum: {test.get('olusum')} / gereken {MIN_OLUSUM}. Hukum: **{test.get('hukum')}**"
-          + (f" (ort. fark {test['ort_fark']} puan, pozitif olusum {test['pozitif_olusum']}, plasebo p {test['plasebo_p']})" if "ort_fark" in test else ""),
+          + (f" (ort. fark {test['ort_fark']} puan, pozitif olusum {test['pozitif_olusum']}, plasebo p {test['plasebo_p']}; ortusmeyen "
+             f"{test['ortusmeyen_olusum']} olusum ort. {test['ortusmeyen_ort_fark']}; olcumde bulunmayan fon ust {test['kayip_fon']['ust']} / alt "
+             f"{test['kayip_fon']['alt']})" if "ort_fark" in test else ""),
           "", "Gozlem amaclidir, tavsiye degildir."]
     return "\n".join(L) + "\n"
 
@@ -217,7 +246,7 @@ def main():
         uyari.append(f"Son goruntu {gun} gun once; aylik yukleme kacirilmis olabilir.")
     k = kesit(arsiv[son]["fonlar"])
     satir = kalicilik(arsiv)
-    test = hukum(satir, bool(onay_tarihi()))
+    test = hukum(satir, bool(onay_tarihi() and onay_tarihi(EK1)))
     os.makedirs(KOK, exist_ok=True)
     json.dump({"uretim_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M"), "son_goruntu": son, "goruntu_sayisi": len(arsiv),
                "endeks_medyan": k["endeks_medyan"], "endeks_dilim_medyan": k["endeks_dilim_medyan"],

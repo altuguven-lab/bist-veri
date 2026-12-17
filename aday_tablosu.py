@@ -492,6 +492,7 @@ def main():
     hk = ozet["hukum"]
     json.dump({"ozet": ozet, "olcum": s}, open(f"{CIKTI}/sonuc.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     son = kayit.get(gun) if gun else None
+    import ardisik_karar as _ak
     L = ["# Gunluk aday tablosu (golge olcum; tavsiye degildir)", "",
          f"Uretim {ozet['uretim_utc']} UTC | ileri kayit {ozet['kayit_gunu']} gun (veri eksik {ozet['veri_eksik_gunu']}, temiz bos liste "
          f"{ozet['temiz_bos_liste_gunu']}) | olculen {len(s)}/{MIN_GUN_HUKUM} | ort. fark {ozet['ort_fark_pct']} | NW t {ozet['nw_t']} | "
@@ -503,7 +504,10 @@ def main():
          f"Yayin zamani kaynagi: depoya ilk commit {sayac.get('yayin_commit', 0)} gun, uretim zamani (commit bulunamadi) {sayac.get('yayin_uretim', 0)} gun.",
          f"Grup-ardisik ({'ONAYLI' if ozet['ardisik'].get('onayli') else 'bilgi; ON_KAYIT_ARDISIK onaysiz'}): durum {ozet['ardisik'].get('durum')}, "
          f"sonraki resmi bakis {ozet['ardisik'].get('sonraki_bakis_n')}. olculen gunde z >= {ozet['ardisik'].get('sonraki_esik')}, "
-         f"kosullu guc {ozet['ardisik'].get('kosullu_guc')}.", ""]
+         f"kosullu guc {ozet['ardisik'].get('kosullu_guc')}.",
+         # 16.12 (paket159; kurul P0): kural surumu ve esik raporda acik
+         f"Kural surumu: ON_KAYIT_ARDISIK{' + EK2 (esik carpani ' + str(_ak.PLANLAR['ADAY_TABLOSU'].get('carpan')) + ')' if _ak.PLANLAR['ADAY_TABLOSU'].get('carpan') else ' (kalibrasyonsuz)'}; "
+         f"resmi bakis esikleri {', '.join(str(x) for x in _ak.plan_sinirlari('ADAY_TABLOSU'))}.", ""]
     if son:
         onc = " (onay oncesi seans; hukme girmez)" if bas and son["gun"] < bas else ""
         L += [f"## {son['gun']}{onc} - durum {son.get('durum', '-')}", ""]

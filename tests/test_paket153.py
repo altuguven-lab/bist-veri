@@ -27,7 +27,7 @@ def test_olgun_degilse_sayilmaz():
 
 
 def test_ozet_hukum_kurali():
-    olay = [{"olgun": True, "giris": G[i % 40], "R": 1.0, "P": 0.0, "S": 0.0, "Z": 1.0, "tavan": 2.0, "yakalama": 0.5,
+    olay = [{"olgun": True, "kod": f"K{i}", "olgunluk_gunu": G[-1], "giris": G[i % 40], "R": 1.0, "P": 0.0, "S": 0.0, "Z": 1.0, "tavan": 2.0, "yakalama": 0.5,
              "kaydirilmis": {str(j): 0.0 for j in range(1, 21)}} for i in range(60)]
     for i, o in enumerate(olay):
         o["Z"] = 1.0 + (i % 3) * 0.1

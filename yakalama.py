@@ -35,6 +35,8 @@ ON_KAYIT = "ON_KAYIT_YAKALAMA.md"
 J, SIM, TOHUM = 10, 10000, 20261216
 MALIYET_PCT = 0.25
 MIN_OLAY = {"ADAY": 60, "P2a": 40, "P2b": 40}
+EK1 = "ON_KAYIT_YAKALAMA_EK1.md"
+KURAL_SURUMU = "YAKALAMA + EK1 (16.12.2026): ayni fiyat kaynagi/maliyet, ortak yayin kaydi, gun bloklu plasebo, ilk N olay"
 
 
 def onay_tarihi(yol=ON_KAYIT):
@@ -89,7 +91,10 @@ def uyeler_icin(uyelik, gun):
 
 
 def olay_ayristir(seri, gunler, uyelik, kod, i_g, i_c, cikis_tip, R=None):
-    R = getiri(seri, gunler, kod, i_g, i_c, cikis_tip) if R is None else R
+    """16.12 (paket159; kurul P0): R, kaydirilmis pencerelerle AYNI fiyat kaynagindan (BIST resmi arsiv) ve AYNI maliyetle hesaplanir;
+    boylece Z maliyet ve fiyat kaynagi farki tasimaz (sabit fiyatta Z = 0). Kaynak kaydin kendi getirisi (P2 islemler.csv) 'R_kayit' bilgidir."""
+    R_kayit = R
+    R = getiri(seri, gunler, kod, i_g, i_c, cikis_tip)
     if R is None:
         return None
     L = i_c - i_g
@@ -107,20 +112,32 @@ def olay_ayristir(seri, gunler, uyelik, kod, i_g, i_c, cikis_tip, R=None):
         return {"olgun": False}
     ort_k, ort_p = float(np.mean(list(kay.values()))), float(np.mean(pyk))
     t = tavan(seri, gunler, kod, i_g, i_c)
-    return {"olgun": True, "kod": kod, "giris": gunler[i_g], "cikis": gunler[i_c], "gun": L, "R": round(R, 3), "P": round(ort_p, 3),
+    return {"olgun": True, "kod": kod, "giris": gunler[i_g], "cikis": gunler[i_c], "gun": L, "R": round(R, 3),
+            "R_kayit": None if R_kayit is None else round(R_kayit, 3), "olgunluk_gunu": gunler[min(i_c + J, len(gunler) - 1)], "P": round(ort_p, 3),
             "S": round(ort_k - ort_p, 3), "Z": round(R - ort_k, 3), "tavan": None if t is None else round(t, 3),
             "yakalama": round(R / t, 3) if t and t > 0 else None, "kaydirilmis": {str(k): round(v, 3) for k, v in kay.items()}}
 
 
-def aday_olaylari(seri, gunler, uyelik, kayitlar, bas=None):
+def aday_olaylari(seri, gunler, uyelik, kayitlar, bas=None, yz=None, sayac=None):
+    """16.12 (paket159; kurul P0): aday tablosuyla AYNI yayin kaydi (data/aday_tablosu/yayin_zamani.json, depoya ilk commit) ve ayni kural.
+    Yayin kaniti olmayan gun olcume girmez, ayrica sayilir (aday tablosu bu durumda uretim zamanina dusuyordu; burada temkinli dislanir)."""
     out = []
+    sayac = sayac if sayac is not None else {}
+    for k_ in ("gec_yayin", "yayin_kaniti_yok"):
+        sayac.setdefault(k_, 0)
     for gun, k in sorted(kayitlar.items()):
         if gun not in seri or k.get("durum") == "VERI_EKSIK" or not k.get("arastir") or (bas and gun < bas):
             continue
-        if A.yayin_durumu(k) == "GEC_YAYIN":
-            continue
         i = gunler.index(gun)
-        if i + A.H >= len(gunler):
+        olgunlasabilir = i + A.H < len(gunler)
+        if yz is not None and gun not in yz:
+            if olgunlasabilir:
+                sayac["yayin_kaniti_yok"] += 1
+                continue
+        elif A.yayin_durumu(k, yz) == "GEC_YAYIN":
+            sayac["gec_yayin"] += 1
+            continue
+        if not olgunlasabilir:
             out += [{"olgun": False, "kod": kod, "kayit_gunu": gun} for kod in k["arastir"]]
             continue
         for kod in k["arastir"]:
@@ -143,6 +160,36 @@ def p2_olaylari(seri, gunler, uyelik, yol="data/portfoy_kiyas/islemler.csv"):
     return out
 
 
+MIN_GUN = {"ADAY": 20, "P2a": 15, "P2b": 15}           # 16.12 (paket159): asgari bagimsiz giris gunu
+
+
+def blok_plasebo(olaylar, rng, n=SIM):
+    """16.12 (paket159; kurul P0): ayni giris gunundeki olaylara AYNI kaydirma uygulanir (ortak piyasa hareketi korunur)."""
+    gunler = {}
+    for o in olaylar:
+        gunler.setdefault(o["giris"], []).append(o)
+    gruplar = list(gunler.values())
+    ortak = sorted(set.intersection(*[set(o["kaydirilmis"]) for o in olaylar]))
+    sim = np.empty(n)
+    for s_ in range(n):
+        v = []
+        for g in gruplar:
+            j = ortak[rng.integers(len(ortak))]
+            v += [o["kaydirilmis"][j] for o in g]
+        sim[s_] = np.mean(v)
+    return sim
+
+
+def karar_kumesi(tum, ad):
+    """Hukum kumesi: giris tarihine gore ILK N olay (N = MIN_OLAY); hepsi olgun degilse None (toplu guncelleme boyutundan bagimsiz)."""
+    sirali = sorted([o for o in tum if o.get("giris") or o.get("kayit_gunu")], key=lambda o: (o.get("giris") or o.get("kayit_gunu"), o.get("kod") or ""))
+    N = MIN_OLAY.get(ad, 60)
+    ilk = sirali[:N]
+    if len(ilk) < N or not all(o.get("olgun") for o in ilk):
+        return None
+    return ilk
+
+
 def ozet(tum, ad, onayli):
     olaylar = [o for o in tum if o.get("olgun")]
     bekleyen = len(tum) - len(olaylar)
@@ -156,22 +203,26 @@ def ozet(tum, ad, onayli):
         gun.setdefault(o["giris"], []).append(o["Z"])
     gz = np.array([np.mean(v) for v in gun.values()])
     t = float(gz.mean() / (gz.std(ddof=1) / np.sqrt(len(gz)))) if len(gz) >= 3 and gz.std(ddof=1) > 0 else None
-    # plasebo: her olaya rastgele kaydirma
-    rng = np.random.default_rng(TOHUM)
-    kay = [np.array(list(o["kaydirilmis"].values())) for o in olaylar]
-    sim = np.array([np.mean([k[rng.integers(len(k))] for k in kay]) for _ in range(SIM)])
+    # plasebo: giris gunu bloklu (16.12 paket159)
+    sim = blok_plasebo(olaylar, np.random.default_rng(TOHUM))
     p = float((sim >= R.mean()).mean())
     out = {"olay": len(olaylar), "bekleyen": bekleyen, "gun": len(gun), "R_ort": round(float(R.mean()), 3), "P_ort": round(float(P.mean()), 3),
            "S_ort": round(float(S.mean()), 3), "Z_ort": round(float(Z.mean()), 3), "Z_gun_t": None if t is None else round(t, 2),
            "Z_plasebo_p": round(p, 4), "yakalama_medyan": round(float(np.median(yk)), 3) if yk else None,
            "tavan_ort": round(float(np.mean([o["tavan"] for o in olaylar if o["tavan"] is not None])), 3),
            "gereken_olay": MIN_OLAY.get(ad)}
-    if len(olaylar) < MIN_OLAY.get(ad, 60):
+    out["gereken_gun"] = MIN_GUN.get(ad)
+    kume = karar_kumesi(tum, ad)
+    if kume is None or len({o["giris"] for o in kume}) < MIN_GUN.get(ad, 20):
         out["hukum"] = "BEKLIYOR"
     elif not onayli:
-        out["hukum"] = "BILGI (on kayit onaysiz)"
+        out["hukum"] = "BILGI (on kayit ya da ek onaysiz)"
     else:
-        out["hukum"] = ("ZAMANLAMA_KATKISI_VAR" if out["Z_ort"] > 0 and (t or 0) >= 2 and p < 0.05 else "ZAMANLAMA_KATKISI_YOK")
+        k = ozet(kume, ad, False) if len(kume) != len(olaylar) else out
+        out["karar_kumesi"] = {"olay": [f"{o['kod']}|{o['giris']}" for o in kume], "veri_kesimi": max(o["olgunluk_gunu"] for o in kume),
+                               "kural": KURAL_SURUMU, "Z_ort": k["Z_ort"], "Z_gun_t": k["Z_gun_t"], "Z_plasebo_p": k["Z_plasebo_p"]}
+        out["hukum"] = ("ZAMANLAMA_KATKISI_VAR" if k["Z_ort"] > 0 and (k["Z_gun_t"] or 0) >= 2 and k["Z_plasebo_p"] < 0.05
+                        else "ZAMANLAMA_KATKISI_YOK")
     return out
 
 
@@ -208,7 +259,11 @@ def md(sonuc):
             continue
         L.append(f"| {ad} | {o['olay']} ({o['gun']}) / {o['bekleyen']} | {o['R_ort']} | {o['P_ort']} | {o['S_ort']} | {o['Z_ort']} | {o['Z_gun_t']} | "
                  f"{o['Z_plasebo_p']} | {o['yakalama_medyan']} | {o['tavan_ort']} | {o['hukum']} (gereken {o['gereken_olay']}) |")
-    L += ["", "Hukum yalniz on kayit onayliyken ve olay sayisi yeterliyken yazilir. Az olayla ortalamalar cok oynaktir; yorumlanmaz.",
+    sy = sonuc.get("aday_sayac") or {}
+    L += ["", f"Kural surumu: {sonuc.get('kural')}. Aday gunleri: gec yayin {sy.get('gec_yayin', 0)}, yayin kaniti yok {sy.get('yayin_kaniti_yok', 0)} "
+          "(ikisi de olcume girmez).",
+          "Hukum yalniz on kayit ve EK1 onayliyken; giris tarihine gore ilk N olay olgunlasinca ve asgari bagimsiz giris gunu saglaninca yazilir "
+          "(ADAY 60 olay / 20 gun, P2a ve P2b 40 olay / 15 gun). Plasebo giris gunu bloklu. Az olayla ortalamalar cok oynaktir; yorumlanmaz.",
           "", "Gozlem amaclidir, tavsiye degildir."]
     return "\n".join(L) + "\n"
 
@@ -219,13 +274,16 @@ def main():
     uyelik = json.load(open(A.UYELIK, encoding="utf-8"))
     kayitlar = {os.path.basename(f)[:10]: json.load(open(f, encoding="utf-8"))
                 for f in sorted(__import__("glob").glob(f"{A.CIKTI}/gunluk/*.json"))}
-    onay = onay_tarihi()
-    aday = aday_olaylari(seri, gunler, uyelik, kayitlar, bas=A.onay_tarihi())
+    onay = onay_tarihi() if onay_tarihi(EK1) else None          # 16.12 (paket159): hukum icin on kayit VE ek onayi gerekir
+    yz = A.yayin_zamanlari(sorted(kayitlar), bul=lambda p: None)  # yalniz aday tablosunun kalici yayin kaydi okunur
+    sayac = {}
+    aday = aday_olaylari(seri, gunler, uyelik, kayitlar, bas=A.onay_tarihi(), yz=yz, sayac=sayac)
     p2 = p2_olaylari(seri, gunler, uyelik)
     gruplar = {"ADAY": aday, "P2a": p2.get("P2a", []), "P2b": p2.get("P2b", [])}
     simdi = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M")
     sonuc = {"uretim_utc": simdi, "on_kayit": onay,
-             "ozet": {ad: ozet(v, ad, bool(onay)) for ad, v in gruplar.items()}, "olaylar": gruplar}
+             "ozet": {ad: ozet(v, ad, bool(onay)) for ad, v in gruplar.items()}, "olaylar": gruplar, "aday_sayac": sayac,
+             "kural": KURAL_SURUMU}
     sabitle(sonuc, f"{KOK}/sonuc.json")
     os.makedirs(KOK, exist_ok=True)
     json.dump(sonuc, open(f"{KOK}/sonuc.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
