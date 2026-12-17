@@ -1,6 +1,6 @@
 # Kurum kumesi dedektoru
 
-Uretim 2026-12-16T23:10 UTC, son 14 gun. Salt isaretleme; tavsiye degildir.
+Uretim 2026-12-17T00:45 UTC, son 14 gun. Salt isaretleme; tavsiye degildir.
 
 | Tarih | Kurum | Konu | Hisse | BIST100 | Neden | Ornek hisseler |
 |---|---|---|---|---|---|---|
@@ -12,5 +12,3 @@ Uretim 2026-12-16T23:10 UTC, son 14 gun. Salt isaretleme; tavsiye degildir.
 | 2026-12-08 | GARANTİ EMEKLİLİK VE HAYAT A.Ş. | Pay Alım Satım Bildirimi | 9 | 0 | NADIR (son 1 yilda gunlerin %0.8'inde) | BIGCH, GEF, GEG, GEH, GHE, GHJ, GHM, GHN |
 | 2026-12-04 | TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. | Pay Alım Satım Bildirimi | 13 | 1 | NADIR (son 1 yilda gunlerin %1.1'inde) | GLRMK, HHB, KRM, MDE, TMN, VEK, VEO, VER |
 | 2026-12-03 | MERKEZİ KAYIT KURULUŞU A.Ş. | SPK İşlem Yasağı Nedeniyle Pay Duyurusu | 99 | 31 | KRITIK_KONU | AKBNK, AKFIS, AKGRT, AKSEN, AKSUE, AKYHO, ALKLC, ARMGD |
-| 2026-12-02 | TÜRKİYE HAYAT VE EMEKLİLİK A.Ş. | Pay Alım Satım Bildirimi | 23 | 1 | NADIR (son 1 yilda gunlerin %0.8'inde) | DGATE, HHM, KRDMD, KRM, TBJ, TJY, TML, TYJ |
-| 2026-12-02 | KATILIM EMEKLİLİK VE HAYAT A.Ş | Pay Alım Satım Bildirimi | 8 | 0 | NADIR (son 1 yilda gunlerin %0.8'inde) | KEA, KEH, KEI, KEZ, KLT, KSH, MERCN, SMART |
