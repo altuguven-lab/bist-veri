@@ -1,13 +1,13 @@
 {
-  "guncelleme_zamani_utc": "2026-12-17T20:45:25.321602+00:00",
+  "guncelleme_zamani_utc": "2026-12-17T22:46:03.762028+00:00",
   "kaynak_sayisi": 43,
-  "yeni_haber": 3,
+  "yeni_haber": 9,
   "kaynak_sagligi": {
     "KAP": 0,
     "TCMB": 0,
     "Reuters": 0,
     "BloombergHT": 50,
-    "AA Ekonomi": 30,
+    "AA Ekonomi": 0,
     "Dunya": 0,
     "Foreks": 0,
     "Makro-Asya": 0,
@@ -48,6 +48,7 @@
     "GN:TCELL": 0
   },
   "robots_engelli": [
+    "AA Ekonomi",
     "Dunya",
     "Foreks",
     "GN:AEFES",
@@ -116,10 +117,10 @@
       "robots": "IZINLI"
     },
     "AA Ekonomi": {
-      "ham": 30,
-      "suzulen": 25,
-      "hata": null,
-      "robots": "IZINLI"
+      "ham": 0,
+      "suzulen": 0,
+      "hata": "ROBOTS_OKUNAMADI: TimeoutError: The read operation timed out",
+      "robots": "YASAK/OKUNAMADI - istek atilmadi"
     },
     "Dunya": {
       "ham": 0,
@@ -352,6 +353,87 @@
   },
   "toplam_haber": 100,
   "haberler": [
+    {
+      "zaman_utc": "2026-12-17T22:45:41.522554+00:00",
+      "yayin_zamani": "Thu, 17 Dec 2026 22:22:40 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "S&P, yaşlanan nüfusun kamu maliyesine etkisine dikkat çekti",
+      "link": "https://www.bloomberght.com/s-p-yaslanan-nufusun-kamu-maliyesine-etkisine-dikkat-cekti-3798170",
+      "puan": 4,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-17T22:45:41.522613+00:00",
+      "yayin_zamani": "Thu, 17 Dec 2026 22:00:51 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "TCMB'den bankacılık ücretlerine yeni düzenleme",
+      "link": "https://www.bloomberght.com/tcmb-den-bankacilik-ucretlerine-yeni-duzenleme-3798164",
+      "puan": 4,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-17T22:45:41.522649+00:00",
+      "yayin_zamani": "Thu, 17 Dec 2026 21:29:20 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "BDDK'dan kredi kartı ve ihtiyaç kredisi borçlarına 48 ay yapılandırma",
+      "link": "https://www.bloomberght.com/bddk-dan-kredi-karti-ve-ihtiyac-kredisi-borclarina-48-ay-yapilandirma-3798162",
+      "puan": 4,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-17T22:45:41.522665+00:00",
+      "yayin_zamani": "Thu, 17 Dec 2026 21:17:00 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "TCMB, kredi kartı faizlerinde esas alınan borç sınırlarını yükseltti",
+      "link": "https://www.bloomberght.com/tcmb-kredi-karti-faizlerinde-esas-alinan-borc-sinirlarini-yukseltti-3798161",
+      "puan": 4,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-17T22:45:41.522579+00:00",
+      "yayin_zamani": "Thu, 17 Dec 2026 22:14:08 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Resmi Gazete'de bugün (18.12.2026)",
+      "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-18122026-3798168",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-17T22:45:41.522599+00:00",
+      "yayin_zamani": "Thu, 17 Dec 2026 22:08:34 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Nükleer alandaki idari para cezaları artırıldı",
+      "link": "https://www.bloomberght.com/nukleer-alandaki-idari-para-cezalari-artirildi-3798166",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-17T22:45:41.522631+00:00",
+      "yayin_zamani": "Thu, 17 Dec 2026 21:49:03 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Mevduat sigortası üst limiti 1,6 milyon liraya yükseltildi",
+      "link": "https://www.bloomberght.com/mevduat-sigortasi-ust-limiti-1-6-milyon-liraya-yukseltildi-3798163",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-17T22:45:41.522684+00:00",
+      "yayin_zamani": "Thu, 17 Dec 2026 20:57:46 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Erakçi: Yaptırımlar arttıkça müzakere şartlarımız ağırlaşacak",
+      "link": "https://www.bloomberght.com/erakci-yaptirimlar-arttikca-muzakere-sartlarimiz-agirlasacak-3798160",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-17T22:45:41.522701+00:00",
+      "yayin_zamani": "Thu, 17 Dec 2026 20:36:37 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Microsoft 365 Copilot'un abone artışı hız kesti",
+      "link": "https://www.bloomberght.com/microsoft-365-copilot-un-abone-artisi-hiz-kesti-3798159",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
     {
       "zaman_utc": "2026-12-17T20:45:20.175793+00:00",
       "yayin_zamani": "Thu, 17 Dec 2026 20:10:21 GMT",
@@ -1187,87 +1269,6 @@
       "kaynak": "BloombergHT",
       "baslik": "Norveç Merkez Bankası faizini sabit tuttu",
       "link": "https://www.bloomberght.com/norvec-merkez-bankasi-faizini-sabit-tuttu-3798009",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-17T12:45:24.665031+00:00",
-      "yayin_zamani": "Thu, 17 Dec 2026 10:45:31 GMT",
-      "kaynak": "BloombergHT",
-      "baslik": "ING'den yeni dolar/TL tahmini",
-      "link": "https://www.bloomberght.com/ing-den-yeni-dolartl-tahmini-3798008",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-17T12:45:24.665152+00:00",
-      "yayin_zamani": "Thu, 17 Dec 2026 07:27:43 GMT",
-      "kaynak": "BloombergHT",
-      "baslik": "Altın fiyatı teknoloji hisselerindeki yükselişe eşlik etti",
-      "link": "https://www.bloomberght.com/altin-fiyati-teknoloji-hisselerindeki-yukselise-eslik-etti-3797987",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-17T12:45:24.665185+00:00",
-      "yayin_zamani": "Thu, 17 Dec 2026 07:03:08 GMT",
-      "kaynak": "BloombergHT",
-      "baslik": "Şeker-İş Başkanı Gök: Tatlandırıcı ithalatı kota kapsamında kontrol altına alınmalı",
-      "link": "https://www.bloomberght.com/seker-is-baskani-gok-tatlandirici-ithalati-kota-kapsaminda-kontrol-altina-alinmali-3797982",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-17T12:45:27.669708+00:00",
-      "yayin_zamani": "Thu, 17 Dec 2026 15:03:18 +0300",
-      "kaynak": "AA Ekonomi",
-      "baslik": "İngiltere Merkez Bankası, politika faizini yüzde 4'te sabit bıraktı",
-      "link": "https://www.aa.com.tr/tr/ekonomi/ingiltere-merkez-bankasi-politika-faizini-yuzde-4te-sabit-birakti/4162698",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-17T12:45:27.669750+00:00",
-      "yayin_zamani": "Thu, 17 Dec 2026 14:36:31 +0300",
-      "kaynak": "AA Ekonomi",
-      "baslik": "Merkez Bankası Para Politikası Kurulu Toplantı Özeti yayımlandı",
-      "link": "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-para-politikasi-kurulu-toplanti-ozeti-yayimlandi/4162659",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-17T12:45:27.669767+00:00",
-      "yayin_zamani": "Thu, 17 Dec 2026 14:10:17 +0300",
-      "kaynak": "AA Ekonomi",
-      "baslik": "Avro Bölgesi'nde enflasyon enerji fiyatlarındaki yavaşlamayla kasımda yüzde 3,7'ye geriledi",
-      "link": "https://www.aa.com.tr/tr/ekonomi/avro-bolgesinde-enflasyon-enerji-fiyatlarindaki-yavaslamayla-kasimda-yuzde-3-7ye-geriledi/4162635",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-17T12:45:27.669960+00:00",
-      "yayin_zamani": "Thu, 17 Dec 2026 11:13:57 +0300",
-      "kaynak": "AA Ekonomi",
-      "baslik": "Küresel faiz politikalarının gelecek yıl emtia piyasasının yönü üzerinde belirleyici olması bekleniyor",
-      "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-faiz-politikalarinin-gelecek-yil-emtia-piyasasinin-yonu-uzerinde-belirleyici-olmasi-bekleniyor/4162287",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-17T12:45:27.669997+00:00",
-      "yayin_zamani": "Thu, 17 Dec 2026 11:09:10 +0300",
-      "kaynak": "AA Ekonomi",
-      "baslik": "Hürmüz'de artan saldırılarla petrolün yolu uzadı, faturası kabardı",
-      "link": "https://www.aa.com.tr/tr/ekonomi/hurmuzde-artan-saldirilarla-petrolun-yolu-uzadi-faturasi-kabardi/4162280",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-17T12:45:27.670129+00:00",
-      "yayin_zamani": "Thu, 17 Dec 2026 09:05:39 +0300",
-      "kaynak": "AA Ekonomi",
-      "baslik": "Küresel piyasalarda gözler ECB ve BoE'nin faiz kararlarına çevrildi",
-      "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gozler-ecb-ve-boenin-faiz-kararlarina-cevrildi/4162139",
       "puan": 4,
       "ilgili_semboller": []
     }
