@@ -1,6 +1,6 @@
 # Ön kayıt: F+T ve F+T+A sepet karşılaştırması (Pine giriş bileşeninin ek değeri)
 
-**Durum: TASLAK 17.12.2026** — Altuğ bu satırdaki "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Onaysızken `fta_kiyas.py` yalnız bilgi üretir, hüküm yazmaz.
+**Durum: ONAYLANDI 17.12.2026** — Altuğ bu satırdaki "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Onaysızken `fta_kiyas.py` yalnız bilgi üretir, hüküm yazmaz.
 
 Hazırlayan: Claude, 17.12.2026 (paket171). Dayanak: dış değerlendirme 17.12 ("Alarmın ek değerini ölçmenin yolu, aynı gün ve aynı aday sayısıyla F+T sepetini F+T+A sepetine karşı izlemek"). Veri görülmeden yazıldı: onay sonrası ölçülmüş gün 0. Gözlem amaçlıdır, tavsiye değildir.
 
