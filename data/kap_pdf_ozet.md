@@ -1,11 +1,12 @@
 # KAP bildirim PDF özetleri
 
-Üretim: 2026-12-17 09:03 TR · durum OK · seçilen 25 · yeni 0 · hata 0
+Üretim: 2026-12-17 12:57 TR · durum OK · seçilen 26 · yeni 1 · hata 0
 
 Salt veri, tavsiye değildir. Kişi adları maskelenir.
 
 | Zaman | Kod | Konu | Özet / alanlar | Durum |
 |---|---|---|---|---|
+| 17.12.2026 09:48:08 | ISMEN,IYM | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1712882) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 16.12.2026 19:44:43 | SAHOL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1712823) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
 | 16.12.2026 19:15:22 | VESTL | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1712797) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 16.12.2026 18:44:47 | PGSUS | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1712772) | derecelendirme_notu=AA+ (tr), tur=derecelendirme · Bankacılık Düzenleme ve Denetleme Kurulu'nun 27.05.2021 tarih ve 9590 sayılı Kararı ve Sermaye Piyasası Kurulu kredi derecelendirme mevzuatı kapsamında JCR Avrasya Derec | OK |
@@ -65,4 +66,3 @@ Salt veri, tavsiye değildir. Kişi adları maskelenir.
 | 09.12.2026 18:31:07 | TTKOM | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1709523) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
 | 09.12.2026 18:21:43 | SISE | [Kredi Derecelendirmesi](https://www.kap.org.tr/tr/Bildirim/1709513) | tur=derecelendirme · Uluslararası Kredi Derecelendirme kuruluşu Fitch Ratings, 9/12/2026 tarihli yıllık değerlendirmesi sonucunda Şirketimiz'in uzun vadeli yabancı ve yerel para cinsinden kredi notlarını "B"den "B-"ye in | OK |
 | 09.12.2026 18:15:06 | AGHOL | [Ortaklık Aleyhine Dava Açılması veya Davaya İlişki](https://www.kap.org.tr/tr/Bildirim/1709506) | Kisi bilgisi icerebilecegi icin metin saklanmadi; yalniz kod ve karar sozcugu sayimi. | OK |
-| 09.12.2026 18:13:53 | GARAN,TGB | [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1709502) | Bu konu turunde kisi bilgisi olabilecegi icin metin saklanmadi; esas metin icin url. | OK |
