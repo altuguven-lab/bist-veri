@@ -126,10 +126,13 @@ def p1(xu, bas, son, gf, hedef):
     return pd.Series(nav, index=c.index[bas:son + 1])
 
 
-def p2(alarm, C, O, takvim, gf, bas, son, sektor, sadece_al=False, maruz=None, red=None, tutulan=None):
+def p2(alarm, C, O, takvim, gf, bas, son, sektor, sadece_al=False, maruz=None, red=None, tutulan=None, poz_azalt="cik", olaylar=None):
     """Gunluk simulasyon. alarm: sembol, sinyal, taban_gun, zaman_utc, karar sutunlu DataFrame.
     07.12 (paket85): maruz (liste) verilirse her gun kapanista hisse payi (1 - nakit / deger) eklenir; NAV DEGISMEZ.
-    09.12 (paket99, Asama 2 P5): red (liste) verilirse kapasite/sinir yuzunden YAPILAMAYAN girisler nedenleriyle eklenir; NAV DEGISMEZ."""
+    09.12 (paket99, Asama 2 P5): red (liste) verilirse kapasite/sinir yuzunden YAPILAMAYAN girisler nedenleriyle eklenir; NAV DEGISMEZ.
+    17.12 (paket171; GOLGE, bilgi): poz_azalt = "cik" (mevcut kural: tam cikis) | "koru" (POZ_AZALT yok sayilir) | "yari" (pozisyonun ilk
+    POZ_AZALT'ta yarisi satilir, sonrakiler yok sayilir). Diger cikis alarmlari her uc kuralda tam cikistir. olaylar (liste) verilirse
+    tutulan pozisyondaki her POZ_AZALT (gun, sembol) eklenir. Varsayilan ("cik") davranis ve NAV degismez."""
     faiz_kontrol(gf, bas, son)
     a = alarm[alarm["sembol"].isin(C.columns)].copy()
     if sadece_al:
@@ -138,22 +141,32 @@ def p2(alarm, C, O, takvim, gf, bas, son, sektor, sadece_al=False, maruz=None, r
     gune = {}
     for sembol, sinyal, g in zip(a["sembol"], a["sinyal"], a["taban_gun"]):
         gune.setdefault(g, []).append((sembol, sinyal))
-    nakit, poz, bekleyen_giris, bekleyen_cikis = 1.0, {}, [], set()
+    nakit, poz, bekleyen_giris, bekleyen_cikis = 1.0, {}, [], {}
+    bekleyen_yari = set()
     nav, islem = [], []
 
-    def kapat(s, fiyat, i, neden):
+    def kapat(s, fiyat, i, neden, sinyal=None, oran=1.0):
         nonlocal nakit
-        p = poz.pop(s)
-        nakit += p["adet"] * fiyat * (1 - YON_MALIYET)
+        p = poz[s] if oran < 1.0 else poz.pop(s)
+        adet = p["adet"] * oran
+        nakit += adet * fiyat * (1 - YON_MALIYET)
+        if oran < 1.0:
+            p["adet"] -= adet
         islem.append({"sembol": s, "sinyal": p["sinyal"], "giris": str(takvim[p["i"]].date()), "cikis": str(takvim[i].date()),
-                      "neden": neden, "getiri_pct": round((fiyat * (1 - YON_MALIYET) / (p["fiyat"] * (1 + YON_MALIYET)) - 1) * 100, 3)})
+                      "neden": neden, "getiri_pct": round((fiyat * (1 - YON_MALIYET) / (p["fiyat"] * (1 + YON_MALIYET)) - 1) * 100, 3),
+                      "cikis_sinyali": sinyal, "giris_fiyat": round(float(p["fiyat"]), 4), "cikis_fiyat": round(float(fiyat), 4),
+                      "oran": oran})
 
     for i in range(bas, son + 1):
         # 1) acilis: cikislar, sonra girisler
         for s in sorted(bekleyen_cikis):
             if s in poz and np.isfinite(O[s].iat[i]):
-                kapat(s, O[s].iat[i], i, "cikis_alarmi")
-        bekleyen_cikis = set()
+                kapat(s, O[s].iat[i], i, "cikis_alarmi", sinyal=bekleyen_cikis[s])
+        for s in sorted(bekleyen_yari):                                 # paket171: golge "yari" kurali
+            if s in poz and not poz[s].get("yarilandi") and np.isfinite(O[s].iat[i]):
+                kapat(s, O[s].iat[i], i, "poz_azalt_yari", sinyal="POZ_AZALT", oran=0.5)
+                poz[s]["yarilandi"] = True
+        bekleyen_cikis, bekleyen_yari = {}, set()
         deger_acilis = nakit + sum(p["adet"] * (O[s].iat[i] if np.isfinite(O[s].iat[i]) else C[s].iat[i - 1])
                                    for s, p in poz.items())
         for s, sinyal in bekleyen_giris:
@@ -203,7 +216,16 @@ def p2(alarm, C, O, takvim, gf, bas, son, sektor, sadece_al=False, maruz=None, r
         # 4) bugunun alarmlari -> yarinin acilisi
         for sembol, sinyal in gune.get(str(takvim[i].date()), ()):
             if sinyal in CIKIS and sembol in poz:
-                bekleyen_cikis.add(sembol)
+                if sinyal == "POZ_AZALT":
+                    if olaylar is not None:
+                        olaylar.append((str(takvim[i].date()), sembol))
+                    if poz_azalt == "koru":
+                        continue
+                    if poz_azalt == "yari":
+                        if not poz[sembol].get("yarilandi"):
+                            bekleyen_yari.add(sembol)
+                        continue
+                bekleyen_cikis.setdefault(sembol, sinyal)
             elif sinyal in GIRIS and sembol not in poz and all(sembol != s for s, _ in bekleyen_giris):
                 bekleyen_giris.append((sembol, sinyal))
     return pd.Series(nav, index=takvim[bas:son + 1]), pd.DataFrame(islem)
@@ -487,8 +509,15 @@ def calistir(xu, C, O, alarm, kararlar, sektor, bas_tarih, son_tarih=None, plase
         iki = p2_2x2.tablo(_s.modules[__name__], alarm, C, O, xu, takvim, gf, bas, son, sektor)
     except Exception as e:           # noqa: BLE001
         iki = {"hata": f"{type(e).__name__}: {str(e)[:160]}"}
+    pa = None
+    try:                             # 17.12 (paket171): POZ_AZALT golge (koru / yari / cik; bilgi, ON_KAYIT_POZ_AZALT TASLAK)
+        import sys as _s
+        import poz_azalt_golge
+        pa = poz_azalt_golge.tablo(_s.modules[__name__], alarm, C, O, takvim, gf, bas, son, sektor)
+    except Exception as e:           # noqa: BLE001
+        pa = {"hata": f"{type(e).__name__}: {str(e)[:160]}"}
     return {"hedef_vol": round(hedef, 4), "navs": navs, "islemler": islemler, "plasebo": pl, "ayristirma": ayr, "kapasite": kapasite,
-            "karar_tablosu": kt_tablo, "iki_iki": iki,
+            "karar_tablosu": kt_tablo, "iki_iki": iki, "poz_azalt": pa,
             "olcu": {k: olcu(v, islem=islemler.get(k)) for k, v in navs.items()}}
 
 
@@ -534,7 +563,7 @@ def main():
         pd.concat([v.assign(portfoy=k) for k, v in A["islemler"].items() if len(v) and "sembol" in v.columns] or [pd.DataFrame()]).to_csv(
             f"{CIKTI}/islemler_asamaA.csv", index=False)
     sonuc["asama_A"] = {"bas": ASAMA_A_BAS, "son": kt, "hedef_vol": A and A["hedef_vol"], "olcu": A and A["olcu"],
-                        "plasebo": A and A["plasebo"], "karar_tablosu": A and A.get("karar_tablosu"), "iki_iki": A and A.get("iki_iki"),
+                        "plasebo": A and A["plasebo"], "karar_tablosu": A and A.get("karar_tablosu"), "iki_iki": A and A.get("iki_iki"), "poz_azalt": A and A.get("poz_azalt"),
                         "not": "Betimleyici; hukum verilmez (alarm karnesi bu donemi gordu)."}
     B = None
     ek = []
@@ -559,7 +588,7 @@ def main():
                      secimler=secimler, ek=ek, ayristir=True)
     if B:
         sonuc["asama_B"] = {"olcu": B["olcu"], "plasebo": B["plasebo"], "kapasite": B.get("kapasite"), "karar_tablosu": B.get("karar_tablosu"),
-                            "iki_iki": B.get("iki_iki"),
+                            "iki_iki": B.get("iki_iki"), "poz_azalt": B.get("poz_azalt"),
                             "hukum": {k: hukum(B["navs"][k], B["navs"]["P1"], B["plasebo"].get(k), None if k[:2] in ("P3", "P5", "P6", "P7", "P8") else len(B["islemler"][k]), kol=k) for k in ("P2a", "P2b", "P3", "P3_E100", "P5", "P6", "P7", "P8") if k in B["navs"]}}
         pd.DataFrame(B["navs"]).to_csv(f"{CIKTI}/nav.csv")
         pd.concat([v.assign(portfoy=k) for k, v in B["islemler"].items() if len(v)] or [pd.DataFrame()]).to_csv(
@@ -617,6 +646,12 @@ def main():
             L += p2_2x2.md(ii, gecmis=X is A)
         elif ii:
             L += [f"- 2x2 tablosu hesaplanamadi: {ii['hata']}", ""]
+        pa = X.get("poz_azalt")                 # 17.12 (paket171)
+        if pa and "hata" not in pa:
+            import poz_azalt_golge
+            L += poz_azalt_golge.md(pa, "Asama A, gecmis" if X is A else "Asama B, ileri")
+        elif pa:
+            L += [f"- POZ_AZALT golge tablosu hesaplanamadi: {pa['hata']}", ""]
     if B:
         L += ["## Hukum (Asama B)", ""] + [f"- {k}: **{v['hukum']}** {json.dumps({x: y for x, y in v.items() if x != 'hukum'}, ensure_ascii=False)}"
                                           for k, v in sonuc["asama_B"]["hukum"].items()]
