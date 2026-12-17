@@ -1,6 +1,6 @@
 # Sabit getiri karşılaştırması (stopaj sonrası; bilgi katmanı)
 
-Üretim 2026-12-16T21:47 UTC. Tam mükellef gerçek kişi varsayımı. Ölçüm ve sıralamadır; kişisel yatırım tavsiyesi değildir.
+Üretim 2026-12-17T13:20 UTC. Tam mükellef gerçek kişi varsayımı. Ölçüm ve sıralamadır; kişisel yatırım tavsiyesi değildir.
 Mevduat faizleri TCMB'nin haftalık yeni açılan hesap ortalamasıdır (✅ EVDS); bankadan bankaya ve tutara göre değişir.
 
 ⚠ Stopaj kuralı 'Devlet tahvili / hazine bonosu (TL), 22.12.2021-31.12.2026 arasi edinilen' 2026-12-31 tarihinde bitiyor; sonrası için Resmî Gazete'yi izle.
@@ -18,7 +18,7 @@ Kur senaryoları: anket: TL yılda %20.7 değer kaybı (PKA 12 ay USD/TRY (2026-
 | TL mevduat 3 aya kadar | 04-12-2026 | 43.73 | 17.5 (bitiş 2026-12-31; sonrası belirsiz) | 41.26 | 41.26 | 13.82 | 17.03 | 41.26 | 13.82 | 4.73 | - | ortalama |
 | TL mevduat 1 yıla kadar | 04-12-2026 | 41.88 | 15 (bitiş 2026-12-31; sonrası belirsiz) | 35.6 | 35.6 | 9.26 | 12.34 | 35.6 | 9.26 | 0.53 | - | ortalama |
 | TL mevduat 1 yıldan uzun | 04-12-2026 | 34.9 | 10 (bitiş 2026-12-31; sonrası belirsiz) | 30.99 | 30.99 | 5.54 | 8.53 | 30.99 | 5.54 | -2.88 | - | ortalama |
-| Para piyasası fonu (TLREF − %1,5 ücret varsayımı) | 15-12-2026 | 38.9912 | 17.5 | 35.87 | 35.87 | 9.48 | 12.57 | 35.87 | 9.48 | 0.73 | - | varsayim |
+| Para piyasası fonu (TLREF − %1,5 ücret varsayımı) | 16-12-2026 | 38.99 | 17.5 | 35.87 | 35.87 | 9.48 | 12.57 | 35.87 | 9.48 | 0.73 | - | varsayim |
 | USD mevduat 3 aya kadar | 04-12-2026 | 2.83 | 25 | 2.14 | 23.28 | -0.67 | 2.14 | 37.77 | 11.0 | 2.14 | 38.3 | ortalama |
 | USD mevduat 1 yıldan uzun | 04-12-2026 | 2.41 | 25 | 1.81 | 22.88 | -0.99 | 1.81 | 37.32 | 10.64 | 1.81 | 38.75 | ortalama |
 | EUR mevduat 3 aya kadar | 04-12-2026 | 1.76 | 25 | 1.33 | 22.31 | -1.45 | 1.33 | 36.67 | 10.12 | 1.33 | 39.41 | ortalama |
