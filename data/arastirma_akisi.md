@@ -11,9 +11,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 Call log:
   - navigating to "https://hedeffiyat.com.tr/", waiting until "networkidle"
  |
-| haber | OK | 54 |
+| haber | OK | 53 |
 | kurum_yayin_sayfalari | BOS | 0 |
-| kuresel_gorunum | OK | 19 |
+| kuresel_gorunum | OK | 18 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -166,6 +166,8 @@ Call log:
 
 ## Diğer kurum haberleri (son 7 gün, ◐)
 
+- 2026-12-17 : [İntegral Yatırım’dan TUPRS için hedef fiyat: 441,38 TL - Finans Hattı](https://news.google.com/rss/articles/CBMiggFBVV95cUxPX2c3cm5kX2FuUjc5aFo0enZsNV85bzkwajVnN1dhd2FEWkZNdnhvTnJaWTF2WlNxanhhRkdORUtvSEhMT2VUeU9EaXVBSlI2dndXZmd2bHJyblVXaGJJeThNZWlySGJ2Y2pvMEt1Mk5seFBNbllJQmRLVEtad1FHWlNn?oc=5)
+- 2026-12-17 : [THYAO Hedef Fiyat: THY İçin Yeni Rakamlar Ve Tavsiyeler - Finans Hattı](https://news.google.com/rss/articles/CBMiggFBVV95cUxQQm5TT1p2RlBFaTFEeHMxLVUyZVpySVRJdXVqTGtyLUtzUjVtV1NqM2c0LTQ1WllUaGtEWVJhVlhEbWtHRXdpalFKNko2SExSTS0tcVVCdktMbGNFXzVPRmxvdXhNODdtQXFVUl9OZVpiczlzS1hrZDdnX0JyZjBuZEFn?oc=5)
 - 2026-12-17 : [Türkiye'nin kredi notu için kritik takvim: 2027'de gözler bu 4 tarihte - Sabah](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSE9mRERHVTBpN3I3RV84X2JsNHJhRDRzTG9sT2p4X2ZHZUZDTDJ6VnhEaUk5YzhCcktQcEt5d0h4ckJvSjFUUTk2TGdQaTNXcDZtMVhaR1lITy12eE9hWndVaGtzXzdXaVhhblVQcUVXcGdEU2ZRMXVlQVU3bzZ3NVh2cTlENHlqNkhjWWVJcjBHNWpiV1lpOFdtSS15RzNKR0Y4enhoUm40QmpO0gGvAUFVX3lxTE9lYlNIOTU4eWVLdG9BWFhldU5jdmtkcFFfcDNqTURpUHRnbWZUM3dTSmJ1ZXY1c3lfeGtoaEJWN2h2VzNtdFFQdUlOejJqVW9VZUUyR0tpaHJtLUppZ1NvZF9DOHo0cHhpcUI5N3N0UE5YeVNBWEI5Z1g1SHlsa3p1dFFCNWFtMWpsdTV5ZTFMSFNvNjJ0NElscHVhRWRDdmp3a0VURy1kak43U2VyR2c?oc=5)
 - 2026-12-17 : [Aselsan (ASELS) Hedef Fiyat: İntegral Yatırım 536 TL Dedi - Finans Hattı](https://news.google.com/rss/articles/CBMingFBVV95cUxONzBVbnl3N0xRaFRZd1BrNUV1SUNFUWlrTXE4N0pGYjdSYUhXbF8wM3hBeUVBNFRoS3hLTFdVeEIxNUYwR2IxMjZPWjBjYk4wdHNxRTdjRm9WLUYyTWRFVEo0N1pMelYydjlZMWhfdGF0cHpXY0hpcE5oRTZYVVRNLXZ0cXFCU1IzejBKM1h5WG4yRXhteTVleEtCLUNUQQ?oc=5)
 - 2026-12-16 : [THYAO Ve TOASO Hisseleri İçin Hedef Fiyat Güncellemesi - Finans Hattı](https://news.google.com/rss/articles/CBMid0FVX3lxTE5sd3VxVnRaMWF3ZmM1REpQTFhqNlY5WTBGSmYwT25JM2tfUlpyV09zZHREYzNINEZUTWtlNzdkVnVLeGliRXVPSUh6Y292RXdmNENBZHVTZERGZ3ZLNmlYYlN2RUlfcGJMb3NQdGpBOXk0OVA0SVVJ?oc=5)
