@@ -1,6 +1,6 @@
 # Ön kayıt: POZ_AZALT gölge testi — koru / yarısını azalt / tamamen çık
 
-**Durum: TASLAK 17.12.2026** — Altuğ bu satırdaki "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Onaysızken `poz_azalt_golge.py` yalnız bilgi üretir. Bu test Pine'daki POZ_AZALT alarmını değiştirmez; olası bir değişiklik ayrıca karar ister.
+**Durum: ONAYLANDI 17.12.2026** — Altuğ bu satırdaki "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Onaysızken `poz_azalt_golge.py` yalnız bilgi üretir. Bu test Pine'daki POZ_AZALT alarmını değiştirmez; olası bir değişiklik ayrıca karar ister.
 
 Hazırlayan: Claude, 17.12.2026 (paket171). Dayanak: dış değerlendirme 17.12 ve çıkış bilançosu (POZ_AZALT 39 olay / 19 gün; XU100'e göre maliyetli net T+1 −1,08, T+3 −2,06 puan). Olaylar gerçek pozisyon şartıyla seçilmediği için alarmı kapatma kararı çıkmaz; bu ön kayıt soruyu pozisyon şartıyla yeniden sorar. Veri görülmeden yazıldı. Gözlem amaçlıdır, tavsiye değildir.
 
