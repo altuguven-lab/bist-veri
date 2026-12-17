@@ -1,13 +1,13 @@
 {
-  "guncelleme_zamani_utc": "2026-12-17T22:46:03.762028+00:00",
+  "guncelleme_zamani_utc": "2026-12-17T23:35:47.140330+00:00",
   "kaynak_sayisi": 43,
-  "yeni_haber": 9,
+  "yeni_haber": 6,
   "kaynak_sagligi": {
     "KAP": 0,
     "TCMB": 0,
     "Reuters": 0,
     "BloombergHT": 50,
-    "AA Ekonomi": 0,
+    "AA Ekonomi": 30,
     "Dunya": 0,
     "Foreks": 0,
     "Makro-Asya": 0,
@@ -48,7 +48,6 @@
     "GN:TCELL": 0
   },
   "robots_engelli": [
-    "AA Ekonomi",
     "Dunya",
     "Foreks",
     "GN:AEFES",
@@ -117,10 +116,10 @@
       "robots": "IZINLI"
     },
     "AA Ekonomi": {
-      "ham": 0,
-      "suzulen": 0,
-      "hata": "ROBOTS_OKUNAMADI: TimeoutError: The read operation timed out",
-      "robots": "YASAK/OKUNAMADI - istek atilmadi"
+      "ham": 30,
+      "suzulen": 25,
+      "hata": null,
+      "robots": "IZINLI"
     },
     "Dunya": {
       "ham": 0,
@@ -353,6 +352,60 @@
   },
   "toplam_haber": 100,
   "haberler": [
+    {
+      "zaman_utc": "2026-12-17T23:35:47.082710+00:00",
+      "yayin_zamani": "Fri, 18 Dec 2026 00:27:18 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "BDDK'den kredi kartı ve ihtiyaç kredisi borçlarının yapılandırılmasına yönelik düzenleme",
+      "link": "https://www.aa.com.tr/tr/ekonomi/bddkden-kredi-karti-ve-ihtiyac-kredisi-borclarinin-yapilandirilmasina-yonelik-duzenleme/4163260",
+      "puan": 4,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-17T23:35:47.082740+00:00",
+      "yayin_zamani": "Fri, 18 Dec 2026 00:23:50 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "TCMB'den kredi kartı azami faiz oranları, finansal tüketici ve ticari müşterilere uygulanan ücretlere ilişkin düzenleme",
+      "link": "https://www.aa.com.tr/tr/ekonomi/tcmbden-kredi-karti-azami-faiz-oranlari-finansal-tuketici-ve-ticari-musterilere-uygulanan-ucretlere-iliskin-duzenleme/4163257",
+      "puan": 4,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-17T23:35:47.082934+00:00",
+      "yayin_zamani": "Thu, 17 Dec 2026 15:03:18 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "İngiltere Merkez Bankası politika faizini yüzde 4'te sabit bıraktı",
+      "link": "https://www.aa.com.tr/tr/ekonomi/ingiltere-merkez-bankasi-politika-faizini-yuzde-4te-sabit-birakti/4162698",
+      "puan": 4,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-17T23:35:47.082966+00:00",
+      "yayin_zamani": "Thu, 17 Dec 2026 14:36:31 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Merkez Bankası Para Politikası Kurulu Toplantı Özeti yayımlandı",
+      "link": "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-para-politikasi-kurulu-toplanti-ozeti-yayimlandi/4162659",
+      "puan": 4,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-17T23:35:47.082983+00:00",
+      "yayin_zamani": "Thu, 17 Dec 2026 14:10:17 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Avro Bölgesi'nde enflasyon enerji fiyatlarındaki yavaşlamayla kasımda yüzde 3,7'ye geriledi",
+      "link": "https://www.aa.com.tr/tr/ekonomi/avro-bolgesinde-enflasyon-enerji-fiyatlarindaki-yavaslamayla-kasimda-yuzde-3-7ye-geriledi/4162635",
+      "puan": 4,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-17T23:35:47.082682+00:00",
+      "yayin_zamani": "Fri, 18 Dec 2026 01:03:07 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Sigortaya tabi mevduat ve katılım fonu tutarı yükseltildi",
+      "link": "https://www.aa.com.tr/tr/ekonomi/sigortaya-tabi-mevduat-ve-katilim-fonu-tutari-yukseltildi/4163277",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
     {
       "zaman_utc": "2026-12-17T22:45:41.522554+00:00",
       "yayin_zamani": "Thu, 17 Dec 2026 22:22:40 GMT",
@@ -1215,60 +1268,6 @@
       "kaynak": "Reuters",
       "baslik": "Fitch Türkiye için enflasyon, faiz ve dolar tahminini duyurdu - Diken",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUNNaDJfcG1RVEJ4cXpSOXhEeUJIMWl6T1NXd2JIbUtnVUhlb2hwQ013WGp0dUlWUi1NTV9WZ3FvZU16Qlk5emR2MWtManFyRElhSzdIdDZTV0pjVldTc2VKZWNsaWZoS2NqbGYwTDJaRWhhZU1Nb1VIazdvcWxEdTVDaWktc0g0a3VoVF95bw?oc=5",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-17T12:45:23.092868+00:00",
-      "yayin_zamani": "Thu, 17 Dec 2026 07:33:57 GMT",
-      "kaynak": "Reuters",
-      "baslik": "ECB’nin faiz artırması bekleniyor, gözler 2027 mesajlarında - EKOTÜRK",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON01ybll0b28td0RIaXZWeUpaWlBoM1BpaHFOLXlnNkpxSzEtNHJHSzF6dVFiRlo2UGEwVzF5MUVvUG9HZ3N3MGRaZEFCVi1MdGtCTTg0MnFUTzNLXzd3Y1lic3d0LTl4TUgxTUR0UWFJbWJyV0VNRFNoUjRnOWxRRUZyYUd2YkYzTS1ySzR0MzM5dDlEbjJaYTBZQVZ1eWM?oc=5",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-17T12:45:24.664877+00:00",
-      "yayin_zamani": "Thu, 17 Dec 2026 11:56:42 GMT",
-      "kaynak": "BloombergHT",
-      "baslik": "Faizi değiştirmeyen İngiltere'den Şubat sinyali",
-      "link": "https://www.bloomberght.com/faizi-degistirmeyen-ingiltere-den-subat-sinyali-3798044",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-17T12:45:24.664888+00:00",
-      "yayin_zamani": "Thu, 17 Dec 2026 11:46:14 GMT",
-      "kaynak": "BloombergHT",
-      "baslik": "TCMB rezervlerinde toparlanma",
-      "link": "https://www.bloomberght.com/tcmb-rezervlerinde-toparlanma-3798043",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-17T12:45:24.664962+00:00",
-      "yayin_zamani": "Thu, 17 Dec 2026 11:06:11 GMT",
-      "kaynak": "BloombergHT",
-      "baslik": "TCMB: Enflasyonda gıda dışı gruplarda olumlu görünüm izlendi",
-      "link": "https://www.bloomberght.com/tcmb-enflasyonda-gida-disi-gruplarda-olumlu-gorunum-izlendi-3798021",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-17T12:45:24.664997+00:00",
-      "yayin_zamani": "Thu, 17 Dec 2026 10:59:56 GMT",
-      "kaynak": "BloombergHT",
-      "baslik": "Satın alma gücü paritesine göre milli gelir AB'nin yüzde 33 altında",
-      "link": "https://www.bloomberght.com/satin-alma-gucu-paritesine-gore-milli-gelir-ab-nin-yuzde-33-altinda-3798011",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-17T12:45:24.665022+00:00",
-      "yayin_zamani": "Thu, 17 Dec 2026 10:51:17 GMT",
-      "kaynak": "BloombergHT",
-      "baslik": "Norveç Merkez Bankası faizini sabit tuttu",
-      "link": "https://www.bloomberght.com/norvec-merkez-bankasi-faizini-sabit-tuttu-3798009",
       "puan": 4,
       "ilgili_semboller": []
     }
