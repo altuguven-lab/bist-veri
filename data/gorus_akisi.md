@@ -1,6 +1,6 @@
 # Görüş akışı (Katman B: ekonomist, düşünce kuruluşu, uluslararası kurum, sektör bültenleri)
 
-Üretim 2026-12-17T20:04 UTC. Yalnız başlık ve bağlantı; metin kopyalanmaz. Konu etiketi başlıktan; görüşün yönü otomatik sınıflanmaz. Gözlem amaçlıdır, tavsiye değildir.
+Üretim 2026-12-18T05:22 UTC. Yalnız başlık ve bağlantı; metin kopyalanmaz. Konu etiketi başlıktan; görüşün yönü otomatik sınıflanmaz. Gözlem amaçlıdır, tavsiye değildir.
 
 ## Kaynak durumu (robots.txt bu çalışmada okundu)
 
@@ -21,9 +21,9 @@
 | DHMİ yolcu istatistikleri | mikro | ✅ IZINLI (robots.txt yok (HTTP 404)) | OK | 11 | izinli (16.12 ilk calisma) |
 | Türkiye Çelik Üreticileri Derneği | mikro | ✅ IZINLI (robots.txt izin veriyor) | OK | 7 | bakilamadi |
 
-## Bu çalışmada yeni görülen (0)
+## Bu çalışmada yeni görülen (1)
 
-- (yeni başlık yok)
+- [TEPAV] - [01 Değerlendirme Notu PDF Kızamık vakaları artarken aşıya güven nasıl güçlendirilir? TEPAV · 18 Aralık 2026](https://www.tepav.org.tr/tr/yayin/s/2416) · birincil
 
 Ekonomist haber sorguları (Google Haberler RSS): 0/16 izinli; robots.txt gereği istek atılmayan: EBRD, Ekonomist anketleri, Hakan Kara, Haluk Bürümcekçi, IMF, Koç Üniv. EAF, Mahfi Eğilmez, Murat Üçer, ODMD, Refet Gürkaynak, Selva Bahar Baziki, Selva Demiralp, Stopaj kararları, TÜSİAD, İSO PMI, Şebnem Turhan (derleme).
 
