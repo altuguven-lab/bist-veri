@@ -47,24 +47,37 @@ ONEMLI = re.compile(r"Tüketici Fiyat|Üretici Fiyat|Yurt İçi Üretici|Gayrisa
                     r"Kapasite|İnşaat|Ödemeler", re.I)
 
 _robots = {}
+ROBOTS_BEKLEME = (5, 15)          # paket179: robots.txt ag hatasinda yeniden deneme beklemeleri (sn)
+ROBOTS_HATA = {}                  # kok -> son robots okuma hatasi (cikti dosyalarina neden olarak yazilir)
 
 
 def izinli(url):
     p = urllib.parse.urlparse(url)
     kok = f"{p.scheme}://{p.netloc}"
     if kok not in _robots:
-        rp = urllib.robotparser.RobotFileParser()
-        try:
-            r = urllib.request.Request(kok + "/robots.txt", headers={"User-Agent": UA})
-            with urllib.request.urlopen(r, timeout=20) as y:
-                rp.parse(y.read().decode("utf-8", "replace").splitlines())
-        except urllib.error.HTTPError as e:
-            if e.code in (401, 403):
-                rp.disallow_all = True                                # robots erisimi reddedildi: izin yok
-            else:
-                rp.allow_all = True                                   # 404 vb.: robots dosyasi yok -> izinli
-        except Exception:
-            rp = None                                                 # robots okunamadi: ihtiyatla izin yok
+        # 18.12 (paket179): ag hatasinda (zaman asimi, baglanti kopmasi) robots.txt 3 kez denenir (5 ve 15 sn arayla).
+        # 18.12 10:39 calismasinda tcmb.gov.tr robots.txt'i tek seferlik bir hatayla okunamadi; 4 faiz tablosu HATA oldu.
+        # Kural degismedi: uc denemede de okunamazsa ihtiyatla izin yok.
+        rp = None
+        for deneme, bekle in enumerate(ROBOTS_BEKLEME + (None,)):
+            rp = urllib.robotparser.RobotFileParser()
+            try:
+                r = urllib.request.Request(kok + "/robots.txt", headers={"User-Agent": UA})
+                with urllib.request.urlopen(r, timeout=20) as y:
+                    rp.parse(y.read().decode("utf-8", "replace").splitlines())
+                break
+            except urllib.error.HTTPError as e:
+                if e.code in (401, 403):
+                    rp.disallow_all = True                            # robots erisimi reddedildi: izin yok
+                else:
+                    rp.allow_all = True                               # 404 vb.: robots dosyasi yok -> izinli
+                break
+            except Exception as e:                                    # noqa: BLE001
+                rp = None                                             # robots okunamadi: ihtiyatla izin yok
+                ROBOTS_HATA[kok] = f"{type(e).__name__}: {str(e)[:100]} ({deneme + 1}. deneme)"
+                if bekle is None:
+                    break
+                time.sleep(bekle)
         _robots[kok] = rp
     rp = _robots[kok]
     return bool(rp) and rp.can_fetch(UA, url)

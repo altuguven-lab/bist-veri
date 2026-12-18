@@ -241,6 +241,9 @@ def main():
         tazelik("Likidite panosu (haftalik)", "data/likidite/pano.json", lambda d: d["uretim_utc"], 24 * 8),
         tazelik("Takvim (takvim.json)", "data/takvim.json", lambda d: d["guncelleme"] + "T12:00:00+03:00", 24 * 7),
     ]
+    if os.path.exists("data/kurum_notlari.json"):                       # 18.12 (paket179): ilk Actions calismasindan sonra izlenir
+        taze.append(tazelik("Kurum notlari", "data/kurum_notlari.json",
+                            lambda d: d["uretim_utc"] + ("" if "+" in d["uretim_utc"] else "+00:00"), 26))
     kg = oku("data/kuresel_gosterge.json") or {}
     for b in ("asya", "avrupa", "amerika"):
         x = kg.get(b) or {}
@@ -654,6 +657,17 @@ def main():
                     L.append("    - (metin depoda yok ◐; yalnız başlık)")
         L += ["- İşaretleme: başlık ya da yayımlayan kurum (TCMB, BDDK, SPK, Hazine ve Maliye, TMSF, EPDK ...) eşleşmesi. "
               "Alıntılar metinden otomatik seçilir (oran/tutar/tarih cümleleri); yorum ve piyasa etkisi brifingde ayrıca ◐ olarak yazılır."]
+    kn = oku("data/kurum_notlari.json")
+    if kn and kn.get("notlar"):                                        # 18.12 (paket179): kurum notlari (birincil sayfa, Actions)
+        L += ["", f"## Kurum notları (birincil sayfa özeti; ✅ Actions okuması, depo {kn.get('uretim_utc')} UTC)", ""]
+        for r in kn["notlar"][:10]:
+            if r.get("durum") != "OK":
+                L.append(f"- {r.get('akis_tarihi') or '?'} {r.get('kurum')}: [{r['baslik'][:110]}]({r['link']}) · okunamadı ({r.get('durum')})")
+                continue
+            L.append(f"- {r.get('akis_tarihi') or '?'} {r.get('kurum')}: [{r['baslik'][:110]}]({r['link']}) · sayfa tarihi "
+                     f"{r.get('sayfa_tarihi') or 'yok'}" + (f" · özet: {r['kurum_ozeti'][:200]}" if r.get("kurum_ozeti") else ""))
+            L += [f"  - {c}" for c in (r.get("rakamli_cumleler") or [])[:3]]
+        L += ["- Brifing ortamından kurum sayfaları açılmaz (PROVENANCE_REQUIRED); bu satırlar ✅ birincil (Actions okuması) sayılır."]
     if resmi.get("tuik_bulten"):
         tbm = resmi["tuik_bulten"]
         L += ["", f"## TÜİK bültenleri ({tbm['uretim_tr']}; liste {tbm['liste_durum']}, içerik {tbm['icerik_durum']})", "",

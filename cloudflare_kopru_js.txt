@@ -498,6 +498,7 @@ export const ZAMANLI = {
   "05:00": ["kap_bildirim_tetikle"],                                        // 08:00 TR
   "05:20": ["kuresel_asya", "arastirma_tetikle", "tcmb_yayin_tetikle"],   // 08:20 TR, sabah brifinginden once
   "05:30": ["bilanco_tetikle"],                                             // 08:30 TR
+  "05:42": ["kap_ikincil_tetikle"],                                         // 08:42 TR (18.12 paket179: KAP ikincil baslik taramasi)
   "06:00": ["sabah_veri_tetikle"],                                          // 09:00 TR (sektor + VIOP)
   "06:02": ["kap_pdf_tetikle"],                                            // 09:02 TR (26.11 paket60: KAP PDF ozetleri, sabah brifinginden once)
   "06:04": ["risk_saglik_tetikle"],                                         // 09:04 TR, seans oncesi
@@ -508,6 +509,7 @@ export const ZAMANLI = {
   "07:00": ["tcmb_evds_tetikle"],                                           // 10:00 TR
   "07:20": ["tcmb_yayin_tetikle", "yabanci_oran_tetikle"],                  // 10:20 TR, TCMB 10:00 yayinlari
   "09:20": ["kuresel_avrupa"],                                              // 12:20 TR (24.11 paket58: acilistan >1 saat sonra; Yahoo ilk dakikalarda bos)
+  "09:42": ["kap_ikincil_tetikle"],                                         // 12:42 TR (paket179), ogle brifinginden once
   "09:50": ["arastirma_tetikle"],                                           // 12:50 TR, ogle brifinginden once
   "09:56": ["kap_pdf_tetikle"],                                            // 12:56 TR, ogle brifinginden once
   "10:18": ["tv_arsiv_tetikle"],                                            // 13:18 TR
@@ -519,6 +521,7 @@ export const ZAMANLI = {
   "15:20": ["bist_resmi_tetikle", "seans_kapanisi_tetikle"],                // 18:20 TR, kapanis sonrasi (ilk okuma)
   "15:26": ["dusuk_teyit_tetikle"],                                         // 18:26 TR
   "15:30": ["kopru_sessizlik_tetikle"],                                     // 18:30 TR
+  "15:42": ["kap_ikincil_tetikle"],                                         // 18:42 TR (paket179), kapanis sonrasi
   "15:44": ["risk_saglik_tetikle"],                                         // 18:44 TR, ertesi gunun gun-basi referansi
   "15:50": ["arastirma_tetikle"],                                           // 18:50 TR
   "15:56": ["kap_pdf_tetikle"],                                            // 18:56 TR, aksam kurum taramasindan sonra
