@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2026-12-18T12:22:25.275179+00:00",
- "uretim_tr": "2026-12-18 15:22",
+ "uretim_utc": "2026-12-18T12:51:56.707541+00:00",
+ "uretim_tr": "2026-12-18 15:51",
  "kaynak": "tcmb.gov.tr faiz tablolari (birincil, Actions okumasi)",
  "sayfalar": {
   "bir_hafta_repo": {
@@ -84,7 +84,7 @@
     ]
    },
    "durum": "OK",
-   "uretim_utc": "2026-12-18T12:22:25.275179+00:00"
+   "uretim_utc": "2026-12-18T12:51:56.707541+00:00"
   },
   "gecelik": {
    "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Merkez+Bankasi+Faiz+Oranlari/faiz-oranlari",
@@ -167,7 +167,7 @@
     ]
    },
    "durum": "OK",
-   "uretim_utc": "2026-12-18T12:22:25.275179+00:00"
+   "uretim_utc": "2026-12-18T12:51:56.707541+00:00"
   },
   "gec_likidite_penceresi": {
    "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Merkez+Bankasi+Faiz+Oranlari/Gec+Likidite+Penceresi+%28LON%29",
@@ -250,7 +250,7 @@
     ]
    },
    "durum": "OK",
-   "uretim_utc": "2026-12-18T12:22:25.275179+00:00"
+   "uretim_utc": "2026-12-18T12:51:56.707541+00:00"
   },
   "reeskont_avans": {
    "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Reeskont+ve+Avans+Faiz+Oranlari",
@@ -333,7 +333,7 @@
     ]
    },
    "durum": "OK",
-   "uretim_utc": "2026-12-18T12:22:25.275179+00:00"
+   "uretim_utc": "2026-12-18T12:51:56.707541+00:00"
   }
  },
  "not": "Salt veri, tavsiye degildir. Politika faizi = 1 Hafta Repo tablosunun son satiri.",
@@ -347,5 +347,21 @@
   },
   "durum": "UYUMLU"
  },
- "durum": "OK"
+ "durum": "OK",
+ "reeskont_avans": {
+  "durum": "OK",
+  "son": {
+   "tarih": "2026-12-17",
+   "borc_alma": null,
+   "borc_verme": null,
+   "reeskont": 36.75,
+   "avans": 37.75,
+   "degerler": {
+    "Reeskont İşlemlerinde Uygulanan İskonto Oranı (%) (*)": 36.75,
+    "Avans İşlemlerinde Uygulanan Faiz Oranı (%)": 37.75
+   }
+  },
+  "ozet_kaynagi": "bu_calisma",
+  "not": "TCMB Reeskont ve Avans Faiz Oranlari tablosu (birincil, Actions okumasi); yururluk tarihi tablodaki tarihtir."
+ }
 }
