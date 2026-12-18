@@ -1,121 +1,54 @@
 {
- "tarih": "2026-12-18T07:22:12.893879+00:00",
+ "tarih": "2026-12-18T07:37:46.934802+00:00",
  "kesif": [
   {
+   "url": "https://www.tuik.gov.tr/Kurumsal/GetYillikHaberBulteniListesi?yil=2026",
+   "yontem": "json",
+   "durum": "ROBOTS_YASAK_YA_DA_OKUNAMADI"
+  },
+  {
+   "url": "https://www.tuik.gov.tr/Kurumsal/GetYillikHaberBulteniListesi?yil=2027",
+   "yontem": "json",
+   "durum": "ROBOTS_YASAK_YA_DA_OKUNAMADI"
+  },
+  {
    "url": "https://veriportali.tuik.gov.tr/",
-   "durum": "HATA",
-   "hata": "The read operation timed out"
+   "durum": "ROBOTS_YASAK_YA_DA_OKUNAMADI"
   },
   {
    "url": "https://data.tuik.gov.tr/",
-   "durum": "HATA",
-   "hata": "The read operation timed out"
+   "durum": "ROBOTS_YASAK_YA_DA_OKUNAMADI"
   },
   {
    "url": "https://www.tuik.gov.tr/",
-   "durum": 200,
-   "son_url": "https://www.tuik.gov.tr/",
-   "tur": "text/html",
-   "boyut": 438382,
-   "baglantilar": [
-    {
-     "url": "https://www.tuik.gov.tr/Kurumsal/Haber_Bulteni_Hazirlama_El_Kitabi",
-     "yazi": "Haber B&#xFC;lteni Haz&#x131;rlama El Kitab&#x131;"
-    },
-    {
-     "url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
-     "yazi": "VER&#x130; YAYIMLAMA TAKV&#x130;M&#x130;"
-    },
-    {
-     "url": "https://www.tuik.gov.tr/Kurumsal/Haber_Bulteni_Hazirlama_El_Kitabi",
-     "yazi": "Haber B&#xFC;lteni Haz&#x131;rlama El Kitab&#x131;"
-    },
-    {
-     "url": "https://biruni.tuik.gov.tr/yayin/views/visitorPages/index.zul",
-     "yazi": "T&#xDC;&#x130;K Yay&#x131;nlar"
-    },
-    {
-     "url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
-     "yazi": "VER&#x130; YAYIMLAMA TAKV&#x130;M&#x130;"
-    }
-   ]
+   "durum": "ROBOTS_YASAK_YA_DA_OKUNAMADI"
   },
   {
    "url": "https://data.tuik.gov.tr/Takvim",
-   "durum": 200,
-   "son_url": "https://veriportali.tuik.gov.tr/Takvim",
-   "tur": "text/html",
-   "boyut": 2201,
-   "baglantilar": []
+   "durum": "ROBOTS_YASAK_YA_DA_OKUNAMADI"
   },
   {
    "url": "https://data.tuik.gov.tr/Takvim/Index",
-   "durum": 200,
-   "son_url": "https://veriportali.tuik.gov.tr/Takvim/Index",
-   "tur": "text/html",
-   "boyut": 2201,
-   "baglantilar": []
+   "durum": "ROBOTS_YASAK_YA_DA_OKUNAMADI"
   },
   {
    "url": "https://data.tuik.gov.tr/Bulten/Takvim",
-   "durum": 200,
-   "son_url": "https://veriportali.tuik.gov.tr/Bulten/Takvim",
-   "tur": "text/html",
-   "boyut": 2201,
-   "baglantilar": []
-  },
-  {
-   "url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
-   "durum": 200,
-   "son_url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
-   "tur": "text/html",
-   "boyut": 1152,
-   "baglantilar": []
+   "durum": "ROBOTS_YASAK_YA_DA_OKUNAMADI"
   },
   {
    "url": "https://data.tuik.gov.tr/Takvim",
    "yontem": "playwright",
-   "durum": "ACILDI",
-   "son_url": "https://veriportali.tuik.gov.tr/Takvim",
-   "metin_karakter": 1766,
-   "json_yanit": 5,
-   "json_adresleri": [
-    "https://veriportali.tuik.gov.tr/config.json",
-    "https://giris.tuik.gov.tr/realms/web/.well-known/openid-configuration",
-    "https://veriportali.tuik.gov.tr/api/tr/data/autocomplete?text=",
-    "https://veriportali.tuik.gov.tr/api/tr/indicators",
-    "https://veriportali.tuik.gov.tr/api/tr/press/latest"
-   ],
-   "olay": 16
+   "durum": "ROBOTS_YASAK_YA_DA_OKUNAMADI"
   },
   {
    "url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
    "yontem": "playwright",
-   "durum": "ACILDI",
-   "son_url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
-   "metin_karakter": 463210,
-   "json_yanit": 1,
-   "json_adresleri": [
-    "https://www.tuik.gov.tr/Kurumsal/GetYillikHaberBulteniListesi?yil=2026"
-   ],
-   "olay": 490
+   "durum": "ROBOTS_YASAK_YA_DA_OKUNAMADI"
   },
   {
    "url": "https://takvim.tuik.gov.tr/tr/",
    "yontem": "playwright",
-   "durum": "ACILDI",
-   "son_url": "https://takvim.tuik.gov.tr/Home/Index",
-   "metin_karakter": 4412,
-   "json_yanit": 6,
-   "json_adresleri": [
-    "https://takvim.tuik.gov.tr/Home/BilgilendirmeDuyurular?value=1",
-    "https://takvim.tuik.gov.tr/Home/BilgilendirmeDuyurular?value=0",
-    "https://takvim.tuik.gov.tr/Home/GetPopUp",
-    "https://takvim.tuik.gov.tr/Home/GetVeriPortaliGostergeler",
-    "https://takvim.tuik.gov.tr/Home/GetTuketiciFiyatEndeksiGrafik",
-    "https://takvim.tuik.gov.tr/Home/IlNufuslari"
-   ],
-   "olay": 16
+   "durum": "ROBOTS_YASAK_YA_DA_OKUNAMADI"
   }
  ]
 }
