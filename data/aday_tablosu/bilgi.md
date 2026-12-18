@@ -1,6 +1,6 @@
 # Aday tablosu - bilgi katmani: son 5 gun KAP / Resmi Gazete (olcume girmez; tavsiye degildir)
 
-Uretim 2026-12-18T17:37 UTC | aday gunu 2026-12-18 | pencere 2026-12-14 → bugun | KAP listesi son kayit 2026-12-18T08:52
+Uretim 2026-12-18T21:17 UTC | aday gunu 2026-12-18 | pencere 2026-12-15 → bugun | KAP listesi son kayit 2026-12-18T08:52
 
 KANIT YOK: aday listesi dogrulanmadi. Bu katman yalniz 'bu hisseyle ilgili bilinmesi gereken bir gelisme var mi' kontrolu icindir.
 
@@ -25,7 +25,7 @@ KANIT YOK: aday listesi dogrulanmadi. Bu katman yalniz 'bu hisseyle ilgili bilin
 
 ## TTKOM (IZLE, Iletisim) — son 5 gunde kayit yok
 
-## AKBNK (IZLE, Banka) — 7 kayit
+## AKBNK (IZLE, Banka) — 6 kayit
 - 2026-12-18 · RG (Banka): [Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hakkında Tebliğ (Sayı: 2020/16)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/1](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-8.htm) (✅ Resmi Gazete (baslik) · sektor eslesmesi kaba ◐)
 - 2026-12-18 · RG (Banka): [Finansal Tüketicilerden Alınacak Ücretlere İlişkin Usûl ve Esaslar Hakkında Tebliğ (Sayı: 2020/7)’de Değişiklik Yapılmasına Dair Tebliğ (Say](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-9.htm) (✅ Resmi Gazete (baslik) · sektor eslesmesi kaba ◐)
 - 2026-12-18 · RG (Banka): [Bankalarca Ticari Müşterilerden Alınabilecek Ücretlere İlişkin Usul ve Esaslar Hakkında Tebliğ (Sayı: 2020/4)’de Değişiklik Yapılmasına Dair](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-10.htm) (✅ Resmi Gazete (baslik) · sektor eslesmesi kaba ◐)
