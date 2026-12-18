@@ -1,29 +1,174 @@
 {
- "uretim_utc": "2026-12-18T15:52:03.482715+00:00",
+ "uretim_utc": "2026-12-18T15:58:14.345164+00:00",
  "kaynak_durumu": {
   "is_yatirim_rss": {
    "durum": "OK",
    "adet": 10
   },
   "hedeffiyat": {
-   "durum": "ERISILEMEDI",
-   "hata": "Page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://hedeffiyat.com.tr/\", waiting until \"networkidle\"\n"
+   "durum": "OK",
+   "adet": 38
   },
   "haber": {
    "durum": "OK",
-   "adet": 52
+   "adet": 53
   },
   "kurum_yayin_sayfalari": {
-   "durum": "BOS",
-   "adet": 0
+   "durum": "OK",
+   "adet": 46
   },
   "kuresel_gorunum": {
    "durum": "OK",
    "adet": 20
   }
  },
- "yeni_kayit": 9,
+ "yeni_kayit": 5,
  "kayitlar_7gun": [
+  {
+   "kaynak": "hedeffiyat.com.tr",
+   "teyit": "toplayici",
+   "kurum": "İş Yatırım",
+   "kademe": "A",
+   "grup": "yerli",
+   "tarih": "2026-12-18",
+   "tip": "hedef_fiyat",
+   "baslik": "İş Yatırım, AKGRT - Aksigorta için hedef fiyatını 5,72 TL, tavsiyesini AL olarak korudu",
+   "semboller": [
+    "AKGRT"
+   ],
+   "hedef_tl": 5.72,
+   "tavsiye": "AL",
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kurumun_belirttigi_yon": "AYNI",
+   "potansiyel": "%42.29",
+   "link": "https://hedeffiyat.com.tr/hedef-fiyat/aksigorta-a%C5%9F-hedef-fiyat-2026-12339",
+   "anahtar": "cf5605870d509f68",
+   "ilk_gorulme": "2026-12-18T15:58+00:00",
+   "takip_setinde": false,
+   "revizyon": {
+    "yon": "AYNI",
+    "onceki_hedef": 5.72
+   },
+   "revizyon_etkin": {
+    "yon": "AYNI"
+   }
+  },
+  {
+   "kaynak": "hedeffiyat.com.tr",
+   "teyit": "toplayici",
+   "kurum": "İş Yatırım",
+   "kademe": "A",
+   "grup": "yerli",
+   "tarih": "2026-12-18",
+   "tip": "hedef_fiyat",
+   "baslik": "İş Yatırım, TURSG - Türkiye Sigorta için hedef fiyatını 5,91 TL, tavsiyesini AL olarak korudu",
+   "semboller": [
+    "TURSG"
+   ],
+   "hedef_tl": 5.91,
+   "tavsiye": "AL",
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kurumun_belirttigi_yon": "AYNI",
+   "potansiyel": "%128.19",
+   "link": "https://hedeffiyat.com.tr/hedef-fiyat/t%C3%BCrkiye-sigorta-hedef-fiyat-2026-12338",
+   "anahtar": "ab81e9c9f9853d16",
+   "ilk_gorulme": "2026-12-18T15:58+00:00",
+   "takip_setinde": false,
+   "revizyon": {
+    "yon": "AYNI",
+    "onceki_hedef": 5.91
+   },
+   "revizyon_etkin": {
+    "yon": "AYNI"
+   }
+  },
+  {
+   "kaynak": "hedeffiyat.com.tr",
+   "teyit": "toplayici",
+   "kurum": "İş Yatırım",
+   "kademe": "A",
+   "grup": "yerli",
+   "tarih": "2026-12-18",
+   "tip": "hedef_fiyat",
+   "baslik": "İş Yatırım, ANHYT - Anadolu Hayat Emeklilik için hedef fiyatını 162,9 TL, tavsiyesini AL olarak korudu",
+   "semboller": [
+    "ANHYT"
+   ],
+   "hedef_tl": 162.9,
+   "tavsiye": "AL",
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kurumun_belirttigi_yon": "AYNI",
+   "potansiyel": "%100.99",
+   "link": "https://hedeffiyat.com.tr/hedef-fiyat/anadolu-hayat-emeklilik-a%C5%9F-hedef-fiyat-2026-12325",
+   "anahtar": "f7878de39e5ad2dd",
+   "ilk_gorulme": "2026-12-18T15:58+00:00",
+   "takip_setinde": false,
+   "revizyon": {
+    "yon": "AYNI",
+    "onceki_hedef": 162.9
+   },
+   "revizyon_etkin": {
+    "yon": "AYNI"
+   }
+  },
+  {
+   "kaynak": "hedeffiyat.com.tr",
+   "teyit": "toplayici",
+   "kurum": "İş Yatırım",
+   "kademe": "A",
+   "grup": "yerli",
+   "tarih": "2026-12-18",
+   "tip": "hedef_fiyat",
+   "baslik": "İş Yatırım, ANSGR - Anadolu Sigorta için hedef fiyatını 45,08 TL, tavsiyesini AL olarak korudu",
+   "semboller": [
+    "ANSGR"
+   ],
+   "hedef_tl": 45.08,
+   "tavsiye": "AL",
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kurumun_belirttigi_yon": "AYNI",
+   "potansiyel": "%116.73",
+   "link": "https://hedeffiyat.com.tr/hedef-fiyat/anadolu-sigorta-%C5%9Firketi-hedef-fiyat-2026-12320",
+   "anahtar": "90edf0812b932a8d",
+   "ilk_gorulme": "2026-12-18T15:58+00:00",
+   "takip_setinde": false,
+   "revizyon": {
+    "yon": "AYNI",
+    "onceki_hedef": 45.08
+   },
+   "revizyon_etkin": {
+    "yon": "AYNI"
+   }
+  },
+  {
+   "kaynak": "hedeffiyat.com.tr",
+   "teyit": "toplayici",
+   "kurum": "İş Yatırım",
+   "kademe": "A",
+   "grup": "yerli",
+   "tarih": "2026-12-18",
+   "tip": "hedef_fiyat",
+   "baslik": "İş Yatırım, AGESA - Agesa Hayat Emeklilik için hedef fiyatını 384,83 TL, tavsiyesini AL olarak korudu",
+   "semboller": [
+    "AGESA"
+   ],
+   "hedef_tl": 384.83,
+   "tavsiye": "AL",
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kurumun_belirttigi_yon": "AYNI",
+   "potansiyel": "%87.45",
+   "link": "https://hedeffiyat.com.tr/hedef-fiyat/agesa-hayat-emeklilik-hedef-fiyat-2026-12311",
+   "anahtar": "c46555475a5f69da",
+   "ilk_gorulme": "2026-12-18T15:58+00:00",
+   "takip_setinde": false,
+   "revizyon": {
+    "yon": "YENI_KAYIT",
+    "onceki_hedef": null
+   },
+   "revizyon_etkin": {
+    "yon": "AYNI"
+   }
+  },
   {
    "kaynak": "İş Yatırım RSS",
    "teyit": "birincil",

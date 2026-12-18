@@ -7,12 +7,9 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | Kaynak | Durum | Adet |
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
-| hedeffiyat | ERISILEMEDI | Page.goto: Timeout 90000ms exceeded.
-Call log:
-  - navigating to "https://hedeffiyat.com.tr/", waiting until "networkidle"
- |
-| haber | OK | 52 |
-| kurum_yayin_sayfalari | BOS | 0 |
+| hedeffiyat | OK | 38 |
+| haber | OK | 53 |
+| kurum_yayin_sayfalari | OK | 46 |
 | kuresel_gorunum | OK | 20 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
@@ -59,14 +56,17 @@ Call log:
 
 | Tarih | Sembol | Kurum (kademe) | Hedef TL | Tavsiye | Revizyon | Kaynak |
 |---|---|---|---|---|---|---|
+| 2026-12-18 | AKGRT | İş Yatırım (A) | 5.72 | AL | AYNI | ✅ (toplayıcı) |
+| 2026-12-18 | TURSG | İş Yatırım (A) | 5.91 | AL | AYNI | ✅ (toplayıcı) |
+| 2026-12-18 | ANHYT | İş Yatırım (A) | 162.9 | AL | AYNI | ✅ (toplayıcı) |
+| 2026-12-18 | ANSGR | İş Yatırım (A) | 45.08 | AL | AYNI | ✅ (toplayıcı) |
+| 2026-12-18 | AGESA | İş Yatırım (A) | 384.83 | AL | AYNI | ✅ (toplayıcı) |
 | 2026-12-18 | TSKB | Phillip Capital (B) | 18.4 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
 | 2026-12-17 | AKFYE | İş Yatırım (A) | 3.57 | AL | ASAGI (4.53 → -21.2%) | ✅ (toplayıcı) |
 | 2026-12-17 | RGYAS | Garanti BBVA Yatırım (A-) | 398.0 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
 | 2026-12-17 | ISGYO | Garanti BBVA Yatırım (A-) | 27.8 | Endekse Paralel Getiri | AYNI | ✅ (toplayıcı) |
 | 2026-12-17 | TRGYO | Garanti BBVA Yatırım (A-) | 168.0 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
 | 2026-12-17 | AVPGY | Garanti BBVA Yatırım (A-) | 96.0 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
-| 2026-12-17 | AKGRT | İş Yatırım (A) | 5.72 | AL | ASAGI (9.68 → -40.9%) ⚠ buyuk fark: pay/hak duzeltmesi ya da eski kayit olabilir, teyitsiz | ✅ (toplayıcı) |
-| 2026-12-17 | TURSG | İş Yatırım (A) | 5.91 | AL | ASAGI (11.06 → -46.6%) ⚠ buyuk fark: pay/hak duzeltmesi ya da eski kayit olabilir, teyitsiz | ✅ (toplayıcı) |
 | 2026-12-17 | ATAKP | İş Yatırım (A) | 40.23 | TUT | ASAGI (69.0 → -41.7%) ⚠ buyuk fark: pay/hak duzeltmesi ya da eski kayit olabilir, teyitsiz | ✅ (toplayıcı) |
 | 2026-12-17 | KOTON | İş Yatırım (A) | 18.37 | AL | ASAGI (26.62 → -31.0%) | ✅ (toplayıcı) |
 | 2026-12-17 | DOAS | İş Yatırım (A) | 148.7 | TUT | ASAGI (205.1 → -27.5%) | ✅ (toplayıcı) |
@@ -76,11 +76,9 @@ Call log:
 | 2026-12-17 | AYDEM | İş Yatırım (A) | 30.14 | AL | ASAGI (40.3 → -25.2%) | ✅ (toplayıcı) |
 | 2026-12-17 | GWIND | İş Yatırım (A) | 32.35 | AL | ASAGI (39.0 → -17.1%) | ✅ (toplayıcı) |
 | 2026-12-17 | TABGD | İş Yatırım (A) | 337.58 | AL | ASAGI (411.41 → -17.9%) | ✅ (toplayıcı) |
-| 2026-12-17 | ANHYT | İş Yatırım (A) | 162.9 | AL | ASAGI (197.48 → -17.5%) | ✅ (toplayıcı) |
 | 2026-12-17 | LILAK | İş Yatırım (A) | 42.0 | AL | ASAGI (51.5 → -18.4%) | ✅ (toplayıcı) |
 | 2026-12-17 | TTRAK | İş Yatırım (A) | 500.0 | AL | ASAGI (639.99 → -21.9%) | ✅ (toplayıcı) |
 | 2026-12-17 | AVPGY | İş Yatırım (A) | 85.97 | AL | ASAGI (97.52 → -11.8%) | ✅ (toplayıcı) |
-| 2026-12-17 | ANSGR | İş Yatırım (A) | 45.08 | AL | ASAGI (49.88 → -9.6%) | ✅ (toplayıcı) |
 | 2026-12-17 | LOGO | İş Yatırım (A) | 200.26 | AL | ASAGI (227.56 → -12.0%) | ✅ (toplayıcı) |
 | 2026-12-17 | HTTBT | İş Yatırım (A) | 51.7 | AL | ASAGI (60.22 → -14.1%) | ✅ (toplayıcı) |
 | 2026-12-17 | CIMSA | İş Yatırım (A) | 69.33 | AL | ASAGI (80.28 → -13.6%) | ✅ (toplayıcı) |
@@ -88,7 +86,6 @@ Call log:
 | 2026-12-15 | ANSGR | ÜNLÜ & Co (A-) | 34.2 | AL | ASAGI (37.9 → -9.8%) | ✅ (toplayıcı) |
 | 2026-12-15 | AKGRT | ÜNLÜ & Co (A-) | 6.6 | AL | ASAGI (10.1 → -34.7%) | ✅ (toplayıcı) |
 | 2026-12-15 | SOKM | İş Yatırım (A) | 95.9 | AL | ASAGI (98.19 → -2.3%) | ✅ (toplayıcı) |
-| 2026-12-15 | TURSG | ÜNLÜ & Co (A-) | 3.9 | AL | ASAGI (10.0 → -61.0%) ⚠ buyuk fark: pay/hak duzeltmesi ya da eski kayit olabilir, teyitsiz | ✅ (toplayıcı) |
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
