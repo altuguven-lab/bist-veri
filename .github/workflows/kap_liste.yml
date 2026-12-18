@@ -24,4 +24,4 @@ jobs:
       - name: Yayinla
         env:
           YAYIN_AD: kap-liste-bot
-        run: bash yayinla.sh "KAP liste $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/kap_liste/arsiv data/kap_liste/sonuc.json data/kap_liste/sonuc.md data/kesif/kap_liste_ornek.txt
+        run: bash yayinla.sh "KAP liste $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/kap_liste/arsiv data/kap_liste/sonuc.json data/kap_liste/sonuc.md data/kap_liste/referans.json data/kesif/kap_liste_ornek.txt
