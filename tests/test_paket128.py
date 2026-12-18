@@ -56,6 +56,10 @@ def test_pit_evren_ileri_beyani():
 
 
 def test_kume_kontrol_dusen_sinyali_yakalar():
+    import pytest
+    # 18.12 (paket178): git gecmisine dayanir; sig klonda (--depth 1, Actions varsayilani) gecmis yok -> atla
+    if subprocess.run(["git", "rev-parse", "--is-shallow-repository"], capture_output=True, text=True).stdout.strip() == "true":
+        pytest.skip("sig klon: git gecmisi yok")
     n, h = kb.kume_kontrol("data/arsiv/tv_alerts_2026_10.json", "sinyaller", yururluk="2026-10-01")
     assert any("409f2ed9" in x for x in h)
     n, h = kb.kume_kontrol("data/arsiv/tv_alerts_2026_10.json", "sinyaller")

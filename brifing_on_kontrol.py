@@ -641,9 +641,19 @@ def main():
             if g["gun"] < (BUGUN_TR - dt.timedelta(days=3)).isoformat():
                 continue
             on = [o for o in g["ogeler"] if o.get("onemli")]
-            L.append(f"- **{g['gun']}{g.get('ek', '')}** (sayı {g.get('sayi') or '?'}): " +
-                     ("; ".join(f"[{o['baslik'].lstrip('– ').strip()[:140]}]({o['link']})" for o in on) or "ilgili başlık yok"))
-        L += ["- Başlık eşleşmesi anahtar kelimeyle yapılır; içerik için tebliğ/karar metni açılır. Metin kopyalanmaz."]
+            sk = " hesaplandı" if g.get("sayi_kaynagi") == "hesaplandi" else ""
+            L.append(f"- **{g['gun']}{g.get('ek', '')}** (sayı {g.get('sayi') or '?'}{sk}): " + ("" if on else "ilgili başlık yok"))
+            for o in on:                                               # 18.12 (paket178): kurum + metinden kisa alinti
+                ic = o.get("icerik") or {}
+                L.append(f"  - [{o['baslik'].lstrip('– ').strip()[:140]}]({o['link']})" + (f" — {o['kurum']}" if o.get("kurum") else ""))
+                if ic.get("yururluk"):
+                    L.append(f"    - Yürürlük: {ic['yururluk'][:220]}")
+                for a in (ic.get("alinti") or [])[:3]:
+                    L.append(f"    - {a[:220]}")
+                if not ic or ic.get("durum") != 200:
+                    L.append("    - (metin depoda yok ◐; yalnız başlık)")
+        L += ["- İşaretleme: başlık ya da yayımlayan kurum (TCMB, BDDK, SPK, Hazine ve Maliye, TMSF, EPDK ...) eşleşmesi. "
+              "Alıntılar metinden otomatik seçilir (oran/tutar/tarih cümleleri); yorum ve piyasa etkisi brifingde ayrıca ◐ olarak yazılır."]
     if resmi.get("tuik_bulten"):
         tbm = resmi["tuik_bulten"]
         L += ["", f"## TÜİK bültenleri ({tbm['uretim_tr']}; liste {tbm['liste_durum']}, içerik {tbm['icerik_durum']})", "",
