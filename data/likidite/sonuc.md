@@ -1,6 +1,6 @@
 # Likidite rejimi x P1 (L1)
 
-Uretim 2026-12-12T07:53 UTC | on kayit sha `60d425463c9af8c9`. Salt olcum, tavsiye degildir.
+Uretim 2026-12-18T20:02 UTC | on kayit sha `60d425463c9af8c9`. Salt olcum, tavsiye degildir.
 
 ## Tarihsel 2016-07-01 .. 2026-11-30: **KENAR_YOK**
 
@@ -17,7 +17,7 @@ Uretim 2026-12-12T07:53 UTC | on kayit sha `60d425463c9af8c9`. Salt olcum, tavsi
 
 ## Ileri: BEKLIYOR
 
-Ileri baslangic 2026-12-10; 1 islem gunu, 2 SIKI gun (hukum: >= 120 gun ve >= 10 SIKI gun; en gec 250 gun).
+Ileri baslangic 2026-12-10; 6 islem gunu, 7 SIKI gun (hukum: >= 120 gun ve >= 10 SIKI gun; en gec 250 gun).
 
 ## Tekil bilesenler (bilgi, hukum vermez)
 
