@@ -1,6 +1,6 @@
 # Beklentiler, sürprizler ve geniş gerçekleşen veri (bilgi katmanı)
 
-Üretim 2026-12-17T18:27 UTC. Kaynak TCMB EVDS (birincil ✅). Gözlem amaçlıdır, tavsiye değildir; hiçbir satır hisse sinyali değildir.
+Üretim 2026-12-18T13:18 UTC. Kaynak TCMB EVDS (birincil ✅). Gözlem amaçlıdır, tavsiye değildir; hiçbir satır hisse sinyali değildir.
 
 ## Beklentiler (anket)
 
@@ -67,9 +67,9 @@ Piyasa katılımcılarının ilk PPK beklentisi %36.0 (2026-12 anketi); politika
 | Perakende satis hacmi (MA-TA) | 2026-10 | 204.6332 | 7.41 | -0.36 | 6.0 | - | BIMAS, MGROS, SOKM, MAVI |
 | Internet perakende satis hacmi (MA-TA) | 2026-10 | 294.9147 | 20.06 | 1.68 | 19.28 | - |  |
 | Issizlik orani (MA, %) | 2026-10 | 8.3 | - | -0.1 | - | -0.1 |  |
-| Konut satislari (adet) | 2026-10 | 131072.0 | -23.33 | - | - | 1636203.0 (1729997.0) | EKGYO, ENKAI |
+| Konut satislari (adet) | 2026-11 | 130167.0 | -11.44 | - | - | 1619381.0 (1717181.0) | EKGYO, ENKAI |
 | Cari islemler dengesi (milyon USD) | 2026-10 | 1043.0 | 132.29 | - | - | -38435.0 (-27096.0) |  |
-| Ihracat (bin USD) | 2026-10 | 25873616.838 | 8.03 | - | - | 285641375.42 (270072815.05) | FROTO, TOASO, ARCLK |
+| Ihracat (bin USD) | 2026-10 | 25873616.838 | 8.03 | - | - | None (None) | FROTO, TOASO, ARCLK |
 | Ithalat (bin USD) | 2026-10 | 32579997.004 | 3.39 | - | - | 380758727.93 (361117227.57) |  |
 | Turizm geliri (bin USD) | 2026-09 | 8022680.0 | 5.9 | - | - | 66429979.0 (63866941.0) | THYAO, PGSUS, TAVHL |
 | Genel butce dengesi (bin TL) | 2026-10 | -458557678.0 | None | - | - | -2641210418.9 (-2449110448.0) |  |
@@ -80,7 +80,7 @@ Piyasa katılımcılarının ilk PPK beklentisi %36.0 (2026-12 anketi); politika
 | TUFE kira endeksi | 2026-11 | 162.716 | 38.61 | 1.69 | 33.62 | - | EKGYO |
 | Yurt ici UFE genel endeksi | VERI_YOK | - | - | - | - | - | - |
 
-İlk yayın arşivi: 0 yeni gözlem, 0 revizyon.
+İlk yayın arşivi: 1 yeni gözlem, 0 revizyon.
 Not: DİBS'ten enflasyon telafisi hesaplanmadı (⛔ EVDS'te getiri eğrisi yok, yalnız ISIN bazlı kupon oranı var).
 
 Çekilemeyen: TP.TUFE1YI.T1: HTTP Error 400: Bad Request
