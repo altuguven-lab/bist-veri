@@ -1,38 +1,39 @@
 # KAP ikincil baslik takibi (ikincil - KAP'tan teyit edilmeli; tavsiye degildir)
 
-Uretim 2026-12-18 15:43 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 20.
+Uretim 2026-12-18 15:57 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 20.
 
-**Tazelik: TAZE** — en yeni baslik 2026-12-18T17:58 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
+**Tazelik: TAZE** — en yeni baslik 2026-12-18T18:32 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
 
 | Kaynak | robots | Sayfa | Baslik | En yeni | Tazelik |
 |---|---|---|---|---|---|
 | Habertürk KAP haberleri | IZINLI | OK | 25 | 2026-10-17T16:16 | BAYAT (62 gun) |
 | Google Haberler - KAP bildirimi | YASAK | ISTENMEDI | 0 | - | TARIH_YOK |
 | Google Haberler - KAP özel durum | YASAK | ISTENMEDI | 0 | - | TARIH_YOK |
-| CNN Türk Finans KAP haberleri | IZINLI | OK | 20 | 2026-12-18T17:58 | TAZE |
+| CNN Türk Finans KAP haberleri | IZINLI | OK | 20 | 2026-12-18T18:32 | TAZE |
 
-Listelenmeyen: 27 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP haberleri, Habertürk KAP haberleri); json'da 'taze': false.
+Listelenmeyen: 26 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP haberleri, Habertürk KAP haberleri); json'da 'taze': false.
 
 | Izlenen | Onemli | Kodlar | Tarih | Kaynak | Baslik |
 |---|---|---|---|---|---|
-| - | ● | MHRGY | 2026-12-18T17:41 | CNN Türk Finans KAP haberleri | [Özel Durum Açıklaması (Genel) Çekmeköy Reşadiye Projesi Yapı Ruhsatı Alımı 18 Aralık 2026 17:41 MHRGY](https://finans.cnnturk.com/kap-haberi/ozel-durum-aciklamasi-genel-6b254621c8c16c6cb548ac64) |
-| - |  | LIDER | 2026-12-18T17:58 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi LIDER.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b2549f8c8c16c6cb548ac7f) |
-| - |  | CEOEM | 2026-12-18T17:57 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi CEOEM.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b2549f1c8c16c6cb548ac7e) |
-| - |  | PRKAB | 2026-12-18T17:57 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi PRKAB.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b2549da5623134edb2dedf2) |
-| - |  | SVGYO | 2026-12-18T17:56 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi SVGYO.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b2549b802cc4f6e734a567a) |
-| - |  | PENGD | 2026-12-18T17:56 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi PENGD.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b2549a25623134edb2dedf0) |
-| - |  | - | 2026-12-18T17:55 | CNN Türk Finans KAP haberleri | [Genel Açıklama Katılımcılara Duyuru Metni 18 Aralık 2026 17:55 RZN](https://finans.cnnturk.com/kap-haberi/genel-aciklama-6b25495ac8c16c6cb548ac7a) |
-| - |  | SANEL | 2026-12-18T17:54 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi SANEL.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b25493102cc4f6e734a5677) |
-| - |  | GZNMI | 2026-12-18T17:51 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi GZNMI.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b2548885623134edb2dedee) |
-| - |  | GRNYO | 2026-12-18T17:50 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi GRNYO.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b25483bc8c16c6cb548ac72) |
-| - |  | MERKO | 2026-12-18T17:50 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi MERKO.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b254828c8c16c6cb548ac6f) |
-| - |  | ETILR | 2026-12-18T17:48 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi ETILR.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b2547c65623134edb2dede5) |
-| - |  | - | 2026-12-18T17:48 | CNN Türk Finans KAP haberleri | [Genel Açıklama Yatırım Fonlarına İlişkin Rehber 4.1.8. Bankaların İlave Ana Sermaye Hesaplamasına Dahil Edilec](https://finans.cnnturk.com/kap-haberi/genel-aciklama-6b2547b2c8c16c6cb548ac6c) |
-| - |  | GRTHO | 2026-12-18T17:45 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi GRTHO.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b25472402cc4f6e734a5666) |
-| - |  | BMSTL | 2026-12-18T17:45 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi BMSTL.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b25471802cc4f6e734a5665) |
-| - |  | EFOR | 2026-12-18T17:44 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi EFOR.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişti](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b2546e05623134edb2dedde) |
-| - |  | ATLAS | 2026-12-18T17:43 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi ATLAS.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b2546825623134edb2deddb) |
-| - |  | AZTEK | 2026-12-18T17:42 | CNN Türk Finans KAP haberleri | [Pay Bazında Devre Kesici Bildirimi AZTEK.E işlem sırasında Pay Bazında Devre Kesici Uygulaması devreye girmişt](https://finans.cnnturk.com/kap-haberi/pay-bazinda-devre-kesici-bildirimi-6b25466c02cc4f6e734a565d) |
+| - | ● | ENERY | 2026-12-18T18:32 | CNN Türk Finans KAP haberleri | [Payların Geri Alınmasına İlişkin Bildirim 18.12.2026 Tarihli Pay Geri Alım İşlemleri 18 Aralık 2026 18:32 ENER](https://finans.cnnturk.com/kap-haberi/paylarin-geri-alinmasina-iliskin-bildirim-6b25521402cc4f6e734a57cb) |
+| - | ● | KZGYO | 2026-12-18T18:32 | CNN Türk Finans KAP haberleri | [Özel Durum Açıklaması (Genel) Bağlı ortaklığa sermaye taahhütü ödemesi 18 Aralık 2026 18:32 KZGYO](https://finans.cnnturk.com/kap-haberi/ozel-durum-aciklamasi-genel-6b2551f002cc4f6e734a57c9) |
+| - | ● | ULUUN | 2026-12-18T18:31 | CNN Türk Finans KAP haberleri | [Payların Geri Alınmasına İlişkin Bildirim 18.12.2026 Tarihli Pay Geri Alım İşlemleri Hk. 18 Aralık 2026 18:31 ](https://finans.cnnturk.com/kap-haberi/paylarin-geri-alinmasina-iliskin-bildirim-6b2551ef02cc4f6e734a57c8) |
+| - | ● | KZGYO | 2026-12-18T18:31 | CNN Türk Finans KAP haberleri | [Özel Durum Açıklaması (Genel) Genel Müdür Ataması hakkında 18 Aralık 2026 18:31 KZGYO](https://finans.cnnturk.com/kap-haberi/ozel-durum-aciklamasi-genel-6b2551dc5623134edb2def44) |
+| - | ● | AHGAZ | 2026-12-18T18:31 | CNN Türk Finans KAP haberleri | [Payların Geri Alınmasına İlişkin Bildirim 18.12.2026 Tarihli Pay Geri Alım İşlemleri 18 Aralık 2026 18:31 AHGA](https://finans.cnnturk.com/kap-haberi/paylarin-geri-alinmasina-iliskin-bildirim-6b2551cb02cc4f6e734a57bd) |
+| - | ● | KZGYO | 2026-12-18T18:31 | CNN Türk Finans KAP haberleri | [Payların Geri Alınmasına İlişkin Bildirim 18.12.2026 tarihli pay geri alım işlemleri 18 Aralık 2026 18:31 KZGY](https://finans.cnnturk.com/kap-haberi/paylarin-geri-alinmasina-iliskin-bildirim-6b2551c002cc4f6e734a57ba) |
+| - | ● | ECILC | 2026-12-18T18:30 | CNN Türk Finans KAP haberleri | [Pay Alım Satım Bildirimi EİS Eczacıbaşı İlaç, Sınai ve Finansal Yatırımlar Sanayi ve Ticaret A.Ş Pay Alımı Hak](https://finans.cnnturk.com/kap-haberi/pay-alim-satim-bildirimi-6b25518f5623134edb2def31) |
+| - | ● | TSPOR | 2026-12-18T18:30 | CNN Türk Finans KAP haberleri | [Özel Durum Açıklaması (Genel) Sponsorluk ve Reklam Sözleşmesi Feshi Hakkında. 18 Aralık 2026 18:30 TSPOR](https://finans.cnnturk.com/kap-haberi/ozel-durum-aciklamasi-genel-6b25517b02cc4f6e734a57ac) |
+| - | ● | MERKO | 2026-12-18T18:27 | CNN Türk Finans KAP haberleri | [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu Pay Piyasasında Volatilite Bazlı Tedbir Sistemi 18 Aralık 202](https://finans.cnnturk.com/kap-haberi/bistech-pay-piyasasi-alim-satim-sistemi-duyurusu-6b2550fe5623134edb2def28) |
+| - | ● | ANSGR | 2026-12-18T18:27 | CNN Türk Finans KAP haberleri | [Özel Durum Açıklaması (Genel) İFM Katılımcı Belgesi 18 Aralık 2026 18:27 ANSGR](https://finans.cnnturk.com/kap-haberi/ozel-durum-aciklamasi-genel-6b2550ca02cc4f6e734a57a4) |
+| - | ● | ULUFA | 2026-12-18T18:26 | CNN Türk Finans KAP haberleri | [Payların Geri Alınmasına İlişkin Bildirim Pay Geri Alım İşlemleri 18 Aralık 2026 18:26 ULUFA](https://finans.cnnturk.com/kap-haberi/paylarin-geri-alinmasina-iliskin-bildirim-6b2550bd5623134edb2def21) |
+| - | ● | TKNSA | 2026-12-18T18:25 | CNN Türk Finans KAP haberleri | [Özel Durum Açıklaması (Genel) Yönetim Kurulu Üyesi Değişikliği 18 Aralık 2026 18:25 TKNSA](https://finans.cnnturk.com/kap-haberi/ozel-durum-aciklamasi-genel-6b2550655623134edb2deefb) |
+| - | ● | ZERGY | 2026-12-18T18:24 | CNN Türk Finans KAP haberleri | [Payların Geri Alınmasına İlişkin Bildirim Pay Geri Alım İşlemi 18 Aralık 2026 18:24 ZERGY](https://finans.cnnturk.com/kap-haberi/paylarin-geri-alinmasina-iliskin-bildirim-6b25503202cc4f6e734a5772) |
+| - | ● | TUKAS | 2026-12-18T18:21 | CNN Türk Finans KAP haberleri | [Kredi Derecelendirmesi Kredi Derecelendirme Notu 18 Aralık 2026 18:21 TUKAS](https://finans.cnnturk.com/kap-haberi/kredi-derecelendirmesi-6b254f8302cc4f6e734a5748) |
+| - |  | OYYAT | 2026-12-18T18:31 | CNN Türk Finans KAP haberleri | [Piyasa Yapıcılığı Kapsamında Gerçekleştirilen İşlemler Bildirimi 18/12/2026 TARİHLİ OYAYO PİYASA YAPICILIĞI İŞ](https://finans.cnnturk.com/kap-haberi/piyasa-yapiciligi-kapsaminda-gerceklestirilen-islemler-bildirimi-6b2551e902cc4f6e734a57c3) |
+| - |  | OYLUM | 2026-12-18T18:31 | CNN Türk Finans KAP haberleri | [Payların Geri Alınmasına İlişkin Bildirim Payların Geri Alınmasına İlişkin Bildirim 18 Aralık 2026 18:31 OYLUM](https://finans.cnnturk.com/kap-haberi/paylarin-geri-alinmasina-iliskin-bildirim-6b2551da02cc4f6e734a57c0) |
+| - |  | ANHYT | 2026-12-18T18:31 | CNN Türk Finans KAP haberleri | [Genel Açıklama Katılımcılara Duyuru 18 Aralık 2026 18:31 ANHYT](https://finans.cnnturk.com/kap-haberi/genel-aciklama-6b2551c502cc4f6e734a57bc) |
+| - |  | ANHYT | 2026-12-18T18:30 | CNN Türk Finans KAP haberleri | [Genel Açıklama Katılımcılara Duyuru 18 Aralık 2026 18:30 ANHYT](https://finans.cnnturk.com/kap-haberi/genel-aciklama-6b25519502cc4f6e734a57af) |
+| - |  | BVSAN | 2026-12-18T18:25 | CNN Türk Finans KAP haberleri | [Şirket Genel Bilgi Formu 18 Aralık 2026 18:25 BVSAN](https://finans.cnnturk.com/kap-haberi/sirket-genel-bilgi-formu-6b2550845623134edb2def1c) |
 
 Ikincil kaynaktir: KAP'taki asil bildirimle (elle) teyit edilmeden brifingde kesin bilgi olarak kullanilmaz.
 
