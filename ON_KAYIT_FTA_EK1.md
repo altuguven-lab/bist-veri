@@ -1,6 +1,6 @@
 # Ön kayıt eki: ON_KAYIT_FTA — EK1 (resmi küme kilidi, plasebo seçim kuralı, eksik fiyat)
 
-**Durum: TASLAK 18.12.2026** — Altuğ bu satırdaki "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Onaysızken `fta_kiyas.py` kuralları uygular ve bilgi üretir, ama resmi hüküm YAZMAZ.
+**Durum: TASLAK 18.12.2026** — Altuğ bu satırdaki "ONAYLANDI" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Onaysızken `fta_kiyas.py` kuralları uygular ve bilgi üretir, ama resmi hüküm YAZMAZ.
 
 Hazırlayan: Claude, 18.12.2026 (paket182). Dayanak: dış kurul değerlendirmesi 18.12.2026 (inceleme tabanı 0febf403). Yazıldığı anda FTA ön kaydı altında **olgunlaşmış ölçülen gün 0** (5 aday günü, 3'ü T+10 bekliyor, 2'sinde FTA hissesi yok); hiçbir sonuç görülmeden yazıldı. Ana ön kaydın sorusu, sepet tanımı, getiri penceresi, maliyet, istatistik, eşikler (ortalama > 0, NW t ≥ 2, plasebo p < 0,05) ve 60 gün DEĞİŞMEZ. Gözlem amaçlıdır, tavsiye değildir.
 
