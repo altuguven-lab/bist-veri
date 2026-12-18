@@ -1,0 +1,20 @@
+# YATIRILABILIR STRATEJIK REFERANS (17.12.2026, paket171b; dis degerlendirme 17.12, oneri 3). Altug 17.12: "her ikisi de olsun".
+# Bilgi amaclidir; yatirim tavsiyesi degildir. Araclar Borsa Istanbul'da (Yapilandirilmis Urunler ve Fon Pazari) hisse gibi alinip
+# satilan borsa yatirim fonlaridir; araci kurum ekranindan erisilebilir. Degistirmek icin yalniz bu dosyayi duzenleyin.
+hisse:
+  kod: ZPX30
+  ad: "Ziraat Portfoy BIST 30 Endeksi Hisse Senedi Yogun BYF"
+  takip: "BIST 30 Agirlik Sinirlamali 25 Getiri Endeksi (KAP fon bilgileri)"
+  yahoo: ["ZPX30.IS", "ZPX30F.IS"]          # ilk veri donen kullanilir; kullanilan sembol rapora yazilir
+  stopaj: 0                                  # hisse senedi yogun fon; teyit: ◐ (vergi danismanligi degildir)
+  stopaj_teyit: "◐ hisse senedi yogun fon - bireyselde %0 kabul edildi; Resmi Gazete ile teyit edilmedi"
+likidite:
+  kod: ZTLRK
+  ad: "Ziraat Portfoy BIST TLREFK Endeksi Katilim (TL) BYF"
+  takip: "BIST TLREFK endeksi (TL gecelik referans katilim getirisi)"
+  yahoo: ["ZTLRK.IS", "ZTLRKF.IS"]
+  stopaj: 17.5                               # SENARYO; teyitsiz
+  stopaj_teyit: "✖ teyit edilmedi: borsa yatirim fonu (hisse yogun olmayan) icin bireysel stopaj orani; para piyasasi fonu varsayimi (%17,5) senaryo olarak kullanildi. Net satiri bu varsayima baglidir."
+w_bilgi: 0.226                               # 2x2 deneyinin sabit payi; STRATEJIK AGIRLIK DEGILDIR (vade, likidite, kabul edilebilir dusus ile ayrica belirlenecek)
+tek_yon_maliyet: 0.00125                     # sistemle ayni (%0,125); araci komisyonu farkliysa buradan degistirin
+baslangic: "2026-12-18"                      # gunluk kaydin ilk gunu (ileri)

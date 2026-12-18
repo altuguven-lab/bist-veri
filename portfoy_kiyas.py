@@ -586,6 +586,17 @@ def main():
     if kt:
         B = calistir(xu, C, O, alarm, kararlar, sektor, (pd.Timestamp(kt) + pd.Timedelta(days=1)).date().isoformat(),
                      secimler=secimler, ek=ek, ayristir=True)
+    for X in (A, B):                         # 17.12 (paket171b): JSON'a girmeyen ic alanlar; ileri donemde POZ_AZALT hukmu
+        pa = (X or {}).get("poz_azalt")
+        if pa and "hata" not in pa:
+            navs_pa, tum = pa.pop("_navs", None), pa.get("_tum_olaylar")
+            if X is B and navs_pa is not None:
+                import poz_azalt_golge as _pg
+                from arastirma_defteri import durum_onay_tarihi
+                pa["hukum"] = _pg.sabitle(_pg.hukum(pa, navs_pa, bool(durum_onay_tarihi("ON_KAYIT_POZ_AZALT.md"))),
+                                          f"{CIKTI}/poz_azalt_hukum.json")
+            pa.pop("_tum_olaylar", None)
+            pa["olay_sayisi_tum"] = len(tum or [])
     if B:
         sonuc["asama_B"] = {"olcu": B["olcu"], "plasebo": B["plasebo"], "kapasite": B.get("kapasite"), "karar_tablosu": B.get("karar_tablosu"),
                             "iki_iki": B.get("iki_iki"), "poz_azalt": B.get("poz_azalt"),

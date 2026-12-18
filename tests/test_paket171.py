@@ -55,6 +55,35 @@ def test_fta_gun_satiri_ve_olcum():
     assert F.plasebo(s * 10, seri, s[0]["fark"], n=50) is not None
 
 
-def test_on_kayitlar_taslak():
+def test_on_kayitlar_durum_satiri():
+    import re
     for y in ("ON_KAYIT_FTA.md", "ON_KAYIT_POZ_AZALT.md"):
-        assert "**Durum: TASLAK 17.12.2026**" in open(y, encoding="utf-8").read()
+        assert re.search(r"^\*\*Durum: (TASLAK|ONAYLANDI) \d{2}\.\d{2}\.\d{4}\*\*", open(y, encoding="utf-8").read(), re.M)
+
+
+def _olay(i, fark, kapali=True):
+    g = f"2027-01-{1 + i // 2:02d}"
+    return {"gun": g, "sembol": f"S{i}", "cik_cikis": g, "cik_fiyat": 100.0, "koru_cikis": "2027-02-27", "koru_fiyat": 100 * (1 + fark / 100),
+            "koru_neden": "zaman_stopu", "koru_eksi_cik_pct": fark}
+
+
+def test_poz_azalt_hukum_kurallari():
+    idx = pd.bdate_range("2027-01-01", "2027-03-31")
+    navs = {"cik": pd.Series(np.linspace(1, 1.05, len(idx)), index=idx), "koru": pd.Series(np.linspace(1, 1.08, len(idx)), index=idx)}
+    oo = [_olay(i, 1.0 + (i % 3) * 0.2) for i in range(45)]
+    t = {"olaylar": oo, "_tum_olaylar": [(o["gun"], o["sembol"]) for o in oo]}
+    assert PG.hukum(t, navs, False)["hukum"].startswith("BILGI")
+    h = PG.hukum(t, navs, True)
+    assert h["hukum"] == "KORU_LEHINE" and h["olay"] == 40 and len(h["karar_kumesi"]) == 40
+    t2 = {"olaylar": oo[1:], "_tum_olaylar": t["_tum_olaylar"]}                     # ilk olay henuz kapanmadi
+    assert PG.hukum(t2, navs, True)["hukum"] == "BEKLIYOR"
+    t3 = {"olaylar": [dict(o, koru_eksi_cik_pct=-o["koru_eksi_cik_pct"]) for o in oo], "_tum_olaylar": t["_tum_olaylar"]}
+    assert PG.hukum(t3, navs, True)["hukum"] == "CIK_LEHINE"
+    assert PG.hukum({"olaylar": oo[:10], "_tum_olaylar": t["_tum_olaylar"][:10]}, navs, True)["hukum"] == "BEKLIYOR"
+
+
+def test_poz_azalt_hukum_sabit(tmp_path):
+    y = tmp_path / "h.json"
+    a = PG.sabitle({"hukum": "CIK_LEHINE", "olay": 40}, str(y))
+    b = PG.sabitle({"hukum": "KORU_LEHINE", "olay": 40}, str(y))
+    assert a["hukum"] == "CIK_LEHINE" and b["hukum"] == "CIK_LEHINE" and b["guncel_bilgi"] == "KORU_LEHINE" and b["sabit"]
