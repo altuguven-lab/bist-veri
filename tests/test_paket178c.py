@@ -69,3 +69,10 @@ def test_karma_pdf_ocrlanir(monkeypatch):
     RG.icerik_oku(gun, ob, dt.date(2026, 12, 18), dt.datetime(2026, 12, 18, 12))
     k = ob["https://x/20261216-1.pdf"]
     assert k["ocr"] and k["yururluk"].startswith("MADDE 2-") and any("%25" in a for a in k["alinti"])
+
+
+def test_uzun_parcada_deger_cevresi():
+    uzun = ("KURUL KARARI Tasarruf Mevduatı Sigorta Fonundan: " + "Fon Kurulu Başkanlığının yazısının incelenmesi sonucunda " * 8 +
+            "sigortaya tabi mevduat tutarının 2027 takvim yılı başından itibaren 1.600.000 TL olarak belirlenmesine karar verilmiştir.")
+    a = RG.icerik_ayikla(uzun)["alinti"]
+    assert any("1.600.000 TL" in x and x.startswith("…") and len(x) <= 302 for x in a)

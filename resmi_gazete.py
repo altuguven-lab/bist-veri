@@ -162,8 +162,14 @@ def icerik_ayikla(metin):
             continue
         if len(c) < 20 or re.search(r"y[üu]r[üu]rl[üu][ğg]e\s+gir|h[üu]k[üu]mlerini .* y[üu]r[üu]t[üu]r", c, re.I):
             continue
-        if _DEGER.search(TARIH_ATIF.sub(" ", c)) and c[:300] not in alinti:
-            alinti.append(c[:300])
+        temiz = TARIH_ATIF.sub(lambda m: " " * len(m.group(0)), c)    # konum korunur
+        md = _DEGER.search(temiz)
+        if md:
+            if len(c) > 300:                                           # 178e: uzun parcada deger cevresi (+/-150) alinir
+                a, b = max(0, md.start() - 150), min(len(c), md.end() + 150)
+                c = ("…" if a else "") + c[a:b].strip() + ("…" if b < len(c) else "")
+            if c[:302] not in alinti:
+                alinti.append(c[:302])
         if len(alinti) >= 6:
             break
     out = {"surum": 4, "kurum": kurum, "sayi": sayi.group(1) if sayi else None, "yururluk": yururluk, "alinti": alinti,
