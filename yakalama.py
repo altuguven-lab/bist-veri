@@ -209,6 +209,35 @@ def _sira(o, ad):
     return (o.get("kayit_gunu") or o.get("giris") or "", o.get("kod") or "")
 
 
+DURUM_KAYDI = f"{KOK}/durum_kaydi.json"
+
+
+def kalici_durum(tum, yol=None, simdi=None):
+    """18.12 (paket182; kurul 18.12): OLCULEMEZ kaliciligi KAYITLA korunur. Bir olay bir kez OLCULEMEZ yazildiysa sonradan gec gelen fiyat
+    onu OLGUN yapmaz (yapsaydi ilk N kumesi kayardi). Kayit kimlik -> ilk gorulme; yalniz eklenir, silinmez. Donus: degisen kayit sayisi."""
+    yol = yol or DURUM_KAYDI
+    try:
+        kayit = json.load(open(yol, encoding="utf-8"))
+    except Exception:                                                  # noqa: BLE001
+        kayit = {}
+    yeni = 0
+    for o in tum:
+        kim = o.get("kimlik")
+        if not kim:
+            continue
+        if kim in kayit:
+            if _durum(o) != "OLCULEMEZ":
+                o.update(olgun=False, durum="OLCULEMEZ", neden=kayit[kim].get("neden"), kalici_kayit=True,
+                         gec_fiyat_yok_sayildi=bool(o.get("olgun") or _durum(o) == "OLGUN"))
+        elif _durum(o) == "OLCULEMEZ":
+            kayit[kim] = {"ilk_utc": simdi or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M"), "neden": o.get("neden")}
+            yeni += 1
+    if yeni:
+        os.makedirs(os.path.dirname(yol), exist_ok=True)
+        json.dump(dict(sorted(kayit.items())), open(yol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return yeni
+
+
 def karar_kumesi(tum, ad):
     """Hukum kumesi: olusma sirasina gore ILK N olcululebilir olay (N = MIN_OLAY). OLCULEMEZ olaylar atlanir (yerini siradaki alir);
     ilk N icinde BEKLIYOR varsa None. OLCULEMEZ kalici, olay sirasi da sonradan degismedigi icin kume bir kez olusunca sabittir."""
@@ -271,6 +300,10 @@ def sabitle(sonuc, onceki_yol):
         if e.get("hukum") in SONLANDIRAN:
             o["guncel_hukum_bilgi"] = o.get("hukum")
             o["hukum"], o["hukum_ilk_utc"] = e["hukum"], e.get("hukum_ilk_utc") or e.get("uretim_utc")
+            if e.get("karar_kumesi"):                                  # 18.12 (paket182): ilk karar kumesi de sabit
+                if o.get("karar_kumesi") and o["karar_kumesi"] != e["karar_kumesi"]:
+                    o["guncel_karar_kumesi_bilgi"] = o["karar_kumesi"]
+                o["karar_kumesi"] = e["karar_kumesi"]
         elif o.get("hukum") in SONLANDIRAN:
             o["hukum_ilk_utc"] = sonuc["uretim_utc"]
     return sonuc
@@ -312,6 +345,8 @@ def main():
     aday = aday_olaylari(seri, gunler, uyelik, kayitlar, bas=A.onay_tarihi(), yz=yz, sayac=sayac)
     p2 = p2_olaylari(seri, gunler, uyelik)
     gruplar = {"ADAY": aday, "P2a": p2.get("P2a", []), "P2b": p2.get("P2b", [])}
+    for v in gruplar.values():                                         # 18.12 (paket182): OLCULEMEZ kaydi kalici
+        kalici_durum(v)
     simdi = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M")
     sonuc = {"uretim_utc": simdi, "on_kayit": onay,
              "ozet": {ad: ozet(v, ad, bool(onay)) for ad, v in gruplar.items()}, "olaylar": gruplar, "aday_sayac": sayac,
