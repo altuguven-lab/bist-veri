@@ -2,7 +2,7 @@
 
 Kaynak: kap.org.tr bildirim listesi, Altug tarafindan elle indirildi (birincil). Otomatik KAP istegi yok (config/kap_erisim.yml).
 
-- KAP_18.12.2026.xlsx: 250 bildirim okundu, 249 yeni (2026-12-17 - 2026-12-18; Bugun/Dun referansi 2026-12-18, dosya adi)
+- KAP_18.12.2026.xlsx: 250 bildirim okundu, 0 yeni (2026-12-17 - 2026-12-18; Bugun/Dun referansi 2026-12-18, dosya adi)
 
 | Tarih | Kod | Sirket | Tip | Konu | Izlenen | Onemli |
 |---|---|---|---|---|---|---|
@@ -20,6 +20,7 @@ Kaynak: kap.org.tr bildirim listesi, Altug tarafindan elle indirildi (birincil).
 | 2026-12-18T12:10 | BRKT | BEREKET VARLIK KİRALAMA A.Ş. | ÖDA | Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizs | - |  |
 | 2026-12-18T12:09 | BRKT | BEREKET VARLIK KİRALAMA A.Ş. | ÖDA | Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizs | - |  |
 | 2026-12-18T11:54 | AKTVK | AKTİF BANK SUKUK VARLIK KİRALAMA A.Ş. | ÖDA | Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizs | - |  |
+| 2026-12-18T11:50 | IZINV | BORSA İSTANBUL A.Ş. | DKB | Endeks Şirketlerinde Değişiklik | - |  |
 | 2026-12-18T11:48 | ALNUS, ANC | ALNUS YATIRIM MENKUL DEĞERLER A.Ş. | ÖDA | Özel Durum Açıklaması (Genel) | - | ● |
 | 2026-12-18T11:41 | MEKMD, MSA | MEKSA YATIRIM MENKUL DEĞERLER A.Ş. | ÖDA | Kredi Derecelendirmesi | - | ● |
 | 2026-12-18T11:36 | ODINE | BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGU | DKB | Pay Bazında Devre Kesici Bildirimi | ODINE (fon krizi) |  |
@@ -33,6 +34,7 @@ Kaynak: kap.org.tr bildirim listesi, Altug tarafindan elle indirildi (birincil).
 | 2026-12-18T10:51 | AKM, AKMEN | AK YATIRIM MENKUL DEĞERLER A.Ş. | ÖDA | Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz  | - |  |
 | 2026-12-18T10:51 | AKM, AKMEN | AK YATIRIM MENKUL DEĞERLER A.Ş. | ÖDA | Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz  | - |  |
 | 2026-12-18T10:51 | DFKTR | DORUK FAKTORİNG A.Ş. | ÖDA | Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz  | - |  |
+| 2026-12-18T10:50 | ENTRA | KAMUYU AYDINLATMA PLATFORMU | DKB | Pay Alım Satım Bildirimi | - | ● |
 | 2026-12-18T10:50 | HLVKS | HALK VARLIK KİRALAMA A.Ş. | DG | Tertip İhraç Belgesi | - |  |
 | 2026-12-18T10:47 | YKB, YKBNK | YAPI VE KREDİ BANKASI A.Ş. | DG | Şirket Genel Bilgi Formu | YKBNK (aday IZLE) |  |
 | 2026-12-18T10:40 | SMRFA | SÜMER FAKTORİNG A.Ş. | ÖDA | Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz  | - |  |
@@ -40,7 +42,9 @@ Kaynak: kap.org.tr bildirim listesi, Altug tarafindan elle indirildi (birincil).
 | 2026-12-18T10:31 | DSTKF | BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGU | DKB | Pay Bazında Devre Kesici Bildirimi | DSTKF (fon krizi) |  |
 | 2026-12-18T10:30 | FIN, QNBTR | QNB BANK A.Ş. | ÖDA | Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz  | - |  |
 | 2026-12-18T10:29 | ANELE | BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGU | DKB | Pay Bazında Devre Kesici Bildirimi | ANELE (fon krizi) |  |
+| 2026-12-18T10:24 | BALSU | KAMUYU AYDINLATMA PLATFORMU | DKB | Pay Alım Satım Bildirimi | - | ● |
 | 2026-12-18T10:16 | DSTKF | BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGU | DKB | Pay Bazında Devre Kesici Bildirimi | DSTKF (fon krizi) |  |
+| 2026-12-18T10:15 | ORGE | KAMUYU AYDINLATMA PLATFORMU | DKB | Pay Alım Satım Bildirimi | - | ● |
 | 2026-12-18T10:14 | KTLEV | BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGU | DKB | Pay Bazında Devre Kesici Bildirimi | KTLEV (fon krizi) |  |
 | 2026-12-18T10:14 | ANELE | BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGU | DKB | Pay Bazında Devre Kesici Bildirimi | ANELE (fon krizi) |  |
 | 2026-12-18T10:08 | NRBNK, NYB | NUROL YATIRIM BANKASI A.Ş. | ÖDA | Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz  | - |  |
@@ -53,12 +57,28 @@ Kaynak: kap.org.tr bildirim listesi, Altug tarafindan elle indirildi (birincil).
 | 2026-12-18T09:43 | UNLUS, UNS | ÜNLÜ MENKUL DEĞERLER A.Ş. | ÖDA | Yatırım Kuruluşu Varant - Sertifika - Senetlerine İlişkin Bildirim | - |  |
 | 2026-12-18T09:41 | EKTVK | EMLAK KATILIM VARLIK KİRALAMA A.Ş. | ÖDA | Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizs | - |  |
 | 2026-12-18T09:40 | EKTVK | EMLAK KATILIM VARLIK KİRALAMA A.Ş. | ÖDA | Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizs | - |  |
+| 2026-12-18T09:03 | BUCIM | BORSA İSTANBUL A.Ş. | DKB | BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu | - |  |
 | 2026-12-18T09:02 | DKVRL | DK VARLIK KİRALAMA A.Ş. | ÖDA | Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizs | - |  |
 | 2026-12-18T09:01 | DGRVK | DEĞER VARLIK KİRALAMA A.Ş. | ÖDA | Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizs | - |  |
+| 2026-12-18T09:01 | LXGYO | KAMUYU AYDINLATMA PLATFORMU | DKB | Pay Alım Satım Bildirimi | - | ● |
 | 2026-12-18T09:01 | YEOTK | YEO TEKNOLOJİ ENERJİ VE ENDÜSTRİ A.Ş. | ÖDA | Özel Durum Açıklaması (Genel) | - | ● |
+| 2026-12-18T09:00 | LXGYO | KAMUYU AYDINLATMA PLATFORMU | DKB | Pay Alım Satım Bildirimi | - | ● |
 | 2026-12-18T09:00 | ENDAE | ENDA ENERJİ HOLDİNG A.Ş. | ÖDA | Finansal Duran Varlık Edinimi | - | ● |
+| 2026-12-18T08:59 | DAGI | KAMUYU AYDINLATMA PLATFORMU | DKB | Pay Alım Satım Bildirimi | - | ● |
+| 2026-12-18T08:58 | KRPLS | KAMUYU AYDINLATMA PLATFORMU | DKB | Pay Alım Satım Bildirimi | - | ● |
+| 2026-12-18T08:57 | NUHCM | KAMUYU AYDINLATMA PLATFORMU | DKB | Pay Alım Satım Bildirimi | - | ● |
+| 2026-12-18T08:57 | SANEL | KAMUYU AYDINLATMA PLATFORMU | DKB | Pay Alım Satım Bildirimi | - | ● |
+| 2026-12-18T08:56 | SAMAT | KAMUYU AYDINLATMA PLATFORMU | DKB | Pay Alım Satım Bildirimi | - | ● |
+| 2026-12-18T08:56 | TKFEN | KAMUYU AYDINLATMA PLATFORMU | DKB | Pay Alım Satım Bildirimi | - | ● |
+| 2026-12-18T08:56 | DERHL | KAMUYU AYDINLATMA PLATFORMU | DKB | Pay Alım Satım Bildirimi | - | ● |
+| 2026-12-18T08:55 | EKSUN | KAMUYU AYDINLATMA PLATFORMU | DKB | Pay Alım Satım Bildirimi | - | ● |
+| 2026-12-18T08:54 | TKFEN | KAMUYU AYDINLATMA PLATFORMU | DKB | Pay Alım Satım Bildirimi | - | ● |
+| 2026-12-18T08:52 | KRSTL | KAMUYU AYDINLATMA PLATFORMU | DKB | Pay Alım Satım Bildirimi | - | ● |
 | 2026-12-18T08:52 | SAHOL | KAMUYU AYDINLATMA PLATFORMU | DKB | Pay Alım Satım Bildirimi | SAHOL (aday IZLE) | ● |
 | 2026-12-18T08:51 | BRKT | BEREKET VARLIK KİRALAMA A.Ş. | ÖDA | Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizs | - |  |
+| 2026-12-18T08:50 | TGSAS | KAMUYU AYDINLATMA PLATFORMU | DKB | Pay Alım Satım Bildirimi | - | ● |
+| 2026-12-18T08:49 | BAI | KAMUYU AYDINLATMA PLATFORMU | DKB | Kamuyu Aydınlatma Platformu Duyurusu | - |  |
+| 2026-12-18T08:49 | GLYHO | KAMUYU AYDINLATMA PLATFORMU | DKB | Kamuyu Aydınlatma Platformu Duyurusu | - | ● |
 | 2026-12-18T08:46 | BIOEN | BİOTREND ÇEVRE VE ENERJİ YATIRIMLARI A.Ş | ÖDA | Birleşme İşlemlerine İlişkin Bildirim | - | ● |
 | 2026-12-18T08:37 | DGATE | DATAGATE BİLGİSAYAR MALZEMELERİ TİCARET  | ÖDA | Payların Geri Alınmasına İlişkin Bildirim | - | ● |
 | 2026-12-18T08:34 | MNDRS | MENDERES TEKSTİL SANAYİ VE TİCARET A.Ş. | ÖDA | Payların Geri Alınmasına İlişkin Bildirim | - | ● |
@@ -111,7 +131,9 @@ Kaynak: kap.org.tr bildirim listesi, Altug tarafindan elle indirildi (birincil).
 | 2026-12-17T18:24 | TUKAS | TUKAŞ GIDA SANAYİ VE TİCARET A.Ş. | ÖDA | Payların Geri Alınmasına İlişkin Bildirim | - |  |
 | 2026-12-17T18:24 | ULUFA | ULUSAL FAKTORİNG A.Ş. | ÖDA | Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz  | - |  |
 | 2026-12-17T18:23 | TCKRC | KIRAÇ GALVANİZ TELEKOMİNİKASYON METAL MA | ÖDA | Payların Geri Alınmasına İlişkin Bildirim | - |  |
+| 2026-12-17T18:23 | EGEGY | BORSA İSTANBUL A.Ş. | DKB | BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu | - | ● |
 | 2026-12-17T18:22 | ADGYO | ADRA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. | ÖDA | Özel Durum Açıklaması (Genel) | - | ● |
+| 2026-12-17T18:22 | DGNMO | BORSA İSTANBUL A.Ş. | DKB | BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu | - | ● |
 | 2026-12-17T18:22 | SANKO | SANKO PAZARLAMA İTHALAT İHRACAT A.Ş. | ÖDA | Payların Geri Alınmasına İlişkin Bildirim | - | ● |
 | 2026-12-17T18:22 | BULGS | BULLS GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞ | ÖDA | Özel Durum Açıklaması (Genel) | - | ● |
 | 2026-12-17T18:21 | KOCMT | KOÇ METALURJİ A.Ş. | ÖDA | Payların Geri Alınmasına İlişkin Bildirim | - | ● |
@@ -119,13 +141,15 @@ Kaynak: kap.org.tr bildirim listesi, Altug tarafindan elle indirildi (birincil).
 | 2026-12-17T18:20 | GEREL | GERSAN ELEKTRİK TİCARET VE SANAYİ A.Ş. | ÖDA | Özel Durum Açıklaması (Genel) | - | ● |
 | 2026-12-17T18:20 | UMPAS | UMPAŞ HOLDİNG A.Ş. | FR | Faaliyet Raporu (Konsolide) | - |  |
 | 2026-12-17T18:19 | UMPAS | UMPAŞ HOLDİNG A.Ş. | FR | Finansal Rapor | - | ● |
+| 2026-12-17T18:18 | TCKRC | KAMUYU AYDINLATMA PLATFORMU | DKB | Pay Alım Satım Bildirimi | - | ● |
 | 2026-12-17T18:16 | GLYHO | GLOBAL YATIRIM HOLDİNG A.Ş. | ÖDA | Özel Durum Açıklaması (Genel) | - | ● |
 | 2026-12-17T18:15 | AKFIS | AKFEN İNŞAAT TURİZM VE TİCARET A.Ş. | ÖDA | Payların Geri Alınmasına İlişkin Bildirim | - | ● |
 | 2026-12-17T18:15 | BAHKM | BAHADIR KİMYA SANAYİ VE TİCARET A.Ş. | ÖDA | Payların Geri Alınmasına İlişkin Bildirim | - |  |
 | 2026-12-17T18:15 | TVB, VAKBN | TÜRKİYE VAKIFLAR BANKASI T.A.O. | DG | Şirket Genel Bilgi Formu | - |  |
+| 2026-12-17T18:15 | NTHOL | KAMUYU AYDINLATMA PLATFORMU | DKB | Pay Alım Satım Bildirimi | - | ● |
 | 2026-12-17T18:14 | HALKB, THL | TÜRKİYE HALK BANKASI A.Ş. | DG | Şirket Genel Bilgi Formu | - |  |
 | 2026-12-17T18:14 | HALKB, THL | TÜRKİYE HALK BANKASI A.Ş. | ÖDA | Özel Durum Açıklaması (Genel) | - | ● |
 
-Not: izlenmeyen hisselerde 130 pay bazinda devre kesici (DKB) bildirimi tabloya alinmadi (arsivde duruyor).
+Not: izlenmeyen hisselerde 106 pay bazinda devre kesici bildirimi tabloya alinmadi (arsivde duruyor).
 
 Gozlem amaclidir, tavsiye degildir.
