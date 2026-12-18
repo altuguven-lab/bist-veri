@@ -1,4 +1,4 @@
-# Akşam denetimi — 2026-12-17 (üretim 2026-12-17 23:50 TR)
+# Akşam denetimi — 2026-12-17 (üretim 2026-12-18 13:41 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
@@ -18,15 +18,16 @@ Bilgi: schedule / workflow_run çalışmaları: Aday tablosu (schedule) 1, Aksam
 - Köprü commit'leri (Cloudflare tek köprü; Pipedream 08.12'den beri kapalı): TV sinyal CF 34 commit / 209 kayıt, Piyasa günlük CF 1
 - GUNLUK_OZET kapsaması: {'durum': 'TAM', 'beklenen': 32, 'gelen': 32, 'eksik': [], 'ana_surum': 'v163.2', 'denetim_tr': '17.12 18:31'}
 - Alarm sayımı (aylık arşiv, eventId tekil): 177 (GUNLUK_OZET hariç), ACIL_CIK 1, IC_STOP 14, P2_ADAY 7, P3_HACIM_BEKLE 54, P3_RADAR 14, P3_SKOR_AL 13, P4_HAZIRLIK 67, SEKTOR_ROTASYONU 3, TASIMA 4
-- Portföy kaydı: son güncelleme 2026-08-26T06:50:00.787081+00:00 (113 gün) ⚠ 7 günden eski
+- Portföy kaydı: son güncelleme 2026-08-26T06:50:00.787081+00:00 (114 gün) ⚠ 7 günden eski
 
 ## (d) Veri tazeliği ve tutarlılık (brifing_on_kontrol.py, akşam)
 
 - Bayat dosya yok.
-- Açık çelişki: MAVI hedef (Ak Yatırım): 63.0 TL (2026-12-11), 51.0 TL (2026-12-11) ↔ ayni kurum, 7 gun
-- Açık çelişki: MAVI hedef (İş Yatırım): 57.14 TL (2026-12-10), 57.0 TL (2026-12-10) ↔ ayni kurum, 7 gun
-- Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: 2026-12-17 ECB para politikasi karari (toplanti 16-17.12) - birincil kaynakla teyit edilmedi
-- Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: 2026-12-17 TCMB PPK toplanti ozeti - birincil kaynakla teyit edilmedi
+- Erişilemeyen: TCMB faiz tablosu bir_hafta_repo (Actions): robots.txt izin vermiyor ya da okunamadi
+- Erişilemeyen: TCMB faiz tablosu gecelik (Actions): robots.txt izin vermiyor ya da okunamadi
+- Erişilemeyen: TCMB faiz tablosu gec_likidite_penceresi (Actions): robots.txt izin vermiyor ya da okunamadi
+- Erişilemeyen: TCMB faiz tablosu reeskont_avans (Actions): robots.txt izin vermiyor ya da okunamadi
+- Erişilemeyen: TÜİK takvimi (Actions): durum KESIF (ayristirici kesif asamasinda)
 - Hedef/fiyat oranı tuhaf: RGYAS Garanti BBVA Yatırım 2026-12-17 (oran 2.6)
 - Hedef/fiyat oranı tuhaf: EKGYO Garanti BBVA Yatırım 2026-12-17 (oran 2.83)
 - Hedef/fiyat oranı tuhaf: TURSG İş Yatırım 2026-12-17 (oran 2.31)
@@ -39,10 +40,5 @@ Bilgi: schedule / workflow_run çalışmaları: Aday tablosu (schedule) 1, Aksam
 - Hedef/fiyat oranı tuhaf: AKGRT Deniz Yatırım 2026-12-11 (oran 2.51)
 - Hedef/fiyat oranı tuhaf: ANSGR Deniz Yatırım 2026-12-11 (oran 2.35)
 - Hedef/fiyat oranı tuhaf: ANHYT Deniz Yatırım 2026-12-11 (oran 2.22)
-- Hedef/fiyat oranı tuhaf: MAVI Ziraat Yatırım 2026-12-10 (oran 2.51)
-- Hedef/fiyat oranı tuhaf: MAVI Deniz Yatırım 2026-12-10 (oran 2.34)
-- Hedef/fiyat oranı tuhaf: MGROS J. P. Morgan 2026-12-10 (oran 2.49)
-- Hedef/fiyat oranı tuhaf: SOKM J. P. Morgan 2026-12-10 (oran 2.27)
-- Hedef/fiyat oranı tuhaf: MAVI Gedik Yatırım 2026-12-10 (oran 2.35)
 
 Gözlem amaçlıdır, tavsiye değildir.

@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2026-12-17T20:50:41.472494+00:00",
- "uretim_tr": "2026-12-17 23:50",
+ "uretim_utc": "2026-12-18T10:41:08.809186+00:00",
+ "uretim_tr": "2026-12-18 13:41",
  "denetlenen_gun": "2026-12-17",
  "not": "Yalniz okur. Salt veri, tavsiye degildir.",
  "calisma_sayisi": 228,
@@ -628,7 +628,7 @@
   "cloudflare_tv_sinyal": 34,
   "cloudflare_kayit": 209,
   "piyasa_gunluk_cf": 1,
-  "toplam_commit": 289
+  "toplam_commit": 290
  },
  "gunluk_ozet_kapsama": {
   "durum": "TAM",
@@ -686,35 +686,32 @@
  },
  "portfoy": {
   "son_guncelleme_utc": "2026-08-26T06:50:00.787081+00:00",
-  "yas_gun": 113,
+  "yas_gun": 114,
   "uyari": "7 gunden eski"
  },
  "hazirlik": {
   "bayat_ya_da_yok": [],
-  "acik_celiskiler": [
-   {
-    "konu": "MAVI hedef (Ak Yatırım)",
-    "a": "63.0 TL (2026-12-11), 51.0 TL (2026-12-11)",
-    "b": "ayni kurum, 7 gun",
-    "karar": "Tarihler farkliysa revizyon (sonuncusu esas); ayni gunse kaynak farki - kurumun raporuna bakilir.",
-    "durum": "acik"
-   },
-   {
-    "konu": "MAVI hedef (İş Yatırım)",
-    "a": "57.14 TL (2026-12-10), 57.0 TL (2026-12-10)",
-    "b": "ayni kurum, 7 gun",
-    "karar": "Tarihler farkliysa revizyon (sonuncusu esas); ayni gunse kaynak farki - kurumun raporuna bakilir.",
-    "durum": "acik"
-   }
-  ],
+  "acik_celiskiler": [],
   "erisilemeyen": [
    {
-    "kaynak": "kurum_taramasi/kontrol_edilemeyen",
-    "neden": "takvim: 2026-12-17 ECB para politikasi karari (toplanti 16-17.12) - birincil kaynakla teyit edilmedi"
+    "kaynak": "TCMB faiz tablosu bir_hafta_repo (Actions)",
+    "neden": "robots.txt izin vermiyor ya da okunamadi"
    },
    {
-    "kaynak": "kurum_taramasi/kontrol_edilemeyen",
-    "neden": "takvim: 2026-12-17 TCMB PPK toplanti ozeti - birincil kaynakla teyit edilmedi"
+    "kaynak": "TCMB faiz tablosu gecelik (Actions)",
+    "neden": "robots.txt izin vermiyor ya da okunamadi"
+   },
+   {
+    "kaynak": "TCMB faiz tablosu gec_likidite_penceresi (Actions)",
+    "neden": "robots.txt izin vermiyor ya da okunamadi"
+   },
+   {
+    "kaynak": "TCMB faiz tablosu reeskont_avans (Actions)",
+    "neden": "robots.txt izin vermiyor ya da okunamadi"
+   },
+   {
+    "kaynak": "TÜİK takvimi (Actions)",
+    "neden": "durum KESIF (ayristirici kesif asamasinda)"
    }
   ],
   "hedef_fiyat_tuhaf": [
@@ -837,56 +834,6 @@
     "kapanis_tarihi": "2026-12-17",
     "oran": 2.22,
     "link": "https://hedeffiyat.com.tr/hedef-fiyat/anadolu-hayat-emeklilik-a%C5%9F-hedef-fiyat-2026-11427"
-   },
-   {
-    "sembol": "MAVI",
-    "kurum": "Ziraat Yatırım",
-    "tarih": "2026-12-10",
-    "hedef_tl": 67.5,
-    "kapanis": 26.88,
-    "kapanis_tarihi": "2026-12-17",
-    "oran": 2.51,
-    "link": "https://hedeffiyat.com.tr/hedef-fiyat/mavi-giyim-sanayi-ve-ticaret-a%C5%9F-hedef-fiyat-2026-12269"
-   },
-   {
-    "sembol": "MAVI",
-    "kurum": "Deniz Yatırım",
-    "tarih": "2026-12-10",
-    "hedef_tl": 63.0,
-    "kapanis": 26.88,
-    "kapanis_tarihi": "2026-12-17",
-    "oran": 2.34,
-    "link": "https://hedeffiyat.com.tr/hedef-fiyat/mavi-giyim-sanayi-ve-ticaret-a%C5%9F-hedef-fiyat-2026-12266"
-   },
-   {
-    "sembol": "MGROS",
-    "kurum": "J. P. Morgan",
-    "tarih": "2026-12-10",
-    "hedef_tl": 1030.0,
-    "kapanis": 414.0,
-    "kapanis_tarihi": "2026-12-17",
-    "oran": 2.49,
-    "link": "https://hedeffiyat.com.tr/hedef-fiyat/migros-ticaret-a%C5%9F-hedef-fiyat-2026-12259"
-   },
-   {
-    "sembol": "SOKM",
-    "kurum": "J. P. Morgan",
-    "tarih": "2026-12-10",
-    "hedef_tl": 81.0,
-    "kapanis": 35.74,
-    "kapanis_tarihi": "2026-12-17",
-    "oran": 2.27,
-    "link": "https://hedeffiyat.com.tr/hedef-fiyat/sok-marketler-ticaret-hedef-fiyat-2026-12253"
-   },
-   {
-    "sembol": "MAVI",
-    "kurum": "Gedik Yatırım",
-    "tarih": "2026-12-10",
-    "hedef_tl": 63.2,
-    "kapanis": 26.88,
-    "kapanis_tarihi": "2026-12-17",
-    "oran": 2.35,
-    "link": "https://hedeffiyat.com.tr/hedef-fiyat/mavi-giyim-sanayi-ve-ticaret-a%C5%9F-hedef-fiyat-2026-11612"
    }
   ],
   "bilanco_son_tarihi_gecmis": []
