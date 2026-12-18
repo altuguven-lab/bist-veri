@@ -47,13 +47,13 @@ ONEMLI = re.compile(r"Merkez Bankas|reeskont|avans|stopaj|tevkifat|vergi|Gelir V
 ONEMLI_EK = re.compile(r"Banka|Finansal T[üu]ketici|[ÜU]cretlere|Kredi|Sigorta|[ÖO]deme Hizmet|Elektronik Para|Kripto|"
                        r"Yat[ıi]r[ıi]m Fon|Varl[ıi]k Fonu|Halka Arz|Menkul|[İI]thalat Rejimi|Antidamping|Damping|G[üu]mr[üu]k Vergi|"
                        r"Devlet Yard[ıi]m|Te[şs]vik|Akaryak[ıi]t|Do[ğg]al ?[Gg]az|Elektrik Piyasas|EPDK|Rekabet|Fiyat [İI]stikrar|"
-                       r"Varl[ıi]k Bar[ıi][şs][ıi]|Yap[ıi]land[ıi]rma|Ma[şs]t|Emekli", re.I)
+                       r"Varl[ıi]k Bar[ıi][şs][ıi]|Yap[ıi]land[ıi]rma|Emekli", re.I)
 KURUM_ONEMLI = re.compile(r"Merkez Bankas|Bankac[ıi]l[ıi]k D[üu]zenleme|Sermaye Piyasas[ıi] Kurulu|Hazine ve Maliye|Gelir [İI]daresi|"
-                          r"Tasarruf Mevduat[ıi]|Enerji Piyasas[ıi]|Ticaret Bakanl|Rekabet Kurumu|Borsa [İI]stanbul|Strateji ve B[üu]t[çc]e|"
+                          r"Tasarruf Mevduat[ıi]|Enerji Piyasas[ıi]|Rekabet Kurumu|Borsa [İI]stanbul|Strateji ve B[üu]t[çc]e|"
                           r"Sanayi ve Teknoloji Bakanl|Enerji ve Tabii Kaynaklar", re.I)
 ICERIK = "data/resmi_gazete_icerik.json"
 ICERIK_LIMIT = 60                                                       # calisma basina en fazla yeni metin okumasi
-ICERIK_SURE = 300                                                       # sn; adim zaman asimi 8 dk, fihrist okumasina pay birakir
+ICERIK_SURE = 240                                                       # sn; adim zaman asimi 8 dk, fihrist okumasina pay birakir
 SAYI_CAPA = (dt.date(2026, 12, 18), 33464)
 RUTIN = re.compile(r"D[öo]viz Kurlar[ıi] ve Devlet [İI][çc] Bor[çc]lanma Senetlerinin G[üu]nl[üu]k", re.I)
 
@@ -84,10 +84,16 @@ def sayi_hesapla(gun):
     return str(SAYI_CAPA[1] + (dt.date.fromisoformat(gun) - SAYI_CAPA[0]).days)
 
 
+IDARI = re.compile(r"Te[şs]kilat|Yer De[ğg]i[şs]tirme|Personel|G[öo]revde Y[üu]kselme|Kurulu[şs] ve G[öo]rev|Disiplin|S[ıi]nav|"
+                   r"Atama|Kadro|Hizmet [İI]i E[ğg]itim", re.I)
+
+
 def onemli_mi(baslik, kurum=None):
     if RUTIN.search(baslik or ""):
         return False
-    return bool(ONEMLI.search(baslik or "") or ONEMLI_EK.search(baslik or "") or (kurum and KURUM_ONEMLI.search(kurum)))
+    if ONEMLI.search(baslik or "") or ONEMLI_EK.search(baslik or ""):
+        return True
+    return bool(kurum and KURUM_ONEMLI.search(kurum) and not IDARI.search(baslik or ""))
 
 
 def pdf_metin(govde):
@@ -99,35 +105,48 @@ def pdf_metin(govde):
         return ""
 
 
-_DEGER = re.compile(r"%\s?\d|y[üu]zde\s?\d|\d[\d.,]*\s?(?:TL|lira|Türk lirası|milyon|milyar|bin\b)|\d{1,2}/\d{1,2}/\d{4}|"
+_DEGER = re.compile(r"“[^”]{0,40}\b(?:bin|milyon|milyar|y[üu]zde)\b|%\s?\d|y[üu]zde\s?\d|\d[\d.,]*\s?(?:TL|lira|Türk lirası|milyon|milyar|bin\b)|\d{1,2}/\d{1,2}/\d{4}|"
                     r"\d{1,2}\s(?:Ocak|[ŞS]ubat|Mart|Nisan|May[ıi]s|Haziran|Temmuz|A[ğg]ustos|Eyl[üu]l|Ekim|Kas[ıi]m|Aral[ıi]k)\s\d{4}", re.I)
 
 
+TUR = r"(?:TEBL[İI]Ğ|YÖNETMEL[İI]K|KURUL KARARI|KARAR|GENELGE|CUMHURBAŞKANI KARARI|YÖNETMEL[İI]KLER|TEBL[İI]ĞLER)"
+TARIH_ATIF = re.compile(r"\d{1,2}/\d{1,2}/\d{4}\s+tarihli(?:\s+ve\s+\d+\s+(?:\(\d+\.?\s*M[üu]kerrer\)\s+)?say[ıi]l[ıi])?", re.I)
+CUMLE_SINIR = re.compile(r"(?<=[.;:”\"])\s+(?=MADDE\s+\d|\(\d+\)|[a-zçğıöşü]\)\s|[A-ZÇĞİÖŞÜ][a-zçğıöşü])")
+
+
 def icerik_ayikla(metin):
-    """Teblig/karar metninden {kurum, sayi, yururluk, alinti[]}. Tam metin saklanmaz."""
-    t = re.sub(r"[ \t\xa0]+", " ", metin or "")
-    sayi = re.search(r"Say[ıi]\s*:\s*(\d{5})", t)
+    """Teblig/karar metninden {kurum, sayi, yururluk, alinti[], ornek_bas}. Tam metin saklanmaz.
+    18.12 (paket178b): RG htm/pdf satirlari cumle ortasinda kirilir; metin once tek satira indirilir, cumleler MADDE/fikra
+    sinirindan bolunur. Yalniz baska mevzuata atif yapan tarih ("31/10/2020 tarihli ve 31290 sayili") deger sayilmaz."""
+    duz = re.sub(r"\s+", " ", (metin or "").replace("\xa0", " ")).strip()
+    sayi = re.search(r"Say[ıi]\s*:\s*(\d{5})", duz)
     kurum = None
-    m = re.search(r"\n\s*([A-ZÇĞİÖŞÜ][^\n:]{3,160}?(?:ndan|nden|tan|ten|dan|den))\s*:", t)
+    m = re.search(TUR + r"\s+([A-ZÇĞİÖŞÜ][^:]{3,160}?(?:ndan|nden|tan|ten|dan|den))\s*:", duz)
+    if not m:
+        m = re.search(r"(?:^|\s)((?:[A-ZÇĞİÖŞÜ][\wçğıöşüÇĞİÖŞÜâîû.,’'()-]*\s){1,12}?[\wçğıöşüÇĞİÖŞÜâîû()’'-]*?(?:ndan|nden|tan|ten|dan|den))\s*:", duz)
     if m:
-        kurum = re.sub(r"\s+", " ", m.group(1)).strip()
-    duz = re.sub(r"\s+", " ", t)
+        kurum = m.group(1).strip()
     yururluk = None
-    for c in re.findall(r"[^.]{0,300}y[üu]r[üu]rl[üu][ğg]e\s+gir[^.]{0,200}\.", duz, re.I):
-        if "MADDE" in c.upper() or len(c) < 400:
-            yururluk = c.strip()[-300:]
-    govde = t[m.end():] if m else t                                    # baslik/sayi blogu atlanir
+    for c in re.findall(r"MADDE\s+\d+\s*[-–]\s*[^.]{0,300}?y[üu]r[üu]rl[üu][ğg]e\s+gir\w*\.", duz, re.I):
+        yururluk = c.strip()[:300]
+    govde = duz[m.end():] if m else duz
     alinti = []
-    for satir in govde.splitlines():
-        for c in re.split(r"(?<=[.!?;])\s+(?=[A-ZÇĞİÖŞÜ(\d])", satir.strip()):
-            c = c.strip()
-            if 15 <= len(c) and _DEGER.search(c) and not re.match(r"(?i)(Sayı|Resmî Gazete|Resmi Gazete)\b", c) and c[:300] not in alinti:
-                alinti.append(c[:300])
-            if len(alinti) >= 6:
-                break
+    parcalar = [c for blok in re.split(r"\s+(?=MADDE\s+\d+\s*[-–])", govde) for c in CUMLE_SINIR.split(blok)]
+    for c in parcalar:
+        c = c.strip()
+        if not c.startswith("MADDE") and re.match(r"[A-ZÇĞİÖŞÜ0-9 ()/:’'.,-]{25,}$", c):  # buyuk harfli baslik blogu
+            continue
+        if len(c) < 20 or re.search(r"y[üu]r[üu]rl[üu][ğg]e\s+gir|h[üu]k[üu]mlerini .* y[üu]r[üu]t[üu]r", c, re.I):
+            continue
+        if _DEGER.search(TARIH_ATIF.sub(" ", c)) and c[:300] not in alinti:
+            alinti.append(c[:300])
         if len(alinti) >= 6:
             break
-    return {"kurum": kurum, "sayi": sayi.group(1) if sayi else None, "yururluk": yururluk, "alinti": alinti}
+    out = {"surum": 2, "kurum": kurum, "sayi": sayi.group(1) if sayi else None, "yururluk": yururluk, "alinti": alinti,
+           "metin_uzunluk": len(duz)}
+    if not kurum and not alinti:
+        out["ornek_bas"] = duz[:300]                                    # ayristirma teshisi icin (resmi metin, kisa)
+    return out
 
 
 def icerik_oku(gunler, onbellek, bugun, simdi):
@@ -135,7 +154,8 @@ def icerik_oku(gunler, onbellek, bugun, simdi):
     n, bas = 0, time.monotonic()
     for g in gunler:
         for o in g["ogeler"]:
-            if o["link"] in onbellek or n >= ICERIK_LIMIT or time.monotonic() - bas > ICERIK_SURE:
+            ob = onbellek.get(o["link"])
+            if (ob and not (ob.get("durum") == 200 and ob.get("surum", 1) < 2)) or n >= ICERIK_LIMIT or time.monotonic() - bas > ICERIK_SURE:
                 continue
             if re.search(r"[İI]LAN", o.get("bolum") or "", re.I):
                 continue
@@ -273,6 +293,8 @@ def main():
                 L.append(f"  - {a[:300]}")
             if o.get("icerik") is None or ic.get("durum") not in (200,):
                 L.append(f"  - (metin okunamadi: {ic.get('durum') or 'henuz okunmadi'}; baglantiyi acin)")
+            elif not ic.get("yururluk") and not ic.get("alinti"):
+                L.append("  - (metin okundu, alinti cikarilamadi; baglantiyi acin)")
         L.append("")
     hata = [d for d in durum if d.get("durum") not in (200, 404)]
     if hata:

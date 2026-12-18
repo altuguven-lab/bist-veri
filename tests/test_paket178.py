@@ -35,7 +35,8 @@ def test_filtre_ucret_tebligi_ve_kurum():
     assert RG.onemli_mi(b1) and RG.onemli_mi(b2)
     nötr = "–– Defterdarlıkların Kuruluş ve Görev Yönetmeliği"
     assert not RG.onemli_mi(nötr)
-    assert RG.onemli_mi(nötr, "Hazine ve Maliye Bakanlığından")           # kurum eslesmesi
+    assert not RG.onemli_mi(nötr, "Hazine ve Maliye Bakanlığından")       # 178b: idari yonetmelik kurumla isaretlenmez
+    assert RG.onemli_mi("–– Bazı Tebliğlerde Değişiklik", "Hazine ve Maliye Bakanlığından")   # kurum eslesmesi
     assert not RG.onemli_mi("–– Döviz Kurları ve Devlet İç Borçlanma Senetlerinin Günlük Değerleri")
 
 
@@ -55,7 +56,7 @@ def test_icerik_oku_onbellek_ve_ilan_atlanir(monkeypatch):
         {"baslik": "a", "link": "https://x/1.htm", "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ"},
         {"baslik": "b", "link": "https://x/2.pdf", "bolum": "İLAN BÖLÜMÜ"},
         {"baslik": "c", "link": "https://x/eski.htm", "bolum": None}]}]
-    ob = {"https://x/eski.htm": {"gun": "2026-12-18", "durum": 200}, "https://x/cok_eski.htm": {"gun": "2026-10-01"}}
+    ob = {"https://x/eski.htm": {"gun": "2026-12-18", "durum": 200, "surum": 2}, "https://x/cok_eski.htm": {"gun": "2026-10-01"}}
     n = RG.icerik_oku(gun, ob, dt.date(2026, 12, 18), dt.datetime(2026, 12, 18, 12, 0))
     assert n == 1 and cagri == ["https://x/1.htm"] and ob["https://x/1.htm"]["sayi"] == "33464"
     assert "https://x/cok_eski.htm" not in ob                            # 30 gunden eski silinir
