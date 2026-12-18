@@ -53,9 +53,11 @@ def test_bugun_referanssiz_atlanir(tmp_path):
 
 def test_md_dkb_yalniz_izlenen():
     son = [{"tarih": "2026-12-18T09:05", "kod": "CEOEM", "tip": "DKB", "konu": "Pay Bazında Devre Kesici Bildirimi"},
-           {"tarih": "2026-12-18T09:06", "kod": "ODINE", "tip": "DKB", "konu": "Pay Bazında Devre Kesici Bildirimi"}]
+           {"tarih": "2026-12-18T09:06", "kod": "ODINE", "tip": "DKB", "konu": "Pay Bazında Devre Kesici Bildirimi"},
+           {"tarih": "2026-12-18T08:52", "kod": "AKSA", "tip": "DKB", "konu": "Pay Alım Satım Bildirimi"}]
     m = KL.md(son, {"ODINE": "fon krizi"}, [], [])
     assert "ODINE (fon krizi)" in m and "| CEOEM |" not in m and "1 pay bazinda devre kesici" in m
+    assert "| AKSA |" in m                                              # duzenleyici kurum bildirimi gizlenmez
 
 
 def test_is_akisi_referansi_yayinlar():

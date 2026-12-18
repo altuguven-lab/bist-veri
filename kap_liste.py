@@ -11,8 +11,8 @@ Izlenen: aday tablosunun son gunundeki ARASTIR + IZLE hisseleri, config/fon_kriz
 Bu bicimde tarih "Bugun"/"Dun" yazilir ve saat bir alt satirdadir; "Bugun" icin referans gun dosya adindaki tarihtir
 (ornek KAP_18.12.2026.xlsx), yoksa dosyanin ILK goruldugu gun (TR saati) data/kap_liste/referans.json'a yazilir ve sonraki
 calismalarda ayni gun kullanilir. "#" sutunu liste sira numarasidir, kalici bildirim no DEGILDIR (anahtara girmez).
-Kod sutunu bossa (Devre Kesici gibi) kod "Ilgili Sirketler" sutunundan alinir. DKB (devre kesici) satirlari arsive girer ama
-sonuc.md tablosunda yalniz izlenen hisseler icin gosterilir; digerleri sayi olarak ozetlenir.
+Kod sutunu bossa (Devre Kesici gibi) kod "Ilgili Sirketler" sutunundan alinir. Devre kesici satirlari (konu "Devre Kesici"; Tip DKB =
+Duzenleyici Kurum Bildirimi) arsive girer ama sonuc.md tablosunda yalniz izlenen hisseler icin gosterilir; digerleri sayi olarak ozetlenir.
 Ayristirilamayan dosyada ilk 40 satir data/kesif/kap_liste_ornek.txt'ye yazilir; ayristirici ona gore duzeltilir.
 """
 import datetime as dt
@@ -35,6 +35,7 @@ ONEMLI = re.compile(r"[ÖO]zel Durum|Pay Al[ıi]m|Geri Al[ıi]m|Sermaye Art[ıi]
 
 REFERANS = f"{KOK}/referans.json"
 GORECELI = {"bugün": 0, "bugun": 0, "dün": 1, "dun": 1}
+DEVRE = re.compile(r"Devre Kesici", re.I)
 SAAT = re.compile(r"^(\d{1,2}):(\d{2})(?::\d{2})?$")
 
 
@@ -190,7 +191,7 @@ def md(son, izl, durum, uyari):
     for b in son:
         kodlar = [k.strip() for k in (b.get("kod") or "").split(",") if k.strip()]
         iz = ", ".join(f"{k} ({izl[k]})" for k in kodlar if k in izl)
-        if b.get("tip") == "DKB" and not iz:
+        if DEVRE.search(b.get("konu") or "") and not iz:            # 18.12 (177b): DKB = Duzenleyici Kurum Bildirimi; yalniz devre kesici gizlenir
             gizli += 1
             continue
         satir.append((b, iz))
@@ -200,7 +201,7 @@ def md(son, izl, durum, uyari):
         L.append(f"| {b['tarih']} | {b.get('kod') or '-'} | {(b.get('sirket') or '')[:40]} | {b.get('tip') or '-'} | {konu[:70]} | {iz or '-'} | "
                  f"{'●' if ONEMLI.search(konu + ' ' + b.get('ozet', '')) else ''} |")
     if gizli:
-        L += ["", f"Not: izlenmeyen hisselerde {gizli} pay bazinda devre kesici (DKB) bildirimi tabloya alinmadi (arsivde duruyor)."]
+        L += ["", f"Not: izlenmeyen hisselerde {gizli} pay bazinda devre kesici bildirimi tabloya alinmadi (arsivde duruyor)."]
     L += ["", "Gozlem amaclidir, tavsiye degildir."]
     return "\n".join(L) + "\n"
 
