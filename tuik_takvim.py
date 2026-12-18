@@ -226,6 +226,58 @@ def js_takvim(bugun, kesif):
     return olay
 
 
+# 18.12 (paket175): www.tuik.gov.tr/Kurumsal/Veri_Takvimi sayfasinin kendi verisi duz JSON uc noktasindan gelir (Playwright
+# kesfinde goruldu): GetYillikHaberBulteniListesi?yil=YYYY. Ulusal Veri Yayimlama Takvimi'dir (TUIK + TCMB, BDDK, SPK ...).
+# Alanlar: adi, donemi, gTarih (yayim zamani), sorumluKisaAd, link. Icindeki her liste (yayinda olanlar ve varsa yayimlanacaklar)
+# okunur; anahtar adlari kesif.json'a yazilir (gelecek listesi yoksa bu gorunur).
+YILLIK = "https://www.tuik.gov.tr/Kurumsal/GetYillikHaberBulteniListesi?yil={yil}"
+
+
+def yillik_liste_olaylari(veri, kaynak):
+    """{liste_adi: [ {adi, donemi, gTarih, sorumluKisaAd, link}, ... ]} -> olaylar (tarih filtresi cagirana birakilir)."""
+    olay = []
+    for liste, ogeler in (veri or {}).items():
+        if not isinstance(ogeler, list):
+            continue
+        for x in ogeler:
+            if not isinstance(x, dict) or not x.get("gTarih") or not x.get("adi"):
+                continue
+            g = str(x["gTarih"])
+            saat = g[11:16] if len(g) >= 16 and g[11:16] != "00:00" else None
+            ad = re.sub(r"\s+", " ", str(x["adi"])).strip()
+            if x.get("donemi"):
+                ad += f" ({x['donemi']})"
+            olay.append({"tarih": g[:10], "saat": saat, "ad": ad[:160], "kurum": x.get("sorumluKisaAd"),
+                         "link": x.get("link"), "liste": liste, "kaynak": kaynak})
+    return olay
+
+
+def yillik_takvim(bugun, kesif):
+    olay = []
+    for yil in sorted({bugun.year, (bugun + dt.timedelta(days=21)).year}):
+        url = YILLIK.format(yil=yil)
+        k = {"url": url, "yontem": "json"}
+        if not izinli(url):
+            k["durum"] = "ROBOTS_YASAK_YA_DA_OKUNAMADI"
+            kesif.append(k)
+            continue
+        try:
+            durum, son_url, tur, govde = getir(url)
+            veri = json.loads(govde.decode("utf-8", "replace"))
+            open(os.path.join(HAM, f"yillik_{yil}.json"), "w", encoding="utf-8").write(json.dumps(veri, ensure_ascii=False)[:2000000])
+            o = yillik_liste_olaylari(veri, url)
+            k.update({"durum": durum, "listeler": {a: len(v) for a, v in veri.items() if isinstance(v, list)}, "olay": len(o),
+                      "gelecek": sum(1 for x in o if x["tarih"] >= bugun.isoformat())})
+            olay += o
+        except urllib.error.HTTPError as e:
+            k.update({"durum": e.code, "hata": str(e)[:120]})
+        except Exception as e:
+            k.update({"durum": "HATA", "hata": str(e)[:160]})
+        kesif.append(k)
+        time.sleep(1)
+    return olay
+
+
 def guvenli_ad(url):
     return re.sub(r"[^A-Za-z0-9]+", "_", url)[:80].strip("_") or "sayfa"
 
@@ -235,6 +287,10 @@ def main():
     bugun = simdi.astimezone(TR).date()
     os.makedirs(HAM, exist_ok=True)
     kuyruk, gorulen, kesif, olaylar = list(ADAYLAR), set(), [], []
+    try:
+        olaylar += yillik_takvim(bugun, kesif)                         # paket175: once dogrudan JSON (en guvenilir)
+    except Exception as e:                                             # noqa: BLE001
+        kesif.append({"url": YILLIK, "durum": "HATA", "hata": str(e)[:160]})
     while kuyruk and len(gorulen) < AZAMI_SAYFA:
         url = kuyruk.pop(0)
         if url in gorulen:
@@ -284,7 +340,7 @@ def main():
     tekil = {}
     for o in olaylar:
         if bugun.isoformat() <= o["tarih"] <= sinir:
-            tekil[(o["tarih"], o["ad"][:60])] = o
+            tekil.setdefault((o["tarih"], o["ad"][:60]), o)              # ilk (yillik JSON) kaydi korunur
     son = sorted(tekil.values(), key=lambda o: (o["tarih"], o["saat"] or "99"))
     json.dump({"tarih": simdi.isoformat(), "kesif": kesif}, open(os.path.join(HAM, "kesif.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)

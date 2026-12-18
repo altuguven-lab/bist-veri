@@ -29,6 +29,11 @@ SAYFALAR = {
     "gecelik": _K + "faiz-oranlari",
     "gec_likidite_penceresi": _K + "Gec+Likidite+Penceresi+%28LON%29",
 }
+# 18.12 (paket175): reeskont ve avans faiz oranlari tablosu (brifinglerde 2 gun "teyitsiz" kaldi; brifing ortami bu sayfayi
+# acamadi: SERVER_ERROR). Politika faizi durumunu etkilemez (EK_SAYFALAR durum hesabina girmez).
+EK_SAYFALAR = {
+    "reeskont_avans": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Reeskont+ve+Avans+Faiz+Oranlari",
+}
 SON_SATIR = 5
 
 
@@ -96,6 +101,7 @@ def ozet(tablolar):
     son = []
     for r in sat[:SON_SATIR]:
         son.append({"tarih": r["tarih"], "borc_alma": alan(r, r"alma|borrowing"), "borc_verme": alan(r, r"verme|lending"),
+                    "reeskont": alan(r, r"reeskont|iskonto|discount"), "avans": alan(r, r"avans|advance"),
                     "degerler": r["degerler"]})
     return {"basliklar": tb["basliklar"], "satir_sayisi": len(sat), "son": son[0], "son_satirlar": son}
 
@@ -149,7 +155,7 @@ def main():
     out = {"uretim_utc": simdi.isoformat(), "uretim_tr": simdi.astimezone(TR).strftime("%Y-%m-%d %H:%M"),
            "kaynak": "tcmb.gov.tr faiz tablolari (birincil, Actions okumasi)", "sayfalar": {},
            "not": "Salt veri, tavsiye degildir. Politika faizi = 1 Hafta Repo tablosunun son satiri."}
-    for ad, url in SAYFALAR.items():
+    for ad, url in {**SAYFALAR, **EK_SAYFALAR}.items():
         k = {"url": url}
         try:
             if not izinli(url):
@@ -179,10 +185,13 @@ def main():
     except Exception:
         ppk = None
     out["ppk_karsilastirma"] = ppk_karsilastir(out["sayfalar"], ppk)
-    ok = [a for a, k in out["sayfalar"].items() if k.get("durum") == "OK"]
+    ok = [a for a, k in out["sayfalar"].items() if k.get("durum") == "OK" and a in SAYFALAR]   # paket175: ek sayfalar durumu etkilemez
     out["durum"] = "OK" if len(ok) == len(SAYFALAR) else ("KISMI" if ok else "HATA")
     json.dump(out, open(CIKTI, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"TCMB faiz tablolari: {out['durum']} · PPK karsilastirma {out['ppk_karsilastirma'].get('durum')}")
+    ra = (out["sayfalar"].get("reeskont_avans") or {})
+    out["reeskont_avans"] = {"durum": ra.get("durum"), "son": (ra.get("ozet") or {}).get("son"),
+                             "not": "TCMB Reeskont ve Avans Faiz Oranlari tablosu (birincil, Actions okumasi); yururluk tarihi tablodaki tarihtir."}
     for a, k in out["sayfalar"].items():
         print(" ", a, k.get("durum"), (k.get("ozet") or {}).get("son"), k.get("hata", ""))
     return 0

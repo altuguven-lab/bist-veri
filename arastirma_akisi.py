@@ -80,11 +80,18 @@ def evren():
 
 
 def kurum_bul(metin, cfg):
+    """18.12 (paket175): desen kelime basinda eslesmeli ("Oyak Yatirim" artik "Ak Yatirim" sayilmaz) ve metinde EN ONCE gecen kurum
+    secilir (esitlikte uzun eslesme). Eski surum config sirasina gore ilk eslesen deseni aliyordu."""
+    aday = []
     for grup in ("yerli", "yabanci", "kredi_notu"):
         for k in cfg.get(grup) or []:
-            if re.search(k["desen"], metin, re.I if grup != "yabanci" else 0):
-                return k["ad"], grup, k.get("kademe")
-    return None, None, None
+            m = re.search(r"(?<!\w)(?:" + k["desen"] + ")", metin or "", re.I if grup != "yabanci" else 0)
+            if m:
+                aday.append((m.start(), -(m.end() - m.start()), k["ad"], grup, k.get("kademe")))
+    if not aday:
+        return None, None, None
+    _, _, ad, grup, kademe = min(aday)
+    return ad, grup, kademe
 
 
 def kod_bul(metin, kodlar):
@@ -399,14 +406,33 @@ def anahtar(k):
     return hashlib.sha1(h.encode()).hexdigest()[:16]
 
 
+def _cfg():
+    try:
+        return yaml.safe_load(open(CFG, encoding="utf-8")) or {}
+    except Exception:                                                  # noqa: BLE001
+        return {}
+
+
+def kurum_duzelt(g, cfg):
+    """18.12 (paket175): toplayici kayitlarinda kurum basliktan yeniden bulunur; eski eslestirme hatasi (ör. Oyak -> Ak) duzeltilir.
+    Ilk kurum 'kurum_ilk' alanina yazilir; arsiv dosyasi degismez (yalniz okuma)."""
+    if g.get("kaynak") != "hedeffiyat.com.tr" or not g.get("baslik") or not cfg:
+        return g
+    ad, grup, kademe = kurum_bul(g["baslik"], cfg)
+    if ad and ad != g.get("kurum"):
+        g = dict(g, kurum_ilk=g.get("kurum"), kurum=ad, grup=grup or g.get("grup"), kademe=kademe or g.get("kademe"), kurum_duzeltildi=True)
+    return g
+
+
 def arsiv_oku():
     """20.11 ilk calismanin hatali kayitlari (kurumsuz toplayici kartlari, Turkiye disi haberler) okumada elenir."""
     kayit = []
+    cfg = _cfg()
     for yol in sorted(glob.glob(f"{ARSIV}/*.jsonl"))[-6:]:
         for l in open(yol, encoding="utf-8"):
             if not l.strip():
                 continue
-            g = json.loads(l)
+            g = kurum_duzelt(json.loads(l), cfg)
             if g.get("kurum") == "(kurum ayristirilamadi)" or g.get("anahtar") in GECERSIZ_KAYIT:
                 continue
             if g.get("kaynak") == "Google News" and g.get("tip") != "kuresel_gorunum":
