@@ -1,6 +1,6 @@
 # Kurum notları (birincil sayfa özeti; salt veri, tavsiye değildir)
 
-Üretim 2026-12-18T13:15 UTC. Kaynak: kurumların kendi sayfaları, GitHub Actions okuması (robots.txt'e uyulur). Yalnız sayfanın tarihi, kurumun kendi kısa özeti ve rakamlı kısa cümleler; not metni kopyalanmaz.
+Üretim 2026-12-18T15:55 UTC. Kaynak: kurumların kendi sayfaları, GitHub Actions okuması (robots.txt'e uyulur). Yalnız sayfanın tarihi, kurumun kendi kısa özeti ve rakamlı kısa cümleler; not metni kopyalanmaz.
 
 ## 2026-12-16 · ING · [Turkey 16 December Monitoring Turkey: Reserve pressures delay monetary easing Read this Article](https://think.ing.com/articles/monitoring-turkey-reserve-pressures-delay-monetary-easing/)
 - sayfa tarihi: 2026-12-16 (json-ld) · okuma 2026-12-18T13:15 UTC
@@ -96,5 +96,41 @@
 - rakam: Following a small dip immediately after the start of the Iran conflict, eurozone growth numbers held remarkably well.
 - rakam: Market positioning for a terminal ECB rate of 3% or higher looks overblown, in our view.
 - rakam: Our base case is still for growth to hold up, but the rate implications of a broader slowdown would be significant.
+
+## 2026-12-15 · ING · [Hungary 15 December National Bank of Hungary review: The central bank votes off the drama We're back to a hawkish tone from the National Bank of Hunga](https://think.ing.com/articles/national-bank-of-hungary-review-the-central-bank-votes-the-drama-off/)
+- okunamadı: ROBOTS_OKUNAMADI URLError: <urlopen error timed out>
+
+## 2026-12-15 · ING · [FX Sweden 15 December Riksbank can still look through inflation undershoots Krona depreciation remains a hawkish argument](https://think.ing.com/articles/riksbank-can-still-look-through-inflation-undershoots/)
+- okunamadı: ROBOTS_OKUNAMADI URLError: <urlopen error timed out>
+
+## 2026-12-15 · ING · [FX Rates 15 December December ECB cheat sheet: FX concerns (re-)enter the room We look at four scenarios for the December ECB meeting](https://think.ing.com/articles/december-ecb-cheat-sheet-fx-concerns-re-enter-the-room/)
+- okunamadı: ROBOTS_OKUNAMADI URLError: <urlopen error timed out>
+
+## 2026-12-15 · ING · [FX 15 December FX Daily: Relentless dollar strength The dollar had another strong session to start the week, with activity currencies hit by a flatten](https://think.ing.com/articles/fx-daily-relentless-dollar-strength/)
+- okunamadı: ROBOTS_OKUNAMADI URLError: <urlopen error timed out>
+
+## 2026-12-15 · ING · [Rates Spark 15 December Rates Spark: The end of year is nigh Sentiment remains fickle and year-end dynamics can add strain](https://think.ing.com/articles/rates-spark-the-end-of-year-is-nigh/)
+- okunamadı: ROBOTS_OKUNAMADI URLError: <urlopen error timed out>
+
+## 2026-12-14 · ING · [United Kingdom 14 December 3 calls for the Bank of England’s December meeting We expect a 6-3 vote in favour of a 25bp rate hike on Thursday](https://think.ing.com/articles/three-calls-for-the-bank-of-englands-december-meeting/)
+- okunamadı: ROBOTS_OKUNAMADI URLError: <urlopen error timed out>
+
+## 2026-12-14 · ING · [FX 14 December FX Daily: Activity currencies remain vulnerable Rate hikes in the eurozone, UK and Japan can offer a little support to local currencies](https://think.ing.com/articles/fx-daily-activity-currencies-remain-vulnerable/)
+- okunamadı: ROBOTS_OKUNAMADI URLError: <urlopen error timed out>
+
+## 2026-12-11 · ING · [FX 11 December FX Daily: Little reprieve from the mighty dollar The dollar is looking overbought, but picking a top remains dangerous](https://think.ing.com/articles/fx-daily-little-reprieve-from-the-mighty-dollar/)
+- okunamadı: ROBOTS_OKUNAMADI URLError: <urlopen error timed out>
+
+## 2026-12-11 · ING · [Asia week ahead China Indonesia 11 December Asia week ahead: Rate decisions in Japan, Philippines, Indonesia, Taiwan We expect officials in Japan, Phi](https://think.ing.com/articles/asia-week-ahead-111226/)
+- okunamadı: ROBOTS_OKUNAMADI URLError: <urlopen error timed out>
+
+## 2026-12-11 · ING · [Czech Republic Hungary 11 December CEE & CCA week ahead: Rate decisions alongside Polish inflation data A look ahead at next week's economic events ac](https://think.ing.com/articles/cee-cca-week-ahead-rate-decisions-across-the-regions-alongside-polish-inflation-data/)
+- okunamadı: ROBOTS_OKUNAMADI URLError: <urlopen error timed out>
+
+## ? · ING · [Rates Spark 10 December Rates Spark: Are we set for a big bond rally? The post CPI reaction is far more nuanced than first impressions suggest](https://think.ing.com/articles/rates-spark-are-we-set-for-a-big-bond-rally/)
+- okunamadı: ROBOTS_OKUNAMADI URLError: <urlopen error timed out>
+
+## ? · ING · [United States 10 December Energy price plunge offsets sticky core US inflation The 'benign' core CPI print was achieved only by the slimmest of margin](https://think.ing.com/articles/energy-price-plunge-offsets-sticky-core-us-inflation/)
+- okunamadı: ROBOTS_OKUNAMADI URLError: <urlopen error timed out>
 
 Gözlem amaçlıdır, tavsiye değildir.
