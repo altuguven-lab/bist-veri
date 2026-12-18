@@ -651,12 +651,10 @@ def main():
                 L.append(f"  - [{o['baslik'].lstrip('– ').strip()[:140]}]({o['link']})" + (f" — {o['kurum']}" if o.get("kurum") else ""))
                 if ic.get("yururluk"):
                     L.append(f"    - Yürürlük: {ic['yururluk'][:220]}")
-                for a in (ic.get("alinti") or [])[:3]:
-                    L.append(f"    - {a[:220]}")
+                for alinti in (ic.get("alinti") or [])[:3]:              # paket180: 'a' (argparse) golgelenmesin
+                    L.append(f"    - {alinti[:220]}")
                 if not ic or ic.get("durum") != 200:
                     L.append("    - (metin depoda yok ◐; yalnız başlık)")
-                elif ic.get("ocr"):
-                    L.append("    - (taranmış PDF, OCR ile okundu; rakamlar bağlantıdan teyit edilmeli ◐)")
         L += ["- İşaretleme: başlık ya da yayımlayan kurum (TCMB, BDDK, SPK, Hazine ve Maliye, TMSF, EPDK ...) eşleşmesi. "
               "Alıntılar metinden otomatik seçilir (oran/tutar/tarih cümleleri); yorum ve piyasa etkisi brifingde ayrıca ◐ olarak yazılır."]
     kn = oku("data/kurum_notlari.json")
@@ -664,10 +662,10 @@ def main():
         L += ["", f"## Kurum notları (birincil sayfa özeti; ✅ Actions okuması, depo {kn.get('uretim_utc')} UTC)", ""]
         for r in kn["notlar"][:10]:
             if r.get("durum") != "OK":
-                L.append(f"- {r.get('akis_tarihi') or '?'} {r.get('kurum')}: [{r['baslik'][:110]}]({r['link']}) · okunamadı ({r.get('durum')})")
+                L.append(f"- {r.get('akis_tarihi') or r.get('sayfa_tarihi') or '?'} {r.get('kurum')}: [{r['baslik'][:110]}]({r['link']}) · okunamadı ({r.get('durum')})")
                 continue
-            L.append(f"- {r.get('akis_tarihi') or '?'} {r.get('kurum')}: [{r['baslik'][:110]}]({r['link']}) · sayfa tarihi "
-                     f"{r.get('sayfa_tarihi') or 'yok'}" + (f" · özet: {r['kurum_ozeti'][:200]}" if r.get("kurum_ozeti") else ""))
+            L.append(f"- {r.get('akis_tarihi') or r.get('sayfa_tarihi') or '?'} {r.get('kurum')}: [{r['baslik'][:110]}]({r['link']}) · sayfa tarihi "
+                     f"{r.get('sayfa_tarihi') or 'bulunamadı'}" + (f" · özet: {r['kurum_ozeti'][:200]}" if r.get("kurum_ozeti") else ""))
             L += [f"  - {c}" for c in (r.get("rakamli_cumleler") or [])[:3]]
         L += ["- Brifing ortamından kurum sayfaları açılmaz (PROVENANCE_REQUIRED); bu satırlar ✅ birincil (Actions okuması) sayılır."]
     if resmi.get("tuik_bulten"):
