@@ -5,7 +5,7 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 | Kaynak | Durum | Adet |
 |---|---|---|
 | Veriler | OK | 28 |
-| Yayinlar | ERISILEMEDI | <urlopen error [Errno 104] Connection reset by peer> |
+| Yayinlar | OK | 17 |
 | Basin Duyurulari | OK | 20 |
 | PPK Kararlari | OK | 21 |
 | Baskanin Konusmalari | OK | 30 |

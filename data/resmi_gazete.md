@@ -1,6 +1,6 @@
 # Resmi Gazete - piyasa ile ilgili basliklar (son 7 gun; salt veri, tavsiye degildir)
 
-Uretim 2026-12-18T13:15 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+Uretim 2026-12-18T13:31 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
 
 ## 2026-12-18 - sayi 33464 (17 baslik, 5 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218.htm)
 - [–– Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-7.htm) — Hazine ve Maliye Bakanlığı (Gelir İdaresi Başkanlığı)’ndan
@@ -17,8 +17,9 @@ Uretim 2026-12-18T13:15 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil
   - Yururluk: MADDE 2- Bu Tebliğ yayımı tarihinde yürürlüğe girer.
 - [–– Bankalarca Ticari Müşterilerden Alınabilecek Ücretlere İlişkin Usul ve Esaslar Hakkında Tebliğ (Sayı: 2020/4)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/16)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-10.htm) — Türkiye Cumhuriyet Merkez Bankasından
   - Yururluk: MADDE 2- Bu Tebliğ yayımı tarihinde yürürlüğe girer.
-- [–– Tasarruf Mevduatı Sigorta Fonu Fon Kurulunun 03/12/2026 Tarihli ve 2026/880 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-12.pdf)
-  - (metin okundu, alinti cikarilamadi; baglantiyi acin)
+- [–– Tasarruf Mevduatı Sigorta Fonu Fon Kurulunun 03/12/2026 Tarihli ve 2026/880 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-12.pdf) — Tasarruf Mevduatı Sigorta Fonu Başkanlığından
+  - TASARRUF MEVDUATI SİGORTA FONU FON KURULU KARARI Karar No: 2026/880 Karar Tarihi: 03.12.2026 Fon Kurulu Başkanlığının 02.12.2026 tarihli yazıları ekinde gönderilen Tasarruf Mevduatı Sigorta Fonunun (Fon) 02.12.2026 tarihli ve 80249167-020.01-9 sayılı yazısının incelenmesi sonucunda; “Sigortaya Tabi 
+  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
 
 ## 2026-12-17 - sayi 33463 (18 baslik, 1 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261217.htm)
 - [–– Reeskont ve Avans İşlemlerinde Uygulanacak Faiz Oranlarının Tespiti](https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-4.pdf) — Türkiye Cumhuriyet Merkez Bankasından
@@ -27,7 +28,11 @@ Uretim 2026-12-18T13:15 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil
 
 ## 2026-12-16 - sayi 33462 (17 baslik, 8 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261216.htm)
 - [–– Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12131)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-1.pdf)
-  - CUMHURBAŞKANI KARARI Karar Sayısı: 12131 15 Aralık 2026 Cevdet YILMAZ CUMHURBAŞKANI V . 16 Aralık 2026 ÇARŞAMBA Resmî Gazete Sayı : 33462
+  - Yururluk: MADDE 3- (1) Bu Karar yayımı tarihinde yürürlüğe girer.
+  - 16 Aralık 2026 ÇARŞAMBA Resmi Gazete Sayı : 33462 CUMHURBAŞKANI KARARI Karar Sayısı: 12131 Bazı mallara uygulanan özel tüketim vergisi tutarlarının yeniden belirlenmesine dair ekli Kararın yürürlüğe konulmasına, 4760 sayılı Özel Tüketim Vergisi Kanununun 12 nci maddesi gereğince karar verilmiştir. 1
+  - MADDE 1- (1) 6/6/2002 tarihli ve 4760 sayılı Özel Tüketim Vergisi Kanununa ekli (1) sayılı listenin (A) cetvelinde 2710.19.43.00.11 ile 2710.20.11.00.11 G.T.İ.P. numarası ile yer alan motorin türü malların özel tüketim vergisi tutarları 16,0166 TL/Litre olarak tespit edilmiştir.
+  - (2) Aynı Kanuna ekli (0) sayılı listenin (A) cetvelinde 2710.12.45.00.11, 2710.12.45.00.13 ve 2710.12.45.00.18 G.T.İ.P. numarası ile yer alan 95 oktan benzin türü malların özel tüketim vergisi tutarları 16,2777 TL/Litre, 2710.12.49.00.11, 2710.12.49.00.12 ve 2710.12.49.00.18 G.T.İ.P. numarası ile ye
+  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
 - [–– 4749 Sayılı Kanun Kapsamında Dış Finansman Sağlanmasına İlişkin Usul ve Esaslar Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-11.htm) — Hazine ve Maliye Bakanlığından
   - Yururluk: MADDE 2- Bu Yönetmelik yayımı tarihinde yürürlüğe girer.
 - [–– Sigorta ve Reasürans Şirketleri ile Emeklilik Şirketlerinin Finansal Raporlamaları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-3.htm) — Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumundan
@@ -72,7 +77,7 @@ Uretim 2026-12-18T13:15 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil
 - [–– Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarında Değişiklik Yapılmasına Dair Genel Şartlar](https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-9.htm) — Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumundan
   - Yururluk: MADDE 3- Bu Genel Şartlar 1/1/2027 tarihinde yürürlüğe girer.
 
-## 2026-12-14 - sayi 33460 (hesaplandi) (12 baslik, 1 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261214.htm)
+## 2026-12-14 - sayi 33460 (12 baslik, 1 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261214.htm)
 - [– T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri](http://www.resmigazete.gov.tr/main.aspx?home=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214.htm&main=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-5.htm)
   - (metin okunamadi: henuz okunmadi; baglantiyi acin)
 
