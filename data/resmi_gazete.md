@@ -1,6 +1,6 @@
 # Resmi Gazete - piyasa ile ilgili basliklar (son 7 gun; salt veri, tavsiye degildir)
 
-Uretim 2026-12-18T16:58 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+Uretim 2026-12-18T19:07 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
 
 ## 2026-12-18 - sayi 33464 (17 baslik, 5 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218.htm)
 - [–– Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-7.htm) — Hazine ve Maliye Bakanlığı (Gelir İdaresi Başkanlığı)’ndan
