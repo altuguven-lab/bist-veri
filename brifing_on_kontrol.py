@@ -234,6 +234,7 @@ def main():
         tazelik("TUIK takvimi", "data/tuik_takvim.json", lambda d: d["uretim_utc"], 26),
         tazelik("TUIK bultenleri", "data/tuik_bulten.json", lambda d: d["uretim_utc"], 26),
         tazelik("TCMB faiz tablolari", "data/tcmb_faiz_tablolari.json", lambda d: d["uretim_utc"], 26),
+        tazelik("Resmi Gazete fihristi", "data/resmi_gazete.json", lambda d: d["uretim_utc"] + ("" if "+" in d["uretim_utc"] else "+00:00"), 26),
         tazelik("Endeks/kur (Yahoo)", "data/endeks_intraday.json", lambda d: d["guncelleme_zamani_utc"], 18),
         tazelik("BIST resmi", "data/bist_resmi.json", lambda d: d["uretim_utc"], 26),
         tazelik("TL tahvil", "data/piyasa_gunluk.json", lambda d: d["son_guncelleme_utc"], 26),
@@ -296,6 +297,8 @@ def main():
         resmi["politika_faizi"]["faiz_tablolari"] = {
             "uretim_tr": ft.get("uretim_tr"), "durum": ft.get("durum"),
             "son": {ad_: (v_.get("ozet") or {}).get("son") for ad_, v_ in sf.items()},
+            "eski_okuma": {ad_: v_.get("ozet_kaynagi") == "son_basarili" for ad_, v_ in sf.items()},
+            "reeskont_eski": (sf.get("reeskont_avans") or {}).get("ozet_kaynagi") == "son_basarili",
             "ppk_karsilastirma": ft.get("ppk_karsilastirma"),
             "teyit": "✅ tcmb.gov.tr faiz tablolari (depo, Actions okumasi)"}
         pk = ft.get("ppk_karsilastirma") or {}
@@ -624,6 +627,23 @@ def main():
         L += [f"- TCMB faiz tabloları ({fz['uretim_tr']}, {fz['durum']}): " +
               "; ".join(f"{ad_} {s_['tarih']} alma {s_.get('borc_alma')} / verme {s_.get('borc_verme')}" for ad_, s_ in fz["son"].items() if s_) +
               f" · PPK ile: {(fz.get('ppk_karsilastirma') or {}).get('durum')}"]
+        ra = (fz.get("son") or {}).get("reeskont_avans")
+        if ra:                                                         # 18.12 (paket176)
+            L += [f"- Reeskont / avans (TCMB tablosu, yürürlük {ra.get('tarih')}): %{ra.get('reeskont')} / %{ra.get('avans')} ✅"
+                  + (" (son başarılı okuma)" if fz.get("reeskont_eski") else "")]
+        eski = [a for a, v in (fz.get("eski_okuma") or {}).items() if v]
+        if eski:
+            L += [f"- ⚠ Bu çalışmada okunamayan tablolar son başarılı okumadan verildi: {', '.join(eski)}"]
+    rg = oku("data/resmi_gazete.json")
+    if rg and rg.get("gunler"):                                        # 18.12 (paket176): Resmi Gazete (Actions, birincil)
+        L += ["", f"## Resmî Gazete — piyasa ile ilgili başlıklar (son 3 gün; ✅ resmigazete.gov.tr fihristi, depo {rg.get('uretim_utc')} UTC)", ""]
+        for g in rg["gunler"][:4]:
+            if g["gun"] < (BUGUN_TR - dt.timedelta(days=3)).isoformat():
+                continue
+            on = [o for o in g["ogeler"] if o.get("onemli")]
+            L.append(f"- **{g['gun']}{g.get('ek', '')}** (sayı {g.get('sayi') or '?'}): " +
+                     ("; ".join(f"[{o['baslik'].lstrip('– ').strip()[:140]}]({o['link']})" for o in on) or "ilgili başlık yok"))
+        L += ["- Başlık eşleşmesi anahtar kelimeyle yapılır; içerik için tebliğ/karar metni açılır. Metin kopyalanmaz."]
     if resmi.get("tuik_bulten"):
         tbm = resmi["tuik_bulten"]
         L += ["", f"## TÜİK bültenleri ({tbm['uretim_tr']}; liste {tbm['liste_durum']}, içerik {tbm['icerik_durum']})", "",

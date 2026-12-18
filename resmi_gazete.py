@@ -31,12 +31,15 @@ GUN = 7
 ONEMLI = re.compile(r"Merkez Bankas|reeskont|avans|stopaj|tevkifat|vergi|Gelir Vergisi|Kurumlar Vergisi|Sermaye Piyasas|"
                     r"Borsa|BDDK|Bankac[ıi]l[ıi]k|mevduat|kat[ıi]l[ıi]m fon|kambiyo|T[üu]rk Paras[ıi]n[ıi]n K[ıi]ymetini|"
                     r"Cumhurba[şs]kan[ıi] Karar|Hazine|bor[çc]lanma|faiz|kur |d[öo]viz|enflasyon|asgari [üu]cret|"
-                    r"Tasarruf Mevduat[ıi] Sigorta|TMSF|SPK|tebli[ğg]", re.I)
+                    r"Tasarruf Mevduat[ıi] Sigorta|TMSF|SPK|zorunlu kar[şs][ıi]l[ıi]k|kredi kart|[ÖO]TV|[ÖO]zel T[üu]ketim", re.I)
+# 18.12 (paket176): her gun yayimlanan rutin baslik ve genel "tebliğ" eslesmesi gurultu uretiyordu
+RUTIN = re.compile(r"D[öo]viz Kurlar[ıi] ve Devlet [İI][çc] Bor[çc]lanma Senetlerinin G[üu]nl[üu]k", re.I)
 
 
 def fihrist_ayikla(ham, url):
     """Fihrist HTML'inden (sayi, [{baslik, link, bolum, onemli}]). Bolum basliklari (YURUTME VE IDARE BOLUMU ...) konumla eslenir."""
-    sayi = re.search(r"Say[ıi]\s*:?\s*(\d{5})", ham)
+    duz = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", ham)))   # 18.12 (paket176): sayi etiketler/&nbsp; arasinda
+    sayi = re.search(r"Say[ıi]\s*:?\s*(\d{5})", duz, re.I) or re.search(r"Say[ıi]\s*:?\s*(\d{5})", ham, re.I)
     bolumler = [(m.start(), re.sub(r"\s+", " ", m.group(0)).strip())
                 for m in re.finditer(r"[A-ZÇĞİÖŞÜ][A-ZÇĞİÖŞÜ ,.\-–]{3,60}B[ÖO]L[ÜU]M[ÜU]", ham)]
     out, gor = [], set()
@@ -50,7 +53,7 @@ def fihrist_ayikla(ham, url):
             continue
         gor.add(link)
         bolum = next((b for p, b in reversed(bolumler) if p < m.start()), None)
-        out.append({"baslik": metin[:300], "link": link, "bolum": bolum, "onemli": bool(ONEMLI.search(metin))})
+        out.append({"baslik": metin[:300], "link": link, "bolum": bolum, "onemli": bool(ONEMLI.search(metin)) and not RUTIN.search(metin)})
     return (sayi.group(1) if sayi else None), out
 
 
@@ -115,6 +118,9 @@ def main():
                 if r["gun"] >= sinir:
                     son[r["gun"] + r.get("ek", "")] = r
     gunler = [son[k] for k in sorted(son, reverse=True)]
+    for g in gunler:                                                   # paket176: arsivdeki eski isaretler guncel kuralla yeniden
+        for o in g["ogeler"]:
+            o["onemli"] = bool(ONEMLI.search(o["baslik"])) and not RUTIN.search(o["baslik"])
     out = {"uretim_utc": simdi.strftime("%Y-%m-%dT%H:%M"), "kaynak": "resmigazete.gov.tr gunluk fihrist (birincil, Actions okumasi)",
            "durum": durum, "gunler": gunler,
            "not": "Yalniz baslik ve baglanti; karar metni kopyalanmaz. 'onemli' = piyasa ile ilgili anahtar kelime eslesmesi. Salt veri, tavsiye degildir."}

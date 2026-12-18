@@ -180,6 +180,24 @@ def main():
             k.update({"durum": "HATA", "hata": str(e)[:200]})
         out["sayfalar"][ad] = k
         time.sleep(1)
+    # 18.12 (paket176): okunamayan sayfada (robots.txt okunamadi, ag hatasi) son basarili okuma korunur; dosya HATA ile ezilmez.
+    try:
+        once = json.load(open(CIKTI, encoding="utf-8"))
+    except Exception:                                                  # noqa: BLE001
+        once = {}
+    for ad, k in out["sayfalar"].items():
+        if k.get("durum") == "OK":
+            continue
+        ok = (once.get("sayfalar") or {}).get(ad) or {}
+        kaynak = ok if ok.get("durum") == "OK" else ok.get("son_basarili")
+        if kaynak and kaynak.get("ozet"):
+            k["son_basarili"] = {"durum": "OK", "ozet": kaynak["ozet"],
+                                 "uretim_utc": kaynak.get("uretim_utc") or once.get("uretim_utc"), "yontem": kaynak.get("yontem")}
+            k["ozet"] = kaynak["ozet"]                                 # tuketiciler eski degeri gorur; durum HATA kalir
+            k["ozet_kaynagi"] = "son_basarili"
+    for ad, k in out["sayfalar"].items():
+        if k.get("durum") == "OK":
+            k["uretim_utc"] = out["uretim_utc"]
     try:
         ppk = json.load(open("data/tcmb_ppk.json", encoding="utf-8"))
     except Exception:
