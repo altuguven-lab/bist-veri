@@ -7,8 +7,8 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | Kaynak | Durum | Adet |
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
-| hedeffiyat | OK | 30 |
-| haber | OK | 53 |
+| hedeffiyat | OK | 37 |
+| haber | OK | 50 |
 | kurum_yayin_sayfalari | OK | 46 |
 | kuresel_gorunum | OK | 19 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
@@ -19,6 +19,14 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 | Tarih | Sembol | Kurum (kademe) | Hedef TL | Tavsiye | Revizyon | Kaynak |
 |---|---|---|---|---|---|---|
+| 2026-12-18 | TCELL | Gedik Yatırım (B) | 155.4 | Endeks Üstü Getiri | ASAGI (164.95 → -5.8%) | ✅ (toplayıcı) |
+| 2026-12-18 | TTKOM | Gedik Yatırım (B) | 71.3 | Endeks Üstü Getiri | ASAGI (91.3 → -21.9%) | ✅ (toplayıcı) |
+| 2026-12-18 | ISCTR | Phillip Capital (B) | 21.0 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
+| 2026-12-18 | VAKBN | Phillip Capital (B) | 48.7 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
+| 2026-12-18 | AKBNK | Phillip Capital (B) | 93.7 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
+| 2026-12-18 | GARAN | Phillip Capital (B) | 190.4 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
+| 2026-12-18 | YKBNK | Phillip Capital (B) | 51.1 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
+| 2026-12-18 | HALKB | Phillip Capital (B) | 52.4 | Endekse Paralel Getiri | AYNI | ✅ (toplayıcı) |
 | 2026-12-17 | EKGYO | Garanti BBVA Yatırım (A-) | 42.0 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
 | 2026-12-17 | TCELL | İş Yatırım (A) | 124.05 | AL | ASAGI (167.64 → -26.0%) | ✅ (toplayıcı) |
 | 2026-12-17 | FROTO | İş Yatırım (A) | 112.0 | AL | ASAGI (152.5 → -26.6%) | ✅ (toplayıcı) |
@@ -48,6 +56,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 | Tarih | Sembol | Kurum (kademe) | Hedef TL | Tavsiye | Revizyon | Kaynak |
 |---|---|---|---|---|---|---|
+| 2026-12-18 | TSKB | Phillip Capital (B) | 18.4 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
 | 2026-12-17 | AKFYE | İş Yatırım (A) | 3.57 | AL | ASAGI (4.53 → -21.2%) | ✅ (toplayıcı) |
 | 2026-12-17 | RGYAS | Garanti BBVA Yatırım (A-) | 398.0 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
 | 2026-12-17 | ISGYO | Garanti BBVA Yatırım (A-) | 27.8 | Endekse Paralel Getiri | AYNI | ✅ (toplayıcı) |
@@ -77,10 +86,16 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | 2026-12-15 | AKGRT | ÜNLÜ & Co (A-) | 6.6 | AL | ASAGI (10.1 → -34.7%) | ✅ (toplayıcı) |
 | 2026-12-15 | SOKM | İş Yatırım (A) | 95.9 | AL | ASAGI (98.19 → -2.3%) | ✅ (toplayıcı) |
 | 2026-12-15 | TURSG | ÜNLÜ & Co (A-) | 3.9 | AL | ASAGI (10.0 → -61.0%) ⚠ buyuk fark: pay/hak duzeltmesi ya da eski kayit olabilir, teyitsiz | ✅ (toplayıcı) |
-| 2026-12-15 | TSKB | Gedik Yatırım (B) | 12.93 | Endeks Üstü Getiri | ASAGI (15.21 → -15.0%) | ✅ (toplayıcı) |
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-18 [ELÜS Günlük Bülteni 18/12/2026](https://arastirma.isyatirim.com.tr/2026/12/18/elus-gunluk-bulteni-18-12-2026/) (diger)
+- 2026-12-18 [Piyasalarda Bugün 18/12/2026](https://arastirma.isyatirim.com.tr/2026/12/18/piyasalarda-bugun-18-12-2026/) (diger)
+- 2026-12-18 [FX Teknik Analiz Raporu 18/12/2026](https://arastirma.isyatirim.com.tr/2026/12/18/fx-teknik-analiz-raporu-18-12-2026/) (diger)
+- 2026-12-18 [Pay Geri Alımları 18/12/2026](https://arastirma.isyatirim.com.tr/2026/12/18/pay-geri-alimlari-18-12-2026/) (diger)
+- 2026-12-18 [Teknik Bülten 18/12/2026](https://arastirma.isyatirim.com.tr/2026/12/18/teknik-bulten-18-12-2026/) (diger)
+- 2026-12-18 [Günlük Açığa Satış Bilgileri 18/12/2026](https://arastirma.isyatirim.com.tr/2026/12/18/gunluk-aciga-satis-bilgileri-18-12-2026/) (diger)
+- 2026-12-18 [Günlük Yabancı Oranları 18/12/2026](https://arastirma.isyatirim.com.tr/2026/12/18/gunluk-yabanci-oranlari-18-12-2026/) (diger)
 - 2026-12-17 [Uluslararası Piyasalar Kapanış Raporu – 17.12.2026](https://arastirma.isyatirim.com.tr/2026/12/18/uluslararasi-piyasalar-kapanis-raporu-17-12-2026/) (diger)
 - 2026-12-17 [MARKET UPDATE – ABD Bilanço Açıklamaları (NKE.US)](https://arastirma.isyatirim.com.tr/2026/12/18/market-update-abd-bilanco-aciklamalari-nke-us/) (bilanco)
 - 2026-12-17 [MARKET UPDATE – ABD Bilanço Açıklamaları (MU.US)](https://arastirma.isyatirim.com.tr/2026/12/18/market-update-abd-bilanco-aciklamalari-mu-us/) (bilanco)
@@ -129,6 +144,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Küresel kurum görünümleri ve yayınları (son 14 gün; haber ◐, kurum sayfası ✅)
 
+- 2026-12-18 **ING**: [FX 18 December FX Daily: Hawkish BoJ hike gives yen a chance A 25bp hike has provided a little support to the yen](https://think.ing.com/articles/fx-daily-hawkish-boj-hike-gives-yen-a-chance/)
 - 2026-12-17 **ING**: [Rates Spark 17 December Rates Spark: Ending on a high As 2026 comes to the end we wish all well and make some parting shots on US curve dynamics](https://think.ing.com/articles/rates-spark-ending-on-a-high/)
 - 2026-12-17 **Goldman Sachs**: [Goldman Sachs 2027 Outlook Looks Past AI for Income, Growth - ETF Database](https://news.google.com/rss/articles/CBMigwFBVV95cUxQN203MmNNM1ZTZFZHNUVyUVE1Y3FZbG9OODF1OExYNUhSOUFPUUJjdXhJM0habEJETmdyTzdNb1Y1d091RmpqM09HeUQ4aHJVVGp0Rzh5RTNHTEhCaXVjaUxLOFJGQXBHZ2VGVkJteXhydzlKMGVzanN4aE9BOG9lUmtjUQ?oc=5)
 - 2026-12-17 **ING**: [FX Czech Republic 17 December Czech National Bank review: Core inflation is the key to rate stability The CNB has decided unanimously to keep the base rate unchanged at 4%](https://think.ing.com/articles/cnb-review-core-inflation-is-the-key-to-rate-stability/)
@@ -148,7 +164,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-16 **ING**: [Healthcare 16 December What’s on the Christmas menu in the age of weight loss drugs? Weight loss drugs could change the Christmas menu significantly](https://think.ing.com/articles/whats-on-the-christmas-menu-in-the-age-of-weight-loss-drugs/)
 - 2026-12-16 **ING**: [Commodities daily 16 December The Commodities Feed: Oil under pressure as Persian Gulf supply recovers Oil struggles as supply concerns ease](https://think.ing.com/articles/the-commodities-feed-lme-aluminium-inventories-rise-as-tightness-eases/)
 - 2026-12-16 **ING**: [16 December FX Daily: Currency weakness to enter policy equation We expect a hawkish hold by Sweden's Riksbank today](https://think.ing.com/articles/fx-daily-currency-weakness-to-enter-policy-equation/)
-- 2026-12-16 **ING**: [Turkey 16 December Monitoring Turkey: Reserve pressures delay monetary easing Monitoring Turkey on monthly economic developments](https://think.ing.com/articles/monitoring-turkey-reserve-pressures-delay-monetary-easing/)
 
 ## Yabancı aracı kurum takas haberleri (son 7 gün, ◐; araştırma değil, işlem akışı)
 
@@ -158,6 +173,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Diğer kurum haberleri (son 7 gün, ◐)
 
+- 2026-12-18 Gedik Yatırım: [TCELL Ve TTKOM Hedef Fiyat Güncellemesi: Gedik Yatırım Analizi - Finans Hattı](https://news.google.com/rss/articles/CBMiigFBVV95cUxNMU5kTHBCaXBEZ1Rjc19SdGwydEJtMW9sa0xOZmlZRnUzeFBFWUpQNDZxalB6U3RqS0dMR1J2RmtBRmhCQ1FsV3JWSTlxQ3U5ZGlhWDFWemRsdkZoNkpjcFJMamN3ODZtZmd0UHVRRVhINzNrMDR0MGpQNkRJQlZhRG42Z0F1MDBDa1E?oc=5)
 - 2026-12-17 İş Yatırım: [İş Yatırım’dan DOAS Hisse İçin Hedef Fiyat Güncellemesi: 148,70 TL - Finans Hattı](https://news.google.com/rss/articles/CBMikgFBVV95cUxONmJhS1l3aWRCa25tZjFTaUtJR0NkVzh1ZW4zSFNtQi1WdE9xN2RWQ0ZsMnF1bHhDSW5GbWRsbmVtbVRZUS1LdHcwd3NHY253TDZJSGZ6OXJKdG9sR3Vva2VXOTdRZzNycXRJWS10UjVlSmN1dUNxWDBGTUtJOUlHbi1RNVU4cE16dzFpT002YUp2Zw?oc=5)
 - 2026-12-17 : [63 Hissede Hedef Fiyat Güncellendi: ASELS, TUPRS, ASTOR Dahil - Finans Hattı](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTlpJQjRNaWIyV1RMTjlUYnhleTdWd3JhMXpYSERXTWVHYkttYzROOVdiUlRHTzNhQVFBVVdvd1ZLZHNtYUJVYWhDNFp4TEZJdHY4XzRkektqaWk0ZVNULWVKTHNXNER1YjNrSlVSWVByclZrQmhpUG92czhXUkxXc0Y0ZllpMVJhYjJN?oc=5)
 - 2026-12-17 : [Tofaş'ta 64 Fon Pay Artırdı, 19 Al Tavsiyesi Geldi - Paranın Yönü](https://news.google.com/rss/articles/CBMimAFBVV95cUxPd2JuSGZGRnNzZjloY1lMN0g4SS1xTTRwS0xOWldYbjIwbXkwTFZEWFpubkhRdHFOWTN1a3pENm9Ib19VUm9lWlJITUF1cWNucGp0QjJucjMyRWxvOFUzaG9MVExhazVLVUhoUWg3bFVtMThPSHpvZ25ZSlc3Y0FlTlhQQXdVSHVTaHhKbDRKV3RrakhNZlJESQ?oc=5)
@@ -172,7 +188,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-17 : [THYAO Hedef Fiyat: THY İçin Yeni Rakamlar Ve Tavsiyeler - Finans Hattı](https://news.google.com/rss/articles/CBMiggFBVV95cUxQQm5TT1p2RlBFaTFEeHMxLVUyZVpySVRJdXVqTGtyLUtzUjVtV1NqM2c0LTQ1WllUaGtEWVJhVlhEbWtHRXdpalFKNko2SExSTS0tcVVCdktMbGNFXzVPRmxvdXhNODdtQXFVUl9OZVpiczlzS1hrZDdnX0JyZjBuZEFn?oc=5)
 - 2026-12-17 : [Türkiye'nin kredi notu için kritik takvim: 2027'de gözler bu 4 tarihte - Sabah](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSE9mRERHVTBpN3I3RV84X2JsNHJhRDRzTG9sT2p4X2ZHZUZDTDJ6VnhEaUk5YzhCcktQcEt5d0h4ckJvSjFUUTk2TGdQaTNXcDZtMVhaR1lITy12eE9hWndVaGtzXzdXaVhhblVQcUVXcGdEU2ZRMXVlQVU3bzZ3NVh2cTlENHlqNkhjWWVJcjBHNWpiV1lpOFdtSS15RzNKR0Y4enhoUm40QmpO0gGvAUFVX3lxTE9lYlNIOTU4eWVLdG9BWFhldU5jdmtkcFFfcDNqTURpUHRnbWZUM3dTSmJ1ZXY1c3lfeGtoaEJWN2h2VzNtdFFQdUlOejJqVW9VZUUyR0tpaHJtLUppZ1NvZF9DOHo0cHhpcUI5N3N0UE5YeVNBWEI5Z1g1SHlsa3p1dFFCNWFtMWpsdTV5ZTFMSFNvNjJ0NElscHVhRWRDdmp3a0VURy1kak43U2VyR2c?oc=5)
 - 2026-12-17 : [Aselsan (ASELS) Hedef Fiyat: İntegral Yatırım 536 TL Dedi - Finans Hattı](https://news.google.com/rss/articles/CBMingFBVV95cUxONzBVbnl3N0xRaFRZd1BrNUV1SUNFUWlrTXE4N0pGYjdSYUhXbF8wM3hBeUVBNFRoS3hLTFdVeEIxNUYwR2IxMjZPWjBjYk4wdHNxRTdjRm9WLUYyTWRFVEo0N1pMelYydjlZMWhfdGF0cHpXY0hpcE5oRTZYVVRNLXZ0cXFCU1IzejBKM1h5WG4yRXhteTVleEtCLUNUQQ?oc=5)
-- 2026-12-16 : [THYAO Ve TOASO Hisseleri İçin Hedef Fiyat Güncellemesi - Finans Hattı](https://news.google.com/rss/articles/CBMid0FVX3lxTE5sd3VxVnRaMWF3ZmM1REpQTFhqNlY5WTBGSmYwT25JM2tfUlpyV09zZHREYzNINEZUTWtlNzdkVnVLeGliRXVPSUh6Y292RXdmNENBZHVTZERGZ3ZLNmlYYlN2RUlfcGJMb3NQdGpBOXk0OVA0SVVJ?oc=5)
 
 Revizyon yönü yalnız bu arşivdeki önceki kayıtla karşılaştırmadır; arşiv 20.11.2026'da başladı.
 Gözlem amaçlıdır, tavsiye değildir.
