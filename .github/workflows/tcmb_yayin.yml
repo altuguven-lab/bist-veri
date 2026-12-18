@@ -47,12 +47,18 @@ jobs:
         continue-on-error: true
         timeout-minutes: 6
         run: python3 tcmb_faiz_tablolari.py
+      - name: Resmi Gazete fihristi
+        # 18.12 (paket175): salt veri; hata TCMB yayin commit'ini engellemez
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 8
+        run: python3 resmi_gazete.py
       - name: Commit
         if: always()
         run: |
           git config user.name "tcmb-yayin-bot"
           git config user.email "actions@users.noreply.github.com"
-          for f in data/tcmb_yayin.json data/tcmb_yayin.md data/tcmb_yayin_ham data/tcmb_duyuru.json data/tcmb_ppk.json data/tuik_takvim.json data/tuik_ham data/tuik_bulten.json data/tuik_bulten.md data/tcmb_faiz_tablolari.json data/tcmb_faiz_ham; do if [ -e "$f" ]; then git add "$f"; fi; done
+          for f in data/tcmb_yayin.json data/tcmb_yayin.md data/tcmb_yayin_ham data/tcmb_duyuru.json data/tcmb_ppk.json data/tuik_takvim.json data/tuik_ham data/tuik_bulten.json data/tuik_bulten.md data/tcmb_faiz_tablolari.json data/tcmb_faiz_ham data/resmi_gazete.json data/resmi_gazete.md data/arsiv/resmi_gazete; do if [ -e "$f" ]; then git add "$f"; fi; done
           git diff --staged --quiet && exit 0
           git commit -m "TCMB yayin $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
           for i in 1 2 3 4 5; do
