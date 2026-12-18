@@ -1,7 +1,7 @@
 {
- "uretim_utc": "2026-12-18T11:53:14.739805+00:00",
- "uretim_tr": "2026-12-18 14:53",
- "liste_durum": "OK",
+ "uretim_utc": "2026-12-18T12:21:41.562562+00:00",
+ "uretim_tr": "2026-12-18 15:21",
+ "liste_durum": "HATA",
  "icerik_durum": "OK",
  "bultenler": [
   {
@@ -63,8 +63,12 @@
    "icerik_durum": "ATLANDI"
   }
  ],
- "notlar": [],
+ "notlar": [
+  "Ana sayfa okunamadi: The read operation timed out",
+  "Liste okunamadi; 2026-12-18T11:53:14.739805+00:00 tarihli son basarili liste gosteriliyor."
+ ],
  "not": "TUIK bultenleri (birincil). icerik_durum OK olmayan bultende degerler yoktur; brifing ◐ habere doner.",
- "veri_durumu": "GUNCEL",
- "son_basarili_liste_utc": "2026-12-18T11:53:14.739805+00:00"
+ "veri_durumu": "ESKI_VERI",
+ "son_basarili_liste_utc": "2026-12-18T11:53:14.739805+00:00",
+ "son_basarisiz_deneme_utc": "2026-12-18T12:21:41.562562+00:00"
 }
