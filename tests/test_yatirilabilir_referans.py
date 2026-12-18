@@ -33,3 +33,11 @@ def test_config_ve_md():
     assert cfg["hisse"]["kod"] == "ZPX30" and cfg["likidite"]["kod"] == "ZTLRK" and cfg["w_bilgi"] == 0.226
     m = Y.md({"uretim_utc": "x", "sembol": {"hisse": "ZPX30.IS", "likidite": None}, "donemler": {"Ileri": None}, "hata": "ZTLRK: veri yok"}, cfg)
     assert "stratejik agirlik degildir" in m and "Veri hatasi" in m and "tavsiye degildir" in m
+
+
+def test_md_yetersiz_ve_veri_ozeti():
+    cfg = yaml.safe_load(open(Y.CFG, encoding="utf-8"))
+    m = Y.md({"uretim_utc": "x", "sembol": {"hisse": "ZPX30.IS", "likidite": "ZTLRK.IS"},
+              "donemler": {"Ileri": {"yetersiz": "1 ortak gun (en az 2 gerekir)"}}, "hata": None,
+              "veri_ozet": {"hisse": {"satir": 1}, "ortak": 1}}, cfg)
+    assert "1 ortak gun" in m and "Veri ozeti" in m

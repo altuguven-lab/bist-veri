@@ -97,8 +97,8 @@ def md(sonuc, cfg):
          "| Donem | Seans | Hisse araci % | XU030 % | Takip farki | Likidite brut % | Likidite net (senaryo) % | Model nakit % | "
          "Likidite net - model nakit | Referans brut % | Referans net (senaryo) % |", "|---|---|---|---|---|---|---|---|---|---|---|"]
     for ad, d in sonuc["donemler"].items():
-        if not d:
-            L.append(f"| {ad} | - | veri yok | | | | | | | | |")
+        if not d or "yetersiz" in d:
+            L.append(f"| {ad} | - | {d.get('yetersiz') if d else 'veri yok'} | | | | | | | | |")
             continue
         L.append(f"| {ad} ({d['bas']} - {d['son']}) | {d['seans']} | {d['hisse_araci_pct']} | {d.get('xu030_pct')} | {d.get('takip_farki_puan')} | "
                  f"{d['likidite_araci_brut_pct']} | {d['likidite_araci_net_senaryo_pct']} | {d['model_nakit_pct']} | {d['likidite_eksi_model_nakit_puan']} | "
@@ -107,7 +107,8 @@ def md(sonuc, cfg):
           f"({cfg['likidite']['stopaj_teyit']}). Net satirlari bu varsayimlara baglidir; vergi danismanligi degildir.",
           "Model nakit: portfoy kiyasinin nakit serisi (TCMB politika faizi, takvim gunu / 365). Likidite araci ile farki, model nakdin "
           "gercekte erisilebilir olup olmadigini gosterir. Gunluk kayit: gunluk.csv (yalniz ekleme).",
-          *(["Veri hatasi: " + sonuc["hata"]] if sonuc.get("hata") else []), "", "Gozlem amaclidir, tavsiye degildir."]
+          *(["Veri hatasi: " + sonuc["hata"]] if sonuc.get("hata") else []),
+          f"Veri ozeti: {json.dumps(sonuc.get('veri_ozet'), ensure_ascii=False)}", "", "Gozlem amaclidir, tavsiye degildir."]
     return "\n".join(L) + "\n"
 
 
@@ -123,9 +124,17 @@ def main():
     sonuc = {"uretim_utc": simdi, "sembol": {"hisse": sh if h is not None else None, "likidite": sl if l is not None else None},
              "donemler": {}, "hata": "; ".join(x for x, s in ((sh, h), (sl, l)) if s is None) or None}
     os.makedirs(KOK, exist_ok=True)
+    ozet = lambda x: None if x is None else {"satir": int(len(x)), "ilk": str(x.index[0].date()), "son": str(x.index[-1].date())}
+    sonuc["veri_ozet"] = {"hisse": ozet(h), "likidite": ozet(l), "xu030": ozet(xu), "kayit_tarihi": kt, "veri_bas": bas_veri}
     if h is not None and l is not None:
-        ortak = h.index.intersection(l.index)
-        h, l = h.reindex(ortak), l.reindex(ortak)
+        # 18.12 (paket172): iki BYF'nin gunleri farkli olabilir (islem gormeyen gun); birlesik takvimde son bilinen kapanisla doldurulur,
+        # yalniz ikisinin de en az bir kapanisi olan gunlerden itibaren. Doldurulan gun sayisi rapora yazilir.
+        tum = h.index.union(l.index)
+        hh, ll = h.reindex(tum).ffill(), l.reindex(tum).ffill()
+        ortak = tum[(hh.notna() & ll.notna()).values]
+        sonuc["veri_ozet"]["ortak"] = int(len(ortak))
+        sonuc["veri_ozet"]["doldurulan"] = {"hisse": int((~ortak.isin(h.index)).sum()), "likidite": int((~ortak.isin(l.index)).sum())}
+        h, l = hh.reindex(ortak), ll.reindex(ortak)
         g = pd.DataFrame({"tarih": [str(d.date()) for d in ortak], f"{cfg['hisse']['kod']}_kapanis": h.round(4).values,
                           f"{cfg['likidite']['kod']}_kapanis": l.round(4).values, "hisse_sembol": sh, "likidite_sembol": sl,
                           "kayit_utc": simdi})
@@ -136,7 +145,8 @@ def main():
             if not b:
                 continue
             m = ortak >= pd.Timestamp(b)
-            sonuc["donemler"][ad] = donem(h[m], l[m], xu, gf[m], cfg["w_bilgi"], cfg["tek_yon_maliyet"], cfg["likidite"]["stopaj"]) if m.sum() >= 2 else None
+            sonuc["donemler"][ad] = (donem(h[m], l[m], xu, gf[m], cfg["w_bilgi"], cfg["tek_yon_maliyet"], cfg["likidite"]["stopaj"])
+                                     if m.sum() >= 2 else {"yetersiz": f"{int(m.sum())} ortak gun (en az 2 gerekir)"})
     json.dump(sonuc, open(f"{KOK}/sonuc.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     open(f"{KOK}/sonuc.md", "w", encoding="utf-8").write(md(sonuc, cfg))
     print("Yatirilabilir referans:", json.dumps({k: sonuc[k] for k in ("sembol", "hata")}, ensure_ascii=False))
