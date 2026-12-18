@@ -1,13 +1,5 @@
 {
   "acik_pozisyonlar": {
-    "FROTO": {
-      "giris_tarih": "2026-10-26",
-      "giris_fiyat": 67.94999694824219,
-      "giris_rsi": 38.0,
-      "kurumsal_teyit": "BILINMIYOR",
-      "sektor": "Otomotiv",
-      "pozisyon_birim_yuzde": 12.0
-    },
     "SAHOL": {
       "giris_tarih": "2026-11-26",
       "giris_fiyat": 75.1500015258789,
@@ -389,9 +381,21 @@
       "net_getiri_pct": -2.882,
       "kurumsal_teyit": "BILINMIYOR",
       "sektor": "GYO"
+    },
+    {
+      "sembol": "FROTO",
+      "giris_tarih": "2026-10-26",
+      "cikis_tarih": "2026-12-18",
+      "tutma_gun": 53,
+      "giris_fiyat": 67.94999694824219,
+      "cikis_fiyat": 59.795997314453125,
+      "sebep": "SABIT_STOP_LOSS",
+      "net_getiri_pct": -12.25,
+      "kurumsal_teyit": "BILINMIYOR",
+      "sektor": "Otomotiv"
     }
   ],
-  "son_guncelleme_utc": "2026-12-17T19:47:36.903247+00:00",
+  "son_guncelleme_utc": "2026-12-18T15:21:28.039777+00:00",
   "reddedilen_sinyaller": [
     {
       "sembol": "TOASO",
@@ -473,8 +477,8 @@
     }
   ],
   "ozet": {
-    "toplam_kapanan": 27,
-    "isabet_pct": 11.1,
-    "ort_net_getiri_pct": -4.84
+    "toplam_kapanan": 28,
+    "isabet_pct": 10.7,
+    "ort_net_getiri_pct": -5.104
   }
 }
