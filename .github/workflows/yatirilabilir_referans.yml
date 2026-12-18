@@ -1,0 +1,29 @@
+# YATIRILABILIR STRATEJIK REFERANS (17.12.2026, paket171b). Salt olcum; tavsiye degildir.
+name: Yatirilabilir referans
+on:
+  schedule:
+    - cron: "27 16 * * 1-5"          # 19:27 TSI (kapanistan sonra)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: yatirilabilir-referans
+  cancel-in-progress: false
+jobs:
+  olc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0          # portfoy kiyasi kayit tarihi git gecmisinden okunur
+          filter: blob:none
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install yfinance==0.2.66 pandas numpy PyYAML==6.0.2
+      - run: python yatirilabilir_referans.py
+      - name: Yayinla
+        env:
+          YAYIN_AD: yatirilabilir-referans-bot
+        run: bash yayinla.sh "Yatirilabilir referans $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/yatirilabilir_referans
