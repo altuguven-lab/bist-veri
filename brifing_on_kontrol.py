@@ -741,6 +741,21 @@ def main():
             cel = [r["kod"] for r in son.get("satirlar", []) if r.get("C") and r.get("skor", 0) >= 2]
             if cel:
                 L.append(f"- Çelişkili (güçlü görünen ama aynı gün risk/çıkış sinyali olan): {', '.join(cel)}")
+        bi = oku("data/aday_tablosu/bilgi.json")                       # 18.12 (paket181): salt bilgi katmani, olcume girmez
+        if bi and bi.get("satirlar"):
+            L += ["", f"### Adaylar için son 5 gün KAP / Resmî Gazete (bilgi katmanı; ölçüme girmez, KANIT YOK; {bi.get('uretim_utc')} UTC)", ""]
+            for r in bi["satirlar"]:
+                kap = [f"{b['tarih'][:16]} {b.get('konu') or ''}"[:90] for b in sorted(r["kap"], key=lambda x: x["tarih"], reverse=True)[:3]]
+                rg = sorted({b["baslik"][:60] for b in r["resmi_gazete"]})[:3]
+                ik = len(r["kap_ikincil"])
+                if kap or rg or ik:
+                    L.append(f"- **{r['kod']}** ({r['durum']}): " + "; ".join(
+                        ([f"KAP ✅ {', '.join(kap)}"] if kap else []) + ([f"KAP ikincil ◐ {ik} başlık"] if ik else []) +
+                        ([f"RG sektör ◐ {' | '.join(rg)}"] if rg else [])))
+            bos = [r["kod"] for r in bi["satirlar"] if not (r["kap"] or r["resmi_gazete"] or r["kap_ikincil"])]
+            if bos:
+                L.append(f"- Son 5 günde kayıt yok: {', '.join(bos)} (KAP listesi son kayıt {bi.get('kap_liste_son_kayit') or '-'}; "
+                         "liste yüklenmediyse 'kayıt yok' bilgi eksikliğidir)")
     if resmi.get("spk_bulten_ozetleri"):
         L += ["", "## SPK bültenleri (son 7 gün)", ""] + [f"- {b['bulten_no']}: {b['durum']} · karar türleri {b['karar_turleri']} · BIST100 geçen {b['bist100_gecen']}"
                                                          for b in resmi["spk_bulten_ozetleri"]]
