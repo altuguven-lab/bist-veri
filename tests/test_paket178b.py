@@ -38,7 +38,7 @@ def test_satir_kirilmasi_ve_kurum():
     r = RG.icerik_ayikla(GIB)
     assert r["kurum"] == "Hazine ve Maliye Bakanlığı (Gelir İdaresi Başkanlığı)’ndan"
     assert r["yururluk"] == "MADDE 8- Bu Tebliğ yayımı tarihinde yürürlüğe girer."
-    assert len(r["alinti"]) == 1 and "%10’u" in r["alinti"][0] and r["surum"] == 2
+    assert len(r["alinti"]) == 1 and "%10’u" in r["alinti"][0] and r["surum"] >= 2
     assert not any(a.startswith("MADDE 1- 3/12/2019") for a in r["alinti"])   # yalniz atif tarihi -> deger degil
 
 
@@ -65,4 +65,4 @@ def test_bos_ayristirma_teshis_ve_yeniden_okuma(monkeypatch):
     ob = {"https://x/eski.htm": {"gun": "2026-12-18", "durum": 200, "alinti": []}}          # surum 1 -> yeniden okunur
     gun = [{"gun": "2026-12-18", "ogeler": [{"baslik": "a", "link": "https://x/eski.htm", "bolum": None}]}]
     assert RG.icerik_oku(gun, ob, dt.date(2026, 12, 18), dt.datetime(2026, 12, 18, 12)) == 1
-    assert ob["https://x/eski.htm"]["surum"] == 2
+    assert ob["https://x/eski.htm"]["surum"] >= 2

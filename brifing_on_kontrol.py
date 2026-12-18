@@ -655,6 +655,8 @@ def main():
                     L.append(f"    - {a[:220]}")
                 if not ic or ic.get("durum") != 200:
                     L.append("    - (metin depoda yok ◐; yalnız başlık)")
+                elif ic.get("ocr"):
+                    L.append("    - (taranmış PDF, OCR ile okundu; rakamlar bağlantıdan teyit edilmeli ◐)")
         L += ["- İşaretleme: başlık ya da yayımlayan kurum (TCMB, BDDK, SPK, Hazine ve Maliye, TMSF, EPDK ...) eşleşmesi. "
               "Alıntılar metinden otomatik seçilir (oran/tutar/tarih cümleleri); yorum ve piyasa etkisi brifingde ayrıca ◐ olarak yazılır."]
     kn = oku("data/kurum_notlari.json")

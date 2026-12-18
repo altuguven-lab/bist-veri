@@ -53,6 +53,7 @@ KURUM_ONEMLI = re.compile(r"Merkez Bankas|Bankac[ıi]l[ıi]k D[üu]zenleme|Serma
                           r"Sanayi ve Teknoloji Bakanl|Enerji ve Tabii Kaynaklar", re.I)
 ICERIK = "data/resmi_gazete_icerik.json"
 ICERIK_LIMIT = 60                                                       # calisma basina en fazla yeni metin okumasi
+OCR_LIMIT = 6                                                           # calisma basina en fazla OCR'lanan PDF
 ICERIK_SURE = 240                                                       # sn; adim zaman asimi 8 dk, fihrist okumasina pay birakir
 SAYI_CAPA = (dt.date(2026, 12, 18), 33464)
 RUTIN = re.compile(r"D[öo]viz Kurlar[ıi] ve Devlet [İI][çc] Bor[çc]lanma Senetlerinin G[üu]nl[üu]k", re.I)
@@ -105,7 +106,30 @@ def pdf_metin(govde):
         return ""
 
 
-_DEGER = re.compile(r"“[^”]{0,40}\b(?:bin|milyon|milyar|y[üu]zde)\b|%\s?\d|y[üu]zde\s?\d|\d[\d.,]*\s?(?:TL|lira|Türk lirası|milyon|milyar|bin\b)|\d{1,2}/\d{1,2}/\d{4}|"
+def harf_sayisi(metin):
+    return sum(ch.isalpha() for ch in metin or "")
+
+
+def ocr_metin(govde, sayfa=3):
+    """18.12 (paket178c): Cumhurbaskani Karari / TMSF karari gibi taranmis PDF'lerde metin katmani yok (pypdf yalniz bosluk
+    veriyor). Actions'ta tesseract (tur) + pdftoppm varsa ilk 3 sayfa OCR'lanir. Yoksa bos doner."""
+    import shutil
+    import subprocess
+    import tempfile
+    if not (shutil.which("pdftoppm") and shutil.which("tesseract")):
+        return ""
+    with tempfile.TemporaryDirectory() as d:
+        open(f"{d}/a.pdf", "wb").write(govde)
+        subprocess.run(["pdftoppm", "-r", "200", "-f", "1", "-l", str(sayfa), "-gray", "-png", f"{d}/a.pdf", f"{d}/s"],
+                       capture_output=True, timeout=60)
+        out = []
+        for png in sorted(glob.glob(f"{d}/s*.png")):
+            r = subprocess.run(["tesseract", png, "stdout", "-l", "tur"], capture_output=True, text=True, timeout=60)
+            out.append(r.stdout)
+        return "\n".join(out)
+
+
+_DEGER = re.compile(r"enflasyon hedef|“[^”]{0,40}\b(?:bin|milyon|milyar|y[üu]zde)\b|%\s?\d|y[üu]zde\s?\d|\d[\d.,]*\s?(?:TL|lira|Türk lirası|milyon|milyar|bin\b)|\d{1,2}/\d{1,2}/\d{4}|"
                     r"\d{1,2}\s(?:Ocak|[ŞS]ubat|Mart|Nisan|May[ıi]s|Haziran|Temmuz|A[ğg]ustos|Eyl[üu]l|Ekim|Kas[ıi]m|Aral[ıi]k)\s\d{4}", re.I)
 
 
@@ -142,44 +166,61 @@ def icerik_ayikla(metin):
             alinti.append(c[:300])
         if len(alinti) >= 6:
             break
-    out = {"surum": 2, "kurum": kurum, "sayi": sayi.group(1) if sayi else None, "yururluk": yururluk, "alinti": alinti,
+    out = {"surum": 3, "kurum": kurum, "sayi": sayi.group(1) if sayi else None, "yururluk": yururluk, "alinti": alinti,
            "metin_uzunluk": len(duz)}
     if not kurum and not alinti:
         out["ornek_bas"] = duz[:300]                                    # ayristirma teshisi icin (resmi metin, kisa)
     return out
 
 
+def yeniden_oku(ob):
+    """Onbellek kaydi yeniden okunmali mi? surum<2 ayristirma ya da (178c) metinsiz PDF'in OCR'siz kaydi."""
+    if not ob:
+        return True
+    if ob.get("durum") == 200 and ob.get("surum", 1) < 2:
+        return True
+    return ob.get("durum") in (200, "METIN_YOK") and ob.get("tarama") and not ob.get("ocr") and ob.get("surum", 1) < 3
+
+
 def icerik_oku(gunler, onbellek, bugun, simdi):
-    """Ilan bolumu disindaki basliklarin metnini okur (onbellekte yoksa). Okuma sayisini dondurur."""
-    n, bas = 0, time.monotonic()
-    for g in gunler:
-        for o in g["ogeler"]:
-            ob = onbellek.get(o["link"])
-            if (ob and not (ob.get("durum") == 200 and ob.get("surum", 1) < 2)) or n >= ICERIK_LIMIT or time.monotonic() - bas > ICERIK_SURE:
-                continue
-            if re.search(r"[İI]LAN", o.get("bolum") or "", re.I):
-                continue
-            if not izinli(o["link"]):                                  # gecici olabilir (07:32 robots okunamadi): onbellege yazilmaz
-                continue
-            try:
-                kod, _, tur, govde = getir(o["link"])
-                if o["link"].lower().endswith(".pdf") or "pdf" in (tur or "").lower():
-                    metin = pdf_metin(govde)
-                else:
-                    ham = govde.decode("cp1254", "replace") if b"windows-1254" in govde[:3000].lower() else govde.decode("utf-8", "replace")
-                    metin = duz_metin(ham)
-                k = {"gun": g["gun"], "durum": kod if metin.strip() else "METIN_YOK", "okuma_utc": simdi.strftime("%Y-%m-%dT%H:%M"),
-                     **icerik_ayikla(metin)}
-            except urllib.error.HTTPError as e:
-                k = {"gun": g["gun"], "durum": e.code}
-            except Exception as e:                                     # noqa: BLE001
-                k = {"gun": g["gun"], "durum": "HATA", "hata": f"{type(e).__name__}: {str(e)[:120]}"}
-            n += 1
-            if k["durum"] in (200, 404, 410, "METIN_YOK"):              # kalici sonuclar onbellege; HATA/5xx sonraki calismada yeniden
-                onbellek[o["link"]] = k
+    """Ilan bolumu disindaki basliklarin metnini okur (onbellekte yoksa). Okuma sayisini dondurur.
+    178c: once basligi ONEMLI olanlar (yeni gunden eskiye), sonra digerleri; taranmis PDF'te OCR (yalniz baslik-onemli)."""
+    n, n_ocr, bas = 0, 0, time.monotonic()
+    sira = [(g, o) for g in gunler for o in g["ogeler"]]
+    sira.sort(key=lambda go: 0 if onemli_mi(go[1]["baslik"]) else 1)  # stabil: gun sirasi korunur
+    for g, o in sira:
+        if not yeniden_oku(onbellek.get(o["link"])) or n >= ICERIK_LIMIT or time.monotonic() - bas > ICERIK_SURE:
+            continue
+        if re.search(r"[İI]LAN", o.get("bolum") or "", re.I) or "ilanlar" in o["link"]:
+            continue
+        if not izinli(o["link"]):                                      # gecici olabilir (07:32 robots okunamadi): onbellege yazilmaz
+            continue
+        try:
+            kod, _, tur, govde = getir(o["link"])
+            ek = {}
+            if o["link"].lower().endswith(".pdf") or "pdf" in (tur or "").lower():
+                metin = pdf_metin(govde)
+                if harf_sayisi(metin) < 80:
+                    ek["tarama"] = True
+                    if onemli_mi(o["baslik"]) and n_ocr < OCR_LIMIT:
+                        metin = ocr_metin(govde)
+                        n_ocr += 1
+                        ek["ocr"] = harf_sayisi(metin) >= 80
             else:
-                o["_gecici"] = k
-            time.sleep(1)
+                ham = govde.decode("cp1254", "replace") if b"windows-1254" in govde[:3000].lower() else govde.decode("utf-8", "replace")
+                metin = duz_metin(ham)
+            k = {"gun": g["gun"], "durum": kod if harf_sayisi(metin) >= 80 else "METIN_YOK", "okuma_utc": simdi.strftime("%Y-%m-%dT%H:%M"),
+                 **icerik_ayikla(metin), **ek, "surum": 3}
+        except urllib.error.HTTPError as e:
+            k = {"gun": g["gun"], "durum": e.code}
+        except Exception as e:                                         # noqa: BLE001
+            k = {"gun": g["gun"], "durum": "HATA", "hata": f"{type(e).__name__}: {str(e)[:120]}"}
+        n += 1
+        if k["durum"] in (200, 404, 410, "METIN_YOK"):                  # kalici sonuclar onbellege; HATA/5xx sonraki calismada yeniden
+            onbellek[o["link"]] = k
+        else:
+            o["_gecici"] = k
+        time.sleep(0.5)
     sinir = (bugun - dt.timedelta(days=30)).isoformat()
     for l in [l for l, v in onbellek.items() if (v.get("gun") or "") < sinir]:
         del onbellek[l]
@@ -259,7 +300,7 @@ def main():
             ic = onbellek.get(o["link"]) or o.pop("_gecici", None) or {}
             o["kurum"] = ic.get("kurum")
             o["onemli"] = onemli_mi(o["baslik"], ic.get("kurum"))
-            o["icerik"] = ({"yururluk": ic.get("yururluk"), "alinti": ic.get("alinti") or [], "durum": ic.get("durum")}
+            o["icerik"] = ({"yururluk": ic.get("yururluk"), "alinti": ic.get("alinti") or [], "durum": ic.get("durum"), "ocr": ic.get("ocr")}
                            if o["onemli"] and ic else None)
             if ic.get("sayi"):
                 sayilar.append(ic["sayi"])
@@ -295,6 +336,8 @@ def main():
                 L.append(f"  - (metin okunamadi: {ic.get('durum') or 'henuz okunmadi'}; baglantiyi acin)")
             elif not ic.get("yururluk") and not ic.get("alinti"):
                 L.append("  - (metin okundu, alinti cikarilamadi; baglantiyi acin)")
+            if ic.get("ocr"):
+                L.append("  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)")
         L.append("")
     hata = [d for d in durum if d.get("durum") not in (200, 404)]
     if hata:
