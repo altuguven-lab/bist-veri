@@ -1,0 +1,15 @@
+# Yatirilabilir stratejik referans (salt olcum; tavsiye degildir)
+
+Uretim 2026-12-18T06:13 UTC. Hisse araci: **ZPX30** (Ziraat Portfoy BIST 30 Endeksi Hisse Senedi Yogun BYF; veri ZPX30.IS). Likidite araci: **ZTLRK** (Ziraat Portfoy BIST TLREFK Endeksi Katilim (TL) BYF; veri ZTLRK.IS).
+
+Referans portfoy: w = 0.226 hisse araci + 0.774 likidite araci, ayin ilk islem gunu dengeleme, tek yon maliyet %0.125. **w, 2x2 deneyinin payidir; stratejik agirlik degildir** (vade, likidite ihtiyaci ve kabul edilebilir dusus ile ayrica belirlenecek).
+
+| Donem | Seans | Hisse araci % | XU030 % | Takip farki | Likidite brut % | Likidite net (senaryo) % | Model nakit % | Likidite net - model nakit | Referans brut % | Referans net (senaryo) % |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Ileri (baslangic) | - | veri yok | | | | | | | | |
+| Portfoy kiyasi ileri donemi (bilgi) | - | veri yok | | | | | | | | |
+
+Stopaj: hisse araci %0 (◐ hisse senedi yogun fon - bireyselde %0 kabul edildi; Resmi Gazete ile teyit edilmedi); likidite araci %17.5 (✖ teyit edilmedi: borsa yatirim fonu (hisse yogun olmayan) icin bireysel stopaj orani; para piyasasi fonu varsayimi (%17,5) senaryo olarak kullanildi. Net satiri bu varsayima baglidir.). Net satirlari bu varsayimlara baglidir; vergi danismanligi degildir.
+Model nakit: portfoy kiyasinin nakit serisi (TCMB politika faizi, takvim gunu / 365). Likidite araci ile farki, model nakdin gercekte erisilebilir olup olmadigini gosterir. Gunluk kayit: gunluk.csv (yalniz ekleme).
+
+Gozlem amaclidir, tavsiye degildir.
