@@ -41,3 +41,25 @@ def test_md_yetersiz_ve_veri_ozeti():
               "donemler": {"Ileri": {"yetersiz": "1 ortak gun (en az 2 gerekir)"}}, "hata": None,
               "veri_ozet": {"hisse": {"satir": 1}, "ortak": 1}}, cfg)
     assert "1 ortak gun" in m and "Veri ozeti" in m
+
+
+def test_gunluk_birikir_ve_donem_ondan(monkeypatch, tmp_path):
+    """Yahoo yalniz son gunu veriyor: her kosu 1 satir; donem biriken gunluk.csv'den hesaplanir."""
+    monkeypatch.setattr(Y, "KOK", str(tmp_path))
+    gunler = ["2026-12-18", "2026-12-21", "2026-12-22"]
+    for i, g in enumerate(gunler):
+        idx = pd.DatetimeIndex([g])
+
+        def cek(adaylar, bas, _i=i, _idx=idx):
+            if adaylar[0].startswith("ZPX30"):
+                return pd.Series([200.0 + _i], index=_idx), "ZPX30.IS"
+            if adaylar[0].startswith("ZTLRK"):
+                return pd.Series([1500.0 + _i], index=_idx), "ZTLRK.IS"
+            return None, "yok"
+        monkeypatch.setattr(Y, "cek", cek)
+        Y.main()
+    import json
+    s = json.load(open(tmp_path / "sonuc.json", encoding="utf-8"))
+    d = s["donemler"]["Ileri (gunluk kayit)"]
+    assert d["seans"] == 2 and d["hisse_araci_pct"] == 1.0 and "olculemez" in s["donemler"]["Portfoy kiyasi ileri donemi (bilgi)"]["yetersiz"]
+    assert len(pd.read_csv(tmp_path / "gunluk.csv")) == 3

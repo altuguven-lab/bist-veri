@@ -139,14 +139,20 @@ def main():
                           f"{cfg['likidite']['kod']}_kapanis": l.round(4).values, "hisse_sembol": sh, "likidite_sembol": sl,
                           "kayit_utc": simdi})
         sonuc["gunluk_eklenen"] = gunluk_ekle(f"{KOK}/gunluk.csv", g[g["tarih"] >= cfg["baslangic"]])
+    # 18.12 (paket173): Yahoo bu iki BYF icin GECMIS VERMIYOR (18.12 kosusu: ikisi de yalniz son gun, 1 satir). Donem hesabi bu yuzden
+    # her aksam biriken gunluk.csv'den yapilir; gecmis donem (portfoy kiyasi 03.12'den) olculemez ve raporda boyle yazilir.
+    if os.path.exists(f"{KOK}/gunluk.csv"):
+        g = pd.read_csv(f"{KOK}/gunluk.csv", dtype=str)
+        idx = pd.to_datetime(g["tarih"])
+        h = pd.Series(g[f"{cfg['hisse']['kod']}_kapanis"].astype(float).values, index=idx)
+        l = pd.Series(g[f"{cfg['likidite']['kod']}_kapanis"].astype(float).values, index=idx)
         kararlar = json.load(open("data/tcmb_ppk.json", encoding="utf-8"))["kararlar"]
-        gf = pk.gun_faiz(ortak, pk.faiz_serisi(ortak, kararlar))
-        for ad, b in (("Ileri (baslangic)", cfg["baslangic"]), ("Portfoy kiyasi ileri donemi (bilgi)", kt)):
-            if not b:
-                continue
-            m = ortak >= pd.Timestamp(b)
-            sonuc["donemler"][ad] = (donem(h[m], l[m], xu, gf[m], cfg["w_bilgi"], cfg["tek_yon_maliyet"], cfg["likidite"]["stopaj"])
-                                     if m.sum() >= 2 else {"yetersiz": f"{int(m.sum())} ortak gun (en az 2 gerekir)"})
+        gf = pk.gun_faiz(idx, pk.faiz_serisi(idx, kararlar))
+        sonuc["donemler"]["Ileri (gunluk kayit)"] = (donem(h, l, xu, gf, cfg["w_bilgi"], cfg["tek_yon_maliyet"], cfg["likidite"]["stopaj"])
+                                                     if len(h) >= 2 else {"yetersiz": f"{len(h)} kayitli gun (en az 2 gerekir)"})
+    else:
+        sonuc["donemler"]["Ileri (gunluk kayit)"] = {"yetersiz": "henuz kayit yok (ilk kapanis bu aksam)"}
+    sonuc["donemler"]["Portfoy kiyasi ileri donemi (bilgi)"] = {"yetersiz": "olculemez: Yahoo bu BYF'ler icin gecmis fiyat vermiyor"}
     json.dump(sonuc, open(f"{KOK}/sonuc.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     open(f"{KOK}/sonuc.md", "w", encoding="utf-8").write(md(sonuc, cfg))
     print("Yatirilabilir referans:", json.dumps({k: sonuc[k] for k in ("sembol", "hata")}, ensure_ascii=False))
