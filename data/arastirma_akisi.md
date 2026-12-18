@@ -8,7 +8,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 37 |
-| haber | OK | 50 |
+| haber | OK | 49 |
 | kurum_yayin_sayfalari | OK | 46 |
 | kuresel_gorunum | OK | 19 |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
@@ -111,6 +111,8 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
+- 2026-12-18 **Fitch**: [Fitch Ratings, Türkiye için 2027 kredi notu takvimini açıkladı: Gözler 3 tarihte - CNBC-e](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQWQxOFFlV2g4azk3dmZxcEY3Y0taX1lmOHZjMkxMcEE1V0QxYXNqS1psZDZsdTIxVmJKQ1N5S3VuUDM5Q0hYZDVqRDlfc2RXV1JZbTVvZzJoSFhtM2ltTFFjME5EbkJrYkxlc3pJbnNhTFlrTWtFYVc4cnBjc2o0UjFwSmFIbFRjWkt0ek42NHZXTnVjQ2JLNW16ZWdyU0tRLUxWeXdNdnZBRzVfREJ5Y2l6OVc2TjA?oc=5)
+- 2026-12-17 **HSBC**: [Fon krizi HSBC’nin Türkiye hesabını değiştirdi: Dolar 62 liraya çıkacak - TR724](https://news.google.com/rss/articles/CBMilwFBVV95cUxPeXQ5QmFobVNibGQ0QXlFQ0pnc2p1eVY2aXBFVHBJcXh2czFFT2taY3NFSVk5ZTVSWExHOHdNUW9zcDZadHNmNlpkUHlMVkw3aFp1dmo2MjZRM09DSzFHZGRMdEdIM2RYUVl0U2RWQm90aC1BLWQzWmxham0wSkd3Tk5RVldmZTVTUk5xbEpDVGFIVWdoUzZZ?oc=5)
 - 2026-12-17 **ING**: [ING’den Türkiye’nin Avrupa ödeme sistemine katılması çağrısı - Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE40U1RvQXRuYW4yVGVFVVZwRlJHX3g3SklsVGxOWHV2WkdOUUxuYWNYQXV0TTJTeWFQcUUw?oc=5)
 - 2026-12-17 **S&P Global**: [S&P'den Türkiye için 2027 yılı kredi notu takvimi - 24 Saat Gazetesi](https://news.google.com/rss/articles/CBMihAFBVV95cUxQbUxfSTlwcE0tVFMyeU1OcGVlc1ZOQmh4MUJFLTctbmd3NHNMOUI4M3RCd3VSNmpOUFl2am16SDltaERSRG9OSy1oVU5NU195eHlNMk5xRG0xMXZ2NkFCTzFBNWtqcnZiZXVRSWRacjRHa3pGRUxaaGdWb0I4SFZiVG5XT3A?oc=5)
 - 2026-12-17 **HSBC**: [HSBC, Türkiye tahminlerini güncelledi: 2027 yıl sonu dolar beklentisi 62 TL - Paratic Haber](https://news.google.com/rss/articles/CBMimgFBVV95cUxPcjF1bDkwbkNJNWlqUmRiclhGemNONzEwUE1mU0dwR09KTWxueHAwYVRhenJJLTUtR216Wk5sc2VtMjhhUFk5anR4dFN1bUc0eXdvMHphMWpwUmtHWWU4akJZeW5LNEVhUTZROTBUcXpoRGJoUWNtY1ZNbVROMW02MS16TUI3WEwwekE0emVjX1FKUVNHckhiNUZB?oc=5)
@@ -134,8 +136,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-15 **S&P Global**: [S&P'den Türkiye'deki şirketler için borçluluk ve finansman maliyeti uyarısı - 24 Saat Gazetesi](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRERiNWtFRHViN0J4azNhZ0N0clpOVXZhTDNnX0h5aXF4bmR5RGgyYlpHZFlsb3NQQklPUDZnNG9jdFhTODBKMzhvRnBnUmVzZ0MyTTU5V2h1YXo2dFVVTEJXRWl6MkhHQjVPcWZSWEpuakRuUUczRDJ2SUNhVkR2S3p0dEgxanB2b19lVFlxczY1VEZmVEctNnc1dmxydnQ0Zm40c1lB?oc=5)
 - 2026-12-15 **S&P Global**: [S&P'nin Türkiye raporu açıklandı: Şirketleri 2027'de hangi riskler bekliyor? haberi - Finans Gündem](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNk1TUzA3ajd4T2Rma0FZMGJINDl2N3NFdDAzQmt5VWhpTm9qRDJXSlVOOWU4elhnU1RLekVLalFmODRJdF9LWHZCQ0RQUC1BYUQ3X2ppZEFhWlJ4eHRNdHBIc0c4TGJQeHN4QjhjQmlWTXN1eVBJTHQ3WWZRMlNfWHhybV9zVVgySUVQYTFRbUpRYklDMHZscC04MjNvaUN5VllqSEJSSEpTY1p0c2JrNUdTWkJZY1RF?oc=5)
 - 2026-12-15 **Citi**: [Citi'nin 2027 Türkiye stratejisi değişti: Türk lirası ve faiz için yeni senaryo - CNBC-e](https://news.google.com/rss/articles/CBMitgFBVV95cUxOSEI2ejhxanVMYWc5LTNaXzdBV3dzeE94VEh2N2ZLLTZ3MmQ1amE3Z3V6VXNrc0wwUmxENjgyWkxIVTJoOUNxbnVaOEZXWE5teGI0MlNQWXdHWUxwRi1fb0l2eS1DcEVmT1lmWnRGQ1IwOW1MWVJnSVFxX093dndVZUpxcmZkZTZjZXZ0WjBfRmZyV29SdkZacllZU3pWaFFzNFp6YUpOQXlvM2g5cTN3ZktyY0p1Zw?oc=5)
-- 2026-12-15 **S&P Global**: [S&P’den Türk şirketlerine 2027 uyarısı: Borç ve faiz baskısı sürecek! - Haberiniz](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRFcwOE5MWFNpUGotNC1yUVFNUmsxVndrQS1nU3pVX1JyZE5BcWttb3V2dFRQTmY0YzdNbTkyTGRnMUF2SU10a29OX1BmX05BMXc2MlBNbTZ0RTFJcVlOd3F0TDQtZXlGSFdLRmJraG1QdnlGT0NCSmRiMk1TYzFzWlllTVpKMDNvQmFXbHpDenl0TUJk?oc=5)
-- 2026-12-15 **S&P Global**: [S&P’den Türk şirketleri için 2027 uyarısı: Derecelendirilenlerin yüzde 31’i negatif görünümde - 12punto](https://news.google.com/rss/articles/CBMixgFBVV95cUxPZnNtdXdad1FfbW1RdjdVRWtuNjNZYUJEMG41NTNSWlRVa0hQQ1NURGdyRDNrVWQwNmVYZGhqUFVXczVvdWV2MHlreDBCck9RbnNTUGw5LXA4V2dBVEtTTlNqaXBud0RaaTJoOWw1M05aWWtRNTd3TElJWVpJT0dKcmhrRkpLd081RWxONFIyU0lQR3NKZmxXVXItSEVmZ21HZDFGVV80b01VTXV3bTg4UDhPTkJ2SWpMMHdUcWdHYlFMWnk3N3c?oc=5)
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
@@ -144,6 +144,8 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Küresel kurum görünümleri ve yayınları (son 14 gün; haber ◐, kurum sayfası ✅)
 
+- 2026-12-18 **ING**: [Czech Republic Poland 18 December CEE & CCA week ahead: Polish industrial output and Czech confidence figures A look ahead at the key economic events across CEE and CCA over the next two weeks](https://think.ing.com/articles/cee-cca-week-ahead-polish-industrial-output-and-czech-confidence-figures/)
+- 2026-12-18 **HSBC**: [HSBC's 2027 Crypto Outlook: The Banks Have Finally Discovered That Money Should Move on Weekends - The Dark Side Of The Boom](https://news.google.com/rss/articles/CBMihgFBVV95cUxNVEdWb2NFNzdoaHRyNXJFMjk5UW14M3JmSTg1YlVzT2pmWGJ5eUhKblhYLW9XVGRhaXlGbXRlV2dZMFdabnFJbEFyNVk4dVowd1BvZkMtZXByX0VrNTdMT29KWGtXVHFhTm1rbV8xUG5DVTEyMmRRSGV4UzRpbGNaT3ZuN3hTZw?oc=5)
 - 2026-12-18 **ING**: [FX 18 December FX Daily: Hawkish BoJ hike gives yen a chance A 25bp hike has provided a little support to the yen](https://think.ing.com/articles/fx-daily-hawkish-boj-hike-gives-yen-a-chance/)
 - 2026-12-17 **ING**: [Rates Spark 17 December Rates Spark: Ending on a high As 2026 comes to the end we wish all well and make some parting shots on US curve dynamics](https://think.ing.com/articles/rates-spark-ending-on-a-high/)
 - 2026-12-17 **Goldman Sachs**: [Goldman Sachs 2027 Outlook Looks Past AI for Income, Growth - ETF Database](https://news.google.com/rss/articles/CBMigwFBVV95cUxQN203MmNNM1ZTZFZHNUVyUVE1Y3FZbG9OODF1OExYNUhSOUFPUUJjdXhJM0habEJETmdyTzdNb1Y1d091RmpqM09HeUQ4aHJVVGp0Rzh5RTNHTEhCaXVjaUxLOFJGQXBHZ2VGVkJteXhydzlKMGVzanN4aE9BOG9lUmtjUQ?oc=5)
@@ -162,8 +164,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-16 **ING**: [Real Estate, Housing & Construction The Netherlands 16 December Dutch housing market in 2027: less tight, house prices broadly stable ING Research expects house prices in the Netherlands to be around ](https://think.ing.com/articles/dutch-housing-market-2027-less-tight-house-prices-stable/)
 - 2026-12-16 **ING**: [The Netherlands 16 December Dutch growth set to remain modest in 2027 despite budget reprieve Recent data suggests that Dutch GDP continues to grow, but at a moderate pace](https://think.ing.com/articles/dutch-growth-set-to-remain-modest-despite-budget-reprieve/)
 - 2026-12-16 **ING**: [Healthcare 16 December What’s on the Christmas menu in the age of weight loss drugs? Weight loss drugs could change the Christmas menu significantly](https://think.ing.com/articles/whats-on-the-christmas-menu-in-the-age-of-weight-loss-drugs/)
-- 2026-12-16 **ING**: [Commodities daily 16 December The Commodities Feed: Oil under pressure as Persian Gulf supply recovers Oil struggles as supply concerns ease](https://think.ing.com/articles/the-commodities-feed-lme-aluminium-inventories-rise-as-tightness-eases/)
-- 2026-12-16 **ING**: [16 December FX Daily: Currency weakness to enter policy equation We expect a hawkish hold by Sweden's Riksbank today](https://think.ing.com/articles/fx-daily-currency-weakness-to-enter-policy-equation/)
 
 ## Yabancı aracı kurum takas haberleri (son 7 gün, ◐; araştırma değil, işlem akışı)
 
