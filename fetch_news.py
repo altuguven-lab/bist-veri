@@ -75,6 +75,12 @@ KAYNAKLAR = [
                       "https://www.dunya.com/rss?dunya",
                       google_news_rss("dunya.com ekonomi when:7d")], 1),
     ("Foreks",       google_news_rss("site:foreks.com borsa"), 1),
+    # 18.12.2026 (paket174): Google News ve Dunya robots.txt geregi kapandi (17.12). Yerine robots.txt'i izin veren ve yapay zeka
+    # botlarini engellemeyen yayincilarin KENDI RSS adresleri (18.12'de robots.txt ve besleme WebFetch ile kontrol edildi).
+    # Degerlendirilip EKLENMEYEN: NTV (robots.txt ClaudeBot/GPTBot vb. tum siteyi yasakliyor), Bigpara (ayni), Ekonomim (kendi RSS'i yok).
+    ("Haberturk Ekonomi", "https://www.haberturk.com/rss/ekonomi.xml", 2),
+    ("TRT Haber Ekonomi", "https://www.trthaber.com/ekonomi_articles.rss", 2),
+    ("TRT Haber Dunya",   "https://www.trthaber.com/dunya_articles.rss", 0),   # jeopolitik baglam (Makro-Jeopolitik yerine)
     # MAKRO/KURESEL (27.07 eki): sembole bagli olmayan genel baglam - Asya
     # borsalari, jeopolitik (Iran-ABD, Hurmuz), Fed/TCMB genel - THYAO gibi
     # sembol-disi hareketlerin ardindaki haberi yakalamak icin. taban=0:
@@ -137,11 +143,23 @@ def temizle(metin):
     return re.sub(r"<[^>]+>", "", metin).strip()
 
 
+def katla(metin):
+    """Turkce harfleri ASCII'ye katlar ve kucuk harfe cevirir (İ/I/ı -> i, ş -> s ...)."""
+    t = (metin or "").replace("İ", "i").replace("I", "i")
+    return t.lower().translate(str.maketrans("çğıöşüâî", "cgiosuai"))
+
+
 def puanla(baslik, taban):
     """Basligi evren sembolleri + makro kelimelere gore puanlar,
     (puan, etiketlenen_semboller) doner."""
     b = baslik.lower()
     semboller = [s for s in BIST_SEMBOLLER if s.lower() in b]
+    # 18.12 (paket174): dogrudan RSS basliklari kod yerine sirket adini yazar ("Türk Hava Yolları"); ad, Turkce harfler katlanarak
+    # kelime siniriyla aranir (BIM -> "bim" yalniz tek kelime olarak).
+    bk = katla(baslik)
+    for kod, ad in SIRKET_ADLARI.items():
+        if kod in BIST_SEMBOLLER and kod not in semboller and re.search(r"\b" + re.escape(katla(ad)) + r"\b", bk):
+            semboller.append(kod)
     puan = taban + 2 * len(semboller)
     if any(k in b for k in MAKRO_KELIMELER):
         puan += 2
