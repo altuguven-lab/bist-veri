@@ -1,7 +1,7 @@
 {
- "uretim_utc": "2026-12-17T21:11:01.073076+00:00",
- "karne_uretim_utc": "2026-12-17T20:47:56.175684+00:00",
- "suzgec_tarih": "2026-12-17",
+ "uretim_utc": "2026-12-18T16:43:38.520871+00:00",
+ "karne_uretim_utc": "2026-12-18T16:42:44.459639+00:00",
+ "suzgec_tarih": "2026-12-18",
  "p2_hukum": {
   "P2a": "BEKLIYOR",
   "P2b": "BEKLIYOR",
@@ -43,9 +43,9 @@
    "aksiyon_karar_kosulu": null,
    "hukum": "ADAY",
    "yon": "ASAGI",
-   "olay": 190,
-   "net_T3": 0.02,
-   "t_kume": 0.09,
+   "olay": 208,
+   "net_T3": 0.058,
+   "t_kume": 0.28,
    "aciklama": "isaret dogru, anlamli degil (karne ADAY)"
   },
   "P2_ADAY": {
@@ -53,9 +53,9 @@
    "aksiyon_karar_kosulu": null,
    "hukum": "KENAR_YOK",
    "yon": "YUKARI",
-   "olay": 169,
-   "net_T3": -0.308,
-   "t_kume": -0.88,
+   "olay": 178,
+   "net_T3": -0.295,
+   "t_kume": -0.87,
    "aciklama": "islem sinyali sayilmaz (karnede kenar kaniti yok)"
   },
   "P2_DIP_DONUS": {
@@ -73,9 +73,9 @@
    "aksiyon_karar_kosulu": null,
    "hukum": "TERS",
    "yon": "YUKARI",
-   "olay": 388,
-   "net_T3": -0.62,
-   "t_kume": -3.69,
+   "olay": 407,
+   "net_T3": -0.625,
+   "t_kume": -3.9,
    "aciklama": "islem sinyali sayilmaz (karnede kenar kaniti yok)"
   },
   "P3_RADAR": {
@@ -83,9 +83,9 @@
    "aksiyon_karar_kosulu": null,
    "hukum": "KENAR_YOK",
    "yon": "YUKARI",
-   "olay": 318,
-   "net_T3": -0.483,
-   "t_kume": -2.34,
+   "olay": 329,
+   "net_T3": -0.487,
+   "t_kume": -2.4,
    "aciklama": "islem sinyali sayilmaz (karnede kenar kaniti yok)"
   },
   "P3_SKOR_AL": {
@@ -93,9 +93,9 @@
    "aksiyon_karar_kosulu": null,
    "hukum": "KENAR_YOK",
    "yon": "YUKARI",
-   "olay": 404,
-   "net_T3": -0.648,
-   "t_kume": -2.4,
+   "olay": 410,
+   "net_T3": -0.647,
+   "t_kume": -2.42,
    "aciklama": "islem sinyali sayilmaz (karnede kenar kaniti yok)"
   },
   "P4_HAZIRLIK": {
@@ -103,9 +103,9 @@
    "aksiyon_karar_kosulu": null,
    "hukum": "KENAR_YOK",
    "yon": "YUKARI",
-   "olay": 790,
-   "net_T3": -0.41,
-   "t_kume": -3.33,
+   "olay": 811,
+   "net_T3": -0.409,
+   "t_kume": -3.43,
    "aciklama": "islem sinyali sayilmaz (karnede kenar kaniti yok)"
   },
   "POZ_AZALT": {
@@ -123,9 +123,9 @@
    "aksiyon_karar_kosulu": null,
    "hukum": "KENAR_YOK",
    "yon": "YUKARI",
-   "olay": 638,
-   "net_T3": -0.279,
-   "t_kume": -1.85,
+   "olay": 639,
+   "net_T3": -0.266,
+   "t_kume": -1.81,
    "aciklama": "islem sinyali sayilmaz (karnede kenar kaniti yok)"
   },
   "STOP_KIRILDI": {
@@ -143,9 +143,9 @@
    "aksiyon_karar_kosulu": null,
    "hukum": "KENAR_YOK",
    "yon": "YUKARI",
-   "olay": 50,
-   "net_T3": -0.378,
-   "t_kume": -0.89,
+   "olay": 54,
+   "net_T3": -0.366,
+   "t_kume": -0.97,
    "aciklama": "islem sinyali sayilmaz (karnede kenar kaniti yok)"
   }
  },
@@ -340,10 +340,10 @@
    "net_T3_suzgecli": -2.056
   },
   "P3_SKOR_AL": {
-   "olay": 384,
+   "olay": 389,
    "cikarilan": 7,
-   "net_T3_tum": -0.648,
-   "net_T3_suzgecli": -0.687
+   "net_T3_tum": -0.647,
+   "net_T3_suzgecli": -0.685
   },
   "STOP_KIRILDI": {
    "olay": 3,
@@ -358,28 +358,28 @@
    "net_T3_suzgecli": 0.716
   },
   "P2_ADAY": {
-   "olay": 159,
+   "olay": 163,
    "cikarilan": 4,
-   "net_T3_tum": -0.308,
-   "net_T3_suzgecli": -0.378
+   "net_T3_tum": -0.295,
+   "net_T3_suzgecli": -0.363
   },
   "P3_RADAR": {
-   "olay": 303,
+   "olay": 308,
    "cikarilan": 5,
-   "net_T3_tum": -0.483,
-   "net_T3_suzgecli": -0.403
+   "net_T3_tum": -0.487,
+   "net_T3_suzgecli": -0.409
   },
   "SEKTOR_ROTASYONU": {
-   "olay": 592,
-   "cikarilan": 40,
-   "net_T3_tum": -0.279,
-   "net_T3_suzgecli": -0.214
+   "olay": 611,
+   "cikarilan": 41,
+   "net_T3_tum": -0.266,
+   "net_T3_suzgecli": -0.194
   },
   "P4_HAZIRLIK": {
-   "olay": 724,
-   "cikarilan": 9,
-   "net_T3_tum": -0.41,
-   "net_T3_suzgecli": -0.393
+   "olay": 746,
+   "cikarilan": 10,
+   "net_T3_tum": -0.409,
+   "net_T3_suzgecli": -0.387
   },
   "EKLEME_ADAYI": {
    "olay": 4,
@@ -388,22 +388,22 @@
    "net_T3_suzgecli": 1.149
   },
   "P3_HACIM_BEKLE": {
-   "olay": 337,
+   "olay": 354,
    "cikarilan": 8,
-   "net_T3_tum": -0.62,
-   "net_T3_suzgecli": -0.591
+   "net_T3_tum": -0.625,
+   "net_T3_suzgecli": -0.597
   },
   "IC_STOP": {
-   "olay": 161,
-   "cikarilan": 11,
-   "net_T3_tum": 0.02,
-   "net_T3_suzgecli": -0.037
+   "olay": 173,
+   "cikarilan": 12,
+   "net_T3_tum": 0.058,
+   "net_T3_suzgecli": -0.018
   },
   "TASIMA": {
-   "olay": 40,
+   "olay": 45,
    "cikarilan": 3,
-   "net_T3_tum": -0.378,
-   "net_T3_suzgecli": -0.332
+   "net_T3_tum": -0.366,
+   "net_T3_suzgecli": -0.324
   }
  },
  "not": "Gosterim kurali; karne hukmu ve Pine degismez. Gozlem amaclidir, tavsiye degildir."
