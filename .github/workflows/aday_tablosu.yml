@@ -31,4 +31,4 @@ jobs:
       - name: Yayinla
         env:
           YAYIN_AD: aday-tablosu-bot
-        run: bash yayinla.sh "Aday tablosu $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/aday_tablosu/gunluk data/aday_tablosu/sonuc.json data/aday_tablosu/sonuc.md data/aday_tablosu/deneme_kaydi.json data/aday_tablosu/yayin_zamani.json data/ardisik/ADAY_TABLOSU.jsonl data/ardisik/ADAY_TAKVIM.jsonl data/fta_kiyas data/aday_tablosu/bilgi.json data/aday_tablosu/bilgi.md
+        run: bash yayinla.sh "Aday tablosu $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/aday_tablosu/gunluk data/aday_tablosu/sonuc.json data/aday_tablosu/sonuc.md data/aday_tablosu/deneme_kaydi.json data/aday_tablosu/yayin_zamani.json data/ardisik/ADAY_TABLOSU.jsonl data/ardisik/ADAY_TAKVIM.jsonl data/fta_kiyas/sonuc.json data/fta_kiyas/sonuc.md data/fta_kiyas/resmi_hukum.json data/aday_tablosu/bilgi.json data/aday_tablosu/bilgi.md

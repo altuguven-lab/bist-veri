@@ -24,4 +24,4 @@ jobs:
       - name: Yayinla
         env:
           YAYIN_AD: yakalama-bot
-        run: bash yayinla.sh "Yakalama orani $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/yakalama/sonuc.json data/yakalama/sonuc.md
+        run: bash yayinla.sh "Yakalama orani $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/yakalama/sonuc.json data/yakalama/sonuc.md data/yakalama/durum_kaydi.json

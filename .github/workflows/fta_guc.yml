@@ -1,0 +1,25 @@
+# FTA SIFIR-ETKI VE GUC SIMULASYONU (18.12.2026, paket182; ON_KAYIT_FTA_EK1 madde 8). Elle tetiklenir; ilk resmi bakistan once.
+# Salt bilgi; esik degistirmez. Ayrintilar fta_guc.py basinda.
+name: FTA guc simulasyonu
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: fta-guc
+  cancel-in-progress: false
+jobs:
+  sim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install yfinance==0.2.66 pandas numpy PyYAML==6.0.2
+      - run: python fta_guc.py
+      - name: Yayinla
+        env:
+          YAYIN_AD: fta-guc-bot
+        run: bash yayinla.sh "FTA guc $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/fta_kiyas/guc.json data/fta_kiyas/guc.md
