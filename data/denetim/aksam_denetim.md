@@ -1,20 +1,21 @@
-# Akşam denetimi — 2026-12-18 (üretim 2026-12-18 19:57 TR)
+# Akşam denetimi — 2026-12-18 (üretim 2026-12-18 23:51 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
-## (a) Cloudflare zamanlı tetikleri: {'BEKLIYOR': 4, 'CALISIYOR': 1, 'EKSIK': 2, 'OK': 44}
+## (a) Cloudflare zamanlı tetikleri: {'EKSIK': 2, 'OK': 49}
 
 - 08:42 kap_ikincil_tetikle → KAP ikincil: **EKSIK**
 - 12:42 kap_ikincil_tetikle → KAP ikincil: **EKSIK**
-- 19:56 aksam_denetim_tetikle → Aksam Denetimi: **CALISIYOR** (in_progress, 19:57) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/50343751630)
 
-## (b) Başarısız çalışmalar (3)
+## (b) Başarısız çalışmalar (5)
 
+- 23:08 Arastirma Akisi (schedule): topla / Run actions/checkout@v4 [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/50378635976)
+- 22:59 Kurum Taramasi (schedule): tara / Run actions/checkout@v4 [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/50377084455)
 - 16:59 Testler (push): test / Testler (tests/ - pytest.ini) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/50310319177)
 - 15:45 Veri Arsivi Haber (repository_dispatch): arsiv / Commit [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/50297973369)
 - 10:32 TCMB Yayin Takibi (workflow_dispatch): topla / Topla [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/50248892067)
 
-Bilgi: schedule / workflow_run çalışmaları: Aday tablosu (schedule) 1, Aksam Denetimi (schedule) 1, Arastirma Akisi (schedule) 2, Açığa Satış Topla (schedule) 1, BIST Veri Guncelleme (schedule) 1, Bilanco Takvimi (schedule) 1, Gunluk Gozlem Cetveli (schedule) 1, H12 P4 Hacimli (schedule) 1, H16 Alarm Rejim (schedule) 1, H5 Alarm Filtresi (schedule) 1, H6 Golge Izleme (schedule) 1, Haber Akisi Guncelle (schedule) 3, KAP Bildirim Guncelle (schedule) 1, KAP Finansal Rapor Tarihleri (schedule) 2, KAP PDF Ozet (schedule) 1, KAP ikincil (schedule) 2, Konsensus Topla (schedule) 1, Kopru Nabiz (schedule) 1, Kopru Sessizlik Izleyici (schedule) 1, Kopru oz testi (schedule) 1, Kuresel Gosterge (schedule) 2, Kurum Taramasi (schedule) 2, Makro Guncel Durum (workflow_run) 3, Paket83 Olcum (schedule) 1, Paket83 Olcum (workflow_run) 1, Risk ve Saglik Paketi (schedule) 1, Sabah Veri Paketi (schedule) 1, Senaryo Esik Kontrolu (schedule) 1, TCMB EVDS Veri (schedule) 1, TCMB EVDS Veri (workflow_run) 1, TCMB Yayin Takibi (schedule) 2, TV Arsiv Birlestir (schedule) 2, VIOP Hisse Vadeli Özet (schedule) 1, Veri Arsivi Haber (schedule) 5, Yabanci Oran Arsiv (schedule) 1, Yakalama orani (schedule) 1
+Bilgi: schedule / workflow_run çalışmaları: Aday tablosu (schedule) 1, Aksam Denetimi (schedule) 2, Alarm Karnesi (schedule) 1, Arastirma Akisi (schedule) 3, Açığa Satış Topla (schedule) 2, BIST Resmi Veri (schedule) 1, BIST Veri Guncelleme (schedule) 2, Bilanco Takvimi (schedule) 1, Dusuk Teyit x Yuksek Hareket Gozlem (schedule) 1, Gunluk Gozlem Cetveli (schedule) 1, H12 P4 Hacimli (schedule) 1, H16 Alarm Rejim (schedule) 1, H5 Alarm Filtresi (schedule) 1, H6 Golge Izleme (schedule) 1, Haber Akisi Guncelle (schedule) 4, Hafta Kapanisi Paketi (schedule) 1, IP8 gunluk sinyal arsivi (schedule) 1, KAP Bildirim Guncelle (schedule) 1, KAP Finansal Rapor Tarihleri (schedule) 2, KAP PDF Ozet (schedule) 1, KAP ikincil (schedule) 3, Konsensus Topla (schedule) 1, Kopru Nabiz (schedule) 2, Kopru Sessizlik Izleyici (schedule) 3, Kopru oz testi (schedule) 1, Kuresel Gosterge (schedule) 3, Kurum Taramasi (schedule) 3, Likidite (schedule) 1, Makro Akim Reel (schedule) 1, Makro Guncel Durum (workflow_run) 4, Paket83 Olcum (schedule) 1, Paket83 Olcum (workflow_run) 2, Risk ve Saglik Paketi (schedule) 1, Rotasyon pano (schedule) 1, S1 yabanci (schedule) 1, SQZ Skoru (VIOP Sikisma Radari) (schedule) 1, Sabah Veri Paketi (schedule) 1, Seans Kapanisi Paketi (schedule) 1, Senaryo Esik Kontrolu (schedule) 1, TCMB EVDS Veri (schedule) 1, TCMB EVDS Veri (workflow_run) 2, TCMB Yayin Takibi (schedule) 3, TV Arsiv Birlestir (schedule) 3, VIOP Hisse Vadeli Özet (schedule) 2, Veri Arsivi Gunluk (schedule) 1, Veri Arsivi Haber (schedule) 7, Yabanci Oran Arsiv (schedule) 1, Yakalama orani (schedule) 1, Yatirilabilir referans (schedule) 1
 
 ## (c) Köprü ve alarmlar
 
