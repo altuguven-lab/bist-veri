@@ -50,11 +50,17 @@ jobs:
         run: |
           git fetch --quiet --deepen=400 origin main || true
           python3 tcmb_faiz_tablolari.py
+      - name: OCR araclari (Resmi Gazete taranmis PDF)
+        # 18.12 (paket178c): Cumhurbaskani Karari/TMSF karari PDF'lerinde metin katmani yok; tesseract (tur) + pdftoppm
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 4
+        run: sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-tur poppler-utils >/dev/null
       - name: Resmi Gazete fihristi
         # 18.12 (paket175): salt veri; hata TCMB yayin commit'ini engellemez
         if: always()
         continue-on-error: true
-        timeout-minutes: 8
+        timeout-minutes: 9
         run: python3 resmi_gazete.py
       - name: Commit
         if: always()
