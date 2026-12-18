@@ -11,7 +11,11 @@ def test_yeniden_oku_kurali():
     assert RG.yeniden_oku(None)
     assert RG.yeniden_oku({"durum": 200, "alinti": []})                                   # surum 1
     assert RG.yeniden_oku({"durum": 200, "surum": 2, "tarama": True})                     # OCR'siz taranmis PDF
-    assert not RG.yeniden_oku({"durum": 200, "surum": 3, "tarama": True, "ocr": False})   # 178c'de denendi
+    assert not RG.yeniden_oku({"durum": 200, "surum": 3, "tarama": True, "ocr": False})   # 178c'de denendi (htm baglami)
+    # 178d: eski surumlu PDF kaydi, yururluk yok, OCR yok -> yeniden (18.12 TMSF karari 'tarama' isaretsiz kalmisti)
+    assert RG.yeniden_oku({"durum": 200, "surum": 2, "alinti": []}, "https://x/20261218-12.pdf")
+    assert not RG.yeniden_oku({"durum": 200, "surum": 4, "alinti": []}, "https://x/20261218-12.pdf")
+    assert not RG.yeniden_oku({"durum": 200, "surum": 2, "yururluk": "MADDE 2- ...", "alinti": ["x"]}, "https://x/a.pdf")
     assert not RG.yeniden_oku({"durum": 200, "surum": 2, "alinti": ["x"]})
 
 
@@ -49,3 +53,19 @@ def test_ocr_gercek_tarama(tmp_path):
     y = tmp_path / "t.pdf"
     img.save(y, "PDF", resolution=200)
     assert "1.600.000" in RG.ocr_metin(y.read_bytes())
+
+
+def test_karma_pdf_ocrlanir(monkeypatch):
+    monkeypatch.setattr(RG, "izinli", lambda u: True)
+    monkeypatch.setattr(RG, "getir", lambda u: (200, u, "application/pdf", b"%PDF"))
+    monkeypatch.setattr(RG, "pdf_metin", lambda g: "CUMHURBAŞKANI KARARI Karar Sayısı: 12131 15 Aralık 2026 Cevdet YILMAZ "
+                                                   "CUMHURBAŞKANI V . 16 Aralık 2026 ÇARŞAMBA Resmî Gazete Sayı : 33462 " * 2)
+    monkeypatch.setattr(RG, "ocr_metin", lambda g: "MADDE 1- (1) Bazı mallara uygulanan vergi tutarı %25 oranında artırılmıştır. "
+                                                   "MADDE 2- (1) Bu Karar yayımı tarihinde yürürlüğe girer.")
+    monkeypatch.setattr(RG.time, "sleep", lambda s: None)
+    gun = [{"gun": "2026-12-16", "ogeler": [{"baslik": "–– Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarları Hakkında Karar",
+                                            "link": "https://x/20261216-1.pdf", "bolum": None}]}]
+    ob = {}
+    RG.icerik_oku(gun, ob, dt.date(2026, 12, 18), dt.datetime(2026, 12, 18, 12))
+    k = ob["https://x/20261216-1.pdf"]
+    assert k["ocr"] and k["yururluk"].startswith("MADDE 2-") and any("%25" in a for a in k["alinti"])

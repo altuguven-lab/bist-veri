@@ -166,20 +166,24 @@ def icerik_ayikla(metin):
             alinti.append(c[:300])
         if len(alinti) >= 6:
             break
-    out = {"surum": 3, "kurum": kurum, "sayi": sayi.group(1) if sayi else None, "yururluk": yururluk, "alinti": alinti,
+    out = {"surum": 4, "kurum": kurum, "sayi": sayi.group(1) if sayi else None, "yururluk": yururluk, "alinti": alinti,
            "metin_uzunluk": len(duz)}
     if not kurum and not alinti:
         out["ornek_bas"] = duz[:300]                                    # ayristirma teshisi icin (resmi metin, kisa)
     return out
 
 
-def yeniden_oku(ob):
-    """Onbellek kaydi yeniden okunmali mi? surum<2 ayristirma ya da (178c) metinsiz PDF'in OCR'siz kaydi."""
+def yeniden_oku(ob, link=""):
+    """Onbellek kaydi yeniden okunmali mi? surum<2 ayristirma; (178c) metinsiz PDF'in OCR'siz kaydi; (178d) metin katmani
+    yalniz baslik/imza tasiyan karma PDF (ornek 16.12 OTV karari: govde goruntu) ya da 'tarama' isareti olmayan eski PDF kaydi."""
     if not ob:
         return True
     if ob.get("durum") == 200 and ob.get("surum", 1) < 2:
         return True
-    return ob.get("durum") in (200, "METIN_YOK") and ob.get("tarama") and not ob.get("ocr") and ob.get("surum", 1) < 3
+    if ob.get("durum") in (200, "METIN_YOK") and ob.get("tarama") and not ob.get("ocr") and ob.get("surum", 1) < 3:
+        return True
+    return (link.lower().endswith(".pdf") and ob.get("durum") == 200 and not ob.get("ocr") and ob.get("surum", 1) < 4
+            and not ob.get("yururluk"))
 
 
 def icerik_oku(gunler, onbellek, bugun, simdi):
@@ -189,7 +193,7 @@ def icerik_oku(gunler, onbellek, bugun, simdi):
     sira = [(g, o) for g in gunler for o in g["ogeler"]]
     sira.sort(key=lambda go: 0 if onemli_mi(go[1]["baslik"]) else 1)  # stabil: gun sirasi korunur
     for g, o in sira:
-        if not yeniden_oku(onbellek.get(o["link"])) or n >= ICERIK_LIMIT or time.monotonic() - bas > ICERIK_SURE:
+        if not yeniden_oku(onbellek.get(o["link"]), o["link"]) or n >= ICERIK_LIMIT or time.monotonic() - bas > ICERIK_SURE:
             continue
         if re.search(r"[İI]LAN", o.get("bolum") or "", re.I) or "ilanlar" in o["link"]:
             continue
@@ -200,7 +204,7 @@ def icerik_oku(gunler, onbellek, bugun, simdi):
             ek = {}
             if o["link"].lower().endswith(".pdf") or "pdf" in (tur or "").lower():
                 metin = pdf_metin(govde)
-                if harf_sayisi(metin) < 80:
+                if harf_sayisi(metin) < 80 or not re.search(r"MADDE\s*\d", metin, re.I):   # 178d: karma PDF (govde goruntu)
                     ek["tarama"] = True
                     if onemli_mi(o["baslik"]) and n_ocr < OCR_LIMIT:
                         metin = ocr_metin(govde)
@@ -210,7 +214,7 @@ def icerik_oku(gunler, onbellek, bugun, simdi):
                 ham = govde.decode("cp1254", "replace") if b"windows-1254" in govde[:3000].lower() else govde.decode("utf-8", "replace")
                 metin = duz_metin(ham)
             k = {"gun": g["gun"], "durum": kod if harf_sayisi(metin) >= 80 else "METIN_YOK", "okuma_utc": simdi.strftime("%Y-%m-%dT%H:%M"),
-                 **icerik_ayikla(metin), **ek, "surum": 3}
+                 **icerik_ayikla(metin), **ek, "surum": 4}
         except urllib.error.HTTPError as e:
             k = {"gun": g["gun"], "durum": e.code}
         except Exception as e:                                         # noqa: BLE001
