@@ -25,7 +25,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install feedparser==6.0.11 playwright==1.63.0 && python -m playwright install --with-deps chromium
+      - run: pip install feedparser==6.0.11 playwright==1.63.0 pypdf==6.1.1 && python -m playwright install --with-deps chromium
       - name: Topla
         run: python tcmb_yayin.py
       # 01.12 (paket63): TUIK veri yayimlama takvimi (kesif + ayristirma). Brifing ortami tuik.gov.tr'ye ulasamiyor;
@@ -58,7 +58,7 @@ jobs:
         run: |
           git config user.name "tcmb-yayin-bot"
           git config user.email "actions@users.noreply.github.com"
-          for f in data/tcmb_yayin.json data/tcmb_yayin.md data/tcmb_yayin_ham data/tcmb_duyuru.json data/tcmb_ppk.json data/tuik_takvim.json data/tuik_ham data/tuik_bulten.json data/tuik_bulten.md data/tcmb_faiz_tablolari.json data/tcmb_faiz_ham data/resmi_gazete.json data/resmi_gazete.md data/arsiv/resmi_gazete; do if [ -e "$f" ]; then git add "$f"; fi; done
+          for f in data/tcmb_yayin.json data/tcmb_yayin.md data/tcmb_yayin_ham data/tcmb_duyuru.json data/tcmb_ppk.json data/tuik_takvim.json data/tuik_ham data/tuik_bulten.json data/tuik_bulten.md data/tcmb_faiz_tablolari.json data/tcmb_faiz_ham data/resmi_gazete.json data/resmi_gazete.md data/resmi_gazete_icerik.json data/arsiv/resmi_gazete; do if [ -e "$f" ]; then git add "$f"; fi; done
           git diff --staged --quiet && exit 0
           git commit -m "TCMB yayin $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
           for i in 1 2 3 4 5; do
