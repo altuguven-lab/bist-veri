@@ -45,8 +45,11 @@ jobs:
       - name: TCMB faiz tablolari
         if: always()
         continue-on-error: true
-        timeout-minutes: 6
-        run: python3 tcmb_faiz_tablolari.py
+        timeout-minutes: 8
+        # 18.12 (paket179): okuma basarisiz olursa son basarili deger git gecmisinden kurtarilir; sig klon derinlestirilir.
+        run: |
+          git fetch --quiet --deepen=400 origin main || true
+          python3 tcmb_faiz_tablolari.py
       - name: Resmi Gazete fihristi
         # 18.12 (paket175): salt veri; hata TCMB yayin commit'ini engellemez
         if: always()

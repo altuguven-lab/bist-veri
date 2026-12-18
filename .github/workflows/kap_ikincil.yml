@@ -5,6 +5,10 @@ on:
     - cron: "43 5 * * 1-5"           # 08:43 TSI (sabah brifinginden once)
     - cron: "43 9 * * 1-5"           # 12:43 TSI (ogle brifinginden once)
     - cron: "43 15 * * 1-5"          # 18:43 TSI (kapanis sonrasi)
+  # 18.12 (paket179): 18.12'de 08:43 ve 12:43 zamanli calismalari hic baslamadi (GitHub gunduz zamanlayici gecikmesi).
+  # Asil tetik artik Cloudflare kopru ZAMANLI tablosundaki "kap_ikincil_tetikle" (08:42, 12:42, 18:42 TR); schedule yedek.
+  repository_dispatch:
+    types: [kap_ikincil_tetikle]
   workflow_dispatch:
 permissions:
   contents: write
