@@ -7,20 +7,20 @@ Pine'a dokunmaz, alarm üretmez. Tavsiye değildir.
 
 | Sektör | Breadth şimdi | 5g önce | Sektör RS5 % | Durum | VİOP yeni long/short |
 |---|---|---|---|---|---|
-| BANKACILIK | 0.0 | 0.5 | -4.66 | DAGILIYOR | 1/2 (6 üye) |
-| HAVACILIK | 0.33 | 1.0 | -0.71 | DAGILIYOR | 1/0 (3 üye) |
-| SINAI | 0.33 | 0.33 | -2.11 | NORMAL | 2/0 (3 üye) |
-| ENERJI | 1.0 | 0.0 | 3.3 | YAYILIYOR | 1/0 (4 üye) |
-| OTOMOTIV | 1.0 | 0.33 | 3.36 | YAYILIYOR | 1/0 (2 üye) |
+| BANKACILIK | 0.33 | 0.0 | -2.49 | NORMAL | 2/2 (6 üye) |
+| HAVACILIK | 1.0 | 0.0 | 5.35 | YAYILIYOR | 2/1 (3 üye) |
+| SINAI | 0.33 | 0.67 | -2.77 | DAGILIYOR | 2/1 (3 üye) |
+| ENERJI | 0.25 | 0.25 | 0.12 | NORMAL | 2/0 (4 üye) |
+| OTOMOTIV | 0.67 | 0.33 | 1.3 | YAYILIYOR | 1/0 (2 üye) |
 
 Olay çalışması (yayılma başlangıcı sonrası sektörün XU100'e göreli getirisi − koşulsuz ortalama):
 
 | Test | n | Olay ort % | Taban % | Fark % | t | p | Verdikt |
 |---|---|---|---|---|---|---|---|
-| H1 t5_kesif | 86 | -0.326 | 0.133 | -0.44 | -1.27 | 0.2029 | KESIFSEL (verdikt yok) |
-| H1 t5_teyit | 13 | 1.219 | 0.133 | 1.094 | 0.87 | 0.3819 | ORNEK YETERSIZ |
-| H1 t10_kesif | 87 | 0.277 | 0.247 | 0.071 | 0.13 | 0.8962 | KESIFSEL (verdikt yok) |
-| H1 t10_teyit | 13 | 1.239 | 0.247 | 1.004 | 0.61 | 0.5417 | ORNEK YETERSIZ |
+| H1 t5_kesif | 86 | -0.326 | 0.134 | -0.44 | -1.27 | 0.2024 | KESIFSEL (verdikt yok) |
+| H1 t5_teyit | 13 | 1.219 | 0.134 | 1.092 | 0.87 | 0.3831 | ORNEK YETERSIZ |
+| H1 t10_kesif | 87 | 0.277 | 0.249 | 0.07 | 0.13 | 0.8976 | KESIFSEL (verdikt yok) |
+| H1 t10_teyit | 12 | 0.941 | 0.249 | 0.672 | 0.38 | 0.7018 | ORNEK YETERSIZ |
 
 ## H2 — Yenilik yoğunluğu (KAP)
 
