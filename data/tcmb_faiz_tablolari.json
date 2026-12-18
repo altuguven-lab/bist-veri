@@ -1,27 +1,339 @@
 {
- "uretim_utc": "2026-12-18T07:39:29.356064+00:00",
- "uretim_tr": "2026-12-18 10:39",
+ "uretim_utc": "2026-12-18T11:53:19.210273+00:00",
+ "uretim_tr": "2026-12-18 14:53",
  "kaynak": "tcmb.gov.tr faiz tablolari (birincil, Actions okumasi)",
  "sayfalar": {
   "bir_hafta_repo": {
    "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Merkez+Bankasi+Faiz+Oranlari/1+Hafta+Repo",
-   "durum": "HATA",
-   "hata": "robots.txt izin vermiyor ya da okunamadi"
+   "http": 200,
+   "yontem": "html",
+   "ozet": {
+    "basliklar": [
+     "Tarih",
+     "Borç Alma",
+     "Borç Verme"
+    ],
+    "satir_sayisi": 58,
+    "son": {
+     "tarih": "2026-10-23",
+     "borc_alma": null,
+     "borc_verme": 36.0,
+     "reeskont": null,
+     "avans": null,
+     "degerler": {
+      "Borç Alma": null,
+      "Borç Verme": 36.0
+     }
+    },
+    "son_satirlar": [
+     {
+      "tarih": "2026-10-23",
+      "borc_alma": null,
+      "borc_verme": 36.0,
+      "reeskont": null,
+      "avans": null,
+      "degerler": {
+       "Borç Alma": null,
+       "Borç Verme": 36.0
+      }
+     },
+     {
+      "tarih": "2026-01-23",
+      "borc_alma": null,
+      "borc_verme": 37.0,
+      "reeskont": null,
+      "avans": null,
+      "degerler": {
+       "Borç Alma": null,
+       "Borç Verme": 37.0
+      }
+     },
+     {
+      "tarih": "2025-12-12",
+      "borc_alma": null,
+      "borc_verme": 38.0,
+      "reeskont": null,
+      "avans": null,
+      "degerler": {
+       "Borç Alma": null,
+       "Borç Verme": 38.0
+      }
+     },
+     {
+      "tarih": "2025-10-24",
+      "borc_alma": null,
+      "borc_verme": 39.5,
+      "reeskont": null,
+      "avans": null,
+      "degerler": {
+       "Borç Alma": null,
+       "Borç Verme": 39.5
+      }
+     },
+     {
+      "tarih": "2025-09-12",
+      "borc_alma": null,
+      "borc_verme": 40.5,
+      "reeskont": null,
+      "avans": null,
+      "degerler": {
+       "Borç Alma": null,
+       "Borç Verme": 40.5
+      }
+     }
+    ]
+   },
+   "durum": "OK",
+   "uretim_utc": "2026-12-18T11:53:19.210273+00:00"
   },
   "gecelik": {
    "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Merkez+Bankasi+Faiz+Oranlari/faiz-oranlari",
-   "durum": "HATA",
-   "hata": "robots.txt izin vermiyor ya da okunamadi"
+   "http": 200,
+   "yontem": "html",
+   "ozet": {
+    "basliklar": [
+     "Tarih",
+     "Borç Alma",
+     "Borç Verme"
+    ],
+    "satir_sayisi": 131,
+    "son": {
+     "tarih": "2026-10-23",
+     "borc_alma": 34.5,
+     "borc_verme": 39.0,
+     "reeskont": null,
+     "avans": null,
+     "degerler": {
+      "Borç Alma": 34.5,
+      "Borç Verme": 39.0
+     }
+    },
+    "son_satirlar": [
+     {
+      "tarih": "2026-10-23",
+      "borc_alma": 34.5,
+      "borc_verme": 39.0,
+      "reeskont": null,
+      "avans": null,
+      "degerler": {
+       "Borç Alma": 34.5,
+       "Borç Verme": 39.0
+      }
+     },
+     {
+      "tarih": "2026-01-23",
+      "borc_alma": 35.5,
+      "borc_verme": 40.0,
+      "reeskont": null,
+      "avans": null,
+      "degerler": {
+       "Borç Alma": 35.5,
+       "Borç Verme": 40.0
+      }
+     },
+     {
+      "tarih": "2025-12-12",
+      "borc_alma": 36.5,
+      "borc_verme": 41.0,
+      "reeskont": null,
+      "avans": null,
+      "degerler": {
+       "Borç Alma": 36.5,
+       "Borç Verme": 41.0
+      }
+     },
+     {
+      "tarih": "2025-10-24",
+      "borc_alma": 38.0,
+      "borc_verme": 42.5,
+      "reeskont": null,
+      "avans": null,
+      "degerler": {
+       "Borç Alma": 38.0,
+       "Borç Verme": 42.5
+      }
+     },
+     {
+      "tarih": "2025-09-12",
+      "borc_alma": 39.0,
+      "borc_verme": 43.5,
+      "reeskont": null,
+      "avans": null,
+      "degerler": {
+       "Borç Alma": 39.0,
+       "Borç Verme": 43.5
+      }
+     }
+    ]
+   },
+   "durum": "OK",
+   "uretim_utc": "2026-12-18T11:53:19.210273+00:00"
   },
   "gec_likidite_penceresi": {
    "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Merkez+Bankasi+Faiz+Oranlari/Gec+Likidite+Penceresi+%28LON%29",
-   "durum": "HATA",
-   "hata": "robots.txt izin vermiyor ya da okunamadi"
+   "http": 200,
+   "yontem": "html",
+   "ozet": {
+    "basliklar": [
+     "Tarih",
+     "Borç Alma",
+     "Borç Verme"
+    ],
+    "satir_sayisi": 134,
+    "son": {
+     "tarih": "2026-10-23",
+     "borc_alma": 0.0,
+     "borc_verme": 42.0,
+     "reeskont": null,
+     "avans": null,
+     "degerler": {
+      "Borç Alma": 0.0,
+      "Borç Verme": 42.0
+     }
+    },
+    "son_satirlar": [
+     {
+      "tarih": "2026-10-23",
+      "borc_alma": 0.0,
+      "borc_verme": 42.0,
+      "reeskont": null,
+      "avans": null,
+      "degerler": {
+       "Borç Alma": 0.0,
+       "Borç Verme": 42.0
+      }
+     },
+     {
+      "tarih": "2026-01-23",
+      "borc_alma": 0.0,
+      "borc_verme": 43.0,
+      "reeskont": null,
+      "avans": null,
+      "degerler": {
+       "Borç Alma": 0.0,
+       "Borç Verme": 43.0
+      }
+     },
+     {
+      "tarih": "2025-12-12",
+      "borc_alma": 0.0,
+      "borc_verme": 44.0,
+      "reeskont": null,
+      "avans": null,
+      "degerler": {
+       "Borç Alma": 0.0,
+       "Borç Verme": 44.0
+      }
+     },
+     {
+      "tarih": "2025-10-24",
+      "borc_alma": 0.0,
+      "borc_verme": 45.5,
+      "reeskont": null,
+      "avans": null,
+      "degerler": {
+       "Borç Alma": 0.0,
+       "Borç Verme": 45.5
+      }
+     },
+     {
+      "tarih": "2025-09-12",
+      "borc_alma": 0.0,
+      "borc_verme": 46.5,
+      "reeskont": null,
+      "avans": null,
+      "degerler": {
+       "Borç Alma": 0.0,
+       "Borç Verme": 46.5
+      }
+     }
+    ]
+   },
+   "durum": "OK",
+   "uretim_utc": "2026-12-18T11:53:19.210273+00:00"
   },
   "reeskont_avans": {
    "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Reeskont+ve+Avans+Faiz+Oranlari",
-   "durum": "HATA",
-   "hata": "robots.txt izin vermiyor ya da okunamadi"
+   "http": 200,
+   "yontem": "html",
+   "ozet": {
+    "basliklar": [
+     "Yürürlük Tarihi",
+     "Reeskont İşlemlerinde Uygulanan İskonto Oranı (%) (*)",
+     "Avans İşlemlerinde Uygulanan Faiz Oranı (%)"
+    ],
+    "satir_sayisi": 52,
+    "son": {
+     "tarih": "2026-12-17",
+     "borc_alma": null,
+     "borc_verme": null,
+     "reeskont": 36.75,
+     "avans": 37.75,
+     "degerler": {
+      "Reeskont İşlemlerinde Uygulanan İskonto Oranı (%) (*)": 36.75,
+      "Avans İşlemlerinde Uygulanan Faiz Oranı (%)": 37.75
+     }
+    },
+    "son_satirlar": [
+     {
+      "tarih": "2026-12-17",
+      "borc_alma": null,
+      "borc_verme": null,
+      "reeskont": 36.75,
+      "avans": 37.75,
+      "degerler": {
+       "Reeskont İşlemlerinde Uygulanan İskonto Oranı (%) (*)": 36.75,
+       "Avans İşlemlerinde Uygulanan Faiz Oranı (%)": 37.75
+      }
+     },
+     {
+      "tarih": "2025-12-20",
+      "borc_alma": null,
+      "borc_verme": null,
+      "reeskont": 38.75,
+      "avans": 39.75,
+      "degerler": {
+       "Reeskont İşlemlerinde Uygulanan İskonto Oranı (%) (*)": 38.75,
+       "Avans İşlemlerinde Uygulanan Faiz Oranı (%)": 39.75
+      }
+     },
+     {
+      "tarih": "2025-09-17",
+      "borc_alma": null,
+      "borc_verme": null,
+      "reeskont": 41.25,
+      "avans": 42.25,
+      "degerler": {
+       "Reeskont İşlemlerinde Uygulanan İskonto Oranı (%) (*)": 41.25,
+       "Avans İşlemlerinde Uygulanan Faiz Oranı (%)": 42.25
+      }
+     },
+     {
+      "tarih": "2025-03-08",
+      "borc_alma": null,
+      "borc_verme": null,
+      "reeskont": 43.25,
+      "avans": 44.25,
+      "degerler": {
+       "Reeskont İşlemlerinde Uygulanan İskonto Oranı (%) (*)": 43.25,
+       "Avans İşlemlerinde Uygulanan Faiz Oranı (%)": 44.25
+      }
+     },
+     {
+      "tarih": "2024-12-28",
+      "borc_alma": null,
+      "borc_verme": null,
+      "reeskont": 48.25,
+      "avans": 49.25,
+      "degerler": {
+       "Reeskont İşlemlerinde Uygulanan İskonto Oranı (%) (*)": 48.25,
+       "Avans İşlemlerinde Uygulanan Faiz Oranı (%)": 49.25
+      }
+     }
+    ]
+   },
+   "durum": "OK",
+   "uretim_utc": "2026-12-18T11:53:19.210273+00:00"
   }
  },
  "not": "Salt veri, tavsiye degildir. Politika faizi = 1 Hafta Repo tablosunun son satiri.",
@@ -30,10 +342,10 @@
   "ppk_duyuru_no": "2026-53",
   "farklar": [],
   "tablo_son_tarih": {
-   "bir_hafta_repo": null,
-   "gecelik": null
+   "bir_hafta_repo": "2026-10-23",
+   "gecelik": "2026-10-23"
   },
-  "durum": "TABLO_YOK"
+  "durum": "UYUMLU"
  },
- "durum": "HATA"
+ "durum": "OK"
 }
