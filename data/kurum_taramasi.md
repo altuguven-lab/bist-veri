@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-19 01:45
+# Kurum taramasi - 2026-12-19 03:27
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -9,7 +9,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-16 | 1 |
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-18 | 2 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 0 |
-| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-19 | 4 |
+| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-19 | 5 |
 | KAP arsivi | **OK** | 2026-12-17 | 32 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
@@ -28,6 +28,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## bist (son 7 gun)
 
+- 2026-12-19 [19 Aralık 2026 BIST Pay Endeksleri Dönemsel Değişiklikleri](https://www.borsaistanbul.com/duyuru/15665/bist-pay-endeksleri-donemsel-degisiklikleri)
 - 2026-12-19 [19 Aralık 2026 Yıldız Pazar, Ana Pazar ve Alt Pazarda İşlem Gören Payların Yeniden Belirlenmesi Hk. Duyuru](https://www.borsaistanbul.com/duyuru/15664/yildiz-pazar-ana-pazar-ve-alt-pazarda-islem-goren-paylarin-yeniden-belirlenmesi-hk-duyuru)
 - 2026-12-16 [16 Aralık 2026 BIST Borçlanma Araçları Endeksleri Kural Seti ile BIST Diğer Finansal Varlık Endeksleri Kural Seti’nin Oluşturulması ve BIST Emtia ve Emtia’ya Dayalı Kıymet Endeksleri Kural Seti’nin Güncellenmesi Hakkında](https://www.borsaistanbul.com/duyuru/15658/bist-borclanma-araclari-endeksleri-kural-seti-ile-bist-diger-finansal-varlik-endeksleri-kural-setinin-olusturulmasi-ve-bist-emtia-ve-emtiaya-dayali-kiymet-endeksleri-kural-setinin)
 - 2026-12-16 [16 Aralık 2026 Pay Senedi Repo Pazarında İşlem Görebilecek Paylar Hakkında Duyuru](https://www.borsaistanbul.com/duyuru/15657/pay-senedi-repo-pazarinda-islem-gorebilecek-paylar-hakkinda-duyuru)
