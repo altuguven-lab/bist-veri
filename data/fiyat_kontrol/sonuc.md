@@ -9,7 +9,7 @@ Resmi kapanis capraz kontrolu: {'durum': 'OK', 'veri_tarihi': '2026-09-30', 'kar
 | Kod | KAP tarihi | Gun | Kapanis orani | XU100 orani | Goreli puan | KAP bedelsiz % | Ek duzeltme |
 |---|---|---|---|---|---|---|---|
 | SASA | 2021-05-21 | 2021-05-27 | 0.955 | 0.9915 | -3.65 | - | - |
-| ASELS | 2023-05-08 | 2023-05-09 | 0.9616 | 0.9944 | -3.28 | 100.0 | - |
+| ASELS | 2023-05-08 | 2023-05-09 | 0.9616 | 0.9944 | -3.28 | - | - |
 | RYSAS | 2026-09-01 | 2026-09-03 | 0.9326 | 0.9916 | -5.9 | - | - |
 
 ESIK_KACIRIR bedelsiz kaniti degildir; KAP bildirimindeki oranla elle karsilastirilmalidir. Yerel saglayicida split bilgisi yoktur.
