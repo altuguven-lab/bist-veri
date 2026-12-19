@@ -4,11 +4,11 @@ Kesif; H10D Asama 1 hukmu (KENAR_YOK) degismez. Yeni deneme sayilmaz.
 
 | Varyant | H10D olay | H10D ort % | H10D t | H10E olay | H10E ort % | H10E t | H10E kuralla |
 |---|---|---|---|---|---|---|---|
-| TEMEL | 3970 | 0.4651 | 0.99 | 3961 | 0.4457 | 1.39 | KENAR_YOK |
-| KIRPILMIS_1_99 | 3970 | 0.4085 | 1.0 | 3961 | 0.3284 | 1.14 | KENAR_YOK |
-| AYNI_KOD_TEKIL | 1506 | 0.3399 | 0.73 | 1499 | 0.5738 | 1.52 | KENAR_YOK |
-| TAVAN_HARIC | 3953 | 0.5096 | 1.08 | 3944 | 0.4788 | 1.48 | KENAR_YOK |
-| HEPSI | 1501 | 0.2674 | 0.64 | 1494 | 0.3625 | 1.08 | KENAR_YOK |
+| TEMEL | 3995 | 0.4841 | 1.03 | 3986 | 0.4546 | 1.43 | KENAR_YOK |
+| KIRPILMIS_1_99 | 3995 | 0.4265 | 1.04 | 3986 | 0.3333 | 1.16 | KENAR_YOK |
+| AYNI_KOD_TEKIL | 1520 | 0.38 | 0.82 | 1513 | 0.5957 | 1.58 | KENAR_YOK |
+| TAVAN_HARIC | 3978 | 0.5284 | 1.12 | 3969 | 0.4875 | 1.52 | KENAR_YOK |
+| HEPSI | 1515 | 0.3071 | 0.73 | 1508 | 0.3855 | 1.15 | KENAR_YOK |
 
 ## |getiri| > %50 olaylar (fiyat dogrulamasi adayi): 50
 
