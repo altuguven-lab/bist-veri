@@ -1,10 +1,10 @@
-# Brifing hazırlık (2026-12-18 23:51 TR)
+# Brifing hazırlık (2026-12-19 13:12 TR)
 
 Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Açık maddeler (Teyitsiz listesinin başlangıcı)
 
-- Bayat dosya: KAP PDF ozetleri (son uretim 2026-12-17 12:57)
+- (yok)
 
 ## Çelişkiler ve kararlar
 
@@ -16,27 +16,27 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 | Kaynak | Üretim (TR) | Yaş (sa) | İzin (sa) | Durum |
 |---|---|---|---|---|
-| TCMB yayin akisi | 2026-12-18 22:04 | 1.8 | 8 | GUNCEL |
-| TCMB duyuru metinleri | 2026-12-18 22:04 | 1.8 | 8 | GUNCEL |
-| TCMB PPK karar gecmisi | 2026-12-18 22:04 | 1.8 | 8 | GUNCEL |
-| TCMB EVDS (kur, politika faizi) | 2026-12-18 21:11 | 2.7 | 26 | GUNCEL |
-| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2026-12-18 23:45 | 0.1 | 26 | GUNCEL |
-| KAP PDF ozetleri | 2026-12-17 12:57 | 34.9 | 26 | BAYAT |
-| Arastirma akisi | 2026-12-18 18:58 | 4.9 | 26 | GUNCEL |
-| Kurum kumesi | 2026-12-18 23:45 | 0.1 | 26 | GUNCEL |
-| TUIK takvimi | 2026-12-18 22:04 | 1.8 | 26 | GUNCEL |
-| TUIK bultenleri | 2026-12-18 22:06 | 1.7 | 26 | GUNCEL |
-| TCMB faiz tablolari | 2026-12-18 22:06 | 1.7 | 26 | GUNCEL |
-| Resmi Gazete fihristi | 2026-12-18 22:07 | 1.7 | 26 | GUNCEL |
-| Endeks/kur (Yahoo) | 2026-12-18 21:41 | 2.2 | 18 | GUNCEL |
-| BIST resmi | 2026-12-18 22:51 | 1.0 | 26 | GUNCEL |
-| TL tahvil | 2026-12-18 18:12 | 5.6 | 26 | GUNCEL |
-| Likidite panosu (haftalik) | 2026-12-18 23:00 | 0.9 | 192 | GUNCEL |
-| Takvim (takvim.json) | 2026-12-14 00:00 | 119.9 | 168 | GUNCEL |
-| Kurum notlari | 2026-12-18 18:59 | 4.9 | 26 | GUNCEL |
-| Kuresel asya | 2026-12-18 16:20 | 7.5 | 26 | GUNCEL |
-| Kuresel avrupa | 2026-12-18 17:59 | 5.9 | 26 | GUNCEL |
-| Kuresel amerika | 2026-12-18 21:20 | 2.5 | 26 | GUNCEL |
+| TCMB yayin akisi | 2026-12-18 22:04 | 15.1 | 32 | GUNCEL |
+| TCMB duyuru metinleri | 2026-12-18 22:04 | 15.1 | 32 | GUNCEL |
+| TCMB PPK karar gecmisi | 2026-12-18 22:04 | 15.1 | 32 | GUNCEL |
+| TCMB EVDS (kur, politika faizi) | 2026-12-18 21:11 | 16.0 | 50 | GUNCEL |
+| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2026-12-19 11:45 | 1.5 | 50 | GUNCEL |
+| KAP PDF ozetleri | 2026-12-17 12:57 | 48.3 | 50 | GUNCEL |
+| Arastirma akisi | 2026-12-18 18:58 | 18.2 | 50 | GUNCEL |
+| Kurum kumesi | 2026-12-19 11:45 | 1.5 | 50 | GUNCEL |
+| TUIK takvimi | 2026-12-18 22:04 | 15.1 | 50 | GUNCEL |
+| TUIK bultenleri | 2026-12-18 22:06 | 15.1 | 50 | GUNCEL |
+| TCMB faiz tablolari | 2026-12-18 22:06 | 15.1 | 50 | GUNCEL |
+| Resmi Gazete fihristi | 2026-12-18 22:07 | 15.1 | 50 | GUNCEL |
+| Endeks/kur (Yahoo) | 2026-12-18 21:41 | 15.5 | 42 | GUNCEL |
+| BIST resmi | 2026-12-18 22:51 | 14.3 | 50 | GUNCEL |
+| TL tahvil | 2026-12-18 18:12 | 19.0 | 50 | GUNCEL |
+| Likidite panosu (haftalik) | 2026-12-18 23:00 | 14.2 | 216 | GUNCEL |
+| Takvim (takvim.json) | 2026-12-14 00:00 | 133.2 | 192 | GUNCEL |
+| Kurum notlari | 2026-12-18 18:59 | 18.2 | 50 | GUNCEL |
+| Kuresel asya | 2026-12-18 16:20 | 20.9 | 50 | GUNCEL |
+| Kuresel avrupa | 2026-12-18 17:59 | 19.2 | 50 | GUNCEL |
+| Kuresel amerika | 2026-12-18 21:20 | 15.9 | 50 | GUNCEL |
 
 ## TCMB duyuruları (son 7 gün)
 
@@ -185,27 +185,6 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
   - [Sigortacılık Tekdüzen Hesap Planı ve İzahnamesi Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ](https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-10.htm) — Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumundan
     - Yürürlük: MADDE 2- Bu Tebliğ yayımı tarihinde yürürlüğe girer.
     - MADDE 1- 1/10/2023 tarihli ve 32326 sayılı Resmî Gazete’de yayımlanan Sigortacılık Tekdüzen Hesap Planı ve İzahnamesi Hakkında Tebliğin 7 nci maddesinin birinci fıkrasında yer alan “1/1/2027” ibaresi “1/1/2028” şeklinde 
-- **2026-12-15** (sayı 33461): 
-  - [Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortasında Tarife Uygulama Esasları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair ](https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-2.htm) — Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumundan
-    - Yürürlük: MADDE 6- Bu Yönetmeliğin; a) 3 üncü, 4 üncü ve 5 inci maddeleri 1/1/2027 tarihinde, b) Diğer maddeleri yayımı tarihinde, yürürlüğe girer.
-    - MADDE 1- 14/7/2007 tarihli ve 26582 sayılı Resmî Gazete’de yayımlanan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortasında Tarife Uygulama Esasları Hakkında Yönetmeliğin 4 üncü maddesine aşağıdaki fıkra eklen
-    - MADDE 3- Aynı Yönetmeliğin geçici 11 inci maddesinin ikinci fıkrasında yer alan “ulaştırma araçlarının yedek” ibaresi “ulaşım araçlarının” şeklinde, “araçlar” ibaresi “taşıtlar” şeklinde, “ulaştırma” ibaresi “ulaşım” şek
-  - [Sigorta ve Reasürans ile Emeklilik Şirketlerinin Mali Bünyelerine İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-3.htm) — Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumundan
-    - Yürürlük: MADDE 23- Bu Yönetmelik yayımı tarihinde yürürlüğe girer.
-    - MADDE 3- Aynı Yönetmeliğin 5 inci maddesinin birinci fıkrasının (a) bendine “mevduat” ibaresinden sonra gelmek üzere “ile genel olarak teminatların %30’unu ve bir bankada bulunanların payının toplam teminatların %10’unu 
-    - MADDE 4- Aynı Yönetmeliğin 6 ncı maddesinin dördüncü fıkrasına aşağıdaki cümle eklenmiş, beşinci fıkrasında yer alan “belgeleri” ibaresi “payları” olarak, yedinci fıkrasında yer alan “Sermayesinin en az %51’i Türkiye Cum
-    - MADDE 12- Aynı Yönetmeliğin 14 üncü maddesinin birinci ve ikinci fıkraları aşağıdaki şekilde değiştirilmiş, üçüncü fırkasında yer alan “Müsteşarlığa” ibaresi “Kuruma” olarak değiştirilmiş ve aynı maddeye aşağıdaki fıkral
-  - [Sigorta ve Reasürans ile Emeklilik Şirketlerinin Sermaye Yeterliliklerinin Ölçülmesine ve Değerlendirilmesine İlişkin Yönetmelikte Değişikli](https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-4.htm) — Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumundan
-    - Yürürlük: MADDE 6- Bu Yönetmelik 1/1/2027 tarihinde yürürlüğe girer.
-    - MADDE 2- Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasında yer alan “olanıdır.” ibaresi “olanı ile 8/A maddesi uyarınca elde edilen sonucun toplamıdır.” olarak değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmişti
-    - MADDE 3- Aynı Yönetmeliğin 8 inci maddesinin ikinci fıkrasında yer alan tablonun (c), (d), (e) ve (f) satırları aşağıdaki şekilde değiştirilmiş, (n) ve (o) satırları aşağıdaki şekilde yeniden düzenlenmiş, aynı maddenin a
-    - MADDE 4- Aynı Yönetmeliğe 8 inci maddeden sonra gelmek üzere aşağıdaki madde eklenmiştir. “İlave özsermaye yükümlülüğü MADDE 8/A- (1) Şirketler, yürürlükte bulunan kefalet senetleri kapsamında verilen brüt teminat tutarı
-  - [Sigorta ve Reasürans ile Emeklilik Şirketlerinin Teknik Karşılıklarına ve Bu Karşılıkların Yatırılacağı Varlıklara İlişkin Yönetmelikte Deği](https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-5.htm) — Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumundan
-    - Yürürlük: MADDE 4- Bu Yönetmelik 1/1/2027 tarihinde yürürlüğe girer.
-    - MADDE 2- Aynı Yönetmeliğin 13 üncü maddesinin birinci fıkrasına aşağıdaki bent eklenmiştir. “i) Kamu borçlanma araçları fonu ve kamu kira sertifikaları katılım fonu katılma paylarının brüt teknik karşılıkların %40’ını aş
-    - Kurulun beş katına kadar artırma ve sıfıra kadar indirme yetkisi saklı kalmak kaydıyla serbest fon katılma paylarının brüt teknik karşılıkların %2’sini aşan kısmı.”
-  - [Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarında Değişiklik Yapılmasına Dair Genel Şartlar](https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-9.htm) — Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumundan
-    - Yürürlük: MADDE 3- Bu Genel Şartlar 1/1/2027 tarihinde yürürlüğe girer.
 - İşaretleme: başlık ya da yayımlayan kurum (TCMB, BDDK, SPK, Hazine ve Maliye, TMSF, EPDK ...) eşleşmesi. Alıntılar metinden otomatik seçilir (oran/tutar/tarih cümleleri); yorum ve piyasa etkisi brifingde ayrıca ◐ olarak yazılır.
 
 ## Kurum notları (birincil sayfa özeti; ✅ Actions okuması, depo 2026-12-18T15:59 UTC)
@@ -264,14 +243,13 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Alarm sayımı (aylık arşiv, eventId tekil)
 
-- 2026-12-17 (onceki_is_gunu): 177 alarm (GUNLUK_OZET hariç: 32)
-  - AKSİYON (karne KALİTELİ): - · İZLE (karne ADAY): IC_STOP 14
-  - BİLGİ (işlem sinyali sayılmaz): ACIL_CIK 1, P2_ADAY 7, P3_HACIM_BEKLE 54, P3_RADAR 14, P3_SKOR_AL 13, P4_HAZIRLIK 67, SEKTOR_ROTASYONU 3, TASIMA 4
-  - SPK süzgecindeki sembollerde alarm (BİLGİ): ASTOR P4_HAZIRLIK 2, TRALT IC_STOP 1, TRALT P3_HACIM_BEKLE 2, TRALT P3_RADAR 1, TRALT P4_HAZIRLIK 2
-- 2026-12-18 (bugun): 163 alarm (GUNLUK_OZET hariç: 32)
+- 2026-12-18 (onceki_is_gunu): 163 alarm (GUNLUK_OZET hariç: 32)
   - AKSİYON (karne KALİTELİ): - · İZLE (karne ADAY): IC_STOP 28
   - BİLGİ (işlem sinyali sayılmaz): P2_ADAY 9, P3_HACIM_BEKLE 49, P3_RADAR 15, P3_SKOR_AL 6, P4_HAZIRLIK 50, SEKTOR_ROTASYONU 1, TASIMA 5
   - SPK süzgecindeki sembollerde alarm (BİLGİ): ASTOR IC_STOP 1, TRALT IC_STOP 1
+- 2026-12-19 (bugun): 0 alarm (GUNLUK_OZET hariç: 0)
+  - AKSİYON (karne KALİTELİ): - · İZLE (karne ADAY): -
+  - BİLGİ (işlem sinyali sayılmaz): -
 - Son alarm: 2026-12-18 18:11 TR · tekil kayıt 4622
 - Not: Sayim aylik arsiv + latest, eventId tekil. 'karar' giris motorunun durumudur; cikis alarmlarinda celiski sayilmaz.
 - Etiket kuralı (alarm_etiket.py): karne KALİTELİ → AKSİYON (giriş türünde ayrıca portföy kıyası KATKI_VAR; yoksa İZLE), ADAY → İZLE, diğerleri BİLGİ; SPK süzgecindeki sembolde her tür BİLGİ.
@@ -296,7 +274,7 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 - A4: ileri dönem 0/25 dönem · hüküm bekliyor
 - A2: ileri dönem 0/25 dönem · hüküm bekliyor
-- 2.0 x ATR14 (kapanistan kapanisa) stop mesafesi en geniş 5 hisse (2026-12-18): ASTOR %5.09, TUPRS %5.04, TCELL %4.89, TRMET %4.67, ULKER %4.36
+- 2.0 x ATR14 (kapanistan kapanisa) stop mesafesi en geniş 5 hisse (2026-12-17): ASTOR %5.35, ULKER %4.94, TCELL %4.8, TUPRS %4.58, ALARK %4.38
 
 ## Likidite (ölçüm; işlem kararı için kullanılmaz)
 
@@ -309,7 +287,7 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 - 2026-12-18 (veri kesimi 2026-12-18): ARAŞTIR DOHOL, ALARK, CCOLA · İZLE TOASO, TUPRS, PGSUS, BIMAS, THYAO, SAHOL, TTKOM, AKBNK
 - Çelişkili (güçlü görünen ama aynı gün risk/çıkış sinyali olan): TOASO, ASTOR, TUPRS, PGSUS, BIMAS, THYAO, TTKOM
 
-### Adaylar için son 5 gün KAP / Resmî Gazete (bilgi katmanı; ölçüme girmez, KANIT YOK; 2026-12-18T17:37 UTC)
+### Adaylar için son 5 gün KAP / Resmî Gazete (bilgi katmanı; ölçüme girmez, KANIT YOK; 2026-12-18T21:17 UTC)
 
 - **SAHOL** (IZLE): KAP ✅ 2026-12-18T08:52 Pay Alım Satım Bildirimi
 - **AKBNK** (IZLE): RG sektör ◐ Bankalarca Ticari Müşterilerden Alınabilecek Ücretlere İlişk | Finansal Tüketicilerden Alınacak Ücretlere İlişkin Usûl ve E | Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hak
@@ -321,8 +299,8 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Düzenleme takvimi ve SPK süzgeci (spk_suzgec.py)
 
-- 2026-12-31 (13 gün): Kredili islemlerde ozkaynak oraninin esnek uygulanmasi seans sonunda sona erer (yeni karar yoksa) · etki: Uzatilmazsa Ocak basinda teminat tamamlama satislari; kaldiracli alimin yogun oldugu kucuk hisseler · teyit: birincil
-- 2027-01-31 (44 gün): Yatirim fonlarinda portfoy ve yatirim sinirlamalarina nihai ve tam uyum (kademeli uyum yok) · etki: Fonlarin yogunlastigi hisselerde Ocak sonuna kadar satis baskisi olasiligi · teyit: birincil
+- 2026-12-31 (12 gün): Kredili islemlerde ozkaynak oraninin esnek uygulanmasi seans sonunda sona erer (yeni karar yoksa) · etki: Uzatilmazsa Ocak basinda teminat tamamlama satislari; kaldiracli alimin yogun oldugu kucuk hisseler · teyit: birincil
+- 2027-01-31 (43 gün): Yatirim fonlarinda portfoy ve yatirim sinirlamalarina nihai ve tam uyum (kademeli uyum yok) · etki: Fonlarin yogunlastigi hisselerde Ocak sonuna kadar satis baskisi olasiligi · teyit: birincil
 - SPK yaptırım bölümlerinde geçen (90 gün ya da tedbir süresi): ALKLC, ANELE, BAYRK, BIGEN, BTCIM, DESPC, EDATA, EGEGY, EPLAS, ESEN, EUKYO, GESAN, GOZDE, GRTHO, GSDDE, HKTM, IEYHO, ISVEA, IZFAS, KARCL, KONYA, KTLEV, KUYAS, MANAS, ODINE, OZATD, PASEU, PEKGY, SELEC, SKBNK, SKYLP, SMRVA, SVGYO, TATEN, TEHOL, TERA, TMPOL, TRALT, TRHOL, TUKAS, VSNMD
 - Gerçek para süzgecinde hariç (manipülasyon/bilgi suistimali gerekçeli ya da suç duyurusu): ALKLC, ANELE, BAYRK, BIGEN, BTCIM, DESPC, EDATA, EGEGY, EPLAS, ESEN, EUKYO, GESAN, GOZDE, GRTHO, GSDDE, HKTM, IEYHO, ISVEA, IZFAS, KARCL, KONYA, KTLEV, KUYAS, MANAS, ODINE, OZATD, PASEU, PEKGY, SELEC, SKBNK, SKYLP, SMRVA, SVGYO, TATEN, TEHOL, TERA, TMPOL, TRALT, TRHOL, TUKAS, VSNMD
 - Pay satış bilgi formu (14 gün): -

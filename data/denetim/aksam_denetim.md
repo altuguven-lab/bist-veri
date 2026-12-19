@@ -1,4 +1,4 @@
-# Akşam denetimi — 2026-12-18 (üretim 2026-12-18 23:51 TR)
+# Akşam denetimi — 2026-12-18 (üretim 2026-12-19 13:12 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
@@ -22,11 +22,11 @@ Bilgi: schedule / workflow_run çalışmaları: Aday tablosu (schedule) 1, Aksam
 - Köprü commit'leri (Cloudflare tek köprü; Pipedream 08.12'den beri kapalı): TV sinyal CF 30 commit / 195 kayıt, Piyasa günlük CF 1
 - GUNLUK_OZET kapsaması: {'durum': 'TAM', 'beklenen': 32, 'gelen': 32, 'eksik': [], 'ana_surum': 'v163.2', 'denetim_tr': '18.12 18:32'}
 - Alarm sayımı (aylık arşiv, eventId tekil): 163 (GUNLUK_OZET hariç), IC_STOP 28, P2_ADAY 9, P3_HACIM_BEKLE 49, P3_RADAR 15, P3_SKOR_AL 6, P4_HAZIRLIK 50, SEKTOR_ROTASYONU 1, TASIMA 5
-- Portföy kaydı: son güncelleme 2026-08-26T06:50:00.787081+00:00 (114 gün) ⚠ 7 günden eski
+- Portföy kaydı: son güncelleme 2026-08-26T06:50:00.787081+00:00 (115 gün) ⚠ 7 günden eski
 
 ## (d) Veri tazeliği ve tutarlılık (brifing_on_kontrol.py, akşam)
 
-- Bayat/yok: KAP PDF ozetleri (son 2026-12-17 12:57)
+- Bayat dosya yok.
 - Hedef/fiyat oranı tuhaf: TURSG İş Yatırım 2026-12-18 (oran 2.28)
 - Hedef/fiyat oranı tuhaf: RGYAS Garanti BBVA Yatırım 2026-12-17 (oran 2.59)
 - Hedef/fiyat oranı tuhaf: EKGYO Garanti BBVA Yatırım 2026-12-17 (oran 2.77)
