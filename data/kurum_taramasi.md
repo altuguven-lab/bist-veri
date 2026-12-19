@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-19 23:45
+# Kurum taramasi - 2026-12-20 01:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -100,8 +100,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Takvim (bugun-1 .. +14 gun)
 
-- 2026-12-18 10:00 TCMB uluslararasi yatirim pozisyonu (Ekim) (teyitli)
-- 2026-12-18 18:00 ABD eyalet istihdami (Kasim) (teyitli)
 - 2026-12-21 10:00 TCMB reel kesim guven endeksi ve kapasite kullanim orani (Aralik) (teyitli)
 - 2026-12-22 10:00 TCMB finansal hizmetler guven endeksi (Aralik) (teyitli)
 - 2026-12-22 14:30 TCMB finansal kesim disi firmalarin doviz varlik/yukumlulukleri (Ekim) (teyitli)
