@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-12-18T22:13",
+ "uretim_utc": "2026-12-19T14:16",
  "on_kayit": null,
  "ozet": {
   "ADAY": {
@@ -10,13 +10,13 @@
   },
   "P2a": {
    "olay": 0,
-   "bekleyen": 3,
+   "bekleyen": 7,
    "olculemez": 0,
    "hukum": "VERI_YOK"
   },
   "P2b": {
    "olay": 0,
-   "bekleyen": 2,
+   "bekleyen": 4,
    "olculemez": 0,
    "hukum": "VERI_YOK"
   }
@@ -237,6 +237,50 @@
     "neden": "OLGUNLASMADI",
     "fiyat_yok": false,
     "sinyal": "P3_SKOR_AL"
+   },
+   {
+    "kimlik": "GARAN|2026-12-10|2026-12-16",
+    "kod": "GARAN",
+    "giris": "2026-12-10",
+    "cikis": "2026-12-16",
+    "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false,
+    "sinyal": "P3_SKOR_AL"
+   },
+   {
+    "kimlik": "TAVHL|2026-12-14|2026-12-16",
+    "kod": "TAVHL",
+    "giris": "2026-12-14",
+    "cikis": "2026-12-16",
+    "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false,
+    "sinyal": "P2_ADAY"
+   },
+   {
+    "kimlik": "TCELL|2026-12-16|2026-12-17",
+    "kod": "TCELL",
+    "giris": "2026-12-16",
+    "cikis": "2026-12-17",
+    "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false,
+    "sinyal": "P2_ADAY"
+   },
+   {
+    "kimlik": "TUPRS|2026-12-08|2026-12-18",
+    "kod": "TUPRS",
+    "giris": "2026-12-08",
+    "cikis": "2026-12-18",
+    "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false,
+    "sinyal": "P2_ADAY"
    }
   ],
   "P2b": [
@@ -261,6 +305,28 @@
     "neden": "OLGUNLASMADI",
     "fiyat_yok": false,
     "sinyal": "P3_SKOR_AL"
+   },
+   {
+    "kimlik": "GARAN|2026-12-10|2026-12-16",
+    "kod": "GARAN",
+    "giris": "2026-12-10",
+    "cikis": "2026-12-16",
+    "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false,
+    "sinyal": "P3_SKOR_AL"
+   },
+   {
+    "kimlik": "TUPRS|2026-12-08|2026-12-18",
+    "kod": "TUPRS",
+    "giris": "2026-12-08",
+    "cikis": "2026-12-18",
+    "olgun": false,
+    "durum": "BEKLIYOR",
+    "neden": "OLGUNLASMADI",
+    "fiyat_yok": false,
+    "sinyal": "P2_ADAY"
    }
   ]
  },
