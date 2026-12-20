@@ -1,13 +1,13 @@
 {
-  "guncelleme_zamani_utc": "2026-12-20T22:18:55.872941+00:00",
+  "guncelleme_zamani_utc": "2026-12-20T22:46:12.006330+00:00",
   "kaynak_sayisi": 46,
-  "yeni_haber": 5,
+  "yeni_haber": 3,
   "kaynak_sagligi": {
     "KAP": 0,
     "TCMB": 0,
     "Reuters": 0,
     "BloombergHT": 50,
-    "AA Ekonomi": 30,
+    "AA Ekonomi": 0,
     "Dunya": 0,
     "Foreks": 0,
     "Haberturk Ekonomi": 30,
@@ -51,6 +51,7 @@
     "GN:TCELL": 0
   },
   "robots_engelli": [
+    "AA Ekonomi",
     "Dunya",
     "Foreks",
     "GN:AEFES",
@@ -119,10 +120,10 @@
       "robots": "IZINLI"
     },
     "AA Ekonomi": {
-      "ham": 30,
-      "suzulen": 25,
-      "hata": null,
-      "robots": "IZINLI"
+      "ham": 0,
+      "suzulen": 0,
+      "hata": "ROBOTS_OKUNAMADI: TimeoutError: The read operation timed out",
+      "robots": "YASAK/OKUNAMADI - istek atilmadi"
     },
     "Dunya": {
       "ham": 0,
@@ -373,6 +374,33 @@
   },
   "toplam_haber": 100,
   "haberler": [
+    {
+      "zaman_utc": "2026-12-20T22:45:45.205390+00:00",
+      "yayin_zamani": "Sat, 19 Dec 2026 10:59:18 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Gümüşte 2027 için 10 tahmin",
+      "link": "https://www.bloomberght.com/gumuste-2027-icin-10-tahmin-3798316",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-20T22:46:10.493626+00:00",
+      "yayin_zamani": "Sat, 19 Dec 2026 16:03:00 +0300",
+      "kaynak": "TRT Haber Ekonomi",
+      "baslik": "Türkiye'nin çevre koruma harcamaları 5 yılda 9 katına çıktı",
+      "link": "https://www.trthaber.com/haber/ekonomi/turkiyenin-cevre-koruma-harcamalari-5-yilda-9-katina-cikti-967174.html",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-20T22:46:10.493726+00:00",
+      "yayin_zamani": "Sat, 19 Dec 2026 15:48:00 +0300",
+      "kaynak": "TRT Haber Ekonomi",
+      "baslik": "İmalat sanayisinde yüksek teknolojili yeni girişim sayısı 10 yılda yüzde 91,7 arttı",
+      "link": "https://www.trthaber.com/haber/ekonomi/imalat-sanayisinde-yuksek-teknolojili-yeni-girisim-sayisi-10-yilda-yuzde-917-artti-967173.html",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
     {
       "zaman_utc": "2026-12-20T22:18:50.334035+00:00",
       "yayin_zamani": "Sat, 19 Dec 2026 15:13:22 +0300",
@@ -1243,33 +1271,6 @@
       "kaynak": "Haberturk Ekonomi",
       "baslik": "Otomotiv sanayisinden 'Made in EU' mesajı",
       "link": "https://www.haberturk.com/ekonomi/otomotiv-sanayisinden-ortak-made-in-eu-mesaji-3936395",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T08:45:44.041419+00:00",
-      "yayin_zamani": "Sun, 20 Dec 2026 08:24:17 GMT",
-      "kaynak": "Haberturk Ekonomi",
-      "baslik": "CD'lerin şaşırtan geri dönüşü",
-      "link": "https://www.haberturk.com/ekonomi/cd-lerin-sasirtan-geri-donusu-3936391",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T08:45:44.041507+00:00",
-      "yayin_zamani": "Sun, 20 Dec 2026 07:49:08 GMT",
-      "kaynak": "Haberturk Ekonomi",
-      "baslik": "AB'nin güneş enerjisi kurulumları yüzde 12 azalacak",
-      "link": "https://www.haberturk.com/ekonomi/ab-nin-gunes-enerjisi-kurulumlari-2027-de-yuzde-12-azalacak-3936382",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T08:45:44.043275+00:00",
-      "yayin_zamani": "Fri, 18 Dec 2026 11:21:08 GMT",
-      "kaynak": "Haberturk Ekonomi",
-      "baslik": "Emekli düzenlemesi ocakta Meclis'e gelecek",
-      "link": "https://www.haberturk.com/ekonomi/son-dakika-emekli-duzenlemesi-ocakta-meclis-e-gelecek-3935954",
       "puan": 2,
       "ilgili_semboller": []
     }
