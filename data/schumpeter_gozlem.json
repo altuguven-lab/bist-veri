@@ -1,5 +1,5 @@
 {
- "olusturma_utc": "2026-12-18T21:15:31.238703Z",
+ "olusturma_utc": "2026-12-20T11:43:47.839541Z",
  "on_kayit_surumu": 2,
  "on_kayit_tarihi": "2026-10-11",
  "h1": {
@@ -15,8 +15,8 @@
      "2026-11-05",
      "2026-11-23"
     ],
-    "taban_ort_t5_pct": 0.15,
-    "taban_ort_t10_pct": 0.328
+    "taban_ort_t5_pct": 0.136,
+    "taban_ort_t10_pct": 0.31
    },
    "HAVACILIK": {
     "uye_sayisi": 3,
@@ -28,8 +28,8 @@
      "2026-11-03",
      "2026-12-04"
     ],
-    "taban_ort_t5_pct": -0.018,
-    "taban_ort_t10_pct": -0.143
+    "taban_ort_t5_pct": -0.02,
+    "taban_ort_t10_pct": -0.128
    },
    "SINAI": {
     "uye_sayisi": 3,
@@ -41,21 +41,21 @@
      "2026-11-19",
      "2026-12-03"
     ],
-    "taban_ort_t5_pct": 0.183,
-    "taban_ort_t10_pct": 0.404
+    "taban_ort_t5_pct": 0.176,
+    "taban_ort_t10_pct": 0.391
    },
    "ENERJI": {
     "uye_sayisi": 4,
-    "olay_sayisi": 18,
+    "olay_sayisi": 19,
     "olaylar": [
-     "2026-08-03",
      "2026-09-01",
      "2026-10-09",
      "2026-10-27",
-     "2026-11-26"
+     "2026-11-26",
+     "2026-12-18"
     ],
-    "taban_ort_t5_pct": 0.632,
-    "taban_ort_t10_pct": 1.303
+    "taban_ort_t5_pct": 0.641,
+    "taban_ort_t10_pct": 1.295
    },
    "OTOMOTIV": {
     "uye_sayisi": 3,
@@ -67,17 +67,17 @@
      "2026-11-11",
      "2026-12-16"
     ],
-    "taban_ort_t5_pct": -0.277,
-    "taban_ort_t10_pct": -0.646
+    "taban_ort_t5_pct": -0.265,
+    "taban_ort_t10_pct": -0.632
    }
   },
   "guncel": {
    "BANKACILIK": {
-    "tarih": "2026-12-17",
-    "breadth_simdi": 0.33,
-    "breadth_5g_once": 0.0,
-    "sektor_rs5_pct": -2.49,
-    "durum": "NORMAL",
+    "tarih": "2026-12-18",
+    "breadth_simdi": 0.0,
+    "breadth_5g_once": 0.5,
+    "sektor_rs5_pct": -4.66,
+    "durum": "DAGILIYOR",
     "uyeler": [
      "AKBNK",
      "YKBNK",
@@ -88,11 +88,11 @@
     ]
    },
    "HAVACILIK": {
-    "tarih": "2026-12-17",
-    "breadth_simdi": 1.0,
-    "breadth_5g_once": 0.0,
-    "sektor_rs5_pct": 5.35,
-    "durum": "YAYILIYOR",
+    "tarih": "2026-12-18",
+    "breadth_simdi": 0.33,
+    "breadth_5g_once": 1.0,
+    "sektor_rs5_pct": -0.71,
+    "durum": "DAGILIYOR",
     "uyeler": [
      "THYAO",
      "PGSUS",
@@ -100,11 +100,11 @@
     ]
    },
    "SINAI": {
-    "tarih": "2026-12-17",
+    "tarih": "2026-12-18",
     "breadth_simdi": 0.33,
-    "breadth_5g_once": 0.67,
-    "sektor_rs5_pct": -2.77,
-    "durum": "DAGILIYOR",
+    "breadth_5g_once": 0.33,
+    "sektor_rs5_pct": -2.11,
+    "durum": "NORMAL",
     "uyeler": [
      "EREGL",
      "SISE",
@@ -112,11 +112,11 @@
     ]
    },
    "ENERJI": {
-    "tarih": "2026-12-17",
-    "breadth_simdi": 0.25,
-    "breadth_5g_once": 0.25,
-    "sektor_rs5_pct": 0.12,
-    "durum": "NORMAL",
+    "tarih": "2026-12-18",
+    "breadth_simdi": 1.0,
+    "breadth_5g_once": 0.0,
+    "sektor_rs5_pct": 3.3,
+    "durum": "YAYILIYOR",
     "uyeler": [
      "TUPRS",
      "PETKM",
@@ -125,10 +125,10 @@
     ]
    },
    "OTOMOTIV": {
-    "tarih": "2026-12-17",
-    "breadth_simdi": 0.67,
+    "tarih": "2026-12-18",
+    "breadth_simdi": 1.0,
     "breadth_5g_once": 0.33,
-    "sektor_rs5_pct": 1.3,
+    "sektor_rs5_pct": 3.36,
     "durum": "YAYILIYOR",
     "uyeler": [
      "FROTO",
@@ -141,37 +141,37 @@
    "t5_kesif": {
     "n_olay": 86,
     "olay_ort_pct": -0.326,
-    "taban_ort_pct": 0.134,
+    "taban_ort_pct": 0.133,
     "fark_ort_pct": -0.44,
     "t": -1.27,
-    "p": 0.2024,
+    "p": 0.2029,
     "verdikt": "KESIFSEL (verdikt yok)"
    },
    "t5_teyit": {
     "n_olay": 13,
     "olay_ort_pct": 1.219,
-    "taban_ort_pct": 0.134,
-    "fark_ort_pct": 1.092,
+    "taban_ort_pct": 0.133,
+    "fark_ort_pct": 1.094,
     "t": 0.87,
-    "p": 0.3831,
+    "p": 0.3819,
     "verdikt": "ORNEK YETERSIZ"
    },
    "t10_kesif": {
     "n_olay": 87,
     "olay_ort_pct": 0.277,
-    "taban_ort_pct": 0.249,
-    "fark_ort_pct": 0.07,
+    "taban_ort_pct": 0.247,
+    "fark_ort_pct": 0.071,
     "t": 0.13,
-    "p": 0.8976,
+    "p": 0.8962,
     "verdikt": "KESIFSEL (verdikt yok)"
    },
    "t10_teyit": {
-    "n_olay": 12,
-    "olay_ort_pct": 0.941,
-    "taban_ort_pct": 0.249,
-    "fark_ort_pct": 0.672,
-    "t": 0.38,
-    "p": 0.7018,
+    "n_olay": 13,
+    "olay_ort_pct": 1.239,
+    "taban_ort_pct": 0.247,
+    "fark_ort_pct": 1.004,
+    "t": 0.61,
+    "p": 0.5417,
     "verdikt": "ORNEK YETERSIZ"
    }
   }
