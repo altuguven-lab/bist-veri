@@ -1,6 +1,6 @@
 # Eski BIST 100 uyelerinin fiyat kapsami (Yahoo)
 
-Uretim 2026-12-21T07:13 UTC. Salt veri olcumu.
+Uretim 2026-12-21T07:24 UTC. Salt veri olcumu.
 Bugun endekste olmayan eski uye: 156; Yahoo'da hic fiyati olmayan: 7 (ADANA, ANACM, GUSGR, KIPA, NTTUR, SODA, TRKCM).
 
 Ceyrek basina kapsama (uyelerin, ceyregin islem gunlerinin >= %80'inde fiyati olanlar):
