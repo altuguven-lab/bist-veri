@@ -1,6 +1,6 @@
 # Geri test — yakın dönem, yaklaşık tam kural (bilgi; KANIT DEĞİLDİR)
 
-Üretim 2026-12-21T12:42 UTC · GOLGE_DEFTER_KURALLARI surum 1 (21.12.2026, paket191) · dönem 2026-11-25 – 2026-12-18 (18 gün) · başlangıç 1.000.000 TL sanal. Aday listesi o günün verisiyle yeniden kuruldu; **P3 temel listesi geçmiş günlerde yok** (yalnız H6). Gözlem amaçlıdır, tavsiye değildir.
+Üretim 2026-12-21T12:45 UTC · GOLGE_DEFTER_KURALLARI surum 1 (21.12.2026, paket191) · dönem 2026-11-25 – 2026-12-18 (18 gün) · başlangıç 1.000.000 TL sanal. Aday listesi o günün verisiyle yeniden kuruldu; **P3 temel listesi geçmiş günlerde yok** (yalnız H6). Gözlem amaçlıdır, tavsiye değildir.
 
 - Getiri: %0.86 · aynı günlerde BIST 100 eşit ağırlık: %-3.92 · en büyük düşüş %-1.96
 - Alım 7, kapanan 4 (kazanan 0), kapanan işlem ort. %-2.91 · çıkış {'ZAMAN': 3, 'IPTAL': 1} · atlanan {}

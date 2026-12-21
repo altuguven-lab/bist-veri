@@ -1,6 +1,6 @@
 # Geri test — uzun dönem, yalnız fiyat (bilgi; KANIT DEĞİLDİR)
 
-Üretim 2026-12-21T12:42 UTC · GOLGE_DEFTER_KURALLARI surum 1 (21.12.2026, paket191) · aday vekili: o çeyreğin BIST 100 üyelerinde RS20 ilk 3 · 243/261 hisse fiyatlı (2015-09-01 – 2026-12-21); fiyatsız 18. Kurallar önceden yazıldı, ayar yapılmadı. Gözlem amaçlıdır, tavsiye değildir.
+Üretim 2026-12-21T12:46 UTC · GOLGE_DEFTER_KURALLARI surum 1 (21.12.2026, paket191) · aday vekili: o çeyreğin BIST 100 üyelerinde RS20 ilk 3 · 243/261 hisse fiyatlı (2015-09-01 – 2026-12-21); fiyatsız 18. Kurallar önceden yazıldı, ayar yapılmadı. Gözlem amaçlıdır, tavsiye değildir.
 
 ## TEMEL maliyet (kayma %0,10 + komisyon %0,05, her yön)
 
@@ -20,7 +20,7 @@
 | 2023 | %-1.56 | %28.92 | %20.67 | %40.67 |
 | 2024 | %-0.49 | %20.62 | %48.96 | %68.96 |
 | 2025 | %0.52 | %14.59 | %42.83 | %62.83 |
-| 2026 | %-2.35 | %-27.33 | %36.82 | %56.82 |
+| 2026 | %-2.34 | %-27.35 | %36.82 | %56.82 |
 
 ## STRES maliyet (kayma %0,25 + komisyon %0,05, her yön)
 
@@ -40,6 +40,6 @@
 | 2023 | %-2.37 | %28.92 | %20.67 | %40.67 |
 | 2024 | %-1.29 | %20.62 | %48.96 | %68.96 |
 | 2025 | %-0.18 | %14.59 | %42.83 | %62.83 |
-| 2026 | %-3.11 | %-27.33 | %36.82 | %56.82 |
+| 2026 | %-3.1 | %-27.35 | %36.82 | %56.82 |
 
 Sınırlar: vekil liste yalnız F (RS20); T ve A geçmişte yok. Düzeltilmiş fiyatla açılış dolumu iyimser olabilir; kapanmış hisselerin bir kısmının verisi yok (hayatta kalan yanlılığı). Hedef karşılaştırması yıllık ortalama faizle yaklaşıktır.
