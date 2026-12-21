@@ -1,6 +1,6 @@
 {
  "ozet": {
-  "uretim_utc": "2026-12-21T17:37",
+  "uretim_utc": "2026-12-21T23:46",
   "on_kayit": "2026-12-21",
   "baslangic": "2026-12-21",
   "aktif_gun": 0,
@@ -8,17 +8,15 @@
   "ort_fark_S_eksi_Z_pct": null,
   "nw_t": null,
   "hukum": "BEKLIYOR",
-  "karar_gunu": 0,
+  "karar_gunu": 1,
   "z_nakit_gun": 0,
   "kacirilan_firsat_gun": 0,
-  "islem_Z": 0,
-  "islem_S": 0,
+  "islem_Z": 1,
+  "islem_S": 3,
   "ayni_secim_gun": 0,
   "nakit_orani_yillik": 36.0,
   "nakit_orani_tarih": "2026-10-23",
-  "sayac": {
-   "yayin_kaniti_yok": 1
-  },
+  "sayac": {},
   "metrik": {
    "Z": {},
    "S": {}
@@ -46,6 +44,17 @@
    "isaret_ayni": null
   }
  },
- "secim": {},
+ "secim": {
+  "2026-12-21": {
+   "Z": [
+    "THYAO"
+   ],
+   "S": [
+    "THYAO",
+    "DOHOL",
+    "BIMAS"
+   ]
+  }
+ },
  "resmi": null
 }
