@@ -1,6 +1,9 @@
 # Resmi Gazete - piyasa ile ilgili basliklar (son 7 gun; salt veri, tavsiye degildir)
 
-Uretim 2026-12-21T20:30 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+Uretim 2026-12-21T22:10 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+
+## 2026-12-22 - sayi 33468 (7 baslik, 0 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261222.htm)
+- (ilgili baslik yok)
 
 ## 2026-12-21 - sayi 33467 (6 baslik, 1 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261221.htm)
 - [– T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri](http://www.resmigazete.gov.tr/main.aspx?home=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221.htm&main=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-5.htm)
@@ -65,29 +68,5 @@ Uretim 2026-12-21T20:30 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil
 - [–– Sigortacılık Tekdüzen Hesap Planı ve İzahnamesi Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ](https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-10.htm) — Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumundan
   - Yururluk: MADDE 2- Bu Tebliğ yayımı tarihinde yürürlüğe girer.
   - MADDE 1- 1/10/2023 tarihli ve 32326 sayılı Resmî Gazete’de yayımlanan Sigortacılık Tekdüzen Hesap Planı ve İzahnamesi Hakkında Tebliğin 7 nci maddesinin birinci fıkrasında yer alan “1/1/2027” ibaresi “1/1/2028” şeklinde değiştirilmiştir.
-
-## 2026-12-15 - sayi 33461 (14 baslik, 5 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261215.htm)
-- [–– Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortasında Tarife Uygulama Esasları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-2.htm) — Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumundan
-  - Yururluk: MADDE 6- Bu Yönetmeliğin; a) 3 üncü, 4 üncü ve 5 inci maddeleri 1/1/2027 tarihinde, b) Diğer maddeleri yayımı tarihinde, yürürlüğe girer.
-  - MADDE 1- 14/7/2007 tarihli ve 26582 sayılı Resmî Gazete’de yayımlanan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortasında Tarife Uygulama Esasları Hakkında Yönetmeliğin 4 üncü maddesine aşağıdaki fıkra eklenmiştir. “(11) Kurum, ilgili mevzuat kapsamında sürücü takip ve analiz sistemi bu
-  - MADDE 3- Aynı Yönetmeliğin geçici 11 inci maddesinin ikinci fıkrasında yer alan “ulaştırma araçlarının yedek” ibaresi “ulaşım araçlarının” şeklinde, “araçlar” ibaresi “taşıtlar” şeklinde, “ulaştırma” ibaresi “ulaşım” şeklinde değiştirilmiş, aynı maddenin ondördüncü fıkrasının ikinci cümlesi aşağıdak
-- [–– Sigorta ve Reasürans ile Emeklilik Şirketlerinin Mali Bünyelerine İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-3.htm) — Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumundan
-  - Yururluk: MADDE 23- Bu Yönetmelik yayımı tarihinde yürürlüğe girer.
-  - MADDE 3- Aynı Yönetmeliğin 5 inci maddesinin birinci fıkrasının (a) bendine “mevduat” ibaresinden sonra gelmek üzere “ile genel olarak teminatların %30’unu ve bir bankada bulunanların payının toplam teminatların %10’unu aşmaması kaydıyla altın hesapları” ibaresi eklenmiş, (b) bendi aşağıdaki şekilde
-  - MADDE 4- Aynı Yönetmeliğin 6 ncı maddesinin dördüncü fıkrasına aşağıdaki cümle eklenmiş, beşinci fıkrasında yer alan “belgeleri” ibaresi “payları” olarak, yedinci fıkrasında yer alan “Sermayesinin en az %51’i Türkiye Cumhuriyeti Devletine ait şirketlerin İstanbul Menkul Kıymetler Borsasında” ibaresi
-  - MADDE 12- Aynı Yönetmeliğin 14 üncü maddesinin birinci ve ikinci fıkraları aşağıdaki şekilde değiştirilmiş, üçüncü fırkasında yer alan “Müsteşarlığa” ibaresi “Kuruma” olarak değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir. “(1) Şirketler, ortaklarının, yönetim kurulu üyelerinin, yönetim
-  - Ancak, şirketlerin BIST 100’de işlem gören ortakları, yönetim kurulu üyeleri, yönetim kurulu üyelerinin en az %5 oranında hissedarı olduğu ortaklıklar ve aynı topluluk içindeki diğer ortaklıklarda satın alabileceği hisse senetlerinin toplam stok değeri, şirketin kamuoyuna açıkladığı en son çeyrek dö
-- [–– Sigorta ve Reasürans ile Emeklilik Şirketlerinin Sermaye Yeterliliklerinin Ölçülmesine ve Değerlendirilmesine İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-4.htm) — Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumundan
-  - Yururluk: MADDE 6- Bu Yönetmelik 1/1/2027 tarihinde yürürlüğe girer.
-  - MADDE 2- Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasında yer alan “olanıdır.” ibaresi “olanı ile 8/A maddesi uyarınca elde edilen sonucun toplamıdır.” olarak değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir. “(2) Ancak gerekli özsermaye , sermaye yeterliliği tablosu hazırlama dönemind
-  - MADDE 3- Aynı Yönetmeliğin 8 inci maddesinin ikinci fıkrasında yer alan tablonun (c), (d), (e) ve (f) satırları aşağıdaki şekilde değiştirilmiş, (n) ve (o) satırları aşağıdaki şekilde yeniden düzenlenmiş, aynı maddenin altıncı fıkrasına “yoluyla” ibaresinden sonra gelmek üzere “8 inci maddenin üçünc
-  - MADDE 4- Aynı Yönetmeliğe 8 inci maddeden sonra gelmek üzere aşağıdaki madde eklenmiştir. “İlave özsermaye yükümlülüğü MADDE 8/A- (1) Şirketler, yürürlükte bulunan kefalet senetleri kapsamında verilen brüt teminat tutarının %0,5’inden az olmamak kaydıyla net teminat tutarının %5’i oranında ilave özs
-  - MADDE 1- (1) 6 ncı maddenin ikinci fıkrası 2027 yılı için %25, 2028 yılı için %33, 2029 yılı ve sonrası için %50 oranı esas alınarak uygulanır.
-- [–– Sigorta ve Reasürans ile Emeklilik Şirketlerinin Teknik Karşılıklarına ve Bu Karşılıkların Yatırılacağı Varlıklara İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-5.htm) — Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumundan
-  - Yururluk: MADDE 4- Bu Yönetmelik 1/1/2027 tarihinde yürürlüğe girer.
-  - MADDE 2- Aynı Yönetmeliğin 13 üncü maddesinin birinci fıkrasına aşağıdaki bent eklenmiştir. “i) Kamu borçlanma araçları fonu ve kamu kira sertifikaları katılım fonu katılma paylarının brüt teknik karşılıkların %40’ını aşan kısmı; altın fonu, altın katılım fonu ve altın borsa yatırım fonu katılma pay
-  - Kurulun beş katına kadar artırma ve sıfıra kadar indirme yetkisi saklı kalmak kaydıyla serbest fon katılma paylarının brüt teknik karşılıkların %2’sini aşan kısmı.”
-- [–– Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarında Değişiklik Yapılmasına Dair Genel Şartlar](https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-9.htm) — Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumundan
-  - Yururluk: MADDE 3- Bu Genel Şartlar 1/1/2027 tarihinde yürürlüğe girer.
 
 Gozlem amaclidir, tavsiye degildir.

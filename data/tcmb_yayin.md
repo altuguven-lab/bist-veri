@@ -32,8 +32,6 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 
 ## Önümüzdeki 14 gün (Veri Yayımlama Takvimi)
 
-- 2026-12-21 10:00 İktisadi Yönelim İstatistikleri ve Reel Kesim Güven Endeksi (Aralık 2026) (RİP)
-- 2026-12-21 10:00 İmalat Sanayi Kapasite Kullanım Oranı (Aralık 2026) (RİP)
 - 2026-12-22 10:00 Finansal Hizmetler İstatistikleri ve Finansal Hizmetler Güven Endeksi (Aralık 2026) (RİP)
 - 2026-12-22 14:30 Finansal Kesim Dışındaki Firmaların Döviz Varlık ve Yükümlülükleri (Ekim 2026) (RİP)
 - 2026-12-23 10:00 Hanehalkı Beklenti Anketi (Aralık 2026) (RİP)
@@ -49,7 +47,9 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 - 2026-12-24 17:00 Kredi Kâr Oranları (Haftalık Akım, Ağırlıklı Ortalama) (51. Hafta 2026) (RİP)
 - 2026-12-24 17:00 Mevduat Faiz Oranları (Haftalık Akım, Ağırlıklı Ortalama) (51. Hafta 2026) (RİP)
 - 2026-12-31 14:30 Banka ve Kredi Kartı Sektörel Harcama İstatistikleri (52. Hafta 2026) (RİP)
+- 2026-12-31 14:30 Bankalarca Mevduatlara Fiilen Uygulanan Azami Faiz Oranları (Stok Veri %) (Aylık) (Kasım 2026) (RİP)
 - 2026-12-31 14:30 Bankalarca İşletme Kredilerine Fiilen Uygulanan Azami Faiz Oranları (Aylık) (Kasım 2026) (RİP)
+- 2026-12-31 14:30 Finansman Şirketleri Kredi Faiz Oranları (Aylık Stok, Ağırlıklı Ortalama) (Kasım 2026) (RİP)
 - 2026-12-31 14:30 Kamu Bankalarınca Mevduatlara Fiilen Uygulanan Azami Faiz Oranları (Stok Veri %) (Aylık) (Kasım 2026) (RİP)
 - 2026-12-31 14:30 Uluslararası Rezervler ve Döviz Likiditesi (Haftalık) (52. Hafta 2026) (RİP)
 
