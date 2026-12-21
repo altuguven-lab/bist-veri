@@ -1,20 +1,20 @@
 {
- "olusturma_utc": "2026-12-14T22:07:17.502532+00:00",
+ "olusturma_utc": "2026-12-21T12:40:45.398619+00:00",
  "mod": "GERCEK",
  "dip_yuzdelik_esigi": 20.0,
  "atlanan": [],
  "semboller": {
   "AKBNK": {
    "banka": true,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 23.1,
-    "pddd_roe": 3.7,
-    "norm_fk_usd": 3.1,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
-    "kazanc_getirisi": 22.7,
-    "kazanc_getirisi_eksi_faiz": -13.3,
-    "temettu_verimi": 3.89,
+    "kazanc_getirisi": 21.7,
+    "kazanc_getirisi_eksi_faiz": -14.3,
+    "temettu_verimi": 3.73,
     "banka": {
      "nim_vekil": null,
      "risk_maliyeti": null,
@@ -58,91 +58,59 @@
      "pddd_usd": 1.3
     },
     "2026 (güncel)": {
-     "fk_tl": 4.41,
-     "fk_usd": 3.7,
-     "pddd_tl": 0.89,
-     "pddd_usd": 0.85
+     "fk_tl": 4.6,
+     "fk_usd": null,
+     "pddd_tl": 0.93,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 4.41,
+     "son": 4.6,
      "medyan": 4.34,
      "min": 1.21,
      "maks": 11.21,
-     "yuzdelik": 52.7,
-     "z": 0.13,
-     "n": 1439
-    },
-    "fk_usd": {
-     "son": 3.7,
-     "medyan": 3.46,
-     "min": 1.01,
-     "maks": 9.35,
      "yuzdelik": 56.7,
-     "z": 0.25,
-     "n": 1436
+     "z": 0.22,
+     "n": 1445
     },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.89,
-     "medyan": 1.02,
+     "son": 0.93,
+     "medyan": 1.01,
      "min": 0.39,
      "maks": 1.87,
-     "yuzdelik": 43.6,
-     "z": 0.02,
-     "n": 1487
-    },
-    "pddd_usd": {
-     "son": 0.85,
-     "medyan": 0.93,
-     "min": 0.29,
-     "maks": 1.71,
-     "yuzdelik": 47.0,
+     "yuzdelik": 45.5,
      "z": 0.12,
-     "n": 1484
-    }
+     "n": 1493
+    },
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 4.41,
+     "son": 4.6,
      "medyan": 6.39,
      "min": 3.74,
      "maks": 11.21,
-     "yuzdelik": 5.6,
-     "z": -1.5,
-     "n": 673
+     "yuzdelik": 10.6,
+     "z": -1.3,
+     "n": 679
     },
-    "fk_usd": {
-     "son": 3.7,
-     "medyan": 5.57,
-     "min": 2.75,
-     "maks": 9.35,
-     "yuzdelik": 10.1,
-     "z": -1.43,
-     "n": 670
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.89,
+     "son": 0.93,
      "medyan": 1.32,
-     "min": 0.88,
+     "min": 0.87,
      "maks": 1.87,
-     "yuzdelik": 0.7,
-     "z": -2.67,
-     "n": 673
+     "yuzdelik": 1.8,
+     "z": -2.3,
+     "n": 679
     },
-    "pddd_usd": {
-     "son": 0.85,
-     "medyan": 1.26,
-     "min": 0.84,
-     "maks": 1.71,
-     "yuzdelik": 0.7,
-     "z": -2.56,
-     "n": 670
-    }
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
-   "dip_fk_tms29": true,
-   "aday_tms29": true,
+   "dip_pddd_tms29": false,
+   "dip_fk_tms29": false,
+   "aday_tms29": false,
    "kalite_kar_usd": true,
    "kalite_ozkaynak_usd": true,
    "dip_pddd": false,
@@ -153,14 +121,14 @@
   },
   "YKBNK": {
    "banka": true,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 19.0,
-    "pddd_roe": 4.5,
-    "norm_fk_usd": 3.2,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
-    "kazanc_getirisi": 19.2,
-    "kazanc_getirisi_eksi_faiz": -16.8,
+    "kazanc_getirisi": 19.1,
+    "kazanc_getirisi_eksi_faiz": -16.9,
     "temettu_verimi": null,
     "banka": {
      "nim_vekil": 6.14,
@@ -205,91 +173,59 @@
      "pddd_usd": 1.23
     },
     "2026 (güncel)": {
-     "fk_tl": 5.21,
-     "fk_usd": 4.62,
+     "fk_tl": 5.25,
+     "fk_usd": null,
      "pddd_tl": 0.9,
-     "pddd_usd": 0.86
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 5.21,
-     "medyan": 3.9,
+     "son": 5.25,
+     "medyan": 3.91,
      "min": 1.39,
      "maks": 9.89,
-     "yuzdelik": 66.7,
-     "z": 0.56,
-     "n": 1439
+     "yuzdelik": 67.1,
+     "z": 0.58,
+     "n": 1445
     },
-    "fk_usd": {
-     "son": 4.62,
-     "medyan": 2.99,
-     "min": 1.17,
-     "maks": 8.86,
-     "yuzdelik": 67.3,
-     "z": 0.72,
-     "n": 1436
-    },
+    "fk_usd": null,
     "pddd_tl": {
      "son": 0.9,
      "medyan": 1.04,
      "min": 0.36,
      "maks": 1.79,
-     "yuzdelik": 41.9,
-     "z": 0.05,
-     "n": 1487
+     "yuzdelik": 42.6,
+     "z": 0.07,
+     "n": 1493
     },
-    "pddd_usd": {
-     "son": 0.86,
-     "medyan": 0.96,
-     "min": 0.28,
-     "maks": 1.64,
-     "yuzdelik": 43.2,
-     "z": 0.14,
-     "n": 1484
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 5.21,
-     "medyan": 6.14,
+     "son": 5.25,
+     "medyan": 6.11,
      "min": 3.18,
      "maks": 9.89,
-     "yuzdelik": 28.8,
-     "z": -0.45,
-     "n": 673
-    },
-    "fk_usd": {
-     "son": 4.62,
-     "medyan": 5.42,
-     "min": 2.54,
-     "maks": 8.86,
      "yuzdelik": 29.9,
-     "z": -0.27,
-     "n": 670
+     "z": -0.42,
+     "n": 679
     },
+    "fk_usd": null,
     "pddd_tl": {
      "son": 0.9,
      "medyan": 1.27,
-     "min": 0.88,
+     "min": 0.87,
      "maks": 1.79,
-     "yuzdelik": 0.4,
-     "z": -2.56,
-     "n": 673
+     "yuzdelik": 1.8,
+     "z": -2.41,
+     "n": 679
     },
-    "pddd_usd": {
-     "son": 0.86,
-     "medyan": 1.21,
-     "min": 0.85,
-     "maks": 1.64,
-     "yuzdelik": 0.4,
-     "z": -2.4,
-     "n": 670
-    }
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
+   "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
-   "aday_tms29": true,
+   "aday_tms29": false,
    "kalite_kar_usd": false,
    "kalite_ozkaynak_usd": true,
    "dip_pddd": false,
@@ -300,15 +236,15 @@
   },
   "GARAN": {
    "banka": true,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 26.3,
-    "pddd_roe": 4.1,
-    "norm_fk_usd": 3.7,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
-    "kazanc_getirisi": 20.7,
-    "kazanc_getirisi_eksi_faiz": -15.3,
-    "temettu_verimi": 3.79,
+    "kazanc_getirisi": 20.2,
+    "kazanc_getirisi_eksi_faiz": -15.8,
+    "temettu_verimi": 3.71,
     "banka": {
      "nim_vekil": null,
      "risk_maliyeti": null,
@@ -352,91 +288,59 @@
      "pddd_usd": 1.48
     },
     "2026 (güncel)": {
-     "fk_tl": 4.83,
-     "fk_usd": 4.08,
-     "pddd_tl": 1.12,
-     "pddd_usd": 1.07
+     "fk_tl": 4.94,
+     "fk_usd": null,
+     "pddd_tl": 1.15,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 4.83,
-     "medyan": 4.65,
+     "son": 4.94,
+     "medyan": 4.66,
      "min": 1.69,
      "maks": 6.87,
-     "yuzdelik": 60.2,
-     "z": 0.44,
-     "n": 1439
+     "yuzdelik": 64.7,
+     "z": 0.51,
+     "n": 1445
     },
-    "fk_usd": {
-     "son": 4.08,
-     "medyan": 3.94,
-     "min": 1.36,
-     "maks": 5.87,
-     "yuzdelik": 58.8,
-     "z": 0.57,
-     "n": 1436
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 1.12,
-     "medyan": 1.14,
+     "son": 1.15,
+     "medyan": 1.13,
      "min": 0.45,
      "maks": 2.19,
-     "yuzdelik": 48.6,
-     "z": 0.16,
-     "n": 1487
+     "yuzdelik": 51.0,
+     "z": 0.22,
+     "n": 1493
     },
-    "pddd_usd": {
-     "son": 1.07,
-     "medyan": 1.06,
-     "min": 0.37,
-     "maks": 2.14,
-     "yuzdelik": 51.8,
-     "z": 0.26,
-     "n": 1484
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 4.83,
-     "medyan": 5.16,
+     "son": 4.94,
+     "medyan": 5.15,
      "min": 3.35,
      "maks": 6.87,
-     "yuzdelik": 30.6,
-     "z": -0.57,
-     "n": 673
+     "yuzdelik": 37.0,
+     "z": -0.39,
+     "n": 679
     },
-    "fk_usd": {
-     "son": 4.08,
-     "medyan": 4.43,
-     "min": 2.47,
-     "maks": 5.87,
-     "yuzdelik": 28.2,
-     "z": -0.53,
-     "n": 670
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 1.12,
-     "medyan": 1.55,
+     "son": 1.15,
+     "medyan": 1.54,
      "min": 1.04,
      "maks": 2.19,
-     "yuzdelik": 4.0,
-     "z": -1.7,
-     "n": 673
+     "yuzdelik": 7.1,
+     "z": -1.54,
+     "n": 679
     },
-    "pddd_usd": {
-     "son": 1.07,
-     "medyan": 1.46,
-     "min": 1.0,
-     "maks": 2.14,
-     "yuzdelik": 4.8,
-     "z": -1.57,
-     "n": 670
-    }
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
+   "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
-   "aday_tms29": true,
+   "aday_tms29": false,
    "kalite_kar_usd": true,
    "kalite_ozkaynak_usd": true,
    "dip_pddd": false,
@@ -447,15 +351,15 @@
   },
   "ISCTR": {
    "banka": true,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 15.7,
-    "pddd_roe": 3.7,
-    "norm_fk_usd": 2.7,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
-    "kazanc_getirisi": 22.8,
-    "kazanc_getirisi_eksi_faiz": -13.2,
-    "temettu_verimi": 4.8,
+    "kazanc_getirisi": 22.3,
+    "kazanc_getirisi_eksi_faiz": -13.7,
+    "temettu_verimi": 4.72,
     "banka": {
      "nim_vekil": 3.15,
      "risk_maliyeti": 3.08,
@@ -499,91 +403,59 @@
      "pddd_usd": 0.9
     },
     "2026 (güncel)": {
-     "fk_tl": 4.4,
-     "fk_usd": 3.78,
-     "pddd_tl": 0.61,
-     "pddd_usd": 0.59
+     "fk_tl": 4.48,
+     "fk_usd": null,
+     "pddd_tl": 0.63,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 4.4,
-     "medyan": 4.04,
+     "son": 4.48,
+     "medyan": 4.07,
      "min": 1.66,
      "maks": 8.96,
-     "yuzdelik": 57.1,
-     "z": 0.21,
-     "n": 1439
+     "yuzdelik": 59.4,
+     "z": 0.26,
+     "n": 1445
     },
-    "fk_usd": {
-     "son": 3.78,
-     "medyan": 2.89,
-     "min": 1.36,
-     "maks": 8.04,
-     "yuzdelik": 61.0,
-     "z": 0.39,
-     "n": 1436
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.61,
+     "son": 0.63,
      "medyan": 0.81,
      "min": 0.32,
      "maks": 1.6,
-     "yuzdelik": 29.1,
-     "z": -0.47,
-     "n": 1487
+     "yuzdelik": 29.9,
+     "z": -0.43,
+     "n": 1493
     },
-    "pddd_usd": {
-     "son": 0.59,
-     "medyan": 0.76,
-     "min": 0.24,
-     "maks": 1.57,
-     "yuzdelik": 32.8,
-     "z": -0.34,
-     "n": 1484
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 4.4,
-     "medyan": 5.57,
+     "son": 4.48,
+     "medyan": 5.55,
      "min": 3.93,
      "maks": 8.96,
-     "yuzdelik": 10.8,
-     "z": -1.21,
-     "n": 673
+     "yuzdelik": 14.9,
+     "z": -1.11,
+     "n": 679
     },
-    "fk_usd": {
-     "son": 3.78,
-     "medyan": 4.73,
-     "min": 2.92,
-     "maks": 8.04,
-     "yuzdelik": 16.4,
-     "z": -1.08,
-     "n": 670
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.61,
+     "son": 0.63,
      "medyan": 0.97,
-     "min": 0.61,
+     "min": 0.6,
      "maks": 1.6,
-     "yuzdelik": 0.6,
-     "z": -2.17,
-     "n": 673
+     "yuzdelik": 1.6,
+     "z": -2.03,
+     "n": 679
     },
-    "pddd_usd": {
-     "son": 0.59,
-     "medyan": 0.93,
-     "min": 0.59,
-     "maks": 1.57,
-     "yuzdelik": 0.1,
-     "z": -2.07,
-     "n": 670
-    }
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
-   "dip_fk_tms29": true,
-   "aday_tms29": true,
+   "dip_pddd_tms29": false,
+   "dip_fk_tms29": false,
+   "aday_tms29": false,
    "kalite_kar_usd": false,
    "kalite_ozkaynak_usd": true,
    "dip_pddd": false,
@@ -594,15 +466,15 @@
   },
   "SAHOL": {
    "banka": false,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 6.7,
-    "pddd_roe": 5.0,
-    "norm_fk_usd": 20.6,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
-    "kazanc_getirisi": 16.4,
-    "kazanc_getirisi_eksi_faiz": -19.6,
-    "temettu_verimi": 1.93
+    "kazanc_getirisi": 15.9,
+    "kazanc_getirisi_eksi_faiz": -20.1,
+    "temettu_verimi": 1.86
    },
    "yillik": {
     "2021": {
@@ -636,94 +508,62 @@
      "pddd_usd": 0.5
     },
     "2026 (güncel)": {
-     "fk_tl": 6.09,
-     "fk_usd": 5.25,
-     "pddd_tl": 0.35,
-     "pddd_usd": 0.33
+     "fk_tl": 6.3,
+     "fk_usd": null,
+     "pddd_tl": 0.36,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 6.09,
-     "medyan": 4.1,
+     "son": 6.3,
+     "medyan": 4.13,
      "min": 1.83,
      "maks": 183.43,
-     "yuzdelik": 57.2,
-     "z": -0.15,
-     "n": 1188
+     "yuzdelik": 57.9,
+     "z": -0.12,
+     "n": 1194
     },
-    "fk_usd": {
-     "son": 5.25,
-     "medyan": 3.16,
-     "min": 1.28,
-     "maks": 98.86,
-     "yuzdelik": 57.3,
-     "z": 0.05,
-     "n": 1188
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.35,
+     "son": 0.36,
      "medyan": 0.66,
      "min": 0.33,
      "maks": 1.31,
-     "yuzdelik": 0.4,
-     "z": -2.02,
-     "n": 1487
+     "yuzdelik": 1.3,
+     "z": -1.9,
+     "n": 1493
     },
-    "pddd_usd": {
-     "son": 0.33,
-     "medyan": 0.59,
-     "min": 0.31,
-     "maks": 1.18,
-     "yuzdelik": 0.5,
-     "z": -1.94,
-     "n": 1484
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 6.09,
-     "medyan": 21.85,
-     "min": 6.09,
+     "son": 6.3,
+     "medyan": 21.64,
+     "min": 5.98,
      "maks": 183.43,
-     "yuzdelik": 0.2,
-     "z": -1.44,
-     "n": 422
+     "yuzdelik": 2.8,
+     "z": -1.37,
+     "n": 428
     },
-    "fk_usd": {
-     "son": 5.25,
-     "medyan": 16.63,
-     "min": 5.25,
-     "maks": 98.86,
-     "yuzdelik": 0.2,
-     "z": -1.3,
-     "n": 422
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.35,
-     "medyan": 0.58,
-     "min": 0.35,
+     "son": 0.36,
+     "medyan": 0.57,
+     "min": 0.34,
      "maks": 0.92,
-     "yuzdelik": 0.1,
-     "z": -2.25,
-     "n": 673
+     "yuzdelik": 1.8,
+     "z": -2.05,
+     "n": 679
     },
-    "pddd_usd": {
-     "son": 0.33,
-     "medyan": 0.55,
-     "min": 0.33,
-     "maks": 0.91,
-     "yuzdelik": 0.1,
-     "z": -2.14,
-     "n": 670
-    }
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
-   "dip_fk_tms29": true,
-   "aday_tms29": true,
+   "dip_pddd_tms29": false,
+   "dip_fk_tms29": false,
+   "aday_tms29": false,
    "kalite_kar_usd": true,
    "kalite_ozkaynak_usd": true,
-   "dip_pddd": true,
+   "dip_pddd": false,
    "dip_fk": false,
    "aday": false,
    "aday_kaliteli": false,
@@ -731,15 +571,15 @@
   },
   "KCHOL": {
    "banka": false,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 8.8,
-    "pddd_roe": 5.8,
-    "norm_fk_usd": 5.0,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
-    "kazanc_getirisi": 14.4,
-    "kazanc_getirisi_eksi_faiz": -21.6,
-    "temettu_verimi": 3.82
+    "kazanc_getirisi": 14.1,
+    "kazanc_getirisi_eksi_faiz": -21.9,
+    "temettu_verimi": 3.74
    },
    "yillik": {
     "2021": {
@@ -773,94 +613,62 @@
      "pddd_usd": 0.64
     },
     "2026 (güncel)": {
-     "fk_tl": 6.96,
-     "fk_usd": 6.14,
-     "pddd_tl": 0.53,
-     "pddd_usd": 0.51
+     "fk_tl": 7.11,
+     "fk_usd": null,
+     "pddd_tl": 0.54,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 6.96,
-     "medyan": 5.77,
+     "son": 7.11,
+     "medyan": 5.78,
      "min": 2.53,
      "maks": 273.12,
-     "yuzdelik": 69.3,
-     "z": -0.12,
-     "n": 1312
+     "yuzdelik": 71.9,
+     "z": -0.1,
+     "n": 1318
     },
-    "fk_usd": {
-     "son": 6.14,
-     "medyan": 4.25,
-     "min": 2.12,
-     "maks": 245.09,
-     "yuzdelik": 74.9,
-     "z": 0.04,
-     "n": 1309
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.53,
+     "son": 0.54,
      "medyan": 1.05,
      "min": 0.49,
      "maks": 2.32,
-     "yuzdelik": 2.2,
-     "z": -1.7,
-     "n": 1487
+     "yuzdelik": 3.6,
+     "z": -1.63,
+     "n": 1493
     },
-    "pddd_usd": {
-     "son": 0.51,
-     "medyan": 0.96,
-     "min": 0.45,
-     "maks": 2.08,
-     "yuzdelik": 2.5,
-     "z": -1.71,
-     "n": 1484
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 6.96,
-     "medyan": 13.38,
+     "son": 7.11,
+     "medyan": 13.3,
      "min": 4.63,
      "maks": 273.12,
-     "yuzdelik": 36.6,
-     "z": -0.69,
-     "n": 546
+     "yuzdelik": 39.1,
+     "z": -0.66,
+     "n": 552
     },
-    "fk_usd": {
-     "son": 6.14,
-     "medyan": 11.47,
-     "min": 3.38,
-     "maks": 245.09,
-     "yuzdelik": 43.1,
-     "z": -0.6,
-     "n": 543
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.53,
+     "son": 0.54,
      "medyan": 0.74,
      "min": 0.49,
      "maks": 1.37,
-     "yuzdelik": 2.5,
-     "z": -1.69,
-     "n": 673
+     "yuzdelik": 4.7,
+     "z": -1.56,
+     "n": 679
     },
-    "pddd_usd": {
-     "son": 0.51,
-     "medyan": 0.7,
-     "min": 0.45,
-     "maks": 1.38,
-     "yuzdelik": 3.9,
-     "z": -1.6,
-     "n": 670
-    }
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
+   "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
    "aday_tms29": false,
    "kalite_kar_usd": true,
    "kalite_ozkaynak_usd": true,
-   "dip_pddd": true,
+   "dip_pddd": false,
    "dip_fk": false,
    "aday": false,
    "aday_kaliteli": false,
@@ -868,23 +676,23 @@
   },
   "THYAO": {
    "banka": false,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 15.5,
-    "pddd_roe": 2.5,
-    "norm_fk_usd": 1.8,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
-    "kazanc_getirisi": 31.7,
-    "kazanc_getirisi_eksi_faiz": -4.3,
+    "kazanc_getirisi": 31.2,
+    "kazanc_getirisi_eksi_faiz": -4.8,
     "temettu_verimi": null,
     "borc_nakit": {
-     "fd_favok_tl": 5.1,
+     "fd_favok_tl": 5.2,
      "fd_favok_usd": 4.5,
      "net_borc_favok": 2.7,
-     "fd_satis": 0.69,
+     "fd_satis": 0.7,
      "favok_marji": 15.4,
      "net_kar_marji": 10.0,
-     "fcf_verimi": 26.9,
+     "fcf_verimi": 26.5,
      "nakit_kar_orani": 1.57,
      "bilanco_donemi": "2026/09"
     }
@@ -921,94 +729,62 @@
      "pddd_usd": 0.43
     },
     "2026 (güncel)": {
-     "fk_tl": 3.15,
-     "fk_usd": 2.67,
+     "fk_tl": 3.21,
+     "fk_usd": null,
      "pddd_tl": 0.41,
-     "pddd_usd": 0.39
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 3.15,
+     "son": 3.21,
      "medyan": 3.15,
      "min": 1.95,
      "maks": 10.38,
-     "yuzdelik": 50.1,
-     "z": -0.42,
-     "n": 1263
+     "yuzdelik": 51.7,
+     "z": -0.37,
+     "n": 1269
     },
-    "fk_usd": {
-     "son": 2.67,
-     "medyan": 2.61,
-     "min": 1.46,
-     "maks": 5.58,
-     "yuzdelik": 52.2,
-     "z": -0.12,
-     "n": 1260
-    },
+    "fk_usd": null,
     "pddd_tl": {
      "son": 0.41,
      "medyan": 0.63,
      "min": 0.33,
      "maks": 1.93,
-     "yuzdelik": 14.7,
-     "z": -1.12,
-     "n": 1487
+     "yuzdelik": 15.9,
+     "z": -1.07,
+     "n": 1493
     },
-    "pddd_usd": {
-     "son": 0.39,
-     "medyan": 0.55,
-     "min": 0.28,
-     "maks": 1.37,
-     "yuzdelik": 16.8,
-     "z": -1.05,
-     "n": 1484
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 3.15,
+     "son": 3.21,
      "medyan": 2.73,
      "min": 1.95,
      "maks": 3.41,
-     "yuzdelik": 91.8,
-     "z": 1.34,
-     "n": 673
+     "yuzdelik": 94.4,
+     "z": 1.47,
+     "n": 679
     },
-    "fk_usd": {
-     "son": 2.67,
-     "medyan": 2.28,
-     "min": 1.46,
-     "maks": 2.85,
-     "yuzdelik": 94.5,
-     "z": 1.3,
-     "n": 670
-    },
+    "fk_usd": null,
     "pddd_tl": {
      "son": 0.41,
      "medyan": 0.53,
      "min": 0.33,
      "maks": 1.0,
-     "yuzdelik": 15.0,
-     "z": -1.11,
-     "n": 673
+     "yuzdelik": 16.2,
+     "z": -1.04,
+     "n": 679
     },
-    "pddd_usd": {
-     "son": 0.39,
-     "medyan": 0.51,
-     "min": 0.31,
-     "maks": 0.91,
-     "yuzdelik": 16.0,
-     "z": -1.08,
-     "n": 670
-    }
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
+   "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
    "aday_tms29": false,
    "kalite_kar_usd": false,
    "kalite_ozkaynak_usd": true,
-   "dip_pddd": true,
+   "dip_pddd": false,
    "dip_fk": false,
    "aday": false,
    "aday_kaliteli": false,
@@ -1016,23 +792,23 @@
   },
   "TAVHL": {
    "banka": false,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 10.0,
-    "pddd_roe": 10.5,
-    "norm_fk_usd": 9.3,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
-    "kazanc_getirisi": 8.6,
-    "kazanc_getirisi_eksi_faiz": -27.4,
-    "temettu_verimi": 1.24,
+    "kazanc_getirisi": 8.7,
+    "kazanc_getirisi_eksi_faiz": -27.3,
+    "temettu_verimi": 1.26,
     "borc_nakit": {
-     "fd_favok_tl": 5.1,
-     "fd_favok_usd": 4.5,
+     "fd_favok_tl": 5.0,
+     "fd_favok_usd": 4.4,
      "net_borc_favok": 2.0,
-     "fd_satis": 1.42,
+     "fd_satis": 1.41,
      "favok_marji": 31.8,
      "net_kar_marji": 7.2,
-     "fcf_verimi": 12.0,
+     "fcf_verimi": 12.2,
      "nakit_kar_orani": 2.88,
      "bilanco_donemi": "2026/09"
     }
@@ -1069,89 +845,57 @@
      "pddd_usd": 1.31
     },
     "2026 (güncel)": {
-     "fk_tl": 11.64,
-     "fk_usd": 10.62,
-     "pddd_tl": 1.1,
-     "pddd_usd": 1.05
+     "fk_tl": 11.47,
+     "fk_usd": null,
+     "pddd_tl": 1.08,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 11.64,
-     "medyan": 18.46,
+     "son": 11.47,
+     "medyan": 18.43,
      "min": 6.9,
      "maks": 175.55,
-     "yuzdelik": 29.4,
-     "z": -0.77,
-     "n": 1194
+     "yuzdelik": 28.1,
+     "z": -0.79,
+     "n": 1200
     },
-    "fk_usd": {
-     "son": 10.62,
-     "medyan": 15.73,
-     "min": 5.32,
-     "maks": 202.78,
-     "yuzdelik": 32.6,
-     "z": -0.54,
-     "n": 1191
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 1.1,
+     "son": 1.08,
      "medyan": 1.29,
      "min": 0.79,
      "maks": 2.11,
-     "yuzdelik": 27.3,
-     "z": -0.68,
-     "n": 1487
+     "yuzdelik": 26.1,
+     "z": -0.75,
+     "n": 1493
     },
-    "pddd_usd": {
-     "son": 1.05,
-     "medyan": 1.19,
-     "min": 0.63,
-     "maks": 2.06,
-     "yuzdelik": 33.0,
-     "z": -0.45,
-     "n": 1484
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 11.64,
-     "medyan": 14.37,
+     "son": 11.47,
+     "medyan": 14.22,
      "min": 7.36,
      "maks": 49.19,
-     "yuzdelik": 39.7,
-     "z": -0.63,
-     "n": 673
+     "yuzdelik": 37.8,
+     "z": -0.66,
+     "n": 679
     },
-    "fk_usd": {
-     "son": 10.62,
-     "medyan": 11.36,
-     "min": 5.48,
-     "maks": 35.05,
-     "yuzdelik": 44.8,
-     "z": -0.36,
-     "n": 670
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 1.1,
+     "son": 1.08,
      "medyan": 1.4,
      "min": 0.9,
      "maks": 2.11,
-     "yuzdelik": 8.8,
-     "z": -1.4,
-     "n": 673
+     "yuzdelik": 8.0,
+     "z": -1.46,
+     "n": 679
     },
-    "pddd_usd": {
-     "son": 1.05,
-     "medyan": 1.33,
-     "min": 0.85,
-     "maks": 2.06,
-     "yuzdelik": 9.7,
-     "z": -1.31,
-     "n": 670
-    }
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
+   "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
    "aday_tms29": false,
    "kalite_kar_usd": true,
@@ -1164,23 +908,23 @@
   },
   "EREGL": {
    "banka": false,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 2.9,
-    "pddd_roe": 20.6,
-    "norm_fk_usd": 17.2,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
     "kazanc_getirisi": 4.4,
     "kazanc_getirisi_eksi_faiz": -31.6,
-    "temettu_verimi": 1.82,
+    "temettu_verimi": 1.79,
     "borc_nakit": {
-     "fd_favok_tl": 8.1,
-     "fd_favok_usd": 7.0,
+     "fd_favok_tl": 8.2,
+     "fd_favok_usd": 7.1,
      "net_borc_favok": 1.3,
      "fd_satis": 0.77,
      "favok_marji": 11.0,
      "net_kar_marji": 2.8,
-     "fcf_verimi": 22.3,
+     "fcf_verimi": 22.0,
      "nakit_kar_orani": 6.74,
      "bilanco_donemi": "2026/09"
     }
@@ -1217,94 +961,62 @@
      "pddd_usd": 0.58
     },
     "2026 (güncel)": {
-     "fk_tl": 22.51,
-     "fk_usd": 20.86,
-     "pddd_tl": 0.63,
-     "pddd_usd": 0.6
+     "fk_tl": 22.89,
+     "fk_usd": null,
+     "pddd_tl": 0.64,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 22.51,
-     "medyan": 11.45,
+     "son": 22.89,
+     "medyan": 11.5,
      "min": 4.57,
      "maks": 521.12,
-     "yuzdelik": 77.3,
-     "z": 0.23,
-     "n": 1368
+     "yuzdelik": 78.0,
+     "z": 0.24,
+     "n": 1374
     },
-    "fk_usd": {
-     "son": 20.86,
-     "medyan": 9.19,
-     "min": 2.92,
-     "maks": 500.5,
-     "yuzdelik": 78.2,
-     "z": 0.33,
-     "n": 1365
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.63,
+     "son": 0.64,
      "medyan": 0.95,
      "min": 0.47,
      "maks": 2.38,
-     "yuzdelik": 7.9,
-     "z": -1.36,
-     "n": 1488
+     "yuzdelik": 9.2,
+     "z": -1.31,
+     "n": 1494
     },
-    "pddd_usd": {
-     "son": 0.6,
-     "medyan": 0.88,
-     "min": 0.44,
-     "maks": 1.74,
-     "yuzdelik": 8.0,
-     "z": -1.36,
-     "n": 1485
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 22.51,
-     "medyan": 19.25,
+     "son": 22.89,
+     "medyan": 19.35,
      "min": 8.12,
      "maks": 521.12,
-     "yuzdelik": 64.8,
-     "z": -0.2,
-     "n": 674
+     "yuzdelik": 66.3,
+     "z": -0.18,
+     "n": 680
     },
-    "fk_usd": {
-     "son": 20.86,
-     "medyan": 16.01,
-     "min": 6.19,
-     "maks": 500.5,
-     "yuzdelik": 66.6,
-     "z": -0.12,
-     "n": 671
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.63,
+     "son": 0.64,
      "medyan": 0.76,
      "min": 0.47,
      "maks": 1.05,
-     "yuzdelik": 17.4,
-     "z": -0.97,
-     "n": 674
+     "yuzdelik": 20.3,
+     "z": -0.87,
+     "n": 680
     },
-    "pddd_usd": {
-     "son": 0.6,
-     "medyan": 0.71,
-     "min": 0.44,
-     "maks": 0.99,
-     "yuzdelik": 17.7,
-     "z": -0.92,
-     "n": 671
-    }
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
+   "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
    "aday_tms29": false,
    "kalite_kar_usd": true,
    "kalite_ozkaynak_usd": true,
-   "dip_pddd": true,
+   "dip_pddd": false,
    "dip_fk": false,
    "aday": false,
    "aday_kaliteli": false,
@@ -1312,20 +1024,20 @@
   },
   "ASELS": {
    "banka": false,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 19.9,
-    "pddd_roe": 22.8,
-    "norm_fk_usd": 46.8,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
-    "kazanc_getirisi": 3.1,
-    "kazanc_getirisi_eksi_faiz": -32.9,
+    "kazanc_getirisi": 3.0,
+    "kazanc_getirisi_eksi_faiz": -33.0,
     "temettu_verimi": 0.12,
     "borc_nakit": {
-     "fd_favok_tl": 21.7,
-     "fd_favok_usd": 18.6,
+     "fd_favok_tl": 22.2,
+     "fd_favok_usd": 19.0,
      "net_borc_favok": 0.6,
-     "fd_satis": 5.45,
+     "fd_satis": 5.57,
      "favok_marji": 29.4,
      "net_kar_marji": 19.0,
      "fcf_verimi": -1.6,
@@ -1365,87 +1077,55 @@
      "pddd_usd": 5.49
     },
     "2026 (güncel)": {
-     "fk_tl": 32.75,
-     "fk_usd": 27.55,
-     "pddd_tl": 4.75,
-     "pddd_usd": 4.55
+     "fk_tl": 33.65,
+     "fk_usd": null,
+     "pddd_tl": 4.88,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 32.75,
-     "medyan": 22.07,
+     "son": 33.65,
+     "medyan": 22.15,
      "min": 6.48,
      "maks": 103.07,
-     "yuzdelik": 67.0,
-     "z": 0.67,
-     "n": 1240
+     "yuzdelik": 68.1,
+     "z": 0.7,
+     "n": 1246
     },
-    "fk_usd": {
-     "son": 27.55,
-     "medyan": 17.32,
-     "min": 3.74,
-     "maks": 90.27,
-     "yuzdelik": 67.5,
-     "z": 0.72,
-     "n": 1237
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 4.75,
-     "medyan": 2.9,
+     "son": 4.88,
+     "medyan": 2.91,
      "min": 1.11,
      "maks": 8.44,
-     "yuzdelik": 75.5,
-     "z": 0.9,
-     "n": 1487
-    },
-    "pddd_usd": {
-     "son": 4.55,
-     "medyan": 2.75,
-     "min": 1.07,
-     "maks": 7.99,
-     "yuzdelik": 76.4,
+     "yuzdelik": 77.2,
      "z": 0.95,
-     "n": 1484
-    }
+     "n": 1493
+    },
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 32.75,
-     "medyan": 34.03,
+     "son": 33.65,
+     "medyan": 33.98,
      "min": 17.96,
      "maks": 58.37,
-     "yuzdelik": 47.1,
-     "z": 0.07,
-     "n": 673
+     "yuzdelik": 49.3,
+     "z": 0.15,
+     "n": 679
     },
-    "fk_usd": {
-     "son": 27.55,
-     "medyan": 28.51,
-     "min": 12.94,
-     "maks": 47.95,
-     "yuzdelik": 47.9,
-     "z": 0.14,
-     "n": 670
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 4.75,
-     "medyan": 4.69,
+     "son": 4.88,
+     "medyan": 4.71,
      "min": 1.9,
      "maks": 8.44,
-     "yuzdelik": 51.1,
-     "z": 0.39,
-     "n": 673
+     "yuzdelik": 53.5,
+     "z": 0.46,
+     "n": 679
     },
-    "pddd_usd": {
-     "son": 4.55,
-     "medyan": 4.51,
-     "min": 1.73,
-     "maks": 7.99,
-     "yuzdelik": 51.6,
-     "z": 0.41,
-     "n": 670
-    }
+    "pddd_usd": null
    },
    "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
@@ -1460,20 +1140,20 @@
   },
   "ASTOR": {
    "banka": false,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 15.3,
-    "pddd_roe": 23.7,
-    "norm_fk_usd": 12.6,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
-    "kazanc_getirisi": 3.2,
-    "kazanc_getirisi_eksi_faiz": -32.8,
-    "temettu_verimi": 1.41,
+    "kazanc_getirisi": 3.5,
+    "kazanc_getirisi_eksi_faiz": -32.5,
+    "temettu_verimi": 1.5,
     "borc_nakit": {
-     "fd_favok_tl": 9.4,
-     "fd_favok_usd": 8.2,
+     "fd_favok_tl": 8.9,
+     "fd_favok_usd": 7.7,
      "net_borc_favok": 0.0,
-     "fd_satis": 2.76,
+     "fd_satis": 2.58,
      "favok_marji": 33.5,
      "net_kar_marji": 10.7,
      "fcf_verimi": -0.8,
@@ -1501,94 +1181,62 @@
      "pddd_usd": 3.85
     },
     "2026 (güncel)": {
-     "fk_tl": 30.77,
-     "fk_usd": 25.71,
-     "pddd_tl": 3.79,
-     "pddd_usd": 3.63
+     "fk_tl": 28.91,
+     "fk_usd": null,
+     "pddd_tl": 3.56,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 30.77,
-     "medyan": 16.88,
+     "son": 28.91,
+     "medyan": 17.02,
      "min": 8.57,
      "maks": 100.63,
-     "yuzdelik": 74.3,
-     "z": 0.7,
-     "n": 974
+     "yuzdelik": 69.8,
+     "z": 0.58,
+     "n": 980
     },
-    "fk_usd": {
-     "son": 25.71,
-     "medyan": 14.44,
-     "min": 6.45,
-     "maks": 47.95,
-     "yuzdelik": 79.8,
-     "z": 0.94,
-     "n": 971
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 3.79,
-     "medyan": 6.02,
+     "son": 3.56,
+     "medyan": 5.98,
      "min": 3.24,
      "maks": 28.8,
-     "yuzdelik": 12.5,
-     "z": -1.07,
-     "n": 974
+     "yuzdelik": 6.4,
+     "z": -1.17,
+     "n": 980
     },
-    "pddd_usd": {
-     "son": 3.63,
-     "medyan": 5.67,
-     "min": 3.05,
-     "maks": 22.39,
-     "yuzdelik": 13.5,
-     "z": -1.08,
-     "n": 971
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 30.77,
-     "medyan": 14.27,
+     "son": 28.91,
+     "medyan": 14.29,
      "min": 8.57,
      "maks": 36.11,
-     "yuzdelik": 92.3,
-     "z": 1.91,
-     "n": 673
+     "yuzdelik": 87.2,
+     "z": 1.7,
+     "n": 679
     },
-    "fk_usd": {
-     "son": 25.71,
-     "medyan": 11.66,
-     "min": 6.45,
-     "maks": 31.65,
-     "yuzdelik": 90.3,
-     "z": 1.75,
-     "n": 670
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 3.79,
-     "medyan": 5.04,
+     "son": 3.56,
+     "medyan": 5.01,
      "min": 3.24,
      "maks": 9.45,
-     "yuzdelik": 18.1,
-     "z": -1.09,
-     "n": 673
+     "yuzdelik": 9.3,
+     "z": -1.32,
+     "n": 679
     },
-    "pddd_usd": {
-     "son": 3.63,
-     "medyan": 4.82,
-     "min": 3.05,
-     "maks": 9.15,
-     "yuzdelik": 19.6,
-     "z": -1.06,
-     "n": 670
-    }
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
+   "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
    "aday_tms29": false,
    "kalite_kar_usd": false,
    "kalite_ozkaynak_usd": true,
-   "dip_pddd": true,
+   "dip_pddd": false,
    "dip_fk": false,
    "aday": false,
    "aday_kaliteli": false,
@@ -1596,23 +1244,23 @@
   },
   "MGROS": {
    "banka": false,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 6.3,
-    "pddd_roe": 10.9,
-    "norm_fk_usd": 4.3,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
-    "kazanc_getirisi": 7.8,
-    "kazanc_getirisi_eksi_faiz": -28.2,
-    "temettu_verimi": 2.74,
+    "kazanc_getirisi": 7.5,
+    "kazanc_getirisi_eksi_faiz": -28.5,
+    "temettu_verimi": 2.65,
     "borc_nakit": {
-     "fd_favok_tl": 7.9,
-     "fd_favok_usd": 6.9,
+     "fd_favok_tl": 8.2,
+     "fd_favok_usd": 7.1,
      "net_borc_favok": 0.4,
      "fd_satis": 0.13,
      "favok_marji": 1.9,
      "net_kar_marji": 1.0,
-     "fcf_verimi": 31.0,
+     "fcf_verimi": 30.1,
      "nakit_kar_orani": 6.28,
      "bilanco_donemi": "2026/09"
     }
@@ -1649,94 +1297,62 @@
      "pddd_usd": 1.21
     },
     "2026 (güncel)": {
-     "fk_tl": 12.87,
-     "fk_usd": 11.55,
-     "pddd_tl": 0.72,
-     "pddd_usd": 0.69
+     "fk_tl": 13.31,
+     "fk_usd": null,
+     "pddd_tl": 0.74,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 12.87,
-     "medyan": 11.58,
+     "son": 13.31,
+     "medyan": 11.62,
      "min": 2.7,
      "maks": 94.16,
-     "yuzdelik": 58.6,
-     "z": 0.09,
-     "n": 1320
+     "yuzdelik": 60.5,
+     "z": 0.13,
+     "n": 1326
     },
-    "fk_usd": {
-     "son": 11.55,
-     "medyan": 10.28,
-     "min": 2.12,
-     "maks": 61.42,
-     "yuzdelik": 60.1,
-     "z": 0.27,
-     "n": 1317
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.72,
-     "medyan": 6.9,
+     "son": 0.74,
+     "medyan": 2.47,
      "min": 0.69,
      "maks": 530.56,
-     "yuzdelik": 0.3,
-     "z": -1.23,
-     "n": 1487
+     "yuzdelik": 0.9,
+     "z": -1.21,
+     "n": 1493
     },
-    "pddd_usd": {
-     "son": 0.69,
-     "medyan": 6.15,
-     "min": 0.67,
-     "maks": 429.54,
-     "yuzdelik": 0.3,
-     "z": -1.22,
-     "n": 1484
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 12.87,
-     "medyan": 11.31,
+     "son": 13.31,
+     "medyan": 11.33,
      "min": 5.85,
      "maks": 16.3,
-     "yuzdelik": 75.2,
-     "z": 0.74,
-     "n": 673
+     "yuzdelik": 78.8,
+     "z": 0.88,
+     "n": 679
     },
-    "fk_usd": {
-     "son": 11.55,
-     "medyan": 9.83,
-     "min": 4.29,
-     "maks": 14.2,
-     "yuzdelik": 78.4,
-     "z": 0.82,
-     "n": 670
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.72,
-     "medyan": 1.39,
+     "son": 0.74,
+     "medyan": 1.38,
      "min": 0.69,
      "maks": 2.47,
-     "yuzdelik": 0.7,
-     "z": -2.65,
-     "n": 673
+     "yuzdelik": 1.9,
+     "z": -2.44,
+     "n": 679
     },
-    "pddd_usd": {
-     "son": 0.69,
-     "medyan": 1.31,
-     "min": 0.67,
-     "maks": 2.44,
-     "yuzdelik": 0.6,
-     "z": -2.54,
-     "n": 670
-    }
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
+   "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
    "aday_tms29": false,
    "kalite_kar_usd": false,
    "kalite_ozkaynak_usd": true,
-   "dip_pddd": true,
+   "dip_pddd": false,
    "dip_fk": false,
    "aday": false,
    "aday_kaliteli": false,
@@ -1744,23 +1360,23 @@
   },
   "BIMAS": {
    "banka": false,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 19.1,
-    "pddd_roe": 10.2,
-    "norm_fk_usd": 11.7,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
-    "kazanc_getirisi": 7.7,
-    "kazanc_getirisi_eksi_faiz": -28.3,
-    "temettu_verimi": 1.86,
+    "kazanc_getirisi": 7.3,
+    "kazanc_getirisi_eksi_faiz": -28.7,
+    "temettu_verimi": 1.77,
     "borc_nakit": {
-     "fd_favok_tl": 8.3,
-     "fd_favok_usd": 7.2,
+     "fd_favok_tl": 8.7,
+     "fd_favok_usd": 7.6,
      "net_borc_favok": 0.4,
-     "fd_satis": 0.44,
+     "fd_satis": 0.46,
      "favok_marji": 6.1,
      "net_kar_marji": 3.7,
-     "fcf_verimi": 10.0,
+     "fcf_verimi": 9.6,
      "nakit_kar_orani": 1.79,
      "bilanco_donemi": "2026/09"
     }
@@ -1797,94 +1413,62 @@
      "pddd_usd": 2.05
     },
     "2026 (güncel)": {
-     "fk_tl": 12.99,
-     "fk_usd": 11.3,
-     "pddd_tl": 2.03,
-     "pddd_usd": 1.95
+     "fk_tl": 13.7,
+     "fk_usd": null,
+     "pddd_tl": 2.14,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 12.99,
-     "medyan": 13.69,
+     "son": 13.7,
+     "medyan": 13.68,
      "min": 4.81,
      "maks": 21.45,
-     "yuzdelik": 40.8,
-     "z": 0.04,
-     "n": 1440
+     "yuzdelik": 50.3,
+     "z": 0.21,
+     "n": 1446
     },
-    "fk_usd": {
-     "son": 11.3,
-     "medyan": 10.55,
-     "min": 4.01,
-     "maks": 18.68,
-     "yuzdelik": 60.5,
-     "z": 0.38,
-     "n": 1437
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 2.03,
-     "medyan": 4.11,
+     "son": 2.14,
+     "medyan": 4.1,
      "min": 1.38,
      "maks": 10.05,
-     "yuzdelik": 8.6,
-     "z": -1.29,
-     "n": 1488
+     "yuzdelik": 11.4,
+     "z": -1.19,
+     "n": 1494
     },
-    "pddd_usd": {
-     "son": 1.95,
-     "medyan": 3.84,
-     "min": 1.3,
-     "maks": 9.14,
-     "yuzdelik": 8.4,
-     "z": -1.25,
-     "n": 1485
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 12.99,
-     "medyan": 13.93,
+     "son": 13.7,
+     "medyan": 13.89,
      "min": 9.24,
      "maks": 21.45,
-     "yuzdelik": 41.7,
-     "z": -0.38,
-     "n": 674
+     "yuzdelik": 48.8,
+     "z": -0.13,
+     "n": 680
     },
-    "fk_usd": {
-     "son": 11.3,
-     "medyan": 11.56,
-     "min": 7.17,
-     "maks": 18.68,
-     "yuzdelik": 47.1,
-     "z": -0.18,
-     "n": 671
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 2.03,
+     "son": 2.14,
      "medyan": 2.43,
      "min": 1.6,
      "maks": 4.5,
-     "yuzdelik": 11.1,
-     "z": -1.08,
-     "n": 674
+     "yuzdelik": 16.6,
+     "z": -0.84,
+     "n": 680
     },
-    "pddd_usd": {
-     "son": 1.95,
-     "medyan": 2.3,
-     "min": 1.49,
-     "maks": 4.42,
-     "yuzdelik": 10.1,
-     "z": -1.01,
-     "n": 671
-    }
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
+   "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
    "aday_tms29": false,
    "kalite_kar_usd": true,
    "kalite_ozkaynak_usd": true,
-   "dip_pddd": true,
+   "dip_pddd": false,
    "dip_fk": false,
    "aday": false,
    "aday_kaliteli": false,
@@ -1892,23 +1476,23 @@
   },
   "TUPRS": {
    "banka": false,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 30.1,
-    "pddd_roe": 3.7,
-    "norm_fk_usd": 7.3,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
-    "kazanc_getirisi": 21.2,
-    "kazanc_getirisi_eksi_faiz": -14.8,
-    "temettu_verimi": 5.39,
+    "kazanc_getirisi": 19.3,
+    "kazanc_getirisi_eksi_faiz": -16.7,
+    "temettu_verimi": 4.92,
     "borc_nakit": {
-     "fd_favok_tl": 2.4,
-     "fd_favok_usd": 2.1,
+     "fd_favok_tl": 2.7,
+     "fd_favok_usd": 2.3,
      "net_borc_favok": -1.1,
-     "fd_satis": 0.25,
+     "fd_satis": 0.29,
      "favok_marji": 12.2,
      "net_kar_marji": 9.0,
-     "fcf_verimi": 30.6,
+     "fcf_verimi": 28.0,
      "nakit_kar_orani": 1.55,
      "bilanco_donemi": "2026/09"
     }
@@ -1945,87 +1529,55 @@
      "pddd_usd": 1.0
     },
     "2026 (güncel)": {
-     "fk_tl": 4.72,
-     "fk_usd": 4.2,
-     "pddd_tl": 1.17,
-     "pddd_usd": 1.12
+     "fk_tl": 5.17,
+     "fk_usd": null,
+     "pddd_tl": 1.28,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 4.72,
-     "medyan": 9.21,
+     "son": 5.17,
+     "medyan": 9.16,
      "min": 2.01,
      "maks": 47.25,
-     "yuzdelik": 32.4,
-     "z": -0.76,
-     "n": 1320
+     "yuzdelik": 38.4,
+     "z": -0.63,
+     "n": 1326
     },
-    "fk_usd": {
-     "son": 4.2,
-     "medyan": 7.33,
-     "min": 1.56,
-     "maks": 29.11,
-     "yuzdelik": 38.7,
-     "z": -0.49,
-     "n": 1317
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 1.17,
-     "medyan": 1.96,
+     "son": 1.28,
+     "medyan": 1.95,
      "min": 0.61,
      "maks": 6.35,
-     "yuzdelik": 22.9,
-     "z": -0.9,
-     "n": 1487
+     "yuzdelik": 35.4,
+     "z": -0.74,
+     "n": 1493
     },
-    "pddd_usd": {
-     "son": 1.12,
-     "medyan": 1.79,
-     "min": 0.56,
-     "maks": 5.12,
-     "yuzdelik": 23.5,
-     "z": -0.87,
-     "n": 1484
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 4.72,
-     "medyan": 10.54,
+     "son": 5.17,
+     "medyan": 10.49,
      "min": 3.3,
      "maks": 19.45,
-     "yuzdelik": 32.5,
-     "z": -1.04,
-     "n": 673
+     "yuzdelik": 36.5,
+     "z": -0.86,
+     "n": 679
     },
-    "fk_usd": {
-     "son": 4.2,
-     "medyan": 9.11,
-     "min": 2.37,
-     "maks": 16.17,
-     "yuzdelik": 34.9,
-     "z": -0.77,
-     "n": 670
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 1.17,
+     "son": 1.28,
      "medyan": 1.21,
      "min": 0.61,
      "maks": 2.22,
-     "yuzdelik": 40.7,
-     "z": -0.11,
-     "n": 673
+     "yuzdelik": 67.7,
+     "z": 0.3,
+     "n": 679
     },
-    "pddd_usd": {
-     "son": 1.12,
-     "medyan": 1.15,
-     "min": 0.56,
-     "maks": 2.05,
-     "yuzdelik": 41.8,
-     "z": -0.08,
-     "n": 670
-    }
+    "pddd_usd": null
    },
    "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
@@ -2040,23 +1592,23 @@
   },
   "TOASO": {
    "banka": false,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 29.3,
-    "pddd_roe": 6.1,
-    "norm_fk_usd": 5.8,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
-    "kazanc_getirisi": 12.9,
-    "kazanc_getirisi_eksi_faiz": -23.1,
-    "temettu_verimi": 7.35,
+    "kazanc_getirisi": 12.1,
+    "kazanc_getirisi_eksi_faiz": -23.9,
+    "temettu_verimi": 6.88,
     "borc_nakit": {
-     "fd_favok_tl": 11.4,
-     "fd_favok_usd": 9.7,
+     "fd_favok_tl": 11.9,
+     "fd_favok_usd": 10.2,
      "net_borc_favok": 2.8,
-     "fd_satis": 0.37,
+     "fd_satis": 0.38,
      "favok_marji": 3.8,
      "net_kar_marji": 4.0,
-     "fcf_verimi": -29.9,
+     "fcf_verimi": -28.1,
      "nakit_kar_orani": -1.29,
      "bilanco_donemi": "2026/09"
     }
@@ -2093,94 +1645,62 @@
      "pddd_usd": 2.26
     },
     "2026 (güncel)": {
-     "fk_tl": 7.75,
-     "fk_usd": 6.58,
-     "pddd_tl": 1.87,
-     "pddd_usd": 1.79
+     "fk_tl": 8.27,
+     "fk_usd": null,
+     "pddd_tl": 2.0,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 7.75,
-     "medyan": 10.24,
+     "son": 8.27,
+     "medyan": 10.23,
      "min": 4.87,
      "maks": 45.94,
-     "yuzdelik": 26.8,
-     "z": -0.69,
-     "n": 1439
+     "yuzdelik": 30.8,
+     "z": -0.57,
+     "n": 1445
     },
-    "fk_usd": {
-     "son": 6.58,
-     "medyan": 7.93,
-     "min": 3.68,
-     "maks": 42.63,
-     "yuzdelik": 35.1,
-     "z": -0.48,
-     "n": 1436
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 1.87,
-     "medyan": 4.08,
+     "son": 2.0,
+     "medyan": 4.03,
      "min": 1.23,
      "maks": 13.8,
-     "yuzdelik": 6.6,
-     "z": -1.33,
-     "n": 1487
+     "yuzdelik": 9.5,
+     "z": -1.22,
+     "n": 1493
     },
-    "pddd_usd": {
-     "son": 1.79,
-     "medyan": 4.0,
-     "min": 1.14,
-     "maks": 12.44,
-     "yuzdelik": 6.8,
-     "z": -1.35,
-     "n": 1484
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 7.75,
-     "medyan": 10.73,
+     "son": 8.27,
+     "medyan": 10.56,
      "min": 4.87,
      "maks": 45.94,
-     "yuzdelik": 37.0,
-     "z": -0.7,
-     "n": 673
+     "yuzdelik": 39.2,
+     "z": -0.61,
+     "n": 679
     },
-    "fk_usd": {
-     "son": 6.58,
-     "medyan": 9.34,
-     "min": 3.68,
-     "maks": 42.63,
-     "yuzdelik": 37.3,
-     "z": -0.66,
-     "n": 670
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 1.87,
+     "son": 2.0,
      "medyan": 2.39,
      "min": 1.23,
      "maks": 4.9,
-     "yuzdelik": 14.6,
-     "z": -1.02,
-     "n": 673
+     "yuzdelik": 20.9,
+     "z": -0.75,
+     "n": 679
     },
-    "pddd_usd": {
-     "son": 1.79,
-     "medyan": 2.27,
-     "min": 1.14,
-     "maks": 4.87,
-     "yuzdelik": 15.1,
-     "z": -0.96,
-     "n": 670
-    }
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
+   "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
    "aday_tms29": false,
    "kalite_kar_usd": true,
    "kalite_ozkaynak_usd": true,
-   "dip_pddd": true,
+   "dip_pddd": false,
    "dip_fk": false,
    "aday": false,
    "aday_kaliteli": false,
@@ -2188,23 +1708,23 @@
   },
   "FROTO": {
    "banka": false,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 18.9,
-    "pddd_roe": 5.5,
-    "norm_fk_usd": 2.2,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
-    "kazanc_getirisi": 15.3,
-    "kazanc_getirisi_eksi_faiz": -20.7,
-    "temettu_verimi": 11.06,
+    "kazanc_getirisi": 14.6,
+    "kazanc_getirisi_eksi_faiz": -21.4,
+    "temettu_verimi": 10.55,
     "borc_nakit": {
-     "fd_favok_tl": 6.6,
-     "fd_favok_usd": 5.9,
+     "fd_favok_tl": 6.8,
+     "fd_favok_usd": 6.0,
      "net_borc_favok": 2.6,
-     "fd_satis": 0.34,
+     "fd_satis": 0.35,
      "favok_marji": 5.9,
      "net_kar_marji": 3.4,
-     "fcf_verimi": 27.5,
+     "fcf_verimi": 26.4,
      "nakit_kar_orani": 2.34,
      "bilanco_donemi": "2026/09"
     }
@@ -2241,94 +1761,62 @@
      "pddd_usd": 1.98
     },
     "2026 (güncel)": {
-     "fk_tl": 6.55,
-     "fk_usd": 5.63,
-     "pddd_tl": 1.09,
-     "pddd_usd": 1.04
+     "fk_tl": 6.87,
+     "fk_usd": null,
+     "pddd_tl": 1.14,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 6.55,
-     "medyan": 7.62,
+     "son": 6.87,
+     "medyan": 7.61,
      "min": 4.07,
      "maks": 19.17,
-     "yuzdelik": 26.0,
-     "z": -0.6,
-     "n": 1440
+     "yuzdelik": 29.7,
+     "z": -0.46,
+     "n": 1446
     },
-    "fk_usd": {
-     "son": 5.63,
-     "medyan": 6.26,
-     "min": 3.03,
-     "maks": 18.34,
-     "yuzdelik": 32.6,
-     "z": -0.25,
-     "n": 1437
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 1.09,
-     "medyan": 6.38,
-     "min": 1.09,
+     "son": 1.14,
+     "medyan": 4.49,
+     "min": 1.08,
      "maks": 15.53,
-     "yuzdelik": 0.1,
-     "z": -2.1,
-     "n": 1488
+     "yuzdelik": 0.6,
+     "z": -2.02,
+     "n": 1494
     },
-    "pddd_usd": {
-     "son": 1.04,
-     "medyan": 5.83,
-     "min": 1.04,
-     "maks": 17.27,
-     "yuzdelik": 0.1,
-     "z": -2.13,
-     "n": 1485
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 6.55,
-     "medyan": 6.95,
+     "son": 6.87,
+     "medyan": 6.94,
      "min": 4.07,
      "maks": 10.32,
-     "yuzdelik": 41.8,
-     "z": 0.06,
-     "n": 674
+     "yuzdelik": 46.8,
+     "z": 0.28,
+     "n": 680
     },
-    "fk_usd": {
-     "son": 5.63,
-     "medyan": 5.89,
-     "min": 3.11,
-     "maks": 8.71,
-     "yuzdelik": 42.5,
-     "z": 0.19,
-     "n": 671
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 1.09,
+     "son": 1.14,
      "medyan": 2.46,
-     "min": 1.09,
+     "min": 1.08,
      "maks": 4.49,
-     "yuzdelik": 0.1,
-     "z": -2.44,
-     "n": 674
+     "yuzdelik": 1.3,
+     "z": -2.24,
+     "n": 680
     },
-    "pddd_usd": {
-     "son": 1.04,
-     "medyan": 2.35,
-     "min": 1.04,
-     "maks": 4.37,
-     "yuzdelik": 0.1,
-     "z": -2.38,
-     "n": 671
-    }
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
+   "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
    "aday_tms29": false,
    "kalite_kar_usd": false,
    "kalite_ozkaynak_usd": true,
-   "dip_pddd": true,
+   "dip_pddd": false,
    "dip_fk": false,
    "aday": false,
    "aday_kaliteli": false,
@@ -2336,23 +1824,23 @@
   },
   "ENKAI": {
    "banka": false,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 10.8,
-    "pddd_roe": 9.3,
-    "norm_fk_usd": 9.3,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
-    "kazanc_getirisi": 9.0,
-    "kazanc_getirisi_eksi_faiz": -27.0,
-    "temettu_verimi": 3.92,
+    "kazanc_getirisi": 8.4,
+    "kazanc_getirisi_eksi_faiz": -27.6,
+    "temettu_verimi": 3.67,
     "borc_nakit": {
-     "fd_favok_tl": 6.4,
-     "fd_favok_usd": 5.3,
+     "fd_favok_tl": 7.1,
+     "fd_favok_usd": 5.8,
      "net_borc_favok": -4.0,
-     "fd_satis": 1.03,
+     "fd_satis": 1.14,
      "favok_marji": 19.5,
      "net_kar_marji": 18.9,
-     "fcf_verimi": 6.3,
+     "fcf_verimi": 6.0,
      "nakit_kar_orani": 0.9,
      "bilanco_donemi": "2026/09"
     }
@@ -2389,91 +1877,59 @@
      "pddd_usd": 1.3
     },
     "2026 (güncel)": {
-     "fk_tl": 11.09,
-     "fk_usd": 9.41,
-     "pddd_tl": 1.04,
-     "pddd_usd": 1.0
+     "fk_tl": 11.85,
+     "fk_usd": null,
+     "pddd_tl": 1.11,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 11.09,
+     "son": 11.85,
      "medyan": 13.1,
      "min": 7.57,
      "maks": 99.6,
-     "yuzdelik": 17.8,
-     "z": -0.6,
-     "n": 1311
+     "yuzdelik": 27.6,
+     "z": -0.46,
+     "n": 1317
     },
-    "fk_usd": {
-     "son": 9.41,
-     "medyan": 10.2,
-     "min": 6.09,
-     "maks": 87.27,
-     "yuzdelik": 31.1,
-     "z": -0.4,
-     "n": 1308
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 1.04,
+     "son": 1.11,
      "medyan": 1.21,
      "min": 0.81,
      "maks": 1.82,
-     "yuzdelik": 24.3,
-     "z": -0.84,
-     "n": 1487
+     "yuzdelik": 32.9,
+     "z": -0.45,
+     "n": 1493
     },
-    "pddd_usd": {
-     "son": 1.0,
-     "medyan": 1.09,
-     "min": 0.72,
-     "maks": 1.8,
-     "yuzdelik": 32.3,
-     "z": -0.57,
-     "n": 1484
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 11.09,
-     "medyan": 12.48,
+     "son": 11.85,
+     "medyan": 12.47,
      "min": 9.25,
      "maks": 17.44,
-     "yuzdelik": 10.0,
-     "z": -1.15,
-     "n": 673
+     "yuzdelik": 27.7,
+     "z": -0.54,
+     "n": 679
     },
-    "fk_usd": {
-     "son": 9.41,
-     "medyan": 10.5,
-     "min": 7.86,
-     "maks": 13.82,
-     "yuzdelik": 11.2,
-     "z": -1.14,
-     "n": 670
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 1.04,
+     "son": 1.11,
      "medyan": 1.23,
      "min": 0.9,
      "maks": 1.75,
-     "yuzdelik": 9.7,
-     "z": -1.35,
-     "n": 673
+     "yuzdelik": 22.2,
+     "z": -0.81,
+     "n": 679
     },
-    "pddd_usd": {
-     "son": 1.0,
-     "medyan": 1.18,
-     "min": 0.86,
-     "maks": 1.66,
-     "yuzdelik": 11.6,
-     "z": -1.26,
-     "n": 670
-    }
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
-   "dip_fk_tms29": true,
-   "aday_tms29": true,
+   "dip_pddd_tms29": false,
+   "dip_fk_tms29": false,
+   "aday_tms29": false,
    "kalite_kar_usd": false,
    "kalite_ozkaynak_usd": true,
    "dip_pddd": false,
@@ -2484,14 +1940,14 @@
   },
   "TTKOM": {
    "banka": false,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 10.6,
-    "pddd_roe": 4.5,
-    "norm_fk_usd": 4.1,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
-    "kazanc_getirisi": 18.7,
-    "kazanc_getirisi_eksi_faiz": -17.3,
+    "kazanc_getirisi": 18.2,
+    "kazanc_getirisi_eksi_faiz": -17.8,
     "temettu_verimi": null,
     "borc_nakit": {
      "fd_favok_tl": 2.1,
@@ -2500,7 +1956,7 @@
      "fd_satis": 0.74,
      "favok_marji": 39.6,
      "net_kar_marji": 7.9,
-     "fcf_verimi": -27.6,
+     "fcf_verimi": -27.0,
      "nakit_kar_orani": 3.66,
      "bilanco_donemi": "2026/09"
     }
@@ -2537,94 +1993,62 @@
      "pddd_usd": 0.96
     },
     "2026 (güncel)": {
-     "fk_tl": 5.36,
-     "fk_usd": 4.91,
-     "pddd_tl": 0.5,
-     "pddd_usd": 0.48
+     "fk_tl": 5.5,
+     "fk_usd": null,
+     "pddd_tl": 0.51,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 5.36,
-     "medyan": 7.34,
+     "son": 5.5,
+     "medyan": 7.32,
      "min": 4.24,
      "maks": 35.17,
-     "yuzdelik": 11.8,
-     "z": -0.94,
-     "n": 1439
+     "yuzdelik": 13.7,
+     "z": -0.89,
+     "n": 1445
     },
-    "fk_usd": {
-     "son": 4.91,
-     "medyan": 5.84,
-     "min": 2.87,
-     "maks": 20.68,
-     "yuzdelik": 30.2,
-     "z": -0.55,
-     "n": 1436
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.5,
-     "medyan": 1.81,
+     "son": 0.51,
+     "medyan": 1.67,
      "min": 0.5,
      "maks": 5.0,
-     "yuzdelik": 0.1,
-     "z": -2.1,
-     "n": 1487
+     "yuzdelik": 0.7,
+     "z": -2.03,
+     "n": 1493
     },
-    "pddd_usd": {
-     "son": 0.48,
-     "medyan": 1.5,
-     "min": 0.48,
-     "maks": 4.73,
-     "yuzdelik": 0.1,
-     "z": -2.11,
-     "n": 1484
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 5.36,
-     "medyan": 6.82,
+     "son": 5.5,
+     "medyan": 6.81,
      "min": 4.26,
      "maks": 19.61,
-     "yuzdelik": 22.4,
-     "z": -0.85,
-     "n": 673
+     "yuzdelik": 25.5,
+     "z": -0.78,
+     "n": 679
     },
-    "fk_usd": {
-     "son": 4.91,
-     "medyan": 5.57,
-     "min": 3.17,
-     "maks": 16.6,
-     "yuzdelik": 32.4,
-     "z": -0.54,
-     "n": 670
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.5,
+     "son": 0.51,
      "medyan": 1.07,
      "min": 0.5,
      "maks": 1.67,
-     "yuzdelik": 0.3,
-     "z": -2.9,
-     "n": 673
+     "yuzdelik": 1.5,
+     "z": -2.7,
+     "n": 679
     },
-    "pddd_usd": {
-     "son": 0.48,
-     "medyan": 1.0,
-     "min": 0.48,
-     "maks": 1.6,
-     "yuzdelik": 0.1,
-     "z": -2.78,
-     "n": 670
-    }
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
+   "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
    "aday_tms29": false,
    "kalite_kar_usd": false,
    "kalite_ozkaynak_usd": true,
-   "dip_pddd": true,
+   "dip_pddd": false,
    "dip_fk": false,
    "aday": false,
    "aday_kaliteli": false,
@@ -2632,23 +2056,23 @@
   },
   "AEFES": {
    "banka": false,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 5.8,
-    "pddd_roe": 10.3,
-    "norm_fk_usd": 2.5,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
-    "kazanc_getirisi": 9.0,
-    "kazanc_getirisi_eksi_faiz": -27.0,
-    "temettu_verimi": 2.23,
+    "kazanc_getirisi": 9.2,
+    "kazanc_getirisi_eksi_faiz": -26.8,
+    "temettu_verimi": 2.26,
     "borc_nakit": {
-     "fd_favok_tl": 5.5,
+     "fd_favok_tl": 5.4,
      "fd_favok_usd": 5.0,
      "net_borc_favok": 0.9,
-     "fd_satis": 0.81,
+     "fd_satis": 0.8,
      "favok_marji": 16.1,
      "net_kar_marji": 2.3,
-     "fcf_verimi": 35.2,
+     "fcf_verimi": 35.8,
      "nakit_kar_orani": 6.79,
      "bilanco_donemi": "2026/09"
     }
@@ -2685,94 +2109,62 @@
      "pddd_usd": 0.89
     },
     "2026 (güncel)": {
-     "fk_tl": 11.05,
-     "fk_usd": 11.3,
-     "pddd_tl": 0.63,
-     "pddd_usd": 0.6
+     "fk_tl": 10.9,
+     "fk_usd": null,
+     "pddd_tl": 0.62,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 11.05,
-     "medyan": 7.52,
+     "son": 10.9,
+     "medyan": 7.61,
      "min": 1.83,
      "maks": 39.21,
-     "yuzdelik": 72.6,
-     "z": 0.64,
-     "n": 1440
+     "yuzdelik": 70.8,
+     "z": 0.62,
+     "n": 1446
     },
-    "fk_usd": {
-     "son": 11.3,
-     "medyan": 6.64,
-     "min": 1.27,
-     "maks": 19.66,
-     "yuzdelik": 85.2,
-     "z": 1.02,
-     "n": 1437
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.63,
+     "son": 0.62,
      "medyan": 1.08,
      "min": 0.53,
      "maks": 2.75,
-     "yuzdelik": 3.7,
-     "z": -1.84,
-     "n": 1488
+     "yuzdelik": 3.5,
+     "z": -1.86,
+     "n": 1494
     },
-    "pddd_usd": {
-     "son": 0.6,
-     "medyan": 0.97,
-     "min": 0.49,
-     "maks": 2.4,
-     "yuzdelik": 3.9,
-     "z": -1.73,
-     "n": 1485
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 11.05,
-     "medyan": 5.85,
+     "son": 10.9,
+     "medyan": 5.86,
      "min": 2.83,
      "maks": 12.1,
-     "yuzdelik": 93.6,
-     "z": 1.48,
-     "n": 674
+     "yuzdelik": 90.3,
+     "z": 1.42,
+     "n": 680
     },
-    "fk_usd": {
-     "son": 11.3,
-     "medyan": 5.0,
-     "min": 2.09,
-     "maks": 11.63,
-     "yuzdelik": 99.3,
-     "z": 1.72,
-     "n": 671
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.63,
+     "son": 0.62,
      "medyan": 1.02,
      "min": 0.61,
      "maks": 2.45,
-     "yuzdelik": 1.0,
-     "z": -1.96,
-     "n": 674
+     "yuzdelik": 0.6,
+     "z": -1.97,
+     "n": 680
     },
-    "pddd_usd": {
-     "son": 0.6,
-     "medyan": 0.97,
-     "min": 0.58,
-     "maks": 2.4,
-     "yuzdelik": 0.7,
-     "z": -1.87,
-     "n": 671
-    }
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
+   "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
    "aday_tms29": false,
    "kalite_kar_usd": false,
    "kalite_ozkaynak_usd": true,
-   "dip_pddd": true,
+   "dip_pddd": false,
    "dip_fk": false,
    "aday": false,
    "aday_kaliteli": false,
@@ -2780,23 +2172,23 @@
   },
   "PGSUS": {
    "banka": false,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 2.2,
-    "pddd_roe": 26.4,
-    "norm_fk_usd": 2.5,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
-    "kazanc_getirisi": 3.1,
-    "kazanc_getirisi_eksi_faiz": -32.9,
+    "kazanc_getirisi": 2.9,
+    "kazanc_getirisi_eksi_faiz": -33.1,
     "temettu_verimi": null,
     "borc_nakit": {
-     "fd_favok_tl": 6.3,
-     "fd_favok_usd": 5.6,
+     "fd_favok_tl": 6.4,
+     "fd_favok_usd": 5.7,
      "net_borc_favok": 3.9,
-     "fd_satis": 1.02,
+     "fd_satis": 1.04,
      "favok_marji": 18.2,
      "net_kar_marji": 1.1,
-     "fcf_verimi": 68.5,
+     "fcf_verimi": 64.0,
      "nakit_kar_orani": 18.52,
      "bilanco_donemi": "2026/09"
     }
@@ -2833,94 +2225,62 @@
      "pddd_usd": 0.82
     },
     "2026 (güncel)": {
-     "fk_tl": 31.93,
-     "fk_usd": 26.3,
-     "pddd_tl": 0.6,
-     "pddd_usd": 0.58
+     "fk_tl": 34.3,
+     "fk_usd": null,
+     "pddd_tl": 0.65,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 31.93,
-     "medyan": 6.36,
+     "son": 34.3,
+     "medyan": 6.38,
      "min": 3.79,
      "maks": 38.84,
-     "yuzdelik": 95.5,
-     "z": 2.51,
-     "n": 1011
+     "yuzdelik": 96.6,
+     "z": 2.58,
+     "n": 1017
     },
-    "fk_usd": {
-     "son": 26.3,
-     "medyan": 4.7,
-     "min": 2.8,
-     "maks": 33.96,
-     "yuzdelik": 93.8,
-     "z": 2.56,
-     "n": 1008
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.6,
+     "son": 0.65,
      "medyan": 1.68,
      "min": 0.51,
      "maks": 5.59,
-     "yuzdelik": 2.5,
-     "z": -1.89,
-     "n": 1488
+     "yuzdelik": 6.8,
+     "z": -1.75,
+     "n": 1494
     },
-    "pddd_usd": {
-     "son": 0.58,
-     "medyan": 1.53,
-     "min": 0.48,
-     "maks": 5.03,
-     "yuzdelik": 2.6,
-     "z": -1.88,
-     "n": 1485
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 31.93,
-     "medyan": 5.96,
+     "son": 34.3,
+     "medyan": 5.97,
      "min": 3.88,
      "maks": 38.84,
-     "yuzdelik": 93.3,
-     "z": 2.76,
-     "n": 674
+     "yuzdelik": 94.9,
+     "z": 2.79,
+     "n": 680
     },
-    "fk_usd": {
-     "son": 26.3,
-     "medyan": 4.6,
-     "min": 2.9,
-     "maks": 26.3,
-     "yuzdelik": 100.0,
-     "z": 3.61,
-     "n": 671
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.6,
-     "medyan": 1.25,
+     "son": 0.65,
+     "medyan": 1.24,
      "min": 0.51,
      "maks": 2.33,
-     "yuzdelik": 5.5,
-     "z": -1.5,
-     "n": 674
+     "yuzdelik": 15.0,
+     "z": -1.31,
+     "n": 680
     },
-    "pddd_usd": {
-     "son": 0.58,
-     "medyan": 1.15,
-     "min": 0.48,
-     "maks": 2.28,
-     "yuzdelik": 5.8,
-     "z": -1.47,
-     "n": 671
-    }
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
+   "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
    "aday_tms29": false,
    "kalite_kar_usd": false,
    "kalite_ozkaynak_usd": true,
-   "dip_pddd": true,
+   "dip_pddd": false,
    "dip_fk": false,
    "aday": false,
    "aday_kaliteli": false,
@@ -2928,11 +2288,11 @@
   },
   "HALKB": {
    "banka": true,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 15.1,
-    "pddd_roe": 6.9,
-    "norm_fk_usd": 8.7,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
     "kazanc_getirisi": 12.5,
     "kazanc_getirisi_eksi_faiz": -23.5,
@@ -2980,87 +2340,55 @@
      "pddd_usd": 1.29
     },
     "2026 (güncel)": {
-     "fk_tl": 8.0,
-     "fk_usd": 7.04,
-     "pddd_tl": 1.09,
-     "pddd_usd": 1.04
+     "fk_tl": 7.98,
+     "fk_usd": null,
+     "pddd_tl": 1.08,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 8.0,
-     "medyan": 9.51,
+     "son": 7.98,
+     "medyan": 9.49,
      "min": 4.71,
      "maks": 56.39,
-     "yuzdelik": 33.8,
+     "yuzdelik": 33.7,
      "z": -0.51,
-     "n": 1439
+     "n": 1445
     },
-    "fk_usd": {
-     "son": 7.04,
-     "medyan": 7.64,
-     "min": 3.46,
-     "maks": 36.27,
-     "yuzdelik": 40.5,
-     "z": -0.32,
-     "n": 1436
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 1.09,
+     "son": 1.08,
      "medyan": 0.9,
      "min": 0.51,
      "maks": 1.83,
-     "yuzdelik": 72.9,
-     "z": 0.58,
-     "n": 1487
-    },
-    "pddd_usd": {
-     "son": 1.04,
-     "medyan": 0.85,
-     "min": 0.45,
-     "maks": 1.73,
      "yuzdelik": 72.7,
-     "z": 0.63,
-     "n": 1484
-    }
+     "z": 0.57,
+     "n": 1493
+    },
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 8.0,
-     "medyan": 8.9,
+     "son": 7.98,
+     "medyan": 8.87,
      "min": 5.91,
      "maks": 13.64,
-     "yuzdelik": 30.2,
-     "z": -0.6,
-     "n": 673
+     "yuzdelik": 29.9,
+     "z": -0.61,
+     "n": 679
     },
-    "fk_usd": {
-     "son": 7.04,
-     "medyan": 7.77,
-     "min": 5.15,
-     "maks": 12.32,
-     "yuzdelik": 32.2,
-     "z": -0.55,
-     "n": 670
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 1.09,
+     "son": 1.08,
      "medyan": 1.1,
      "min": 0.73,
      "maks": 1.83,
-     "yuzdelik": 47.5,
-     "z": -0.09,
-     "n": 673
+     "yuzdelik": 47.6,
+     "z": -0.1,
+     "n": 679
     },
-    "pddd_usd": {
-     "son": 1.04,
-     "medyan": 1.05,
-     "min": 0.66,
-     "maks": 1.73,
-     "yuzdelik": 48.1,
-     "z": -0.06,
-     "n": 670
-    }
+    "pddd_usd": null
    },
    "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
@@ -3075,14 +2403,14 @@
   },
   "VAKBN": {
    "banka": true,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 24.7,
-    "pddd_roe": 3.1,
-    "norm_fk_usd": 4.1,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
-    "kazanc_getirisi": 25.9,
-    "kazanc_getirisi_eksi_faiz": -10.1,
+    "kazanc_getirisi": 27.6,
+    "kazanc_getirisi_eksi_faiz": -8.4,
     "temettu_verimi": null,
     "banka": {
      "nim_vekil": 4.21,
@@ -3127,102 +2455,70 @@
      "pddd_usd": 1.12
     },
     "2026 (güncel)": {
-     "fk_tl": 3.86,
-     "fk_usd": 3.3,
-     "pddd_tl": 0.8,
-     "pddd_usd": 0.76
+     "fk_tl": 3.62,
+     "fk_usd": null,
+     "pddd_tl": 0.75,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 3.86,
+     "son": 3.62,
      "medyan": 6.02,
      "min": 3.27,
      "maks": 16.52,
-     "yuzdelik": 3.8,
-     "z": -1.59,
-     "n": 1439
+     "yuzdelik": 1.6,
+     "z": -1.78,
+     "n": 1445
     },
-    "fk_usd": {
-     "son": 3.3,
-     "medyan": 4.79,
-     "min": 2.58,
-     "maks": 10.62,
-     "yuzdelik": 6.5,
-     "z": -1.43,
-     "n": 1436
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.8,
+     "son": 0.75,
      "medyan": 0.96,
      "min": 0.45,
      "maks": 1.75,
-     "yuzdelik": 25.7,
-     "z": -0.76,
-     "n": 1487
+     "yuzdelik": 16.8,
+     "z": -1.04,
+     "n": 1493
     },
-    "pddd_usd": {
-     "son": 0.76,
-     "medyan": 0.91,
-     "min": 0.39,
-     "maks": 1.61,
-     "yuzdelik": 30.2,
-     "z": -0.45,
-     "n": 1484
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 3.86,
-     "medyan": 5.55,
-     "min": 3.86,
+     "son": 3.62,
+     "medyan": 5.54,
+     "min": 3.54,
      "maks": 9.15,
-     "yuzdelik": 0.3,
-     "z": -2.19,
-     "n": 673
-    },
-    "fk_usd": {
-     "son": 3.3,
-     "medyan": 4.7,
-     "min": 3.3,
-     "maks": 6.79,
-     "yuzdelik": 0.1,
-     "z": -2.43,
-     "n": 670
-    },
-    "pddd_tl": {
-     "son": 0.8,
-     "medyan": 1.08,
-     "min": 0.8,
-     "maks": 1.59,
-     "yuzdelik": 0.3,
-     "z": -2.34,
-     "n": 673
-    },
-    "pddd_usd": {
-     "son": 0.76,
-     "medyan": 1.03,
-     "min": 0.75,
-     "maks": 1.51,
      "yuzdelik": 0.6,
-     "z": -2.18,
-     "n": 670
-    }
+     "z": -2.48,
+     "n": 679
+    },
+    "fk_usd": null,
+    "pddd_tl": {
+     "son": 0.75,
+     "medyan": 1.08,
+     "min": 0.73,
+     "maks": 1.59,
+     "yuzdelik": 0.6,
+     "z": -2.71,
+     "n": 679
+    },
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
-   "dip_fk_tms29": true,
-   "aday_tms29": true,
+   "dip_pddd_tms29": false,
+   "dip_fk_tms29": false,
+   "aday_tms29": false,
    "kalite_kar_usd": true,
    "kalite_ozkaynak_usd": true,
    "dip_pddd": false,
-   "dip_fk": true,
+   "dip_fk": false,
    "aday": false,
    "aday_kaliteli": false,
    "son_bilanco": "2026/09"
   },
   "OTKAR": {
    "banka": false,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": -119.0,
     "pddd_roe": null,
@@ -3232,13 +2528,13 @@
     "kazanc_getirisi_eksi_faiz": null,
     "temettu_verimi": null,
     "borc_nakit": {
-     "fd_favok_tl": 225.0,
-     "fd_favok_usd": 157.3,
+     "fd_favok_tl": 227.5,
+     "fd_favok_usd": 158.8,
      "net_borc_favok": 95.6,
-     "fd_satis": 1.26,
+     "fd_satis": 1.27,
      "favok_marji": 0.8,
      "net_kar_marji": -12.8,
-     "fcf_verimi": -47.0,
+     "fcf_verimi": -45.9,
      "nakit_kar_orani": null,
      "bilanco_donemi": "2026/09"
     }
@@ -3277,53 +2573,37 @@
     "2026 (güncel)": {
      "fk_tl": null,
      "fk_usd": null,
-     "pddd_tl": 9.91,
-     "pddd_usd": 9.49
+     "pddd_tl": 10.18,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": null,
     "fk_usd": null,
     "pddd_tl": {
-     "son": 9.91,
-     "medyan": 7.74,
+     "son": 10.18,
+     "medyan": 7.75,
      "min": 2.72,
      "maks": 30.15,
-     "yuzdelik": 72.9,
-     "z": 0.33,
-     "n": 1485
+     "yuzdelik": 74.1,
+     "z": 0.38,
+     "n": 1491
     },
-    "pddd_usd": {
-     "son": 9.49,
-     "medyan": 6.75,
-     "min": 2.6,
-     "maks": 27.34,
-     "yuzdelik": 73.3,
-     "z": 0.43,
-     "n": 1482
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": null,
     "fk_usd": null,
     "pddd_tl": {
-     "son": 9.91,
-     "medyan": 6.12,
+     "son": 10.18,
+     "medyan": 6.13,
      "min": 3.98,
-     "maks": 10.52,
-     "yuzdelik": 98.7,
-     "z": 2.42,
-     "n": 671
+     "maks": 10.57,
+     "yuzdelik": 99.1,
+     "z": 2.47,
+     "n": 677
     },
-    "pddd_usd": {
-     "son": 9.49,
-     "medyan": 5.84,
-     "min": 3.7,
-     "maks": 10.15,
-     "yuzdelik": 98.7,
-     "z": 2.35,
-     "n": 668
-    }
+    "pddd_usd": null
    },
    "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
@@ -3338,7 +2618,7 @@
   },
   "PETKM": {
    "banka": false,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": -4.8,
     "pddd_roe": null,
@@ -3351,10 +2631,10 @@
      "fd_favok_tl": null,
      "fd_favok_usd": null,
      "net_borc_favok": null,
-     "fd_satis": 0.6,
+     "fd_satis": 0.61,
      "favok_marji": -2.9,
      "net_kar_marji": -2.7,
-     "fcf_verimi": 9.3,
+     "fcf_verimi": 8.9,
      "nakit_kar_orani": null,
      "bilanco_donemi": "2026/09"
     }
@@ -3393,60 +2673,44 @@
     "2026 (güncel)": {
      "fk_tl": null,
      "fk_usd": null,
-     "pddd_tl": 0.46,
-     "pddd_usd": 0.44
+     "pddd_tl": 0.48,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": null,
     "fk_usd": null,
     "pddd_tl": {
-     "son": 0.46,
-     "medyan": 1.46,
+     "son": 0.48,
+     "medyan": 1.15,
      "min": 0.46,
      "maks": 3.26,
-     "yuzdelik": 0.1,
-     "z": -1.76,
-     "n": 1487
+     "yuzdelik": 0.9,
+     "z": -1.67,
+     "n": 1493
     },
-    "pddd_usd": {
-     "son": 0.44,
-     "medyan": 1.11,
-     "min": 0.44,
-     "maks": 3.15,
-     "yuzdelik": 0.1,
-     "z": -1.75,
-     "n": 1484
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": null,
     "fk_usd": null,
     "pddd_tl": {
-     "son": 0.46,
+     "son": 0.48,
      "medyan": 0.72,
      "min": 0.46,
      "maks": 1.15,
-     "yuzdelik": 0.3,
-     "z": -2.63,
-     "n": 673
+     "yuzdelik": 1.9,
+     "z": -2.3,
+     "n": 679
     },
-    "pddd_usd": {
-     "son": 0.44,
-     "medyan": 0.68,
-     "min": 0.44,
-     "maks": 1.13,
-     "yuzdelik": 0.3,
-     "z": -2.45,
-     "n": 670
-    }
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
+   "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
    "aday_tms29": false,
    "kalite_kar_usd": false,
    "kalite_ozkaynak_usd": true,
-   "dip_pddd": true,
+   "dip_pddd": false,
    "dip_fk": false,
    "aday": false,
    "aday_kaliteli": false,
@@ -3454,23 +2718,23 @@
   },
   "SISE": {
    "banka": false,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 4.2,
-    "pddd_roe": 7.4,
-    "norm_fk_usd": 3.4,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
-    "kazanc_getirisi": 11.3,
-    "kazanc_getirisi_eksi_faiz": -24.7,
-    "temettu_verimi": 2.0,
+    "kazanc_getirisi": 10.6,
+    "kazanc_getirisi_eksi_faiz": -25.4,
+    "temettu_verimi": 1.88,
     "borc_nakit": {
-     "fd_favok_tl": 12.7,
-     "fd_favok_usd": 11.7,
+     "fd_favok_tl": 13.0,
+     "fd_favok_usd": 11.9,
      "net_borc_favok": 6.6,
-     "fd_satis": 0.93,
+     "fd_satis": 0.94,
      "favok_marji": 7.9,
      "net_kar_marji": 4.0,
-     "fcf_verimi": -12.0,
+     "fcf_verimi": -11.3,
      "nakit_kar_orani": 1.75,
      "bilanco_donemi": "2026/09"
     }
@@ -3507,94 +2771,62 @@
      "pddd_usd": 0.5
     },
     "2026 (güncel)": {
-     "fk_tl": 8.82,
-     "fk_usd": 7.49,
-     "pddd_tl": 0.33,
-     "pddd_usd": 0.31
+     "fk_tl": 9.41,
+     "fk_usd": null,
+     "pddd_tl": 0.35,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 8.82,
-     "medyan": 7.28,
+     "son": 9.41,
+     "medyan": 7.3,
      "min": 4.56,
      "maks": 26.64,
-     "yuzdelik": 65.2,
-     "z": 0.06,
-     "n": 1439
+     "yuzdelik": 68.2,
+     "z": 0.2,
+     "n": 1445
     },
-    "fk_usd": {
-     "son": 7.49,
-     "medyan": 5.18,
-     "min": 2.76,
-     "maks": 25.38,
-     "yuzdelik": 66.3,
-     "z": 0.22,
-     "n": 1436
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.33,
+     "son": 0.35,
      "medyan": 0.97,
      "min": 0.33,
      "maks": 2.6,
-     "yuzdelik": 0.1,
-     "z": -2.02,
-     "n": 1487
+     "yuzdelik": 0.9,
+     "z": -1.88,
+     "n": 1493
     },
-    "pddd_usd": {
-     "son": 0.31,
-     "medyan": 0.94,
-     "min": 0.31,
-     "maks": 2.55,
-     "yuzdelik": 0.1,
-     "z": -2.07,
-     "n": 1484
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 8.82,
-     "medyan": 10.62,
+     "son": 9.41,
+     "medyan": 10.56,
      "min": 4.92,
      "maks": 26.64,
-     "yuzdelik": 38.5,
-     "z": -0.42,
-     "n": 673
+     "yuzdelik": 42.1,
+     "z": -0.3,
+     "n": 679
     },
-    "fk_usd": {
-     "son": 7.49,
-     "medyan": 9.2,
-     "min": 3.71,
-     "maks": 25.38,
-     "yuzdelik": 38.2,
-     "z": -0.39,
-     "n": 670
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.33,
+     "son": 0.35,
      "medyan": 0.54,
      "min": 0.33,
      "maks": 1.04,
-     "yuzdelik": 0.1,
-     "z": -2.3,
-     "n": 673
+     "yuzdelik": 1.9,
+     "z": -1.99,
+     "n": 679
     },
-    "pddd_usd": {
-     "son": 0.31,
-     "medyan": 0.51,
-     "min": 0.31,
-     "maks": 1.04,
-     "yuzdelik": 0.1,
-     "z": -2.2,
-     "n": 670
-    }
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
+   "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
    "aday_tms29": false,
    "kalite_kar_usd": false,
    "kalite_ozkaynak_usd": true,
-   "dip_pddd": true,
+   "dip_pddd": false,
    "dip_fk": false,
    "aday": false,
    "aday_kaliteli": false,
@@ -3602,23 +2834,23 @@
   },
   "EKGYO": {
    "banka": false,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": -1.9,
     "pddd_roe": null,
-    "norm_fk_usd": 7.9,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
     "kazanc_getirisi": null,
     "kazanc_getirisi_eksi_faiz": null,
-    "temettu_verimi": 3.95,
+    "temettu_verimi": 3.92,
     "borc_nakit": {
      "fd_favok_tl": 5.3,
      "fd_favok_usd": 4.8,
      "net_borc_favok": 2.9,
-     "fd_satis": 1.34,
+     "fd_satis": 1.35,
      "favok_marji": 27.9,
      "net_kar_marji": -2.9,
-     "fcf_verimi": 18.3,
+     "fcf_verimi": 18.2,
      "nakit_kar_orani": null,
      "bilanco_donemi": "2026/09"
     }
@@ -3658,7 +2890,7 @@
      "fk_tl": null,
      "fk_usd": null,
      "pddd_tl": 0.35,
-     "pddd_usd": 0.34
+     "pddd_usd": null
     }
    },
    "istatistik": {
@@ -3669,19 +2901,11 @@
      "medyan": 0.61,
      "min": 0.32,
      "maks": 2.05,
-     "yuzdelik": 1.3,
-     "z": -1.43,
-     "n": 1487
+     "yuzdelik": 1.7,
+     "z": -1.4,
+     "n": 1493
     },
-    "pddd_usd": {
-     "son": 0.34,
-     "medyan": 0.57,
-     "min": 0.31,
-     "maks": 2.04,
-     "yuzdelik": 2.6,
-     "z": -1.35,
-     "n": 1484
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": null,
@@ -3691,26 +2915,18 @@
      "medyan": 0.56,
      "min": 0.34,
      "maks": 0.77,
-     "yuzdelik": 1.6,
-     "z": -2.28,
-     "n": 673
+     "yuzdelik": 2.7,
+     "z": -2.18,
+     "n": 679
     },
-    "pddd_usd": {
-     "son": 0.34,
-     "medyan": 0.54,
-     "min": 0.32,
-     "maks": 0.73,
-     "yuzdelik": 2.8,
-     "z": -2.16,
-     "n": 670
-    }
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
+   "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
    "aday_tms29": false,
    "kalite_kar_usd": false,
    "kalite_ozkaynak_usd": true,
-   "dip_pddd": true,
+   "dip_pddd": false,
    "dip_fk": false,
    "aday": false,
    "aday_kaliteli": false,
@@ -3718,23 +2934,23 @@
   },
   "TRMET": {
    "banka": false,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 3.3,
-    "pddd_roe": 37.8,
-    "norm_fk_usd": 347.7,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
-    "kazanc_getirisi": 2.8,
-    "kazanc_getirisi_eksi_faiz": -33.2,
+    "kazanc_getirisi": 2.9,
+    "kazanc_getirisi_eksi_faiz": -33.1,
     "temettu_verimi": null,
     "borc_nakit": {
-     "fd_favok_tl": 5.0,
-     "fd_favok_usd": 4.5,
+     "fd_favok_tl": 4.9,
+     "fd_favok_usd": 4.4,
      "net_borc_favok": -1.9,
-     "fd_satis": 1.57,
+     "fd_satis": 1.51,
      "favok_marji": 34.8,
      "net_kar_marji": 3.3,
-     "fcf_verimi": -2.9,
+     "fcf_verimi": -3.0,
      "nakit_kar_orani": 11.02,
      "bilanco_donemi": "2026/09"
     }
@@ -3771,94 +2987,62 @@
      "pddd_usd": 1.62
     },
     "2026 (güncel)": {
-     "fk_tl": 35.27,
-     "fk_usd": 39.25,
-     "pddd_tl": 1.32,
-     "pddd_usd": 1.26
+     "fk_tl": 33.95,
+     "fk_usd": null,
+     "pddd_tl": 1.27,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 35.27,
-     "medyan": 12.28,
+     "son": 33.95,
+     "medyan": 12.35,
      "min": 5.12,
      "maks": 406.45,
-     "yuzdelik": 81.8,
-     "z": 0.77,
-     "n": 936
+     "yuzdelik": 80.3,
+     "z": 0.73,
+     "n": 942
     },
-    "fk_usd": {
-     "son": 39.25,
-     "medyan": 11.1,
-     "min": 3.87,
-     "maks": 100.61,
-     "yuzdelik": 86.4,
-     "z": 1.16,
-     "n": 1006
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 1.32,
-     "medyan": 1.76,
+     "son": 1.27,
+     "medyan": 1.75,
      "min": 0.89,
      "maks": 4.28,
-     "yuzdelik": 8.6,
-     "z": -1.09,
-     "n": 1487
+     "yuzdelik": 7.2,
+     "z": -1.21,
+     "n": 1493
     },
-    "pddd_usd": {
-     "son": 1.26,
-     "medyan": 1.62,
-     "min": 0.84,
-     "maks": 3.96,
-     "yuzdelik": 12.0,
-     "z": -0.97,
-     "n": 1484
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 35.27,
-     "medyan": 21.15,
+     "son": 33.95,
+     "medyan": 21.28,
      "min": 10.72,
      "maks": 406.45,
-     "yuzdelik": 61.6,
-     "z": 0.02,
-     "n": 422
+     "yuzdelik": 59.6,
+     "z": -0.02,
+     "n": 428
     },
-    "fk_usd": {
-     "son": 39.25,
-     "medyan": 21.3,
-     "min": 9.54,
-     "maks": 100.61,
-     "yuzdelik": 72.2,
-     "z": 0.45,
-     "n": 492
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 1.32,
+     "son": 1.27,
      "medyan": 1.64,
      "min": 0.93,
      "maks": 2.71,
-     "yuzdelik": 7.6,
-     "z": -1.2,
-     "n": 673
+     "yuzdelik": 6.5,
+     "z": -1.41,
+     "n": 679
     },
-    "pddd_usd": {
-     "son": 1.26,
-     "medyan": 1.57,
-     "min": 0.86,
-     "maks": 2.56,
-     "yuzdelik": 8.1,
-     "z": -1.1,
-     "n": 670
-    }
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
+   "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
    "aday_tms29": false,
    "kalite_kar_usd": false,
    "kalite_ozkaynak_usd": true,
-   "dip_pddd": true,
+   "dip_pddd": false,
    "dip_fk": false,
    "aday": false,
    "aday_kaliteli": false,
@@ -3866,23 +3050,23 @@
   },
   "ALARK": {
    "banka": false,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 6.4,
-    "pddd_roe": 6.3,
-    "norm_fk_usd": 5.7,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
-    "kazanc_getirisi": 13.8,
-    "kazanc_getirisi_eksi_faiz": -22.2,
-    "temettu_verimi": 3.17,
+    "kazanc_getirisi": 12.9,
+    "kazanc_getirisi_eksi_faiz": -23.1,
+    "temettu_verimi": 2.96,
     "borc_nakit": {
-     "fd_favok_tl": 7.9,
-     "fd_favok_usd": 7.4,
+     "fd_favok_tl": 8.3,
+     "fd_favok_usd": 7.7,
      "net_borc_favok": 1.8,
-     "fd_satis": 1.41,
+     "fd_satis": 1.47,
      "favok_marji": 19.2,
      "net_kar_marji": 13.6,
-     "fcf_verimi": -21.3,
+     "fcf_verimi": -19.9,
      "nakit_kar_orani": 1.99,
      "bilanco_donemi": "2026/09"
     }
@@ -3919,94 +3103,62 @@
      "pddd_usd": 0.57
     },
     "2026 (güncel)": {
-     "fk_tl": 7.24,
-     "fk_usd": 6.74,
-     "pddd_tl": 0.42,
-     "pddd_usd": 0.4
+     "fk_tl": 7.74,
+     "fk_usd": null,
+     "pddd_tl": 0.45,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 7.24,
-     "medyan": 6.07,
+     "son": 7.74,
+     "medyan": 6.08,
      "min": 1.29,
      "maks": 34.4,
-     "yuzdelik": 66.4,
-     "z": 0.11,
-     "n": 1329
+     "yuzdelik": 71.1,
+     "z": 0.2,
+     "n": 1335
     },
-    "fk_usd": {
-     "son": 6.74,
-     "medyan": 4.31,
-     "min": 1.1,
-     "maks": 71.81,
-     "yuzdelik": 74.2,
-     "z": 0.27,
-     "n": 1385
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.42,
-     "medyan": 1.45,
+     "son": 0.45,
+     "medyan": 1.11,
      "min": 0.39,
      "maks": 5.09,
-     "yuzdelik": 1.8,
-     "z": -1.45,
-     "n": 1487
+     "yuzdelik": 5.0,
+     "z": -1.35,
+     "n": 1493
     },
-    "pddd_usd": {
-     "son": 0.4,
-     "medyan": 1.1,
-     "min": 0.38,
-     "maks": 4.59,
-     "yuzdelik": 2.0,
-     "z": -1.45,
-     "n": 1484
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 7.24,
-     "medyan": 9.19,
+     "son": 7.74,
+     "medyan": 9.12,
      "min": 4.98,
      "maks": 34.4,
-     "yuzdelik": 39.3,
-     "z": -0.77,
-     "n": 563
+     "yuzdelik": 42.9,
+     "z": -0.67,
+     "n": 569
     },
-    "fk_usd": {
-     "son": 6.74,
-     "medyan": 13.21,
-     "min": 3.65,
-     "maks": 71.81,
-     "yuzdelik": 42.3,
-     "z": -0.56,
-     "n": 619
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.42,
+     "son": 0.45,
      "medyan": 0.57,
      "min": 0.39,
      "maks": 1.11,
-     "yuzdelik": 4.0,
-     "z": -1.46,
-     "n": 673
+     "yuzdelik": 10.9,
+     "z": -1.17,
+     "n": 679
     },
-    "pddd_usd": {
-     "son": 0.4,
-     "medyan": 0.54,
-     "min": 0.38,
-     "maks": 1.11,
-     "yuzdelik": 4.3,
-     "z": -1.39,
-     "n": 670
-    }
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
+   "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
    "aday_tms29": false,
    "kalite_kar_usd": true,
    "kalite_ozkaynak_usd": true,
-   "dip_pddd": true,
+   "dip_pddd": false,
    "dip_fk": false,
    "aday": false,
    "aday_kaliteli": false,
@@ -4014,23 +3166,23 @@
   },
   "ENJSA": {
    "banka": false,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 10.1,
-    "pddd_roe": 9.5,
-    "norm_fk_usd": 38.6,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
-    "kazanc_getirisi": 8.5,
-    "kazanc_getirisi_eksi_faiz": -27.5,
-    "temettu_verimi": 5.05,
+    "kazanc_getirisi": 8.1,
+    "kazanc_getirisi_eksi_faiz": -27.9,
+    "temettu_verimi": 4.81,
     "borc_nakit": {
-     "fd_favok_tl": 3.4,
-     "fd_favok_usd": 3.1,
+     "fd_favok_tl": 3.5,
+     "fd_favok_usd": 3.2,
      "net_borc_favok": 1.3,
-     "fd_satis": 0.65,
+     "fd_satis": 0.67,
      "favok_marji": 21.2,
      "net_kar_marji": 3.7,
-     "fcf_verimi": 44.2,
+     "fcf_verimi": 42.2,
      "nakit_kar_orani": 4.86,
      "bilanco_donemi": "2026/09"
     }
@@ -4067,94 +3219,62 @@
      "pddd_usd": 1.15
     },
     "2026 (güncel)": {
-     "fk_tl": 11.82,
-     "fk_usd": 10.05,
-     "pddd_tl": 0.99,
-     "pddd_usd": 0.95
+     "fk_tl": 12.41,
+     "fk_usd": null,
+     "pddd_tl": 1.05,
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 11.82,
-     "medyan": 10.68,
+     "son": 12.41,
+     "medyan": 10.79,
      "min": 1.52,
      "maks": 38.05,
-     "yuzdelik": 58.4,
-     "z": 0.34,
-     "n": 1117
+     "yuzdelik": 62.6,
+     "z": 0.4,
+     "n": 1123
     },
-    "fk_usd": {
-     "son": 10.05,
-     "medyan": 8.22,
-     "min": 1.24,
-     "maks": 33.64,
-     "yuzdelik": 76.0,
-     "z": 0.54,
-     "n": 1117
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.99,
-     "medyan": 1.61,
+     "son": 1.05,
+     "medyan": 1.48,
      "min": 0.53,
      "maks": 4.46,
-     "yuzdelik": 15.3,
-     "z": -0.92,
-     "n": 1487
+     "yuzdelik": 20.8,
+     "z": -0.81,
+     "n": 1493
     },
-    "pddd_usd": {
-     "son": 0.95,
-     "medyan": 1.36,
-     "min": 0.5,
-     "maks": 4.44,
-     "yuzdelik": 15.4,
-     "z": -0.87,
-     "n": 1484
-    }
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 11.82,
-     "medyan": 19.54,
+     "son": 12.41,
+     "medyan": 19.41,
      "min": 10.08,
      "maks": 38.05,
-     "yuzdelik": 5.4,
-     "z": -1.43,
-     "n": 351
+     "yuzdelik": 11.5,
+     "z": -1.25,
+     "n": 357
     },
-    "fk_usd": {
-     "son": 10.05,
-     "medyan": 14.71,
-     "min": 6.97,
-     "maks": 33.64,
-     "yuzdelik": 33.6,
-     "z": -0.63,
-     "n": 351
-    },
+    "fk_usd": null,
     "pddd_tl": {
-     "son": 0.99,
+     "son": 1.05,
      "medyan": 1.11,
      "min": 0.63,
      "maks": 1.48,
-     "yuzdelik": 23.6,
-     "z": -0.46,
-     "n": 673
+     "yuzdelik": 35.8,
+     "z": -0.18,
+     "n": 679
     },
-    "pddd_usd": {
-     "son": 0.95,
-     "medyan": 1.06,
-     "min": 0.57,
-     "maks": 1.41,
-     "yuzdelik": 24.0,
-     "z": -0.41,
-     "n": 670
-    }
+    "pddd_usd": null
    },
    "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
    "aday_tms29": false,
    "kalite_kar_usd": true,
    "kalite_ozkaynak_usd": true,
-   "dip_pddd": true,
+   "dip_pddd": false,
    "dip_fk": false,
    "aday": false,
    "aday_kaliteli": false,
@@ -4162,23 +3282,23 @@
   },
   "ULKER": {
    "banka": false,
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-21",
    "ek_olculer": {
     "roe_usd": 5.7,
-    "pddd_roe": 6.8,
-    "norm_fk_usd": 1.9,
+    "pddd_roe": null,
+    "norm_fk_usd": null,
     "norm_fk_yil_sayisi": 3,
     "kazanc_getirisi": 13.1,
     "kazanc_getirisi_eksi_faiz": -22.9,
-    "temettu_verimi": 9.84,
+    "temettu_verimi": 9.89,
     "borc_nakit": {
      "fd_favok_tl": 4.2,
-     "fd_favok_usd": 3.9,
+     "fd_favok_usd": 3.8,
      "net_borc_favok": 2.5,
      "fd_satis": 0.48,
      "favok_marji": 12.5,
      "net_kar_marji": 2.0,
-     "fcf_verimi": 67.4,
+     "fcf_verimi": 68.0,
      "nakit_kar_orani": 5.66,
      "bilanco_donemi": "2026/09"
     }
@@ -4215,94 +3335,62 @@
      "pddd_usd": 0.96
     },
     "2026 (güncel)": {
-     "fk_tl": 7.65,
-     "fk_usd": 7.23,
+     "fk_tl": 7.62,
+     "fk_usd": null,
      "pddd_tl": 0.4,
-     "pddd_usd": 0.38
+     "pddd_usd": null
     }
    },
    "istatistik": {
     "fk_tl": {
-     "son": 7.65,
-     "medyan": 5.72,
+     "son": 7.62,
+     "medyan": 5.73,
      "min": 3.08,
      "maks": 17.69,
-     "yuzdelik": 73.9,
-     "z": 0.52,
-     "n": 1190
+     "yuzdelik": 73.2,
+     "z": 0.5,
+     "n": 1196
     },
-    "fk_usd": {
-     "son": 7.23,
-     "medyan": 4.51,
-     "min": 2.23,
-     "maks": 12.26,
-     "yuzdelik": 79.7,
-     "z": 0.93,
-     "n": 1187
-    },
+    "fk_usd": null,
     "pddd_tl": {
      "son": 0.4,
      "medyan": 1.57,
      "min": 0.4,
      "maks": 6.4,
      "yuzdelik": 0.1,
-     "z": -2.39,
-     "n": 1487
-    },
-    "pddd_usd": {
-     "son": 0.38,
-     "medyan": 1.48,
-     "min": 0.38,
-     "maks": 6.33,
-     "yuzdelik": 0.1,
      "z": -2.37,
-     "n": 1484
-    }
+     "n": 1493
+    },
+    "pddd_usd": null
    },
    "istatistik_tms29": {
     "fk_tl": {
-     "son": 7.65,
-     "medyan": 5.46,
+     "son": 7.62,
+     "medyan": 5.49,
      "min": 3.73,
      "maks": 12.67,
-     "yuzdelik": 76.2,
-     "z": 0.78,
-     "n": 673
+     "yuzdelik": 75.1,
+     "z": 0.76,
+     "n": 679
     },
-    "fk_usd": {
-     "son": 7.23,
-     "medyan": 4.74,
-     "min": 2.95,
-     "maks": 12.06,
-     "yuzdelik": 81.5,
-     "z": 0.95,
-     "n": 670
-    },
+    "fk_usd": null,
     "pddd_tl": {
      "son": 0.4,
      "medyan": 1.11,
      "min": 0.4,
      "maks": 3.23,
-     "yuzdelik": 0.1,
-     "z": -2.33,
-     "n": 673
-    },
-    "pddd_usd": {
-     "son": 0.38,
-     "medyan": 1.06,
-     "min": 0.38,
-     "maks": 3.16,
-     "yuzdelik": 0.1,
+     "yuzdelik": 0.3,
      "z": -2.28,
-     "n": 670
-    }
+     "n": 679
+    },
+    "pddd_usd": null
    },
-   "dip_pddd_tms29": true,
+   "dip_pddd_tms29": false,
    "dip_fk_tms29": false,
    "aday_tms29": false,
    "kalite_kar_usd": false,
    "kalite_ozkaynak_usd": true,
-   "dip_pddd": true,
+   "dip_pddd": false,
    "dip_fk": false,
    "aday": false,
    "aday_kaliteli": false,
