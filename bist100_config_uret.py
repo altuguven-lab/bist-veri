@@ -105,8 +105,50 @@ def yaz(son, kaynak, vt, q, t, uygulanan, simdi):
         f.write("\n".join(bas) + "\n" + "\n".join(sorted(son)) + "\n")
 
 
+def gecis_listesi(gecmis, bugun):
+    """21.12 (paket194): yeni ceyrek basladi ama o ceyregin agirlik dosyasi henuz yoksa, Borsa Istanbul donemsel degisiklik
+    duyurusundan kurulan liste (bist100.json donemler[q], kesinlik DUYURU, 100 pay, bas <= bugun). Yoksa None."""
+    q = f"{bugun[:4]}Q{(int(bugun[5:7]) - 1) // 3 + 1}"
+    d = ((gecmis or {}).get("donemler") or {}).get(q) or {}
+    u = d.get("uyeler") or []
+    if len(u) == 100 and d.get("bas", "9") <= bugun and d.get("kaynak_id"):
+        return q, set(u), d
+    return None
+
+
+def gecis_yaz(q, son, d, simdi, eski):
+    bas = [f"# BIST 100 uyeleri - {q} donemi (GECIS: Borsa Istanbul donemsel degisiklik duyurusu {d.get('kaynak_id')}; agirlik dosyasi bekleniyor). "
+           f"Uretim {simdi} UTC, bist100_config_uret.py. ELLE DUZENLEMEYIN.",
+           f"# Kaynak: data/arsiv/endeks_uyelik_geri/bist100.json donemler[{q}] (kesinlik {d.get('kesinlik')}, alinan {d.get('alinan_sayi')}, "
+           f"cikarilan {d.get('cikarilan_sayi')}). Agirlik dosyasi gelince olagan teyitle yeniden uretilir.",
+           "# Teyit: T1_100_pay GECTI; T2_donem_duyurusu GECTI (duyuru listesi); T3/T4 agirlik dosyasiyla yapilacak",
+           "# Donem ici uygulanan: yok", ESKI_FARK_NOTU]
+    with open(YOL, "w", encoding="utf-8") as f:
+        f.write("\n".join(bas) + "\n" + "\n".join(sorted(son)) + "\n")
+    kayit = {"uretim_utc": simdi, "donem": q, "kaynak": f"duyuru {d.get('kaynak_id')} (gecis)", "veri_tarihi": None,
+             "duyuru_id": d.get("kaynak_id"), "teyit": {"T1_100_pay": {"gecti": True}, "T2_donem_duyurusu": {"gecti": True, "kaynak": "duyuru"}},
+             "hepsi_gecti": True, "gecis": True, "eski_listeye_gore": {"cikan": sorted(eski - son), "giren": sorted(son - eski)}}
+    os.makedirs(os.path.dirname(TEYIT), exist_ok=True)
+    json.dump(kayit, open(TEYIT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 def main():
     kaynak, vt, ds, uyeler, adlar = resmi_liste()
+    try:
+        gecmis0 = json.load(open(f"{bg.CIKTI}/bist100.json", encoding="utf-8"))
+    except FileNotFoundError:
+        gecmis0 = {}
+    bugun0 = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=3)).date().isoformat()
+    gl = gecis_listesi(gecmis0, bugun0)
+    q0 = bg.capa_ceyregi(vt, ds) if uyeler else None
+    if gl and (q0 is None or q0 < gl[0]):                             # yeni ceyrek, agirlik dosyasi eski ya da yok
+        try:
+            eski = {l.strip().split()[0] for l in open(YOL, encoding="utf-8") if l.strip() and not l.startswith("#")}
+        except FileNotFoundError:
+            eski = set()
+        gecis_yaz(gl[0], gl[1], gl[2], dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M"), eski)
+        print(f"config/bist100_uyeler.txt: {gl[0]} GECIS (duyuru {gl[2].get('kaynak_id')}), 100 pay | cikan {sorted(eski - gl[1])} giren {sorted(gl[1] - eski)}")
+        return 0
     if not uyeler:
         print("Resmi agirlik dosyasi yok; config degistirilmedi.")
         return 1

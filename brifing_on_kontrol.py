@@ -758,6 +758,21 @@ def main():
         if gk and gk.get("son"):
             L.append(f"- Gölge kollar ({gk.get('son_gun')}; ön kayıt {gk.get('on_kayit') or 'TASLAK'}, KANIT YOK): "
                      f"KAPSAM {', '.join(gk['son'].get('KAPSAM') or []) or '(boş)'} · ICSTOPSUZ {', '.join(gk['son'].get('ICSTOPSUZ') or []) or '(boş)'}")
+        gd = oku("data/golge_defter/kural/durum.json")                 # 21.12 (paket194): golge islem defteri KURAL (sanal para)
+        if gd and gd.get("deger"):
+            sd = gd["deger"][-1]
+            pz = ", ".join(f"{k} (giriş {p['giris_gun']}, %{(p['adet'] * p['son_fiyat'] / p['maliyet_tl'] - 1) * 100:+.1f})"
+                           for k, p in (gd.get("pozisyonlar") or {}).items()) or "pozisyon yok"
+            pl = oku(f"data/golge_defter/kural/plan/{gd.get('son_islenen_gun')}.json") or {}
+            L.append(f"- Gölge defter KURAL (sanal 1 mn TL, KANIT YOK; {sd['gun']}): özsermaye {sd['ozsermaye']:,.0f} TL (%{sd['getiri_pct']:+.2f}, "
+                     f"nakit faizi {sd.get('faiz_tl', 0):,.0f} TL) · {pz} · yarınki plan: "
+                     + (", ".join(f"{e['kod']} %{e['agirlik_pct']}" for e in pl.get("emirler", [])) or "emir yok"))
+        gt = oku("data/geri_test/uzun.json")                           # 21.12 (paket192-193): geri test ozeti (bilgi)
+        if gt and (gt.get("sonuc") or {}).get("TEMEL"):
+            z = gt["sonuc"]["TEMEL"]["ozet"]
+            L.append(f"- Geri test 2015–2026 (yalnız fiyat vekili, {str(gt.get('uretim_utc'))[:10]}): yıllık %{z.get('yillik_bilesik_pct')} "
+                     f"(BIST 100 eşit %{z.get('bist100_esit_yillik_bilesik_pct')}); işlem başına piyasaya göre fark ort. %{z.get('ort_fazla_pct')}, "
+                     f"t {z.get('fazla_t_aylik_kume')} — " + ("seçimin üstünlüğü gösterilemedi." if abs(z.get('fazla_t_aylik_kume') or 0) < 2 else "|t| ≥ 2 (geri test, kanıt değil)."))
         kt = oku("data/aday_tablosu/kart.json")                        # 18.12 (paket183): aday karti + islem masasi (bilgi)
         if kt and kt.get("kartlar"):
             son_gun = max(k["gun"] for k in kt["kartlar"])
