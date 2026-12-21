@@ -1,17 +1,20 @@
 {
- "uretim_utc": "2026-12-21T06:51",
+ "uretim_utc": "2026-12-21T07:12",
  "donem": "2026Q4",
  "kaynak": "data/arsiv/endeks_agirlik/2026-11-04.csv.gz",
  "veri_tarihi": "30/09/2026",
- "duyuru_id": null,
+ "duyuru_id": 15598,
  "teyit": {
   "T1_100_pay": {
    "gecti": true,
    "sayi": 100
   },
   "T2_donem_duyurusu": {
-   "gecti": false,
-   "not": "donem duyurusu onbellekte yok (once BIST100 Uyelik Geri calismali)"
+   "gecti": true,
+   "alinan": 27,
+   "cikarilan": 27,
+   "listede_olmayan_alinan": [],
+   "listede_kalan_cikarilan": []
   },
   "T3_donem_ici": {
    "gecti": true,
@@ -24,7 +27,7 @@
    "fark": []
   }
  },
- "hepsi_gecti": false,
+ "hepsi_gecti": true,
  "eski_listeye_gore": {
   "cikan": [],
   "giren": []
