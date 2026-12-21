@@ -1,4 +1,4 @@
-# Brifing hazırlık (2026-12-21 19:57 TR)
+# Brifing hazırlık (2026-12-22 02:18 TR)
 
 Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
@@ -20,27 +20,27 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 | Kaynak | Üretim (TR) | Yaş (sa) | İzin (sa) | Durum |
 |---|---|---|---|---|
-| TCMB yayin akisi | 2026-12-21 17:21 | 2.6 | 8 | GUNCEL |
-| TCMB duyuru metinleri | 2026-12-21 17:21 | 2.6 | 8 | GUNCEL |
-| TCMB PPK karar gecmisi | 2026-12-21 17:21 | 2.6 | 8 | GUNCEL |
-| TCMB EVDS (kur, politika faizi) | 2026-12-21 19:39 | 0.3 | 26 | GUNCEL |
-| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2026-12-21 19:45 | 0.2 | 26 | GUNCEL |
-| KAP PDF ozetleri | 2026-12-17 12:57 | 103.0 | 74 | BAYAT |
-| Arastirma akisi | 2026-12-21 18:51 | 1.1 | 26 | GUNCEL |
-| Kurum kumesi | 2026-12-21 19:45 | 0.2 | 26 | GUNCEL |
-| TUIK takvimi | 2026-12-21 17:21 | 2.6 | 26 | GUNCEL |
-| TUIK bultenleri | 2026-12-21 17:23 | 2.6 | 26 | GUNCEL |
-| TCMB faiz tablolari | 2026-12-21 17:23 | 2.6 | 26 | GUNCEL |
-| Resmi Gazete fihristi | 2026-12-21 17:23 | 2.6 | 26 | GUNCEL |
-| Endeks/kur (Yahoo) | 2026-12-21 19:42 | 0.3 | 18 | GUNCEL |
-| BIST resmi | 2026-12-21 19:32 | 0.4 | 26 | GUNCEL |
-| TL tahvil | 2026-12-21 18:12 | 1.7 | 26 | GUNCEL |
-| Likidite panosu (haftalik) | 2026-12-18 23:00 | 69.0 | 240 | GUNCEL |
-| Takvim (takvim.json) | 2026-12-21 00:00 | 20.0 | 168 | GUNCEL |
-| Kurum notlari | 2026-12-21 18:52 | 1.1 | 26 | GUNCEL |
-| Kuresel asya | 2026-12-21 19:11 | 0.8 | 26 | GUNCEL |
-| Kuresel avrupa | 2026-12-21 12:21 | 7.6 | 26 | GUNCEL |
-| Kuresel amerika | 2026-12-21 17:51 | 2.1 | 26 | GUNCEL |
+| TCMB yayin akisi | 2026-12-22 01:09 | 1.2 | 8 | GUNCEL |
+| TCMB duyuru metinleri | 2026-12-22 01:09 | 1.2 | 8 | GUNCEL |
+| TCMB PPK karar gecmisi | 2026-12-22 01:09 | 1.2 | 8 | GUNCEL |
+| TCMB EVDS (kur, politika faizi) | 2026-12-22 00:43 | 1.6 | 26 | GUNCEL |
+| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2026-12-22 01:43 | 0.6 | 26 | GUNCEL |
+| KAP PDF ozetleri | 2026-12-17 12:57 | 109.3 | 74 | BAYAT |
+| Arastirma akisi | 2026-12-22 01:45 | 0.5 | 26 | GUNCEL |
+| Kurum kumesi | 2026-12-22 01:44 | 0.6 | 26 | GUNCEL |
+| TUIK takvimi | 2026-12-22 01:09 | 1.1 | 26 | GUNCEL |
+| TUIK bultenleri | 2026-12-22 01:10 | 1.1 | 26 | GUNCEL |
+| TCMB faiz tablolari | 2026-12-22 01:10 | 1.1 | 26 | GUNCEL |
+| Resmi Gazete fihristi | 2026-12-22 01:10 | 1.1 | 26 | GUNCEL |
+| Endeks/kur (Yahoo) | 2026-12-21 19:42 | 6.6 | 18 | GUNCEL |
+| BIST resmi | 2026-12-22 01:40 | 0.6 | 26 | GUNCEL |
+| TL tahvil | 2026-12-21 18:12 | 8.1 | 26 | GUNCEL |
+| Likidite panosu (haftalik) | 2026-12-18 23:00 | 75.3 | 240 | GUNCEL |
+| Takvim (takvim.json) | 2026-12-21 00:00 | 26.3 | 168 | GUNCEL |
+| Kurum notlari | 2026-12-22 01:46 | 0.5 | 26 | GUNCEL |
+| Kuresel asya | 2026-12-21 19:11 | 7.1 | 26 | GUNCEL |
+| Kuresel avrupa | 2026-12-21 20:53 | 5.4 | 26 | GUNCEL |
+| Kuresel amerika | 2026-12-22 00:48 | 1.5 | 26 | GUNCEL |
 
 ## TCMB duyuruları (son 7 gün)
 
@@ -48,7 +48,7 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Makro rüzgâr (gerçekleşen faaliyet; bilgi, sinyal değildir)
 
-- Üretim 2026-12-21T13:18 UTC (TCMB EVDS ✅). Yıllık = aynı haftanın bir yıl öncesine göre; ivme = son 4 hafta ort. − önceki 4 hafta (puan).
+- Üretim 2026-12-21T21:41 UTC (TCMB EVDS ✅). Yıllık = aynı haftanın bir yıl öncesine göre; ivme = son 4 hafta ort. − önceki 4 hafta (puan).
 - Kartli harcama, toplam (2026-12-11): yıllık %22.2, 4 hafta ort. %24.3, ivme -5.4, reel %-4.5 · BIMAS, MGROS, SOKM, AEFES, CCOLA, ULKER
 - Kartli harcama, market ve AVM (2026-12-11): yıllık %34.7, 4 hafta ort. %34.3, ivme -9.1, reel %3.3 · BIMAS, MGROS, SOKM
 - Kartli harcama, cesitli gida (2026-12-11): yıllık %28.3, 4 hafta ort. %27.6, ivme 1.4, reel %-1.9 · BIMAS, MGROS, SOKM, ULKER
@@ -69,7 +69,7 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Beklentiler ve sürprizler (anket; bilgi, sinyal değildir)
 
-- Üretim 2026-12-21T13:18 UTC (TCMB EVDS ✅). Revizyon = son anket − önceki anket.
+- Üretim 2026-12-21T21:42 UTC (TCMB EVDS ✅). Revizyon = son anket − önceki anket.
 - PKA: cari ay aylik TUFE beklentisi (%) (2026-12): 0.79 (önceki 1.09, revizyon -0.3)
 - PKA: cari yil sonu TUFE beklentisi (%) (2026-12): 29.93 (önceki 30.04, revizyon -0.11)
 - PKA: 12 ay sonrasi TUFE beklentisi (%) (2026-12): 24.11 (önceki 24.04, revizyon 0.07)
@@ -107,13 +107,13 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Piyasanın fiyatladığı faiz ve reel faiz (VİOP USD/TRY; bilgi, sinyal değildir)
 
-- VİOP 2026-12-18 (Borsa İstanbul ✅); spot 51.4148; USD faizi %4.307 (ABD 13 haftalik hazine bonosu (^IRX, Yahoo, 2026-12-21 09:20)).
-- Likit gösterge vade 2027-02-26: piyasa TL faizi %34.45; reel faiz piyasa katilimcilari %8.33, reel sektor %2.09, hanehalki %-6.14
-- Taşıma primi: vadeli yıllık değer kaybı %33.74 vs anket %20.37 → 13.37 puan. Vadeli kur beklenen kur değildir.
+- VİOP 2026-12-21 (Borsa İstanbul ✅); spot 51.4657; USD faizi %4.303 (ABD 13 haftalik hazine bonosu (^IRX, Yahoo, 2026-12-21 10:20)).
+- Likit gösterge vade 2027-03-31: piyasa TL faizi %35.25; reel faiz piyasa katilimcilari %8.98, reel sektor %2.7, hanehalki %-5.58
+- Taşıma primi: vadeli yıllık değer kaybı %34.14 vs anket %20.25 → 13.89 puan. Vadeli kur beklenen kur değildir.
 
 ## Sabit getiri karşılaştırması (stopaj sonrası; ölçüm, tavsiye değildir)
 
-- Üretim 2026-12-21T13:20 UTC; ayrıntı data/sabit_getiri.md.
+- Üretim 2026-12-21T21:43 UTC; ayrıntı data/sabit_getiri.md.
 - ⚠ Stopaj kuralı 'Devlet tahvili / hazine bonosu (TL), 22.12.2021-31.12.2026 arasi edinilen' 2026-12-31 tarihinde bitiyor; sonrası için Resmî Gazete'yi izle.
 - ⚠ Stopaj kuralı 'TL mevduat, 1 yila kadar' 2026-12-31 tarihinde bitiyor; sonrası için Resmî Gazete'yi izle.
 - ⚠ Stopaj kuralı 'TL mevduat, 1 yildan uzun' 2026-12-31 tarihinde bitiyor; sonrası için Resmî Gazete'yi izle.
@@ -126,24 +126,25 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Görüş akışı (ekonomist, düşünce kuruluşu, uluslararası kurum, sektör bültenleri; bilgi)
 
-- Üretim 2026-12-21T15:52 UTC. robots.txt izinli 12/14; ⛔ olanlar: yok; haber sorgusuyla izlenenler (◐): Koç Üniv. EAF, TÜSİAD; sayfası okunamayan: yok
+- Üretim 2026-12-21T22:46 UTC. robots.txt izinli 12/14; ⛔ olanlar: yok; haber sorgusuyla izlenenler (◐): Koç Üniv. EAF, TÜSİAD; sayfası okunamayan: yok
 - Brifing kuralı: her makro başlıkta en az bir karşı görüş verilir; bulunamazsa 'karşı görüş bulunamadı' yazılır.
 
 - Karar panosu okunamadı: No module named 'numpy'
 
 ## XU100 haftalık (tanımlı taban)
 
-- 2026-12-21 11098 / 2026-12-18 11009.96: %0.8 (son resmi kapanis / onceki haftanin son islem gunu resmi kapanisi (borsaistanbul.com, depo)). Brifingde 'haftalık' yalnız bu tanımla yazılır.
+- 2026-12-21 11098.0 / 2026-12-18 11009.96: %0.8 (son resmi kapanis / onceki haftanin son islem gunu resmi kapanisi (borsaistanbul.com, depo)). Brifingde 'haftalık' yalnız bu tanımla yazılır.
 
 ## Politika faizi
 
 - PPK son karar: {'tarih': '2026-12-10', 'duyuru_no': '2026-53', 'link': 'https://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/basin/2026/duy2026-53', 'politika_faizi': 36.0, 'onceki': 36.0, 'karar': 'sabit', 'ifade': 'politika faizi olan bir hafta vadeli repo ihale faiz oranının yüzde 36’da sabit', 'gecelik_borc_verme': 39.0, 'gecelik_borc_alma': 34.5}
 - EVDS (aylık BIS serisi): {'donem': '2026-11', 'deger': 36.0, 'seri': 'TP.BISPOLFAIZ.TUR (aylik, BIS)'}
-- TCMB faiz tabloları (2026-12-21 17:23, OK): bir_hafta_repo 2026-10-23 alma None / verme 36.0; gecelik 2026-10-23 alma 34.5 / verme 39.0; gec_likidite_penceresi 2026-10-23 alma 0.0 / verme 42.0; reeskont_avans 2026-12-17 alma None / verme None · PPK ile: UYUMLU
+- TCMB faiz tabloları (2026-12-22 01:10, OK): bir_hafta_repo 2026-10-23 alma None / verme 36.0; gecelik 2026-10-23 alma 34.5 / verme 39.0; gec_likidite_penceresi 2026-10-23 alma 0.0 / verme 42.0; reeskont_avans 2026-12-17 alma None / verme None · PPK ile: UYUMLU
 - Reeskont / avans (TCMB tablosu, yürürlük 2026-12-17): %36.75 / %37.75 ✅
 
-## Resmî Gazete — piyasa ile ilgili başlıklar (son 3 gün; ✅ resmigazete.gov.tr fihristi, depo 2026-12-21T14:23 UTC)
+## Resmî Gazete — piyasa ile ilgili başlıklar (son 3 gün; ✅ resmigazete.gov.tr fihristi, depo 2026-12-21T22:10 UTC)
 
+- **2026-12-22** (sayı 33468): ilgili başlık yok
 - **2026-12-21** (sayı 33467): 
   - [T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri](http://www.resmigazete.gov.tr/main.aspx?home=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221.htm&main=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-5.htm)
     - (metin depoda yok ◐; yalnız başlık)
@@ -154,25 +155,9 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
   - [Elektrik Piyasası Yan Hizmetler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-4.htm) — Enerji Piyasası Düzenleme Kurumundan
     - Yürürlük: MADDE 3- Bu Yönetmelik yayımı tarihinde yürürlüğe girer.
     - MADDE 2- Aynı Yönetmeliğin geçici 11 inci maddesinde yer alan “ 31/12/2026 ” ibaresi “1/1/2028” olarak değiştirilmiştir.
-- **2026-12-18** (sayı 33464): 
-  - [Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-7.htm) — Hazine ve Maliye Bakanlığı (Gelir İdaresi Başkanlığı)’ndan
-    - Yürürlük: MADDE 8- Bu Tebliğ yayımı tarihinde yürürlüğe girer.
-    - Madde 113- Şehir içi yolcu taşımacılığı faaliyetinde bulunan ve bu faaliyetlerinden kaynaklanan hasılatlarının tamamını elektronik ücret toplama sistemleri aracılığıyla elde eden mükelleflerin talep etmeleri hâlinde söz 
-    - Bay (B), hasılat esaslı kazanç tespiti usulüne geçmek için 15/12/2025 tarihinde bağlı bulunduğu vergi dairesi müdürlüğüne başvuruda bulunmuştur.
-    - Vergi dairesince mükellefin başvurusu incelenerek, şartları taşıdığı tespit edilmiş ve hasılat esaslı kazanç tespiti usulüne geçebileceği 25/12/2025 tarihinde kendisine bildirilmiştir.
-  - [Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hakkında Tebliğ (Sayı: 2020/16)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/1](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-8.htm) — Türkiye Cumhuriyet Merkez Bankasından
-    - Yürürlük: MADDE 3- Bu Tebliğin; a) 1 inci maddesi 1/1/2027 tarihinde, b) Diğer maddeleri yayımı tarihinde, yürürlüğe girer.
-    - MADDE 1- 31/10/2020 tarihli ve 31290 sayılı Resmî Gazete’de yayımlanan Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hakkında Tebliğ (Sayı: 2020/16)’in 4 üncü maddesinin birinci fıkrasının (a) bendinde yer ala
-    - MADDE 2- Aynı Tebliğin geçici 5 inci maddesine aşağıdaki fıkra eklenmiştir. “(4) 17/12/2026 tarihli ve 11619 sayılı Bankacılık Düzenleme ve Denetleme Kurulu Kararının 1 inci maddesi uyarınca kredi kartı borçlarının yapıl
-  - [Finansal Tüketicilerden Alınacak Ücretlere İlişkin Usûl ve Esaslar Hakkında Tebliğ (Sayı: 2020/7)’de Değişiklik Yapılmasına Dair Tebliğ (Say](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-9.htm) — Türkiye Cumhuriyet Merkez Bankasından
-    - Yürürlük: MADDE 2- Bu Tebliğ yayımı tarihinde yürürlüğe girer.
-  - [Bankalarca Ticari Müşterilerden Alınabilecek Ücretlere İlişkin Usul ve Esaslar Hakkında Tebliğ (Sayı: 2020/4)’de Değişiklik Yapılmasına Dair](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-10.htm) — Türkiye Cumhuriyet Merkez Bankasından
-    - Yürürlük: MADDE 2- Bu Tebliğ yayımı tarihinde yürürlüğe girer.
-  - [Tasarruf Mevduatı Sigorta Fonu Fon Kurulunun 03/12/2026 Tarihli ve 2026/880 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-12.pdf) — Tasarruf Mevduatı Sigorta Fonu Başkanlığından
-    - TASARRUF MEVDUATI SİGORTA FONU FON KURULU KARARI Karar No: 2026/880 Karar Tarihi: 03.12.2026 Fon Kurulu Başkanlığının 02.12.2026 tarihli yazıları ekinde gönderilen Tasarruf Mevduatı Sigorta Fonunun (Fon) 02.12.2026 tarih
 - İşaretleme: başlık ya da yayımlayan kurum (TCMB, BDDK, SPK, Hazine ve Maliye, TMSF, EPDK ...) eşleşmesi. Alıntılar metinden otomatik seçilir (oran/tutar/tarih cümleleri); yorum ve piyasa etkisi brifingde ayrıca ◐ olarak yazılır.
 
-## Kurum notları (birincil sayfa özeti; ✅ Actions okuması, depo 2026-12-21T15:52 UTC)
+## Kurum notları (birincil sayfa özeti; ✅ Actions okuması, depo 2026-12-21T22:46 UTC)
 
 - 2026-12-16 ING: [Turkey 16 December Monitoring Turkey: Reserve pressures delay monetary easing Read this Article](https://think.ing.com/articles/monitoring-turkey-reserve-pressures-delay-monetary-easing/) · sayfa tarihi 2026-12-16 · özet: Monitoring Turkey on monthly economic developments
   - Reserves declined over this period, partly due to lower gold prices and partly as foreign investors reacted to developments in the funds.
@@ -216,9 +201,9 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
   - Prices of construction work were 4.4% higher than last November and picked up by 0.2% from the previous month.
 - Brifing ortamından kurum sayfaları açılmaz (PROVENANCE_REQUIRED); bu satırlar ✅ birincil (Actions okuması) sayılır.
 
-## TÜİK bültenleri (2026-12-21 17:23; liste OK, içerik OK)
+## TÜİK bültenleri (2026-12-22 01:10; liste OK, içerik OK)
 
-- Veri durumu: GUNCEL · son başarılı liste: 2026-12-21T14:23:06.139793+00:00
+- Veri durumu: GUNCEL · son başarılı liste: 2026-12-21T22:10:33.564020+00:00
 - [Yurt Dışı Üretici Fiyat Endeksi Kasım 2026](https://veriportali.tuik.gov.tr/tr/press/58112) · OK · aylık %0.59, yıllık %31.32
 - [Tüketici Güven Endeksi Aralık 2026](https://veriportali.tuik.gov.tr/tr/press/58182) · METIN_ALINDI
 - [Sosyal Koruma İstatistikleri 2025](https://veriportali.tuik.gov.tr/tr/press/58003) · ATLANDI
@@ -228,13 +213,12 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Alarm sayımı (aylık arşiv, eventId tekil)
 
-- 2026-12-18 (onceki_is_gunu): 163 alarm (GUNLUK_OZET hariç: 32)
-  - AKSİYON (karne KALİTELİ): - · İZLE (karne ADAY): IC_STOP 28
-  - BİLGİ (işlem sinyali sayılmaz): P2_ADAY 9, P3_HACIM_BEKLE 49, P3_RADAR 15, P3_SKOR_AL 6, P4_HAZIRLIK 50, SEKTOR_ROTASYONU 1, TASIMA 5
-  - SPK süzgecindeki sembollerde alarm (BİLGİ): ASTOR IC_STOP 1, TRALT IC_STOP 1
-- 2026-12-21 (bugun): 121 alarm (GUNLUK_OZET hariç: 32)
+- 2026-12-21 (onceki_is_gunu): 121 alarm (GUNLUK_OZET hariç: 32)
   - AKSİYON (karne KALİTELİ): - · İZLE (karne ADAY): IC_STOP 19
   - BİLGİ (işlem sinyali sayılmaz): P2_ADAY 4, P3_HACIM_BEKLE 37, P3_RADAR 12, P3_SKOR_AL 7, P4_HAZIRLIK 31, TASIMA 11
+- 2026-12-22 (bugun): 0 alarm (GUNLUK_OZET hariç: 0)
+  - AKSİYON (karne KALİTELİ): - · İZLE (karne ADAY): -
+  - BİLGİ (işlem sinyali sayılmaz): -
 - Son alarm: 2026-12-21 18:11 TR · tekil kayıt 4775
 - Not: Sayim aylik arsiv + latest, eventId tekil. 'karar' giris motorunun durumudur; cikis alarmlarinda celiski sayilmaz.
 - Etiket kuralı (alarm_etiket.py): karne KALİTELİ → AKSİYON (giriş türünde ayrıca portföy kıyası KATKI_VAR; yoksa İZLE), ADAY → İZLE, diğerleri BİLGİ; SPK süzgecindeki sembolde her tür BİLGİ.
@@ -256,7 +240,7 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 - A4: ileri dönem 0/25 dönem · hüküm bekliyor
 - A2: ileri dönem 0/25 dönem · hüküm bekliyor
-- 2.0 x ATR14 (kapanistan kapanisa) stop mesafesi en geniş 5 hisse (2026-12-21): ASTOR %6.55, TCELL %4.83, TUPRS %4.53, TOASO %3.94, TRMET %3.85
+- 2.0 x ATR14 (kapanistan kapanisa) stop mesafesi en geniş 5 hisse (2026-12-18): ASTOR %5.09, TUPRS %5.04, TCELL %4.89, TRMET %4.67, ULKER %4.36
 
 ## Likidite (ölçüm; işlem kararı için kullanılmaz)
 
@@ -281,18 +265,29 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 - 14:30 GARAN IC_STOP (PAS GEC): alarm 142.3 (gün içi %+1.79) → şimdi %-0.84
 - 14:30 KCHOL IC_STOP (PAS GEC): alarm 183.6 (gün içi %+1.38) → şimdi %-1.20
 
+- Açılış boşluğu (son 38 gün, |boşluk| ≥ %3.0): yukarı 62, bunların 50'i Pine evreni dışında; evrendekilerin 0/12'inde aynı gün giriş alarmı. Yukarı boşluk ort. %5.11, açılıştan kapanışa ort. %-1.29.
+
 ## Aday tablosu (gölge, ölçümde; işlem önerisi değildir)
 
 - **KANIT YOK:** bu liste henüz doğrulanmadı (0/60 gün ölçüldü, hüküm BEKLIYOR). Yalnız inceleme sırası; alım/satım gerekçesi olarak kullanılamaz.
-- 2026-12-18 (veri kesimi 2026-12-18): ARAŞTIR DOHOL, ALARK, CCOLA · İZLE TOASO, TUPRS, PGSUS, BIMAS, THYAO, SAHOL, TTKOM, AKBNK
-- Çelişkili (güçlü görünen ama aynı gün risk/çıkış sinyali olan): TOASO, ASTOR, TUPRS, PGSUS, BIMAS, THYAO, TTKOM
+- 2026-12-21 (veri kesimi 2026-12-21): ARAŞTIR THYAO, DOHOL, BIMAS · İZLE TOASO, TUPRS, ALARK, ENKAI, TRGYO, EREGL, GARAN, YKBNK
+- Çelişkili (güçlü görünen ama aynı gün risk/çıkış sinyali olan): TOASO, TUPRS, ALARK, EREGL, GARAN
+- Gölge kollar (2026-12-21; ön kayıt 2026-12-21, KANIT YOK): KAPSAM THYAO, BIMAS · ICSTOPSUZ TOASO, THYAO, DOHOL
+- Gölge defter KURAL (sanal 1 mn TL, KANIT YOK; 2026-12-21): özsermaye 1,000,000 TL (%+0.00, nakit faizi 0 TL; pasif ikiz 1,000,000 TL, seçimin katkısı +0 TL) · pozisyon yok · yarınki plan: THYAO %10.32, DOHOL %3.88, BIMAS %9.47
 - Geri test 2015–2026 (yalnız fiyat vekili, 2026-12-21): yıllık %24.25 (BIST 100 eşit %31.48); işlem başına piyasaya göre fark ort. %0.121, t 0.13 — seçimin üstünlüğü gösterilemedi.
 
-### Adaylar için son 5 gün KAP / Resmî Gazete (bilgi katmanı; ölçüme girmez, KANIT YOK; 2026-12-18T21:17 UTC)
+### Aday kartları (2026-12-21; bilgi, ölçüme girmez, KANIT YOK; kayma ve tez iptali VARSAYIM)
 
-- **SAHOL** (IZLE): KAP ✅ 2026-12-18T08:52 Pay Alım Satım Bildirimi
-- **AKBNK** (IZLE): RG sektör ◐ Bankalarca Ticari Müşterilerden Alınabilecek Ücretlere İlişk | Finansal Tüketicilerden Alınacak Ücretlere İlişkin Usûl ve E | Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hak
-- Son 5 günde kayıt yok: DOHOL, ALARK, CCOLA, TOASO, TUPRS, PGSUS, BIMAS, THYAO, TTKOM (KAP listesi son kayıt 2026-12-18T08:52; liste yüklenmediyse 'kayıt yok' bilgi eksikliğidir)
+- **THYAO** (F+T+A): RS20 10.58 (sıra 12/100), sektöre göre 15.91 · likidite 8890.2 mn TL (yuksek) · karar fiyatı 339.5 · tez iptal 309.5
+- **DOHOL** (F+T): RS20 20.01 (sıra 2/100), sektöre göre 18.77 · likidite 307.5 mn TL (orta) · karar fiyatı 18.04 · tez iptal 14.34
+- **BIMAS** (F+T): RS20 12.24 (sıra 11/100), sektöre göre 19.5 · likidite 3949.9 mn TL (yuksek) · karar fiyatı 397.75 · tez iptal 359.75
+- Son 10 günde d+1 açılışı limitte olan aday (işlem gerçekleşmeyebilirdi): 2026-12-15 DOHOL (%9.97)
+
+### Adaylar için son 5 gün KAP / Resmî Gazete (bilgi katmanı; ölçüme girmez, KANIT YOK; 2026-12-21T17:37 UTC)
+
+- **GARAN** (IZLE): KAP ✅ 2026-12-17T19:15 Payların Geri Alınmasına İlişkin Bildirim, 2026-12-17T18:31 Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçe; RG sektör ◐ Bankalarca Ticari Müşterilerden Alınabilecek Ücretlere İlişk | Finansal Tüketicilerden Alınacak Ücretlere İlişkin Usûl ve E | Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hak
+- **YKBNK** (IZLE): KAP ✅ 2026-12-18T10:47 Şirket Genel Bilgi Formu; RG sektör ◐ Bankalarca Ticari Müşterilerden Alınabilecek Ücretlere İlişk | Finansal Tüketicilerden Alınacak Ücretlere İlişkin Usûl ve E | Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hak
+- Son 5 günde kayıt yok: THYAO, DOHOL, BIMAS, TOASO, TUPRS, ALARK, ENKAI, TRGYO, EREGL (KAP listesi son kayıt 2026-12-18T10:47; liste yüklenmediyse 'kayıt yok' bilgi eksikliğidir)
 
 ## SPK bültenleri (son 7 gün)
 
