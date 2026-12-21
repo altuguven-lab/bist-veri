@@ -15,9 +15,9 @@ import os, re, json, time, html, urllib.request, urllib.parse, datetime
 
 KOK = "https://www.borsaistanbul.com"
 CIKTI = "data/endeks_kesif"
-UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-      "Accept-Language": "tr-TR,tr;q=0.9,en;q=0.8", "Connection": "close", "Upgrade-Insecure-Requests": "1"}
+# 21.12.2026 (paket184): tarayici kimligi TAKLIT EDILMEZ (Altug kurali). Durust bot kimligi; site baglantiyi kapatirsa zorlanmaz.
+UA = {"User-Agent": "Mozilla/5.0 (compatible; bist-veri/1.0; kisisel arastirma, gunde birkac istek)",
+      "Accept-Language": "tr-TR,tr;q=0.9,en;q=0.8", "Accept-Encoding": "identity", "Connection": "close"}
 # 30.10 v2: ilk denemede site baglantiyi yanitsiz kapatti. Tam tarayici basliklari, yeniden deneme ve
 # alternatif adresler eklendi.
 ALTERNATIF_SAYFALAR = [
@@ -31,6 +31,9 @@ BEKLE = float(os.environ.get("BEKLE_SN", "1.0"))
 
 
 def getir(url, ikili=False):
+    from veri_arsivi import izinli                                     # 21.12.2026 (paket184): robots.txt kontrolu eksikti
+    if not izinli(url):
+        raise PermissionError(f"ROBOTS: {url} icin robots.txt izin vermiyor ya da okunamadi; istek atilmadi")
     son = None
     for deneme in range(3):
         try:

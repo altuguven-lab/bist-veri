@@ -24,8 +24,9 @@ KURESEL = {"VIX": "^VIX", "BRENT": "BZ=F", "ALTIN": "GC=F", "DXY": "DX-Y.NYB", "
            "EURTRY": "EURTRY=X", "SP500": "^GSPC", "NASDAQ": "^IXIC", "DAX": "^GDAXI", "NIKKEI": "^N225", "HSI": "^HSI",
            "EEM": "EEM", "TUR_ETF": "TUR", "BTC": "BTC-USD", "GUMUS": "SI=F", "DOGALGAZ": "NG=F", "XU100": "XU100.IS"}
 AGIRLIK_URL = "https://www.borsaistanbul.com/files/endeks_agirlik_ds_genel.csv"
-TARAYICI = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "Accept-Language": "tr-TR,tr;q=0.9,en;q=0.8"}
+# 21.12.2026 (paket184): tarayici kimligi TAKLIT EDILMEZ (Altug kurali: UA spoofing yok). Durust bot kimligi; gzip istenmez.
+TARAYICI = {"User-Agent": "Mozilla/5.0 (compatible; bist-veri/1.0; kisisel arastirma, gunde birkac istek)",
+            "Accept-Language": "tr-TR,tr;q=0.9,en;q=0.8", "Accept-Encoding": "identity"}
 KAP_URL = "https://www.kap.org.tr/tr/api/disclosure/members/byCriteria"
 KAP_H = {"Content-Type": "application/json", "Referer": "https://www.kap.org.tr/tr/bildirim-sorgu", "User-Agent": "bist-veri/1.0 (kisisel arastirma amacli)"}
 KAP_ALAN = ["publishDate", "disclosureIndex", "kapTitle", "stockCodes", "relatedStocks", "subject", "summary", "disclosureClass",
@@ -50,18 +51,20 @@ def oku_json(yol, varsayilan):
         return varsayilan
 
 
+_ROBOTS = None
+
+
 def izinli(url):
+    """21.12.2026 (paket184): robots_onbellek ile AYNI kural - 404 -> izinli; 401/403 -> yasak; okunamadi (5xx/ag hatasi) -> istek
+    ATILMAZ. Eski surum okunamayan robots.txt'i 'bos kural = her sey serbest' sayiyordu (kural ihlali)."""
+    global _ROBOTS
     import kap_erisim                           # 17.12 (paket164)
     if kap_erisim.kap_mi(url) and kap_erisim.kapali():
         return False
-    p = urllib.parse.urlparse(url)
-    rp = urllib.robotparser.RobotFileParser()
-    try:
-        with urllib.request.urlopen(urllib.request.Request(f"{p.scheme}://{p.netloc}/robots.txt", headers=TARAYICI), timeout=20) as r:
-            rp.parse(r.read().decode("utf-8", errors="replace").splitlines())
-    except Exception:
-        rp.parse([])
-    return rp.can_fetch("*", url)
+    if _ROBOTS is None:
+        from robots_onbellek import RobotsOnbellek
+        _ROBOTS = RobotsOnbellek(TARAYICI["User-Agent"])
+    return _ROBOTS.izin(url)[0] == "IZINLI"
 
 
 def getir(url, basliklar, govde=None, zaman=60):

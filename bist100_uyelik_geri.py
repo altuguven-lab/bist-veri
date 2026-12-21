@@ -34,7 +34,7 @@ CEYREK = {"birinci": 1, "ikinci": 2, "üçüncü": 3, "ucuncu": 3, "dördüncü"
 # KAP'a yonlendirilen donemlerin borsaistanbul.com kopyalari (web aramasiyla bulundu; bazilari "Dosya Bulunamadi" -> sirayla denenir)
 BIST_ADAY = {"2024Q3": [14682, 14810], "2024Q4": [14707, 14906], "2025Q1": [13287, 14899], "2025Q2": [14784, 14925],
              "2025Q4": [15220, 15218], "2026Q1": [15293, 15291], "2026Q2": [15391], "2026Q3": [15483, 15484],
-             "2026Q4": [15598, 15596]}
+             "2026Q4": [15598, 15596], "2027Q1": [15665]}            # 2027Q1: 19.12.2026 duyurusu (kurul 19.12; KAP kapali)
 KOD = re.compile(r"^[A-Z0-9]{3,6}$")
 
 
@@ -43,7 +43,7 @@ def indir(url, ad, bekle=3.0):
     """Onbellekte varsa oradan; yoksa robots'a uyarak indirir. (html, hata)"""
     yol = os.path.join(HAM, ad + ".html.gz")
     if os.path.exists(yol):
-        return gzip.open(yol).read().decode("utf-8", "replace"), None
+        return _coz(gzip.open(yol).read()).decode("utf-8", "replace"), None
     from veri_arsivi import TARAYICI, izinli
     if not izinli(url):
         return None, "ROBOTS_YASAK"
@@ -53,10 +53,19 @@ def indir(url, ad, bekle=3.0):
             ham = r.read()
     except Exception as e:                                             # noqa: BLE001
         return None, f"{type(e).__name__} {getattr(e, 'code', '')}".strip()
+    ham = _coz(ham)
     os.makedirs(HAM, exist_ok=True)
     with gzip.open(yol, "wb") as f:
         f.write(ham)
     return ham.decode("utf-8", "replace"), None
+
+
+def _coz(b):
+    """21.12.2026 (paket184): sunucu 14.12'den beri istenmese de gzip gonderiyor; urllib cozmuyor. Onbellege cift gzip yazilmisti
+    (liste 0 duyuru ayristirdi -> 14.12 ve 21.12 config teyidi KALDI). gzip imzasi varsa acilir (onbellekteki eski dosyalar dahil)."""
+    while b[:2] == b"\x1f\x8b":
+        b = gzip.decompress(b)
+    return b
 
 
 # ------------------------------------------------------------------ liste

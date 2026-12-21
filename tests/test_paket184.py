@@ -53,3 +53,30 @@ def test_saglik_kap_kapaliyken_ariza_saymaz():
 def test_pine_politika_ailesi_kayitli():
     t = open("config/arastirma_aileleri.yaml", encoding="utf-8").read()
     assert "ON_KAYIT_PINE_POLITIKA.md" in t and "ON_KAYIT_FTA_EK1.md" in t
+
+
+# ---- 21.12 ek: BIST100 uyelik listesi (cift gzip), durust kimlik, siki robots ----
+def test_bist_liste_cift_gzip_cozulur(tmp_path, monkeypatch):
+    import gzip
+    import bist100_uyelik_geri as bg
+    html = ('<td headers="view-field-announcement-date-table-column">19.12.2026</td><td headers="view-title-table-column">'
+            '<a href="https://www.kap.org.tr/tr/Bildirim/1713970">BIST Pay Endeksleri Dönemsel Değişiklikleri</a></td>'
+            '<td headers="view-field-announcement-type-id-table-column">Endeks İçeriklerinde Yapılan Dönemsel Değişiklikler</td>')
+    monkeypatch.setattr(bg, "HAM", str(tmp_path))
+    with gzip.open(tmp_path / "liste_x.html.gz", "wb") as f:
+        f.write(gzip.compress(html.encode()))                                # sunucunun gzip'i + onbellek gzip'i
+    h, e = bg.indir("https://www.borsaistanbul.com/x", "liste_x")
+    L = bg.liste_ayristir(h)
+    assert e is None and len(L) == 1 and bg.ceyrek_bul(L[0]) == "2027Q1" and 15665 in bg.BIST_ADAY["2027Q1"]
+
+
+def test_tarayici_taklidi_yok_ve_robots_okunamazsa_istek_yok(monkeypatch):
+    import veri_arsivi as V
+    import robots_onbellek as R
+    import endeks_duyuru_kesif as E
+    for ua in (V.TARAYICI["User-Agent"], E.UA["User-Agent"]):
+        assert "bist-veri" in ua and "Chrome/" not in ua and "Safari/" not in ua
+    monkeypatch.setattr(V, "_ROBOTS", R.RobotsOnbellek("x", okuyucu=lambda u: ("", 503)))
+    assert V.izinli("https://www.borsaistanbul.com/endeksler") is False                    # okunamadi -> istek yok
+    monkeypatch.setattr(V, "_ROBOTS", R.RobotsOnbellek("x", okuyucu=lambda u: ("", 404)))
+    assert V.izinli("https://www.borsaistanbul.com/endeksler") is True                     # robots yok -> serbest
