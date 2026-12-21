@@ -1,0 +1,36 @@
+# GUNLUK ADAY TABLOSU - GOLGE OLCUM (11.12.2026, paket124). ON_KAYIT_ADAY_TABLOSU.md ONAYLANDI degilse betik bir sey yapmaz.
+# Hafta ici kapanistan sonra (gunluk arsiv 16:20 UTC'de yazilir). GitHub schedule gecikse de gun anahtari arsivin son tamamlanmis seansidir.
+name: Aday tablosu
+on:
+  schedule:
+    - cron: "37 17 * * 1-5"          # yedek; asil tetik Cloudflare ZAMANLI 17:36 UTC (14.12 paket131)
+  repository_dispatch:
+    types: [aday_tablosu_tetikle]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: aday-tablosu
+  cancel-in-progress: false
+jobs:
+  olc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0        # 16.12 (paket152): yayin zamani = dosyanin ilk commit'i (git log); blob'suz tam gecmis yeterli
+          filter: blob:none
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy PyYAML==6.0.2
+      - run: python aday_tablosu.py
+      - run: python fta_kiyas.py || echo "FTA kiyas hatasi (aday tablosu yayini etkilenmez)"   # 17.12 paket171; bilgi
+      - run: python aday_bilgi.py || echo "Aday bilgi katmani hatasi (aday tablosu yayini etkilenmez)"   # 18.12 paket181; bilgi
+      - run: python aday_kart.py || echo "Aday kart hatasi (aday tablosu yayini etkilenmez)"   # 18.12 paket183; bilgi
+      - run: python pine_politika.py || echo "Pine politika defteri hatasi (aday tablosu yayini etkilenmez)"   # 18.12 paket183
+      - name: Yayinla
+        env:
+          YAYIN_AD: aday-tablosu-bot
+        run: bash yayinla.sh "Aday tablosu $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/aday_tablosu/gunluk data/aday_tablosu/sonuc.json data/aday_tablosu/sonuc.md data/aday_tablosu/deneme_kaydi.json data/aday_tablosu/yayin_zamani.json data/ardisik/ADAY_TABLOSU.jsonl data/ardisik/ADAY_TAKVIM.jsonl data/fta_kiyas/sonuc.json data/fta_kiyas/sonuc.md data/fta_kiyas/resmi_hukum.json data/aday_tablosu/bilgi.json data/aday_tablosu/bilgi.md data/aday_tablosu/kart.json data/aday_tablosu/kart.md data/aday_tablosu/kart_arsiv data/pine_politika/sonuc.json data/pine_politika/sonuc.md data/pine_politika/resmi_hukum.json

@@ -741,6 +741,18 @@ def main():
             cel = [r["kod"] for r in son.get("satirlar", []) if r.get("C") and r.get("skor", 0) >= 2]
             if cel:
                 L.append(f"- Çelişkili (güçlü görünen ama aynı gün risk/çıkış sinyali olan): {', '.join(cel)}")
+        kt = oku("data/aday_tablosu/kart.json")                        # 18.12 (paket183): aday karti + islem masasi (bilgi)
+        if kt and kt.get("kartlar"):
+            son_gun = max(k["gun"] for k in kt["kartlar"])
+            L += ["", f"### Aday kartları ({son_gun}; bilgi, ölçüme girmez, KANIT YOK; kayma ve tez iptali VARSAYIM)", ""]
+            for k in [k for k in kt["kartlar"] if k["gun"] == son_gun]:
+                L.append(f"- **{k['kod']}** ({k['gerekce'].get('kombinasyon')}): RS20 {k['rs20_puan']} (sıra {k['rs20_sira']}/{k['evren']}), "
+                         f"sektöre göre {k['sektore_gore_fark']} · likidite {k['likidite_20g_mn_tl']} mn TL ({k['likidite_dilimi']}) · "
+                         f"karar fiyatı {k['karar_fiyati_d_kapanis']} · tez iptal {k['tez_iptal_seviyesi']}")
+            tavan = [f"{k['gun']} {k['kod']} (%{kt['masa'][k['anahtar']].get('acilis_boslugu_pct')})" for k in kt["kartlar"]
+                     if (kt.get("masa", {}).get(k["anahtar"]) or {}).get("limit_riski")]
+            if tavan:
+                L.append(f"- Son 10 günde d+1 açılışı limitte olan aday (işlem gerçekleşmeyebilirdi): {', '.join(tavan)}")
         bi = oku("data/aday_tablosu/bilgi.json")                       # 18.12 (paket181): salt bilgi katmani, olcume girmez
         if bi and bi.get("satirlar"):
             L += ["", f"### Adaylar için son 5 gün KAP / Resmî Gazete (bilgi katmanı; ölçüme girmez, KANIT YOK; {bi.get('uretim_utc')} UTC)", ""]
