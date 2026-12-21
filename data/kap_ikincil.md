@@ -1,39 +1,38 @@
 # KAP ikincil baslik takibi (ikincil - KAP'tan teyit edilmeli; tavsiye degildir)
 
-Uretim 2026-12-21 15:43 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 20.
+Uretim 2026-12-21 19:27 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 20.
 
-**Tazelik: TAZE** — en yeni baslik 2026-12-21T18:17 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
+**Tazelik: TAZE** — en yeni baslik 2026-12-21T21:10 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
 
 | Kaynak | robots | Sayfa | Baslik | En yeni | Tazelik |
 |---|---|---|---|---|---|
 | Habertürk KAP haberleri | IZINLI | OK | 25 | 2026-10-17T16:16 | BAYAT (65 gun) |
 | Google Haberler - KAP bildirimi | YASAK | ISTENMEDI | 0 | - | TARIH_YOK |
 | Google Haberler - KAP özel durum | YASAK | ISTENMEDI | 0 | - | TARIH_YOK |
-| CNN Türk Finans KAP haberleri | IZINLI | OK | 20 | 2026-12-21T18:17 | TAZE |
+| CNN Türk Finans KAP haberleri | IZINLI | OK | 20 | 2026-12-21T21:10 | TAZE |
 
-Listelenmeyen: 26 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP haberleri, Habertürk KAP haberleri); json'da 'taze': false.
+Listelenmeyen: 27 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP haberleri, Habertürk KAP haberleri); json'da 'taze': false.
 
 | Izlenen | Onemli | Kodlar | Tarih | Kaynak | Baslik |
 |---|---|---|---|---|---|
-| ANELE (fon krizi) | ● | ANELE | 2026-12-21T18:17 | CNN Türk Finans KAP haberleri | [Kredi Derecelendirmesi KREDİ DERECELENDİRME İPTAL BİLDİRİMİ 21 Aralık 2026 18:17 ANELE](https://finans.cnnturk.com/kap-haberi/kredi-derecelendirmesi-6b29430702cc4f6e734a6600) |
-| - | ● | MZHLD | 2026-12-21T18:17 | CNN Türk Finans KAP haberleri | [Özel Durum Açıklaması (Genel) Güçbirliği Tekstil Makineleri TİB Satış İhale İlanı Hakkında 21 Aralık 2026 18:1](https://finans.cnnturk.com/kap-haberi/ozel-durum-aciklamasi-genel-6b2943065623134edb2dfd68) |
-| - | ● | TRILC | 2026-12-21T18:16 | CNN Türk Finans KAP haberleri | [Kredi Derecelendirmesi KREDİ DERECELENDİRME İPTAL BİLDİRİMİ 21 Aralık 2026 18:16 TRILC](https://finans.cnnturk.com/kap-haberi/kredi-derecelendirmesi-6b2942e402cc4f6e734a65fd) |
-| - | ● | ARCLK | 2026-12-21T18:16 | CNN Türk Finans KAP haberleri | [Kredi Derecelendirmesi JCR-ER Kredi Derecelendirme Notu 21 Aralık 2026 18:16 ARCLK](https://finans.cnnturk.com/kap-haberi/kredi-derecelendirmesi-6b2942cb5623134edb2dfd62) |
-| - | ● | ARCLK | 2026-12-21T18:15 | CNN Türk Finans KAP haberleri | [Kredi Derecelendirmesi KREDİ DERECELENDİRME BİLDİRİMİ 21 Aralık 2026 18:15 ARCLK](https://finans.cnnturk.com/kap-haberi/kredi-derecelendirmesi-6b2942ad02cc4f6e734a65f1) |
-| - | ● | YYLGD | 2026-12-21T18:15 | CNN Türk Finans KAP haberleri | [Kredi Derecelendirmesi KREDİ DERECELENDİRME BİLDİRİMİ 21 Aralık 2026 18:15 YYLGD](https://finans.cnnturk.com/kap-haberi/kredi-derecelendirmesi-6b2942975623134edb2dfd55) |
-| - | ● | EPLAS | 2026-12-21T18:15 | CNN Türk Finans KAP haberleri | [Özel Durum Açıklaması (Genel) Güçbirliği Tekstil Makineleri TİB Satış İhale İlanı Hakkında 21 Aralık 2026 18:1](https://finans.cnnturk.com/kap-haberi/ozel-durum-aciklamasi-genel-6b29428d5623134edb2dfd51) |
-| - | ● | OFSYM | 2026-12-21T18:15 | CNN Türk Finans KAP haberleri | [Payların Geri Alınmasına İlişkin Bildirim 21.12.2026 Tarihli Pay Geri Alım İşlemleri 21 Aralık 2026 18:15 OFSY](https://finans.cnnturk.com/kap-haberi/paylarin-geri-alinmasina-iliskin-bildirim-6b2942865623134edb2dfd4f) |
-| - | ● | - | 2026-12-21T18:15 | CNN Türk Finans KAP haberleri | [İhraç Tavanına İlişkin Bildirim Yurtdışı sürdürülebilir/yeşil/sosyal borçlanma aracı ihraç limitine ilişkin SP](https://finans.cnnturk.com/kap-haberi/ihrac-tavanina-iliskin-bildirim-6b2942815623134edb2dfd4e) |
-| - | ● | BASGZ | 2026-12-21T18:15 | CNN Türk Finans KAP haberleri | [Payların Geri Alınmasına İlişkin Bildirim 21.12.2026 Tarihinde Yapılan Pay Geri Alım İşlemleri 21 Aralık 2026 ](https://finans.cnnturk.com/kap-haberi/paylarin-geri-alinmasina-iliskin-bildirim-6b29427902cc4f6e734a65e4) |
-| - | ● | - | 2026-12-21T18:14 | CNN Türk Finans KAP haberleri | [İhraç Tavanına İlişkin Bildirim Yurtdışı borçlanma aracı ihraç limitine ilişkin SPK başvurusu 21 Aralık 2026 1](https://finans.cnnturk.com/kap-haberi/ihrac-tavanina-iliskin-bildirim-6b29426d02cc4f6e734a65e2) |
-| - | ● | SANKO | 2026-12-21T18:14 | CNN Türk Finans KAP haberleri | [Payların Geri Alınmasına İlişkin Bildirim 21.12.2026 Tarihli Pay Geri Alım İşlemleri 21 Aralık 2026 18:14 SANK](https://finans.cnnturk.com/kap-haberi/paylarin-geri-alinmasina-iliskin-bildirim-6b29424e02cc4f6e734a65da) |
-| - |  | KOCMT | 2026-12-21T18:16 | CNN Türk Finans KAP haberleri | [Faaliyetlerin Kısmen veya Tamamen Durdurulması ya da İmkansız Hale Gelmesi Osmaniye Üretim Tesisinde Üretim Fa](https://finans.cnnturk.com/kap-haberi/faaliyetlerin-kismen-veya-tamamen-durdurulmasi-ya-da-imkansiz-hale-gelmesi-6b2942b25623134edb2dfd5b) |
-| - |  | ISTVY | 2026-12-21T18:15 | CNN Türk Finans KAP haberleri | [Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren) TRFIVYS32711 ISIN Kodlu finansma](https://finans.cnnturk.com/kap-haberi/pay-disinda-sermaye-piyasasi-araci-islemlerine-iliskin-bildirim-faiz-iceren-6b29427d5623134edb2dfd4d) |
-| - |  | - | 2026-12-21T18:14 | CNN Türk Finans KAP haberleri | [Likidite Sağlayıcılık Kapsamındaki İşlemler BIENY Paylarında Likidite Sağlayıcılığı Kapsamında Gerçekleştirile](https://finans.cnnturk.com/kap-haberi/likidite-saglayicilik-kapsamindaki-islemler-6b2942705623134edb2dfd48) |
-| - |  | TUKAS | 2026-12-21T18:14 | CNN Türk Finans KAP haberleri | [Payların Geri Alınmasına İlişkin Bildirim Payların Geri Alınmasına İlişkin Bildirim 21 Aralık 2026 18:14 TUKAS](https://finans.cnnturk.com/kap-haberi/paylarin-geri-alinmasina-iliskin-bildirim-6b29426a5623134edb2dfd46) |
-| - |  | QUAGR | 2026-12-21T18:14 | CNN Türk Finans KAP haberleri | [Likidite Sağlayıcılık Kapsamındaki İşlemler QUAGR Paylarında Likidite Sağlayıcılığı Kapsamında Gerçekleştirile](https://finans.cnnturk.com/kap-haberi/likidite-saglayicilik-kapsamindaki-islemler-6b29425f5623134edb2dfd44) |
-| - |  | ENJSA | 2026-12-21T18:13 | CNN Türk Finans KAP haberleri | [Kurumsal Yönetim İlkelerine Uyum Derecelendirmesi Kurumsal Yönetim İlkelerine Uyum Derecelendirmesi 21 Aralık ](https://finans.cnnturk.com/kap-haberi/kurumsal-yonetim-ilkelerine-uyum-derecelendirmesi-6b29421002cc4f6e734a65cc) |
-| - |  | INVEO | 2026-12-21T18:12 | CNN Türk Finans KAP haberleri | [Şirket Genel Bilgi Formu 21 Aralık 2026 18:12 INVEO](https://finans.cnnturk.com/kap-haberi/sirket-genel-bilgi-formu-6b2941f85623134edb2dfd34) |
+| ANELE (fon krizi) | ● | ANELE | 2026-12-21T20:33 | CNN Türk Finans KAP haberleri | [Kredi Derecelendirmesi Kredi Derecelendirmesi İptal Bildirimi Hakkında 21 Aralık 2026 20:33 ANELE](https://finans.cnnturk.com/kap-haberi/kredi-derecelendirmesi-6b2962db02cc4f6e734a67f7) |
+| - | ● | KAYSE | 2026-12-21T21:10 | CNN Türk Finans KAP haberleri | [Finansal Rapor 01.05.2026-31.10.2026 Özel Hesap Dönemi 2. Çeyrek Finansal Tablolar 21 Aralık 2026 21:10 KAYSE](https://finans.cnnturk.com/kap-haberi/finansal-rapor-6b296b885623134edb2dff7c) |
+| - | ● | KARTN | 2026-12-21T20:53 | CNN Türk Finans KAP haberleri | [Özel Durum Açıklaması (Genel) Esas sözleşme değişikliğine ilişkin SPK başvurusunun geri çekilmesi 21 Aralık 20](https://finans.cnnturk.com/kap-haberi/ozel-durum-aciklamasi-genel-6b2967b602cc4f6e734a6816) |
+| - | ● | SKBNK | 2026-12-21T20:44 | CNN Türk Finans KAP haberleri | [Özel Durum Açıklaması (Genel) International Finance Corporation (IFC) ile imzalanan kredi sözleşmesi hk. 21 Ar](https://finans.cnnturk.com/kap-haberi/ozel-durum-aciklamasi-genel-6b29657b5623134edb2dff55) |
+| - | ● | BETAE | 2026-12-21T20:43 | CNN Türk Finans KAP haberleri | [Payların Geri Alınmasına İlişkin Bildirim 21.12.2026 Tarihli Pay Geri Alım İşlemleri 21 Aralık 2026 20:43 BETA](https://finans.cnnturk.com/kap-haberi/paylarin-geri-alinmasina-iliskin-bildirim-6b29652902cc4f6e734a6804) |
+| - | ● | VANGD | 2026-12-21T20:35 | CNN Türk Finans KAP haberleri | [Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim VANET GIDA BEDELSİZ SERMAYE ARTIRIMI İÇ KAYNAK DÜZELT](https://finans.cnnturk.com/kap-haberi/sermaye-artirimi-azaltimi-islemlerine-iliskin-bildirim-6b29635102cc4f6e734a67f8) |
+| - | ● | EKOS | 2026-12-21T20:01 | CNN Türk Finans KAP haberleri | [Özel Durum Açıklaması (Genel) Yatırımcı İlişkileri Bölüm Yöneticisi Ataması Hk. 21 Aralık 2026 20:01 EKOS](https://finans.cnnturk.com/kap-haberi/ozel-durum-aciklamasi-genel-6b295b545623134edb2dfec9) |
+| - |  | KAYSE | 2026-12-21T21:10 | CNN Türk Finans KAP haberleri | [Sorumluluk Beyanı (Konsolide) 01.05.2026-31.10.2026 Sorumluluk Beyanı 21 Aralık 2026 21:10 KAYSE](https://finans.cnnturk.com/kap-haberi/sorumluluk-beyani-konsolide-6b296b9d02cc4f6e734a683f) |
+| - |  | KAYSE | 2026-12-21T21:10 | CNN Türk Finans KAP haberleri | [Faaliyet Raporu (Konsolide) Faaliyet Raporu - 01.05.2026-31.10.2026 21 Aralık 2026 21:10 KAYSE](https://finans.cnnturk.com/kap-haberi/faaliyet-raporu-konsolide-6b296b945623134edb2dff7f) |
+| - |  | AAGYO | 2026-12-21T20:36 | CNN Türk Finans KAP haberleri | [Payların Geri Alınmasına İlişkin Bildirim Payların Geri Alınmasına İlişkin Bildirim 21 Aralık 2026 20:36 AAGYO](https://finans.cnnturk.com/kap-haberi/paylarin-geri-alinmasina-iliskin-bildirim-6b2963b302cc4f6e734a67ff) |
+| - |  | - | 2026-12-21T20:11 | CNN Türk Finans KAP haberleri | [İhraç Belgesi İhraç Belgesi 21 Aralık 2026 20:11 FDC](https://finans.cnnturk.com/kap-haberi/ihrac-belgesi-6b295dca5623134edb2dfefb) |
+| - |  | MCARD | 2026-12-21T20:05 | CNN Türk Finans KAP haberleri | [Payların Geri Alınmasına İlişkin Bildirim Payların Geri Alınmasına İlişkin Bildirim 21 Aralık 2026 20:05 MCARD](https://finans.cnnturk.com/kap-haberi/paylarin-geri-alinmasina-iliskin-bildirim-6b295c5402cc4f6e734a678e) |
+| - |  | EKOS | 2026-12-21T20:03 | CNN Türk Finans KAP haberleri | [Şirket Genel Bilgi Formu 21 Aralık 2026 20:03 EKOS](https://finans.cnnturk.com/kap-haberi/sirket-genel-bilgi-formu-6b295bd902cc4f6e734a6782) |
+| - |  | EKOS | 2026-12-21T20:02 | CNN Türk Finans KAP haberleri | [Kurumsal Yönetim Bilgi Formu (Güncelleme) - Yönetim Kurulu-2 Güncelleme 21 Aralık 2026 20:02 EKOS](https://finans.cnnturk.com/kap-haberi/kurumsal-yonetim-bilgi-formu-guncelleme-yonetim-kurulu-2-6b295ba102cc4f6e734a6780) |
+| - |  | METEN | 2026-12-21T20:01 | CNN Türk Finans KAP haberleri | [Payların Geri Alınmasına İlişkin Bildirim Payların Geri Alınmasına İlişkin Bildirim 21 Aralık 2026 20:01 METEN](https://finans.cnnturk.com/kap-haberi/paylarin-geri-alinmasina-iliskin-bildirim-6b295b695623134edb2dfeca) |
+| - |  | ATSYH | 2026-12-21T19:58 | CNN Türk Finans KAP haberleri | [Genel Kurul İşlemlerine İlişkin Bildirim Genel Kurul Toplantımız Ticaret Sicil Gaztesinde tescil edilmiştir. 2](https://finans.cnnturk.com/kap-haberi/genel-kurul-islemlerine-iliskin-bildirim-6b295aaa5623134edb2dfec3) |
+| - |  | - | 2026-12-21T19:56 | CNN Türk Finans KAP haberleri | [Genel Açıklama Tasarruf Sahiplerine Duyuru 21 Aralık 2026 19:56 FDC](https://finans.cnnturk.com/kap-haberi/genel-aciklama-6b295a255623134edb2dfebf) |
+| - |  | OZKGY | 2026-12-21T19:53 | CNN Türk Finans KAP haberleri | [Şirket Genel Bilgi Formu 21 Aralık 2026 19:53 OZKGY](https://finans.cnnturk.com/kap-haberi/sirket-genel-bilgi-formu-6b29597a5623134edb2dfebc) |
 
 Ikincil kaynaktir: KAP'taki asil bildirimle (elle) teyit edilmeden brifingde kesin bilgi olarak kullanilmaz.
 
