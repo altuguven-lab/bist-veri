@@ -723,6 +723,19 @@ def main():
         gunler = sorted(glob.glob("data/aday_tablosu/gunluk/*.json"))
         son = oku(gunler[-1]) if gunler else None
         kanit = oz.get("hukum") == "GECTI"
+        aa = oku("data/alarm_anlik.json")                              # 21.12 (paket190, C3): bugunun alarmlari -> simdi (bilgi)
+        if aa and aa.get("alarmlar"):
+            L += ["", f"## Alarm → şimdi ({aa.get('gun')}; son bar {str(aa.get('son_bar'))[11:16]}, Yahoo gecikmeli ◐; bilgi, KANIT YOK)", ""]
+            for r in aa["alarmlar"][:15]:
+                L.append(f"- {r['saat_tr']} {r['kod']} {r['sinyal']} ({r['karar'] or '-'}): alarm {r['alarm_fiyat']}"
+                         + ("" if r["alarmda_gun_ici_pct"] is None else f" (gün içi %{r['alarmda_gun_ici_pct']:+.2f})")
+                         + ("" if r["alarmdan_pct"] is None else f" → şimdi %{r['alarmdan_pct']:+.2f}"))
+        ab = oku("data/acilis_boslugu.json")                           # 21.12 (paket190, C2): acilis boslugu kor noktasi (bilgi)
+        if ab and ab.get("ozet"):
+            z = ab["ozet"]
+            L += ["", f"- Açılış boşluğu (son {ab.get('gun_sayisi')} gün, |boşluk| ≥ %{ab.get('esik_pct')}): yukarı {z['yukari']}, bunların "
+                  f"{z['yukari_pine_disinda']}'i Pine evreni dışında; evrendekilerin {z['yukari_evrende_ayni_gun_giris_alarmi']}/{z['yukari_pine_evreninde']}'inde "
+                  f"aynı gün giriş alarmı. Yukarı boşluk ort. %{z['yukari_ort_bosluk']}, açılıştan kapanışa ort. %{z['yukari_ort_gun_ici']}."]
         L += ["", "## Aday tablosu (gölge, ölçümde; işlem önerisi değildir)", "",
               (f"- Hüküm GEÇTİ ({oz.get('olculen_gun')} gün). İşlem yetkisi yine kural 11'e (P2, V163.3) bağlı." if kanit else
                f"- **KANIT YOK:** bu liste henüz doğrulanmadı ({oz.get('olculen_gun', 0)}/{oz.get('gereken_gun', 60)} gün ölçüldü, hüküm "
@@ -741,6 +754,10 @@ def main():
             cel = [r["kod"] for r in son.get("satirlar", []) if r.get("C") and r.get("skor", 0) >= 2]
             if cel:
                 L.append(f"- Çelişkili (güçlü görünen ama aynı gün risk/çıkış sinyali olan): {', '.join(cel)}")
+        gk = oku("data/aday_golge_kol/sonuc.json")                     # 21.12 (paket190): golge kollar (C4/C5), bilgi
+        if gk and gk.get("son"):
+            L.append(f"- Gölge kollar ({gk.get('son_gun')}; ön kayıt {gk.get('on_kayit') or 'TASLAK'}, KANIT YOK): "
+                     f"KAPSAM {', '.join(gk['son'].get('KAPSAM') or []) or '(boş)'} · ICSTOPSUZ {', '.join(gk['son'].get('ICSTOPSUZ') or []) or '(boş)'}")
         kt = oku("data/aday_tablosu/kart.json")                        # 18.12 (paket183): aday karti + islem masasi (bilgi)
         if kt and kt.get("kartlar"):
             son_gun = max(k["gun"] for k in kt["kartlar"])

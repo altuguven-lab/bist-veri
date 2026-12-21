@@ -88,6 +88,22 @@ def fetch_one(sembol):
     return None
 
 
+def aday_ek_semboller(evren, kok="data/aday_tablosu/gunluk"):
+    """21.12 (paket190): son aday tablosu kaydindaki ARASTIR + IZLE (en fazla 12), evren disindakiler."""
+    import glob
+    import json
+    try:
+        son = sorted(glob.glob(f"{kok}/*.json"))[-1]
+        d = json.load(open(son, encoding="utf-8"))
+    except Exception:                                                  # noqa: BLE001
+        return []
+    out = []
+    for k in (d.get("arastir") or []) + (d.get("izle") or []):
+        if k not in evren and k not in out:
+            out.append(k)
+    return out[:12]
+
+
 def main():
     bugun = datetime.datetime.utcnow().strftime("%Y-%m-%d")
     if bugun in TATIL_GUNLERI:
@@ -101,6 +117,14 @@ def main():
         if veri is not None:
             gun_ici[sembol] = veri.pop("_gun_ici_seri", [])
             sonuclar.append(veri)
+
+    # 21.12 (paket190, C1): gunun aday tablosundaki ARASTIR/IZLE hisseleri evren disindaysa yalniz gun ici seriye eklenir
+    # (bist_quotes.json evreni degismez). Boylece kapsam disi adaylarin gun ici hareketi de olculur.
+    aday_ek = aday_ek_semboller(set(BIST_SEMBOLLER))
+    for sembol in aday_ek:
+        veri = fetch_one(sembol)
+        if veri is not None:
+            gun_ici[sembol] = veri.pop("_gun_ici_seri", [])
 
     if not sonuclar:
         # BOS SONUC KORUMASI: son saglam veri setini ezme, kosuyu kirmizi bitir
@@ -125,6 +149,7 @@ def main():
     atomik_json_yaz("data/bist_intraday.json", {
         "guncelleme_zamani_utc": cikti["guncelleme_zamani_utc"],
         "aciklama": "Bugunun 15dk barlari. a=acilis y=yuksek d=dusuk k=kapanis h=hacim",
+        "aday_ek": [k for k in aday_ek if k in gun_ici],
         "seriler": gun_ici,
     })
 
