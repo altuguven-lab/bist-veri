@@ -47,7 +47,7 @@ def test_config_gecerli():
     import yaml, re
     c = yaml.safe_load(open("config/gorus_kaynaklari.yml", encoding="utf-8"))
     for k in c["kaynaklar"]:
-        assert k["tur"] in ("rss", "sayfa") and k["url"].startswith("https://") and k["katman"] in ("ekonomist", "dusunce", "uluslararasi", "mikro")
+        assert k["tur"] in ("rss", "sayfa", "sitemap", "wpjson") and k["url"].startswith("https://") and k["katman"] in ("ekonomist", "dusunce", "uluslararasi", "mikro")
         re.compile(k.get("desen", "."))
     for d in c["konular"].values():
         re.compile(d)

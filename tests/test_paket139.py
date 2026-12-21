@@ -30,6 +30,6 @@ def test_config_haber_sorgulari_ve_aktif_kaynaklar():
     import yaml
     c = yaml.safe_load(open("config/gorus_kaynaklari.yml", encoding="utf-8"))
     kapali = {k["ad"] for k in c["kaynaklar"] if k.get("aktif") is False}
-    assert kapali == {"Koç Üniv. EAF", "TÜSİAD", "IMF - Türkiye", "EBRD - Türkiye", "İSO Türkiye İmalat PMI", "ODMD otomotiv pazarı"}
+    assert kapali == {"Koç Üniv. EAF", "TÜSİAD"}                    # 21.12 (paket187): digerleri kesifle acildi
     adlar = {e["ad"] for e in c["ekonomistler"]}
     assert {"Koç Üniv. EAF", "TÜSİAD", "IMF", "EBRD", "İSO PMI", "ODMD"} <= adlar

@@ -4,7 +4,8 @@
 # url_teyit: 16.12'de adres tarayicidan dogrulanabildi mi. "hayir" olanlar ilk calismada durum tablosunda dogrulanir;
 # SAYFA_OKUNAMADI ya da 0 baslik gelirse adres kurul bakiminda duzeltilir (tahminle baska adres denenmez).
 # robots_16_12: WebFetch ile 16.12'de bakilan sonuc (bilgi; asil karar calisma anindaki kontroldur).
-# tur: rss (RSS/Atom) | sayfa (sayfadaki baglantilar, desen = baglanti yolu deseni)
+# tur: rss (RSS/Atom) | sayfa (sayfadaki baglantilar, desen = baglanti yolu deseni) | sitemap (site haritasi; alt_desen = dizindeki alt harita) | wpjson
+# 21.12 (paket187): kaynak kesfi (data/kesif/gorus_kesif.md) sonucuna gore IMF, EBRD, ISO, ODMD, Celik acildi; TUSIAD ve EAF sayfalari 403.
 # katman: ekonomist | dusunce | uluslararasi | mikro
 
 kaynaklar:
@@ -15,29 +16,32 @@ kaynaklar:
   - {ad: "BETAM (Bahçeşehir Üniv.)", katman: dusunce, tur: rss, url: "https://betam.bahcesehir.edu.tr/feed/",
      robots_16_12: "izinli (/wp-admin/ yasak)", url_teyit: hayir}
   - {ad: "Koç Üniv. EAF", katman: dusunce, tur: sayfa, url: "https://eaf.ku.edu.tr/", aktif: false,
-     not: "16.12 ilk calisma SAYFA_OKUNAMADI (HTTPError; site baska alana yonleniyor). Haber sorgusuna tasindi.", robots_16_12: "okunamadi (yonlendirme)", url_teyit: hayir}
+     not: "21.12 kesif: robots.txt 404 (izinli) ama sayfa HTTP 403 (erisim engeli, asilmaz). Haber sorgusuyla izlenir.", robots_16_12: "okunamadi (yonlendirme)", url_teyit: hayir}
   - {ad: "TÜSİAD", katman: dusunce, tur: sayfa, url: "https://tusiad.org/tr/yayinlar", aktif: false,
-     not: "16.12 robots.txt HTTP 403 (tumu yasak sayilir) ⛔. Haber sorgusuna tasindi.", robots_16_12: "okunamadi", url_teyit: hayir}
+     not: "21.12 kesif: robots.txt 403 (RFC 9309: izinli) ama yayinlar ve basin bultenleri sayfalari HTTP 403 (erisim engeli, asilmaz). Haber sorgusuyla izlenir.", robots_16_12: "okunamadi", url_teyit: hayir}
   - {ad: "Dünya Bankası - Türkiye", katman: uluslararasi, tur: sayfa, url: "https://www.worldbank.org/en/country/turkey",
      desen: "/(en|tr)/news/(press-release|feature|statement)/20[0-9]{2}/", robots_16_12: "izinli (arama, arsiv yasak)", url_teyit: "evet (16.12 arama sonucu; /turkiye adresi HTTPError verdi)"}
-  - {ad: "IMF - Türkiye", katman: uluslararasi, tur: sayfa, url: "https://www.imf.org/en/Countries/TUR", aktif: false,
-     not: "16.12 ilk calisma BASLIK_YOK (sayfa icerigi betikle yukleniyor). Haber sorgusuna tasindi.", robots_16_12: "okunamadi", url_teyit: hayir}
-  - {ad: "EBRD - Türkiye", katman: uluslararasi, tur: sayfa, url: "https://www.ebrd.com/home/what-we-do/where-we-invest/turkiye.html", aktif: false,
-     not: "16.12 ilk calisma yalniz menu baglantilari (kurumsal belgeler, Transition Report) dondu; Turkiye haberi yok. Haber sorgusuna tasindi.", robots_16_12: "okunamadi", url_teyit: hayir}
+  - {ad: "IMF - Türkiye", katman: uluslararasi, tur: sayfa, url: "https://www.imf.org/en/Countries/TUR",
+     desen: "/(publications|news)/.*(trkiye|turkiye|turkey)", robots_16_12: "okunamadi",
+     not: "21.12 kesif: robots.txt 404 (izinli), sayfa 200, statik HTML'de Turkiye yayin baglantilari var.", url_teyit: "evet (21.12 kesif)"}
+  - {ad: "EBRD - Türkiye", katman: uluslararasi, tur: sitemap, url: "https://www.ebrd.com/sitemap.xml",
+     alt_desen: "news-sitemap|publications-sitemap", desen: "turkiye|turkey", robots_16_12: "okunamadi",
+     not: "21.12 kesif: robots.txt Allow /, Sitemap satiri; haber+yayin haritalarinda Turkiye 9 oge (en yeni 18.12).", url_teyit: "evet (21.12 kesif)"}
   # --- mikro / sektor verisi: yeni bulten yayimlandi mi (baslik); sayi ayristirma YOK ---
-  - {ad: "İSO Türkiye İmalat PMI", katman: mikro, tur: sayfa, url: "https://www.iso.org.tr/projeler/turkiye-imalat-pmi/", aktif: false,
-     not: "16.12 ilk calisma SAYFA_OKUNAMADI (HTTPError); bulten PDF'leri iso.org.tr/file/ altinda ama listeleyen sayfa bulunamadi. Haber sorgusuna tasindi.",
-     robots_16_12: "bakilamadi", url_teyit: hayir, hisseler: [EREGL, SISE, ARCLK]}
+  - {ad: "İSO Türkiye İmalat PMI", katman: mikro, tur: sitemap, url: "https://www.iso.org.tr/sitemap", desen: "/(haberler|news)/.*pmi",
+     not: "21.12 kesif: robots.txt Sitemap satiri; haritada PMI duyurulari (en yeni 15.12 Kasim 2026 PMI). Eski proje adresi 404.",
+     robots_16_12: "bakilamadi", url_teyit: "evet (21.12 kesif)", hisseler: [EREGL, SISE, ARCLK]}
   - {ad: "TİM ihracat rakamları", katman: mikro, tur: sayfa, url: "https://tim.org.tr/tr/ihracat-rakamlari", desen: "files/downloads/rakamlar/.*ulkeler-konsolide",
      baslik: href, robots_16_12: "izinli (16.12 ilk calisma)", url_teyit: "evet (16.12; aylik xlsx dosyalari files/downloads/rakamlar/YYYY/M/)", hisseler: [FROTO, TOASO, ARCLK]}
-  - {ad: "ODMD otomotiv pazarı", katman: mikro, tur: sayfa, url: "https://www.odmd.org.tr/", aktif: false,
-     not: "16.12 ilk calisma BASLIK_YOK (ana sayfada bulten baglantisi yok); bulten sayfasi aramada bulunamadi. Haber sorgusuna tasindi.", robots_16_12: "okunamadi", url_teyit: hayir, hisseler: [FROTO, TOASO, DOAS]}
+  - {ad: "ODMD otomotiv pazarı", katman: mikro, tur: sayfa, url: "https://www.odmd.org.tr/web_2837_1/index.aspx", desen: "entitialfocus\\.aspx\\?primary_id=[0-9]+",
+     not: "21.12 kesif: robots.txt 404 (izinli); ana sayfa yeni adrese yonleniyor, haber baglantilari entitialfocus.aspx.", robots_16_12: "okunamadi", url_teyit: "evet (21.12 kesif)", hisseler: [FROTO, TOASO, DOAS]}
   - {ad: "OSD üretim bültenleri", katman: mikro, tur: sayfa, url: "https://www.osd.org.tr/osd-yayinlari/otomotiv-sanayii-uretim-bultenleri", desen: "saved-files.*\\.pdf",
      baslik: href, robots_16_12: "izinli (16.12 ilk calisma)", url_teyit: "evet (16.12; PDF'ler saved-files altinda)", hisseler: [FROTO, TOASO, OTKAR]}
   - {ad: "DHMİ yolcu istatistikleri", katman: mikro, tur: sayfa, url: "https://www.dhmi.gov.tr/Sayfalar/Istatistikler.aspx", desen: "Attachments/[0-9]+/YOLCU",
      baslik: href, robots_16_12: "izinli (16.12 ilk calisma)", url_teyit: "evet (16.12; aylik klasor no artar, kumulatif)", hisseler: [THYAO, PGSUS, TAVHL]}
-  - {ad: "Türkiye Çelik Üreticileri Derneği", katman: mikro, tur: sayfa, url: "https://www.celik.org.tr/", desen: "(istatistik|uretim|basin)",
-     robots_16_12: "bakilamadi", url_teyit: hayir, hisseler: [EREGL, KRDMD, ISDMR]}
+  - {ad: "Türkiye Çelik Üreticileri Derneği", katman: mikro, tur: sitemap, url: "https://celik.org.tr/sitemap.xml", desen: "/en/info-center/press/",
+     not: "21.12 kesif: site haritasi 500 oge. lastmod yayin tarihi degil sayfa guncelleme tarihi olabilir (Agustos bulteni 13.12 gorunuyor).",
+     robots_16_12: "bakilamadi", url_teyit: "evet (21.12 kesif)", hisseler: [EREGL, KRDMD, ISDMR]}
 
 # Ekonomist yorumlari (◐ ikincil): Google News RSS (fetch_news.py ile ayni yontem), son 7 gun, baslikta isim aranir.
 # X/Twitter dogrudan okunmaz (resmi API ucretli; kazima erisim korumasini asmak sayilir). Paylasimlar yalniz basina yansidigi kadar.
