@@ -1,0 +1,27 @@
+# GERI TEST (21.12.2026, paket192) - elle tetiklenir. Golge defter kurallari (surum 1) icin iki geri test: yakin donem yaklasik tam kural
+# (depo arsivi) ve 2015-2026 yalniz fiyat (yfinance). SALT BILGI, KANIT DEGILDIR, TAVSIYE DEGILDIR. Ayrintilar betiklerin basinda.
+name: Geri test
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: geri-test
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install yfinance==0.2.66 pandas numpy PyYAML==6.0.2
+      - run: python geri_test_yakin.py || echo "Yakin donem geri test hatasi"
+      - run: python geri_test_uzun.py
+      - name: Yayinla
+        if: always()
+        env:
+          YAYIN_AD: geri-test-bot
+        run: bash yayinla.sh "Geri test $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/geri_test/yakin.json data/geri_test/yakin.md data/geri_test/uzun.json data/geri_test/uzun.md
