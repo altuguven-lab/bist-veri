@@ -1,9 +1,9 @@
-# SPK suzgeci ve duzenleme takvimi (2026-12-20)
+# SPK suzgeci ve duzenleme takvimi (2026-12-21)
 
 ## Takvim
 
-- 2026-12-31 (11 gun): Kredili islemlerde ozkaynak oraninin esnek uygulanmasi seans sonunda sona erer (yeni karar yoksa) - etki: Uzatilmazsa Ocak basinda teminat tamamlama satislari; kaldiracli alimin yogun oldugu kucuk hisseler [teyit: birincil]
-- 2027-01-31 (42 gun): Yatirim fonlarinda portfoy ve yatirim sinirlamalarina nihai ve tam uyum (kademeli uyum yok) - etki: Fonlarin yogunlastigi hisselerde Ocak sonuna kadar satis baskisi olasiligi [teyit: birincil]
+- 2026-12-31 (10 gun): Kredili islemlerde ozkaynak oraninin esnek uygulanmasi seans sonunda sona erer (yeni karar yoksa) - etki: Uzatilmazsa Ocak basinda teminat tamamlama satislari; kaldiracli alimin yogun oldugu kucuk hisseler [teyit: birincil]
+- 2027-01-31 (41 gun): Yatirim fonlarinda portfoy ve yatirim sinirlamalarina nihai ve tam uyum (kademeli uyum yok) - etki: Fonlarin yogunlastigi hisselerde Ocak sonuna kadar satis baskisi olasiligi [teyit: birincil]
 
 ## SPK yaptirim bolumlerinde gecen (90 gun ya da tedbir suresi)
 
