@@ -34,8 +34,8 @@ def temiz(s):
 
 
 def robots_izin(url, okuyucu=None):
-    """(durum, aciklama). durum: IZINLI | YASAK | OKUNAMADI. robots.txt 404 ise standart geregi izinli; 401/403 ise yasak
-    (robotparser davranisi); ag hatasi/zaman asimi -> OKUNAMADI (temkinli: sayfa istenmez)."""
+    """(durum, aciklama). durum: IZINLI | YASAK | OKUNAMADI. robots.txt 4xx ise (401/403 dahil) RFC 9309 geregi izinli
+    (paket185); ag hatasi/zaman asimi -> OKUNAMADI (temkinli: sayfa istenmez)."""
     p = urllib.parse.urlparse(url)
     rurl = f"{p.scheme}://{p.netloc}/robots.txt"
     rp = urllib.robotparser.RobotFileParser()
@@ -48,10 +48,8 @@ def robots_izin(url, okuyucu=None):
                     metin, kod = f.read().decode("utf-8", errors="replace"), f.status
             except urllib.error.HTTPError as e:
                 metin, kod = "", e.code
-        if kod in (401, 403):
-            return "YASAK", f"robots.txt HTTP {kod} (tumu yasak sayilir)"
-        if 400 <= kod < 500:
-            return "IZINLI", f"robots.txt yok (HTTP {kod})"
+        if 400 <= kod < 500:                    # 21.12 (paket185): RFC 9309 2.3.1.3 - 401/403 dahil kural yok
+            return "IZINLI", f"robots.txt erisilemez HTTP {kod} (RFC 9309 2.3.1.3: kural yok)"
         if kod >= 500:
             return "OKUNAMADI", f"robots.txt HTTP {kod}"
         rp.parse(metin.splitlines())

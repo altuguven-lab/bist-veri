@@ -8,7 +8,7 @@ def test_robots_durumlari():
     assert g.robots_izin("https://x.org/yayin", izin)[0] == "IZINLI"
     assert g.robots_izin("https://x.org/search?q=a", izin)[0] == "YASAK"
     assert g.robots_izin("https://x.org/a", lambda u: ("", 404))[0] == "IZINLI"
-    assert g.robots_izin("https://x.org/a", lambda u: ("", 403))[0] == "YASAK"
+    assert g.robots_izin("https://x.org/a", lambda u: ("", 403))[0] == "IZINLI"     # paket185: RFC 9309 2.3.1.3
     assert g.robots_izin("https://x.org/a", lambda u: ("", 503))[0] == "OKUNAMADI"
 
     def hata(u):

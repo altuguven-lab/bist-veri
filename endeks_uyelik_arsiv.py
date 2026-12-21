@@ -25,6 +25,8 @@ BEKLE = float(os.environ.get("BEKLE_SN", "2.0"))
 
 
 def getir(url, ikili=True, zaman=60):
+    import robots_onbellek                      # 21.12 (paket185): robots kontrolu (RFC 9309), 401/403 tekrar denenmez
+    robots_onbellek.kontrol(url, UA["User-Agent"])
     son = None
     for deneme in range(4):
         try:
@@ -34,6 +36,8 @@ def getir(url, ikili=True, zaman=60):
             return v if ikili else v.decode("utf-8", errors="replace")
         except Exception as e:
             son = e
+            if getattr(e, "code", None) in (401, 403, 404):
+                break
             time.sleep(6 * (deneme + 1))
     raise son
 

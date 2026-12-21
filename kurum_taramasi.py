@@ -121,17 +121,8 @@ def izinli(url):
     import kap_erisim                           # 17.12 (paket164): KAP kapaliysa izin yok (robots istenmez)
     if kap_erisim.kap_mi(url) and kap_erisim.kapali():
         return False
-    p = urllib.parse.urlparse(url)
-    kok = f"{p.scheme}://{p.netloc}"
-    if kok not in _robots:
-        rp = urllib.robotparser.RobotFileParser()
-        try:
-            with urllib.request.urlopen(urllib.request.Request(kok + "/robots.txt", headers=UA), timeout=20) as r:
-                rp.parse(r.read().decode("utf-8", errors="replace").splitlines())
-        except Exception:
-            rp.parse([])            # robots.txt okunamazsa kisit yok sayilir (standart davranis)
-        _robots[kok] = rp
-    return _robots[kok].can_fetch(UA_AD, url) and _robots[kok].can_fetch("*", url)
+    import robots_onbellek                      # 21.12 (paket185): ortak RFC 9309 kurali; okunamazsa istek yok
+    return robots_onbellek.izin(url, UA["User-Agent"])[0] == "IZINLI"
 
 
 def getir(url, zaman=30, azami=8 * 1024 * 1024):

@@ -35,17 +35,8 @@ _rp = {}
 
 
 def robots(url):
-    p = urllib.parse.urlparse(url)
-    kok = f"{p.scheme}://{p.netloc}"
-    if kok not in _rp:
-        rp = urllib.robotparser.RobotFileParser()
-        try:
-            with urllib.request.urlopen(urllib.request.Request(kok + "/robots.txt", headers=UA), timeout=20) as r:
-                rp.parse(r.read().decode("utf-8", errors="replace").splitlines())
-        except Exception:                                              # noqa: BLE001
-            rp.parse([])
-        _rp[kok] = rp
-    return _rp[kok].can_fetch(UA_AD, url) and _rp[kok].can_fetch("*", url)
+    import robots_onbellek                      # 21.12 (paket185): ortak RFC 9309 kurali; okunamazsa istek yok
+    return robots_onbellek.izin(url, UA["User-Agent"])[0] == "IZINLI"
 
 
 def getir(url, ikili=False):

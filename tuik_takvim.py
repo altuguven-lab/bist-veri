@@ -67,11 +67,14 @@ def izinli(url):
                     rp.parse(y.read().decode("utf-8", "replace").splitlines())
                 break
             except urllib.error.HTTPError as e:
-                if e.code in (401, 403):
-                    rp.disallow_all = True                            # robots erisimi reddedildi: izin yok
-                else:
-                    rp.allow_all = True                               # 404 vb.: robots dosyasi yok -> izinli
-                break
+                if 400 <= e.code < 500:
+                    rp.allow_all = True                               # 21.12 (paket185): 4xx (401/403 dahil) -> RFC 9309: kural yok
+                    break
+                rp = None                                             # 5xx: ulasilamaz -> ihtiyatla izin yok
+                ROBOTS_HATA[kok] = f"HTTP {e.code} ({deneme + 1}. deneme)"
+                if bekle is None:
+                    break
+                time.sleep(bekle)
             except Exception as e:                                    # noqa: BLE001
                 rp = None                                             # robots okunamadi: ihtiyatla izin yok
                 ROBOTS_HATA[kok] = f"{type(e).__name__}: {str(e)[:100]} ({deneme + 1}. deneme)"

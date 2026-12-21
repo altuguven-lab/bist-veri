@@ -31,17 +31,8 @@ ANAHTAR = re.compile(r"(?:CDS|basis points|baz puan|Credit Default|Turkey|T[uü]
 
 
 def izinli(url):
-    p = urllib.parse.urlparse(url)
-    rp = urllib.robotparser.RobotFileParser()
-    try:
-        with urllib.request.urlopen(urllib.request.Request(f"{p.scheme}://{p.netloc}/robots.txt", headers=UA), timeout=20) as r:
-            ham = r.read()
-            if ham[:2] == b"\x1f\x8b":
-                import gzip; ham = gzip.decompress(ham)
-            rp.parse(ham.decode("utf-8", "replace").splitlines())
-    except Exception:
-        rp.parse([])
-    return rp.can_fetch(UA_AD, url) and rp.can_fetch("*", url)
+    import robots_onbellek                      # 21.12 (paket185): ortak RFC 9309 kurali; okunamazsa istek yok
+    return robots_onbellek.izin(url, UA["User-Agent"])[0] == "IZINLI"
 
 
 def getir(url):

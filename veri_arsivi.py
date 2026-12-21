@@ -55,7 +55,7 @@ _ROBOTS = None
 
 
 def izinli(url):
-    """21.12.2026 (paket184): robots_onbellek ile AYNI kural - 404 -> izinli; 401/403 -> yasak; okunamadi (5xx/ag hatasi) -> istek
+    """21.12.2026 (paket184): robots_onbellek ile AYNI kural - 4xx (401/403 dahil, RFC 9309 - paket185) -> izinli; okunamadi (5xx/ag hatasi) -> istek
     ATILMAZ. Eski surum okunamayan robots.txt'i 'bos kural = her sey serbest' sayiyordu (kural ihlali)."""
     global _ROBOTS
     import kap_erisim                           # 17.12 (paket164)
@@ -87,6 +87,8 @@ def getir(url, basliklar, govde=None, zaman=60):
                 return r.read()
         except Exception as e:
             son = e
+            if getattr(e, "code", None) in (401, 403, 404):   # 21.12 (paket185): erisim engeli asilmaz, tekrar denenmez
+                break
             time.sleep((45 if "429" in str(e) else 5) * (d + 1))
     raise son
 

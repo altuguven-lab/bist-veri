@@ -20,6 +20,7 @@ import sys
 from playwright.sync_api import sync_playwright
 
 URL = "https://www.borsaistanbul.com/"
+BOT_UA = "Mozilla/5.0 (X11; Linux x86_64) bist-veri-arastirma-botu (gunde bir kez)"
 HEDEF = {  # sayfadaki TAM endeks adi -> kisa ad (kismi eslesme yok: "BIST BANKA DISI LIKIT 10" XBANK degildir)
     "BIST 100": "XU100", "BIST 30": "XU030", "BIST 50": "XU050", "BIST 500": "XU500",
     "BIST BANKA": "XBANK", "BIST SINAI": "XUSIN", "BIST SINAİ": "XUSIN", "BIST HOLDING VE YATIRIM": "XHOLD",
@@ -144,9 +145,11 @@ def main():
     os.makedirs("data/bist_resmi_ham", exist_ok=True)
     ag, veri, durum, hata, endeks_json = [], {}, "ERISILEMEDI", None, None
     try:
+        import robots_onbellek                  # 21.12 (paket185): robots kontrolu (RFC 9309) - izin yoksa tarayici acilmaz
+        robots_onbellek.kontrol(URL, BOT_UA)
         with sync_playwright() as p:
             b = p.chromium.launch()
-            sayfa = b.new_page(locale="tr-TR", user_agent="Mozilla/5.0 (X11; Linux x86_64) bist-veri-arastirma-botu (gunde bir kez)")
+            sayfa = b.new_page(locale="tr-TR", user_agent=BOT_UA)
 
             def yanit(r):
                 try:

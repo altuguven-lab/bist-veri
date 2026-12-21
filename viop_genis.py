@@ -114,6 +114,8 @@ def indir(gunler, log, yok):
     def tek(g, tur):
         url = URL.format(tarih=f"{g:%Y%m%d}")
         try:
+            import robots_onbellek              # 21.12 (paket185): robots kontrolu (RFC 9309)
+            robots_onbellek.kontrol(url, UA["User-Agent"])
             ham = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=12).read()
         except Exception as e:
             kod = getattr(e, "code", None)

@@ -7,7 +7,7 @@ Kaldigi yerden devam eder (islenen adresler saklanir); her calismada en fazla MA
 Cikti: data/yabanci_oran_arsiv.json
   kayitlar: [{tarih, yayin_utc, artan: [[sembol, deger]], azalan: [[sembol, deger]], surekli_artan: [[sembol, gun]], url}]
 """
-import os, re, json, time, html, datetime, urllib.request, urllib.parse, urllib.robotparser
+import os, re, json, time, html, datetime, urllib.error, urllib.request, urllib.parse, urllib.robotparser
 
 DOSYA = "data/yabanci_oran_arsiv.json"
 KATEGORI = "https://arastirma.isyatirim.com.tr/category/gunluk-raporlar/gunluk-yabanci-oranlari/"
@@ -24,8 +24,10 @@ def robots_hazirla():
         req = urllib.request.Request("https://arastirma.isyatirim.com.tr/robots.txt", headers=UA)
         with urllib.request.urlopen(req, timeout=20) as r:
             _rp.parse(r.read().decode("utf-8", errors="replace").splitlines())
-    except Exception:
-        _rp.parse([])
+    except urllib.error.HTTPError as e:         # 21.12 (paket185): RFC 9309 - 4xx kural yok, 5xx izin yok
+        _rp.parse([] if 400 <= e.code < 500 else ["User-agent: *", "Disallow: /"])
+    except Exception:                           # ag hatasi / zaman asimi: ulasilamaz -> izin yok
+        _rp.parse(["User-agent: *", "Disallow: /"])
 
 
 def getir(url):

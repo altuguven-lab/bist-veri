@@ -95,6 +95,8 @@ def indir(g):
         for sablon in URL_SABLONLARI:
             url = sablon.format(tarih=f"{d:%Y%m%d}")
             try:
+                import robots_onbellek          # 21.12 (paket185): robots kontrolu (RFC 9309)
+                robots_onbellek.kontrol(url, "Mozilla/5.0 (bist-veri fetch_viop)")
                 req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (bist-veri fetch_viop)"})
                 veri = urllib.request.urlopen(req, timeout=30).read()
             except Exception as e:

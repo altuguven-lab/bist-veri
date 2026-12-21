@@ -32,6 +32,8 @@ TAKIP_EDILEN = ["AKBNK", "YKBNK", "GARAN", "ISCTR", "SAHOL", "KCHOL",
 
 
 def indir(url):
+    import robots_onbellek                      # 21.12 (paket185): robots kontrolu (RFC 9309)
+    robots_onbellek.kontrol(url, "Mozilla/5.0 (bist-veri fetch_viop)")
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (bist-veri fetch_viop)"})
     with urllib.request.urlopen(req, timeout=25) as r:
         return r.read()

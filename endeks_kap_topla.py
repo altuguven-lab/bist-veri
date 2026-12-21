@@ -9,7 +9,7 @@ Adimlar:
      (dosya basina 5 MB, calisma basina MAX_EK). Ayristirici, ek bicimi gorulduktan sonra yazilacak.
 Kaldigi yerden devam eder. Cikti: data/endeks_kap/ (liste.json: bildirimler + metinler, ekler/)
 """
-import os, re, json, time, html, datetime, urllib.request, urllib.parse, urllib.robotparser
+import os, re, json, time, html, datetime, urllib.error, urllib.request, urllib.parse, urllib.robotparser
 
 CIKTI = "data/endeks_kap"
 KOK = "https://www.kap.org.tr"
@@ -33,8 +33,10 @@ def robots():
     try:
         with urllib.request.urlopen(urllib.request.Request(KOK + "/robots.txt", headers=UA), timeout=20) as r:
             _rp.parse(r.read().decode("utf-8", errors="replace").splitlines())
-    except Exception:
-        _rp.parse([])
+    except urllib.error.HTTPError as e:         # 21.12 (paket185): RFC 9309 - 4xx kural yok, 5xx izin yok
+        _rp.parse([] if 400 <= e.code < 500 else ["User-agent: *", "Disallow: /"])
+    except Exception:                           # ag hatasi / zaman asimi: ulasilamaz -> izin yok
+        _rp.parse(["User-agent: *", "Disallow: /"])
 
 
 def getir(url, govde=None):

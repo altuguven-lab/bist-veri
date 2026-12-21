@@ -32,6 +32,8 @@ BIZIM_SEMBOLLER = ["AKBNK", "YKBNK", "KCHOL", "TAVHL", "ASTOR"]
 
 
 def indir(url):
+    import robots_onbellek                      # 21.12 (paket185): robots kontrolu (RFC 9309)
+    robots_onbellek.kontrol(url, "Mozilla/5.0 (bist-veri kesif)")
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (bist-veri kesif)"})
     with urllib.request.urlopen(req, timeout=20) as r:
         return r.read()

@@ -56,11 +56,10 @@ BOS_DUR = 3          # art arda bu kadar ceyrek bos -> geri taramayi durdur
 def main():
     t0 = time.time()
     os.makedirs("data/kesif", exist_ok=True)
-    rp = urllib.robotparser.RobotFileParser()
-    durum, robots, sn = getir(BASE + "/robots.txt")
-    log(f"robots.txt HTTP {durum}, {len(robots)} bayt, {sn:.1f} sn")
-    rp.parse(robots.decode("latin-1", "ignore").splitlines())
-    izin = rp.can_fetch(UA, URL.format(t="20200102"))
+    import robots_onbellek                      # 21.12 (paket185): ortak RFC 9309 kurali
+    durum, aciklama = robots_onbellek.izin(URL.format(t="20200102"), UA)
+    log(f"robots: {durum} - {aciklama}")
+    izin = durum == "IZINLI"
     out = {"zaman_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
            "robots_durum": durum, "robots_viopdata_izinli": izin, "ornekler": []}
     if not izin:
