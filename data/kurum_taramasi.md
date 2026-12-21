@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-21 11:45
+# Kurum taramasi - 2026-12-21 13:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -101,15 +101,30 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 ## Takvim (bugun-1 .. +14 gun)
 
 - 2026-12-21 10:00 TCMB reel kesim guven endeksi ve kapasite kullanim orani (Aralik) (teyitli)
+- 2026-12-21 10:00 TUIK tuketici guven endeksi (Aralik) (teyitli)
 - 2026-12-22 10:00 TCMB finansal hizmetler guven endeksi (Aralik) (teyitli)
 - 2026-12-22 14:30 TCMB finansal kesim disi firmalarin doviz varlik/yukumlulukleri (Ekim) (teyitli)
 - 2026-12-23 10:00 TCMB hanehalki beklenti anketi ve sektorel enflasyon beklentileri (Aralik) (teyitli)
+- 2026-12-23 10:00 TUIK hizmet, perakende ticaret ve insaat guven endeksleri (Aralik) (teyitli)
+- 2026-12-24 14:30 TCMB haftalik para-banka, menkul kiymet istatistikleri, uluslararasi rezervler (51. hafta) (teyitli)
 - 2026-12-24 16:30 ABD haftalik issizlik basvurulari (kurala gore)
+- 2026-12-24 17:00 TCMB haftalik mevduat/kredi faiz oranlari (51. hafta) (teyitli)
+- 2026-12-25 saat ? ABD Noel tatili (ABD piyasalari kapali) (teyitli)
+- 2026-12-28 10:00 TUIK ekonomik guven endeksi (Aralik) (teyitli)
+- 2026-12-30 10:00 TUIK isgucu istatistikleri (Kasim) (teyitli)
+- 2026-12-31 10:00 TUIK dis ticaret istatistikleri (Kasim) (teyitli)
 - 2026-12-31 16:30 ABD haftalik issizlik basvurulari (kurala gore)
 - 2026-12-31 saat ? SPK kredili islem tedbirinin bitisi (teyitli)
+- 2026-12-31 saat ? Stopaj kurallarinin bitisi (Resmi Gazete karari bekleniyor) (TEYITSIZ)
+- 2027-01-01 saat ? Kredi karti azami faiz tebligi 1. madde yururlugu (teyitli)
+- 2027-01-01 saat ? Takasbank repo/ters repo genel mektubu yururlugu (teyitli)
+- 2027-01-01 saat ? Pay Senedi Repo Pazari'nda yalniz BIST 30 paylari (TEYITSIZ)
+- 2027-01-02 saat ? BIST 100 2027Q1 donem degisikligi ilk islem gunu (9 giren / 9 cikan) (teyitli)
 
 ## Kontrol edilemeyenler
 
 - KAP arsivi: BAYAT_YA_DA_YOK (son gun 2026-12-17)
+- takvim: 2026-12-31 Stopaj kurallarinin bitisi (Resmi Gazete karari bekleniyor) - birincil kaynakla teyit edilmedi
+- takvim: 2027-01-01 Pay Senedi Repo Pazari'nda yalniz BIST 30 paylari - birincil kaynakla teyit edilmedi
 
 Gozlem amaclidir, tavsiye degildir.
