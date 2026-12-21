@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-21 15:46
+# Kurum taramasi - 2026-12-21 17:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
