@@ -1,5 +1,5 @@
 {
-  "guncelleme_zamani_utc": "2026-12-20T22:46:12.006330+00:00",
+  "guncelleme_zamani_utc": "2026-12-21T00:45:40.199233+00:00",
   "kaynak_sayisi": 46,
   "yeni_haber": 3,
   "kaynak_sagligi": {
@@ -7,7 +7,7 @@
     "TCMB": 0,
     "Reuters": 0,
     "BloombergHT": 50,
-    "AA Ekonomi": 0,
+    "AA Ekonomi": 30,
     "Dunya": 0,
     "Foreks": 0,
     "Haberturk Ekonomi": 30,
@@ -51,7 +51,6 @@
     "GN:TCELL": 0
   },
   "robots_engelli": [
-    "AA Ekonomi",
     "Dunya",
     "Foreks",
     "GN:AEFES",
@@ -120,10 +119,10 @@
       "robots": "IZINLI"
     },
     "AA Ekonomi": {
-      "ham": 0,
-      "suzulen": 0,
-      "hata": "ROBOTS_OKUNAMADI: TimeoutError: The read operation timed out",
-      "robots": "YASAK/OKUNAMADI - istek atilmadi"
+      "ham": 30,
+      "suzulen": 25,
+      "hata": null,
+      "robots": "IZINLI"
     },
     "Dunya": {
       "ham": 0,
@@ -374,6 +373,33 @@
   },
   "toplam_haber": 100,
   "haberler": [
+    {
+      "zaman_utc": "2026-12-21T00:45:36.741305+00:00",
+      "yayin_zamani": "Sun, 20 Dec 2026 22:38:33 GMT",
+      "kaynak": "Haberturk Ekonomi",
+      "baslik": "Made in EU'ya karşı B planı",
+      "link": "https://www.haberturk.com/ekonomi/made-in-eu-ya-karsi-turkiye-nin-b-plani-3936503",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T00:45:36.741725+00:00",
+      "yayin_zamani": "Sun, 20 Dec 2026 08:24:17 GMT",
+      "kaynak": "Haberturk Ekonomi",
+      "baslik": "CD'lerin şaşırtan geri dönüşü",
+      "link": "https://www.haberturk.com/ekonomi/cd-lerin-sasirtan-geri-donusu-3936391",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T00:45:36.741810+00:00",
+      "yayin_zamani": "Sun, 20 Dec 2026 07:49:08 GMT",
+      "kaynak": "Haberturk Ekonomi",
+      "baslik": "AB'nin güneş enerjisi kurulumları yüzde 12 azalacak",
+      "link": "https://www.haberturk.com/ekonomi/ab-nin-gunes-enerjisi-kurulumlari-2027-de-yuzde-12-azalacak-3936382",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
     {
       "zaman_utc": "2026-12-20T22:45:45.205390+00:00",
       "yayin_zamani": "Sat, 19 Dec 2026 10:59:18 GMT",
@@ -1244,33 +1270,6 @@
       "kaynak": "AA Ekonomi",
       "baslik": "Küresel iş gücü piyasası yapay zeka ve yeşil dönüşümle yeniden şekilleniyor",
       "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-is-gucu-piyasasi-yapay-zeka-ve-yesil-donusumle-yeniden-sekilleniyor/4164959",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T08:45:42.358465+00:00",
-      "yayin_zamani": "Sun, 20 Dec 2026 10:40:07 +0300",
-      "kaynak": "AA Ekonomi",
-      "baslik": "Malezya'da bankalar, siber güvenlik tehditleri nedeniyle transfer işlemlerine geçici limit getirdi",
-      "link": "https://www.aa.com.tr/tr/ekonomi/malezyada-bankalar-siber-guvenlik-tehditleri-nedeniyle-transfer-islemlerine-gecici-limit-getirdi/4164943",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T08:45:42.358564+00:00",
-      "yayin_zamani": "Sun, 20 Dec 2026 09:47:42 +0300",
-      "kaynak": "AA Ekonomi",
-      "baslik": "Çin'de elektrikli araç şarj istasyonları ve veri merkezlerinin elektrik tüketimi artıyor",
-      "link": "https://www.aa.com.tr/tr/ekonomi/cinde-elektrikli-arac-sarj-istasyonlari-ve-veri-merkezlerinin-elektrik-tuketimi-artiyor/4164910",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T08:45:44.041318+00:00",
-      "yayin_zamani": "Sun, 20 Dec 2026 08:27:13 GMT",
-      "kaynak": "Haberturk Ekonomi",
-      "baslik": "Otomotiv sanayisinden 'Made in EU' mesajı",
-      "link": "https://www.haberturk.com/ekonomi/otomotiv-sanayisinden-ortak-made-in-eu-mesaji-3936395",
       "puan": 2,
       "ilgili_semboller": []
     }
