@@ -1,6 +1,6 @@
 # Ön kayıt: Aday tablosu gölge kolları — kapsam simetrisi (KAPSAM) ve IC_STOP'suz çelişki vetosu (ICSTOPSUZ)
 
-**Durum: TASLAK 21.12.2026** — Altuğ yalnız bu satırdaki "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Onaysızken `aday_golge_kol.py` yalnız bilgi üretir, hüküm yazmaz.
+**Durum: ONAYLANDI 21.12.2026** — Altuğ yalnız bu satırdaki "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Onaysızken `aday_golge_kol.py` yalnız bilgi üretir, hüküm yazmaz.
 
 Hazırlayan: Claude, 21.12.2026 (paket190). Dayanak: 21.12 bankacılık yükselişi incelemesi. Veri görülmeden yazıldı: kayıtlı 6 karar gününün hiçbirinde d+10 sonucu yok. Ana aday tablosunun (ON_KAYIT_ADAY_TABLOSU) kuralı, ölçümü ve hükmü **değişmez**; bu kayıt yalnız iki gölge kol ekler. Gözlem amaçlıdır, tavsiye değildir; canlı işlem ya da ana kural değişikliği ayrı komite kararı ister.
 
