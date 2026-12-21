@@ -94,6 +94,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-21 [Uluslararası Piyasalar Kapanış Raporu – 21.12.2026](https://arastirma.isyatirim.com.tr/2026/12/22/uluslararasi-piyasalar-kapanis-raporu-21-12-2026/) (diger)
 - 2026-12-21 [İş Varant Raporu: İş Varant 21/12/2026](https://arastirma.isyatirim.com.tr/2026/12/21/is-varant-raporu-is-varant-21-12-2026/) (diger)
 - 2026-12-21 [FX Teknik Analiz Raporu 21/12/2026](https://arastirma.isyatirim.com.tr/2026/12/21/fx-teknik-analiz-raporu-21-12-2026/) (diger)
 - 2026-12-21 [ELÜS Günlük Bülteni 21/12/2026](https://arastirma.isyatirim.com.tr/2026/12/21/elus-gunluk-bulteni-21-12-2026/) (diger)
