@@ -61,10 +61,19 @@ def izinli(url):
     import kap_erisim                           # 17.12 (paket164)
     if kap_erisim.kap_mi(url) and kap_erisim.kapali():
         return False
+    return izin_detay(url)[0] == "IZINLI"
+
+
+def izin_detay(url):
+    """(durum, aciklama) - 21.12 (paket184c): ROBOTS_YASAK ile ROBOTS_OKUNAMADI'yi ayirt etmek icin (gunluge yazilir)."""
+    global _ROBOTS
+    import kap_erisim
+    if kap_erisim.kap_mi(url) and kap_erisim.kapali():
+        return "YASAK", "KAP erisimi kapali (config/kap_erisim.yml)"
     if _ROBOTS is None:
         from robots_onbellek import RobotsOnbellek
         _ROBOTS = RobotsOnbellek(TARAYICI["User-Agent"])
-    return _ROBOTS.izin(url)[0] == "IZINLI"
+    return _ROBOTS.izin(url)
 
 
 def getir(url, basliklar, govde=None, zaman=60):

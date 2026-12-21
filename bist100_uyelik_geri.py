@@ -44,9 +44,11 @@ def indir(url, ad, bekle=3.0):
     yol = os.path.join(HAM, ad + ".html.gz")
     if os.path.exists(yol):
         return _coz(gzip.open(yol).read()).decode("utf-8", "replace"), None
-    from veri_arsivi import TARAYICI, izinli
-    if not izinli(url):
-        return None, "ROBOTS_YASAK"
+    from veri_arsivi import TARAYICI, izin_detay
+    durum, aciklama = izin_detay(url)
+    if durum != "IZINLI":
+        print(f"robots {url[:70]}: {durum} - {aciklama}")
+        return None, f"ROBOTS_{durum}"
     try:
         time.sleep(bekle)
         with urllib.request.urlopen(urllib.request.Request(url, headers=TARAYICI), timeout=40) as r:
