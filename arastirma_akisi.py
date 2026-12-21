@@ -35,6 +35,29 @@ IS_RSS = "https://arastirma.isyatirim.com.tr/feed/"
 HF_URL = "https://hedeffiyat.com.tr/"
 ARSIV = "data/arastirma/arsiv"
 UA = "Mozilla/5.0 (bist-veri arastirma botu; gunde birkac kez)"
+
+# 21.12.2026 (paket184): her istekten once robots.txt (robots_onbellek; fetch_news/gorus_akisi/kap_ikincil ile ayni kural).
+# YASAK ya da OKUNAMADI -> istek ATILMAZ, kaynak durumuna yazilir. Google Haberler RSS 17.12'de robots geregi haber akisinda
+# kapatilmisti; bu dosyada kontrol eksikti (kurul 19.12 sonrasi denetim). Erisim korumasi asilmaz, kimlik gizlenmez.
+ROBOTS_DURUM = {}
+_ROBOTS = None
+
+
+def robots_izinli(url):
+    global _ROBOTS
+    if _ROBOTS is None:
+        from robots_onbellek import RobotsOnbellek
+        _ROBOTS = RobotsOnbellek(UA)
+    durum, aciklama = _ROBOTS.izin(url)
+    from urllib.parse import urlparse
+    ROBOTS_DURUM[urlparse(url).netloc] = f"{durum}: {aciklama}"
+    return durum == "IZINLI"
+
+
+def robots_kontrol(url):
+    if not robots_izinli(url):
+        from urllib.parse import urlparse
+        raise RuntimeError(f"ROBOTS {urlparse(url).netloc} {ROBOTS_DURUM.get(urlparse(url).netloc)} - istek atilmadi")
 AYLAR = {"ocak": 1, "şubat": 2, "subat": 2, "mart": 3, "nisan": 4, "mayıs": 5, "mayis": 5, "haziran": 6, "temmuz": 7,
          "ağustos": 8, "agustos": 8, "eylül": 9, "eylul": 9, "ekim": 10, "kasım": 11, "kasim": 11, "aralık": 12, "aralik": 12}
 TAVSIYE = [r"Endeks Üstü Getiri", r"Endekse Paralel Getiri", r"Endeks Altı Getiri", r"Endeksin Üzerinde",
@@ -152,6 +175,7 @@ def is_hedef_sec(icerik):
 
 
 def is_yatirim(kodlar, cfg):
+    robots_kontrol(IS_RSS)
     f = feedparser.parse(IS_RSS, agent=UA)
     if f.bozo and not f.entries:
         raise RuntimeError(str(getattr(f, "bozo_exception", "bos")))
@@ -202,6 +226,7 @@ JS_SENETBOX = r"""() => [...document.querySelectorAll('.senetbox')].map(b => {
 
 
 def hedeffiyat(kodlar, cfg):
+    robots_kontrol(HF_URL)
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         b = p.chromium.launch()
@@ -293,6 +318,7 @@ def haber(kodlar, cfg):
     for q in cfg.get("haber_sorgulari") or []:
         time.sleep(0.8)
         url = "https://news.google.com/rss/search?q=" + quote(q + " when:7d") + "&hl=tr&gl=TR&ceid=TR:tr"
+        robots_kontrol(url)
         f = feedparser.parse(url, agent=UA)
         for e in f.entries[:15]:
             baslik = temiz(getattr(e, "title", ""))
@@ -347,6 +373,7 @@ def yayin_sayfalari(kodlar, cfg):
     out = []
     for y in cfg.get("yayin_sayfalari") or []:
         try:
+            robots_kontrol(y["url"])
             r = urllib.request.Request(y["url"], headers={"User-Agent": UA})
             with urllib.request.urlopen(r, timeout=40) as f:
                 h = f.read().decode("utf-8", errors="replace")
@@ -381,7 +408,9 @@ def gorunum_haber(kodlar, cfg):
     for q in cfg.get("gorunum_sorgulari") or []:
         time.sleep(0.8)
         dil = "hl=tr&gl=TR&ceid=TR:tr" if re.search(r"[çğıöşüÇĞİÖŞÜ]", q) else "hl=en-US&gl=US&ceid=US:en"
-        f = feedparser.parse("https://news.google.com/rss/search?q=" + quote(q + " when:14d") + "&" + dil, agent=UA)
+        url = "https://news.google.com/rss/search?q=" + quote(q + " when:14d") + "&" + dil
+        robots_kontrol(url)
+        f = feedparser.parse(url, agent=UA)
         for e in f.entries[:15]:
             baslik = temiz(getattr(e, "title", ""))
             govde = re.sub(r"\s+-\s+[^-]{2,40}$", "", baslik)
@@ -478,6 +507,39 @@ def etkin_revizyon(g):
     return r
 
 
+YON_HABER = ((re.compile(r"d[üu][şs][üu]rd[üu]|indirdi|azaltt[ıi]|k[ıi]st[ıi]|cut|lower", re.I), "ASAGI"),
+             (re.compile(r"y[üu]kseltti|art[ıi]rd[ıi]|raise|hike", re.I), "YUKARI"))
+
+
+def yon_celiskisi(g, pencere, gun=3):
+    """21.12 (paket184; kurul 19.12 Y3): ayni kurumun +/-3 gun icindeki haber basligi ters yon soyluyorsa (ornek: toplayici MS bankalar
+    'YUKARI', haber 'Morgan Stanley bankalarda hedef dusurdu') celiski notu dondurur. Toplayicinin 'onceki hedef'i kurumun bir onceki
+    hedefi olmayabilir (daha eski bir kayit). Yon bu durumda yazilmaz; iki kaynak yan yana verilir."""
+    r = etkin_revizyon(g)
+    if r.get("yon") not in ("YUKARI", "ASAGI") or not g.get("kurum") or not g.get("tarih"):
+        return None
+    try:
+        t0 = dt.date.fromisoformat(g["tarih"][:10])
+    except ValueError:
+        return None
+    for h in pencere:
+        if h.get("kaynak") != "Google News" or h.get("kurum") != g["kurum"] or not h.get("tarih"):
+            continue
+        try:
+            if abs((dt.date.fromisoformat(h["tarih"][:10]) - t0).days) > gun:
+                continue
+        except ValueError:
+            continue
+        if h.get("semboller") and not set(h["semboller"]) & set(g.get("semboller") or []):
+            continue
+        if not re.search(r"hedef|target", h.get("baslik") or "", re.I):
+            continue
+        for desen, yon in YON_HABER:
+            if desen.search(h.get("baslik") or "") and yon != r["yon"]:
+                return {"haber_yonu": yon, "baslik": h["baslik"][:160], "link": h.get("link"), "tarih": h.get("tarih")}
+    return None
+
+
 def revizyon(k, gecmis):
     # 25.11 (paket59): kurumu ayristirilamayan kayitlar birbirleriyle kiyaslanip sahte revizyon uretiyordu
     # (20.11 OTKAR: Gedik 573 ile Ak 493 "ASAGI -%14" yazildi).
@@ -534,7 +596,10 @@ def main():
     for g in pencere:                       # 14.12: md ile ayni etkin revizyon json'da da (revizyon alani degismez)
         if g.get("hedef_tl"):
             g["revizyon_etkin"] = etkin_revizyon(g)
-    out = {"uretim_utc": simdi.isoformat(), "kaynak_durumu": durum, "yeni_kayit": yeni, "kayitlar_7gun": pencere,
+            yc = yon_celiskisi(g, pencere)                             # 21.12 (paket184)
+            if yc:
+                g["revizyon_etkin"]["yon_celiskisi"] = yc
+    out = {"uretim_utc": simdi.isoformat(), "kaynak_durumu": durum, "robots": ROBOTS_DURUM, "yeni_kayit": yeni, "kayitlar_7gun": pencere,
            "not": "Yalniz yapilandirilmis olgular; rapor metni kopyalanmaz. teyit: birincil (kurumun kendi yayini), "
                   "toplayici (hedeffiyat.com.tr), ikincil (haber). Salt veri, tavsiye degildir."}
     json.dump(out, open("data/arastirma_akisi.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -554,6 +619,7 @@ def main():
     L = ["# Araştırma akışı", "", "Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, hedef, tavsiye, tarih.", "",
          "## Kaynak durumu", "", "| Kaynak | Durum | Adet |", "|---|---|---|"]
     L += [f"| {a} | {v['durum']} | {v.get('adet', v.get('hata', ''))} |" for a, v in durum.items()]
+    L += [f"| robots.txt {h} | {d} | - |" for h, d in sorted(ROBOTS_DURUM.items())]   # 21.12 (paket184)
     L += ["| Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |", "| YKY / Ziraat PDF | ⛔ robots.txt | - |",
           "| Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |", ""]
     hf, gor = [], set()   # kurum+sembol basina en yeni kayit
@@ -569,6 +635,10 @@ def main():
             rv = r.get("yon", "-") + (f" ({r['onceki_hedef']} → {r.get('degisim_yuzde')}%)" if r.get("onceki_hedef") and r.get("yon") in ("YUKARI", "ASAGI") else "")
             if r.get("supheli"):
                 rv += " ⚠ " + r["supheli"]
+            yc = yon_celiskisi(g, pencere)
+            if yc:
+                rv = f"⚠ YÖN ÇELİŞKİSİ: toplayıcı {r.get('yon')} ({r.get('onceki_hedef')} → {g['hedef_tl']}), haber {yc['haber_yonu']} " \
+                     f"([{yc['tarih']}]({yc['link']})); önceki hedef kurumun son hedefi olmayabilir, yön teyitsiz"
             L.append(f"| {g.get('tarih') or '?'} | {','.join(g['semboller'])} | {g.get('kurum')} ({g.get('kademe') or '-'}) | "
                      f"{g['hedef_tl']} | {g.get('tavsiye') or '-'} | {rv} | {isaret.get(g['teyit'])} |")
         L.append("")

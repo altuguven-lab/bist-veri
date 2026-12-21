@@ -241,7 +241,14 @@ def main():
                 bayat = [f"{k.get('kaynak')} ({k.get('en_son_kayit')})" for k in kt.get("kaynaklar", []) if k.get("durum") == "BAYAT"]
                 if bayat:
                     bilgiler.append(f"KURUM TARAMASI: bayat kaynak {', '.join(bayat)} - sayfa adresi degismis olabilir")
-                if len(kotu) >= 2 or (kt.get("kap") or {}).get("arsiv_durum") not in (None, "OK"):
+                try:                                                   # 21.12 (paket184): KAP erisimi kapaliyken (17.12 karari)
+                    import kap_erisim                                  # arsivin durmasi beklenen durumdur, ariza sayilmaz
+                    kap_kapali = kap_erisim.kapali()
+                except Exception:                                      # noqa: BLE001
+                    kap_kapali = False
+                if kap_kapali and (kt.get("kap") or {}).get("arsiv_durum") not in (None, "OK"):
+                    bilgiler.append("KURUM TARAMASI: KAP arsivi 17.12'den beri durgun (config/kap_erisim.yml KAPALI; beklenen durum)")
+                if len(kotu) >= 2 or (not kap_kapali and (kt.get("kap") or {}).get("arsiv_durum") not in (None, "OK")):
                     arizalar.append(("SAGLIK: KURUM TARAMASI kaynaklari",
                                      f"Erisilemeyen/ayristirilamayan kaynak: {', '.join(kotu) or '-'}; "
                                      f"KAP arsivi: {(kt.get('kap') or {}).get('arsiv_durum')}. "

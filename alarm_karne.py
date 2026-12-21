@@ -849,7 +849,18 @@ def main():
             hk_duy[tur] = {"olay_tum": len(alt), "bayrakli_T3": len(alt) - len(temiz),
                            "net_T3_tum": ozetle(alt, "net_T3", 3), "net_T3_bayraksiz": ozetle(temiz, "net_T3", 3)}
     v163 = [o for o in olaylar if str(o.get("schemaVersion") or "").startswith("v163") and o["taban_gun"] >= V163_BASLANGIC]
-    hk_ozet = {"kaynak": "data/arsiv/kap (Borsa Istanbul 'Hak Kullanimi' bildirimleri; bildirim gunu = hak kullanim gunu)",
+    try:                                                               # 21.12 (paket184; kurul K2): kapsam disi gunler sayilir
+        from hak_kullanimi import kapsam
+        hk_gunler, hk_son = kapsam()
+    except Exception:                                                  # noqa: BLE001
+        hk_gunler, hk_son = set(), None
+    kapsam_disi = sorted({o["taban_gun"] for o in olaylar if o.get("taban_gun") and o["taban_gun"] >= "2026-12-17"
+                          and o["taban_gun"] not in hk_gunler})
+    hk_ozet = {"kaynak": "data/arsiv/kap (17.12'ye kadar) + data/kap_liste/arsiv (elle yuklenen KAP listesi; 17.12 sonrasi) - Borsa Istanbul "
+                         "'Hak Kullanimi' bildirimleri; bildirim gunu = hak kullanim gunu",
+               "kapsam_son_gun": hk_son,
+               "kapsam_disi_olay_gunleri": kapsam_disi,
+               "kapsam_notu": "KAP listesi yuklenmeyen gunlerde 'hak kullanimi yok' denemez; bu gunlerin olaylari bayraksiz gorunebilir.",
                "bayrakli_olay": sum(1 for o in olaylar if o.get("hk_tarih")),
                "bayrakli_v163_T3": sum(1 for o in v163 if o.get("hk_ofset") is not None and o["hk_ofset"] <= 3),
                "son_10": [{k: o.get(k) for k in ("sembol", "sinyal", "taban_gun", "hk_tarih", "hk_ofset", "net_T1", "net_T3")}

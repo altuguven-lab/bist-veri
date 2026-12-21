@@ -2,11 +2,21 @@
 Kaynak: data/arsiv/kap/YYYY/MM/DD.json.gz icindeki Borsa Istanbul "BISTECH Pay Piyasasi Alim Satim Sistemi Duyurusu" / ozet
 "Hak Kullanimi" bildirimleri. Bu bildirim hak kullanim (temettu, bedelsiz, bedelli) gunu SABAHI yayimlanir; bildirim gunu = hak
 kullanim gunu kabul edilir. Fiyat bazli (temettu duzeltmesiz) getirilerde o gun sahte dusus gorunur; alarm karnesi bu gunleri bayraklar.
+
+21.12.2026 (paket184; kurul 19.12 K2): KAP okuyuculari 17.12'de durduruldu (config/kap_erisim.yml KAPALI); data/arsiv/kap 17.12'de kaldi.
+Ikinci kaynak: elle yuklenen KAP listesi arsivi data/kap_liste/arsiv/YYYY-MM.jsonl (kap_liste.py). Ayni kural: sirket Borsa Istanbul,
+ozet "Hak Kullanimi" iceriyor, bildirim gunu = hak kullanim gunu. kapsam(): KAP listesinin kapsadigi gunler; bu gunlerin disinda
+(liste yuklenmemis gunler) "hak kullanimi yok" DENEMEZ - karne kapsam disi gunleri ayrica sayar.
 """
 import glob, gzip, json, os, re
 from collections import defaultdict
 
 KOK = "data/arsiv/kap"
+LISTE_KOK = "data/kap_liste/arsiv"
+
+
+def _katla(x):
+    return str(x or "").lower().replace("İ", "i").replace("ı", "i").replace("i̇", "i")
 
 
 def _tarih(s):
@@ -33,7 +43,43 @@ def hak_kullanim_gunleri(kok=KOK):
                 s = s.strip().upper()
                 if s and g:
                     out[s].add(g)
+    for k, v in liste_gunleri().items():                               # 21.12 (paket184): 17.12 sonrasi elle yuklenen KAP listesi
+        out[k] |= set(v)
     return {k: sorted(v) for k, v in out.items()}
+
+
+def liste_gunleri(kok=LISTE_KOK):
+    out = defaultdict(set)
+    for yol in sorted(glob.glob(os.path.join(kok, "*.jsonl"))):
+        for satir in open(yol, encoding="utf-8"):
+            try:
+                b = json.loads(satir)
+            except Exception:                                          # noqa: BLE001
+                continue
+            if "borsa" not in _katla(b.get("sirket")) or "hak kullanim" not in _katla(b.get("ozet")):
+                continue
+            g = (b.get("tarih") or "")[:10]
+            for s in re.split(r"[,\s]+", str(b.get("kod") or "")):
+                s = s.strip().upper()
+                if s and len(g) == 10:
+                    out[s].add(g)
+    return out
+
+
+def kapsam(kok_arsiv=KOK, kok_liste=LISTE_KOK):
+    """Hak kullanimi bilgisinin bulundugu gunler: KAP arsivi dosya gunleri + KAP listesi kayit gunleri. Donus (gunler kumesi, son gun)."""
+    g = set()
+    for yol in glob.glob(os.path.join(kok_arsiv, "*", "*", "*.json.gz")):
+        p = yol.replace("\\", "/").split("/")
+        g.add(f"{p[-3]}-{p[-2]}-{p[-1][:2]}")
+    for yol in glob.glob(os.path.join(kok_liste, "*.jsonl")):
+        for satir in open(yol, encoding="utf-8"):
+            try:
+                g.add(json.loads(satir).get("tarih", "")[:10])
+            except Exception:                                          # noqa: BLE001
+                continue
+    g.discard("")
+    return g, (max(g) if g else None)
 
 
 if __name__ == "__main__":
