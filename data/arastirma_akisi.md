@@ -139,6 +139,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Küresel kurum görünümleri ve yayınları (son 14 gün; haber ◐, kurum sayfası ✅)
 
+- 2026-12-21 **ING**: [Poland 21 December Polish economic activity rebounds in November as previous weakness fades Stronger Polish activity in November](https://think.ing.com/articles/poland-economic-activity-rebounds-in-november-as-previous-weakness-fades/)
 - 2026-12-18 **JPMorgan**: [JPMorgan Leaves Bitcoin Out of Its 2027 Outlook, Weeks After Tipping It to Beat Gold - BeInCrypto](https://news.google.com/rss/articles/CBMiakFVX3lxTE1xdEp2SjlvX0lrNG9KRW5PN2pzNF9zajRRMjFDTW9OaFdtZzNhanQ4akNiV295ZEdteW1CbU54a01qY3ZFbThEcFUzSnNBVmFtRDNKZzd3Xy1nTUVGM0dIa29EQVFlaEdVaEE?oc=5)
 - 2026-12-18 **ING**: [Czech Republic Poland 18 December CEE & CCA week ahead: Polish industrial output and Czech confidence figures A look ahead at the key economic events across CEE and CCA over the next two weeks](https://think.ing.com/articles/cee-cca-week-ahead-polish-industrial-output-and-czech-confidence-figures/)
 - 2026-12-18 **HSBC**: [HSBC's 2027 Crypto Outlook: The Banks Have Finally Discovered That Money Should Move on Weekends - The Dark Side Of The Boom](https://news.google.com/rss/articles/CBMihgFBVV95cUxNVEdWb2NFNzdoaHRyNXJFMjk5UW14M3JmSTg1YlVzT2pmWGJ5eUhKblhYLW9XVGRhaXlGbXRlV2dZMFdabnFJbEFyNVk4dVowd1BvZkMtZXByX0VrNTdMT29KWGtXVHFhTm1rbV8xUG5DVTEyMmRRSGV4UzRpbGNaT3ZuN3hTZw?oc=5)
@@ -158,7 +159,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-16 **ING**: [Commodities, Food & Agri 16 December What Australia's gold sale tells us about central bank demand Australia's gold sale is not, on its own, a bearish signal](https://think.ing.com/articles/what-australias-gold-sale-tells-us-about-central-bank-demand/)
 - 2026-12-16 **ING**: [Czech Republic 16 December Czech producer prices firm, but oil outlook points to lower inflation Pricing have firmed across production sectors, which we interpret as evidence of second-round effects f](https://think.ing.com/articles/czech-produer-prices-firm-but-oil-outlook-points-to-lower-inflation/)
 - 2026-12-16 **ING**: [Commodities, Food & Agri Healthcare 16 December What’s on the Christmas menu in the age of weight loss drugs? Weight loss drugs could change the Christmas menu significantly](https://think.ing.com/articles/whats-on-the-christmas-menu-in-the-age-of-weight-loss-drugs/)
-- 2026-12-16 **ING**: [Real Estate, Housing & Construction The Netherlands 16 December Dutch housing market in 2027: less tight, house prices broadly stable ING Research expects house prices in the Netherlands to be around ](https://think.ing.com/articles/dutch-housing-market-2027-less-tight-house-prices-stable/)
 
 ## Yabancı aracı kurum takas haberleri (son 7 gün, ◐; araştırma değil, işlem akışı)
 
