@@ -765,7 +765,8 @@ def main():
                            for k, p in (gd.get("pozisyonlar") or {}).items()) or "pozisyon yok"
             pl = oku(f"data/golge_defter/kural/plan/{gd.get('son_islenen_gun')}.json") or {}
             L.append(f"- Gölge defter KURAL (sanal 1 mn TL, KANIT YOK; {sd['gun']}): özsermaye {sd['ozsermaye']:,.0f} TL (%{sd['getiri_pct']:+.2f}, "
-                     f"nakit faizi {sd.get('faiz_tl', 0):,.0f} TL) · {pz} · yarınki plan: "
+                     f"nakit faizi {sd.get('faiz_tl', 0):,.0f} TL; pasif ikiz {sd.get('ikiz_ozsermaye', 0):,.0f} TL, seçimin katkısı "
+                     f"{sd['ozsermaye'] - sd.get('ikiz_ozsermaye', sd['ozsermaye']):+,.0f} TL) · {pz} · yarınki plan: "
                      + (", ".join(f"{e['kod']} %{e['agirlik_pct']}" for e in pl.get("emirler", [])) or "emir yok"))
         gt = oku("data/geri_test/uzun.json")                           # 21.12 (paket192-193): geri test ozeti (bilgi)
         if gt and (gt.get("sonuc") or {}).get("TEMEL"):

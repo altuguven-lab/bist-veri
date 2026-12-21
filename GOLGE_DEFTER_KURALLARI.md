@@ -4,6 +4,12 @@ Sanal para; gerçek emir yok. Gözlem amaçlıdır, tavsiye değildir. Altuğ 21
 
 Aday listesi KANIT YOK. İlk hafta performans hükmü değildir: 10 günlük çıkış kuralı yüzünden 26.12'ye kadar zaman çıkışı olmaz. İlk haftanın çıktısı uygulanabilirliktir: atlanan girişler, kayma, kural ihlali, iki defterin farkı.
 
+## Sürüm 1.2 — kayıt ve kıyas (21.12.2026, paket195; dış inceleme 21.12; ilk işlemden önce)
+
+1. **Yayın kanıtı:** plan, uygulanmadan önce dosyasının depoya ilk commit zamanıyla kontrol edilir (aday tablosu, FTA, Pine politikası ve gölge kollarla ortak yayın kaydı). Commit yoksa PLAN_KANIT_YOK, d+1 09:40 TR'den sonraysa PLAN_GEC: ikisi de uygulanmaz. Üretim saati kanıt sayılmaz.
+2. **Pasif ikiz:** her gün defterin önceki kapanıştaki hisse payı kadar BIST 100 eşit ağırlık + kalanı aynı nakit faizi (maliyetsiz). Defter − ikiz = seçimin katkısı; düşük düşüş ve faiz getirisi bu kıyasla ayrıştırılır.
+3. **Kayıt:** her AL kaydında karar fiyatı, açılış, boşluk, dolum, hedef ve gerçekleşen tutar, komisyon ve kayma (TL); her SAT kaydında kayma (TL). Seçim, büyüklük, giriş ve çıkış kuralları değişmedi.
+
 ## Sürüm 1.1 — yalnız hesap düzeltmesi (21.12.2026, paket193; ilk işlemden önce)
 
 Geri test (21.12) boş nakdin faizsiz sayıldığını gösterdi; gerçekte nakit repo ya da para piyasası fonunda değerlenir. İki ekleme, ikisi de seçim, büyüklük, giriş ve çıkış kurallarını DEĞİŞTİRMEZ:

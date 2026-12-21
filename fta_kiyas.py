@@ -98,9 +98,10 @@ def olc(kayit, seri, bas=None, yz=None, sayac=None):
         if not ft:
             sayac["ft_yok"] = sayac.get("ft_yok", 0) + 1
             continue
-        yd = A.yayin_durumu(k, yz)
-        if yd == "GEC_YAYIN":
-            sayac["gec_yayin"] = sayac.get("gec_yayin", 0) + 1
+        yd = A.yayin_kaniti(k, yz)                                    # paket195: ortak yayin kaydi (uretim saati kanit degil)
+        if yd != "ZAMANINDA":
+            anahtar = "gec_yayin" if yd == "GEC_YAYIN" else "yayin_kaniti_yok"
+            sayac[anahtar] = sayac.get(anahtar, 0) + 1
             continue
         i = gunler.index(gun)
         if i + A.H >= len(gunler):

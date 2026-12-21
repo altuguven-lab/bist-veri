@@ -13,6 +13,10 @@ Kurallar: GOLGE_DEFTER_KURALLARI.md (surum 1, 21.12.2026; veri gorulmeden). Ozet
           Ayni gun ikisi: ZAMAN. Takdirle kar alma, ekleme (piramit) yok; listeye yeniden giren elde hisse yok sayilir.
 Plan dosyasi data/golge_defter/kural/plan/<d>.json bir kez yazilir; d+1 09:40 TR'den sonra yazildiysa GEC_PLAN (uygulanmaz).
 Islemler islemler.jsonl'e yalniz eklenir. Baslangic: 21.12.2026 karari (ilk giris 22.12 acilisi). Fiyat: depo gunluk arsivi (yfinance).
+paket195 (21.12, surum 1.2, YALNIZ HESAP/KAYIT; dis inceleme 21.12): (a) plan uygulanmadan once plan dosyasinin DEPOYA ILK COMMIT
+  zamani kontrol edilir (ortak yayin kaydi): commit yoksa PLAN_KANIT_YOK, d+1 09:40 TR'den sonraysa PLAN_GEC - ikisi de uygulanmaz;
+  (b) PASIF IKIZ: her gun defterin bir onceki kapanistaki hisse payi kadar BIST 100 esit agirlik + kalani ayni nakit faizi (maliyetsiz);
+  defter - ikiz = secimin katkisi; (c) her AL/SAT kaydina kayma_tl. Secim, buyukluk, giris, cikis kurallari DEGISMEDI.
 paket193 (21.12, surum 1.1, YALNIZ HESAP): bos nakde TCMB 1 hafta repo orani islenir (basit, takvim gunu/365; oran o gun bilinen son
   karar, data/tcmb_faiz_tablolari.json); her SAT kaydina ayni pencerede BIST 100 esit agirlik getirisi (kiyas_pct, maliyetsiz) ve
   fazla_pct = getiri_pct - kiyas_pct yazilir. Secim, buyukluk, giris ve cikis kurallari DEGISMEDI.
@@ -35,7 +39,7 @@ SERMAYE = 1_000_000.0
 RISK, AZAMI_AGIRLIK, AZAMI_POZ, MIN_MESAFE = 0.01, 0.25, 3, 0.02
 BOSLUK, TAVAN, KOMISYON = 0.03, 0.095, 0.0005
 H = 10
-SURUM = "GOLGE_DEFTER_KURALLARI surum 1.1 (21.12.2026, paket191; paket193 hesap duzeltmesi: nakit faizi, piyasaya gore fark)"
+SURUM = "GOLGE_DEFTER_KURALLARI surum 1.2 (21.12.2026, paket191; paket193 nakit faizi ve piyasaya gore fark; paket195 yayin kaniti, pasif ikiz)"
 TR = dt.timezone(dt.timedelta(hours=3))
 
 
@@ -56,7 +60,7 @@ def bos_durum():
             "faiz_tl": 0.0}
 
 
-_BAGLAM = {"uyelik": None, "seri": None, "gunler": None}
+_BAGLAM = {"uyelik": None, "seri": None, "gunler": None, "yayin_bul": None}
 
 
 def ceyrek(g):
@@ -76,6 +80,16 @@ def repo_faizi(yol="data/tcmb_faiz_tablolari.json"):
         once = [v for t, v in tablo if t <= g]
         return once[-1] if once else None
     return bul
+
+
+def piyasa_gunluk(g0, g1):
+    """BIST 100 esit agirlik kapanis-kapanis (g0 -> g1), maliyetsiz; uyelik yoksa seride ortak tum hisseler."""
+    seri, uy = _BAGLAM["seri"], _BAGLAM["uyelik"]
+    if not seri or g0 not in seri or g1 not in seri:
+        return 0.0
+    kodlar = uy.get(ceyrek(g1), {}).get("uyeler", []) if uy else list(seri[g1])
+    v = [seri[g1][k][3] / seri[g0][k][3] - 1 for k in kodlar if k in seri[g1] and k in seri[g0] and seri[g0][k][3] > 0]
+    return float(np.mean(v)) if v else 0.0
 
 
 def kiyas_getiri(giris_gun, cikis_gun, cikis_acilista):
@@ -107,6 +121,7 @@ def islem(kok, kayit):
 def sat(d, kod, fiyat_ham, kay, g, neden, kok):
     p = d["pozisyonlar"].pop(kod)
     fiyat = fiyat_ham * (1 - kay)
+    kayma_tl = p["adet"] * fiyat_ham * kay
     tutar = p["adet"] * fiyat
     kom = tutar * KOMISYON
     d["nakit"] += tutar - kom
@@ -114,7 +129,7 @@ def sat(d, kod, fiyat_ham, kay, g, neden, kok):
     getiri = kar / p["maliyet_tl"] * 100
     kz = kiyas_getiri(p["giris_gun"], g, neden != "ZAMAN")
     islem(kok, {"gun": g, "tur": "SAT", "neden": neden, "kod": kod, "adet": p["adet"], "fiyat_ham": round(fiyat_ham, 4),
-                "fiyat": round(fiyat, 4), "komisyon": round(kom, 2), "kar_tl": round(kar, 2),
+                "fiyat": round(fiyat, 4), "komisyon": round(kom, 2), "kayma_tl": round(kayma_tl, 2), "kar_tl": round(kar, 2),
                 "getiri_pct": round(getiri, 3), "kiyas_pct": None if kz is None else round(kz, 3),
                 "fazla_pct": None if kz is None else round(getiri - kz, 3), "giris_gun": p["giris_gun"], "karar_gun": p["karar_gun"]})
 
@@ -171,8 +186,14 @@ def gun_isle(d, g, seri, gunler, sektor, kok, simdi, aday_oku, faiz_bul=None):
     # 0) bos nakde faiz: onceki islenen gunden bu gune takvim gunu, o gun bilinen oran (paket193)
     onceki = d.get("son_islenen_gun")
     oran = faiz_bul(g) if faiz_bul else None
+    gun_say = (dt.date.fromisoformat(g) - dt.date.fromisoformat(onceki)).days if onceki else 0
+    # pasif ikiz (paket195): onceki kapanistaki hisse payi kadar BIST 100 esit agirlik + kalani ayni nakit faizi
+    if onceki and d["deger"]:
+        son = d["deger"][-1]
+        pay = max(0.0, min(1.0, 1 - son["nakit"] / son["ozsermaye"])) if son["ozsermaye"] > 0 else 0.0
+        rf = (oran or 0) / 100 * gun_say / 365
+        d["ikiz"] = d.get("ikiz", SERMAYE) * (1 + pay * piyasa_gunluk(onceki, g) + (1 - pay) * rf)
     if onceki and oran and d["nakit"] > 0:
-        gun_say = (dt.date.fromisoformat(g) - dt.date.fromisoformat(onceki)).days
         f = d["nakit"] * oran / 100 * gun_say / 365
         d["nakit"] += f
         d["faiz_tl"] = d.get("faiz_tl", 0.0) + f
@@ -184,8 +205,15 @@ def gun_isle(d, g, seri, gunler, sektor, kok, simdi, aday_oku, faiz_bul=None):
     p = gunler[i - 1] if i > 0 else None
     plan = oku(f"{kok}/plan/{p}.json") if p else None
     if plan and plan.get("emirler"):
-        if not plan_zamaninda(plan, gunler, i - 1):
-            islem(kok, {"gun": g, "tur": "PLAN_GEC", "karar_gun": p, "not": "plan d+1 09:40 TR sonrasinda yazildi; uygulanmadi"})
+        yb = _BAGLAM.get("yayin_bul")
+        if yb is not None:                                              # paket195: plan dosyasinin depoya ilk commit zamani
+            z = yb(f"{kok}/plan/{p}.json")
+            durum = "KANIT_YOK" if not z else ("ZAMANINDA" if z < f"{g}T06:40" else "GEC")
+        else:                                                           # test/geri test: uretim saati
+            durum = "ZAMANINDA" if plan_zamaninda(plan, gunler, i - 1) else "GEC"
+        if durum != "ZAMANINDA":
+            islem(kok, {"gun": g, "tur": "PLAN_GEC" if durum == "GEC" else "PLAN_KANIT_YOK", "karar_gun": p,
+                        "not": "plan d+1 09:40 TR sonrasinda yayimlandi" if durum == "GEC" else "plan dosyasinin commit kaydi yok; uygulanmadi"})
         else:
             for e in plan["emirler"]:
                 kod = e["kod"]
@@ -211,7 +239,8 @@ def gun_isle(d, g, seri, gunler, sektor, kok, simdi, aday_oku, faiz_bul=None):
                                          "iptal": e["iptal"], "maliyet_tl": round(tutar + kom, 2), "son_fiyat": o,
                                          "cikis_gunu": gunler[i - 1 + H] if i - 1 + H < len(gunler) else None}
                 islem(kok, {"gun": g, "tur": "AL", "kod": kod, "adet": adet, "acilis": o, "fiyat": round(fiyat, 4),
-                            "komisyon": round(kom, 2), "bosluk_pct": round(bos * 100, 2), "karar_gun": p, "iptal": e["iptal"]})
+                            "komisyon": round(kom, 2), "kayma_tl": round(adet * o * kay, 2), "karar_fiyati": e["karar_fiyati"],
+                            "hedef_tl": e["hedef_tl"], "gerceklesen_tl": round(tutar + kom, 2), "bosluk_pct": round(bos * 100, 2), "karar_gun": p, "iptal": e["iptal"]})
     # 2) kapanis: zaman cikisi, iptal isareti
     for kod in list(d["pozisyonlar"]):
         pz = d["pozisyonlar"][kod]
@@ -231,7 +260,8 @@ def gun_isle(d, g, seri, gunler, sektor, kok, simdi, aday_oku, faiz_bul=None):
     # 3) degerleme
     oz = ozsermaye(d, seri, g)
     d["deger"].append({"gun": g, "ozsermaye": round(oz, 2), "nakit": round(d["nakit"], 2), "pozisyon": len(d["pozisyonlar"]),
-                       "getiri_pct": round((oz / SERMAYE - 1) * 100, 3), "faiz_tl": round(d.get("faiz_tl", 0.0), 2), "repo_pct": oran})
+                       "getiri_pct": round((oz / SERMAYE - 1) * 100, 3), "faiz_tl": round(d.get("faiz_tl", 0.0), 2), "repo_pct": oran,
+                       "ikiz_ozsermaye": round(d.get("ikiz", SERMAYE), 2), "hisse_payi_pct": round((1 - d["nakit"] / oz) * 100, 2) if oz else 0})
     # 4) ertesi gun plani (bir kez)
     yol = f"{kok}/plan/{g}.json"
     kayit = aday_oku(g)
@@ -240,11 +270,11 @@ def gun_isle(d, g, seri, gunler, sektor, kok, simdi, aday_oku, faiz_bul=None):
     d["son_islenen_gun"] = g
 
 
-def calistir(seri, sektor, kok=KOK, simdi=None, aday_oku=None, faiz_bul=None, uyelik=None):
+def calistir(seri, sektor, kok=KOK, simdi=None, aday_oku=None, faiz_bul=None, uyelik=None, yayin_bul=None):
     simdi = simdi or dt.datetime.now(dt.timezone.utc)
     aday_oku = aday_oku or (lambda g: oku(f"{ADAY}/{g}.json"))
     gunler = list(seri)
-    _BAGLAM.update(uyelik=uyelik, seri=seri, gunler=gunler)
+    _BAGLAM.update(uyelik=uyelik, seri=seri, gunler=gunler, yayin_bul=yayin_bul)
     d = oku(f"{kok}/durum.json") or bos_durum()
     for g in gunler:
         if g < BASLANGIC_KARAR or (d["son_islenen_gun"] and g <= d["son_islenen_gun"]):
@@ -260,7 +290,10 @@ def md(d, kok=KOK):
          f"{SURUM}. Başlangıç 1.000.000 TL, ilk karar {BASLANGIC_KARAR}. Aday listesi KANIT YOK; bu defter kuralın uygulanabilirliğini ölçer.", ""]
     if son:
         L += [f"**{son['gun']} kapanışı:** özsermaye {son['ozsermaye']:,.0f} TL (%{son['getiri_pct']:+.2f}) · nakit {son['nakit']:,.0f} TL · "
-              f"{son['pozisyon']} pozisyon · nakit faizi toplam {son.get('faiz_tl', 0):,.0f} TL (repo %{son.get('repo_pct')})", ""]
+              f"{son['pozisyon']} pozisyon · nakit faizi toplam {son.get('faiz_tl', 0):,.0f} TL (repo %{son.get('repo_pct')})",
+              f"**Pasif ikiz** (aynı hisse payı BIST 100 eşit ağırlık + aynı nakit faizi): {son.get('ikiz_ozsermaye', 0):,.0f} TL "
+              f"(%{(son.get('ikiz_ozsermaye', SERMAYE) / SERMAYE - 1) * 100:+.2f}) · seçimin katkısı (defter − ikiz): "
+              f"{son['ozsermaye'] - son.get('ikiz_ozsermaye', SERMAYE):+,.0f} TL", ""]
     L += ["## Açık pozisyonlar", "", "| Hisse | Adet | Giriş (gün, fiyat) | Son | Getiri | İptal | Çıkış günü |", "|---|---|---|---|---|---|---|"]
     for k, p in d["pozisyonlar"].items():
         L.append(f"| {k}{' (iptal: ertesi açılış)' if k in d['bekleyen_cikis'] else ''} | {p['adet']} | {p['giris_gun']} {p['giris_fiyat']} | "
@@ -287,7 +320,8 @@ def main():
     seri = K.ham_seri()
     sektor = {k: v.get("sektor") for k, v in ((oku(K.HARITA, {}) or {}).get("harita") or {}).items()}
     uyelik = (oku("data/arsiv/endeks_uyelik_geri/bist100.json", {}) or {}).get("donemler")
-    d = calistir(seri, sektor, faiz_bul=repo_faizi(), uyelik=uyelik)
+    import aday_tablosu as A
+    d = calistir(seri, sektor, faiz_bul=repo_faizi(), uyelik=uyelik, yayin_bul=A.ilk_commit_utc)
     open(f"{KOK}/sonuc.md", "w", encoding="utf-8").write(md(d))
     print(f"Golge defter KURAL: son {d['son_islenen_gun']}, {len(d['pozisyonlar'])} pozisyon, nakit {d['nakit']:.0f}")
     return 0

@@ -112,6 +112,19 @@ def yayin_durumu(k, yz=None):
     return "ZAMANINDA" if u[:16] < d1_acilis_utc(k["gun"]) else "GEC_YAYIN"
 
 
+def yayin_kaniti(k, yz):
+    """21.12 (paket195; dis inceleme 21.12 madde 1): ORTAK YAYIN KAYDI - aday tablosu, FTA, Pine politikasi, golge kollar, yakalama ve
+    golge defter ayni kurali kullanir. Yalniz DEPOYA ILK COMMIT zamani kanittir:
+      ZAMANINDA (commit < d+1 acilisi) | GEC_YAYIN (commit >= d+1 acilisi) | KANIT_YOK (commit kaydi yok; uretim saati kanit sayilmaz).
+    Olcume yalniz ZAMANINDA girer. yz None ise (git gecmisi olmayan test/yerel calisma) eski yayin_durumu kuralina duser."""
+    if yz is None:                                                     # eski davranis (yalniz testler/yerel): GEC_YAYIN disi olculur
+        return "GEC_YAYIN" if yayin_durumu(k) == "GEC_YAYIN" else "ZAMANINDA"
+    g = k.get("gun")
+    if not g or g not in yz:
+        return "KANIT_YOK"
+    return "ZAMANINDA" if yz[g] < d1_acilis_utc(g) else "GEC_YAYIN"
+
+
 def onayli(yol=None):
     return onay_tarihi(yol) is not None
 
@@ -322,15 +335,16 @@ def olc(kayitlar, seri, sektor, bas=None, sayac=None, yz=None):
     gunler = list(seri)
     satir = []
     sayac = sayac if sayac is not None else {}
-    for k_ in ("adayli", "olgun", "olculemeyen", "gec_yayin", "yayin_commit", "yayin_uretim"):
+    for k_ in ("adayli", "olgun", "olculemeyen", "gec_yayin", "yayin_commit", "yayin_uretim", "yayin_kaniti_yok"):
         sayac.setdefault(k_, 0)
     for gun, k in sorted(kayitlar.items()):
         if gun not in seri or k.get("durum") == "VERI_EKSIK" or not k.get("arastir") or (bas and gun < bas):
             continue
         sayac["adayli"] += 1
         sayac["yayin_commit" if yz and gun in yz else "yayin_uretim"] += 1
-        if yayin_durumu(k, yz) == "GEC_YAYIN":
-            sayac["gec_yayin"] += 1
+        yk = yayin_kaniti(k, yz)                                       # paket195: ortak yayin kaydi
+        if yk != "ZAMANINDA":
+            sayac["gec_yayin" if yk == "GEC_YAYIN" else "yayin_kaniti_yok"] += 1
             continue
         i = gunler.index(gun)
         if i + H >= len(gunler):
@@ -413,7 +427,7 @@ def takvim_olcum(kayitlar, seri, sektor, bas=None, yz=None):
     for gun, k in sorted(kayitlar.items()):
         if gun not in seri or k.get("durum") == "VERI_EKSIK" or not k.get("arastir") or (bas and gun < bas):
             continue
-        if yz is not None and gun not in yz or yayin_durumu(k, yz) == "GEC_YAYIN":
+        if yayin_kaniti(k, yz) != "ZAMANINDA":                         # paket195: ortak yayin kaydi
             continue
         i = gunler.index(gun)
         if i + H >= len(gunler):

@@ -95,7 +95,10 @@ def md(o):
          f"- Getiri: %{m['getiri_pct']} · aynı günlerde BIST 100 eşit ağırlık: %{m['bist100_esit_pct']} · en büyük düşüş %{m['en_buyuk_dusus_pct']}",
          f"- Alım {i['alim']}, kapanan {i['kapanan']} (kazanan {i['kazanan']}), kapanan işlem ort. %{i['ort_islem_getiri_pct']} "
          f"(BIST 100 eşit ağırlığa göre fark ort. %{i['ort_fazla_pct']}) · çıkış {i['cikis_nedeni']} · atlanan {i['atlanan']}",
-         f"- Boş nakde 1 hafta repo faizi işlendi: toplam {o.get('faiz_tl', 0):,.0f} TL.",
+         f"- Boş nakde 1 hafta repo faizi işlendi: toplam {o.get('faiz_tl', 0):,.0f} TL. Pasif ikiz (aynı hisse payı BIST 100 eşit + aynı faiz): %{o.get('ikiz_getiri_pct')}.",
+         f"- **Yalnız veri tamam günler** ({o['yalniz_tamam']['karar_gunu']} karar günü; veri eksik günde plan yok): getiri %{o['yalniz_tamam']['metrik']['getiri_pct']}, "
+         f"pasif ikiz %{o['yalniz_tamam']['ikiz_getiri_pct']}, alım {o['yalniz_tamam']['islem']['alim']}, kapanan {o['yalniz_tamam']['islem']['kapanan']}, "
+         f"piyasaya göre fark ort. %{o['yalniz_tamam']['islem']['ort_fazla_pct']}.",
          f"- Yeniden kurulan karar günü {o['karar_gunu']}; veri eksik sayılan {len(o['eksik_gunler'])} gün (\"eksik olmasaydı\" listesi kullanıldı)."]
     if o["karsilastirma"]:
         ay = sum(1 for x in o["karsilastirma"] if x["ayni"])
@@ -116,14 +119,24 @@ def main():
     sektor = {k: v.get("sektor") for k, v in ((G.oku(K.HARITA, {}) or {}).get("harita") or {}).items()}
     gunler = [g for g in seri_a if g in seri]
     lst, eksik = listeler(seri_a, uyelik, gunler)
-    kok = tempfile.mkdtemp()
-    G.BASLANGIC_KARAR = min(lst) if lst else gunler[-1]
-    d = G.calistir({g: seri[g] for g in gunler}, sektor, kok=kok, simdi=dt.datetime(2000, 1, 1, tzinfo=dt.timezone.utc),
-                   aday_oku=lambda g: lst.get(g), faiz_bul=G.repo_faizi(), uyelik=uyelik)
+    def kos(liste):
+        kok = tempfile.mkdtemp()
+        G.BASLANGIC_KARAR = min(lst) if lst else gunler[-1]
+        d = G.calistir({g: seri[g] for g in gunler}, sektor, kok=kok, simdi=dt.datetime(2000, 1, 1, tzinfo=dt.timezone.utc),
+                       aday_oku=lambda g: liste.get(g), faiz_bul=G.repo_faizi(), uyelik=uyelik)
+        return d, kok
+    d, kok = kos(lst)
     isl, t = islem_ozeti(kok)
+    # paket195 (dis inceleme 21.12): yalniz asil kaydi TAMAM olan gunler (veri eksik gunlerde liste kurulmaz -> o gun plan yok)
+    temiz = {g: v for g, v in lst.items() if v.get("_asil_durum") == "TAMAM"}
+    d2, kok2 = kos(temiz)
+    isl2, _ = islem_ozeti(kok2)
     o = {"uretim_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M"), "surum": G.SURUM, "karar_gunu": len(lst),
          "eksik_gunler": eksik, "metrik": metrik(d, seri, [x["gun"] for x in d["deger"]]), "islem": isl, "islemler": t,
-         "listeler": {g: v["arastir"] for g, v in lst.items()}, "faiz_tl": round(d.get("faiz_tl", 0.0), 0), "karsilastirma": karsilastir(lst), "deger": d["deger"]}
+         "listeler": {g: v["arastir"] for g, v in lst.items()}, "faiz_tl": round(d.get("faiz_tl", 0.0), 0),
+         "ikiz_getiri_pct": round((d["deger"][-1].get("ikiz_ozsermaye", G.SERMAYE) / G.SERMAYE - 1) * 100, 2) if d["deger"] else None,
+         "yalniz_tamam": {"karar_gunu": len(temiz), "metrik": metrik(d2, seri, [x["gun"] for x in d2["deger"]]), "islem": isl2,
+                          "ikiz_getiri_pct": round((d2["deger"][-1].get("ikiz_ozsermaye", G.SERMAYE) / G.SERMAYE - 1) * 100, 2) if d2["deger"] else None}, "karsilastirma": karsilastir(lst), "deger": d["deger"]}
     os.makedirs(os.path.dirname(CIKTI), exist_ok=True)
     json.dump(o, open(f"{CIKTI}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     open(f"{CIKTI}.md", "w", encoding="utf-8").write(md(o))

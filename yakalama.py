@@ -132,11 +132,12 @@ def aday_olaylari(seri, gunler, uyelik, kayitlar, bas=None, yz=None, sayac=None)
             continue
         i = gunler.index(gun)
         olgunlasabilir = i + A.H < len(gunler)
-        if yz is not None and gun not in yz:
+        yd = A.yayin_kaniti(k, yz)                                    # paket195: ortak yayin kaydi
+        if yd == "KANIT_YOK":
             if olgunlasabilir:
                 sayac["yayin_kaniti_yok"] += 1
                 continue
-        elif A.yayin_durumu(k, yz) == "GEC_YAYIN":
+        elif yd == "GEC_YAYIN":
             sayac["gec_yayin"] += 1
             continue
         for kod in k["arastir"]:

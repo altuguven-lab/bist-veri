@@ -49,12 +49,16 @@ def sec(satirlar, haric_neden=(), izin=None, c_yeni=None):
     return [r["kod"] for r in uygun[:A.ILK_N]]
 
 
+BILGI_KOLLAR = ("KAPSAM_ICSTOPSUZ",)    # paket195 (dis inceleme 21.12 madde 2): ayni 32 hisse havuzunda IC_STOP haric; teshis, hukum yok
+
+
 def kollar(kayit, evren, risk_icstopsuz):
     s = kayit.get("satirlar") or []
     return {"ANA": list(kayit.get("arastir") or []),
             "KAPSAM": sec(s, izin=set(evren)),
             "VETOSUZ": sec(s, haric_neden=("CELISKI",)),
-            "ICSTOPSUZ": sec(s, c_yeni=risk_icstopsuz)}
+            "ICSTOPSUZ": sec(s, c_yeni=risk_icstopsuz),
+            "KAPSAM_ICSTOPSUZ": sec(s, izin=set(evren), c_yeni=risk_icstopsuz)}
 
 
 def risk_icstopsuz(gun):
@@ -66,7 +70,7 @@ def kaydet(gun, kayit, evren, simdi, kok=KOK, risk_bul=risk_icstopsuz):
     yol = f"{kok}/gunluk/{gun}.json"
     if os.path.exists(yol):                                            # DEGISMEZ
         return None
-    k = {"gun": gun, "ana_durum": kayit.get("durum"), "kollar": kollar(kayit, evren, risk_bul(gun)) if kayit.get("durum") == "TAMAM" else None,
+    k = {"gun": gun, "ana_durum": kayit.get("durum"), "ana_yayin": kayit.get("yayin"), "kollar": kollar(kayit, evren, risk_bul(gun)) if kayit.get("durum") == "TAMAM" else None,
          "pine_evreni": sorted(evren), "kural": KURAL_SURUM, "yazilma_utc": simdi.strftime("%Y-%m-%dT%H:%M"),
          "geriye_dolduruldu": gun < simdi.date().isoformat() and (simdi.date() - dt.date.fromisoformat(gun)).days > 3}
     os.makedirs(os.path.dirname(yol), exist_ok=True)
@@ -85,15 +89,22 @@ def kiyas(seri, gunler, i, uyeler):
     return float(np.mean(r)) * 100 if len(r) >= 30 else None
 
 
-def olc(kayitlar, seri, uyelik, bas=None):
+def olc(kayitlar, seri, uyelik, bas=None, yz=None, kollar_=None):
+    """paket195: yalniz ana aday kaydi ZAMANINDA yayimlanan gunler (ortak yayin kaydi, aday_tablosu.yayin_kaniti)."""
+    KOLLAR_ = kollar_ or KOLLAR
     gunler = list(seri)
-    D = {k: [] for k in KOLLAR}
-    bilgi = {k: {"gun": 0, "bos": 0, "ayni_secim": 0} for k in KOLLAR}
+    D = {k: [] for k in KOLLAR_}
+    bilgi = {k: {"gun": 0, "bos": 0, "ayni_secim": 0, "gec_yayin": 0, "yayin_kaniti_yok": 0} for k in KOLLAR_}
     for g, k in sorted(kayitlar.items()):
         if bas and g < bas or not k.get("kollar") or g not in gunler:
             continue
-        for kol in KOLLAR:
-            s = k["kollar"][kol]
+        yd = A.yayin_kaniti({"gun": g, "yayin": k.get("ana_yayin")}, yz)
+        if yd != "ZAMANINDA":
+            for kol in KOLLAR_:
+                bilgi[kol]["gec_yayin" if yd == "GEC_YAYIN" else "yayin_kaniti_yok"] += 1
+            continue
+        for kol in KOLLAR_:
+            s = k["kollar"].get(kol) or []
             bilgi[kol]["bos"] += int(not s)
             bilgi[kol]["ayni_secim"] += int(bool(s) and sorted(s) == sorted(k["kollar"]["ANA"]))
         i = gunler.index(g)
@@ -101,8 +112,8 @@ def olc(kayitlar, seri, uyelik, bas=None):
             continue
         kz = kiyas(seri, gunler, i, uyelik.get(A.ceyrek(g), {}).get("uyeler", []))
         ana = sepet(seri, gunler, i, k["kollar"]["ANA"])
-        for kol in KOLLAR:
-            s = k["kollar"][kol]
+        for kol in KOLLAR_:
+            s = k["kollar"].get(kol) or []
             if not s:
                 continue
             r = sepet(seri, gunler, i, s)
@@ -121,12 +132,17 @@ def hukum(D, onay, simdi, kok=KOK):
     for kol in KOLLAR:
         if kol in mevcut:
             continue
-        x = [v for g, v in D[kol] if g >= onay][:GEREKEN]
+        sec_ = [(g, v) for g, v in D[kol] if g >= onay][:GEREKEN]
+        x = [v for _, v in sec_]
         if len(x) >= GEREKEN:
             t = A.nw_t(x, lag=LAG)
+            gunler_ = [g for g, _ in sec_]                             # paket195: hukme giren gunler ve girdi izleri saklanir
+            izler = {g: A.iz(f"{kok}/gunluk/{g}.json") for g in gunler_}
             h = "KOL_LEHINE" if t is not None and t >= ESIK else "ANA_LEHINE" if t is not None and t <= -ESIK else "FARK_GOSTERILEMEDI"
             mevcut[kol] = {"hukum": h, "nw_t": round(t, 3) if t is not None else None, "ort_puan": round(float(np.mean(x)), 4),
-                           "gun": len(x), "kural": KURAL_SURUM, "yazilma_utc": simdi.strftime("%Y-%m-%dT%H:%M")}
+                           "gun": len(x), "kural": KURAL_SURUM, "yazilma_utc": simdi.strftime("%Y-%m-%dT%H:%M"),
+                           "gunler": gunler_, "seri": [round(v, 4) for v in x], "girdi_izi": izler,
+                           "yayin_kaydi_izi": A.iz(A.YAYIN_ZAMANI)}
         elif simdi.date() > dt.date.fromisoformat(onay) + dt.timedelta(days=730):
             mevcut[kol] = {"hukum": "OLCULEMEDI", "gun": len(x), "kural": KURAL_SURUM, "yazilma_utc": simdi.strftime("%Y-%m-%dT%H:%M")}
     json.dump(mevcut, open(yol, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -142,9 +158,15 @@ def md(o):
         b = o["bilgi"][kol]
         x = [v for _, v in o["D"][kol]]
         t = A.nw_t(x, lag=LAG) if len(x) >= LAG + 5 else None
-        L.append(f"| {kol} | {', '.join(o['son'].get(kol) or []) or '(boş)'} | {b['gun']}/{GEREKEN} | {b['bos']} | {b['ayni_secim']} | "
+        L.append(f"| {kol} | {', '.join(o['son'].get(kol) or []) or '(boş)'} | {b['gun']}/{GEREKEN} (geç yayın {b['gec_yayin']}, kanıt yok {b['yayin_kaniti_yok']}) | {b['bos']} | {b['ayni_secim']} | "
                  f"{round(float(np.mean(x)), 3) if x else '-'} | {round(t, 2) if t is not None else '-'} | {(o['hukum'].get(kol) or {}).get('hukum', 'BEKLIYOR')} |")
     ay = sum(1 for k in o.get("_kayitlar", {}).values() if k.get("kollar") and k["kollar"].get("VETOSUZ") == k["kollar"].get("ICSTOPSUZ"))
+    for kb, tb in (o.get("teshis") or {}).items():
+        xb = [v for _, v in tb["D"]]
+        kz = [k for k in o.get("_kayitlar", {}).values() if k.get("kollar") and kb in k["kollar"]]
+        L += ["", f"Teşhis (yalnız bilgi, hüküm yok): {kb} — aynı 32 hisse havuzu, IC_STOP hariç. Son gün {', '.join((o['son'] or {}).get(kb) or []) or '(boş)'}; "
+              f"KAPSAM ile aynı seçim {sum(1 for k in kz if k['kollar'][kb] == k['kollar'].get('KAPSAM'))}/{len(kz)} gün; ölçülen {len(xb)} gün, "
+              f"ANA'ya göre ort. fark {round(float(np.mean(xb)), 3) if xb else '-'} puan."]
     L += ["", f"VETOSUZ (yalnız bilgi): kayıtlı {o.get('kayitli_gun', 0)} günün {ay}'inde ICSTOPSUZ ile aynı seçim (vetoların IC_STOP payı)."]
     L += ["", f"Ana tablo son gün ({o.get('son_gun') or '-'}): {', '.join(o['son'].get('ANA') or []) or '(boş)'}. "
           "Fark = (kol − BIST 100 eşit ağırlık) − (ana − BIST 100 eşit ağırlık), d+1 açılış → d+10 kapanış, %0,25 maliyet. "
@@ -164,11 +186,14 @@ def main():
     kayitlar = {os.path.basename(y)[:10]: json.load(open(y, encoding="utf-8")) for y in sorted(glob.glob(f"{KOK}/gunluk/*.json"))}
     seri = A.gunluk_seri()
     uyelik = json.load(open(A.UYELIK, encoding="utf-8"))["donemler"]
-    D, bilgi = olc(kayitlar, seri, uyelik)
+    yz = A.yayin_zamanlari(sorted(kayitlar), bul=lambda p: None)      # aday tablosunun kalici yayin kaydi (ilk commit)
+    D, bilgi = olc(kayitlar, seri, uyelik, yz=yz)
+    Db, bilgi_b = olc(kayitlar, seri, uyelik, yz=yz, kollar_=BILGI_KOLLAR)
     onay = onay_tarihi()
     h = hukum(D, onay, simdi)
     son_gun = max((g for g, k in kayitlar.items() if k.get("kollar")), default=None)
     o = {"uretim_utc": simdi.strftime("%Y-%m-%dT%H:%M"), "on_kayit": onay, "bilgi": bilgi, "hukum": h, "son_gun": son_gun,
+         "teshis": {k: {"bilgi": bilgi_b[k], "D": [[g, round(v, 4)] for g, v in Db[k]]} for k in BILGI_KOLLAR},
          "son": kayitlar[son_gun]["kollar"] if son_gun else {}, "D": {k: [[g, round(v, 4)] for g, v in D[k]] for k in KOLLAR},
          "kayitli_gun": sum(1 for k in kayitlar.values() if k.get("kollar"))}
     o["_kayitlar"] = kayitlar

@@ -100,8 +100,10 @@ def portfoy(kayit, seri, bas, yz=None, nakit_yillik=None, maliyet_tek=MALIYET_TE
         k = kayit.get(g)
         if not k or k.get("durum") == "VERI_EKSIK" or (bas and g < bas):
             continue
-        if A.yayin_durumu(k, yz) == "GEC_YAYIN":
-            sayac["gec_yayin"] = sayac.get("gec_yayin", 0) + 1
+        yd = A.yayin_kaniti(k, yz)                                    # paket195: ortak yayin kaydi
+        if yd != "ZAMANINDA":
+            anahtar = "gec_yayin" if yd == "GEC_YAYIN" else "yayin_kaniti_yok"
+            sayac[anahtar] = sayac.get(anahtar, 0) + 1
             continue
         z, s = politikalar(k)
         secim[g] = {"Z": z, "S": s}
@@ -122,6 +124,68 @@ def portfoy(kayit, seri, bas, yz=None, nakit_yillik=None, maliyet_tek=MALIYET_TE
                 r += kh[j - i - 1] if kh else nakit
             out[ad].append((gunler[j], r / DILIM, aktif))
     return out, secim
+
+
+def portfoy_kontrol(kayit, seri, bas, yz=None, nakit_bul=None, maliyet_tek=MALIYET_TEK, sayac=None):
+    """21.12 (paket195; dis inceleme 21.12 madde 3) KONTROL KOSUSU - YALNIZ BILGI, hukmu degistirmez. Ana kosudan farklar:
+      (1) nakit: o gun bilinen 1 hafta repo orani (tarih bazli), takvim gunu/365; (2) eksik fiyat: o hisse o gun ortalamaya girmez
+      ('islem_yapilamadi'); kohortun hic fiyati yoksa dilim o gun nakit; (3) gerceklesen devir: ayni dilimde biri cikip digeri girerken
+      ortak hisseler satilip alinmaz -> giris/cikis maliyeti ortak olmayan pay kadar."""
+    import aday_tablosu as A
+    gunler = list(seri)
+    sayac = sayac if sayac is not None else {}
+    secim = {}
+    for i, g in enumerate(gunler):
+        k = kayit.get(g)
+        if not k or k.get("durum") == "VERI_EKSIK" or (bas and g < bas):
+            continue
+        if A.yayin_kaniti(k, yz) != "ZAMANINDA":
+            continue
+        z, s_ = politikalar(k)
+        secim[i] = {"Z": z, "S": s_}
+
+    def ortak(a, b):
+        return len(set(a) & set(b)) / len(a) if a and b else 0.0
+
+    kohort = {"Z": {}, "S": {}}
+    for i, sc in secim.items():
+        for ad in ("Z", "S"):
+            kod = sc[ad]
+            if not kod or i + 1 >= len(gunler):
+                continue
+            onceki = (secim.get(i - DILIM) or {}).get(ad) or []
+            sonraki = (secim.get(i + DILIM) or {}).get(ad) or []
+            gm, cm = maliyet_tek * (1 - ortak(kod, onceki)), maliyet_tek * (1 - ortak(kod, sonraki))
+            out = []
+            for j in range(i + 1, min(i + H, len(gunler) - 1) + 1):
+                g, gp = gunler[j], gunler[j - 1]
+                v = []
+                for k_ in kod:
+                    if k_ not in seri[g] or (j > i + 1 and k_ not in seri[gp]) or (j == i + 1 and seri[g][k_][0] <= 0):
+                        sayac["islem_yapilamadi"] = sayac.get("islem_yapilamadi", 0) + 1
+                        continue
+                    v.append((seri[g][k_][3] / seri[g][k_][0] - 1) * 100 if j == i + 1 else (seri[g][k_][3] / seri[gp][k_][3] - 1) * 100)
+                r = float(np.mean(v)) if v else None
+                if r is not None:
+                    r -= (gm if j == i + 1 else 0) + (cm if j == i + H else 0)
+                out.append(r)
+            kohort[ad][i] = out
+    sonuc = {"Z": [], "S": []}
+    i_bas = next((i for i, g in enumerate(gunler) if bas and g >= bas), None)
+    for j in range(1, len(gunler)):
+        if j - H < 0:
+            continue
+        oran = (nakit_bul(gunler[j]) if nakit_bul else None) or 0.0
+        nk = oran * (dt.date.fromisoformat(gunler[j]) - dt.date.fromisoformat(gunler[j - 1])).days / 365
+        aktif = i_bas is not None and j - H >= i_bas
+        for ad in ("Z", "S"):
+            r = 0.0
+            for i in range(j - H, j):
+                kh = kohort[ad].get(i)
+                x = kh[j - i - 1] if kh and j - i - 1 < len(kh) else None
+                r += nk if x is None else x
+            sonuc[ad].append((gunler[j], r / DILIM, aktif))
+    return sonuc
 
 
 def nw_t(x, lag=H - 1):
@@ -197,6 +261,18 @@ def main():
     simdi = dt.datetime.now(dt.timezone.utc)
     resmi, yeni = resmi_hukum(D, gun_aktif, onay, simdi)
     t = nw_t(D)
+    try:                                                                # paket195: kontrol kosusu (bilgi)
+        import golge_defter as GD
+        sk = {}
+        pk = portfoy_kontrol(kayit, seri, bas, yz=yz, nakit_bul=GD.repo_faizi(), sayac=sk)
+        ak = [i for i, x in enumerate(pk["S"]) if x[2]]
+        Dk = [pk["S"][i][1] - pk["Z"][i][1] for i in ak]
+        tk = nw_t(Dk)
+        kontrol = {"aktif_gun": len(Dk), "ort_fark_S_eksi_Z_pct": round(float(np.mean(Dk)), 5) if Dk else None,
+                   "nw_t": None if tk is None else round(tk, 2), "metrik": {ad: metrikler([x for x in pk[ad] if x[2]]) for ad in ("Z", "S")},
+                   "sayac": sk, "isaret_ayni": (None if not D or not Dk else (np.mean(D) > 0) == (np.mean(Dk) > 0))}
+    except Exception as e:                                             # noqa: BLE001
+        kontrol = {"hata": f"{type(e).__name__}: {str(e)[:100]}"}
     z_nakit = [g for g, s in secim.items() if not s["Z"]]
     kacirilan = [g for g in z_nakit if secim[g]["S"]]
     ozet = {"uretim_utc": simdi.strftime("%Y-%m-%dT%H:%M"), "on_kayit": onay, "baslangic": bas, "aktif_gun": len(D), "gereken": GEREKEN,
@@ -209,7 +285,7 @@ def main():
             "metrik": {ad: metrikler([x for x in pf[ad] if x[2]]) for ad in ("Z", "S")},
             "stres_toplam_pct": {f"gidis_donus_{m}": {ad: metrikler([x for x in v[ad] if x[2]]).get("toplam_pct") for ad in ("Z", "S")}
                                  for m, v in stres.items()},
-            "kural_surumu": KURAL_SURUM}
+            "kural_surumu": KURAL_SURUM, "kontrol_kosusu": kontrol}
     os.makedirs(KOK, exist_ok=True)
     json.dump({"ozet": ozet, "secim": secim, "resmi": resmi}, open(f"{KOK}/sonuc.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     L = ["# Pine politikasi golge defteri: Z (Pine zorunlu) - S (Pine siralama destegi) (bilgi; tavsiye degildir)", "",
@@ -223,6 +299,12 @@ def main():
         m = ozet["metrik"][ad]
         L.append(f"| {ad} | {m.get('gun', 0)} | {m.get('toplam_pct')} | {m.get('azami_dusus_pct')} | {m.get('en_kotu_10g_pct')} | "
                  f"{ozet['stres_toplam_pct']['gidis_donus_0.5'][ad]} | {ozet['stres_toplam_pct']['gidis_donus_1.0'][ad]} |")
+    kk = ozet["kontrol_kosusu"]
+    L += ["", "Kontrol kosusu (paket195; yalniz bilgi, hukmu degistirmez: tarih bazli repo, eksik fiyatta islem yapilamadi, gerceklesen devir): "
+          + (f"aktif gun {kk.get('aktif_gun')}, ort. S-Z {kk.get('ort_fark_S_eksi_Z_pct')} puan/gun, NW t {kk.get('nw_t')}, "
+             f"Z toplam {(kk.get('metrik') or {}).get('Z', {}).get('toplam_pct')} / S toplam {(kk.get('metrik') or {}).get('S', {}).get('toplam_pct')}, "
+             f"islem yapilamadi {(kk.get('sayac') or {}).get('islem_yapilamadi', 0)}; ana kosuyla isaret ayni: {kk.get('isaret_ayni')}"
+             if "hata" not in kk else f"hata {kk['hata']}")]
     L += ["", "Hukum yalniz on kayit onayliyken, ilk 120 aktif gunde bir kez (iki yonlu, NW t esigi 2). Az gunle sonuc cok oynaktir. "
           "Kohort ici esit agirlik gunluk yeniden dengeleme yaklasimidir; kayma varsayimi icin data/aday_tablosu/kart.md.",
           "", "Gozlem amaclidir, tavsiye degildir."]

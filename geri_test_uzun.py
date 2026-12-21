@@ -9,6 +9,9 @@ en fazla 3 pozisyon, 10 gun / tez iptal cikisi) yalniz fiyata dayali bir aday li
   verisi yoksa evren disi kalir (hayatta kalan yanliligi; sayisi raporlanir); son fiyattan sonra ileri doldurulur (cikis son fiyattan).
   Maliyet: TEMEL = komisyon %0,05 + kayma %0,10 (her yon); STRES = kayma %0,25. Hacim verisi kullanilmaz (sabit dilim).
   Kiyas: BIST 100 esit agirlik (ayni ceyrek uyeleri, kapanis-kapanis, maliyetsiz) ve politika faizi + 20 puan (config/politika_faizi_yillik.yml).
+paket195 (dis inceleme 21.12): nakit faizi NOKTA-ZAMAN (onceki ay sonu politika faizi, config/politika_faizi_aylik.yml; yillik ortalama
+  artik yalniz hedef tablosunda); PASIF IKIZ (ayni gunluk hisse payi kadar BIST 100 esit agirlik + ayni nakit faizi) ve secimin katkisi
+  = defter - ikiz.
 Kurallar onceden yazildi; parametre taramasi yapilmaz. Sonuc iyimser olabilir (vekil liste, duzeltilmis fiyat, sabit kayma).
 Cikti: data/geri_test/uzun.json / .md. Gozlem amaclidir, tavsiye degildir.
 """
@@ -71,14 +74,16 @@ def yillik(deger, bm, faiz):
     yil = {}
     for x in deger:
         yil.setdefault(x["gun"][:4], []).append(x)
-    out, onceki = [], G.SERMAYE
+    out, onceki, onceki_i = [], G.SERMAYE, G.SERMAYE
     for y, xs in sorted(yil.items()):
         son = xs[-1]["ozsermaye"]
+        son_i = xs[-1].get("ikiz_ozsermaye", G.SERMAYE)
         b = float(np.prod([1 + bm.get(x["gun"], 0.0) for x in xs])) - 1
         f = faiz.get(int(y))
-        out.append({"yil": y, "getiri_pct": round((son / onceki - 1) * 100, 2), "bist100_esit_pct": round(b * 100, 2),
+        out.append({"yil": y, "getiri_pct": round((son / onceki - 1) * 100, 2), "ikiz_pct": round((son_i / onceki_i - 1) * 100, 2),
+                    "bist100_esit_pct": round(b * 100, 2),
                     "faiz_pct": f, "hedef_faiz_arti20_pct": round(f + 20, 2) if f is not None else None, "gun": len(xs)})
-        onceki = son
+        onceki, onceki_i = son, son_i
     return out
 
 
@@ -95,11 +100,16 @@ def ozet(d, kok, bm):
     poz = np.array([x["pozisyon"] for x in d["deger"]])
     nakit = np.array([x["nakit"] for x in d["deger"]])
     bmk = float(np.prod([1 + v for v in bm.values()]))
+    ikiz = d["deger"][-1].get("ikiz_ozsermaye", G.SERMAYE)
+    ikiz_cagr = ((ikiz / G.SERMAYE) ** (1 / yil) - 1) * 100 if yil > 0 else None
+    cagr = ((s[-1] / G.SERMAYE) ** (1 / yil) - 1) * 100 if yil > 0 else None
     return {"bas": d["deger"][0]["gun"], "son": d["deger"][-1]["gun"], "gun": len(s),
             "toplam_getiri_pct": round((s[-1] / G.SERMAYE - 1) * 100, 1),
             "yillik_bilesik_pct": round(((s[-1] / G.SERMAYE) ** (1 / yil) - 1) * 100, 2) if yil > 0 else None,
             "bist100_esit_yillik_bilesik_pct": round((bmk ** (1 / yil) - 1) * 100, 2) if yil > 0 else None,
             "en_buyuk_dusus_pct": round(float(((s - tepe) / tepe).min()) * 100, 2),
+            "ikiz_yillik_bilesik_pct": round(ikiz_cagr, 2) if ikiz_cagr is not None else None,
+            "secim_katkisi_yillik_puan": round(cagr - ikiz_cagr, 2) if cagr is not None and ikiz_cagr is not None else None,
             "islem": len(sat), "kazanan_orani_pct": round(sum(1 for x in sat if x["kar_tl"] > 0) / len(sat) * 100, 1) if sat else None,
             "ort_islem_getiri_pct": round(float(np.mean([x["getiri_pct"] for x in sat])), 3) if sat else None,
             "medyan_islem_getiri_pct": round(float(np.median([x["getiri_pct"] for x in sat])), 3) if sat else None,
@@ -126,7 +136,19 @@ def fazla_ozet(sat):
             "fazla_t_aylik_kume": round(float(km.mean() / (km.std(ddof=1) / np.sqrt(len(km)))), 2) if len(km) > 5 else None}
 
 
-def kos(C, O, uyelik, sektor, faiz, hata=None):
+def aylik_faiz_bul(aylar):
+    """gun -> onceki ay sonu orani (o gun kesin bilinen); yoksa en yakin onceki ay."""
+    anahtar = sorted(aylar)
+
+    def bul(g):
+        y, m = int(g[:4]), int(g[5:7])
+        hedef = f"{y - 1}-12" if m == 1 else f"{y}-{m - 1:02d}"
+        once = [k for k in anahtar if k <= hedef]
+        return aylar[once[-1]] if once else None
+    return bul
+
+
+def kos(C, O, uyelik, sektor, faiz, hata=None, faiz_bul=None):
     sonuc = {}
     for ad, hacim in DILIM_HACIM.items():
         seri = seri_kur(C, O, hacim)
@@ -135,7 +157,7 @@ def kos(C, O, uyelik, sektor, faiz, hata=None):
         kok = tempfile.mkdtemp()
         G.BASLANGIC_KARAR = min(lst) if lst else list(seri)[-1]
         d = G.calistir(seri, sektor, kok=kok, simdi=dt.datetime(2000, 1, 1, tzinfo=dt.timezone.utc), aday_oku=lambda g: lst.get(g),
-                       faiz_bul=lambda g: faiz.get(int(g[:4])), uyelik=uyelik)
+                       faiz_bul=faiz_bul or (lambda g: faiz.get(int(g[:4]))), uyelik=uyelik)
         sonuc[ad] = {"ozet": ozet(d, kok, {g: v for g, v in bm.items() if g >= G.BASLANGIC_KARAR}),
                      "yillik": yillik(d["deger"], bm, faiz), "egri": [[x["gun"], x["ozsermaye"]] for x in d["deger"][::5]]}
     return sonuc
@@ -152,13 +174,15 @@ def md(o):
               f"(BIST 100 eşit ağırlık %{z['bist100_esit_yillik_bilesik_pct']}) · en büyük düşüş %{z['en_buyuk_dusus_pct']}",
               f"- İşlem {z['islem']} · kazanan %{z['kazanan_orani_pct']} · ort. %{z['ort_islem_getiri_pct']} · medyan %{z['medyan_islem_getiri_pct']} · "
               f"çıkış {z['cikis']} · atlanan {z['atlanan']} · ort. pozisyon {z['ort_pozisyon']} · ort. yatırım oranı %{z['ort_yatirim_orani_pct']}",
-              f"- Nakit faizi toplam {z.get('faiz_tl', 0):,.0f} TL (yıllık ortalama politika faizi; boş nakde)",
+              f"- Nakit faizi toplam {z.get('faiz_tl', 0):,.0f} TL (önceki ay sonu politika faizi, nokta-zaman; boş nakde)",
+              f"- **Pasif ikiz** (aynı günlük hisse payı BIST 100 eşit ağırlık + aynı nakit faizi): yıllık bileşik %{z.get('ikiz_yillik_bilesik_pct')} · "
+              f"**seçimin katkısı (defter − ikiz): {z.get('secim_katkisi_yillik_puan')} puan/yıl**",
               f"- **Piyasaya göre fark** (işlem net getirisi − aynı pencerede BIST 100 eşit ağırlık): ort. %{z.get('ort_fazla_pct')} · medyan "
               f"%{z.get('medyan_fazla_pct')} · pozitif %{z.get('fazla_pozitif_pct')} · t (bağımsız, iyimser) {z.get('fazla_t_bagimsiz')} · "
               f"t (aylık küme) {z.get('fazla_t_aylik_kume')} · n {z.get('fazla_n')}", "",
-              "| Yıl | Defter | BIST 100 eşit | Politika faizi (ort.) | Hedef: faiz + 20 |", "|---|---|---|---|---|"]
+              "| Yıl | Defter | Pasif ikiz | BIST 100 eşit | Politika faizi (ort.) | Hedef: faiz + 20 |", "|---|---|---|---|---|---|"]
         for y in s["yillik"]:
-            L.append(f"| {y['yil']} | %{y['getiri_pct']} | %{y['bist100_esit_pct']} | %{y['faiz_pct']} | %{y['hedef_faiz_arti20_pct']} |")
+            L.append(f"| {y['yil']} | %{y['getiri_pct']} | %{y.get('ikiz_pct')} | %{y['bist100_esit_pct']} | %{y['faiz_pct']} | %{y['hedef_faiz_arti20_pct']} |")
         L.append("")
     L += ["Sınırlar: vekil liste yalnız F (RS20); T ve A geçmişte yok. Düzeltilmiş fiyatla açılış dolumu iyimser olabilir; "
           "kapanmış hisselerin bir kısmının verisi yok (hayatta kalan yanlılığı). Hedef karşılaştırması yıllık ortalama faizle yaklaşıktır."]
@@ -175,9 +199,10 @@ def main():
     harita = (G.oku("data/arsiv/endeks_agirlik/sektor_resmi/harita.json", {}) or {}).get("harita") or {}
     sektor = {k: v.get("sektor") for k, v in harita.items()}
     faiz = {int(k): float(v) for k, v in yaml.safe_load(open("config/politika_faizi_yillik.yml", encoding="utf-8"))["yillar"].items()}
+    aylar = {str(k): float(v) for k, v in yaml.safe_load(open("config/politika_faizi_aylik.yml", encoding="utf-8"))["aylar"].items()}
     o = {"uretim_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M"), "surum": G.SURUM,
          "veri": f"{len(ortak)}/{len(sem)} hisse fiyatlı ({str(C.index[0])[:10]} – {str(C.index[-1])[:10]}); fiyatsız {len(hata)}",
-         "fiyatsiz": sorted(hata)[:200], "sonuc": kos(C, O, uyelik, sektor, faiz)}
+         "fiyatsiz": sorted(hata)[:200], "sonuc": kos(C, O, uyelik, sektor, faiz, faiz_bul=aylik_faiz_bul(aylar))}
     os.makedirs("data/geri_test", exist_ok=True)
     json.dump(o, open(f"{CIKTI}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     open(f"{CIKTI}.md", "w", encoding="utf-8").write(md(o))
