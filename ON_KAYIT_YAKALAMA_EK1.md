@@ -1,6 +1,8 @@
 # Ön kayıt eki: ON_KAYIT_YAKALAMA — Ek 1 (ölçüm düzeltmeleri)
 
-**Durum: TASLAK 16.12.2026** — Altuğ bu satırdaki "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Ek onaylanana kadar `yakalama.py` hüküm yazmaz, yalnız bilgi üretir.
+**Durum: ONAYLANDI 21.12.2026** — Altuğ bu satırdaki "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Ek onaylanana kadar `yakalama.py` hüküm yazmaz, yalnız bilgi üretir.
+
+Onay notu: Altuğ 21.12.2026'da bekleyen kurul kararlarını Claude'a devretti ("sırayla hepsini yapalım, sana bıraktım"); onay, veri görülmeden (aktif gün / olgun olay 0) verildi ve Altuğ'un commit'iyle geçerlidir.
 
 Hazırlayan: Claude, 16.12.2026 (paket159); 6–8. maddeler 17.12.2026 (paket169). Dayanak: dış kurul incelemesi 16.12 (f7252776). Veri görülmeden yazıldı: 16.12 itibarıyla olgun olay 0. Gözlem amaçlıdır, tavsiye değildir.
 

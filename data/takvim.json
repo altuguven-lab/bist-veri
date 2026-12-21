@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-14 (paket129; kurul W50 takvim onerisi + K8 duzeltme notu)",
+  "guncelleme": "2026-12-21 (paket189; kurul 19.12 takvim eklemeleri, Claude depo verisiyle teyit etti)",
   "not": "Brifing takvimi bu dosyadan (ve data/makro_takvim.json'dan) verir; hafizadan tarih/saat yazilmaz. teyit: 'birincil' = tarih ve saat kurumun kendi sayfasinda goruldu; 'kural' = duzenli yayin, kurali birincil kaynakta goruldu (kurallar bolumu, saat yerel saat diliminden TR'ye otomatik cevrilir); 'kismi' = tarih belli, saat teyitsiz; 'bekliyor' = birincil teyit yok. 'birincil' ve 'kural' disindakiler brifingde TEYITSIZ yazilir. Her Cuma gelecek haftanin olaylari eklenir.",
   "olaylar": [
     {
@@ -299,6 +299,14 @@
       "kaynak": "data/tcmb_yayin.json (TCMB takvim API)"
     },
     {
+      "tarih": "2026-12-21",
+      "saat_tr": "10:00",
+      "olay": "TUIK tuketici guven endeksi (Aralik)",
+      "teyit": "birincil",
+      "kaynak": "data/tuik_takvim.json (TUIK haber bulteni takvimi)",
+      "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit"
+    },
+    {
       "tarih": "2026-12-22",
       "saat_tr": "10:00",
       "olay": "TCMB finansal hizmetler guven endeksi (Aralik)",
@@ -320,11 +328,107 @@
       "kaynak": "data/tcmb_yayin.json (TCMB takvim API)"
     },
     {
+      "tarih": "2026-12-23",
+      "saat_tr": "10:00",
+      "olay": "TUIK hizmet, perakende ticaret ve insaat guven endeksleri (Aralik)",
+      "teyit": "birincil",
+      "kaynak": "data/tuik_takvim.json",
+      "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit"
+    },
+    {
+      "tarih": "2026-12-24",
+      "saat_tr": "14:30",
+      "olay": "TCMB haftalik para-banka, menkul kiymet istatistikleri, uluslararasi rezervler (51. hafta)",
+      "teyit": "birincil",
+      "kaynak": "data/tcmb_yayin.json (TCMB takvim API)",
+      "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit"
+    },
+    {
+      "tarih": "2026-12-24",
+      "saat_tr": "17:00",
+      "olay": "TCMB haftalik mevduat/kredi faiz oranlari (51. hafta)",
+      "teyit": "birincil",
+      "kaynak": "data/tcmb_yayin.json (TCMB takvim API)",
+      "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit"
+    },
+    {
+      "tarih": "2026-12-25",
+      "saat_tr": null,
+      "olay": "ABD Noel tatili (ABD piyasalari kapali)",
+      "teyit": "birincil",
+      "kaynak": "https://www.bls.gov/schedule/",
+      "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit"
+    },
+    {
+      "tarih": "2026-12-28",
+      "saat_tr": "10:00",
+      "olay": "TUIK ekonomik guven endeksi (Aralik)",
+      "teyit": "birincil",
+      "kaynak": "data/tuik_takvim.json",
+      "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit"
+    },
+    {
+      "tarih": "2026-12-30",
+      "saat_tr": "10:00",
+      "olay": "TUIK isgucu istatistikleri (Kasim)",
+      "teyit": "birincil",
+      "kaynak": "data/tuik_takvim.json",
+      "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit"
+    },
+    {
+      "tarih": "2026-12-31",
+      "saat_tr": "10:00",
+      "olay": "TUIK dis ticaret istatistikleri (Kasim)",
+      "teyit": "birincil",
+      "kaynak": "data/tuik_takvim.json",
+      "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit"
+    },
+    {
       "tarih": "2026-12-31",
       "saat_tr": null,
       "olay": "SPK kredili islem tedbirinin bitisi",
       "teyit": "birincil",
       "kaynak": "https://spk.gov.tr/data/6af772b98f95db208cf81cc3/2026-80.pdf"
+    },
+    {
+      "tarih": "2026-12-31",
+      "saat_tr": null,
+      "olay": "Stopaj kurallarinin bitisi (Resmi Gazete karari bekleniyor)",
+      "teyit": "bekliyor",
+      "kaynak": "config/stopaj_kurallari.yml",
+      "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit"
+    },
+    {
+      "tarih": "2027-01-01",
+      "saat_tr": null,
+      "olay": "Kredi karti azami faiz tebligi 1. madde yururlugu",
+      "teyit": "birincil",
+      "kaynak": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-8.htm",
+      "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit"
+    },
+    {
+      "tarih": "2027-01-01",
+      "saat_tr": null,
+      "olay": "Takasbank repo/ters repo genel mektubu yururlugu",
+      "teyit": "birincil",
+      "kaynak": "data/kurum_taramasi.json (Takasbank 2186)",
+      "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit"
+    },
+    {
+      "tarih": "2027-01-01",
+      "saat_tr": null,
+      "olay": "Pay Senedi Repo Pazari'nda yalniz BIST 30 paylari",
+      "teyit": "bekliyor",
+      "kaynak": "BIST 16.12 duyurusu (kurulda acilmadi)",
+      "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit"
+    },
+    {
+      "tarih": "2027-01-02",
+      "saat_tr": null,
+      "olay": "BIST 100 2027Q1 donem degisikligi ilk islem gunu (9 giren / 9 cikan)",
+      "teyit": "birincil",
+      "kaynak": "borsaistanbul.com duyuru 15665 (data/arsiv/bist_duyuru/ham)",
+      "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit"
     },
     {
       "tarih": "2027-06-01",

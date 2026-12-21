@@ -1,6 +1,8 @@
 # Ön kayıt: Pine politikası gölge defteri — Pine teyidi zorunlu (Z) ile sıralama desteği (S)
 
-**Durum: TASLAK 18.12.2026** — Altuğ yalnız bu satırdaki "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Onaysızken `pine_politika.py` yalnız bilgi üretir, hüküm yazmaz.
+**Durum: ONAYLANDI 21.12.2026** — Altuğ yalnız bu satırdaki "TASLAK" kelimesini "ONAYLANDI GG.AA.YYYY" yapıp commit edince geçerli olur. Onaysızken `pine_politika.py` yalnız bilgi üretir, hüküm yazmaz.
+
+Onay notu: Altuğ 21.12.2026'da bekleyen kurul kararlarını Claude'a devretti ("sırayla hepsini yapalım, sana bıraktım"); onay, veri görülmeden (aktif gün / olgun olay 0) verildi ve Altuğ'un commit'iyle geçerlidir.
 
 Hazırlayan: Claude, 18.12.2026 (paket183). Dayanak: dış kurul değerlendirmesi 18.12.2026 ("ilk deney alarmın bilgi değerini, ikinci deney alarmı portföy kuralı yapmanın sonuçlarını gösterir"). Veri görülmeden yazıldı: yazıldığı anda aktif gün 0. Gözlem amaçlıdır, tavsiye değildir; canlı emir, Pine alarm davranışı ya da portföy ağırlığı değişikliği ayrı komite kararı ister.
 
