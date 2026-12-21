@@ -1,10 +1,11 @@
 # Geri test — yakın dönem, yaklaşık tam kural (bilgi; KANIT DEĞİLDİR)
 
-Üretim 2026-12-21T12:54 UTC · GOLGE_DEFTER_KURALLARI surum 1.1 (21.12.2026, paket191; paket193 hesap duzeltmesi: nakit faizi, piyasaya gore fark) · dönem 2026-11-25 – 2026-12-18 (18 gün) · başlangıç 1.000.000 TL sanal. Aday listesi o günün verisiyle yeniden kuruldu; **P3 temel listesi geçmiş günlerde yok** (yalnız H6). Gözlem amaçlıdır, tavsiye değildir.
+Üretim 2026-12-21T13:53 UTC · GOLGE_DEFTER_KURALLARI surum 1.2 (21.12.2026, paket191; paket193 nakit faizi ve piyasaya gore fark; paket195 yayin kaniti, pasif ikiz) · dönem 2026-11-25 – 2026-12-18 (18 gün) · başlangıç 1.000.000 TL sanal. Aday listesi o günün verisiyle yeniden kuruldu; **P3 temel listesi geçmiş günlerde yok** (yalnız H6). Gözlem amaçlıdır, tavsiye değildir.
 
 - Getiri: %2.37 · aynı günlerde BIST 100 eşit ağırlık: %-3.92 · en büyük düşüş %-1.34
 - Alım 7, kapanan 4 (kazanan 0), kapanan işlem ort. %-2.91 (BIST 100 eşit ağırlığa göre fark ort. %-1.77) · çıkış {'ZAMAN': 3, 'IPTAL': 1} · atlanan {}
-- Boş nakde 1 hafta repo faizi işlendi: toplam 14,888 TL.
+- Boş nakde 1 hafta repo faizi işlendi: toplam 14,888 TL. Pasif ikiz (aynı hisse payı BIST 100 eşit + aynı faiz): %0.62.
+- **Yalnız veri tamam günler** (9 karar günü; veri eksik günde plan yok): getiri %1.68, pasif ikiz %1.66, alım 5, kapanan 2, piyasaya göre fark ort. %-5.06.
 - Yeniden kurulan karar günü 18; veri eksik sayılan 9 gün ("eksik olmasaydı" listesi kullanıldı).
 - Tutarlılık: gerçek aday kaydı olan 7 günün 7'inde yeniden kurulan liste aynı.
 
