@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-21 23:45
+# Kurum taramasi - 2026-12-22 01:43
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -7,10 +7,10 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | Kaynak | Durum | En son kayit | Son 7 gun |
 |---|---|---|---|
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-16 | 1 |
-| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-18 | 2 |
+| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-18 | 1 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 0 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-19 | 5 |
-| KAP arsivi | **BAYAT_YA_DA_YOK** | 2026-12-17 | 32 kurum bildirimi |
+| KAP arsivi | **BAYAT_YA_DA_YOK** | 2026-12-17 | 24 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -22,9 +22,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 2026-12-18 [Aracı Kurum, Banka ve Kolektif Yatırım Kuruluşları Tarafından Yapılacak Repo ve Ters Repo İşlemle...](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2186-b9e31a5e-d5cb-4ab8-9cf7-f336aa038f6d.pdf)
   - PDF konu: Aracı Kurum, Banka ve Kolektif Yatırım Kuruluşları Tarafından Yapılacak Repo ve Ters Repo İşlemlerine İlişkin Bildirim, Virman ve Depo Esasları ve Kılavuz Hk.
   - PDF yururluk: İşbu Genel Mektup 01.01.2027 tarihi itibarıyla yürürlüğe girecektir.
-- 2026-12-14 [Takasbank Para Piyasası Prosedürü’nde Yapılan Değişiklikler Hk.](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2185-d92d39f8-3562-44e0-b030-758408e3370d.pdf)
-  - PDF konu: Takasbank Para Piyasası Prosedürü’nde Yapılan Değişiklikler Hk.
-  - PDF yururluk: Aracı Kurumlar Bankalar Finansal Kurumlar Sigorta, Hayat ve Emeklilik Şirketleri Varlık Yönetim Şirketleri İpotek Finansmanı Kuruluşları Sayın Genel Müdür, Bildiğiniz üzere, Takasbank Para Piyasası (TPP)'nda 31/08/2026 t
 
 ## bist (son 7 gun)
 
@@ -60,19 +57,10 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 15.12.2026 09:13:05 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1711423) Hak Kullanımı
 - 15.12.2026 09:03:53 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1711390) Yatırım Fonlarına İlişkin Rehberin 9.8. maddesi gereğince yapılan açıklama
 - 15.12.2026 09:03:35 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1711389) Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama
-- 14.12.2026 18:07:59 BORSA İSTANBUL A.Ş. - [Borsa İstanbul A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1711286) Borçlanma Araçlarının Gözaltı Pazarı'na Alınması
-- 14.12.2026 18:07:41 BORSA İSTANBUL A.Ş. - [Borsa İstanbul A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1711285) Borçlanma Araçlarının Gözaltı Pazarı'na Alınması/Kottan Çıkarılması
-- 14.12.2026 17:52:39 MERKEZİ KAYIT KURULUŞU A.Ş. - [Merkezi Kayıt Kuruluşu A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1711264) Gerçekleşmeyen İtfa/Kupon/Getiri Ödemesi
-- **[KRITIK]** 14.12.2026 17:43:16 BORSA İSTANBUL A.Ş. - [İşlem İptali](https://www.kap.org.tr/tr/Bildirim/1711250) BAP İşlem İptali
-- 14.12.2026 17:07:42 MERKEZİ KAYIT KURULUŞU A.Ş. - [Borsada İşlem Gören Tipe Dönüşüm Duyurusu](https://www.kap.org.tr/tr/Bildirim/1711227) DÖNÜŞÜM
-- 14.12.2026 09:57:15 MERKEZİ KAYIT KURULUŞU A.Ş. - [Merkezi Kayıt Kuruluşu A.Ş. Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710791) Hak Kullanım İşlemleri
-- 14.12.2026 08:52:01 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710777) Yatırım Fonlarına İlişkin Rehberin 9.8. maddesi gereğince yapılan açıklama
-- 14.12.2026 08:51:51 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1710776) Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama
 
 ## KAP: tasfiye / tedbir / kayyum gecen diger bildirimler
 
 - 15.12.2026 19:57:57 VESTEL ELEKTRONİK SANAYİ VE TİCARET - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1712021) Gruppo Industriale Vesit S.p.A.?nın gönüllü tasfiye sürecinin başlatılması hakkı
-- 14.12.2026 18:18:17 GEZİNOMİ SEYAHAT TURİZM TİCARET A.Ş - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1711313) Bağlı Ortaklığın Tasfiyesi Hakkında
 
 ## Izleme listesi eslesmeleri
 
@@ -83,20 +71,17 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 15.12.2026 18:11:45 TUKAŞ GIDA SANAYİ VE TİCARET A.Ş. - [Payların Geri Alınmasına İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1711962) eslesen: TUKAS
 - 15.12.2026 17:06:19 SELÇUK ECZA DEPOSU TİCARET VE SANAY - [Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1711871) eslesen: SELEC
 - 15.12.2026 12:35:53 BORSA İSTANBUL A.Ş. - [Endekslerde Kullanılan Fiili Dolaşımdaki Pay Oranı Değişiklikleri](https://www.kap.org.tr/tr/Bildirim/1711625) eslesen: fiili dolaşım
-- 14.12.2026 18:13:55 TUKAŞ GIDA SANAYİ VE TİCARET A.Ş. - [Payların Geri Alınmasına İlişkin Bildirim](https://www.kap.org.tr/tr/Bildirim/1711307) eslesen: TUKAS
-- 14.12.2026 09:29:19 ANEL ELEKTRİK PROJE TAAHHÜT VE TİCA - [Olağan Dışı Fiyat ve Miktar Hareketleri](https://www.kap.org.tr/tr/Bildirim/1710788) eslesen: ANELE
 
 ## Izlenen kodlarda pay bazli devre kesici (gun: adet)
 
-- ANELE: 12-14: 6, 12-15: 1, 12-16: 2, 12-17: 1
-- DSTKF: 12-14: 2, 12-15: 6, 12-16: 2, 12-17: 1
-- IEYHO: 12-14: 1, 12-15: 6, 12-16: 2
+- ANELE: 12-15: 1, 12-16: 2, 12-17: 1
+- DSTKF: 12-15: 6, 12-16: 2, 12-17: 1
+- IEYHO: 12-15: 6, 12-16: 2
 - KTLEV: 12-15: 2, 12-16: 1, 12-17: 2
-- ODINE: 12-14: 2, 12-15: 2, 12-16: 1
-- OZATD: 12-14: 1, 12-15: 1, 12-17: 1
-- SELEC: 12-14: 1, 12-15: 1, 12-17: 1
+- ODINE: 12-15: 2, 12-16: 1
+- OZATD: 12-15: 1, 12-17: 1
+- SELEC: 12-15: 1, 12-17: 1
 - TEHOL: 12-16: 22, 12-17: 5
-- VSNMD: 12-14: 1
 
 ## Takvim (bugun-1 .. +14 gun)
 
