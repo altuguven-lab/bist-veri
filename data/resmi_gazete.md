@@ -1,6 +1,19 @@
 # Resmi Gazete - piyasa ile ilgili basliklar (son 7 gun; salt veri, tavsiye degildir)
 
-Uretim 2026-12-18T19:07 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+Uretim 2026-12-21T05:25 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+
+## 2026-12-21 - sayi 33467 (6 baslik, 1 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261221.htm)
+- [– T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri](http://www.resmigazete.gov.tr/main.aspx?home=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221.htm&main=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-5.htm)
+  - (metin okunamadi: henuz okunmadi; baglantiyi acin)
+
+## 2026-12-20 - sayi 33466 (6 baslik, 1 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261220.htm)
+- [– T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri](http://www.resmigazete.gov.tr/main.aspx?home=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220.htm&main=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-5.htm)
+  - (metin okunamadi: henuz okunmadi; baglantiyi acin)
+
+## 2026-12-19 - sayi 33465 (11 baslik, 1 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261219.htm)
+- [–– Elektrik Piyasası Yan Hizmetler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-4.htm) — Enerji Piyasası Düzenleme Kurumundan
+  - Yururluk: MADDE 3- Bu Yönetmelik yayımı tarihinde yürürlüğe girer.
+  - MADDE 2- Aynı Yönetmeliğin geçici 11 inci maddesinde yer alan “ 31/12/2026 ” ibaresi “1/1/2028” olarak değiştirilmiştir.
 
 ## 2026-12-18 - sayi 33464 (17 baslik, 5 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218.htm)
 - [–– Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-7.htm) — Hazine ve Maliye Bakanlığı (Gelir İdaresi Başkanlığı)’ndan
@@ -76,20 +89,5 @@ Uretim 2026-12-18T19:07 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil
   - Kurulun beş katına kadar artırma ve sıfıra kadar indirme yetkisi saklı kalmak kaydıyla serbest fon katılma paylarının brüt teknik karşılıkların %2’sini aşan kısmı.”
 - [–– Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarında Değişiklik Yapılmasına Dair Genel Şartlar](https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-9.htm) — Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumundan
   - Yururluk: MADDE 3- Bu Genel Şartlar 1/1/2027 tarihinde yürürlüğe girer.
-
-## 2026-12-14 - sayi 33460 (12 baslik, 1 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261214.htm)
-- [– T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri](http://www.resmigazete.gov.tr/main.aspx?home=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214.htm&main=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-5.htm)
-  - (metin okunamadi: henuz okunmadi; baglantiyi acin)
-
-## 2026-12-13 - sayi 33459 (9 baslik, 2 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261213.htm)
-- [–– 4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı Listenin (A) Cetvelinde Yer Alan Bazı Mallara Uygulanacak Asgari Maktu Vergi Tutarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı:](https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-2.pdf)
-  - Yururluk: MADDE 2- (1) Bu Karar yayımı tarihinde yürürlüğe girer.
-  - 13 Aralık 2026 PAZAR Resmi Gazete Sayı : 33459 CUMHURBAŞKANI KARARI Karar Sayısı: 12129 4760 sayılı Özel Tüketim Vergisi Kanununa ekli (IM) sayılı listenin (A) cetvelinde yer alan bazı mallara uygulanacak asgari maktu vergi tutarının yeniden belirlenmesi hakkındaki ekli Kararın yürürlüğe konulmasına
-  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
-- [– T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri](http://www.resmigazete.gov.tr/main.aspx?home=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261213.htm&main=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261213-5.htm)
-  - (metin okunamadi: henuz okunmadi; baglantiyi acin)
-
-## 2026-12-12 - sayi 33458 (hesaplandi) (10 baslik, 0 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261212.htm)
-- (ilgili baslik yok)
 
 Gozlem amaclidir, tavsiye degildir.
