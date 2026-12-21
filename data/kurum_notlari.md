@@ -1,6 +1,6 @@
 # Kurum notları (birincil sayfa özeti; salt veri, tavsiye değildir)
 
-Üretim 2026-12-18T15:59 UTC. Kaynak: kurumların kendi sayfaları, GitHub Actions okuması (robots.txt'e uyulur). Yalnız sayfanın tarihi, kurumun kendi kısa özeti ve rakamlı kısa cümleler; not metni kopyalanmaz.
+Üretim 2026-12-21T05:22 UTC. Kaynak: kurumların kendi sayfaları, GitHub Actions okuması (robots.txt'e uyulur). Yalnız sayfanın tarihi, kurumun kendi kısa özeti ve rakamlı kısa cümleler; not metni kopyalanmaz.
 
 ## 2026-12-16 · ING · [Turkey 16 December Monitoring Turkey: Reserve pressures delay monetary easing Read this Article](https://think.ing.com/articles/monitoring-turkey-reserve-pressures-delay-monetary-easing/)
 - sayfa tarihi: 2026-12-16 (json-ld) · okuma 2026-12-18T13:15 UTC
@@ -153,6 +153,14 @@
 - rakam: None of that looks likely to break the market's current conviction view that the Fed will hike twice more next year, and we would expect the dollar to remain supported on any dips.
 - rakam: EUR: Lower energy prices aren't helping
 
+## 2026-12-11 · ING · [Czech Republic Hungary 11 December CEE & CCA week ahead: Rate decisions alongside Polish inflation data A look ahead at next week's economic events ac](https://think.ing.com/articles/cee-cca-week-ahead-rate-decisions-across-the-regions-alongside-polish-inflation-data/)
+- sayfa tarihi: 2026-12-11 (json-ld) · okuma 2026-12-18T15:59 UTC
+- kurumun özeti: A look ahead at next week's economic events across the CEE and CCA regions
+- rakam: Hungary, the Czech Republic and Uzbekistan are expected to keep interest rates on hold next week, while Armenia is likely to hike by 25bp.
+- rakam: The release of October's balance of payments data on Monday is likely to show a notable widening of the 12-month rolling current account deficit to around 1.6% of GDP, from 1.3% of GDP in September.
+- rakam: Meanwhile, foreign trade remained robust this October, with exports of goods and services growing by 7.1% year-on-year and imports rising by 9.8% YoY, according to our forecasts.
+- rakam: On Wednesday, the National Bank of Poland will release core inflation data, which we estimate remained close to 3% YoY, with little or no month-on-month change for the third consecutive month.
+
 ## 2026-12-11 · ING · [FX 11 December FX Daily: Little reprieve from the mighty dollar The dollar is looking overbought, but picking a top remains dangerous](https://think.ing.com/articles/fx-daily-little-reprieve-from-the-mighty-dollar/)
 - sayfa tarihi: 2026-12-11 (json-ld) · okuma 2026-12-18T15:59 UTC
 - kurumun özeti: The dollar is looking overbought, but picking a top remains dangerous
@@ -169,14 +177,6 @@
 - rakam: With real interest rates still negative, our base case assumes another 25bp hike in March, taking the policy rate to 1.75%.
 - rakam: The market expects headline inflation to accelerate to 2.6% year-on-year, from 2.3%, while core inflation is forecast to rise to 2.6% YoY, from 2.2%.
 
-## 2026-12-11 · ING · [Czech Republic Hungary 11 December CEE & CCA week ahead: Rate decisions alongside Polish inflation data A look ahead at next week's economic events ac](https://think.ing.com/articles/cee-cca-week-ahead-rate-decisions-across-the-regions-alongside-polish-inflation-data/)
-- sayfa tarihi: 2026-12-11 (json-ld) · okuma 2026-12-18T15:59 UTC
-- kurumun özeti: A look ahead at next week's economic events across the CEE and CCA regions
-- rakam: Hungary, the Czech Republic and Uzbekistan are expected to keep interest rates on hold next week, while Armenia is likely to hike by 25bp.
-- rakam: The release of October's balance of payments data on Monday is likely to show a notable widening of the 12-month rolling current account deficit to around 1.6% of GDP, from 1.3% of GDP in September.
-- rakam: Meanwhile, foreign trade remained robust this October, with exports of goods and services growing by 7.1% year-on-year and imports rising by 9.8% YoY, according to our forecasts.
-- rakam: On Wednesday, the National Bank of Poland will release core inflation data, which we estimate remained close to 3% YoY, with little or no month-on-month change for the third consecutive month.
-
 ## 2026-12-10 · ING · [Rates Spark 10 December Rates Spark: Are we set for a big bond rally? The post CPI reaction is far more nuanced than first impressions suggest](https://think.ing.com/articles/rates-spark-are-we-set-for-a-big-bond-rally/)
 - sayfa tarihi: 2026-12-10 (json-ld) · okuma 2026-12-18T15:59 UTC
 - kurumun özeti: The post CPI reaction is far more nuanced than first impressions suggest
@@ -192,5 +192,13 @@
 - rakam: Core inflation scrapes a 0.2% MoM print
 - rakam: November US consumer price inflation was in line with expectations, with headline prices falling 0.1% month-on-month while the core (ex-food and energy) rose a relatively benign – versus recent history – 0.2% MoM.
 - rakam: The respective YoY inflation rates are 3.7% and 2.9%, both of which remain well above the Fed's 2% target.
+
+## 2026-12-10 · ING · [FX Norway 10 December Norges Bank preview: Core inflation bump to delay dovish turn We still expect a hold from Norway's central bank next week](https://think.ing.com/articles/norway-core-inflation-bump-to-delay-norges-bank-dovish-turn/)
+- sayfa tarihi: 2026-12-10 (json-ld) · okuma 2026-12-21T05:22 UTC
+- kurumun özeti: We still expect a hold from Norway's central bank next week
+- rakam: Core inflation rebounded to 3.0% in Norway, which should prompt Norges Bank to keep the threat of another hike alive for a bit longer.
+- rakam: Still, we expect rates to remain on hold at 4.5% on 17 December, with the next move a cut in 3Q27, given the subdued growth outlook and recent decline in energy prices.
+- rakam: Core inflation bounces, but rate hike unlikely
+- rakam: Headline inflation slowed from 3.6% to 3.3% in November, matching consensus and slightly undershooting Norges Bank’s 3.4% estimate.
 
 Gözlem amaçlıdır, tavsiye değildir.
