@@ -59,12 +59,18 @@ jobs:
         continue-on-error: true
         run: python fetch_endeks.py
 
+      # 21.12 (paket190, C3): bugunun Pine alarmlari -> son fiyat (bilgi). Basarisizligi veri commit'ini engellemez.
+      - name: Alarm anlik tablosu
+        continue-on-error: true
+        run: python alarm_anlik.py
+
       - name: Commit ve push
         run: |
           git config user.name "bist-veri-bot"
           git config user.email "bot@users.noreply.github.com"
           git add data/bist_quotes.json data/bist_intraday.json
           git add data/endeks_intraday.json 2>/dev/null || true
+          for y in data/alarm_anlik.json data/alarm_anlik.md; do [ -e "$y" ] && git add "$y"; done; true   # 21.12 paket190
           git diff --staged --quiet || git commit -m "Otomatik veri guncelleme $(date -u +%Y-%m-%dT%H:%M:%SZ)"
           # 03.08 DUZELTME (tum git-yazan workflow'lara uygulandi): "fetch
           # first" carpismasi - ayni saatlerde baska bir workflow push etmisse

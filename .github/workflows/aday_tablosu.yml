@@ -30,7 +30,9 @@ jobs:
       - run: python aday_bilgi.py || echo "Aday bilgi katmani hatasi (aday tablosu yayini etkilenmez)"   # 18.12 paket181; bilgi
       - run: python aday_kart.py || echo "Aday kart hatasi (aday tablosu yayini etkilenmez)"   # 18.12 paket183; bilgi
       - run: python pine_politika.py || echo "Pine politika defteri hatasi (aday tablosu yayini etkilenmez)"   # 18.12 paket183
+      - run: python aday_golge_kol.py || echo "Golge kol hatasi (aday tablosu yayini etkilenmez)"   # 21.12 paket190 (C4/C5)
+      - run: python acilis_boslugu.py || echo "Acilis boslugu hatasi (aday tablosu yayini etkilenmez)"   # 21.12 paket190 (C2); bilgi
       - name: Yayinla
         env:
           YAYIN_AD: aday-tablosu-bot
-        run: bash yayinla.sh "Aday tablosu $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/aday_tablosu/gunluk data/aday_tablosu/sonuc.json data/aday_tablosu/sonuc.md data/aday_tablosu/deneme_kaydi.json data/aday_tablosu/yayin_zamani.json data/ardisik/ADAY_TABLOSU.jsonl data/ardisik/ADAY_TAKVIM.jsonl data/fta_kiyas/sonuc.json data/fta_kiyas/sonuc.md data/fta_kiyas/resmi_hukum.json data/aday_tablosu/bilgi.json data/aday_tablosu/bilgi.md data/aday_tablosu/kart.json data/aday_tablosu/kart.md data/aday_tablosu/kart_arsiv data/pine_politika/sonuc.json data/pine_politika/sonuc.md data/pine_politika/resmi_hukum.json
+        run: bash yayinla.sh "Aday tablosu $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/aday_tablosu/gunluk data/aday_tablosu/sonuc.json data/aday_tablosu/sonuc.md data/aday_tablosu/deneme_kaydi.json data/aday_tablosu/yayin_zamani.json data/ardisik/ADAY_TABLOSU.jsonl data/ardisik/ADAY_TAKVIM.jsonl data/fta_kiyas/sonuc.json data/fta_kiyas/sonuc.md data/fta_kiyas/resmi_hukum.json data/aday_tablosu/bilgi.json data/aday_tablosu/bilgi.md data/aday_tablosu/kart.json data/aday_tablosu/kart.md data/aday_tablosu/kart_arsiv data/pine_politika/sonuc.json data/pine_politika/sonuc.md data/pine_politika/resmi_hukum.json data/aday_golge_kol/gunluk data/aday_golge_kol/sonuc.json data/aday_golge_kol/sonuc.md data/aday_golge_kol/resmi_hukum.json data/acilis_boslugu.json data/acilis_boslugu.md
