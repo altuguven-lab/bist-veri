@@ -1,10 +1,10 @@
-# Analist hedef revizyonlari - anlik 2026-12-14
+# Analist hedef revizyonlari - anlik 2026-12-21
 
 Salt olcum, tavsiye degildir. Yahoo analist ortalama hedefi; analist sayisi degisirse ortalama kendiliginden kayar (analist_degisti=true). Getiri ongorusu test edilmedi.
 
 Durum: OK
 
-Karsilastirma: 2026-11-23 -> 2026-12-14 | 48 hisse | yukari 7, asagi 10 | genislik %-6.2
+Karsilastirma: 2026-11-23 -> 2026-12-21 | 48 hisse | yukari 9, asagi 15 | genislik %-12.5
 
 ## Sektorler
 
@@ -19,38 +19,38 @@ Karsilastirma: 2026-11-23 -> 2026-12-14 | 48 hisse | yukari 7, asagi 10 | genisl
 | Holding | 0 | 0 | 4 | 0.0 |
 | GYO | 0 | 0 | 2 | 0.0 |
 | Otomotiv | 1 | 1 | 0 | 0.0 |
-| Cimento | 0 | 0 | 3 | 0.0 |
+| Madencilik | 1 | 1 | 0 | 0.0 |
 | Savunma | 0 | 0 | 1 | 0.0 |
 | Saglik | 0 | 0 | 1 | 0.0 |
-| Banka | 1 | 2 | 4 | -14.3 |
+| Banka | 2 | 4 | 1 | -28.6 |
 | Perakende | 1 | 2 | 0 | -33.3 |
-| Madencilik | 0 | 1 | 1 | -50.0 |
 | Gida | 0 | 2 | 1 | -66.7 |
 | Telekom | 0 | 2 | 0 | -100.0 |
+| Cimento | 0 | 3 | 0 | -100.0 |
 
 ## En cok yukari / asagi revize edilenler
 
 | Hisse | Eski | Yeni | Degisim % | Analist |
 |---|---|---|---|---|
+| TRMET | 247.6 | 282.2 | 14.0 | 2->1 (degisti) |
 | TUPRS | 379.2 | 401.47 | 5.9 | 14->12 (degisti) |
-| TOASO | 409.98 | 431.65 | 5.3 | 11->11 |
-| BIMAS | 537.14 | 554.06 | 3.1 | 13->14 (degisti) |
-| THYAO | 454.31 | 462.74 | 1.9 | 14->14 |
-| GARAN | 181.09 | 183.45 | 1.3 | 15->15 |
-| KRDMD | 51.63 | 52.24 | 1.2 | 6->6 |
-| ENKAI | 116.67 | 118.04 | 1.2 | 6->6 |
-| TAVHL | 425.21 | 426.39 | 0.3 | 11->11 |
-| KCHOL | 320.83 | 321.46 | 0.2 | 8->8 |
-| CWENE | 60.0 | 60.0 | 0.0 | 1->1 |
-| MGROS | 906.17 | 895.44 | -1.2 | 13->14 (degisti) |
-| TTKOM | 80.18 | 78.81 | -1.7 | 11->11 |
-| ULKER | 157.04 | 152.91 | -2.6 | 8->8 |
-| ISCTR | 18.36 | 17.72 | -3.5 | 14->13 (degisti) |
-| AKBNK | 91.64 | 88.33 | -3.6 | 15->14 (degisti) |
-| TCELL | 155.94 | 149.83 | -3.9 | 9->9 |
+| TOASO | 409.98 | 432.35 | 5.5 | 11->12 (degisti) |
+| BIMAS | 537.14 | 561.36 | 4.5 | 13->14 (degisti) |
+| THYAO | 454.31 | 465.96 | 2.6 | 14->14 |
+| KRDMD | 51.63 | 52.49 | 1.7 | 6->6 |
+| ENKAI | 116.67 | 118.61 | 1.7 | 6->6 |
+| GARAN | 181.09 | 183.54 | 1.4 | 15->15 |
+| HALKB | 42.79 | 43.2 | 1.0 | 6->7 (degisti) |
+| TAVHL | 425.21 | 427.16 | 0.5 | 11->11 |
 | MAVI | 63.13 | 60.39 | -4.3 | 8->8 |
+| OYAKC | 34.73 | 33.22 | -4.4 | 4->4 |
+| AKBNK | 91.64 | 87.54 | -4.5 | 15->14 (degisti) |
+| AKCNS | 279.13 | 266.61 | -4.5 | 6->6 |
+| TCELL | 155.94 | 148.77 | -4.6 | 9->9 |
+| ISCTR | 18.36 | 17.49 | -4.7 | 14->13 (degisti) |
 | AEFES | 27.76 | 26.42 | -4.8 | 7->8 (degisti) |
 | TRALT | 64.8 | 61.47 | -5.1 | 3->3 |
+| TSKB | 18.99 | 17.98 | -5.3 | 5->6 (degisti) |
 | FROTO | 130.27 | 121.96 | -6.4 | 13->13 |
 
 Gozlem amaclidir, tavsiye degildir.
