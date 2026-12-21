@@ -69,7 +69,9 @@ def islem_ozeti(kok):
     for x in t:
         if x["tur"] == "ATLANDI":
             atl[x["neden"]] = atl.get(x["neden"], 0) + 1
+    fz = [x["fazla_pct"] for x in sat if x.get("fazla_pct") is not None]
     return {"alim": sum(1 for x in t if x["tur"] == "AL"), "kapanan": len(sat),
+            "ort_fazla_pct": round(float(np.mean(fz)), 2) if fz else None,
             "kazanan": sum(1 for x in sat if x["kar_tl"] > 0), "ort_islem_getiri_pct": round(float(np.mean([x["getiri_pct"] for x in sat])), 2) if sat else None,
             "cikis_nedeni": {n: sum(1 for x in sat if x["neden"] == n) for n in ("ZAMAN", "IPTAL")}, "atlanan": atl}, t
 
@@ -91,7 +93,9 @@ def md(o):
          f"Üretim {o['uretim_utc']} UTC · {G.SURUM} · dönem {m['bas']} – {m['son']} ({m['gun']} gün) · başlangıç 1.000.000 TL sanal. "
          "Aday listesi o günün verisiyle yeniden kuruldu; **P3 temel listesi geçmiş günlerde yok** (yalnız H6). Gözlem amaçlıdır, tavsiye değildir.", "",
          f"- Getiri: %{m['getiri_pct']} · aynı günlerde BIST 100 eşit ağırlık: %{m['bist100_esit_pct']} · en büyük düşüş %{m['en_buyuk_dusus_pct']}",
-         f"- Alım {i['alim']}, kapanan {i['kapanan']} (kazanan {i['kazanan']}), kapanan işlem ort. %{i['ort_islem_getiri_pct']} · çıkış {i['cikis_nedeni']} · atlanan {i['atlanan']}",
+         f"- Alım {i['alim']}, kapanan {i['kapanan']} (kazanan {i['kazanan']}), kapanan işlem ort. %{i['ort_islem_getiri_pct']} "
+         f"(BIST 100 eşit ağırlığa göre fark ort. %{i['ort_fazla_pct']}) · çıkış {i['cikis_nedeni']} · atlanan {i['atlanan']}",
+         f"- Boş nakde 1 hafta repo faizi işlendi: toplam {o.get('faiz_tl', 0):,.0f} TL.",
          f"- Yeniden kurulan karar günü {o['karar_gunu']}; veri eksik sayılan {len(o['eksik_gunler'])} gün (\"eksik olmasaydı\" listesi kullanıldı)."]
     if o["karsilastirma"]:
         ay = sum(1 for x in o["karsilastirma"] if x["ayni"])
@@ -115,11 +119,11 @@ def main():
     kok = tempfile.mkdtemp()
     G.BASLANGIC_KARAR = min(lst) if lst else gunler[-1]
     d = G.calistir({g: seri[g] for g in gunler}, sektor, kok=kok, simdi=dt.datetime(2000, 1, 1, tzinfo=dt.timezone.utc),
-                   aday_oku=lambda g: lst.get(g))
+                   aday_oku=lambda g: lst.get(g), faiz_bul=G.repo_faizi(), uyelik=uyelik)
     isl, t = islem_ozeti(kok)
     o = {"uretim_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M"), "surum": G.SURUM, "karar_gunu": len(lst),
          "eksik_gunler": eksik, "metrik": metrik(d, seri, [x["gun"] for x in d["deger"]]), "islem": isl, "islemler": t,
-         "listeler": {g: v["arastir"] for g, v in lst.items()}, "karsilastirma": karsilastir(lst), "deger": d["deger"]}
+         "listeler": {g: v["arastir"] for g, v in lst.items()}, "faiz_tl": round(d.get("faiz_tl", 0.0), 0), "karsilastirma": karsilastir(lst), "deger": d["deger"]}
     os.makedirs(os.path.dirname(CIKTI), exist_ok=True)
     json.dump(o, open(f"{CIKTI}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     open(f"{CIKTI}.md", "w", encoding="utf-8").write(md(o))

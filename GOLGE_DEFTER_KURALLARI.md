@@ -4,6 +4,14 @@ Sanal para; gerçek emir yok. Gözlem amaçlıdır, tavsiye değildir. Altuğ 21
 
 Aday listesi KANIT YOK. İlk hafta performans hükmü değildir: 10 günlük çıkış kuralı yüzünden 26.12'ye kadar zaman çıkışı olmaz. İlk haftanın çıktısı uygulanabilirliktir: atlanan girişler, kayma, kural ihlali, iki defterin farkı.
 
+## Sürüm 1.1 — yalnız hesap düzeltmesi (21.12.2026, paket193; ilk işlemden önce)
+
+Geri test (21.12) boş nakdin faizsiz sayıldığını gösterdi; gerçekte nakit repo ya da para piyasası fonunda değerlenir. İki ekleme, ikisi de seçim, büyüklük, giriş ve çıkış kurallarını DEĞİŞTİRMEZ:
+1. **Nakit faizi:** boş nakde TCMB 1 hafta repo oranı işlenir (basit faiz, takvim günü / 365; oran o gün bilinen son karar, `data/tcmb_faiz_tablolari.json`; geri testte yıllık ortalama politika faizi). Vergi ve fon gideri düşülmez (iyimser).
+2. **Piyasaya göre fark:** her satışta aynı pencerede (giriş açılışı → çıkış fiyatı) o çeyreğin BIST 100 üyelerinin eşit ağırlıklı getirisi (`kiyas_pct`, maliyetsiz) ve `fazla_pct` = işlem net getirisi − kıyas yazılır. Seçimin değeri bu ölçüyle okunur.
+
+Büyüklük kuralı (%1 risk / mesafe) geri testte sermayenin ortalama yalnız %9'unu yatırdı. Bunu değiştirmek strateji değişikliğidir: ancak ayrı ön kayıtla, sürüm 1 ile paralel üçüncü bir gölge defter olarak ve yalnız ileriye dönük sınanır.
+
 ## İki defter, aynı başlangıç (1.000.000 TL sanal)
 
 | | KURAL | CLAUDE |

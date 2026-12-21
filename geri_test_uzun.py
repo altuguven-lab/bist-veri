@@ -104,7 +104,26 @@ def ozet(d, kok, bm):
             "ort_islem_getiri_pct": round(float(np.mean([x["getiri_pct"] for x in sat])), 3) if sat else None,
             "medyan_islem_getiri_pct": round(float(np.median([x["getiri_pct"] for x in sat])), 3) if sat else None,
             "cikis": {n: sum(1 for x in sat if x["neden"] == n) for n in ("ZAMAN", "IPTAL")}, "atlanan": atl,
+            "faiz_tl": round(d.get("faiz_tl", 0.0), 0), **fazla_ozet(sat),
             "ort_pozisyon": round(float(poz.mean()), 2), "ort_yatirim_orani_pct": round(float((1 - nakit / s).mean()) * 100, 1)}
+
+
+def fazla_ozet(sat):
+    """paket193: islem getirisi (net) - ayni pencerede BIST 100 esit agirlik (maliyetsiz). t: islemler bagimsiz sayilarak (ortusen
+    pencereler yuzunden IYIMSER), ayrica ayni karar gunu kumelenmis t."""
+    x = [s["fazla_pct"] for s in sat if s.get("fazla_pct") is not None]
+    if len(x) < 10:
+        return {"fazla_n": len(x)}
+    a = np.asarray(x)
+    kume = {}
+    for s in sat:
+        if s.get("fazla_pct") is not None:
+            kume.setdefault(s["karar_gun"][:7], []).append(s["fazla_pct"])
+    km = np.array([np.mean(v) for v in kume.values()])
+    return {"fazla_n": len(x), "ort_fazla_pct": round(float(a.mean()), 3), "medyan_fazla_pct": round(float(np.median(a)), 3),
+            "fazla_pozitif_pct": round(float((a > 0).mean()) * 100, 1),
+            "fazla_t_bagimsiz": round(float(a.mean() / (a.std(ddof=1) / np.sqrt(len(a)))), 2),
+            "fazla_t_aylik_kume": round(float(km.mean() / (km.std(ddof=1) / np.sqrt(len(km)))), 2) if len(km) > 5 else None}
 
 
 def kos(C, O, uyelik, sektor, faiz, hata=None):
@@ -115,7 +134,8 @@ def kos(C, O, uyelik, sektor, faiz, hata=None):
         bm = kiyas(seri, uyelik)
         kok = tempfile.mkdtemp()
         G.BASLANGIC_KARAR = min(lst) if lst else list(seri)[-1]
-        d = G.calistir(seri, sektor, kok=kok, simdi=dt.datetime(2000, 1, 1, tzinfo=dt.timezone.utc), aday_oku=lambda g: lst.get(g))
+        d = G.calistir(seri, sektor, kok=kok, simdi=dt.datetime(2000, 1, 1, tzinfo=dt.timezone.utc), aday_oku=lambda g: lst.get(g),
+                       faiz_bul=lambda g: faiz.get(int(g[:4])), uyelik=uyelik)
         sonuc[ad] = {"ozet": ozet(d, kok, {g: v for g, v in bm.items() if g >= G.BASLANGIC_KARAR}),
                      "yillik": yillik(d["deger"], bm, faiz), "egri": [[x["gun"], x["ozsermaye"]] for x in d["deger"][::5]]}
     return sonuc
@@ -131,7 +151,11 @@ def md(o):
               f"- {z['bas']} – {z['son']}: toplam %{z['toplam_getiri_pct']} · yıllık bileşik %{z['yillik_bilesik_pct']} "
               f"(BIST 100 eşit ağırlık %{z['bist100_esit_yillik_bilesik_pct']}) · en büyük düşüş %{z['en_buyuk_dusus_pct']}",
               f"- İşlem {z['islem']} · kazanan %{z['kazanan_orani_pct']} · ort. %{z['ort_islem_getiri_pct']} · medyan %{z['medyan_islem_getiri_pct']} · "
-              f"çıkış {z['cikis']} · atlanan {z['atlanan']} · ort. pozisyon {z['ort_pozisyon']} · ort. yatırım oranı %{z['ort_yatirim_orani_pct']}", "",
+              f"çıkış {z['cikis']} · atlanan {z['atlanan']} · ort. pozisyon {z['ort_pozisyon']} · ort. yatırım oranı %{z['ort_yatirim_orani_pct']}",
+              f"- Nakit faizi toplam {z.get('faiz_tl', 0):,.0f} TL (yıllık ortalama politika faizi; boş nakde)",
+              f"- **Piyasaya göre fark** (işlem net getirisi − aynı pencerede BIST 100 eşit ağırlık): ort. %{z.get('ort_fazla_pct')} · medyan "
+              f"%{z.get('medyan_fazla_pct')} · pozitif %{z.get('fazla_pozitif_pct')} · t (bağımsız, iyimser) {z.get('fazla_t_bagimsiz')} · "
+              f"t (aylık küme) {z.get('fazla_t_aylik_kume')} · n {z.get('fazla_n')}", "",
               "| Yıl | Defter | BIST 100 eşit | Politika faizi (ort.) | Hedef: faiz + 20 |", "|---|---|---|---|---|"]
         for y in s["yillik"]:
             L.append(f"| {y['yil']} | %{y['getiri_pct']} | %{y['bist100_esit_pct']} | %{y['faiz_pct']} | %{y['hedef_faiz_arti20_pct']} |")
