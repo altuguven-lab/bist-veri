@@ -4,6 +4,7 @@ name: BIST100 Uyelik Geri
 on:
   schedule:
     - cron: "17 5 * * 1"     # Pazartesi 08:17 TR: yeni ceyrek agirlik dosyasi / duyuru gelmisse config yenilenir
+    - cron: "17 5 1-7 1,4,7,10 *"   # 21.12 paket194: ceyregin ilk haftasi her gun (yeni donem listesi ilk islem gununden once)
   workflow_dispatch:
 permissions:
   contents: write
