@@ -1,0 +1,24 @@
+# Geri test — yakın dönem, yaklaşık tam kural (bilgi; KANIT DEĞİLDİR)
+
+Üretim 2026-12-21T12:42 UTC · GOLGE_DEFTER_KURALLARI surum 1 (21.12.2026, paket191) · dönem 2026-11-25 – 2026-12-18 (18 gün) · başlangıç 1.000.000 TL sanal. Aday listesi o günün verisiyle yeniden kuruldu; **P3 temel listesi geçmiş günlerde yok** (yalnız H6). Gözlem amaçlıdır, tavsiye değildir.
+
+- Getiri: %0.86 · aynı günlerde BIST 100 eşit ağırlık: %-3.92 · en büyük düşüş %-1.96
+- Alım 7, kapanan 4 (kazanan 0), kapanan işlem ort. %-2.91 · çıkış {'ZAMAN': 3, 'IPTAL': 1} · atlanan {}
+- Yeniden kurulan karar günü 18; veri eksik sayılan 9 gün ("eksik olmasaydı" listesi kullanıldı).
+- Tutarlılık: gerçek aday kaydı olan 7 günün 7'inde yeniden kurulan liste aynı.
+
+## İşlemler
+
+- 2026-11-26 AL THYAO adet=111 fiyat=313.6567 bosluk_pct=0.64
+- 2026-11-26 AL GARAN adet=705 fiyat=139.6698 bosluk_pct=1.23
+- 2026-11-26 AL TCKRC adet=934 fiyat=116.4163 bosluk_pct=0.95
+- 2026-12-09 SAT THYAO neden=ZAMAN adet=111 fiyat=309.3453 getiri_pct=-1.473
+- 2026-12-09 SAT GARAN neden=ZAMAN adet=705 fiyat=136.2319 getiri_pct=-2.559
+- 2026-12-09 SAT TCKRC neden=ZAMAN adet=934 fiyat=112.887 getiri_pct=-3.129
+- 2026-12-10 AL CCOLA adet=2974 fiyat=76.8267 bosluk_pct=-0.07
+- 2026-12-10 AL GUBRF adet=633 fiyat=279.1395 bosluk_pct=-1.06
+- 2026-12-10 AL ALARK adet=2118 fiyat=103.5034 bosluk_pct=-0.39
+- 2026-12-16 SAT GUBRF neden=IPTAL adet=633 fiyat=266.8665 getiri_pct=-4.492
+- 2026-12-17 AL THYAO adet=513 fiyat=327.6637 bosluk_pct=-0.08
+
+Sınır: ~1 aylık dönem, tek piyasa rejimi; kayma ve komisyon varsayım. Sonuç kural ayarı için kullanılmaz.
