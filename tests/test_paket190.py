@@ -69,8 +69,10 @@ def test_kayit_degismez_ve_hukum_onaysiz(tmp_path):
     assert set(h) == set(G.KOLLAR) and h["KAPSAM"]["hukum"] == "KOL_LEHINE" and G.ESIK == 2.24
 
 
-def test_on_kayit_taslak():
-    from arastirma_defteri import durum_onay_tarihi
-    assert durum_onay_tarihi("ON_KAYIT_ADAY_KAPSAM.md") is None
+def test_on_kayit_durum_satiri():
+    """Onay yalniz Durum satiriyla (TASLAK ya da ONAYLANDI GG.AA.YYYY); onaydan sonra da test gecer (paket190b)."""
+    import re
+    ilk = open("ON_KAYIT_ADAY_KAPSAM.md", encoding="utf-8").read().splitlines()[2]
+    assert re.match(r"\*\*Durum: (TASLAK|ONAYLANDI) \d{2}\.\d{2}\.\d{4}\*\*", ilk)
     t = open("config/arastirma_aileleri.yaml", encoding="utf-8").read()
     assert "ADAY_KAPSAM" in t and "ON_KAYIT_ADAY_KAPSAM.md" in t
