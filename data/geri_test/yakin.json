@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2026-12-21T12:45",
- "surum": "GOLGE_DEFTER_KURALLARI surum 1 (21.12.2026, paket191)",
+ "uretim_utc": "2026-12-21T12:54",
+ "surum": "GOLGE_DEFTER_KURALLARI surum 1.1 (21.12.2026, paket191; paket193 hesap duzeltmesi: nakit faizi, piyasaya gore fark)",
  "karar_gunu": 18,
  "eksik_gunler": {
   "2026-11-25": "P3 secimi seanstan sonra uretilmis (2026-12-08)",
@@ -17,14 +17,15 @@
   "gun": 18,
   "bas": "2026-11-25",
   "son": "2026-12-18",
-  "getiri_pct": 0.86,
+  "getiri_pct": 2.37,
   "bist100_esit_pct": -3.92,
-  "en_buyuk_dusus_pct": -1.96,
-  "gunluk_oynaklik_pct": 0.633
+  "en_buyuk_dusus_pct": -1.34,
+  "gunluk_oynaklik_pct": 0.629
  },
  "islem": {
   "alim": 7,
   "kapanan": 4,
+  "ort_fazla_pct": -1.77,
   "kazanan": 0,
   "ort_islem_getiri_pct": -2.91,
   "cikis_nedeni": {
@@ -81,6 +82,8 @@
    "komisyon": 17.17,
    "kar_tl": -513.16,
    "getiri_pct": -1.473,
+   "kiyas_pct": -1.867,
+   "fazla_pct": 0.394,
    "giris_gun": "2026-11-26",
    "karar_gun": "2026-11-25"
   },
@@ -95,6 +98,8 @@
    "komisyon": 48.02,
    "kar_tl": -2521.01,
    "getiri_pct": -2.559,
+   "kiyas_pct": -1.867,
+   "fazla_pct": -0.692,
    "giris_gun": "2026-11-26",
    "karar_gun": "2026-11-25"
   },
@@ -109,6 +114,8 @@
    "komisyon": 52.72,
    "kar_tl": -3403.45,
    "getiri_pct": -3.129,
+   "kiyas_pct": -1.867,
+   "fazla_pct": -1.261,
    "giris_gun": "2026-11-26",
    "karar_gun": "2026-11-25"
   },
@@ -116,10 +123,10 @@
    "gun": "2026-12-10",
    "tur": "AL",
    "kod": "CCOLA",
-   "adet": 2974,
+   "adet": 3006,
    "acilis": 76.75,
    "fiyat": 76.8267,
-   "komisyon": 114.24,
+   "komisyon": 115.47,
    "bosluk_pct": -0.07,
    "karar_gun": "2026-12-09",
    "iptal": 73.6
@@ -128,10 +135,10 @@
    "gun": "2026-12-10",
    "tur": "AL",
    "kod": "GUBRF",
-   "adet": 633,
+   "adet": 640,
    "acilis": 279.0,
    "fiyat": 279.1395,
-   "komisyon": 88.35,
+   "komisyon": 89.32,
    "bosluk_pct": -1.06,
    "karar_gun": "2026-12-09",
    "iptal": 267.0
@@ -140,10 +147,10 @@
    "gun": "2026-12-10",
    "tur": "AL",
    "kod": "ALARK",
-   "adet": 2118,
+   "adet": 2141,
    "acilis": 103.4,
    "fiyat": 103.5034,
-   "komisyon": 109.61,
+   "komisyon": 110.8,
    "bosluk_pct": -0.39,
    "karar_gun": "2026-12-09",
    "iptal": 99.3
@@ -160,12 +167,14 @@
    "tur": "SAT",
    "neden": "IPTAL",
    "kod": "GUBRF",
-   "adet": 633,
+   "adet": 640,
    "fiyat_ham": 267.0,
    "fiyat": 266.8665,
-   "komisyon": 84.46,
-   "kar_tl": -7941.62,
+   "komisyon": 85.4,
+   "kar_tl": -8029.44,
    "getiri_pct": -4.492,
+   "kiyas_pct": 1.036,
+   "fazla_pct": -5.529,
    "giris_gun": "2026-12-10",
    "karar_gun": "2026-12-09"
   },
@@ -173,10 +182,10 @@
    "gun": "2026-12-17",
    "tur": "AL",
    "kod": "THYAO",
-   "adet": 513,
+   "adet": 520,
    "acilis": 327.5,
    "fiyat": 327.6637,
-   "komisyon": 84.05,
+   "komisyon": 85.19,
    "bosluk_pct": -0.08,
    "karar_gun": "2026-12-16",
    "iptal": 309.5
@@ -274,6 +283,7 @@
    "CCOLA"
   ]
  },
+ "faiz_tl": 14888.0,
  "karsilastirma": [
   {
    "gun": "2026-12-10",
@@ -380,126 +390,162 @@
    "ozsermaye": 1000000.0,
    "nakit": 1000000.0,
    "pozisyon": 0,
-   "getiri_pct": 0.0
+   "getiri_pct": 0.0,
+   "faiz_tl": 0.0,
+   "repo_pct": 36.0
   },
   {
    "gun": "2026-11-26",
-   "ozsermaye": 1006364.81,
-   "nakit": 757863.06,
+   "ozsermaye": 1007351.11,
+   "nakit": 758849.36,
    "pozisyon": 3,
-   "getiri_pct": 0.636
+   "getiri_pct": 0.735,
+   "faiz_tl": 986.3,
+   "repo_pct": 36.0
   },
   {
    "gun": "2026-11-27",
-   "ozsermaye": 1003278.36,
-   "nakit": 757863.06,
+   "ozsermaye": 1005013.12,
+   "nakit": 759597.82,
    "pozisyon": 3,
-   "getiri_pct": 0.328
+   "getiri_pct": 0.501,
+   "faiz_tl": 1734.76,
+   "repo_pct": 36.0
   },
   {
    "gun": "2026-11-30",
-   "ozsermaye": 1002590.36,
-   "nakit": 757863.06,
+   "ozsermaye": 1006572.69,
+   "nakit": 761845.39,
    "pozisyon": 3,
-   "getiri_pct": 0.259
+   "getiri_pct": 0.657,
+   "faiz_tl": 3982.33,
+   "repo_pct": 36.0
   },
   {
    "gun": "2026-12-01",
-   "ozsermaye": 1003896.61,
-   "nakit": 757863.06,
+   "ozsermaye": 1008630.35,
+   "nakit": 762596.8,
    "pozisyon": 3,
-   "getiri_pct": 0.39
+   "getiri_pct": 0.863,
+   "faiz_tl": 4733.74,
+   "repo_pct": 36.0
   },
   {
    "gun": "2026-12-02",
-   "ozsermaye": 1001396.21,
-   "nakit": 757863.06,
+   "ozsermaye": 1006882.1,
+   "nakit": 763348.95,
    "pozisyon": 3,
-   "getiri_pct": 0.14
+   "getiri_pct": 0.688,
+   "faiz_tl": 5485.89,
+   "repo_pct": 36.0
   },
   {
    "gun": "2026-12-03",
-   "ozsermaye": 1000502.86,
-   "nakit": 757863.06,
+   "ozsermaye": 1006741.64,
+   "nakit": 764101.84,
    "pozisyon": 3,
-   "getiri_pct": 0.05
+   "getiri_pct": 0.674,
+   "faiz_tl": 6238.78,
+   "repo_pct": 36.0
   },
   {
    "gun": "2026-12-04",
-   "ozsermaye": 1004906.31,
-   "nakit": 757863.06,
+   "ozsermaye": 1011898.73,
+   "nakit": 764855.48,
    "pozisyon": 3,
-   "getiri_pct": 0.491
+   "getiri_pct": 1.19,
+   "faiz_tl": 6992.42,
+   "repo_pct": 36.0
   },
   {
    "gun": "2026-12-07",
-   "ozsermaye": 996207.26,
-   "nakit": 757863.06,
+   "ozsermaye": 1005462.81,
+   "nakit": 767118.61,
    "pozisyon": 3,
-   "getiri_pct": -0.379
+   "getiri_pct": 0.546,
+   "faiz_tl": 9255.55,
+   "repo_pct": 36.0
   },
   {
    "gun": "2026-12-08",
-   "ozsermaye": 994395.21,
-   "nakit": 757863.06,
+   "ozsermaye": 1004407.37,
+   "nakit": 767875.22,
    "pozisyon": 3,
-   "getiri_pct": -0.56
+   "getiri_pct": 0.441,
+   "faiz_tl": 10012.16,
+   "repo_pct": 36.0
   },
   {
    "gun": "2026-12-09",
-   "ozsermaye": 993562.39,
-   "nakit": 993562.39,
+   "ozsermaye": 1004331.91,
+   "nakit": 1004331.91,
    "pozisyon": 0,
-   "getiri_pct": -0.644
+   "getiri_pct": 0.433,
+   "faiz_tl": 10769.52,
+   "repo_pct": 36.0
   },
   {
    "gun": "2026-12-10",
-   "ozsermaye": 1000434.43,
-   "nakit": 368851.93,
+   "ozsermaye": 1012268.91,
+   "nakit": 373815.61,
    "pozisyon": 3,
-   "getiri_pct": 0.043
+   "getiri_pct": 1.227,
+   "faiz_tl": 11760.09,
+   "repo_pct": 36.0
   },
   {
    "gun": "2026-12-11",
-   "ozsermaye": 986663.83,
-   "nakit": 368851.93,
+   "ozsermaye": 998717.41,
+   "nakit": 374184.31,
    "pozisyon": 3,
-   "getiri_pct": -1.334
+   "getiri_pct": -0.128,
+   "faiz_tl": 12128.79,
+   "repo_pct": 36.0
   },
   {
    "gun": "2026-12-14",
-   "ozsermaye": 997260.83,
-   "nakit": 368851.93,
+   "ozsermaye": 1010534.68,
+   "nakit": 375291.48,
    "pozisyon": 3,
-   "getiri_pct": -0.274
+   "getiri_pct": 1.053,
+   "faiz_tl": 13235.96,
+   "repo_pct": 36.0
   },
   {
    "gun": "2026-12-15",
-   "ozsermaye": 994313.53,
-   "nakit": 368851.93,
+   "ozsermaye": 1007925.43,
+   "nakit": 375661.63,
    "pozisyon": 3,
-   "getiri_pct": -0.569
+   "getiri_pct": 0.793,
+   "faiz_tl": 13606.11,
+   "repo_pct": 36.0
   },
   {
    "gun": "2026-12-16",
-   "ozsermaye": 991285.06,
-   "nakit": 537693.96,
+   "ozsermaye": 1005234.61,
+   "nakit": 546741.31,
    "pozisyon": 2,
-   "getiri_pct": -0.871
+   "getiri_pct": 0.523,
+   "faiz_tl": 13976.63,
+   "repo_pct": 36.0
   },
   {
    "gun": "2026-12-17",
-   "ozsermaye": 1001497.01,
-   "nakit": 369518.41,
+   "ozsermaye": 1016101.02,
+   "nakit": 376810.22,
    "pozisyon": 3,
-   "getiri_pct": 0.15
+   "getiri_pct": 1.61,
+   "faiz_tl": 14515.88,
+   "repo_pct": 36.0
   },
   {
    "gun": "2026-12-18",
-   "ozsermaye": 1008645.96,
-   "nakit": 369518.41,
+   "ozsermaye": 1023708.87,
+   "nakit": 377181.87,
    "pozisyon": 3,
-   "getiri_pct": 0.865
+   "getiri_pct": 2.371,
+   "faiz_tl": 14887.53,
+   "repo_pct": 36.0
   }
  ]
 }
