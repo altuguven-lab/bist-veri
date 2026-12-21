@@ -1,14 +1,14 @@
 {
-  "guncelleme_zamani_utc": "2026-12-21T06:45:26.907323+00:00",
+  "guncelleme_zamani_utc": "2026-12-21T08:45:43.538008+00:00",
   "kaynak_sayisi": 46,
-  "yeni_haber": 21,
+  "yeni_haber": 53,
   "kaynak_sagligi": {
     "KAP": 0,
     "TCMB": 0,
     "Reuters": 0,
     "BloombergHT": 50,
     "AA Ekonomi": 30,
-    "Dunya": 0,
+    "Dunya": 25,
     "Foreks": 0,
     "Haberturk Ekonomi": 30,
     "TRT Haber Ekonomi": 60,
@@ -51,7 +51,6 @@
     "GN:TCELL": 0
   },
   "robots_engelli": [
-    "Dunya",
     "Foreks",
     "GN:AEFES",
     "GN:AKBNK",
@@ -125,10 +124,10 @@
       "robots": "IZINLI"
     },
     "Dunya": {
-      "ham": 0,
-      "suzulen": 0,
-      "hata": "ROBOTS_YASAK: robots.txt bu yolu yasakliyor",
-      "robots": "YASAK/OKUNAMADI - istek atilmadi"
+      "ham": 25,
+      "suzulen": 9,
+      "hata": null,
+      "robots": "IZINLI"
     },
     "Foreks": {
       "ham": 0,
@@ -150,7 +149,7 @@
     },
     "TRT Haber Dunya": {
       "ham": 60,
-      "suzulen": 2,
+      "suzulen": 3,
       "hata": null,
       "robots": "IZINLI"
     },
@@ -373,6 +372,483 @@
   },
   "toplam_haber": 100,
   "haberler": [
+    {
+      "zaman_utc": "2026-12-21T08:45:34.560238+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 08:06:30 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Fitch ve S&P'den Türkiye için 2027 öngörüleri",
+      "link": "https://www.bloomberght.com/fitch-ve-s-p-den-turkiye-icin-2027-ongoruleri-3798360",
+      "puan": 4,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:34.561280+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 07:00:01 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Altın fiyatları: 21 Aralık 2026 Pazartesi gram altın ne kadar oldu? Çeyrek altın kaç TL'den satılıyor?",
+      "link": "https://www.bloomberght.com/altin-fiyatlari-21-aralik-2026-pazartesi-gram-altin-ne-kadar-oldu-ceyrek-altin-kac-tlden-satiliyor-pkh1-3798346",
+      "puan": 4,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:34.562145+00:00",
+      "yayin_zamani": "Sun, 20 Dec 2026 08:56:09 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Pezeşkiyan'dan petrol için alternatif rota çıkışı",
+      "link": "https://www.bloomberght.com/pezeskiyan-dan-petrol-icin-alternatif-rota-cikisi-3798324",
+      "puan": 4,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:38.728790+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 11:21:00 +0300",
+      "kaynak": "Dunya",
+      "baslik": "Rekabet Kurumu'ndan 23 milyar liralık ceza: 2027'de beş sektör mercek altında olacak",
+      "link": "https://www.dunya.com/ekonomi/rekabet-kurumundan-23-milyar-liralik-ceza-2027de-bes-sektor-mercek-altinda-olacak-haberi-851711",
+      "puan": 3,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:38.728906+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 11:07:00 +0300",
+      "kaynak": "Dunya",
+      "baslik": "S&P ve Fitch'ten Türkiye için 2027 tahminleri: Faizde aynı rakamı işaret ettiler",
+      "link": "https://www.dunya.com/ekonomi/sp-ve-fitchten-turkiye-icin-2027-tahminleri-faizde-ayni-rakami-isaret-ettiler-haberi-851712",
+      "puan": 3,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:38.728999+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 11:04:00 +0300",
+      "kaynak": "Dunya",
+      "baslik": "Altın ve gümüş yeniden yükselişe geçti: Çarşamba günü kritik",
+      "link": "https://www.dunya.com/finans/altin/altin-ve-gumus-yeniden-yukselise-gecti-carsamba-gunu-kritik-haberi-851710",
+      "puan": 3,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:38.729271+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 10:36:00 +0300",
+      "kaynak": "Dunya",
+      "baslik": "Petrol fiyatlarında arz endişesi: Brent 88 dolara yaklaştı",
+      "link": "https://www.dunya.com/enerji/petrol-fiyatlarinda-arz-endisesi-brent-88-dolara-yaklasti-haberi-851705",
+      "puan": 3,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:38.729704+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 10:03:00 +0300",
+      "kaynak": "Dunya",
+      "baslik": "TCMB açıkladı: İmalat sanayinde kapasite kullanımı azaldı",
+      "link": "https://www.dunya.com/ekonomi/tcmb-acikladi-imalat-sanayinde-kapasite-kullanimi-azaldi-haberi-851702",
+      "puan": 3,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:38.730219+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 09:36:00 +0300",
+      "kaynak": "Dunya",
+      "baslik": "Dev bankalardan 2027 petrol tahmini: 80 dolara gerileyebilir",
+      "link": "https://www.dunya.com/finans/haberler/dev-bankalardan-2027-petrol-tahmini-80-dolara-gerileyebilir-haberi-851698",
+      "puan": 3,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:38.730396+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 09:27:00 +0300",
+      "kaynak": "Dunya",
+      "baslik": "Çin'de faiz oranları aralık ayında da değişmedi",
+      "link": "https://www.dunya.com/dunya/cinde-faiz-oranlari-aralik-ayinda-da-degismedi-haberi-851693",
+      "puan": 3,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:38.730703+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 09:01:00 +0300",
+      "kaynak": "Dunya",
+      "baslik": "Küresel piyasalar Noel haftasına yükselişle başladı: Gözler ABD'nin kritik enflasyon verisinde",
+      "link": "https://www.dunya.com/ekonomi/kuresel-piyasalar-noel-haftasina-yukselisle-basladi-gozler-abdnin-kritik-enflasyon-verisinde-haberi-851692",
+      "puan": 3,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:38.730892+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 08:42:00 +0300",
+      "kaynak": "Dunya",
+      "baslik": "TMSF'den tekstil sektöründe yeni ihale: Teklifler 5 Ocak'a kadar alınacak",
+      "link": "https://www.dunya.com/ekonomi/tmsfden-tekstil-sektorunde-yeni-ihale-teklifler-5-ocaka-kadar-alinacak-haberi-851687",
+      "puan": 3,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:34.560127+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 08:19:50 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Pirinç fiyatları 18 yılın zirvesinde",
+      "link": "https://www.bloomberght.com/pirinc-fiyatlari-18-yilin-zirvesinde-3798361",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:34.560331+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 07:37:06 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Microsoft CEO'sundan yapay zeka destekli siber saldırı uyarısı",
+      "link": "https://www.bloomberght.com/microsoft-ceosundan-yapay-zeka-destekli-siber-saldiri-uyarisi-3798357",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:34.560409+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 07:22:38 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Yurt dışı ÜFE aylık bazda geriledi",
+      "link": "https://www.bloomberght.com/yurt-disi-ufe-aylik-bazda-geriledi-3798356",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:34.560498+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 07:08:21 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Reel sektör güveni salgından bu yana en düşük seviyede",
+      "link": "https://www.bloomberght.com/reel-sektor-guveni-salgindan-bu-yana-en-dusuk-seviyede-3798355",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:34.560587+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 07:01:15 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Tüketici güveni Aralık'ta geriledi",
+      "link": "https://www.bloomberght.com/tuketici-guveni-aralikta-geriledi-3798350",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:34.560678+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 06:48:30 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "2026'nın en çok kazandıran borsası, euroya geçişten destek buldu",
+      "link": "https://www.bloomberght.com/2026-nin-en-cok-kazandiran-borsasi-euro-ya-gecisten-destek-buldu-3798344",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:34.560766+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 06:43:36 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "OpenAI, \"düğün\" yapan deneysel yapay zeka modelini durdurdu",
+      "link": "https://www.bloomberght.com/openai-dugun-yapan-deneysel-yapay-zeka-modelini-durdurdu-3798343",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:34.561542+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 07:38:36 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Made in EU mu, Made with Türkiye mi?",
+      "link": "https://www.bloomberght.com/yorum/dr-ali-cinar/3798358-made-in-eu-mu-made-with-turkiye-mi",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:34.561976+00:00",
+      "yayin_zamani": "Sun, 20 Dec 2026 10:18:09 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Wall Street'in büyük hayal kırıklığı: Çin hisseleri",
+      "link": "https://www.bloomberght.com/wall-street-in-buyuk-hayal-kirikligi-cin-hisseleri-3798326",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:34.562063+00:00",
+      "yayin_zamani": "Sun, 20 Dec 2026 09:21:41 GMT",
+      "kaynak": "BloombergHT",
+      "baslik": "Otomotiv sektöründen 'Made in Europe' için koordinasyon mesajı",
+      "link": "https://www.bloomberght.com/otomotiv-sektorunden-made-in-europe-icin-koordinasyon-mesaji-3798325",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:38.025576+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 11:40:50 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "TÜİK, 2025 yılına ilişkin \"Türkiye Gençlik Endeksi\" sonuçlarını yarın yayımlayacak",
+      "link": "https://www.aa.com.tr/tr/ekonomi/tuik-2025-yilina-iliskin-turkiye-genclik-endeksi-sonuclarini-yarin-yayimlayacak/4165691",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:38.025687+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 11:27:03 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Karmod 2027'de ihracat pazarlarını genişletmeye ve üretimde dijital dönüşüme odaklanacak",
+      "link": "https://www.aa.com.tr/tr/ekonomi/karmod-2027de-ihracat-pazarlarini-genisletmeye-ve-uretimde-dijital-donusume-odaklanacak/4165672",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:38.025793+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 11:21:11 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Uluslararası kredi derecelendirme kuruluşları Türkiye ekonomisi için 2027 öngörülerini açıkladı",
+      "link": "https://www.aa.com.tr/tr/ekonomi/uluslararasi-kredi-derecelendirme-kuruluslari-turkiye-ekonomisi-icin-2027-ongorulerini-acikladi/4165661",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:38.025886+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 11:18:33 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Sürat Kargo 2026'yı yaklaşık 120 milyon gönderiyle tamamlamayı hedefliyor",
+      "link": "https://www.aa.com.tr/tr/ekonomi/surat-kargo-2026yi-yaklasik-120-milyon-gonderiyle-tamamlamayi-hedefliyor/4165656",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:38.025982+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 11:13:00 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "İstanbul'da kentsel dönüşüm süreci peyzaj sektörünün pazar alanını genişletiyor",
+      "link": "https://www.aa.com.tr/tr/ekonomi/istanbulda-kentsel-donusum-sureci-peyzaj-sektorunun-pazar-alanini-genisletiyor/4165650",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:38.026075+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 11:03:58 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Rekabet Kurumu, radarına takılan ihlallere bu yıl 23 milyar lira ceza kesti",
+      "link": "https://www.aa.com.tr/tr/ekonomi/rekabet-kurumu-radarina-takilan-ihlallere-bu-yil-23-milyar-lira-ceza-kesti/4165627",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:38.026177+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 11:02:39 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "İhtiyaç sahibi çocuklar için bu yıl 24,1 milyar lira Sosyal ve Ekonomik Destek ödemesi yapıldı",
+      "link": "https://www.aa.com.tr/tr/ekonomi/ihtiyac-sahibi-cocuklar-icin-bu-yil-24-1-milyar-lira-sosyal-ve-ekonomik-destek-odemesi-yapildi/4165620",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:38.026266+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 10:29:06 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "TÜBİTAK'ın araştırmacı ve öğrencilere sunduğu burs miktarları artırıldı",
+      "link": "https://www.aa.com.tr/tr/ekonomi/tubitakin-arastirmaci-ve-ogrencilere-sundugu-burs-miktarlari-artirildi/4165585",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:38.026351+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 10:27:45 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "İmalat sanayisinde kapasite kullanım oranı aralıkta 73,4 oldu",
+      "link": "https://www.aa.com.tr/tr/ekonomi/imalat-sanayisinde-kapasite-kullanim-orani-aralikta-73-4-oldu/4165583",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:38.026435+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 10:22:16 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "TCDD İşletmesi Genel Müdürlüğü 77 işçi istihdam edecek",
+      "link": "https://www.aa.com.tr/tr/ekonomi/tcdd-isletmesi-genel-mudurlugu-77-isci-istihdam-edecek/4165575",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:38.026522+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 09:59:23 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Borsa haftaya yükselişle başladı",
+      "link": "https://www.aa.com.tr/tr/ekonomi/borsa-haftaya-yukselisle-basladi/4165553",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:38.027003+00:00",
+      "yayin_zamani": "Sun, 20 Dec 2026 14:48:54 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Ankara-Eskişehir YHT Hattı'na ekolojik köprü kuruldu",
+      "link": "https://www.aa.com.tr/tr/ekonomi/ankara-eskisehir-yht-hattina-ekolojik-kopru-kuruldu/4165115",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:38.027098+00:00",
+      "yayin_zamani": "Sun, 20 Dec 2026 12:47:43 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Güneydoğu Anadolu'nun hububat ihracatı 11 ayda 3,3 milyar dolara ulaştı",
+      "link": "https://www.aa.com.tr/tr/ekonomi/guneydogu-anadolunun-hububat-ihracati-11-ayda-3-3-milyar-dolara-ulasti/4165033",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:38.027189+00:00",
+      "yayin_zamani": "Sun, 20 Dec 2026 12:21:53 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Zeytinyağı sektörü tarihi rekolte öncesi ihracat ve depolamaya odaklandı",
+      "link": "https://www.aa.com.tr/tr/ekonomi/zeytinyagi-sektoru-tarihi-rekolte-oncesi-ihracat-ve-depolamaya-odaklandi/4165018",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:38.027282+00:00",
+      "yayin_zamani": "Sun, 20 Dec 2026 11:46:47 +0300",
+      "kaynak": "AA Ekonomi",
+      "baslik": "Avrasya Tüneli'nden ülke ekonomisine 10 yılda 3,1 milyar dolarlık katkı",
+      "link": "https://www.aa.com.tr/tr/ekonomi/avrasya-tunelinden-ulke-ekonomisine-10-yilda-3-1-milyar-dolarlik-katki/4164999",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:40.068039+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 07:51:42 GMT",
+      "kaynak": "Haberturk Ekonomi",
+      "baslik": "Tüketici güveni aralıkta geriledi",
+      "link": "https://www.haberturk.com/ekonomi/tuketici-guven-endeksi-aralikta-85-6-oldu-3936583",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:40.068120+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 07:41:35 GMT",
+      "kaynak": "Haberturk Ekonomi",
+      "baslik": "Çaydan ete, pekmezden yağa uygunsuzluk",
+      "link": "https://www.haberturk.com/ekonomi/bakanlik-gida-hilelerini-ifsa-etti-caydan-ete-pekmezden-yaga-uygunsuzluk-3936578",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:40.068203+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 07:18:36 GMT",
+      "kaynak": "Haberturk Ekonomi",
+      "baslik": "Yapay zeka ajanları işi erteledi, düğün yaptı",
+      "link": "https://www.haberturk.com/ekonomi/openai-kendi-aralarinda-sanal-dugun-duzenleyen-yapay-zeka-ajanlarinin-faaliyetlerini-durdurdu-3936570",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:40.068282+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 06:50:40 GMT",
+      "kaynak": "Haberturk Ekonomi",
+      "baslik": "TMSF, tekstil devinin makinelerini satıyor",
+      "link": "https://www.haberturk.com/ekonomi/tmsf-gucbirligi-tekstil-makineleri-ticari-ve-iktisadi-butunlugu-nu-satisa-cikardi-3936552",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:40.069664+00:00",
+      "yayin_zamani": "Sat, 19 Dec 2026 15:13:22 GMT",
+      "kaynak": "Haberturk Ekonomi",
+      "baslik": "Barceló'dan Türkiye'de beşinci otel",
+      "link": "https://www.haberturk.com/ekonomi/barcel-hotel-group-turkiyedeki-besinci-otelini-hizmete-sundu-3936293",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:40.069818+00:00",
+      "yayin_zamani": "Sat, 19 Dec 2026 13:52:13 GMT",
+      "kaynak": "Haberturk Ekonomi",
+      "baslik": "TÜSİAD Başkanı Diren'den AB'ye Made in EU çağrısı",
+      "link": "https://www.haberturk.com/ekonomi/tusiad-baskani-diren-den-ab-ye-turkiye-yi-made-in-eu-yaklasimina-dahil-etme-cagrisi-3936273",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:42.023176+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 11:31:00 +0300",
+      "kaynak": "TRT Haber Ekonomi",
+      "baslik": "Rekabet Kurumu ihlallere 23 milyar lira ceza kesti",
+      "link": "https://www.trthaber.com/haber/ekonomi/rekabet-kurumu-ihlallere-23-milyar-lira-ceza-kesti-967310.html",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:42.023292+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 11:28:00 +0300",
+      "kaynak": "TRT Haber Ekonomi",
+      "baslik": "İhtiyaç sahibi çocuklar için 24,1 milyar liralık Sosyal ve Ekonomik Destek ödemesi",
+      "link": "https://www.trthaber.com/haber/ekonomi/ihtiyac-sahibi-cocuklar-icin-241-milyar-liralik-sosyal-ve-ekonomik-destek-odemesi-967309.html",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:42.023382+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 11:29:00 +0300",
+      "kaynak": "TRT Haber Ekonomi",
+      "baslik": "Kozmetik ürünlerde her derde deva tanıtımına izin yok",
+      "link": "https://www.trthaber.com/haber/ekonomi/kozmetik-urunlerde-her-derde-deva-tanitimina-izin-yok-967308.html",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:42.023478+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 11:25:00 +0300",
+      "kaynak": "TRT Haber Ekonomi",
+      "baslik": "Aile ve Gençlik Fonu ile bu ay 1 milyar 42 milyon lira ödeme yapıldı",
+      "link": "https://www.trthaber.com/haber/ekonomi/aile-ve-genclik-fonu-ile-bu-ay-1-milyar-42-milyon-lira-odeme-yapildi-967306.html",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:42.023570+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 10:02:00 +0300",
+      "kaynak": "TRT Haber Ekonomi",
+      "baslik": "TMSF, bir şirketi satışa çıkardı",
+      "link": "https://www.trthaber.com/haber/ekonomi/tmsf-bir-sirketi-satisa-cikardi-967292.html",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:42.023665+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 09:47:00 +0300",
+      "kaynak": "TRT Haber Ekonomi",
+      "baslik": "Serbest bölgelerden yılın 11 ayında 12 milyar dolarlık ihracat",
+      "link": "https://www.trthaber.com/haber/ekonomi/serbest-bolgelerden-yilin-11-ayinda-12-milyar-dolarlik-ihracat-967288.html",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:42.024090+00:00",
+      "yayin_zamani": "Sat, 19 Dec 2026 17:43:00 +0300",
+      "kaynak": "TRT Haber Ekonomi",
+      "baslik": "Enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu",
+      "link": "https://www.trthaber.com/haber/ekonomi/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu-967179.html",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:42.025088+00:00",
+      "yayin_zamani": "Sat, 19 Dec 2026 06:59:00 +0300",
+      "kaynak": "TRT Haber Ekonomi",
+      "baslik": "Araç takip ve kamera sistemi zorunluluğuna kademeli erteleme",
+      "link": "https://www.trthaber.com/haber/ekonomi/arac-takip-ve-kamera-sistemi-zorunluluguna-kademeli-erteleme-967136.html",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:43.534975+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 10:58:00 +0300",
+      "kaynak": "TRT Haber Dunya",
+      "baslik": "ABD Senatosu, Trump'ın farklı görevlere aday gösterdiği 103 kişiyi onayladı",
+      "link": "https://www.trthaber.com/haber/dunya/abd-senatosu-trumpin-farkli-gorevlere-aday-gosterdigi-103-kisiyi-onayladi-967298.html",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
+    {
+      "zaman_utc": "2026-12-21T08:45:43.535178+00:00",
+      "yayin_zamani": "Mon, 21 Dec 2026 10:25:00 +0300",
+      "kaynak": "TRT Haber Dunya",
+      "baslik": "Brent petrolün varili 87,90 dolardan işlem görüyor",
+      "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8790-dolardan-islem-goruyor-967295.html",
+      "puan": 2,
+      "ilgili_semboller": []
+    },
     {
       "zaman_utc": "2026-12-21T06:45:18.533555+00:00",
       "yayin_zamani": "Mon, 21 Dec 2026 05:46:06 GMT",
@@ -793,483 +1269,6 @@
       "kaynak": "Haberturk Ekonomi",
       "baslik": "Ford 343 bin Mustang'ı geri çağırıyor",
       "link": "https://www.haberturk.com/ekonomi/ford-hava-yastigi-sorunu-nedeniyle-343-bin-mustang-i-geri-cagiriyor-3936058",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T20:45:27.564136+00:00",
-      "yayin_zamani": "Fri, 18 Dec 2026 16:03:00 +0300",
-      "kaynak": "TRT Haber Ekonomi",
-      "baslik": "İstanbul Havalimanı Avrupa'nın en yoğun havalimanı oldu",
-      "link": "https://www.trthaber.com/haber/ekonomi/istanbul-havalimani-avrupanin-en-yogun-havalimani-oldu-967094.html",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T20:45:27.564423+00:00",
-      "yayin_zamani": "Fri, 18 Dec 2026 11:34:00 +0300",
-      "kaynak": "TRT Haber Ekonomi",
-      "baslik": "Gayrimenkul sektöründe istihdam 10 yılda yüzde 108 arttı",
-      "link": "https://www.trthaber.com/haber/ekonomi/gayrimenkul-sektorunde-istihdam-10-yilda-yuzde-108-artti-967061.html",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T20:45:27.564515+00:00",
-      "yayin_zamani": "Fri, 18 Dec 2026 11:32:00 +0300",
-      "kaynak": "TRT Haber Ekonomi",
-      "baslik": "Su yönetiminde yerli HİDROTÜRK dönemi başlıyor",
-      "link": "https://www.trthaber.com/haber/ekonomi/su-yonetiminde-yerli-hidroturk-donemi-basliyor-967059.html",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T20:45:27.564619+00:00",
-      "yayin_zamani": "Fri, 18 Dec 2026 11:08:00 +0300",
-      "kaynak": "TRT Haber Ekonomi",
-      "baslik": "Doğal gaz tasarruf tedbirleri yüzde 30'a varan verimlilik sağlıyor",
-      "link": "https://www.trthaber.com/haber/ekonomi/dogal-gaz-tasarruf-tedbirleri-yuzde-30a-varan-verimlilik-sagliyor-967055.html",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T18:45:19.594284+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 10:10:36 GMT",
-      "kaynak": "BloombergHT",
-      "baslik": "Altında tarihi düşüşün ardından yeni bir yükseliş mümkün mü?",
-      "link": "https://www.bloomberght.com/altinda-tarihi-dususun-ardindan-yeni-bir-yukselis-mumkun-mu-3798315",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T18:45:19.594428+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 10:01:19 GMT",
-      "kaynak": "BloombergHT",
-      "baslik": "\"Türkiye-İngiltere serbest ticaret antlaşmasında 2027'de nihai noktaya ulaşmayı planlıyoruz\"",
-      "link": "https://www.bloomberght.com/turkiye-ingiltere-serbest-ticaret-antlasmasinda-nihai-noktaya-ulasmayi-planliyoruz-3798314",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T18:45:19.594560+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 09:47:17 GMT",
-      "kaynak": "BloombergHT",
-      "baslik": "Zincir marketlerden fiyat istikrarı açıklaması",
-      "link": "https://www.bloomberght.com/zincir-marketlerden-fiyat-istikrari-aciklamasi-3798313",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T18:45:19.594680+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 09:38:34 GMT",
-      "kaynak": "BloombergHT",
-      "baslik": "\"Türkiye 5G'de sanayi uygulamalarını büyütüyor\"",
-      "link": "https://www.bloomberght.com/turkiye-5gde-sanayi-uygulamalarini-buyutuyor-3798312",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T18:45:19.594795+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 09:27:30 GMT",
-      "kaynak": "BloombergHT",
-      "baslik": "2027'de takip edilmesi gereken 50 şirket",
-      "link": "https://www.bloomberght.com/2027de-takip-edilmesi-gereken-50-sirket-3798311",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T18:45:26.892681+00:00",
-      "yayin_zamani": "Fri, 18 Dec 2026 10:49:00 +0300",
-      "kaynak": "TRT Haber Ekonomi",
-      "baslik": "SGK'nın eDevlet hizmetlerini kullanım sayısı 1,4 milyarı aştı",
-      "link": "https://www.trthaber.com/haber/ekonomi/sgknin-e-devlet-hizmetlerini-kullanim-sayisi-14-milyari-asti-967051.html",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T18:18:54.074150+00:00",
-      "yayin_zamani": "Sun, 20 Dec 2026 17:39:59 GMT",
-      "kaynak": "BloombergHT",
-      "baslik": "Hollywood'da tarihi gişe hasılatı: İki film pandemi öncesine götürdü",
-      "link": "https://www.bloomberght.com/hollywood-da-tarihi-gise-hasilati-iki-film-pandemi-oncesine-goturdu-3798329",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T18:18:56.632522+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 12:23:30 +0300",
-      "kaynak": "AA Ekonomi",
-      "baslik": "Posta ağlarının küresel e-ticarette güçlendirilmesi için Astana Mutabakatı'na imza atıldı",
-      "link": "https://www.aa.com.tr/tr/ekonomi/posta-aglarinin-kuresel-e-ticarette-guclendirilmesi-icin-astana-mutabakatina-imza-atildi-/4164493",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T18:18:56.632620+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 10:08:11 +0300",
-      "kaynak": "AA Ekonomi",
-      "baslik": "EPDK, konutlarda doğal gazda serbest tüketici limitinde değişikliğe gitmedi",
-      "link": "https://www.aa.com.tr/tr/ekonomi/epdk-konutlarda-dogal-gazda-serbest-tuketici-limitinde-degisiklige-gitmedi/4164391",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T18:18:56.632716+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 11:15:40 +0300",
-      "kaynak": "AA Ekonomi",
-      "baslik": "Türkiye'nin üretim gücünün küresel marka değerine dönüşmesinde \"Made in Türkiye\" etkisi",
-      "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-uretim-gucunun-kuresel-marka-degerine-donusmesinde-made-in-turkiye-etkisi/4164440",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T18:18:56.632810+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 11:18:20 +0300",
-      "kaynak": "AA Ekonomi",
-      "baslik": "Kuveyt Türk çalışanlarının fikirleri Yapay Zeka Laboratuvarı ile değere dönüşüyor",
-      "link": "https://www.aa.com.tr/tr/ekonomi/kuveyt-turk-calisanlarinin-fikirleri-yapay-zeka-laboratuvari-ile-degere-donusuyor/4164444",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T18:18:56.633288+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 11:14:07 +0300",
-      "kaynak": "AA Ekonomi",
-      "baslik": "Çalışanlara yönelik yan hak çözümlerinin 2027 yatırım gündemi yapay zeka olacak",
-      "link": "https://www.aa.com.tr/tr/ekonomi/calisanlara-yonelik-yan-hak-cozumlerinin-2027-yatirim-gundemi-yapay-zeka-olacak/4164439",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T18:18:57.925127+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 19:23:15 GMT",
-      "kaynak": "Haberturk Ekonomi",
-      "baslik": "Deprem bölgesinde yeni yollar tamamlandı",
-      "link": "https://www.haberturk.com/ekonomi/deprem-bolgesindeki-kirsal-konutlara-ulasimi-saglayan-baglanti-yollari-hizmete-hazir-3936339",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T18:18:57.926018+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 10:07:05 GMT",
-      "kaynak": "Haberturk Ekonomi",
-      "baslik": "İslam Kalkınma Bankası ile 250 milyon dolarlık finansman anlaşması",
-      "link": "https://www.haberturk.com/ekonomi/bakan-kacir-islam-kalkinma-bankasi-ile-250-milyon-dolarlik-finansman-anlasmasi-imzaladik-3936231",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T18:19:00.600893+00:00",
-      "yayin_zamani": "Sun, 20 Dec 2026 20:26:00 +0300",
-      "kaynak": "TRT Haber Dunya",
-      "baslik": "Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi",
-      "link": "https://www.trthaber.com/haber/dunya/hurmuz-bogazinda-2-petrol-tankerinde-patlama-meydana-geldi-967254.html",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T16:45:19.629474+00:00",
-      "yayin_zamani": "Sun, 20 Dec 2026 15:59:40 GMT",
-      "kaynak": "BloombergHT",
-      "baslik": "ABD Senatosu'nda savunma bütçesi görüşmeleri tıkandı",
-      "link": "https://www.bloomberght.com/abd-senatosu-nda-savunma-butcesi-gorusmeleri-tikandi-3798328",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T16:45:27.570425+00:00",
-      "yayin_zamani": "Fri, 18 Dec 2026 21:35:00 +0300",
-      "kaynak": "TRT Haber Ekonomi",
-      "baslik": "Merkez Bankası, 2027 yılı para politikası ve yol haritasını açıkladı",
-      "link": "https://www.trthaber.com/haber/ekonomi/merkez-bankasi-2027-yili-para-politikasi-ve-yol-haritasini-acikladi-967120.html",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T16:45:19.630845+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 08:32:51 GMT",
-      "kaynak": "BloombergHT",
-      "baslik": "7 başlıkla geçen hafta",
-      "link": "https://www.bloomberght.com/7-baslikla-gecen-hafta-3798310",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T16:45:23.593423+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 11:21:16 +0300",
-      "kaynak": "AA Ekonomi",
-      "baslik": "Enerji verimliliğinde 2027'de dijitalleşme ve atık ısı yatırımları öne çıkacak",
-      "link": "https://www.aa.com.tr/tr/ekonomi/enerji-verimliliginde-2027de-dijitallesme-ve-atik-isi-yatirimlari-one-cikacak/4164448",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T16:45:23.593532+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 11:18:43 +0300",
-      "kaynak": "AA Ekonomi",
-      "baslik": "Bakan Kacır: İslam Kalkınma Bankası ile yeşil sanayileşme alanında 250 milyon dolarlık finansman anlaşması imzaladık",
-      "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-islam-kalkinma-bankasi-ile-yesil-sanayilesme-alaninda-250-milyon-dolarlik-finansman-anlasmasi-imzaladik/4164445",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T16:45:23.593627+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 11:19:39 +0300",
-      "kaynak": "AA Ekonomi",
-      "baslik": "İmalat sanayisinde yüksek teknolojili yeni girişim sayısı 10 yılda yaklaşık iki katına çıktı",
-      "link": "https://www.aa.com.tr/tr/ekonomi/imalat-sanayisinde-yuksek-teknolojili-yeni-girisim-sayisi-10-yilda-yaklasik-iki-katina-cikti/4164446",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T16:45:27.569498+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 12:34:00 +0300",
-      "kaynak": "TRT Haber Ekonomi",
-      "baslik": "İş yerinde kreş yok diye istifa eden işçiye Yargıtay'dan kötü haber",
-      "link": "https://www.trthaber.com/haber/ekonomi/is-yerinde-kres-yok-diye-istifa-eden-isciye-yargitaydan-kotu-haber-967160.html",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T16:45:27.569582+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 12:04:00 +0300",
-      "kaynak": "TRT Haber Ekonomi",
-      "baslik": "EPDK, konutlarda doğal gaz serbest tüketici limitini değiştirmedi",
-      "link": "https://www.trthaber.com/haber/ekonomi/epdk-konutlarda-dogal-gaz-serbest-tuketici-limitini-degistirmedi-967158.html",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T16:45:27.569670+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 11:49:00 +0300",
-      "kaynak": "TRT Haber Ekonomi",
-      "baslik": "Türksat 5B uzaydaki 5 yılında 150 milyon liralık ihracata katkı sağladı",
-      "link": "https://www.trthaber.com/haber/ekonomi/turksat-5b-uzaydaki-5-yilinda-150-milyon-liralik-ihracata-katki-sagladi-967156.html",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T16:45:29.030207+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 21:37:00 +0300",
-      "kaynak": "TRT Haber Dunya",
-      "baslik": "Haydut İsrail bir haftada 230'dan fazla Filistinliyi gözaltına aldı",
-      "link": "https://www.trthaber.com/haber/dunya/haydut-israil-bir-haftada-230dan-fazla-filistinliyi-gozaltina-aldi-967192.html",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T14:45:36.775563+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 17:15:36 GMT",
-      "kaynak": "BloombergHT",
-      "baslik": "Yapay zeka şirketi ajanlarını anlamakta zorlanıyor",
-      "link": "https://www.bloomberght.com/yapay-zeka-sirketi-ajanlarini-anlamakta-zorlaniyor-3798322",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T14:45:40.287358+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 11:11:11 +0300",
-      "kaynak": "AA Ekonomi",
-      "baslik": "Küresel piyasalar Noel haftasına giriyor",
-      "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-noel-haftasina-giriyor/4164433",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T14:45:41.697382+00:00",
-      "yayin_zamani": "Sun, 20 Dec 2026 14:14:43 GMT",
-      "kaynak": "Haberturk Ekonomi",
-      "baslik": "Türkiye'den balistik füze teknolojisinde yeni dönem: Hibrit motorlu F1",
-      "link": "https://www.haberturk.com/ekonomi/turkiye-den-balistik-fuze-teknolojisinde-yeni-donem-hibrit-motorlu-f1-3936446",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T14:45:41.697971+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 17:40:52 GMT",
-      "kaynak": "Haberturk Ekonomi",
-      "baslik": "İnsanlar yapay zeka ajanlarının kararlarını anlamakta zorlandı",
-      "link": "https://www.haberturk.com/ekonomi/insanlar-yapay-zeka-ajanlarinin-kararlarini-anlamakta-zorlandi-3936321",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T14:45:41.698862+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 09:06:22 GMT",
-      "kaynak": "Haberturk Ekonomi",
-      "baslik": "IPARD III ile kırsal kalkınmaya 52 milyon liralık destek",
-      "link": "https://www.haberturk.com/ekonomi/ipard-iii-ile-kirsal-kalkinmaya-52-milyon-liralik-destek-3936220",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T14:45:41.698940+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 08:40:57 GMT",
-      "kaynak": "Haberturk Ekonomi",
-      "baslik": "Doğu Ekspresi 21 Aralık'ta yola çıkıyor",
-      "link": "https://www.haberturk.com/ekonomi/turistik-dogu-ekspresi-21-aralik-ta-yola-cikiyor-70-sefer-yapilacak-3936196",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T14:45:43.681512+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 00:28:00 +0300",
-      "kaynak": "TRT Haber Ekonomi",
-      "baslik": "Bakan Bolat: 'Made in EU' düzenlemesi Avrupa'daki istihdamı olumsuz etkileyebilir",
-      "link": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-made-in-eu-duzenlemesi-avrupadaki-istihdami-olumsuz-etkileyebilir-967127.html",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T14:45:43.681605+00:00",
-      "yayin_zamani": "Fri, 18 Dec 2026 22:25:00 +0300",
-      "kaynak": "TRT Haber Ekonomi",
-      "baslik": "Bakan Kacır: Türkiye'nin sanayide güçlenmesi, Avrupa'ya da güç katmaktadır",
-      "link": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-turkiyenin-sanayide-guclenmesi-avrupaya-da-guc-katmaktadir-967122.html",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T14:45:43.682030+00:00",
-      "yayin_zamani": "Fri, 18 Dec 2026 15:14:00 +0300",
-      "kaynak": "TRT Haber Ekonomi",
-      "baslik": "Tarımsal destek ödemeleri hesaplara aktarılacak",
-      "link": "https://www.trthaber.com/haber/ekonomi/tarimsal-destek-odemeleri-hesaplara-aktarilacak-967083.html",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T14:45:45.190919+00:00",
-      "yayin_zamani": "Sun, 20 Dec 2026 16:31:00 +0300",
-      "kaynak": "TRT Haber Dunya",
-      "baslik": "İşgalci İsrail ordusu, Batı Şeria ve Doğu Kudüs'te 76 Filistinliyi gözaltına aldı",
-      "link": "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-bati-seria-ve-dogu-kuduste-76-filistinliyi-gozaltina-aldi-967244.html",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T14:45:45.192926+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 11:45:00 +0300",
-      "kaynak": "TRT Haber Dunya",
-      "baslik": "İran: Hürmüz Boğazında 2 petrol tankeri mayına çarparak patladı",
-      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-2-petrol-tankeri-mayina-carparak-patladi-967155.html",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T13:13:46.468589+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 15:23:32 GMT",
-      "kaynak": "BloombergHT",
-      "baslik": "Irak ABD'li petrol şirketlerine yeni sözleşmeler sunuyor",
-      "link": "https://www.bloomberght.com/irak-abdli-petrol-sirketlerine-yeni-sozlesmeler-sunuyor-3798321",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T13:13:53.540057+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 15:34:06 GMT",
-      "kaynak": "Haberturk Ekonomi",
-      "baslik": "Moody's'ten Volkswagen'e kötü haber",
-      "link": "https://www.haberturk.com/ekonomi/moody-s-volkswagen-in-kredi-notu-gorunumunu-negatife-dusurdu-3936299",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T13:13:46.469997+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 06:27:46 GMT",
-      "kaynak": "BloombergHT",
-      "baslik": "Trump'tan Güney Kore'ye ticaret açığı üzerinden asker çekme tehdidi",
-      "link": "https://www.bloomberght.com/trump-tan-guney-kore-ye-ticaret-acigi-uzerinden-asker-cekme-tehdidi-3798309",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T13:13:53.541403+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 08:03:46 GMT",
-      "kaynak": "Haberturk Ekonomi",
-      "baslik": "Hepsiburada, Nasdaq borsasından çıkma kararı aldı",
-      "link": "https://www.haberturk.com/ekonomi/hepsiburada-nasdaq-borsasindan-gonullu-olarak-cikma-karari-aldi-3936203",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T13:13:55.498703+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 11:30:00 +0300",
-      "kaynak": "TRT Haber Ekonomi",
-      "baslik": "Kiracılara kentsel dönüşüm uyarısı: Emlakçının beyanıyla yetinmeyin",
-      "link": "https://www.trthaber.com/haber/ekonomi/kiracilara-kentsel-donusum-uyarisi-emlakcinin-beyaniyla-yetinmeyin-967153.html",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T13:13:55.498810+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 11:15:00 +0300",
-      "kaynak": "TRT Haber Ekonomi",
-      "baslik": "Turistik Doğu Ekspresi yola çıkıyor",
-      "link": "https://www.trthaber.com/haber/ekonomi/turistik-dogu-ekspresi-yola-cikiyor-967149.html",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T13:13:55.499057+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 11:06:00 +0300",
-      "kaynak": "TRT Haber Ekonomi",
-      "baslik": "Türkiye, plastik poşet uygulamasıyla 50 milyar lira tasarruf sağladı",
-      "link": "https://www.trthaber.com/haber/ekonomi/turkiye-plastik-poset-uygulamasiyla-50-milyar-lira-tasarruf-sagladi-967146.html",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T13:13:55.499176+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 10:58:00 +0300",
-      "kaynak": "TRT Haber Ekonomi",
-      "baslik": "BİK'ten gazete ve haber sitelerine yapay zeka yasağı",
-      "link": "https://www.trthaber.com/haber/ekonomi/bikten-gazete-ve-haber-sitelerine-yapay-zeka-yasagi-967144.html",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T13:13:56.997158+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 19:52:00 +0300",
-      "kaynak": "TRT Haber Dunya",
-      "baslik": "İran: Hürmüz Boğazı'nın doğusunda iki petrol tankerinde patlama meydana geldi",
-      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-iki-petrol-tankerinde-patlama-meydana-geldi-967186.html",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T13:13:56.998410+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 11:18:00 +0300",
-      "kaynak": "TRT Haber Dunya",
-      "baslik": "Satürn'ün uydusu Titan'da yaşamın temel yapı taşı ilk kez keşfedildi",
-      "link": "https://www.trthaber.com/haber/dunya/saturnun-uydusu-titanda-yasamin-temel-yapi-tasi-ilk-kez-kesfedildi-967151.html",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T12:45:26.908167+00:00",
-      "yayin_zamani": "Sun, 20 Dec 2026 12:08:07 GMT",
-      "kaynak": "BloombergHT",
-      "baslik": "Çiftçiden borçlara faizsiz 1 yıl erteleme talebi",
-      "link": "https://www.bloomberght.com/ciftciden-borclara-faizsiz-1-yil-erteleme-talebi-3798327",
-      "puan": 4,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T12:45:26.909088+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 14:30:20 GMT",
-      "kaynak": "BloombergHT",
-      "baslik": "Enerji tesislerine yeni saldırılar",
-      "link": "https://www.bloomberght.com/enerji-tesislerine-yeni-saldirilar-3798320",
-      "puan": 2,
-      "ilgili_semboller": []
-    },
-    {
-      "zaman_utc": "2026-12-20T12:45:26.910615+00:00",
-      "yayin_zamani": "Sat, 19 Dec 2026 06:14:12 GMT",
-      "kaynak": "BloombergHT",
-      "baslik": "BIST endekslerinde 2027 ilk çeyrek değişiklikleri belli oldu",
-      "link": "https://www.bloomberght.com/bist-endekslerinde-2027-ilk-ceyrek-degisiklikleri-belli-oldu-3798308",
       "puan": 2,
       "ilgili_semboller": []
     }
