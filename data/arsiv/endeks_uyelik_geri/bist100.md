@@ -1,16 +1,17 @@
 # BIST 100 gecmis uyelik (geriye kurulum)
 
-Uretim 2026-12-21T07:23 UTC. Kaynak: Borsa Istanbul donemsel degisiklik duyurulari; capa XU100 agirlik dosyasi veri tarihi 30/09/2026 -> 2026Q4.
+Uretim 2026-12-21T07:59 UTC. Kaynak: Borsa Istanbul donemsel degisiklik duyurulari; capa XU100 agirlik dosyasi veri tarihi 30/09/2026 -> 2026Q4.
 Donem ici degisiklikler: KAP/BIST metinlerinden kesin olaylar ve kod degisiklikleri islenir; kalanlar yedek sirasiyla cikarilir.
 
-Kapsanan donem: 2015Q3 .. 2026Q4 (46 ceyrek). Ayristirilamayan duyuru: 10.
-Son donem config/bist100_uyeler.txt ile: {'donem': '2026Q4', 'eksik': [], 'fazla': []}
+Kapsanan donem: 2015Q3 .. 2027Q1 (47 ceyrek). Ayristirilamayan duyuru: 9.
+Son donem config/bist100_uyeler.txt ile: {'donem': '2027Q1', 'eksik': ['AKCNS', 'ASTOR', 'BTCIM', 'ECZYT', 'EGEEN', 'ISDMR', 'KATMR', 'OTKAR', 'VESTL'], 'fazla': ['ARDYZ', 'ATATP', 'GSRAY', 'ORZAX', 'RYGYO', 'SARKY', 'SKBNK', 'SMRTG', 'YEOTK']}
 Bagimsiz teyit (KAP PDF ayristirmasi): {'kaynak': 'KAP PDF (data/endeks_uyelik/donemsel.json)', 'karsilastirilan_ceyrek': 42, 'alinan_cikarilan_farkli': [], 'yedek_sirasi_farkli': [], 'gecti': True}
 
 Kesinlik: DUYURU = yalniz resmi duyurular ve KAP metinlerinden (donemsel tablolar, donem ici tablolar, kod degisiklikleri); CIKARIM = ayni ceyregin resmi yedek sirasiyla donem ici degisim; YAKLASIK = yerine giren yedek baska ceyrekten secildi (dogrulanamadi).
 
 | Ceyrek | Boyut | Kesinlik | Alinan | Cikarilan | Kaynak | Donem ici (geri alinan) | Uyari |
 |---|---|---|---|---|---|---|---|
+| 2027Q1 | 100 | DUYURU | 9 | 9 | 15665 |  |  |
 | 2026Q4 | 100 | DUYURU | 27 | 27 | 15598 |  |  |
 | 2026Q3 | 100 | DUYURU | 3 | 3 | 15483 |  |  |
 | 2026Q2 | 100 | DUYURU | 5 | 5 | 15391 | 2026-06-18: KONTR cikti, BERA girdi [KAP 1618229 (tablo)] |  |
@@ -69,4 +70,3 @@ Kesinlik: DUYURU = yalniz resmi duyurular ve KAP metinlerinden (donemsel tablola
 - 2015Q1 (2014-12-16, https://www.borsaistanbul.com/duyuru/11939/2015-yili-birinci-uc-aylik-donemi-ici): BIST 100 tablosu bulunamadi [11939:ok]
 - 2015Q2 (2015-03-18, https://www.borsaistanbul.com/duyuru/11877/2015-yili-ikinci-uc-aylik-donemi-icin): BIST 100 tablosu bulunamadi [11877:ok]
 - 2015Q3 (2015-06-19, https://www.borsaistanbul.com/duyuru/11797/2015-yili-ucuncu-uc-aylik-donemi-icin): BIST 100 tablosu bulunamadi [11797:ok]
-- 2027Q1 (2026-12-19, https://www.kap.org.tr/tr/Bildirim/1713970): BIST 100 tablosu bulunamadi [15665:ROBOTS_YASAK, 15665:ROBOTS_YASAK]
