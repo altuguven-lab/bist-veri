@@ -14,6 +14,8 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 
 ## Son 7 gün yayımlananlar
 
+- 2026-12-21 10:00 [Veriler] [İmalat Sanayi Kapasite Kullanım Oranı (Aralık 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/reel+sektor+istatistikleri/imalat+sanayi+kapasite+kullanim+orani)
+- 2026-12-21 10:00 [Veriler] [İktisadi Yönelim İstatistikleri ve Reel Kesim Güven Endeksi (Aralık 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/egilim+anketleri/iktisadi+yonelim+istatistikleri+ve+reel+kesim+guven+endeksi)
 - 2026-12-18 10:00 [Veriler] [Uluslararası Yatırım Pozisyonu (Ekim 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/odemeler+dengesi+ve+ilgili+istatistikler/uluslararasi+yatirim+pozisyonu)
 - 2026-12-18 00:00 [Yayinlar] [2027 Para Politikası](http://www.tcmb.gov.tr/wps/wcm/connect/ea5d7e65-1943-4d8e-9178-3a1b3e1010db/2027_Para_Politikas%C4%B1_Metni.pdf?MOD=AJPERES)
 - 2026-12-17 17:00 [Veriler] [Haftalık Akım Faiz ve Kâr Payı İstatistikleri](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/faiz+istatistikleri/haftalik)
