@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-12-18T18:09:01.580778+00:00",
+ "uretim_utc": "2026-12-21T13:18:03.753386+00:00",
  "kaynak": "TCMB EVDS (birincil)",
  "seriler": {
   "yabanci_hisse_net_mn_usd": {
@@ -3473,10 +3473,6 @@
    "frekans": "isgunu",
    "gozlem": [
     {
-     "tarih": "29-04-2026",
-     "deger": 39.9882
-    },
-    {
      "tarih": "30-04-2026",
      "deger": 39.9913
     },
@@ -4111,6 +4107,10 @@
     {
      "tarih": "17-12-2026",
      "deger": 38.9623
+    },
+    {
+     "tarih": "18-12-2026",
+     "deger": 38.9915
     }
    ]
   },
@@ -5707,6 +5707,10 @@
     {
      "tarih": "2026-11",
      "deger": 101.3
+    },
+    {
+     "tarih": "2026-12",
+     "deger": 97.5
     }
    ]
   },
@@ -6045,6 +6049,10 @@
     {
      "tarih": "2026-11",
      "deger": 85.4
+    },
+    {
+     "tarih": "2026-12",
+     "deger": 82.5
     }
    ]
   },
@@ -6383,6 +6391,10 @@
     {
      "tarih": "2026-11",
      "deger": 115.2
+    },
+    {
+     "tarih": "2026-12",
+     "deger": 110.4
     }
    ]
   },
@@ -6721,6 +6733,10 @@
     {
      "tarih": "2026-11",
      "deger": 99.8
+    },
+    {
+     "tarih": "2026-12",
+     "deger": 97.2
     }
    ]
   },
@@ -7059,6 +7075,10 @@
     {
      "tarih": "2026-11",
      "deger": 85.6
+    },
+    {
+     "tarih": "2026-12",
+     "deger": 80.5
     }
    ]
   },
@@ -7397,6 +7417,10 @@
     {
      "tarih": "2026-11",
      "deger": 74.1
+    },
+    {
+     "tarih": "2026-12",
+     "deger": 73.3
     }
    ]
   },
@@ -7735,6 +7759,10 @@
     {
      "tarih": "2026-11",
      "deger": 86.8106
+    },
+    {
+     "tarih": "2026-12",
+     "deger": 85.5791
     }
    ]
   },
@@ -9369,8 +9397,8 @@
    },
    "ex_ante_reel_faiz_pct": 14.89,
    "tlref": {
-    "tarih": "17-12-2026",
-    "deger": 38.9623
+    "tarih": "18-12-2026",
+    "deger": 38.9915
    },
    "bis_politika_faizi": {
     "tarih": "2026-11",
@@ -9411,59 +9439,59 @@
     "kod": "TP.GY1.N2.MA",
     "frekans": "aylik",
     "son": {
+     "tarih": "2026-12",
+     "deger": 97.5
+    },
+    "onceki": {
      "tarih": "2026-11",
      "deger": 101.3
     },
-    "onceki": {
-     "tarih": "2026-10",
-     "deger": 101.1
-    },
-    "degisim": 0.2,
-    "yon": "artti"
+    "degisim": -3.8,
+    "yon": "azaldi"
    },
    "rkge_toplam_siparis_MA": {
     "etiket": "RKGE: toplam siparis, mevcut (MA)",
     "kod": "TP.GY2.N2.MA",
     "frekans": "aylik",
     "son": {
+     "tarih": "2026-12",
+     "deger": 82.5
+    },
+    "onceki": {
      "tarih": "2026-11",
      "deger": 85.4
     },
-    "onceki": {
-     "tarih": "2026-10",
-     "deger": 85.3
-    },
-    "degisim": 0.1,
-    "yon": "artti"
+    "degisim": -2.9,
+    "yon": "azaldi"
    },
    "rkge_ihracat_siparis_3ay_MA": {
     "etiket": "RKGE: ihracat siparisi, gelecek 3 ay (MA)",
     "kod": "TP.GY7.N2.MA",
     "frekans": "aylik",
     "son": {
+     "tarih": "2026-12",
+     "deger": 110.4
+    },
+    "onceki": {
      "tarih": "2026-11",
      "deger": 115.2
     },
-    "onceki": {
-     "tarih": "2026-10",
-     "deger": 113.4
-    },
-    "degisim": 1.8,
-    "yon": "artti"
+    "degisim": -4.8,
+    "yon": "azaldi"
    },
    "rkge_yatirim_harcamasi_MA": {
     "etiket": "RKGE: sabit sermaye yatirim harcamasi (MA)",
     "kod": "TP.GY8.N2.MA",
     "frekans": "aylik",
     "son": {
+     "tarih": "2026-12",
+     "deger": 97.2
+    },
+    "onceki": {
      "tarih": "2026-11",
      "deger": 99.8
     },
-    "onceki": {
-     "tarih": "2026-10",
-     "deger": 107.2
-    },
-    "degisim": -7.4,
+    "degisim": -2.6,
     "yon": "azaldi"
    },
    "rkge_genel_gidisat_MA": {
@@ -9471,29 +9499,29 @@
     "kod": "TP.GY9.N2.MA",
     "frekans": "aylik",
     "son": {
+     "tarih": "2026-12",
+     "deger": 80.5
+    },
+    "onceki": {
      "tarih": "2026-11",
      "deger": 85.6
     },
-    "onceki": {
-     "tarih": "2026-10",
-     "deger": 83.9
-    },
-    "degisim": 1.7,
-    "yon": "artti"
+    "degisim": -5.1,
+    "yon": "azaldi"
    },
    "kko_imalat_MA": {
     "etiket": "Imalat sanayi kapasite kullanim orani (MA, %)",
     "kod": "TP.KKO.MA",
     "frekans": "aylik",
     "son": {
+     "tarih": "2026-12",
+     "deger": 73.3
+    },
+    "onceki": {
      "tarih": "2026-11",
      "deger": 74.1
     },
-    "onceki": {
-     "tarih": "2026-10",
-     "deger": 74.3
-    },
-    "degisim": -0.2,
+    "degisim": -0.8,
     "yon": "azaldi"
    },
    "tuketici_guven": {
@@ -9501,15 +9529,15 @@
     "kod": "TP.TG2.Y01",
     "frekans": "aylik",
     "son": {
+     "tarih": "2026-12",
+     "deger": 85.5791
+    },
+    "onceki": {
      "tarih": "2026-11",
      "deger": 86.8106
     },
-    "onceki": {
-     "tarih": "2026-10",
-     "deger": 84.8171
-    },
-    "degisim": 1.99,
-    "yon": "artti"
+    "degisim": -1.23,
+    "yon": "azaldi"
    },
    "oncu_gosterge_12ay_degisim": {
     "etiket": "Bilesik oncu gostergeler, 12 aylik % degisim",

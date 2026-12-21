@@ -1,6 +1,6 @@
 # Makro akim ve reel faiz
 
-Kaynak: TCMB EVDS. Son gozlemler - yabanci_hisse_net_mn_usd: 11-12-2026, yabanci_dibs_net_mn_usd: 11-12-2026, yabanci_hisse_stok_mn_usd: 11-12-2026, tufe_beklenti_12ay_pct: 2026-12, tufe_beklenti_gelecek_yil_sonu_pct: 2026-12, politika_faizi_beklenti_12ay_pct: 2026-12, fonlama_maliyeti_pct: 18-12-2026, tlref_pct: 17-12-2026, politika_faizi_bis_pct: 2026-11, tcmb_brut_rezerv_mn_usd: 11-12-2026, reel_efektif_kur_tufe: 2026-11, reel_kesim_guven_MA: 2026-11, rkge_toplam_siparis_MA: 2026-11, rkge_ihracat_siparis_3ay_MA: 2026-11, rkge_yatirim_harcamasi_MA: 2026-11, rkge_genel_gidisat_MA: 2026-11, kko_imalat_MA: 2026-11, tuketici_guven: 2026-11, oncu_gosterge_12ay_degisim: 2026-11, enf_bek_12ay_reel_sektor: 2026-11, enf_bek_12ay_hanehalki: 2026-11, uyp_net_mn_usd: 2026-Q3, uyp_yabanci_hisse_yukumluluk_mn_usd: 2026-Q3, kredi_standartlari_isletme_gecen3ay: 2026-Q3, kredi_talebi_isletme_gecen3ay: 2026-Q3, kredi_standartlari_isletme_gelecek3ay: 2026-Q3.
+Kaynak: TCMB EVDS. Son gozlemler - yabanci_hisse_net_mn_usd: 11-12-2026, yabanci_dibs_net_mn_usd: 11-12-2026, yabanci_hisse_stok_mn_usd: 11-12-2026, tufe_beklenti_12ay_pct: 2026-12, tufe_beklenti_gelecek_yil_sonu_pct: 2026-12, politika_faizi_beklenti_12ay_pct: 2026-12, fonlama_maliyeti_pct: 18-12-2026, tlref_pct: 18-12-2026, politika_faizi_bis_pct: 2026-11, tcmb_brut_rezerv_mn_usd: 11-12-2026, reel_efektif_kur_tufe: 2026-11, reel_kesim_guven_MA: 2026-12, rkge_toplam_siparis_MA: 2026-12, rkge_ihracat_siparis_3ay_MA: 2026-12, rkge_yatirim_harcamasi_MA: 2026-12, rkge_genel_gidisat_MA: 2026-12, kko_imalat_MA: 2026-12, tuketici_guven: 2026-12, oncu_gosterge_12ay_degisim: 2026-11, enf_bek_12ay_reel_sektor: 2026-11, enf_bek_12ay_hanehalki: 2026-11, uyp_net_mn_usd: 2026-Q3, uyp_yabanci_hisse_yukumluluk_mn_usd: 2026-Q3, kredi_standartlari_isletme_gecen3ay: 2026-Q3, kredi_talebi_isletme_gecen3ay: 2026-Q3, kredi_standartlari_isletme_gelecek3ay: 2026-Q3.
 Salt olcum, tavsiye degildir.
 
 ## Yurt disi yerlesikler - hisse senedi (net, milyon USD)
@@ -24,7 +24,7 @@ Salt olcum, tavsiye degildir.
 
 - TCMB agirlikli ortalama fonlama maliyeti: %39.0 (18-12-2026)
 - Politika faizi (PPK 2026-12-10): %36.0
-- BIST TLREF: %38.9623 (17-12-2026)
+- BIST TLREF: %38.9915 (18-12-2026)
 - 12 ay sonrasi TUFE beklentisi: %24.11 (2026-12)
 - Ex-ante reel faiz: **14.89 puan**
 - 12 ay sonrasi politika faizi beklentisi: %29.23 (ima edilen degisim -6.77 puan; taban: PPK politika faizi)
@@ -41,13 +41,13 @@ Salt olcum, tavsiye degildir.
 
 | Gosterge | Son | Onceki | Degisim |
 |---|---|---|---|
-| Reel Kesim Guven Endeksi (MA) | 101.3 (2026-11) | 101.1 (2026-10) | 0.2 |
-| RKGE: toplam siparis, mevcut (MA) | 85.4 (2026-11) | 85.3 (2026-10) | 0.1 |
-| RKGE: ihracat siparisi, gelecek 3 ay (MA) | 115.2 (2026-11) | 113.4 (2026-10) | 1.8 |
-| RKGE: sabit sermaye yatirim harcamasi (MA) | 99.8 (2026-11) | 107.2 (2026-10) | -7.4 |
-| RKGE: genel gidisat (MA) | 85.6 (2026-11) | 83.9 (2026-10) | 1.7 |
-| Imalat sanayi kapasite kullanim orani (MA, %) | 74.1 (2026-11) | 74.3 (2026-10) | -0.2 |
-| Tuketici guven endeksi | 86.8106 (2026-11) | 84.8171 (2026-10) | 1.99 |
+| Reel Kesim Guven Endeksi (MA) | 97.5 (2026-12) | 101.3 (2026-11) | -3.8 |
+| RKGE: toplam siparis, mevcut (MA) | 82.5 (2026-12) | 85.4 (2026-11) | -2.9 |
+| RKGE: ihracat siparisi, gelecek 3 ay (MA) | 110.4 (2026-12) | 115.2 (2026-11) | -4.8 |
+| RKGE: sabit sermaye yatirim harcamasi (MA) | 97.2 (2026-12) | 99.8 (2026-11) | -2.6 |
+| RKGE: genel gidisat (MA) | 80.5 (2026-12) | 85.6 (2026-11) | -5.1 |
+| Imalat sanayi kapasite kullanim orani (MA, %) | 73.3 (2026-12) | 74.1 (2026-11) | -0.8 |
+| Tuketici guven endeksi | 85.5791 (2026-12) | 86.8106 (2026-11) | -1.23 |
 | Bilesik oncu gostergeler, 12 aylik % degisim | 2.88 (2026-11) | 2.77 (2026-10) | 0.11 |
 | Reel sektor 12 ay sonrasi enflasyon beklentisi (%) | 31.7 (2026-11) | 31.8 (2026-10) | -0.1 |
 | Hanehalki 12 ay sonrasi enflasyon beklentisi (%) | 43.24 (2026-11) | 43.75 (2026-10) | -0.51 |
