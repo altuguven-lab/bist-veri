@@ -1,0 +1,307 @@
+{
+ "uretim_utc": "2026-12-21T08:14",
+ "render": true,
+ "kaynaklar": [
+  {
+   "ad": "TÜSİAD",
+   "istek": 2,
+   "yollar": [
+    {
+     "tur": "sayfa",
+     "url": "https://tusiad.org/tr/yayinlar",
+     "robots": "IZINLI (robots.txt erisilemez HTTP 403 (RFC 9309 2.3.1.3: kural yok))",
+     "http": 403,
+     "son_adres": null,
+     "sonuc": "ERISIM_ENGELI"
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://tusiad.org/tr/basin-bultenleri",
+     "robots": "IZINLI (robots.txt erisilemez HTTP 403 (RFC 9309 2.3.1.3: kural yok))",
+     "http": 403,
+     "son_adres": null,
+     "sonuc": "ERISIM_ENGELI"
+    }
+   ],
+   "oneri": null
+  },
+  {
+   "ad": "Koç Üniv. EAF",
+   "istek": 1,
+   "yollar": [
+    {
+     "tur": "sayfa",
+     "url": "https://eaf.ku.edu.tr/",
+     "robots": "IZINLI (robots.txt erisilemez HTTP 404 (RFC 9309 2.3.1.3: kural yok))",
+     "http": 403,
+     "son_adres": null,
+     "sonuc": "ERISIM_ENGELI"
+    }
+   ],
+   "oneri": null
+  },
+  {
+   "ad": "IMF - Türkiye",
+   "istek": 3,
+   "yollar": [
+    {
+     "tur": "sayfa",
+     "url": "https://www.imf.org/en/Countries/TUR",
+     "robots": "IZINLI (robots.txt erisilemez HTTP 404 (RFC 9309 2.3.1.3: kural yok))",
+     "http": 200,
+     "son_adres": null,
+     "ilgili": 6,
+     "sonuc": "OK"
+    },
+    {
+     "tur": "sitemap",
+     "url": "https://www.imf.org/sitemap.xml",
+     "robots": "IZINLI (robots.txt erisilemez HTTP 404 (RFC 9309 2.3.1.3: kural yok))",
+     "http": 404,
+     "son_adres": null,
+     "sonuc": "OKUNAMADI (404)"
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://www.imf.org/en/News",
+     "robots": "IZINLI (robots.txt erisilemez HTTP 404 (RFC 9309 2.3.1.3: kural yok))",
+     "http": 200,
+     "son_adres": null,
+     "ilgili": 1,
+     "sonuc": "OK"
+    },
+    {
+     "tur": "render",
+     "url": "https://www.imf.org/en/News",
+     "http": 200,
+     "oge": 20,
+     "ilgili": 1,
+     "ornek": [
+      {
+       "baslik": "Structured JSON version",
+       "link": "https://www.imf.org/en/news/index.json"
+      }
+     ],
+     "sonuc": "OK"
+    }
+   ],
+   "oneri": {
+    "tur": "render",
+    "url": "https://www.imf.org/en/News",
+    "ilgili": 1,
+    "en_yeni": null
+   }
+  },
+  {
+   "ad": "EBRD - Türkiye",
+   "istek": 4,
+   "yollar": [
+    {
+     "tur": "sayfa",
+     "url": "https://www.ebrd.com/home/what-we-do/where-we-invest/turkiye.html",
+     "robots": "IZINLI (robots.txt izin veriyor)",
+     "http": 200,
+     "son_adres": null,
+     "ilgili": 3,
+     "sonuc": "OK"
+    },
+    {
+     "tur": "sitemap",
+     "url": "https://www.ebrd.com/sitemap.xml",
+     "robots": "IZINLI (robots.txt izin veriyor)",
+     "http": 200,
+     "son_adres": null,
+     "alt_haritalar": [
+      "https://www.ebrd.com/content/ebrd_dxp/uk.sitemap.xml",
+      "https://www.ebrd.com/content/ebrd_dxp/uk.sitemap.publications-sitemap.xml",
+      "https://www.ebrd.com/content/ebrd_dxp/uk.sitemap.news-sitemap.xml"
+     ],
+     "bicim": "sitemapindex",
+     "oge": 645,
+     "ilgili": 9,
+     "en_yeni": "2026-12-18",
+     "ornek": [
+      {
+       "baslik": "evaluation / women in business programme turkiye.html",
+       "link": "https://www.ebrd.com/home/news-and-events/publications/evaluation/women-in-business-programme-turkiye.html",
+       "tarih": "2026-10-22"
+      },
+      {
+       "baslik": "2026 / ebrd usd 250m loan for we sodas greener soda ash in turkiye.html",
+       "link": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-usd-250m-loan-for-we-sodas-greener-soda-ash-in-turkiye.html",
+       "tarih": "2026-11-25"
+      },
+      {
+       "baslik": "2026 / ebrd and isbank expand green and youth finance in turkiye.html",
+       "link": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-and-isbank-expand-green-and-youth-finance-in-turkiye.html",
+       "tarih": "2026-11-23"
+      }
+     ],
+     "sonuc": "OK"
+    }
+   ],
+   "oneri": {
+    "tur": "sitemap",
+    "url": "https://www.ebrd.com/sitemap.xml",
+    "ilgili": 9,
+    "en_yeni": "2026-12-18"
+   }
+  },
+  {
+   "ad": "İSO Türkiye İmalat PMI",
+   "istek": 4,
+   "yollar": [
+    {
+     "tur": "sayfa",
+     "url": "https://www.iso.org.tr/projeler/turkiye-imalat-pmi/",
+     "robots": "IZINLI (robots.txt izin veriyor)",
+     "http": 404,
+     "son_adres": null,
+     "sonuc": "OKUNAMADI (404)"
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://www.iso.org.tr/",
+     "robots": "IZINLI (robots.txt izin veriyor)",
+     "http": 200,
+     "son_adres": null,
+     "ilgili": 15,
+     "sonuc": "OK"
+    },
+    {
+     "tur": "rss",
+     "url": "https://www.iso.org.tr/rss/anasayfa/",
+     "robots": "IZINLI (robots.txt izin veriyor)",
+     "http": 200,
+     "son_adres": null,
+     "bicim": "rss",
+     "oge": 46,
+     "ilgili": 1,
+     "en_yeni": "2026-12-19",
+     "ornek": [
+      {
+       "baslik": "İSO Türkiye İmalat PMI Mayıs 2020 Raporu ile Türkiye Sektörel PMI Raporu Açıklandı",
+       "link": "https://www.iso.org.tr/haberler/diger-haberler/iso-turkiye-imalat-pmi-mayis-2020-raporu-ile-turkiye-sektorel-pmi-raporu-aciklandi/",
+       "tarih": "2020-06-01"
+      }
+     ],
+     "sonuc": "OK"
+    },
+    {
+     "tur": "sitemap",
+     "url": "https://www.iso.org.tr/sitemap",
+     "robots": "IZINLI (robots.txt izin veriyor)",
+     "http": 200,
+     "son_adres": null,
+     "bicim": "sitemap",
+     "oge": 354,
+     "ilgili": 22,
+     "en_yeni": "2026-12-19",
+     "ornek": [
+      {
+       "baslik": "news / ici released november 2026 turkiye manufacturing pmi and turkiye sector pmi report",
+       "link": "https://www.iso.org.tr/news/ici-released-november-2026-turkiye-manufacturing-pmi-and-turkiye-sector-pmi-report/",
+       "tarih": "2026-12-15"
+      },
+      {
+       "baslik": "projeler / iso pmi endeksleri",
+       "link": "https://www.iso.org.tr/projeler/iso-pmi-endeksleri/",
+       "tarih": "2026-12-11"
+      },
+      {
+       "baslik": "projects / manufacturing pmi developments worldwide",
+       "link": "https://www.iso.org.tr/projects/manufacturing-pmi-developments-worldwide/",
+       "tarih": "2026-12-09"
+      }
+     ],
+     "sonuc": "OK"
+    }
+   ],
+   "oneri": {
+    "tur": "rss",
+    "url": "https://www.iso.org.tr/rss/anasayfa/",
+    "ilgili": 1,
+    "en_yeni": "2026-12-19"
+   }
+  },
+  {
+   "ad": "ODMD otomotiv pazarı",
+   "istek": 2,
+   "yollar": [
+    {
+     "tur": "sayfa",
+     "url": "https://www.odmd.org.tr/",
+     "robots": "IZINLI (robots.txt erisilemez HTTP 404 (RFC 9309 2.3.1.3: kural yok))",
+     "http": 200,
+     "son_adres": "https://www.odmd.org.tr/web_2837_1/index.aspx",
+     "ilgili": 22,
+     "sonuc": "OK"
+    },
+    {
+     "tur": "sitemap",
+     "url": "https://www.odmd.org.tr/sitemap.xml",
+     "robots": "IZINLI (robots.txt erisilemez HTTP 404 (RFC 9309 2.3.1.3: kural yok))",
+     "http": 404,
+     "son_adres": null,
+     "sonuc": "OKUNAMADI (404)"
+    }
+   ],
+   "oneri": {
+    "tur": "sayfa",
+    "url": "https://www.odmd.org.tr/",
+    "ilgili": 22,
+    "en_yeni": null
+   }
+  },
+  {
+   "ad": "Türkiye Çelik Üreticileri Derneği",
+   "istek": 2,
+   "yollar": [
+    {
+     "tur": "sayfa",
+     "url": "https://www.celik.org.tr/",
+     "robots": "IZINLI (robots.txt izin veriyor)",
+     "http": 200,
+     "son_adres": "https://www.celik.org.tr/tr",
+     "ilgili": 11,
+     "sonuc": "OK"
+    },
+    {
+     "tur": "sitemap",
+     "url": "https://celik.org.tr/sitemap.xml",
+     "robots": "IZINLI (robots.txt izin veriyor)",
+     "http": 200,
+     "son_adres": null,
+     "bicim": "sitemap",
+     "oge": 500,
+     "ilgili": 202,
+     "en_yeni": "2026-12-13",
+     "ornek": [
+      {
+       "baslik": "press / basin buelteni agustos 2026",
+       "link": "https://celik.org.tr/en/info-center/press/basin-buelteni-agustos-2026",
+       "tarih": "2026-12-13"
+      },
+      {
+       "baslik": "communiques / basin buelteni agustos 2026",
+       "link": "https://celik.org.tr/fr/centre-dinfo/communiques/basin-buelteni-agustos-2026",
+       "tarih": "2026-12-13"
+      },
+      {
+       "baslik": "comunicati / basin buelteni agustos 2026",
+       "link": "https://celik.org.tr/it/centro-info/comunicati/basin-buelteni-agustos-2026",
+       "tarih": "2026-12-13"
+      }
+     ],
+     "sonuc": "OK"
+    }
+   ],
+   "oneri": {
+    "tur": "sitemap",
+    "url": "https://celik.org.tr/sitemap.xml",
+    "ilgili": 202,
+    "en_yeni": "2026-12-13"
+   }
+  }
+ ]
+}
