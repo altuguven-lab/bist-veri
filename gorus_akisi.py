@@ -5,6 +5,7 @@ Altug 15.12: "farkli gorus ve bilgi yelpazesini genisletelim; teyit edilemeyenle
      Sonuc data/kaynak_robots.json'a yazilir: "teyit edilemeyen" robots durumlari boylece her calismada birincil olarak cozulur.
   2) izinli kaynaklarda yalniz BASLIK + BAGLANTI + ilk gorulme zamani toplar (metin kopyalanmaz).
   3) bagimsiz ekonomist yorumlarini Google News RSS ile (◐ ikincil) toplar; X/Twitter okunmaz.
+  21.12 (paket186): tur = rss | sayfa | sitemap (site haritasi, lastmod) | wpjson (WordPress REST). robots kurali RFC 9309.
   4) basliklara konu etiketi koyar (faiz, enflasyon...). Yon siniflamasi YAPILMAZ.
 Arsiv: data/arsiv/gorus/YYYY.jsonl (yalniz ekleme; ayni baglanti bir kez). Cikti: data/gorus_akisi.json / .md
 """
@@ -61,7 +62,71 @@ def robots_izin(url, okuyucu=None):
 
 def getir(url):
     with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=40) as f:
-        return f.read().decode("utf-8", errors="replace")
+        ham = f.read(8 * 1024 * 1024)
+    if ham[:2] == b"\x1f\x8b":                        # 21.12 (paket186): .xml.gz site haritalari
+        import gzip
+        ham = gzip.decompress(ham)
+    return ham.decode("utf-8", errors="replace")
+
+
+# ---- 21.12 (paket186): yeni okuma yontemleri ----
+def sitemap_ayristir(metin, desen=".", en_fazla=25, gun=60, bugun=None):
+    """Site haritasi (<urlset>): desene uyan adresler, lastmod'a gore yeniden eskiye; baslik = adresin son parcasi.
+    Betikle yuklenen sayfalarin (IMF, ISO gibi) yayin listesi boylece sayfa calistirilmadan gorulur."""
+    bugun = bugun or dt.date.today()
+    out = []
+    for blok in re.findall(r"<url>(.*?)</url>", metin, re.S):
+        loc = re.search(r"<loc>\s*(.*?)\s*</loc>", blok, re.S)
+        lm = re.search(r"<lastmod>\s*(.*?)\s*</lastmod>", blok, re.S)
+        if not loc or not re.search(desen, loc.group(1)):
+            continue
+        t = tarih_coz(lm.group(1)) if lm else None
+        if t and (bugun - dt.date.fromisoformat(t)).days > gun:
+            continue
+        adres = html.unescape(loc.group(1))
+        out.append((href_baslik(adres).replace("-", " "), adres, t))
+    out.sort(key=lambda x: x[2] or "", reverse=True)
+    return out[:en_fazla]
+
+
+def sitemap_alt(metin, desen=".", en_fazla=3):
+    """Site haritasi dizini (<sitemapindex>): desene uyan alt haritalar (en yeni lastmod once)."""
+    alt = []
+    for blok in re.findall(r"<sitemap>(.*?)</sitemap>", metin, re.S):
+        loc = re.search(r"<loc>\s*(.*?)\s*</loc>", blok, re.S)
+        lm = re.search(r"<lastmod>\s*(.*?)\s*</lastmod>", blok, re.S)
+        if loc and re.search(desen, loc.group(1)):
+            alt.append((tarih_coz(lm.group(1)) if lm else "", html.unescape(loc.group(1))))
+    return [u for _, u in sorted(alt, reverse=True)[:en_fazla]]
+
+
+def wpjson_ayristir(metin):
+    """WordPress REST (/wp-json/wp/v2/posts): yayinlanmis yazilarin baslik/baglanti/tarihi (herkese acik uc)."""
+    try:
+        veri = json.loads(metin)
+    except ValueError:
+        return []
+    return [(temiz((p.get("title") or {}).get("rendered", "")), p.get("link", ""), (p.get("date") or "")[:10] or None)
+            for p in veri if isinstance(p, dict) and p.get("link")]
+
+
+def ogeleri_oku(k, metin, getirici):
+    tur = k["tur"]
+    if tur == "rss":
+        return rss_ayristir(metin)
+    if tur == "wpjson":
+        return wpjson_ayristir(metin)
+    if tur == "sitemap":
+        if "<sitemapindex" in metin:
+            ogeler = []
+            for u in sitemap_alt(metin, k.get("alt_desen", ".")):
+                if robots_izin(u)[0] != "IZINLI":
+                    continue
+                time.sleep(1.0)
+                ogeler += sitemap_ayristir(getirici(u), k.get("desen", "."))
+            return sorted(ogeler, key=lambda x: x[2] or "", reverse=True)[:25]
+        return sitemap_ayristir(metin, k.get("desen", "."))
+    return sayfa_ayristir(metin, k["url"], k.get("desen", "."), baslik_kaynagi=k.get("baslik", "metin"))
 
 
 def rss_ayristir(metin):
@@ -129,8 +194,7 @@ def kaynak_topla(k, konular, okuyucu=None, getirici=getir):
     except Exception as e:                                             # noqa: BLE001
         kayit["sayfa"] = f"SAYFA_OKUNAMADI: {type(e).__name__}"
         return kayit, []
-    ogeler = rss_ayristir(metin) if k["tur"] == "rss" else sayfa_ayristir(metin, k["url"], k.get("desen", "."),
-                                                                         baslik_kaynagi=k.get("baslik", "metin"))
+    ogeler = ogeleri_oku(k, metin, getirici)
     kayit["sayfa"] = "OK" if ogeler else "BASLIK_YOK"
     kayit["baslik_sayisi"] = len(ogeler)
     teyit = "birincil"                                                 # kaynagin kendi yayini

@@ -1,0 +1,14 @@
+# GORUS KAYNAK KESFI (21.12.2026, paket186) - elle tetiklenir (Gorus Kaynak Kesfi). SALT VERI, TAVSIYE DEGILDIR.
+# Amac: 16.12'de kapatilan (aktif: false) kaynaklar icin RFC 9309 robots kuralinda yeniden deneme ve yeni okuma yollari:
+#   RSS/Atom (sayfanin kendi <link rel=alternate> bildirimi), WordPress REST (sayfanin kendi api.w.org bildirimi),
+#   site haritasi (robots.txt Sitemap satiri ya da standart /sitemap.xml), gerekirse sayfanin tarayiciyla calistirilmasi.
+# Kimlik durust; robots izin vermiyorsa ya da sayfa 401/403 donerse o yol birakilir (tekrar denenmez, asilmaz).
+# Sonuc yalniz rapordur (data/kesif/gorus_kesif.*); config/gorus_kaynaklari.yml'ye otomatik yazilmaz.
+kaynaklar:
+  - {ad: "TÜSİAD", baslangic: ["https://tusiad.org/tr/yayinlar", "https://tusiad.org/tr/basin-bultenleri"], anahtar: "rapor|yayin|basin|ekonomi|degerlendirme"}
+  - {ad: "Koç Üniv. EAF", baslangic: ["https://eaf.ku.edu.tr/"], anahtar: "enflasyon|beklenti|politika|rapor|not"}
+  - {ad: "IMF - Türkiye", baslangic: ["https://www.imf.org/en/Countries/TUR", "https://www.imf.org/en/News"], anahtar: "turkiye|turkey|tur"}
+  - {ad: "EBRD - Türkiye", baslangic: ["https://www.ebrd.com/home/what-we-do/where-we-invest/turkiye.html"], anahtar: "turkiye|turkey"}
+  - {ad: "İSO Türkiye İmalat PMI", baslangic: ["https://www.iso.org.tr/projeler/turkiye-imalat-pmi/", "https://www.iso.org.tr/"], anahtar: "pmi|imalat"}
+  - {ad: "ODMD otomotiv pazarı", baslangic: ["https://www.odmd.org.tr/"], anahtar: "pazar|bulten|basin|aylik|veri"}
+  - {ad: "Türkiye Çelik Üreticileri Derneği", baslangic: ["https://www.celik.org.tr/"], anahtar: "istatistik|uretim|basin|bulten"}
