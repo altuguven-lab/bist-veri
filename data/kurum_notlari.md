@@ -1,6 +1,6 @@
 # Kurum notları (birincil sayfa özeti; salt veri, tavsiye değildir)
 
-Üretim 2026-12-21T08:34 UTC. Kaynak: kurumların kendi sayfaları, GitHub Actions okuması (robots.txt'e uyulur). Yalnız sayfanın tarihi, kurumun kendi kısa özeti ve rakamlı kısa cümleler; not metni kopyalanmaz.
+Üretim 2026-12-21T08:49 UTC. Kaynak: kurumların kendi sayfaları, GitHub Actions okuması (robots.txt'e uyulur). Yalnız sayfanın tarihi, kurumun kendi kısa özeti ve rakamlı kısa cümleler; not metni kopyalanmaz.
 
 ## 2026-12-16 · ING · [Turkey 16 December Monitoring Turkey: Reserve pressures delay monetary easing Read this Article](https://think.ing.com/articles/monitoring-turkey-reserve-pressures-delay-monetary-easing/)
 - sayfa tarihi: 2026-12-16 (json-ld) · okuma 2026-12-18T13:15 UTC
