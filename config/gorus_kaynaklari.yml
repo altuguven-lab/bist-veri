@@ -28,13 +28,13 @@ kaynaklar:
      alt_desen: "news-sitemap|publications-sitemap", desen: "turkiye|turkey", robots_16_12: "okunamadi",
      not: "21.12 kesif: robots.txt Allow /, Sitemap satiri; haber+yayin haritalarinda Turkiye 9 oge (en yeni 18.12).", url_teyit: "evet (21.12 kesif)"}
   # --- mikro / sektor verisi: yeni bulten yayimlandi mi (baslik); sayi ayristirma YOK ---
-  - {ad: "İSO Türkiye İmalat PMI", katman: mikro, tur: sitemap, url: "https://www.iso.org.tr/sitemap", desen: "/(haberler|news)/.*pmi",
+  - {ad: "İSO Türkiye İmalat PMI", katman: mikro, tur: sitemap, url: "https://www.iso.org.tr/sitemap", desen: "/haberler/.*pmi",
      not: "21.12 kesif: robots.txt Sitemap satiri; haritada PMI duyurulari (en yeni 15.12 Kasim 2026 PMI). Eski proje adresi 404.",
      robots_16_12: "bakilamadi", url_teyit: "evet (21.12 kesif)", hisseler: [EREGL, SISE, ARCLK]}
   - {ad: "TİM ihracat rakamları", katman: mikro, tur: sayfa, url: "https://tim.org.tr/tr/ihracat-rakamlari", desen: "files/downloads/rakamlar/.*ulkeler-konsolide",
      baslik: href, robots_16_12: "izinli (16.12 ilk calisma)", url_teyit: "evet (16.12; aylik xlsx dosyalari files/downloads/rakamlar/YYYY/M/)", hisseler: [FROTO, TOASO, ARCLK]}
-  - {ad: "ODMD otomotiv pazarı", katman: mikro, tur: sayfa, url: "https://www.odmd.org.tr/web_2837_1/index.aspx", desen: "entitialfocus\\.aspx\\?primary_id=[0-9]+",
-     not: "21.12 kesif: robots.txt 404 (izinli); ana sayfa yeni adrese yonleniyor, haber baglantilari entitialfocus.aspx.", robots_16_12: "okunamadi", url_teyit: "evet (21.12 kesif)", hisseler: [FROTO, TOASO, DOAS]}
+  - {ad: "ODMD otomotiv pazarı", katman: mikro, tur: sayfa, url: "https://www.odmd.org.tr/web_2837_1/index.aspx", desen: "entitialfocus\\.aspx\\?primary_id=[0-9]+.*type=25",
+     not: "21.12 kesif: robots.txt 404 (izinli); ana sayfa yeni adrese yonleniyor, haber baglantilari entitialfocus.aspx type=25 (type=31/32 kisi sayfalari, alinmaz). Aylik pazar verisi sayfadan okunamiyor; haber sorgusu surer.", robots_16_12: "okunamadi", url_teyit: "evet (21.12 kesif)", hisseler: [FROTO, TOASO, DOAS]}
   - {ad: "OSD üretim bültenleri", katman: mikro, tur: sayfa, url: "https://www.osd.org.tr/osd-yayinlari/otomotiv-sanayii-uretim-bultenleri", desen: "saved-files.*\\.pdf",
      baslik: href, robots_16_12: "izinli (16.12 ilk calisma)", url_teyit: "evet (16.12; PDF'ler saved-files altinda)", hisseler: [FROTO, TOASO, OTKAR]}
   - {ad: "DHMİ yolcu istatistikleri", katman: mikro, tur: sayfa, url: "https://www.dhmi.gov.tr/Sayfalar/Istatistikler.aspx", desen: "Attachments/[0-9]+/YOLCU",

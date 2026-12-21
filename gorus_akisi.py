@@ -81,7 +81,7 @@ def sitemap_ayristir(metin, desen=".", en_fazla=25, gun=60, bugun=None):
         if not loc or not re.search(desen, loc.group(1)):
             continue
         t = tarih_coz(lm.group(1)) if lm else None
-        if t and (bugun - dt.date.fromisoformat(t)).days > gun:
+        if not t or (bugun - dt.date.fromisoformat(t)).days > gun:   # 21.12 (paket188): tarihsiz oge alinmaz (EBRD 2009-2012 arsivi)
             continue
         adres = html.unescape(loc.group(1))
         out.append((href_baslik(adres).replace("-", " "), adres, t))
@@ -198,7 +198,8 @@ def kaynak_topla(k, konular, okuyucu=None, getirici=getir):
     kayit["sayfa"] = "OK" if ogeler else "BASLIK_YOK"
     kayit["baslik_sayisi"] = len(ogeler)
     teyit = "birincil"                                                 # kaynagin kendi yayini
-    return kayit, [{"kaynak": k["ad"], "katman": k["katman"], "teyit": teyit, "baslik": b[:200], "link": l, "tarih": t,
+    ek = {"tarih_notu": "site haritasi guncelleme tarihi (yayin tarihi olmayabilir)"} if k["tur"] == "sitemap" else {}
+    return kayit, [{**ek, "kaynak": k["ad"], "katman": k["katman"], "teyit": teyit, "baslik": b[:200], "link": l, "tarih": t,
                     "konular": konu_bul(b, konular), "hisseler": k.get("hisseler", [])} for b, l, t in ogeler[:25]]
 
 

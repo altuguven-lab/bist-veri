@@ -15,6 +15,6 @@ def test_gorus_kaynaklari_gecerli():
         assert ad[a].get("aktif") is not False
     for a in ("TÜSİAD", "Koç Üniv. EAF"):                 # sayfa 403: asilmaz, haber sorgusuyla izlenir
         assert ad[a]["aktif"] is False and "403" in ad[a]["not"]
-    assert re.search(ad["ODMD otomotiv pazarı"]["desen"], "/web_2837_1/entitialfocus.aspx?primary_id=6167&target=c")
+    assert re.search(ad["ODMD otomotiv pazarı"]["desen"], "/web_2837_1/entitialfocus.aspx?primary_id=6167&target=c&type=25")
     assert re.search(ad["İSO Türkiye İmalat PMI"]["desen"],
-                     "https://www.iso.org.tr/news/ici-released-november-2026-turkiye-manufacturing-pmi-and-turkiye-sector-pmi-report/")
+                     "https://www.iso.org.tr/haberler/diger-haberler/iso-turkiye-imalat-pmi-kasim-2026-raporu-ile-turkiye-sektorel-pmi-raporu-aciklandi/")
