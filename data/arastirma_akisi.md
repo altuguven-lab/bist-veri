@@ -9,7 +9,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 30 |
 | haber | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
-| kurum_yayin_sayfalari | OK | 44 |
+| kurum_yayin_sayfalari | OK | 43 |
 | kuresel_gorunum | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
 | robots.txt arastirma.isyatirim.com.tr | IZINLI: robots.txt izin veriyor | - |
 | robots.txt hedeffiyat.com.tr | IZINLI: robots.txt izin veriyor | - |
@@ -23,6 +23,20 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 | Tarih | Sembol | Kurum (kademe) | Hedef TL | Tavsiye | Revizyon | Kaynak |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | THYAO | Tacirler Yatırım (B) | 424.0 | AL | YUKARI (414.0 → 2.4%) | ✅ (toplayıcı) |
+| 2026-12-22 | MGROS | Tacirler Yatırım (B) | 900.0 | AL | ASAGI (979.0 → -8.1%) | ✅ (toplayıcı) |
+| 2026-12-22 | SAHOL | Tacirler Yatırım (B) | 175.0 | AL | ASAGI (183.0 → -4.4%) | ✅ (toplayıcı) |
+| 2026-12-22 | FROTO | Tacirler Yatırım (B) | 112.0 | AL | ASAGI (122.0 → -8.2%) | ✅ (toplayıcı) |
+| 2026-12-22 | KCHOL | Tacirler Yatırım (B) | 342.0 | AL | ASAGI (364.0 → -6.0%) | ✅ (toplayıcı) |
+| 2026-12-22 | ASELS | Tacirler Yatırım (B) | 530.0 | AL | YUKARI (480.0 → 10.4%) | ✅ (toplayıcı) |
+| 2026-12-22 | ASTOR | Tacirler Yatırım (B) | 320.0 | AL | ASAGI (340.0 → -5.9%) | ✅ (toplayıcı) |
+| 2026-12-22 | BIMAS | Tacirler Yatırım (B) | 543.0 | AL | YUKARI (463.5 → 17.2%) | ✅ (toplayıcı) |
+| 2026-12-22 | SISE | Gedik Yatırım (B) | 58.48 | Endeks Üstü Getiri | ASAGI (68.0 → -14.0%) | ✅ (toplayıcı) |
+| 2026-12-22 | SAHOL | Gedik Yatırım (B) | 149.0 | Endeks Üstü Getiri | YUKARI (138.2 → 7.8%) | ✅ (toplayıcı) |
+| 2026-12-22 | TOASO | Gedik Yatırım (B) | 461.0 | Endekse Paralel Getiri | ASAGI (496.7 → -7.2%) | ✅ (toplayıcı) |
+| 2026-12-22 | TUPRS | Gedik Yatırım (B) | 485.0 | Endekse Paralel Getiri | ASAGI (501.0 → -3.2%) | ✅ (toplayıcı) |
+| 2026-12-22 | FROTO | Gedik Yatırım (B) | 113.0 | Endeks Üstü Getiri | ASAGI (166.4 → -32.1%) | ✅ (toplayıcı) |
+| 2026-12-22 | EREGL | Gedik Yatırım (B) | 53.52 | Endeks Üstü Getiri | ASAGI (59.2 → -9.6%) | ✅ (toplayıcı) |
 | 2026-12-21 | THYAO | KuveytTürk Yatırım (-) | 429.0 | AL | YUKARI (400.0 → 7.3%) | ✅ (toplayıcı) |
 | 2026-12-21 | PGSUS | KuveytTürk Yatırım (-) | 270.0 | AL | YUKARI (241.0 → 12.0%) | ✅ (toplayıcı) |
 | 2026-12-21 | EKGYO | KuveytTürk Yatırım (-) | 28.5 | AL | ASAGI (31.0 → -8.1%) | ✅ (toplayıcı) |
@@ -57,6 +71,22 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 | Tarih | Sembol | Kurum (kademe) | Hedef TL | Tavsiye | Revizyon | Kaynak |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | TTRAK | Tacirler Yatırım (B) | 495.0 | TUT | ASAGI (530.0 → -6.6%) | ✅ (toplayıcı) |
+| 2026-12-22 | MPARK | Tacirler Yatırım (B) | 635.0 | AL | ASAGI (645.0 → -1.6%) | ✅ (toplayıcı) |
+| 2026-12-22 | TABGD | Tacirler Yatırım (B) | 325.0 | AL | ASAGI (411.0 → -20.9%) | ✅ (toplayıcı) |
+| 2026-12-22 | DESA | Tacirler Yatırım (B) | 13.0 | AL | ASAGI (18.0 → -27.8%) | ✅ (toplayıcı) |
+| 2026-12-22 | DOHOL | Tacirler Yatırım (B) | 36.0 | AL | YUKARI (34.4 → 4.7%) | ✅ (toplayıcı) |
+| 2026-12-22 | ARCLK | Tacirler Yatırım (B) | 98.0 | TUT | ASAGI (141.0 → -30.5%) | ✅ (toplayıcı) |
+| 2026-12-22 | RGYAS | Gedik Yatırım (B) | 338.0 | Endeks Üstü Getiri | YUKARI (323.0 → 4.6%) | ✅ (toplayıcı) |
+| 2026-12-22 | TKFEN | Gedik Yatırım (B) | 270.0 | Endekse Paralel Getiri | ASAGI (280.0 → -3.6%) | ✅ (toplayıcı) |
+| 2026-12-22 | TTRAK | Gedik Yatırım (B) | 580.0 | Endekse Paralel Getiri | ASAGI (640.5 → -9.4%) | ✅ (toplayıcı) |
+| 2026-12-22 | GOODY | Gedik Yatırım (B) | 2.4 | Endekse Paralel Getiri | ASAGI (3.5 → -31.4%) | ✅ (toplayıcı) |
+| 2026-12-22 | KLKIM | Gedik Yatırım (B) | 28.0 | Endekse Paralel Getiri | ASAGI (35.0 → -20.0%) | ✅ (toplayıcı) |
+| 2026-12-22 | HOROZ | Gedik Yatırım (B) | 40.76 | Endekse Paralel Getiri | ASAGI (87.9 → -53.6%) ⚠ buyuk fark: pay/hak duzeltmesi ya da eski kayit olabilir, teyitsiz | ✅ (toplayıcı) |
+| 2026-12-22 | KORDS | Gedik Yatırım (B) | 3.25 | Endekse Paralel Getiri | ASAGI (4.75 → -31.6%) | ✅ (toplayıcı) |
+| 2026-12-22 | KCAER | Gedik Yatırım (B) | 17.28 | Endeks Üstü Getiri | ASAGI (19.7 → -12.3%) | ✅ (toplayıcı) |
+| 2026-12-22 | KRDMD | Gedik Yatırım (B) | 50.5 | Endekse Paralel Getiri | ASAGI (60.83 → -17.0%) | ✅ (toplayıcı) |
+| 2026-12-22 | LKMNH | Gedik Yatırım (B) | 15.32 | Endeks Üstü Getiri | ASAGI (23.7 → -35.4%) | ✅ (toplayıcı) |
 | 2026-12-21 | GRSEL | KuveytTürk Yatırım (-) | 430.0 | AL | YUKARI (422.0 → 1.9%) | ✅ (toplayıcı) |
 | 2026-12-21 | LKMNH | KuveytTürk Yatırım (-) | 16.1 | AL | ASAGI (21.0 → -23.3%) | ✅ (toplayıcı) |
 | 2026-12-21 | MPARK | KuveytTürk Yatırım (-) | 695.0 | AL | YUKARI (608.0 → 14.3%) | ✅ (toplayıcı) |
@@ -71,25 +101,17 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | 2026-12-18 | TURSG | İş Yatırım (A) | 5.91 | AL | AYNI | ✅ (toplayıcı) |
 | 2026-12-18 | ANHYT | İş Yatırım (A) | 162.9 | AL | AYNI | ✅ (toplayıcı) |
 | 2026-12-18 | ANSGR | İş Yatırım (A) | 45.08 | AL | AYNI | ✅ (toplayıcı) |
-| 2026-12-18 | AGESA | İş Yatırım (A) | 384.83 | AL | AYNI | ✅ (toplayıcı) |
-| 2026-12-18 | TSKB | Phillip Capital (B) | 18.4 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
-| 2026-12-17 | AKFYE | İş Yatırım (A) | 3.57 | AL | ASAGI (4.53 → -21.2%) | ✅ (toplayıcı) |
-| 2026-12-17 | RGYAS | Garanti BBVA Yatırım (A-) | 398.0 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
-| 2026-12-17 | ISGYO | Garanti BBVA Yatırım (A-) | 27.8 | Endekse Paralel Getiri | AYNI | ✅ (toplayıcı) |
-| 2026-12-17 | TRGYO | Garanti BBVA Yatırım (A-) | 168.0 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
-| 2026-12-17 | AVPGY | Garanti BBVA Yatırım (A-) | 96.0 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
-| 2026-12-17 | ATAKP | İş Yatırım (A) | 40.23 | TUT | ASAGI (69.0 → -41.7%) ⚠ buyuk fark: pay/hak duzeltmesi ya da eski kayit olabilir, teyitsiz | ✅ (toplayıcı) |
-| 2026-12-17 | KOTON | İş Yatırım (A) | 18.37 | AL | ASAGI (26.62 → -31.0%) | ✅ (toplayıcı) |
-| 2026-12-17 | DOAS | İş Yatırım (A) | 148.7 | TUT | ASAGI (205.1 → -27.5%) | ✅ (toplayıcı) |
-| 2026-12-17 | MOGAN | İş Yatırım (A) | 10.96 | AL | ASAGI (16.6 → -34.0%) | ✅ (toplayıcı) |
-| 2026-12-17 | YATAS | İş Yatırım (A) | 37.78 | AL | ASAGI (49.97 → -24.4%) | ✅ (toplayıcı) |
-| 2026-12-17 | TSKB | İş Yatırım (A) | 14.55 | AL | ASAGI (20.0 → -27.2%) | ✅ (toplayıcı) |
-| 2026-12-17 | AYDEM | İş Yatırım (A) | 30.14 | AL | ASAGI (40.3 → -25.2%) | ✅ (toplayıcı) |
-| 2026-12-17 | GWIND | İş Yatırım (A) | 32.35 | AL | ASAGI (39.0 → -17.1%) | ✅ (toplayıcı) |
-| 2026-12-17 | TABGD | İş Yatırım (A) | 337.58 | AL | ASAGI (411.41 → -17.9%) | ✅ (toplayıcı) |
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-22 [ELÜS Günlük Bülteni 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/elus-gunluk-bulteni-22-12-2026/) (diger)
+- 2026-12-22 [FX Teknik Analiz Raporu 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/fx-teknik-analiz-raporu-22-12-2026/) (diger)
+- 2026-12-22 [En Çok Önerilenler Listesinde Değişiklikler](https://arastirma.isyatirim.com.tr/2026/12/22/en-cok-onerilenler-listesinde-degisiklikler-53/) (diger)
+- 2026-12-22 [Piyasalarda Bugün 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/piyasalarda-bugun-22-12-2026/) (diger)
+- 2026-12-22 [TRCAS.IS: Turcas Holding Toplantı Notları](https://arastirma.isyatirim.com.tr/2026/12/22/trcas-is-turcas-holding-toplanti-notlari/) (diger)
+- 2026-12-22 [Pay Geri Alımları 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/pay-geri-alimlari-22-12-2026/) (diger)
+- 2026-12-22 [Günlük Yabancı Oranları 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/gunluk-yabanci-oranlari-22-12-2026/) (diger)
+- 2026-12-22 [Teknik Bülten 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/teknik-bulten-22-12-2026/) (diger)
 - 2026-12-22 [Günlük Açığa Satış Bilgileri 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/gunluk-aciga-satis-bilgileri-22-12-2026/) (diger)
 - 2026-12-21 [Uluslararası Piyasalar Kapanış Raporu – 21.12.2026](https://arastirma.isyatirim.com.tr/2026/12/22/uluslararasi-piyasalar-kapanis-raporu-21-12-2026/) (diger)
 - 2026-12-21 [İş Varant Raporu: İş Varant 21/12/2026](https://arastirma.isyatirim.com.tr/2026/12/21/is-varant-raporu-is-varant-21-12-2026/) (diger)
