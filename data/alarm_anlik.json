@@ -1,351 +1,87 @@
 {
- "gun": "2026-12-21",
- "son_bar": "2026-12-21 17:45:00+03:00",
- "fiyat_guncelleme_utc": "2026-12-21T16:42:14.628447Z",
+ "gun": "2026-12-22",
+ "son_bar": null,
+ "fiyat_guncelleme_utc": "2026-12-22T07:05:45.201515Z",
  "alarmlar": [
   {
    "saat_tr": "10:00",
-   "kod": "THYAO",
-   "sinyal": "P3_SKOR_AL",
-   "karar": "ADAY AL",
-   "tip": "giris",
-   "alarm_fiyat": 340.0,
-   "alarmda_gun_ici_pct": 0.67,
-   "son": 339.5,
-   "alarmdan_pct": -0.15
-  },
-  {
-   "saat_tr": "10:00",
-   "kod": "ISCTR",
-   "sinyal": "P3_SKOR_AL",
-   "karar": "ADAY AL",
-   "tip": "giris",
-   "alarm_fiyat": 11.17,
-   "alarmda_gun_ici_pct": 0.72,
-   "son": 11.43,
-   "alarmdan_pct": 2.33
-  },
-  {
-   "saat_tr": "10:15",
-   "kod": "TOASO",
-   "sinyal": "P2_ADAY",
-   "karar": "ADAY AL",
-   "tip": "giris",
-   "alarm_fiyat": 289.5,
-   "alarmda_gun_ici_pct": 0.52,
-   "son": 291.75,
-   "alarmdan_pct": 0.78
-  },
-  {
-   "saat_tr": "10:30",
-   "kod": "MGROS",
-   "sinyal": "IC_STOP",
+   "kod": "ASTOR",
+   "sinyal": "ACIL_CIK",
    "karar": "PAS GEC",
    "tip": "risk",
-   "alarm_fiyat": 415.5,
-   "alarmda_gun_ici_pct": 0.12,
-   "son": 415.25,
-   "alarmdan_pct": -0.06
-  },
-  {
-   "saat_tr": "10:30",
-   "kod": "ASELS",
-   "sinyal": "IC_STOP",
-   "karar": "ADAY AL",
-   "tip": "risk",
-   "alarm_fiyat": 358.0,
-   "alarmda_gun_ici_pct": 1.06,
-   "son": 358.75,
-   "alarmdan_pct": 0.21
-  },
-  {
-   "saat_tr": "10:45",
-   "kod": "YKBNK",
-   "sinyal": "P3_SKOR_AL",
-   "karar": "ADAY AL",
-   "tip": "giris",
-   "alarm_fiyat": 31.52,
-   "alarmda_gun_ici_pct": 1.87,
-   "son": 31.54,
-   "alarmdan_pct": 0.06
-  },
-  {
-   "saat_tr": "11:15",
-   "kod": "GARAN",
-   "sinyal": "P3_SKOR_AL",
-   "karar": "ADAY AL",
-   "tip": "giris",
-   "alarm_fiyat": 142.2,
-   "alarmda_gun_ici_pct": 1.72,
-   "son": 141.1,
-   "alarmdan_pct": -0.77
-  },
-  {
-   "saat_tr": "11:30",
-   "kod": "ENKAI",
-   "sinyal": "P2_ADAY",
-   "karar": "ADAY AL",
-   "tip": "giris",
-   "alarm_fiyat": 79.5,
-   "alarmda_gun_ici_pct": 1.53,
-   "son": 80.05,
-   "alarmdan_pct": 0.69
-  },
-  {
-   "saat_tr": "12:00",
-   "kod": "EREGL",
-   "sinyal": "P3_SKOR_AL",
-   "karar": "ADAY AL",
-   "tip": "giris",
-   "alarm_fiyat": 30.62,
-   "alarmda_gun_ici_pct": 1.46,
-   "son": 30.46,
-   "alarmdan_pct": -0.52
-  },
-  {
-   "saat_tr": "13:00",
-   "kod": "TUPRS",
-   "sinyal": "IC_STOP",
-   "karar": "PAS GEC",
-   "tip": "risk",
-   "alarm_fiyat": 351.25,
-   "alarmda_gun_ici_pct": 1.08,
-   "son": 350.0,
-   "alarmdan_pct": -0.36
-  },
-  {
-   "saat_tr": "13:15",
-   "kod": "TCELL",
-   "sinyal": "P2_ADAY",
-   "karar": "ADAY AL",
-   "tip": "giris",
-   "alarm_fiyat": 83.7,
-   "alarmda_gun_ici_pct": 1.39,
-   "son": 83.05,
-   "alarmdan_pct": -0.78
-  },
-  {
-   "saat_tr": "13:15",
-   "kod": "FROTO",
-   "sinyal": "IC_STOP",
-   "karar": "ADAY AL",
-   "tip": "risk",
-   "alarm_fiyat": 64.1,
-   "alarmda_gun_ici_pct": 1.5,
-   "son": 62.9,
-   "alarmdan_pct": -1.87
-  },
-  {
-   "saat_tr": "14:30",
-   "kod": "PETKM",
-   "sinyal": "IC_STOP",
-   "karar": "PAS GEC",
-   "tip": "risk",
-   "alarm_fiyat": 14.93,
-   "alarmda_gun_ici_pct": 0.81,
-   "son": 14.63,
-   "alarmdan_pct": -2.01
-  },
-  {
-   "saat_tr": "14:30",
-   "kod": "GARAN",
-   "sinyal": "IC_STOP",
-   "karar": "PAS GEC",
-   "tip": "risk",
-   "alarm_fiyat": 142.3,
-   "alarmda_gun_ici_pct": 1.79,
-   "son": 141.1,
-   "alarmdan_pct": -0.84
-  },
-  {
-   "saat_tr": "14:30",
-   "kod": "KCHOL",
-   "sinyal": "IC_STOP",
-   "karar": "PAS GEC",
-   "tip": "risk",
-   "alarm_fiyat": 183.6,
-   "alarmda_gun_ici_pct": 1.38,
-   "son": 181.4,
-   "alarmdan_pct": -1.2
-  },
-  {
-   "saat_tr": "14:45",
-   "kod": "AKBNK",
-   "sinyal": "IC_STOP",
-   "karar": "PAS GEC",
-   "tip": "risk",
-   "alarm_fiyat": 59.0,
-   "alarmda_gun_ici_pct": 3.42,
-   "son": 58.95,
-   "alarmdan_pct": -0.08
-  },
-  {
-   "saat_tr": "14:45",
-   "kod": "ENJSA",
-   "sinyal": "P2_ADAY",
-   "karar": "ADAY AL",
-   "tip": "giris",
-   "alarm_fiyat": 105.9,
-   "alarmda_gun_ici_pct": 1.05,
-   "son": 106.3,
-   "alarmdan_pct": 0.38
-  },
-  {
-   "saat_tr": "14:45",
-   "kod": "TOASO",
-   "sinyal": "IC_STOP",
-   "karar": "ADAY AL",
-   "tip": "risk",
-   "alarm_fiyat": 290.75,
-   "alarmda_gun_ici_pct": 0.95,
-   "son": 291.75,
-   "alarmdan_pct": 0.34
-  },
-  {
-   "saat_tr": "15:00",
-   "kod": "ALARK",
-   "sinyal": "IC_STOP",
-   "karar": "PAS GEC",
-   "tip": "risk",
-   "alarm_fiyat": 107.6,
-   "alarmda_gun_ici_pct": 0.37,
-   "son": 107.3,
-   "alarmdan_pct": -0.28
-  },
-  {
-   "saat_tr": "15:15",
-   "kod": "SAHOL",
-   "sinyal": "IC_STOP",
-   "karar": "PAS GEC",
-   "tip": "risk",
-   "alarm_fiyat": 76.0,
-   "alarmda_gun_ici_pct": 2.29,
-   "son": 75.7,
-   "alarmdan_pct": -0.39
-  },
-  {
-   "saat_tr": "15:15",
-   "kod": "EREGL",
-   "sinyal": "IC_STOP",
-   "karar": "PAS GEC",
-   "tip": "risk",
-   "alarm_fiyat": 30.74,
-   "alarmda_gun_ici_pct": 1.86,
-   "son": 30.46,
-   "alarmdan_pct": -0.91
-  },
-  {
-   "saat_tr": "16:15",
-   "kod": "HALKB",
-   "sinyal": "IC_STOP",
-   "karar": "PAS GEC",
-   "tip": "risk",
-   "alarm_fiyat": 36.7,
-   "alarmda_gun_ici_pct": 4.92,
-   "son": 36.24,
-   "alarmdan_pct": -1.25
-  },
-  {
-   "saat_tr": "16:45",
-   "kod": "PGSUS",
-   "sinyal": "IC_STOP",
-   "karar": "IZLE",
-   "tip": "risk",
-   "alarm_fiyat": 171.5,
-   "alarmda_gun_ici_pct": 2.14,
-   "son": 171.2,
-   "alarmdan_pct": -0.17
-  },
-  {
-   "saat_tr": "17:45",
-   "kod": "OTKAR",
-   "sinyal": "IC_STOP",
-   "karar": "PAS GEC",
-   "tip": "risk",
-   "alarm_fiyat": 298.0,
-   "alarmda_gun_ici_pct": -4.33,
-   "son": 298.0,
-   "alarmdan_pct": 0.0
-  },
-  {
-   "saat_tr": "17:45",
-   "kod": "ENJSA",
-   "sinyal": "IC_STOP",
-   "karar": "ADAY AL",
-   "tip": "risk",
-   "alarm_fiyat": 106.4,
-   "alarmda_gun_ici_pct": 1.53,
-   "son": 106.3,
-   "alarmdan_pct": -0.09
+   "alarm_fiyat": 140.0,
+   "alarmda_gun_ici_pct": -4.04,
+   "son": null,
+   "alarmdan_pct": null
   }
  ],
  "adaylar": [
   {
+   "kod": "THYAO",
+   "durum": "ARASTIR",
+   "aday_gunu": "2026-12-21",
+   "gun_ici_pct": null
+  },
+  {
    "kod": "DOHOL",
    "durum": "ARASTIR",
-   "aday_gunu": "2026-12-18",
-   "gun_ici_pct": 1.98
+   "aday_gunu": "2026-12-21",
+   "gun_ici_pct": null
   },
   {
-   "kod": "ALARK",
+   "kod": "BIMAS",
    "durum": "ARASTIR",
-   "aday_gunu": "2026-12-18",
-   "gun_ici_pct": 0.09
-  },
-  {
-   "kod": "CCOLA",
-   "durum": "ARASTIR",
-   "aday_gunu": "2026-12-18",
-   "gun_ici_pct": -3.18
+   "aday_gunu": "2026-12-21",
+   "gun_ici_pct": null
   },
   {
    "kod": "TOASO",
    "durum": "IZLE",
-   "aday_gunu": "2026-12-18",
-   "gun_ici_pct": 1.3
+   "aday_gunu": "2026-12-21",
+   "gun_ici_pct": null
   },
   {
    "kod": "TUPRS",
    "durum": "IZLE",
-   "aday_gunu": "2026-12-18",
-   "gun_ici_pct": 0.72
+   "aday_gunu": "2026-12-21",
+   "gun_ici_pct": null
   },
   {
-   "kod": "PGSUS",
+   "kod": "ALARK",
    "durum": "IZLE",
-   "aday_gunu": "2026-12-18",
-   "gun_ici_pct": 1.97
+   "aday_gunu": "2026-12-21",
+   "gun_ici_pct": null
   },
   {
-   "kod": "BIMAS",
+   "kod": "ENKAI",
    "durum": "IZLE",
-   "aday_gunu": "2026-12-18",
-   "gun_ici_pct": 1.66
+   "aday_gunu": "2026-12-21",
+   "gun_ici_pct": null
   },
   {
-   "kod": "THYAO",
+   "kod": "TRGYO",
    "durum": "IZLE",
-   "aday_gunu": "2026-12-18",
-   "gun_ici_pct": 0.52
+   "aday_gunu": "2026-12-21",
+   "gun_ici_pct": null
   },
   {
-   "kod": "SAHOL",
+   "kod": "EREGL",
    "durum": "IZLE",
-   "aday_gunu": "2026-12-18",
-   "gun_ici_pct": 1.88
+   "aday_gunu": "2026-12-21",
+   "gun_ici_pct": null
   },
   {
-   "kod": "TTKOM",
+   "kod": "GARAN",
    "durum": "IZLE",
-   "aday_gunu": "2026-12-18",
-   "gun_ici_pct": -0.71
+   "aday_gunu": "2026-12-21",
+   "gun_ici_pct": null
   },
   {
-   "kod": "AKBNK",
+   "kod": "YKBNK",
    "durum": "IZLE",
-   "aday_gunu": "2026-12-18",
-   "gun_ici_pct": 3.33
+   "aday_gunu": "2026-12-21",
+   "gun_ici_pct": null
   }
  ],
- "onceki_kapanis_gunu": "2026-12-18"
+ "onceki_kapanis_gunu": "2026-12-21"
 }
