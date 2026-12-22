@@ -1,6 +1,6 @@
 # Beklentiler, sürprizler ve geniş gerçekleşen veri (bilgi katmanı)
 
-Üretim 2026-12-21T21:42 UTC. Kaynak TCMB EVDS (birincil ✅). Gözlem amaçlıdır, tavsiye değildir; hiçbir satır hisse sinyali değildir.
+Üretim 2026-12-22T13:18 UTC. Kaynak TCMB EVDS (birincil ✅). Gözlem amaçlıdır, tavsiye değildir; hiçbir satır hisse sinyali değildir.
 
 ## Beklentiler (anket)
 
@@ -69,18 +69,18 @@ Piyasa katılımcılarının ilk PPK beklentisi %36.0 (2026-12 anketi); politika
 | Issizlik orani (MA, %) | 2026-10 | 8.3 | - | -0.1 | - | -0.1 |  |
 | Konut satislari (adet) | 2026-11 | 130167.0 | -11.44 | - | - | 1619381.0 (1717181.0) | EKGYO, ENKAI |
 | Cari islemler dengesi (milyon USD) | 2026-10 | 1043.0 | 132.29 | - | - | -38435.0 (-27096.0) |  |
-| Ihracat (bin USD) | 2026-10 | 25873616.838 | 8.03 | - | - | None (None) | FROTO, TOASO, ARCLK |
-| Ithalat (bin USD) | 2026-10 | 32579997.004 | 3.39 | - | - | 380758727.93 (361117227.57) |  |
+| Ihracat (bin USD) | 2026-10 | 25873616.838 | 8.03 | - | - | 285641375.42 (270072815.05) | FROTO, TOASO, ARCLK |
+| Ithalat (bin USD) | 2026-10 | 32989662.302 | 12.11 | - | - | 366565448.49 (340580203.11) |  |
 | Turizm geliri (bin USD) | 2026-09 | 8022680.0 | 5.9 | - | - | 66429979.0 (63866941.0) | THYAO, PGSUS, TAVHL |
-| Genel butce dengesi (bin TL) | 2026-10 | -458557678.0 | None | - | - | -2641210418.9 (-2449110448.0) |  |
-| Genel butce faiz disi dengesi (bin TL) | 2026-10 | -157608801.0 | None | - | - | 142920328.1 (-410353633.0) |  |
+| Genel butce dengesi (bin TL) | 2026-11 | 157900857.0 | 5.86 | - | - | -2632463886.0 (-2266530429.9) |  |
+| Genel butce faiz disi dengesi (bin TL) | 2026-11 | 289866961.0 | 8.68 | - | - | 166074240.0 (-256168706.9) |  |
 | TUFE C cekirdek endeksi | 2026-11 | 140.3174 | 27.92 | 0.94 | 22.63 | - |  |
 | TUFE B cekirdek endeksi | 2026-11 | 140.8605 | 28.17 | 1.04 | 22.15 | - |  |
 | TUFE hizmet endeksi | 2026-11 | 151.8711 | 36.21 | 1.19 | 18.75 | - |  |
 | TUFE kira endeksi | 2026-11 | 162.716 | 38.61 | 1.69 | 33.62 | - | EKGYO |
 | Yurt ici UFE genel endeksi | VERI_YOK | - | - | - | - | - | - |
 
-İlk yayın arşivi: 0 yeni gözlem, 0 revizyon.
+İlk yayın arşivi: 2 yeni gözlem, 39 revizyon.
 Not: DİBS'ten enflasyon telafisi hesaplanmadı (⛔ EVDS'te getiri eğrisi yok, yalnız ISIN bazlı kupon oranı var).
 
 Çekilemeyen: TP.TUFE1YI.T1: HTTP Error 400: Bad Request
