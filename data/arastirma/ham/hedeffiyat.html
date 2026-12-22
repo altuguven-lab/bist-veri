@@ -1699,7 +1699,7 @@ body.swal2-no-backdrop > .swal2-shown {
 			<div class="rounded-2 bg-content p-2 pt-3">
 				<ul class="nav nav-pills mb-3 justify-content-center" id="pills-tab" role="tablist">
 					<li class="nav-item" role="presentation">
-						<button class="nav-link" id="pills-bugun-tab" data-bs-toggle="pill" data-bs-target="#pills-bugun" data-home-tab="bugun" type="button" role="tab" aria-controls="pills-bugun" aria-selected="false" tabindex="-1">Bugün Paylaşılan</button>
+						<button class="nav-link " id="pills-bugun-tab" data-bs-toggle="pill" data-bs-target="#pills-bugun" data-home-tab="bugun" type="button" role="tab" aria-controls="pills-bugun" aria-selected="false" tabindex="-1">Bugün Paylaşılan</button>
 					</li>
 					<li class="nav-item" role="presentation">
 						<button class="nav-link active" id="pills-buhafta-tab" data-bs-toggle="pill" data-bs-target="#pills-buhafta" data-home-tab="buhafta" type="button" role="tab" aria-controls="pills-buhafta" aria-selected="true">Bu Hafta Paylaşılan</button>
@@ -1712,9 +1712,26 @@ body.swal2-no-backdrop > .swal2-shown {
 					</li>
 				</ul>
 				<div class="tab-content" id="pills-tabContent">
-										<div class="tab-pane fade" id="pills-bugun" role="tabpanel" aria-labelledby="pills-bugun-tab" tabindex="0" data-home-loaded="1">
+										<div class="tab-pane fade " id="pills-bugun" role="tabpanel" aria-labelledby="pills-bugun-tab" tabindex="0" data-home-loaded="0">
 						<div id="bugunPaylasilan">
 							<div class="row bugunPaylasilanlist" id="home-tab-list-bugun">
+								<div class="col-12 text-center py-5 home-tab-placeholder text-muted"><div class="spinner-border spinner-border-sm me-2" role="status"></div>Yükleniyor...</div>							</div>
+							<div class="col-lg-12 my-4 jplist-bugunPaylasilan">
+								<div class="dropdown jplist-items-per-page" data-control-type="boot-items-per-page-dropdown" data-control-name="paging" data-control-action="paging">
+									<ul class="dropdown-menu" role="menu">
+										<li role="presentation">
+											<a role="menuitem" tabindex="-1" href="#" data-number="30" data-default="true">2 per page</a>
+										</li>
+									</ul>
+								</div>
+								<ul class="pagination pagination-sm justify-content-center jplist-pagination" data-control-type="boot-pagination" data-control-name="paging" data-control-action="paging" data-range="30" data-mode="google-like">
+								</ul>
+							</div>
+						</div>
+					</div>
+											<div class="tab-pane fade show active" id="pills-buhafta" role="tabpanel" aria-labelledby="pills-buhafta-tab" tabindex="0" data-home-loaded="1">
+						<div id="buhaftaPaylasilan">
+							<div class="row buhaftaPaylasilanlist" id="home-tab-list-buhafta">
 								
 
 
@@ -1771,1103 +1788,11 @@ body.swal2-no-backdrop > .swal2-shown {
 
 
 
-							<div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12416" class="senetbox rounded-2 p-2 mb-4" data-href="/hedef-fiyat/türk-traktör-ve-ziraat-makineleri-aş-hedef-fiyat-2026-12416" style="cursor:pointer;">
-        
-        <a href="/kurum/tacirler-yatirim-30" title="Tacirler Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/tacirler-yatirim-88.png" alt="Tacirler Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/ttrak-turk-traktor-ve-ziraat-makineleri-a.s.-423" class="senetbox-title d-block text-center py-2"><strong>TTRAK</strong> - TÜRK TRAKTÖR VE ZİRAAT MAKİNELERİ A.Ş.</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>495.00 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%46.02</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12416" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/türk-traktör-ve-ziraat-makineleri-aş-hedef-fiyat-2026-12416" title="Tacirler Yatırım, TTRAK - Türk Traktör için hedef fiyatını 530 TL'den 495 TL'ye düşürdü, tavsiyesini TUT olarak korudu" class="btn btn-sm btn-primary bg-gradient d-block">Tut</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12416" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12415" class="senetbox rounded-2 p-2 mb-4" data-href="/hedef-fiyat/türk-hava-yollari-ao-hedef-fiyat-2026-12415" style="cursor:pointer;">
-        
-        <a href="/kurum/tacirler-yatirim-30" title="Tacirler Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/tacirler-yatirim-88.png" alt="Tacirler Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/thyao-turk-hava-yollari-a.o.-410" class="senetbox-title d-block text-center py-2"><strong>THYAO</strong> - TÜRK HAVA YOLLARI A.O.</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>424.00 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%27.14</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12415" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/türk-hava-yollari-ao-hedef-fiyat-2026-12415" title="Tacirler Yatırım, THYAO - Türk Hava Yolları için hedef fiyatını 414 TL'den 424 TL'ye yükseltti, tavsiyesini AL olarak korudu" class="btn btn-sm btn-success bg-gradient d-block">Al</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12415" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12414" class="senetbox rounded-2 p-2 mb-4" data-href="/hedef-fiyat/migros-ticaret-aş-hedef-fiyat-2026-12414" style="cursor:pointer;">
-        
-        <a href="/kurum/tacirler-yatirim-30" title="Tacirler Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/tacirler-yatirim-88.png" alt="Tacirler Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/mgros-migros-ticaret-a.s.-297" class="senetbox-title d-block text-center py-2"><strong>MGROS</strong> - MİGROS TİCARET A.Ş.</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>900.00 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%123.33</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12414" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/migros-ticaret-aş-hedef-fiyat-2026-12414" title="Tacirler Yatırım, MGROS - Migros Ticaret için hedef fiyatını 979 TL'den 900 TL'ye düşürdü, tavsiyesini AL olarak korudu" class="btn btn-sm btn-success bg-gradient d-block">Al</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12414" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12413" class="senetbox rounded-2 p-2 mb-4 senetbox-katilim" data-href="/hedef-fiyat/mlp-sağlik-hizmetleri-aş-hedef-fiyat-2026-12413" style="cursor:pointer;">
-        <span class="senetbox-katilim-badge">Katılım Endeksinde</span>
-        <a href="/kurum/tacirler-yatirim-30" title="Tacirler Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/tacirler-yatirim-88.png" alt="Tacirler Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/mpark-mlp-saglik-hizmetleri-a.s.-304" class="senetbox-title d-block text-center py-2"><strong>MPARK</strong> - MLP SAĞLIK HİZMETLERİ A.Ş.</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>635.00 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%43.10</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12413" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/mlp-sağlik-hizmetleri-aş-hedef-fiyat-2026-12413" title="Tacirler Yatırım, MPARK - MLP Sağlık Hizmetleri için hedef fiyatını 645 TL'den 635 TL'ye düşürdü, tavsiyesini AL olarak korudu" class="btn btn-sm btn-success bg-gradient d-block">Al</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12413" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12412" class="senetbox rounded-2 p-2 mb-4" data-href="/hedef-fiyat/haci-ömer-sabanci-holding-aş-hedef-fiyat-2026-12412" style="cursor:pointer;">
-        
-        <a href="/kurum/tacirler-yatirim-30" title="Tacirler Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/tacirler-yatirim-88.png" alt="Tacirler Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/sahol-haci-omer-sabanci-holding-a.s.-367" class="senetbox-title d-block text-center py-2"><strong>SAHOL</strong> - HACI ÖMER SABANCI HOLDİNG A.Ş.</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>175.00 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%136.97</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12412" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/haci-ömer-sabanci-holding-aş-hedef-fiyat-2026-12412" title="Tacirler Yatırım, SAHOL - Sabancı Holding için hedef fiyatını 183 TL'den 175 TL'ye düşürdü, tavsiyesini AL olarak korudu" class="btn btn-sm btn-success bg-gradient d-block">Al</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12412" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>1</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12411" class="senetbox rounded-2 p-2 mb-4" data-href="/hedef-fiyat/tab-gida-sanayi-ve-ticaret-as-hedef-fiyat-2026-12411" style="cursor:pointer;">
-        
-        <a href="/kurum/tacirler-yatirim-30" title="Tacirler Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/tacirler-yatirim-88.png" alt="Tacirler Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/tabgd-tab-gida-sanayi-ve-ticaret-a.s-567" class="senetbox-title d-block text-center py-2"><strong>TABGD</strong> - TAB GIDA SANAYI VE TICARET A.S</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>325.00 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%99.88</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12411" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/tab-gida-sanayi-ve-ticaret-as-hedef-fiyat-2026-12411" title="Tacirler Yatırım, TABGD - Tab Gıda için hedef fiyatını 411 TL'den 325 TL'ye düşürdü, tavsiyesini AL olarak korudu" class="btn btn-sm btn-success bg-gradient d-block">Al</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12411" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12410" class="senetbox rounded-2 p-2 mb-4" data-href="/hedef-fiyat/desa-deri-sanayi-ve-ticaret-aş-hedef-fiyat-2026-12410" style="cursor:pointer;">
-        
-        <a href="/kurum/tacirler-yatirim-30" title="Tacirler Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/tacirler-yatirim-88.png" alt="Tacirler Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/desa-desa-deri-sanayi-ve-ticaret-a.s.-116" class="senetbox-title d-block text-center py-2"><strong>DESA</strong> - DESA DERİ SANAYİ VE TİCARET A.Ş.</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>13.00 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%118.86</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12410" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/desa-deri-sanayi-ve-ticaret-aş-hedef-fiyat-2026-12410" title="Tacirler Yatırım, DESA - Desa için hedef fiyatını 18 TL'den 13 TL'ye düşürdü, tavsiyesini AL olarak korudu" class="btn btn-sm btn-success bg-gradient d-block">Al</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12410" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>1</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12409" class="senetbox rounded-2 p-2 mb-4" data-href="/hedef-fiyat/doğan-şirketler-grubu-holding-aş-hedef-fiyat-2026-12409" style="cursor:pointer;">
-        
-        <a href="/kurum/tacirler-yatirim-30" title="Tacirler Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/tacirler-yatirim-88.png" alt="Tacirler Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/dohol-dogan-sirketler-grubu-holding-a.s.-128" class="senetbox-title d-block text-center py-2"><strong>DOHOL</strong> - DOĞAN ŞİRKETLER GRUBU HOLDİNG A.Ş.</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>36.00 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%100.45</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12409" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/doğan-şirketler-grubu-holding-aş-hedef-fiyat-2026-12409" title="Tacirler Yatırım, DOHOL - Doğan Holding için hedef fiyatını 34,4 TL'den 36 TL'ye yükseltti, tavsiyesini AL olarak korudu" class="btn btn-sm btn-success bg-gradient d-block">Al</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12409" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12408" class="senetbox rounded-2 p-2 mb-4" data-href="/hedef-fiyat/ford-otomotiv-sanayi-aş-hedef-fiyat-2026-12408" style="cursor:pointer;">
-        
-        <a href="/kurum/tacirler-yatirim-30" title="Tacirler Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/tacirler-yatirim-88.png" alt="Tacirler Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/froto-ford-otomotiv-sanayi-a.s.-172" class="senetbox-title d-block text-center py-2"><strong>FROTO</strong> - FORD OTOMOTİV SANAYİ A.Ş.</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>112.00 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%83.61</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12408" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/ford-otomotiv-sanayi-aş-hedef-fiyat-2026-12408" title="Tacirler Yatırım, FROTO - Ford Otomotiv için hedef fiyatını 122 TL'den 112 TL'ye düşürdü, tavsiyesini AL olarak korudu" class="btn btn-sm btn-success bg-gradient d-block">Al</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12408" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12407" class="senetbox rounded-2 p-2 mb-4" data-href="/hedef-fiyat/koç-holding-aş-hedef-fiyat-2026-12407" style="cursor:pointer;">
-        
-        <a href="/kurum/tacirler-yatirim-30" title="Tacirler Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/tacirler-yatirim-88.png" alt="Tacirler Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/kchol-koc-holding-a.s.-244" class="senetbox-title d-block text-center py-2"><strong>KCHOL</strong> - KOÇ HOLDİNG A.Ş.</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>342.00 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%91.92</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12407" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/koç-holding-aş-hedef-fiyat-2026-12407" title="Tacirler Yatırım, KCHOL - Koç Holding için hedef fiyatını 364 TL'den 342 TL'ye düşürdü, tavsiyesini AL olarak korudu" class="btn btn-sm btn-success bg-gradient d-block">Al</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12407" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12406" class="senetbox rounded-2 p-2 mb-4 senetbox-katilim" data-href="/hedef-fiyat/aselsan-elektronik-sanayi-ve-ticaret-aş-hedef-fiyat-2026-12406" style="cursor:pointer;">
-        <span class="senetbox-katilim-badge">Katılım Endeksinde</span>
-        <a href="/kurum/tacirler-yatirim-30" title="Tacirler Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/tacirler-yatirim-88.png" alt="Tacirler Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/asels-aselsan-elektronik-sanayi-ve-ticaret-a.s.-38" class="senetbox-title d-block text-center py-2"><strong>ASELS</strong> - ASELSAN ELEKTRONİK SANAYİ VE TİCARET A.Ş.</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>530.00 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%47.12</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12406" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/aselsan-elektronik-sanayi-ve-ticaret-aş-hedef-fiyat-2026-12406" title="Tacirler Yatırım, ASELS - Aselsan için hedef fiyatını 480 TL'den 530 TL'ye, tavsiyesini TUT'tan AL'a yükseltti" class="btn btn-sm btn-success bg-gradient d-block">Al</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12406" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12405" class="senetbox rounded-2 p-2 mb-4" data-href="/hedef-fiyat/arçelik-aş-hedef-fiyat-2026-12405" style="cursor:pointer;">
-        
-        <a href="/kurum/tacirler-yatirim-30" title="Tacirler Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/tacirler-yatirim-88.png" alt="Tacirler Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/arclk-arcelik-a.s.-32" class="senetbox-title d-block text-center py-2"><strong>ARCLK</strong> - ARÇELİK A.Ş.</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>98.00 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%76.74</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12405" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/arçelik-aş-hedef-fiyat-2026-12405" title="Tacirler Yatırım, ARCLK - Arçelik için hedef fiyatını 141 TL'den 98 TL'ye düşürdü, tavsiyesini TUT olarak korudu" class="btn btn-sm btn-primary bg-gradient d-block">Tut</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12405" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12404" class="senetbox rounded-2 p-2 mb-4" data-href="/hedef-fiyat/astor-enerji-hedef-fiyat-2026-12404" style="cursor:pointer;">
-        
-        <a href="/kurum/tacirler-yatirim-30" title="Tacirler Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/tacirler-yatirim-88.png" alt="Tacirler Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/astor-astor-enerji-39" class="senetbox-title d-block text-center py-2"><strong>ASTOR</strong> - ASTOR ENERJI</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>320.00 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%143.53</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12404" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/astor-enerji-hedef-fiyat-2026-12404" title="Tacirler Yatırım, ASTOR - Astor Enerji için hedef fiyatını 340 TL'den 320 TL'ye düşürdü, tavsiyesini AL olarak korudu" class="btn btn-sm btn-success bg-gradient d-block">Al</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12404" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>1</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12403" class="senetbox rounded-2 p-2 mb-4 senetbox-katilim" data-href="/hedef-fiyat/bim-birleşik-mağazalar-aş-hedef-fiyat-2026-12403" style="cursor:pointer;">
-        <span class="senetbox-katilim-badge">Katılım Endeksinde</span>
-        <a href="/kurum/tacirler-yatirim-30" title="Tacirler Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/tacirler-yatirim-88.png" alt="Tacirler Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/bimas-bim-birlesik-magazalar-a.s.-67" class="senetbox-title d-block text-center py-2"><strong>BIMAS</strong> - BİM BİRLEŞİK MAĞAZALAR A.Ş.</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>543.00 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%38.70</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12403" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/bim-birleşik-mağazalar-aş-hedef-fiyat-2026-12403" title="Tacirler Yatırım, BIMAS - Bim Birleşik Mağazalar için hedef fiyatını 463,5 TL'den 543 TL'ye yükseltti, tavsiyesini AL olarak korudu" class="btn btn-sm btn-success bg-gradient d-block">Al</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12403" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12402" class="senetbox rounded-2 p-2 mb-4" data-href="/hedef-fiyat/rönesans-gayrimenkul-yatirim-aş-hedef-fiyat-2026-12402" style="cursor:pointer;">
-        
-        <a href="/kurum/gedik-yatirim-29" title="Gedik Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/gedik-yatirim-21.png" alt="Gedik Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/rgyas-ronesans-gayrimenkul-yatirim-a.s.-595" class="senetbox-title d-block text-center py-2"><strong>RGYAS</strong> - RÖNESANS GAYRİMENKUL YATIRIM A.Ş.</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>338.00 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%123.69</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12402" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/rönesans-gayrimenkul-yatirim-aş-hedef-fiyat-2026-12402" title="Gedik Yatırım, RGYAS - Rönesans Gayrimenkul için hedef fiyatını 323 TL'den 338 TL'ye yükseltti, tavsiyesini Endeks Üstü Getiri olarak korudu" class="btn btn-sm btn-success bg-gradient d-block">Endeks Üstü Get.</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12402" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>1</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12401" class="senetbox rounded-2 p-2 mb-4 senetbox-katilim" data-href="/hedef-fiyat/tekfen-holding-aş-hedef-fiyat-2026-12401" style="cursor:pointer;">
-        <span class="senetbox-katilim-badge">Katılım Endeksinde</span>
-        <a href="/kurum/gedik-yatirim-29" title="Gedik Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/gedik-yatirim-21.png" alt="Gedik Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/tkfen-tekfen-holding-a.s.-411" class="senetbox-title d-block text-center py-2"><strong>TKFEN</strong> - TEKFEN HOLDİNG A.Ş.</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>270.00 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%54.82</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12401" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/tekfen-holding-aş-hedef-fiyat-2026-12401" title="Gedik Yatırım, TKFEN - Tekfen Holding için hedef fiyatını 280 TL'den 270 TL'ye düşürdü, tavsiyesini Endekse Paralel Getiri olarak korudu" class="btn btn-sm btn-primary bg-gradient d-block">End. Paralel Get.</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12401" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12400" class="senetbox rounded-2 p-2 mb-4" data-href="/hedef-fiyat/türkiye-şişe-ve-cam-fabrikalari-aş-hedef-fiyat-2026-12400" style="cursor:pointer;">
-        
-        <a href="/kurum/gedik-yatirim-29" title="Gedik Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/gedik-yatirim-21.png" alt="Gedik Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/sise-turkiye-sise-ve-cam-fabrikalari-a.s.-384" class="senetbox-title d-block text-center py-2"><strong>SISE</strong> - TÜRKİYE ŞİŞE VE CAM FABRİKALARI A.Ş.</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>58.48 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%92.88</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12400" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/türkiye-şişe-ve-cam-fabrikalari-aş-hedef-fiyat-2026-12400" title="Gedik Yatırım, SISE - Şişecam Fabrikaları için hedef fiyatını 68 TL'den 58,48 TL'ye düşürdü, tavsiyesini Endeks Üstü Getiri olarak korudu" class="btn btn-sm btn-success bg-gradient d-block">Endeks Üstü Get.</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12400" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12399" class="senetbox rounded-2 p-2 mb-4" data-href="/hedef-fiyat/haci-ömer-sabanci-holding-aş-hedef-fiyat-2026-12399" style="cursor:pointer;">
-        
-        <a href="/kurum/gedik-yatirim-29" title="Gedik Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/gedik-yatirim-21.png" alt="Gedik Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/sahol-haci-omer-sabanci-holding-a.s.-367" class="senetbox-title d-block text-center py-2"><strong>SAHOL</strong> - HACI ÖMER SABANCI HOLDİNG A.Ş.</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>149.00 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%101.76</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12399" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/haci-ömer-sabanci-holding-aş-hedef-fiyat-2026-12399" title="Gedik Yatırım, SAHOL - Sabancı Holding için hedef fiyatını 138,2 TL'den 149 TL'ye yükseltti, tavsiyesini Endeks Üstü Getiri olarak korudu" class="btn btn-sm btn-success bg-gradient d-block">Endeks Üstü Get.</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12399" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>1</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12398" class="senetbox rounded-2 p-2 mb-4" data-href="/hedef-fiyat/tofaş-türk-otomobil-fabrikasi-aş-hedef-fiyat-2026-12398" style="cursor:pointer;">
-        
-        <a href="/kurum/gedik-yatirim-29" title="Gedik Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/gedik-yatirim-21.png" alt="Gedik Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/toaso-tofas-turk-otomobil-fabrikasi-a.s.-417" class="senetbox-title d-block text-center py-2"><strong>TOASO</strong> - TOFAŞ TÜRK OTOMOBİL FABRİKASI A.Ş.</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>461.00 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%58.56</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12398" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/tofaş-türk-otomobil-fabrikasi-aş-hedef-fiyat-2026-12398" title="Gedik Yatırım, TOASO - Tofaş için hedef fiyatını 496,7 TL'den 461 TL'ye düşürdü, tavsiyesini Endekse Paralel Getiri olarak korudu" class="btn btn-sm btn-primary bg-gradient d-block">End. Paralel Get.</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12398" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12397" class="senetbox rounded-2 p-2 mb-4 senetbox-katilim" data-href="/hedef-fiyat/tüpraş-türkiye-petrol-rafinerileri-hedef-fiyat-2026-12397" style="cursor:pointer;">
-        <span class="senetbox-katilim-badge">Katılım Endeksinde</span>
-        <a href="/kurum/gedik-yatirim-29" title="Gedik Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/gedik-yatirim-21.png" alt="Gedik Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/tuprs-tuprasturkiye-petrol-rafinerileri-426" class="senetbox-title d-block text-center py-2"><strong>TUPRS</strong> - TÜPRAŞ-TÜRKİYE PETROL RAFİNERİLERİ</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>485.00 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%37.69</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12397" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/tüpraş-türkiye-petrol-rafinerileri-hedef-fiyat-2026-12397" title="Gedik Yatırım, TUPRS - Tüpraş için hedef fiyatını 501 TL'den 485 TL'ye düşürdü, tavsiyesini Endekse Paralel Getiri olarak korudu" class="btn btn-sm btn-primary bg-gradient d-block">End. Paralel Get.</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12397" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>1</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12396" class="senetbox rounded-2 p-2 mb-4" data-href="/hedef-fiyat/türk-traktör-ve-ziraat-makineleri-aş-hedef-fiyat-2026-12396" style="cursor:pointer;">
-        
-        <a href="/kurum/gedik-yatirim-29" title="Gedik Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/gedik-yatirim-21.png" alt="Gedik Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/ttrak-turk-traktor-ve-ziraat-makineleri-a.s.-423" class="senetbox-title d-block text-center py-2"><strong>TTRAK</strong> - TÜRK TRAKTÖR VE ZİRAAT MAKİNELERİ A.Ş.</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>580.00 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%71.09</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12396" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/türk-traktör-ve-ziraat-makineleri-aş-hedef-fiyat-2026-12396" title="Gedik Yatırım, TTRAK - Türk Traktör için hedef fiyatını 640,5 TL'den 580 TL'ye düşürdü, tavsiyesini Endekse Paralel Getiri olarak korudu" class="btn btn-sm btn-primary bg-gradient d-block">End. Paralel Get.</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12396" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>1</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12395" class="senetbox rounded-2 p-2 mb-4" data-href="/hedef-fiyat/ford-otomotiv-sanayi-aş-hedef-fiyat-2026-12395" style="cursor:pointer;">
-        
-        <a href="/kurum/gedik-yatirim-29" title="Gedik Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/gedik-yatirim-21.png" alt="Gedik Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/froto-ford-otomotiv-sanayi-a.s.-172" class="senetbox-title d-block text-center py-2"><strong>FROTO</strong> - FORD OTOMOTİV SANAYİ A.Ş.</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>113.00 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%85.25</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12395" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/ford-otomotiv-sanayi-aş-hedef-fiyat-2026-12395" title="Gedik Yatırım, FROTO - Ford Otomotiv için hedef fiyatını 166,4 TL'den 113 TL'ye düşürdü, tavsiyesini Endeks Üstü Getiri olarak korudu" class="btn btn-sm btn-success bg-gradient d-block">Endeks Üstü Get.</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12395" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12394" class="senetbox rounded-2 p-2 mb-4 senetbox-katilim" data-href="/hedef-fiyat/ereğli-demir-ve-çelik-fabrikalari-taş-hedef-fiyat-2026-12394" style="cursor:pointer;">
-        <span class="senetbox-katilim-badge">Katılım Endeksinde</span>
-        <a href="/kurum/gedik-yatirim-29" title="Gedik Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/gedik-yatirim-21.png" alt="Gedik Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/eregl-eregli-demir-ve-celik-fabrikalari-t.a.s.-153" class="senetbox-title d-block text-center py-2"><strong>EREGL</strong> - EREĞLİ DEMİR VE ÇELİK FABRİKALARI T.A.Ş.</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>53.52 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%74.45</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12394" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/ereğli-demir-ve-çelik-fabrikalari-taş-hedef-fiyat-2026-12394" title="Gedik Yatırım, EREGL - Ereğli Demir Ve Çelik için hedef fiyatını 59,2 TL'den 53,52 TL'ye düşürdü, tavsiyesini Endeks Üstü Getiri olarak korudu" class="btn btn-sm btn-success bg-gradient d-block">Endeks Üstü Get.</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12394" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>1</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12393" class="senetbox rounded-2 p-2 mb-4 senetbox-katilim" data-href="/hedef-fiyat/goodyear-lastikleri-taş-hedef-fiyat-2026-12393" style="cursor:pointer;">
-        <span class="senetbox-katilim-badge">Katılım Endeksinde</span>
-        <a href="/kurum/gedik-yatirim-29" title="Gedik Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/gedik-yatirim-21.png" alt="Gedik Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/goody-goodyear-lastikleri-t.a.s.-188" class="senetbox-title d-block text-center py-2"><strong>GOODY</strong> - GOODYEAR LASTİKLERİ T.A.Ş.</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>2.40 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%56.86</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12393" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/goodyear-lastikleri-taş-hedef-fiyat-2026-12393" title="Gedik Yatırım, GOODY - Goodyear Lastikleri için hedef fiyatını 3,5 TL'den 2,4 TL'ye düşürdü, tavsiyesini Endekse Paralel Getiri olarak korudu" class="btn btn-sm btn-primary bg-gradient d-block">End. Paralel Get.</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12393" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12392" class="senetbox rounded-2 p-2 mb-4" data-href="/hedef-fiyat/kalekim-kimyevi-maddeler-hedef-fiyat-2026-12392" style="cursor:pointer;">
-        
-        <a href="/kurum/gedik-yatirim-29" title="Gedik Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/gedik-yatirim-21.png" alt="Gedik Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/klkim-kalekim-kimyevi-maddeler-250" class="senetbox-title d-block text-center py-2"><strong>KLKIM</strong> - KALEKIM KIMYEVI MADDELER</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>28.00 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%60.64</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12392" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/kalekim-kimyevi-maddeler-hedef-fiyat-2026-12392" title="Gedik Yatırım, KLKIM - Kalekim için hedef fiyatını 35 TL'den 28 TL'ye düşürdü, tavsiyesini Endekse Paralel Getiri olarak korudu" class="btn btn-sm btn-primary bg-gradient d-block">End. Paralel Get.</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12392" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12391" class="senetbox rounded-2 p-2 mb-4 senetbox-katilim" data-href="/hedef-fiyat/horoz-lojistik-kargo-hizmetleri-ve-hedef-fiyat-2026-12391" style="cursor:pointer;">
-        <span class="senetbox-katilim-badge">Katılım Endeksinde</span>
-        <a href="/kurum/gedik-yatirim-29" title="Gedik Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/gedik-yatirim-21.png" alt="Gedik Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/horoz-horoz-lojistik-kargo-hizmetleri-ve-607" class="senetbox-title d-block text-center py-2"><strong>HOROZ</strong> - HOROZ LOJISTIK KARGO HIZMETLERI VE</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>40.76 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%50.29</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12391" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/horoz-lojistik-kargo-hizmetleri-ve-hedef-fiyat-2026-12391" title="Gedik Yatırım, HOROZ - Horoz Lojistik için hedef fiyatını 87,9 TL'den 40,76 TL'ye düşürdü, tavsiyesini Endekse Paralel Getiri olarak korudu" class="btn btn-sm btn-primary bg-gradient d-block">End. Paralel Get.</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12391" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12390" class="senetbox rounded-2 p-2 mb-4" data-href="/hedef-fiyat/kordsa-teknik-tekstil-aş-hedef-fiyat-2026-12390" style="cursor:pointer;">
-        
-        <a href="/kurum/gedik-yatirim-29" title="Gedik Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/gedik-yatirim-21.png" alt="Gedik Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/kords-kordsa-teknik-tekstil-a.s.-261" class="senetbox-title d-block text-center py-2"><strong>KORDS</strong> - KORDSA TEKNİK TEKSTİL A.Ş.</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>3.25 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%52.58</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12390" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/kordsa-teknik-tekstil-aş-hedef-fiyat-2026-12390" title="Gedik Yatırım, KORDS - Kordsa için hedef fiyatını 4,75 TL'den 3,25 TL'ye düşürdü, tavsiyesini Endekse Paralel Getiri olarak korudu" class="btn btn-sm btn-primary bg-gradient d-block">End. Paralel Get.</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12390" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12389" class="senetbox rounded-2 p-2 mb-4 senetbox-katilim" data-href="/hedef-fiyat/kocaer-celik-hedef-fiyat-2026-12389" style="cursor:pointer;">
-        <span class="senetbox-katilim-badge">Katılım Endeksinde</span>
-        <a href="/kurum/gedik-yatirim-29" title="Gedik Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/gedik-yatirim-21.png" alt="Gedik Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/kcaer-kocaer-celik-243" class="senetbox-title d-block text-center py-2"><strong>KCAER</strong> - KOCAER CELIK</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>17.28 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%89.47</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12389" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/kocaer-celik-hedef-fiyat-2026-12389" title="Gedik Yatırım, KCAER - Kocaer Çelik için hedef fiyatını 19,7 TL'den 17,28 TL'ye düşürdü, tavsiyesini Endeks Üstü Getiri olarak korudu" class="btn btn-sm btn-success bg-gradient d-block">Endeks Üstü Get.</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12389" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12388" class="senetbox rounded-2 p-2 mb-4 senetbox-katilim" data-href="/hedef-fiyat/kardemir-karabük-demir-çelik-d-hedef-fiyat-2026-12388" style="cursor:pointer;">
-        <span class="senetbox-katilim-badge">Katılım Endeksinde</span>
-        <a href="/kurum/gedik-yatirim-29" title="Gedik Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/gedik-yatirim-21.png" alt="Gedik Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/krdmd-kardemir-karabuk-demir-celik-d-506" class="senetbox-title d-block text-center py-2"><strong>KRDMD</strong> - KARDEMİR KARABÜK DEMİR ÇELİK (D)</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>50.50 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%46.04</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12388" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/kardemir-karabük-demir-çelik-d-hedef-fiyat-2026-12388" title="Gedik Yatırım, KRDMD - Kardemir (d) için hedef fiyatını 60,83 TL'den 50,5 TL'ye düşürdü, tavsiyesini Endekse Paralel Getiri olarak korudu" class="btn btn-sm btn-primary bg-gradient d-block">End. Paralel Get.</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12388" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div><div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 bugunPaylasilanlist-item">
-    <div id="Tahmin12387" class="senetbox rounded-2 p-2 mb-4 senetbox-katilim" data-href="/hedef-fiyat/lokman-hekim-engürüsağ-sağlik-turizm-eğitim-hizmetleri-hedef-fiyat-2026-12387" style="cursor:pointer;">
-        <span class="senetbox-katilim-badge">Katılım Endeksinde</span>
-        <a href="/kurum/gedik-yatirim-29" title="Gedik Yatırım" class="kurumLogo">
-            <img src="https://hedeffiyat.com.tr/resimler/kurum/gedik-yatirim-21.png" alt="Gedik Yatırım" class="rounded mx-auto d-block" width="100%" style="overflow:hidden;">
-        </a>
-        <a href="/senet/lkmnh-lokman-hekim-engurusag-saglik-turizm-egitim-hizmetleri-278" class="senetbox-title d-block text-center py-2"><strong>LKMNH</strong> - LOKMAN HEKİM ENGÜRÜSAĞ SAĞLIK, TURİZM, EĞİTİM HİZMETLERİ</a>
-        <div class="row mt-1">
-            <div class="col-6"><div class="hedeffiyat"><p>Hedef Fiyat</p></div></div>
-            <div class="col-6"><div class="hedeffiyat badge bg-success d-block p-0"><span>15.32 ₺</span></div></div>
-        </div>
-        <div class="row mt-1">
-            <div class="col-6"><div class="potansiyelgetiri"><p>Potansiyel Getiri</p></div></div>
-            <div class="col-6"><div class="potansiyelgetiri badge bg-primary d-block p-0"><span>%92.70</span></div></div>
-        </div>
-        <div class="row text-center mt-3 mb-1 px-2">
-            <div class="col-2 p-0">
-                <div class="senetvotedown">
-                    <button type="button" class="voteLike btn btn-sm btn-secondary" data-id="12387" data-type="0"><i class="bi bi-hand-thumbs-down"></i></button>
-                    <small>0</small>
-                </div>
-            </div>
-            <div class="col-8 px-1">
-                <a href="/hedef-fiyat/lokman-hekim-engürüsağ-sağlik-turizm-eğitim-hizmetleri-hedef-fiyat-2026-12387" title="Gedik Yatırım, LKMNH - Lokman Hekim için hedef fiyatını 23,7 TL'den 15,32 TL'ye düşürdü, tavsiyesini Endeks Üstü Getiri olarak korudu" class="btn btn-sm btn-success bg-gradient d-block">Endeks Üstü Get.</a>
-            </div>
-            <div class="col-2 p-0">
-                <div class="senetvoteup">
-                    <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12387" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>1</small>
-                </div>
-            </div>
-        </div>
-        <div class="senettarih text-center">Salı, 22 Aralık 2026</div>
-    </div>
-</div></div>
-							<div class="col-lg-12 my-4 jplist-bugunPaylasilan">
-								<div class="dropdown jplist-items-per-page" data-control-type="boot-items-per-page-dropdown" data-control-name="paging" data-control-action="paging">
-									<ul class="dropdown-menu" role="menu">
-										<li role="presentation">
-											<a role="menuitem" tabindex="-1" href="#" data-number="30" data-default="true" data-jplist-selected="true">2 per page</a>
-										</li>
-									</ul>
-								</div>
-								<ul class="pagination pagination-sm justify-content-center jplist-pagination" data-control-type="boot-pagination" data-control-name="paging" data-control-action="paging" data-range="30" data-mode="google-like">
-								<li class="jplist-first page-item disabled" data-number="0" data-type="first"><a href="#" class="page-link"><span aria-hidden="true">«</span></a></li><li class="jplist-prev page-item disabled" data-type="prev" data-number="0"><a href="#" class="page-link"><span aria-hidden="true">‹</span></a></li><li data-type="page" class="page-item jplist-current active" data-active="true" data-number="0"><a href="#" class="page-link">1</a></li><li data-type="page" data-number="1"><a href="#" class="page-link">2</a></li><li class="jplist-next page-item" data-type="next" data-number="1"><a href="#" class="page-link"><span aria-hidden="true">›</span></a></li><li class="jplist-last page-item" data-type="last" data-number="1"><a href="#" class="page-link"><span aria-hidden="true">»</span></a></li></ul>
-							</div>
-						</div>
-					</div>
-											<div class="tab-pane fade active show" id="pills-buhafta" role="tabpanel" aria-labelledby="pills-buhafta-tab" tabindex="0" data-home-loaded="1">
-						<div id="buhaftaPaylasilan">
-							<div class="row buhaftaPaylasilanlist" id="home-tab-list-buhafta">
 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 buhaftaPaylasilanlist-item">
+							<div class="col-xxl-3 col-xl-4 col-lg-4 col-md-6 col-sm-6 buhaftaPaylasilanlist-item">
     <div id="Tahmin12416" class="senetbox rounded-2 p-2 mb-3" data-href="/hedef-fiyat/türk-traktör-ve-ziraat-makineleri-aş-hedef-fiyat-2026-12416" style="cursor:pointer;">
         
         <a href="/kurum/tacirler-yatirim-30" title="Tacirler Yatırım" class="kurumLogo">
@@ -3269,7 +2194,7 @@ body.swal2-no-backdrop > .swal2-shown {
             <div class="col-2 p-0">
                 <div class="senetvoteup">
                     <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12405" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
+                    <small>1</small>
                 </div>
             </div>
         </div>
@@ -3337,7 +2262,7 @@ body.swal2-no-backdrop > .swal2-shown {
             <div class="col-2 p-0">
                 <div class="senetvoteup">
                     <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12403" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
+                    <small>1</small>
                 </div>
             </div>
         </div>
@@ -3405,7 +2330,7 @@ body.swal2-no-backdrop > .swal2-shown {
             <div class="col-2 p-0">
                 <div class="senetvoteup">
                     <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12401" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
+                    <small>1</small>
                 </div>
             </div>
         </div>
@@ -3439,7 +2364,7 @@ body.swal2-no-backdrop > .swal2-shown {
             <div class="col-2 p-0">
                 <div class="senetvoteup">
                     <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12400" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
+                    <small>1</small>
                 </div>
             </div>
         </div>
@@ -3473,7 +2398,7 @@ body.swal2-no-backdrop > .swal2-shown {
             <div class="col-2 p-0">
                 <div class="senetvoteup">
                     <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12399" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>1</small>
+                    <small>2</small>
                 </div>
             </div>
         </div>
@@ -3507,7 +2432,7 @@ body.swal2-no-backdrop > .swal2-shown {
             <div class="col-2 p-0">
                 <div class="senetvoteup">
                     <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12398" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
+                    <small>1</small>
                 </div>
             </div>
         </div>
@@ -3541,7 +2466,7 @@ body.swal2-no-backdrop > .swal2-shown {
             <div class="col-2 p-0">
                 <div class="senetvoteup">
                     <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12397" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>1</small>
+                    <small>2</small>
                 </div>
             </div>
         </div>
@@ -3609,7 +2534,7 @@ body.swal2-no-backdrop > .swal2-shown {
             <div class="col-2 p-0">
                 <div class="senetvoteup">
                     <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12395" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
+                    <small>1</small>
                 </div>
             </div>
         </div>
@@ -3677,7 +2602,7 @@ body.swal2-no-backdrop > .swal2-shown {
             <div class="col-2 p-0">
                 <div class="senetvoteup">
                     <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12393" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
+                    <small>1</small>
                 </div>
             </div>
         </div>
@@ -3711,7 +2636,7 @@ body.swal2-no-backdrop > .swal2-shown {
             <div class="col-2 p-0">
                 <div class="senetvoteup">
                     <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12392" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
+                    <small>1</small>
                 </div>
             </div>
         </div>
@@ -3745,7 +2670,7 @@ body.swal2-no-backdrop > .swal2-shown {
             <div class="col-2 p-0">
                 <div class="senetvoteup">
                     <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12391" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
+                    <small>1</small>
                 </div>
             </div>
         </div>
@@ -3779,7 +2704,7 @@ body.swal2-no-backdrop > .swal2-shown {
             <div class="col-2 p-0">
                 <div class="senetvoteup">
                     <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12390" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
+                    <small>1</small>
                 </div>
             </div>
         </div>
@@ -3813,7 +2738,7 @@ body.swal2-no-backdrop > .swal2-shown {
             <div class="col-2 p-0">
                 <div class="senetvoteup">
                     <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12389" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
+                    <small>1</small>
                 </div>
             </div>
         </div>
@@ -3847,7 +2772,7 @@ body.swal2-no-backdrop > .swal2-shown {
             <div class="col-2 p-0">
                 <div class="senetvoteup">
                     <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12388" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>0</small>
+                    <small>1</small>
                 </div>
             </div>
         </div>
@@ -3881,7 +2806,7 @@ body.swal2-no-backdrop > .swal2-shown {
             <div class="col-2 p-0">
                 <div class="senetvoteup">
                     <button type="button" class="voteLike btn btn-sm btn-orange" data-id="12387" data-type="1"><i class="bi bi-hand-thumbs-up"></i></button>
-                    <small>1</small>
+                    <small>2</small>
                 </div>
             </div>
         </div>
@@ -4202,4 +3127,4 @@ Finansal okuryazarlığa katkı sunmak, neye/neden yatırım yapıldığını ta
 
 
 
-<ins class="adsbygoogle adsbygoogle-noablate" data-ad-hi="true" data-adsbygoogle-status="done" style="display: none !important;" data-ad-status="unfilled"><div id="aswift_0_host" style="border-width: medium; border-style: none; border-color: currentcolor; border-image: none; height: 0px; width: 0px; margin: 0px; padding: 0px; position: relative; visibility: visible; background-color: transparent; display: inline-block;"><iframe id="aswift_0" name="aswift_0" style="left:0;position:absolute;top:0;border:0;width:undefinedpx;height:undefinedpx;min-height:auto;max-height:none;min-width:auto;max-width:none;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" src="https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-3451731801859690&amp;output=html&amp;adk=1812271804&amp;adf=3025194257&amp;abgtt=6&amp;lmt=1797960076&amp;plat=3%3A16%2C4%3A16%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&amp;format=0x0&amp;url=https%3A%2F%2Fhedeffiyat.com.tr%2F&amp;pra=5&amp;aiof=14&amp;asro=0&amp;aimartd=4&amp;aieuf=1&amp;aicrs=1&amp;uach=WyJXaW5kb3dzIiwiIiwieDg2IiwiIiwiMTUzLjAuODAxMC4xMiIsbnVsbCwwLG51bGwsIjY0IixbWyJIZWFkbGVzc0Nocm9tZSIsIjE1My4wLjgwMTAuMTIiXSxbIk5vdF9BIEJyYW5kIiwiOC4wLjAuMCJdLFsiQ2hyb21pdW0iLCIxNTMuMC44MDEwLjEyIl1dLDBd&amp;dt=1797960075835&amp;bpp=3&amp;bdt=574&amp;idt=143&amp;shv=r20261217&amp;mjsv=m202612100101&amp;ptt=9&amp;saldr=aa&amp;abxe=1&amp;cookie_enabled=1&amp;eoidce=1&amp;nras=1&amp;correlator=775433090287&amp;frm=20&amp;pv=2&amp;u_tz=0&amp;u_his=2&amp;u_h=720&amp;u_w=1280&amp;u_ah=720&amp;u_aw=1280&amp;u_cd=24&amp;u_sd=1&amp;dmc=16&amp;adx=-12245933&amp;ady=-12245933&amp;biw=1280&amp;bih=720&amp;scr_x=0&amp;scr_y=0&amp;eid=95409939%2C95413381%2C95414176%2C95414191%2C95412078%2C95411389&amp;oid=2&amp;pvsid=3324715047923722&amp;tmod=355819536&amp;uas=0&amp;nvt=1&amp;fsapi=1&amp;fc=1920&amp;brdim=0%2C0%2C0%2C0%2C1280%2C0%2C1280%2C720%2C1280%2C720&amp;vis=1&amp;rsz=%7C%7Cs%7C&amp;abl=NS&amp;fu=32768&amp;bc=31&amp;bz=1&amp;pgls=CAA.&amp;ifi=1&amp;uci=a!1&amp;fsb=1&amp;dtd=185" data-google-container-id="a!1" tabindex="0" title="Advertisement" aria-label="Advertisement" data-load-complete="true"></iframe></div></ins><iframe src="https://www.google.com/recaptcha/api2/aframe" width="0" height="0" style="display: none;"></iframe><div class="modal-backdrop fade show"></div></body><iframe id="google_esf" name="google_esf" src="https://googleads.g.doubleclick.net/pagead/html/r20261217/r20190131/zrt_lookup.html" style="display: none;"></iframe></html>
+<ins class="adsbygoogle adsbygoogle-noablate" data-ad-hi="true" data-adsbygoogle-status="done" style="display: none !important;" data-ad-status="unfilled"><div id="aswift_0_host" style="border-width: medium; border-style: none; border-color: currentcolor; border-image: none; height: 0px; width: 0px; margin: 0px; padding: 0px; position: relative; visibility: visible; background-color: transparent; display: inline-block;"><iframe id="aswift_0" name="aswift_0" style="left:0;position:absolute;top:0;border:0;width:undefinedpx;height:undefinedpx;min-height:auto;max-height:none;min-width:auto;max-width:none;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" src="https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-3451731801859690&amp;output=html&amp;adk=1812271804&amp;adf=3025194257&amp;abgtt=6&amp;lmt=1797973819&amp;plat=3%3A16%2C4%3A16%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&amp;format=0x0&amp;url=https%3A%2F%2Fhedeffiyat.com.tr%2F&amp;pra=5&amp;aiof=14&amp;asro=0&amp;aimartd=4&amp;aieuf=1&amp;aicrs=1&amp;uach=WyJXaW5kb3dzIiwiIiwieDg2IiwiIiwiMTUzLjAuODAxMC4xMiIsbnVsbCwwLG51bGwsIjY0IixbWyJIZWFkbGVzc0Nocm9tZSIsIjE1My4wLjgwMTAuMTIiXSxbIk5vdF9BIEJyYW5kIiwiOC4wLjAuMCJdLFsiQ2hyb21pdW0iLCIxNTMuMC44MDEwLjEyIl1dLDBd&amp;dt=1797973819489&amp;bpp=3&amp;bdt=772&amp;idt=90&amp;shv=r20261217&amp;mjsv=m202612100101&amp;ptt=9&amp;saldr=aa&amp;abxe=1&amp;cookie_enabled=1&amp;eoidce=1&amp;nras=1&amp;correlator=7722338112659&amp;frm=20&amp;pv=2&amp;u_tz=0&amp;u_his=2&amp;u_h=720&amp;u_w=1280&amp;u_ah=720&amp;u_aw=1280&amp;u_cd=24&amp;u_sd=1&amp;dmc=16&amp;adx=-12245933&amp;ady=-12245933&amp;biw=1280&amp;bih=720&amp;scr_x=0&amp;scr_y=0&amp;eid=95413097%2C95413380%2C95413958%2C95414177%2C95414189&amp;oid=2&amp;pvsid=3492821881893531&amp;tmod=1034441447&amp;uas=0&amp;nvt=1&amp;fsapi=1&amp;fc=1920&amp;brdim=0%2C0%2C0%2C0%2C1280%2C0%2C1280%2C720%2C1280%2C720&amp;vis=1&amp;rsz=%7C%7Cs%7C&amp;abl=NS&amp;fu=32768&amp;bc=31&amp;bz=1&amp;pgls=CAA.&amp;ifi=1&amp;uci=a!1&amp;fsb=1&amp;dtd=114" data-google-container-id="a!1" tabindex="0" title="Advertisement" aria-label="Advertisement" data-load-complete="true"></iframe></div></ins><iframe src="https://www.google.com/recaptcha/api2/aframe" width="0" height="0" style="display: none;"></iframe><div class="modal-backdrop fade show"></div></body><iframe id="google_esf" name="google_esf" src="https://googleads.g.doubleclick.net/pagead/html/r20261217/r20190131/zrt_lookup.html" style="display: none;"></iframe></html>
