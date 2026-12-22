@@ -1,7 +1,7 @@
 {
  "gun": "2026-12-22",
- "son_bar": "2026-12-22 11:45:00+03:00",
- "fiyat_guncelleme_utc": "2026-12-22T09:05:33.586670Z",
+ "son_bar": "2026-12-22 12:15:00+03:00",
+ "fiyat_guncelleme_utc": "2026-12-22T09:35:50.670849Z",
  "alarmlar": [
   {
    "saat_tr": "10:00",
@@ -22,8 +22,19 @@
    "tip": "risk",
    "alarm_fiyat": 11.38,
    "alarmda_gun_ici_pct": -0.35,
-   "son": 11.4,
-   "alarmdan_pct": 0.18
+   "son": 11.37,
+   "alarmdan_pct": -0.09
+  },
+  {
+   "saat_tr": "12:15",
+   "kod": "YKBNK",
+   "sinyal": "IC_STOP",
+   "karar": "PAS GEC",
+   "tip": "risk",
+   "alarm_fiyat": 31.58,
+   "alarmda_gun_ici_pct": -0.06,
+   "son": 31.56,
+   "alarmdan_pct": -0.06
   }
  ],
  "adaylar": [
@@ -31,49 +42,49 @@
    "kod": "THYAO",
    "durum": "ARASTIR",
    "aday_gunu": "2026-12-21",
-   "gun_ici_pct": -0.81
+   "gun_ici_pct": -1.03
   },
   {
    "kod": "DOHOL",
    "durum": "ARASTIR",
    "aday_gunu": "2026-12-21",
-   "gun_ici_pct": 0.22
+   "gun_ici_pct": 0.78
   },
   {
    "kod": "BIMAS",
    "durum": "ARASTIR",
    "aday_gunu": "2026-12-21",
-   "gun_ici_pct": -1.07
+   "gun_ici_pct": -0.94
   },
   {
    "kod": "TOASO",
    "durum": "IZLE",
    "aday_gunu": "2026-12-21",
-   "gun_ici_pct": -2.05
+   "gun_ici_pct": -1.46
   },
   {
    "kod": "TUPRS",
    "durum": "IZLE",
    "aday_gunu": "2026-12-21",
-   "gun_ici_pct": -0.07
+   "gun_ici_pct": 0.14
   },
   {
    "kod": "ALARK",
    "durum": "IZLE",
    "aday_gunu": "2026-12-21",
-   "gun_ici_pct": -0.65
+   "gun_ici_pct": -0.47
   },
   {
    "kod": "ENKAI",
    "durum": "IZLE",
    "aday_gunu": "2026-12-21",
-   "gun_ici_pct": -0.81
+   "gun_ici_pct": -0.87
   },
   {
    "kod": "TRGYO",
    "durum": "IZLE",
    "aday_gunu": "2026-12-21",
-   "gun_ici_pct": -1.32
+   "gun_ici_pct": -1.56
   },
   {
    "kod": "EREGL",
@@ -85,13 +96,13 @@
    "kod": "GARAN",
    "durum": "IZLE",
    "aday_gunu": "2026-12-21",
-   "gun_ici_pct": 0.28
+   "gun_ici_pct": 0.14
   },
   {
    "kod": "YKBNK",
    "durum": "IZLE",
    "aday_gunu": "2026-12-21",
-   "gun_ici_pct": 0.13
+   "gun_ici_pct": -0.13
   }
  ],
  "onceki_kapanis_gunu": "2026-12-21"
