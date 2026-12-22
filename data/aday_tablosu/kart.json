@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-12-21T23:46",
+ "uretim_utc": "2026-12-22T17:37",
  "kartlar": [
   {
    "anahtar": "2026-12-10|THYAO",
@@ -816,6 +816,108 @@
    "tez_iptal_kurali": "kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi)",
    "kap_birincil": [],
    "kap_ikincil": []
+  },
+  {
+   "anahtar": "2026-12-22|DOHOL",
+   "gun": "2026-12-22",
+   "kod": "DOHOL",
+   "karar_kesim_tr": "2026-12-22 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli)",
+   "veri_kesimi": "2026-12-22",
+   "yayin": "ZAMANINDA",
+   "ilk_commit_utc": null,
+   "uretim_utc": "2026-12-22T17:37",
+   "gerekce": {
+    "kombinasyon": "F+T",
+    "F": 1,
+    "T": 1,
+    "A": 0,
+    "skor": 2,
+    "T_kaynagi": "P3 sepeti ya da H6 G1/G2 (hangisi oldugu gunluk kayitta tutulmuyor)",
+    "A_kaynagi": null
+   },
+   "rs20_puan": 23.1,
+   "rs20_sira": 1,
+   "evren": 100,
+   "sektor": "Holding ve Yatirim",
+   "sektor_rs20_medyan": 1.54,
+   "sektore_gore_fark": 21.56,
+   "likidite_20g_mn_tl": 337.0,
+   "likidite_dilimi": "orta",
+   "kayma_varsayimi_tek_yon_pct": 0.1,
+   "gun_ici_aralik_medyan_pct": 3.0,
+   "karar_fiyati_d_kapanis": 17.96,
+   "tez_iptal_seviyesi": 14.34,
+   "tez_iptal_kurali": "kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi)",
+   "kap_birincil": [],
+   "kap_ikincil": []
+  },
+  {
+   "anahtar": "2026-12-22|TOASO",
+   "gun": "2026-12-22",
+   "kod": "TOASO",
+   "karar_kesim_tr": "2026-12-22 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli)",
+   "veri_kesimi": "2026-12-22",
+   "yayin": "ZAMANINDA",
+   "ilk_commit_utc": null,
+   "uretim_utc": "2026-12-22T17:37",
+   "gerekce": {
+    "kombinasyon": "F+T",
+    "F": 1,
+    "T": 1,
+    "A": 0,
+    "skor": 2,
+    "T_kaynagi": "P3 sepeti ya da H6 G1/G2 (hangisi oldugu gunluk kayitta tutulmuyor)",
+    "A_kaynagi": null
+   },
+   "rs20_puan": 22.92,
+   "rs20_sira": 2,
+   "evren": 100,
+   "sektor": "Metal Esya Makina",
+   "sektor_rs20_medyan": -3.75,
+   "sektore_gore_fark": 26.67,
+   "likidite_20g_mn_tl": 1230.0,
+   "likidite_dilimi": "yuksek",
+   "kayma_varsayimi_tek_yon_pct": 0.05,
+   "gun_ici_aralik_medyan_pct": 3.86,
+   "karar_fiyati_d_kapanis": 290.75,
+   "tez_iptal_seviyesi": 232.8,
+   "tez_iptal_kurali": "kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi)",
+   "kap_birincil": [],
+   "kap_ikincil": []
+  },
+  {
+   "anahtar": "2026-12-22|TUPRS",
+   "gun": "2026-12-22",
+   "kod": "TUPRS",
+   "karar_kesim_tr": "2026-12-22 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli)",
+   "veri_kesimi": "2026-12-22",
+   "yayin": "ZAMANINDA",
+   "ilk_commit_utc": null,
+   "uretim_utc": "2026-12-22T17:37",
+   "gerekce": {
+    "kombinasyon": "F+T",
+    "F": 1,
+    "T": 1,
+    "A": 0,
+    "skor": 2,
+    "T_kaynagi": "P3 sepeti ya da H6 G1/G2 (hangisi oldugu gunluk kayitta tutulmuyor)",
+    "A_kaynagi": null
+   },
+   "rs20_puan": 15.95,
+   "rs20_sira": 7,
+   "evren": 100,
+   "sektor": "Kimya Petrol Plastik",
+   "sektor_rs20_medyan": -1.85,
+   "sektore_gore_fark": 17.8,
+   "likidite_20g_mn_tl": 6413.6,
+   "likidite_dilimi": "yuksek",
+   "kayma_varsayimi_tek_yon_pct": 0.05,
+   "gun_ici_aralik_medyan_pct": 2.73,
+   "karar_fiyati_d_kapanis": 352.25,
+   "tez_iptal_seviyesi": 317.5,
+   "tez_iptal_kurali": "kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi)",
+   "kap_birincil": [],
+   "kap_ikincil": []
   }
  ],
  "masa": {
@@ -989,13 +1091,37 @@
   },
   "2026-12-21|THYAO": {
    "ilk_uygulanabilir_islem": "d+1 acilis seansi (09:40-10:00 TR emir toplama)",
-   "durum": "d+1 verisi bekleniyor"
+   "d1_acilis": 339.75,
+   "acilis_boslugu_pct": 0.07,
+   "karar_ile_gerceklesebilir_fark_pct": 0.07,
+   "limit_riski": null,
+   "durum": "T+10 bekleniyor (tarih yok)"
   },
   "2026-12-21|DOHOL": {
    "ilk_uygulanabilir_islem": "d+1 acilis seansi (09:40-10:00 TR emir toplama)",
-   "durum": "d+1 verisi bekleniyor"
+   "d1_acilis": 18.12,
+   "acilis_boslugu_pct": 0.44,
+   "karar_ile_gerceklesebilir_fark_pct": 0.44,
+   "limit_riski": null,
+   "durum": "T+10 bekleniyor (tarih yok)"
   },
   "2026-12-21|BIMAS": {
+   "ilk_uygulanabilir_islem": "d+1 acilis seansi (09:40-10:00 TR emir toplama)",
+   "d1_acilis": 397.0,
+   "acilis_boslugu_pct": -0.19,
+   "karar_ile_gerceklesebilir_fark_pct": -0.19,
+   "limit_riski": null,
+   "durum": "T+10 bekleniyor (tarih yok)"
+  },
+  "2026-12-22|DOHOL": {
+   "ilk_uygulanabilir_islem": "d+1 acilis seansi (09:40-10:00 TR emir toplama)",
+   "durum": "d+1 verisi bekleniyor"
+  },
+  "2026-12-22|TOASO": {
+   "ilk_uygulanabilir_islem": "d+1 acilis seansi (09:40-10:00 TR emir toplama)",
+   "durum": "d+1 verisi bekleniyor"
+  },
+  "2026-12-22|TUPRS": {
    "ilk_uygulanabilir_islem": "d+1 acilis seansi (09:40-10:00 TR emir toplama)",
    "durum": "d+1 verisi bekleniyor"
   }

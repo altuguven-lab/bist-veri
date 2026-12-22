@@ -1,9 +1,40 @@
 {
  "surum": "GOLGE_DEFTER_KURALLARI surum 1.2 (21.12.2026, paket191; paket193 nakit faizi ve piyasaya gore fark; paket195 yayin kaniti, pasif ikiz)",
- "nakit": 1000000.0,
- "pozisyonlar": {},
+ "nakit": 764596.1759301404,
+ "pozisyonlar": {
+  "THYAO": {
+   "adet": 303,
+   "giris_fiyat": 339.9199,
+   "giris_gun": "2026-12-22",
+   "karar_gun": "2026-12-21",
+   "iptal": 309.5,
+   "maliyet_tl": 103047.22,
+   "son_fiyat": 333.5,
+   "cikis_gunu": null
+  },
+  "DOHOL": {
+   "adet": 2136,
+   "giris_fiyat": 18.1381,
+   "giris_gun": "2026-12-22",
+   "karar_gun": "2026-12-21",
+   "iptal": 14.34,
+   "maliyet_tl": 38762.4,
+   "son_fiyat": 17.96,
+   "cikis_gunu": null
+  },
+  "BIMAS": {
+   "adet": 238,
+   "giris_fiyat": 397.1985,
+   "giris_gun": "2026-12-22",
+   "karar_gun": "2026-12-21",
+   "iptal": 359.75,
+   "maliyet_tl": 94580.51,
+   "son_fiyat": 391.5,
+   "cikis_gunu": null
+  }
+ },
  "bekleyen_cikis": {},
- "son_islenen_gun": "2026-12-21",
+ "son_islenen_gun": "2026-12-22",
  "deger": [
   {
    "gun": "2026-12-21",
@@ -15,7 +46,19 @@
    "repo_pct": 36.0,
    "ikiz_ozsermaye": 1000000.0,
    "hisse_payi_pct": 0.0
+  },
+  {
+   "gun": "2026-12-22",
+   "ozsermaye": 997186.24,
+   "nakit": 764596.18,
+   "pozisyon": 3,
+   "getiri_pct": -0.281,
+   "faiz_tl": 986.3,
+   "repo_pct": 36.0,
+   "ikiz_ozsermaye": 1000986.3,
+   "hisse_payi_pct": 23.32
   }
  ],
- "faiz_tl": 0.0
+ "faiz_tl": 986.3013698630137,
+ "ikiz": 1000986.301369863
 }
