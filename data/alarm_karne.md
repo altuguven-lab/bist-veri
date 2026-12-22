@@ -1,6 +1,6 @@
 # Alarm Karnesi
 
-Uretim: 2026-12-21T23:16 UTC | maliyet 0.25% (gidis-donus) | kriz esigi 2026-09-15 | BH q=0.1 | MIN_N=30
+Uretim: 2026-12-22T16:42 UTC | maliyet 0.25% (gidis-donus) | kriz esigi 2026-09-15 | BH q=0.1 | MIN_N=30
 
 Salt olcum, tavsiye degildir. Net = yon-ayarli XU100-goreli getiri (YUKARI turlerde maliyet dusulu). t_kume = gun/hafta kumelenmis t; t_naif yalniz karsilastirma icindir.
 
@@ -8,26 +8,26 @@ Salt olcum, tavsiye degildir. Net = yon-ayarli XU100-goreli getiri (YUKARI turle
 
 | Tur | Sinif | Yon | Olay | Brut yon T+3 (t_kume) | Net T+1 | Net T+3 (t_kume / t_naif) | Alarm fiyatindan net T+3 (t_kume) | Net T+5 (t_kume) | Net T+10 | Isabet T+3 | Sektore gore T+3 (ham: hisse - sektor) | Hukum |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| IC_STOP | KRITIK | ASAGI | 208 | 0.183 (0.9) | -0.06 | 0.058 (0.28 / 0.29) | 0.393 (1.79) | 0.088 (0.4) | 0.537 | 53.8 | 0.226 | **ADAY** |
-| P2_DIP_DONUS | BILGI | YUKARI | 31 | 0.966 (0.76) | -0.452 | 0.716 (0.56 / 0.55) | 0.395 (0.32) | 0.772 (0.68) | 2.457 | 38.7 | 0.828 | **ADAY** |
-| P4_HAZIRLIK | BILGI | YUKARI | 811 | -0.159 (-1.33) | -0.338 | -0.409 (-3.43 / -3.36) | -0.612 (-3.92) | -0.524 (-3.74) | -0.642 | 42.6 | -0.1 | **KENAR_YOK** |
-| SEKTOR_ROTASYONU | BILGI | YUKARI | 639 | -0.016 (-0.11) | -0.279 | -0.266 (-1.81 / -2.16) | -0.514 (-2.69) | -0.307 (-1.1) | -0.359 | 44.0 | 0.041 | **KENAR_YOK** |
-| P3_SKOR_AL | BILGI | YUKARI | 410 | -0.397 (-1.49) | -0.328 | -0.647 (-2.42 / -3.32) | -0.741 (-2.4) | -0.462 (-0.88) | 0.463 | 39.8 | -0.373 | **KENAR_YOK** |
-| P3_RADAR | BILGI | YUKARI | 329 | -0.237 (-1.17) | -0.448 | -0.487 (-2.4 / -2.62) | -0.64 (-2.73) | -0.208 (-0.75) | 0.133 | 45.8 | -0.14 | **KENAR_YOK** |
-| P2_ADAY | BILGI | YUKARI | 178 | -0.045 (-0.13) | -0.355 | -0.295 (-0.87 / -0.93) | -0.205 (-0.53) | -0.436 (-0.98) | -0.359 | 46.0 | -0.586 | **KENAR_YOK** |
-| TASIMA | BILGI | YUKARI | 54 | -0.116 (-0.31) | -0.837 | -0.366 (-0.97 / -0.85) | -0.455 (-1.32) | -0.183 (-0.5) | -0.503 | 53.3 | 0.488 | **KENAR_YOK** |
-| ACIL_CIK | KRITIK | ASAGI | 47 | -1.256 (-1.24) | -0.848 | -1.381 (-1.36 / -1.32) | -1.523 (-1.47) | -1.441 (-0.84) | 0.574 | 47.8 | 1.031 | **KENAR_YOK** |
+| IC_STOP | KRITIK | ASAGI | 232 | 0.28 (1.36) | -0.054 | 0.155 (0.76 / 0.81) | 0.505 (2.35) | 0.078 (0.39) | 0.677 | 54.2 | 0.35 | **ADAY** |
+| P2_DIP_DONUS | BILGI | YUKARI | 33 | 0.966 (0.76) | -0.452 | 0.716 (0.56 / 0.55) | 0.395 (0.32) | 0.772 (0.68) | 2.457 | 38.7 | 0.828 | **ADAY** |
+| P4_HAZIRLIK | BILGI | YUKARI | 838 | -0.21 (-1.73) | -0.343 | -0.46 (-3.78 / -3.86) | -0.668 (-4.4) | -0.527 (-4.0) | -0.646 | 42.3 | -0.109 | **KENAR_YOK** |
+| SEKTOR_ROTASYONU | BILGI | YUKARI | 658 | -0.037 (-0.26) | -0.279 | -0.287 (-2.03 / -2.41) | -0.575 (-3.03) | -0.34 (-1.26) | -0.423 | 43.7 | 0.028 | **KENAR_YOK** |
+| P3_SKOR_AL | BILGI | YUKARI | 417 | -0.404 (-1.57) | -0.334 | -0.654 (-2.54 / -3.47) | -0.766 (-2.57) | -0.493 (-0.98) | 0.463 | 39.9 | -0.36 | **KENAR_YOK** |
+| P3_RADAR | BILGI | YUKARI | 343 | -0.302 (-1.48) | -0.426 | -0.552 (-2.7 / -3.02) | -0.706 (-3.01) | -0.26 (-0.96) | 0.19 | 45.0 | -0.166 | **KENAR_YOK** |
+| P2_ADAY | BILGI | YUKARI | 182 | -0.063 (-0.19) | -0.352 | -0.313 (-0.95 / -1.02) | -0.226 (-0.6) | -0.409 (-0.97) | -0.363 | 45.6 | -0.62 | **KENAR_YOK** |
+| TASIMA | BILGI | YUKARI | 65 | -0.281 (-0.71) | -0.628 | -0.531 (-1.34 / -1.28) | -0.718 (-1.82) | -0.308 (-0.97) | -0.389 | 50.0 | 0.822 | **KENAR_YOK** |
+| ACIL_CIK | KRITIK | ASAGI | 48 | -1.377 (-1.38) | -0.848 | -1.502 (-1.5 / -1.46) | -1.64 (-1.61) | -1.441 (-0.84) | 0.574 | 46.8 | 1.125 | **KENAR_YOK** |
 | POZ_AZALT | BILGI | ASAGI | 39 | -1.931 (-1.95) | -1.082 | -2.056 (-2.08 / -2.82) | -1.917 (-1.81) | -2.087 (-1.19) | -1.583 | 43.6 | 2.393 | **KENAR_YOK** |
-| P3_HACIM_BEKLE | BILGI | YUKARI | 407 | -0.375 (-2.34) | -0.403 | -0.625 (-3.9 / -4.15) | -0.983 (-5.08) | -0.959 (-4.52) | -1.319 | 37.9 | -0.03 | **TERS** |
-| EKLEME_ADAYI | BILGI | YUKARI | 4 | 1.4 (1.29) | 1.121 | 1.15 (1.06 / 1.06) | 0.251 (0.19) | 2.662 (0.96) | 5.107 | 50.0 | 0.457 | **YETERSIZ_ORNEK** |
+| P3_HACIM_BEKLE | BILGI | YUKARI | 437 | -0.394 (-2.64) | -0.403 | -0.644 (-4.32 / -4.54) | -0.999 (-5.52) | -0.922 (-4.75) | -1.326 | 38.1 | -0.026 | **TERS** |
+| EKLEME_ADAYI | BILGI | YUKARI | 5 | 1.4 (1.29) | 1.121 | 1.15 (1.06 / 1.06) | 0.251 (0.19) | 1.96 (0.93) | 5.107 | 50.0 | 0.457 | **YETERSIZ_ORNEK** |
 | STOP_KIRILDI | KRITIK | ASAGI | 3 | -2.307 (-0.95) | -0.782 | -2.432 (-1.0 / -1.0) | -2.53 (-0.98) | 0.178 (None) | -1.642 | 33.3 | 4.503 | **YETERSIZ_ORNEK** |
 
 ## Cikis turleri: uc kiyas olcutu (T+3, yon-ayarli; + = cikis dogru)
 
 | Tur | Olay | Mutlak (t_kume) | XU100'e gore (t_kume) | Sektore gore (t_kume) |
 |---|---|---|---|---|
-| IC_STOP | 208 | 1.262 (3.04) | 0.183 (0.9) | -0.226 (-1.12) |
-| ACIL_CIK | 47 | -1.307 (-1.28) | -1.256 (-1.24) | -1.031 (-1.03) |
+| IC_STOP | 232 | 1.128 (2.76) | 0.28 (1.36) | -0.35 (-1.68) |
+| ACIL_CIK | 48 | -1.435 (-1.42) | -1.377 (-1.38) | -1.125 (-1.14) |
 | POZ_AZALT | 39 | -2.258 (-2.3) | -1.931 (-1.95) | -2.393 (-2.41) |
 | STOP_KIRILDI | 3 | -3.844 (-1.27) | -2.307 (-0.95) | -4.503 (-2.14) |
 
@@ -37,19 +37,19 @@ Mutlak olcute o 3 gunun nakit getirisi eklenmez (politika faizi / 365 x takvim g
 
 | Tur | Kriz oncesi n / ort | Kriz sonrasi n / ort | relvol>=1 n / ort | relvol<1 n / ort | Zincir % |
 |---|---|---|---|---|---|
-| ACIL_CIK | 16 / -3.492 | 30 / -0.254 | 30 / -2.151 | 14 / -0.532 | 34.0 |
-| EKLEME_ADAYI | 0 / None | 4 / 1.15 | 3 / 1.106 | 1 / None | 75.0 |
-| IC_STOP | 0 / None | 173 / 0.058 | 98 / -0.141 | 75 / 0.317 | 88.9 |
-| P2_ADAY | 28 / -0.946 | 135 / -0.16 | 72 / -0.487 | 91 / -0.144 | 84.3 |
-| P2_DIP_DONUS | 12 / 4.276 | 19 / -1.533 | 15 / 0.536 | 16 / 0.884 | 51.6 |
-| P3_HACIM_BEKLE | 0 / None | 354 / -0.625 | 134 / -0.939 | 220 / -0.434 | 98.3 |
-| P3_RADAR | 44 / -0.653 | 264 / -0.46 | 148 / -0.296 | 160 / -0.664 | 78.4 |
-| P3_SKOR_AL | 222 / -0.862 | 167 / -0.362 | 158 / -0.497 | 98 / 0.069 | 51.7 |
-| P4_HAZIRLIK | 0 / None | 746 / -0.409 | 405 / -0.402 | 341 / -0.418 | 74.8 |
+| ACIL_CIK | 16 / -3.492 | 31 / -0.475 | 31 / -2.31 | 14 / -0.532 | 33.3 |
+| EKLEME_ADAYI | 0 / None | 4 / 1.15 | 3 / 1.106 | 1 / None | 80.0 |
+| IC_STOP | 0 / None | 190 / 0.155 | 106 / 0.061 | 84 / 0.273 | 88.8 |
+| P2_ADAY | 28 / -0.946 | 141 / -0.187 | 76 / -0.523 | 93 / -0.141 | 84.6 |
+| P2_DIP_DONUS | 12 / 4.276 | 19 / -1.533 | 15 / 0.536 | 16 / 0.884 | 51.5 |
+| P3_HACIM_BEKLE | 0 / None | 388 / -0.644 | 144 / -0.944 | 244 / -0.467 | 98.2 |
+| P3_RADAR | 44 / -0.653 | 274 / -0.535 | 153 / -0.422 | 165 / -0.672 | 79.3 |
+| P3_SKOR_AL | 222 / -0.862 | 182 / -0.401 | 173 / -0.527 | 98 / 0.069 | 52.5 |
+| P4_HAZIRLIK | 0 / None | 790 / -0.46 | 431 / -0.511 | 359 / -0.4 | 75.5 |
 | POZ_AZALT | 32 / -2.967 | 7 / 2.111 | 8 / -2.947 | 24 / -0.554 | 30.8 |
-| SEKTOR_ROTASYONU | 2 / -0.139 | 609 / -0.266 | 207 / -0.573 | 404 / -0.108 | 59.6 |
+| SEKTOR_ROTASYONU | 2 / -0.139 | 636 / -0.288 | 220 / -0.59 | 418 / -0.128 | 59.3 |
 | STOP_KIRILDI | 3 / -2.432 | 0 / None | 0 / None | 0 / None | 33.3 |
-| TASIMA | 0 / None | 45 / -0.366 | 35 / -0.377 | 10 / -0.328 | 100.0 |
+| TASIMA | 0 / None | 50 / -0.531 | 40 / -0.582 | 10 / -0.328 | 100.0 |
 
 ## H14 haftalik ara bakis (V163, ON_KAYIT_H14.md)
 
@@ -57,9 +57,9 @@ Erken karar: en az 10 farkli gun, kumelenmis |t| > 2.6 ve plasebo p < 0.01 (ya d
 
 | Iddia | Olay | Gun | Ort / fark % | t / perm p | Plasebo ort % | Plasebo p | Durum |
 |---|---|---|---|---|---|---|---|
-| H14a_giris_netT3 | 155 | 20 | -0.723 | -2.55 | -0.247 | 0.846 | **DEVAM** |
-| H14c_cikis_yonT3 | 191 | 27 | 0.225 | 0.91 | 0.39 | 0.799 | **DEVAM** |
-| H14b_hacim_tetigi | 336 | 15 | -0.261 | 0.88 | - | - | **DEVAM** |
+| H14a_giris_netT3 | 176 | 22 | -0.735 | -2.94 | -0.36 | 0.718 | **DEVAM** |
+| H14c_cikis_yonT3 | 209 | 29 | 0.276 | 1.2 | 0.448 | 0.816 | **DEVAM** |
+| H14b_hacim_tetigi | 385 | 17 | -0.227 | 0.831 | - | - | **DEVAM** |
 
 ## Plasebo karsilastirmasi (ayni gun, rastgele baska hisse)
 
@@ -70,54 +70,54 @@ Soru: tur, ayni gunlerde evrenden rastgele secilen baska hisselerden daha iyi mi
 | Tur | Ufuk | Olay | Gun | Gercek yon ort % | Plasebo ort % | Fark | p | Durum |
 |---|---|---|---|---|---|---|---|---|
 | ACIL_CIK | T1 | 47 | 36 | -0.723 | -0.105 | -0.618 | 0.977 | OLCULEBILIR |
-| ACIL_CIK | T3 | 46 | 35 | -1.256 | -0.287 | -0.968 | 0.958 | OLCULEBILIR |
-| IC_STOP | T1 | 190 | 28 | 0.065 | 0.149 | -0.084 | 0.747 | OLCULEBILIR |
-| IC_STOP | T3 | 173 | 26 | 0.183 | 0.374 | -0.191 | 0.82 | OLCULEBILIR |
-| P2_ADAY | T1 | 169 | 61 | -0.105 | 0.057 | -0.162 | 0.86 | OLCULEBILIR |
-| P2_ADAY | T3 | 163 | 59 | -0.045 | 0.268 | -0.314 | 0.899 | OLCULEBILIR |
-| P2_DIP_DONUS | T1 | 31 | 22 | -0.202 | 0.112 | -0.314 | 0.81 | OLCULEBILIR |
-| P2_DIP_DONUS | T3 | 31 | 22 | 0.966 | 0.374 | 0.591 | 0.157 | OLCULEBILIR |
-| P3_HACIM_BEKLE | T1 | 388 | 28 | -0.153 | -0.111 | -0.042 | 0.677 | OLCULEBILIR |
-| P3_HACIM_BEKLE | T3 | 354 | 26 | -0.375 | -0.322 | -0.053 | 0.64 | OLCULEBILIR |
-| P3_RADAR | T1 | 318 | 77 | -0.198 | 0.048 | -0.246 | 0.988 | OLCULEBILIR |
-| P3_RADAR | T3 | 308 | 75 | -0.237 | 0.127 | -0.365 | 0.977 | OLCULEBILIR |
-| P3_SKOR_AL | T1 | 404 | 62 | -0.078 | 0.013 | -0.091 | 0.81 | OLCULEBILIR |
-| P3_SKOR_AL | T3 | 389 | 60 | -0.397 | -0.007 | -0.39 | 0.982 | OLCULEBILIR |
-| P4_HAZIRLIK | T1 | 790 | 63 | -0.088 | -0.036 | -0.052 | 0.79 | OLCULEBILIR |
-| P4_HAZIRLIK | T3 | 746 | 61 | -0.159 | -0.067 | -0.092 | 0.781 | OLCULEBILIR |
-| POZ_AZALT | T1 | 39 | 19 | -0.957 | 0.103 | -1.06 | 1.0 | HUKUM YOK (<20 gun) |
-| POZ_AZALT | T3 | 39 | 19 | -1.931 | 0.265 | -2.196 | 1.0 | HUKUM YOK (<20 gun) |
-| SEKTOR_ROTASYONU | T1 | 638 | 59 | -0.029 | -0.046 | 0.017 | 0.403 | OLCULEBILIR |
-| SEKTOR_ROTASYONU | T3 | 611 | 57 | -0.016 | -0.103 | 0.087 | 0.242 | OLCULEBILIR |
-| TASIMA | T1 | 50 | 18 | -0.587 | -0.131 | -0.457 | 0.973 | HUKUM YOK (<20 gun) |
-| TASIMA | T3 | 45 | 16 | -0.116 | -0.403 | 0.287 | 0.224 | HUKUM YOK (<20 gun) |
+| ACIL_CIK | T3 | 47 | 36 | -1.377 | -0.262 | -1.115 | 0.979 | OLCULEBILIR |
+| IC_STOP | T1 | 224 | 30 | 0.071 | 0.193 | -0.122 | 0.838 | OLCULEBILIR |
+| IC_STOP | T3 | 190 | 28 | 0.28 | 0.437 | -0.157 | 0.786 | OLCULEBILIR |
+| P2_ADAY | T1 | 182 | 63 | -0.102 | 0.026 | -0.128 | 0.802 | OLCULEBILIR |
+| P2_ADAY | T3 | 169 | 61 | -0.063 | 0.215 | -0.278 | 0.867 | OLCULEBILIR |
+| P2_DIP_DONUS | T1 | 31 | 22 | -0.202 | 0.101 | -0.303 | 0.8 | OLCULEBILIR |
+| P2_DIP_DONUS | T3 | 31 | 22 | 0.966 | 0.372 | 0.594 | 0.166 | OLCULEBILIR |
+| P3_HACIM_BEKLE | T1 | 427 | 30 | -0.153 | -0.144 | -0.009 | 0.551 | OLCULEBILIR |
+| P3_HACIM_BEKLE | T3 | 388 | 28 | -0.394 | -0.384 | -0.011 | 0.536 | OLCULEBILIR |
+| P3_RADAR | T1 | 340 | 79 | -0.176 | 0.01 | -0.186 | 0.958 | OLCULEBILIR |
+| P3_RADAR | T3 | 318 | 77 | -0.302 | 0.091 | -0.392 | 0.986 | OLCULEBILIR |
+| P3_SKOR_AL | T1 | 417 | 64 | -0.084 | -0.004 | -0.079 | 0.78 | OLCULEBILIR |
+| P3_SKOR_AL | T3 | 404 | 62 | -0.404 | -0.056 | -0.348 | 0.969 | OLCULEBILIR |
+| P4_HAZIRLIK | T1 | 828 | 65 | -0.093 | -0.055 | -0.038 | 0.709 | OLCULEBILIR |
+| P4_HAZIRLIK | T3 | 790 | 63 | -0.21 | -0.118 | -0.092 | 0.797 | OLCULEBILIR |
+| POZ_AZALT | T1 | 39 | 19 | -0.957 | 0.099 | -1.056 | 1.0 | HUKUM YOK (<20 gun) |
+| POZ_AZALT | T3 | 39 | 19 | -1.931 | 0.26 | -2.191 | 1.0 | HUKUM YOK (<20 gun) |
+| SEKTOR_ROTASYONU | T1 | 639 | 60 | -0.029 | -0.046 | 0.017 | 0.406 | OLCULEBILIR |
+| SEKTOR_ROTASYONU | T3 | 638 | 59 | -0.037 | -0.122 | 0.085 | 0.246 | OLCULEBILIR |
+| TASIMA | T1 | 64 | 20 | -0.378 | -0.217 | -0.162 | 0.77 | OLCULEBILIR |
+| TASIMA | T3 | 50 | 18 | -0.281 | -0.458 | 0.176 | 0.333 | HUKUM YOK (<20 gun) |
 
 ### V163 sonrasi (2026-11-09+)
 
 | Tur | Ufuk | Olay | Gun | Gercek yon ort % | Plasebo ort % | Fark | p | Durum |
 |---|---|---|---|---|---|---|---|---|
 | ACIL_CIK | T1 | 15 | 9 | -0.694 | 0.084 | -0.778 | 0.921 | HUKUM YOK (<20 gun) |
-| ACIL_CIK | T3 | 14 | 8 | 0.053 | 0.2 | -0.146 | 0.585 | HUKUM YOK (<20 gun) |
-| IC_STOP | T1 | 190 | 28 | 0.065 | 0.147 | -0.082 | 0.751 | OLCULEBILIR |
-| IC_STOP | T3 | 173 | 26 | 0.183 | 0.377 | -0.194 | 0.832 | OLCULEBILIR |
-| P2_ADAY | T1 | 68 | 19 | -0.085 | -0.116 | 0.031 | 0.451 | HUKUM YOK (<20 gun) |
-| P2_ADAY | T3 | 62 | 17 | -0.093 | -0.25 | 0.157 | 0.323 | HUKUM YOK (<20 gun) |
-| P2_DIP_DONUS | T1 | 9 | 5 | -0.11 | 0.01 | -0.121 | 0.59 | HUKUM YOK (<20 gun) |
-| P2_DIP_DONUS | T3 | 9 | 5 | -0.987 | -0.176 | -0.811 | 0.833 | HUKUM YOK (<20 gun) |
-| P3_HACIM_BEKLE | T1 | 388 | 28 | -0.153 | -0.11 | -0.043 | 0.676 | OLCULEBILIR |
-| P3_HACIM_BEKLE | T3 | 354 | 26 | -0.375 | -0.316 | -0.059 | 0.652 | OLCULEBILIR |
-| P3_RADAR | T1 | 134 | 28 | -0.195 | -0.073 | -0.122 | 0.783 | OLCULEBILIR |
-| P3_RADAR | T3 | 124 | 26 | -0.405 | -0.312 | -0.093 | 0.631 | OLCULEBILIR |
-| P3_SKOR_AL | T1 | 103 | 18 | 0.006 | -0.027 | 0.034 | 0.423 | HUKUM YOK (<20 gun) |
-| P3_SKOR_AL | T3 | 88 | 16 | -0.646 | -0.226 | -0.42 | 0.917 | HUKUM YOK (<20 gun) |
-| P4_HAZIRLIK | T1 | 531 | 29 | -0.134 | -0.126 | -0.008 | 0.534 | OLCULEBILIR |
-| P4_HAZIRLIK | T3 | 487 | 27 | -0.265 | -0.313 | 0.048 | 0.362 | OLCULEBILIR |
-| POZ_AZALT | T1 | 7 | 2 | 0.701 | 0.256 | 0.445 | 0.295 | HUKUM YOK (<20 gun) |
-| POZ_AZALT | T3 | 7 | 2 | 2.236 | 0.765 | 1.471 | 0.111 | HUKUM YOK (<20 gun) |
-| SEKTOR_ROTASYONU | T1 | 456 | 26 | -0.094 | -0.134 | 0.04 | 0.308 | OLCULEBILIR |
-| SEKTOR_ROTASYONU | T3 | 429 | 24 | -0.185 | -0.328 | 0.143 | 0.151 | OLCULEBILIR |
-| TASIMA | T1 | 50 | 18 | -0.587 | -0.123 | -0.464 | 0.981 | HUKUM YOK (<20 gun) |
-| TASIMA | T3 | 45 | 16 | -0.116 | -0.396 | 0.28 | 0.224 | HUKUM YOK (<20 gun) |
+| ACIL_CIK | T3 | 15 | 9 | -0.414 | 0.312 | -0.726 | 0.83 | HUKUM YOK (<20 gun) |
+| IC_STOP | T1 | 224 | 30 | 0.071 | 0.198 | -0.127 | 0.856 | OLCULEBILIR |
+| IC_STOP | T3 | 190 | 28 | 0.28 | 0.431 | -0.151 | 0.777 | OLCULEBILIR |
+| P2_ADAY | T1 | 81 | 21 | -0.08 | -0.164 | 0.084 | 0.344 | OLCULEBILIR |
+| P2_ADAY | T3 | 68 | 19 | -0.133 | -0.348 | 0.216 | 0.266 | HUKUM YOK (<20 gun) |
+| P2_DIP_DONUS | T1 | 9 | 5 | -0.11 | 0.005 | -0.115 | 0.578 | HUKUM YOK (<20 gun) |
+| P2_DIP_DONUS | T3 | 9 | 5 | -0.987 | -0.157 | -0.83 | 0.843 | HUKUM YOK (<20 gun) |
+| P3_HACIM_BEKLE | T1 | 427 | 30 | -0.153 | -0.148 | -0.005 | 0.514 | OLCULEBILIR |
+| P3_HACIM_BEKLE | T3 | 388 | 28 | -0.394 | -0.38 | -0.014 | 0.53 | OLCULEBILIR |
+| P3_RADAR | T1 | 156 | 30 | -0.148 | -0.134 | -0.014 | 0.54 | OLCULEBILIR |
+| P3_RADAR | T3 | 134 | 28 | -0.546 | -0.382 | -0.164 | 0.74 | OLCULEBILIR |
+| P3_SKOR_AL | T1 | 116 | 20 | -0.023 | -0.084 | 0.061 | 0.352 | OLCULEBILIR |
+| P3_SKOR_AL | T3 | 103 | 18 | -0.638 | -0.374 | -0.264 | 0.817 | HUKUM YOK (<20 gun) |
+| P4_HAZIRLIK | T1 | 569 | 31 | -0.139 | -0.148 | 0.01 | 0.444 | OLCULEBILIR |
+| P4_HAZIRLIK | T3 | 531 | 29 | -0.332 | -0.373 | 0.04 | 0.376 | OLCULEBILIR |
+| POZ_AZALT | T1 | 7 | 2 | 0.701 | 0.278 | 0.423 | 0.299 | HUKUM YOK (<20 gun) |
+| POZ_AZALT | T3 | 7 | 2 | 2.236 | 0.772 | 1.463 | 0.113 | HUKUM YOK (<20 gun) |
+| SEKTOR_ROTASYONU | T1 | 457 | 27 | -0.093 | -0.138 | 0.044 | 0.288 | OLCULEBILIR |
+| SEKTOR_ROTASYONU | T3 | 456 | 26 | -0.205 | -0.346 | 0.141 | 0.139 | OLCULEBILIR |
+| TASIMA | T1 | 64 | 20 | -0.378 | -0.222 | -0.156 | 0.756 | OLCULEBILIR |
+| TASIMA | T3 | 50 | 18 | -0.281 | -0.446 | 0.165 | 0.34 | HUKUM YOK (<20 gun) |
 
 ## Tam gunler duyarliligi (net T+3)
 
@@ -125,19 +125,19 @@ Supheli eksik gunlerde taban alan olaylar cikarilinca sonuc degisiyor mu? Betiml
 
 | Tur | Olay (tum / tam gun) | Net T+3 tum (t_kume) | Net T+3 tam gun (t_kume) | Brut yon T+3 tam gun (t_kume) | Isaret |
 |---|---|---|---|---|---|
-| ACIL_CIK | 47 / 38 | -1.381 (-1.36) | -0.378 (-0.56) | -0.253 (-0.37) | AYNI |
-| EKLEME_ADAYI | 4 / 3 | 1.15 (1.06) | 1.106 (0.72) | 1.356 (0.89) | AYNI |
-| IC_STOP | 208 / 208 | 0.058 (0.28) | 0.058 (0.28) | 0.183 (0.9) | AYNI |
-| P2_ADAY | 178 / 160 | -0.295 (-0.87) | -0.3 (-0.8) | -0.05 (-0.13) | AYNI |
-| P2_DIP_DONUS | 31 / 26 | 0.716 (0.56) | 1.372 (0.97) | 1.622 (1.15) | AYNI |
-| P3_HACIM_BEKLE | 407 / 407 | -0.625 (-3.9) | -0.625 (-3.9) | -0.375 (-2.34) | AYNI |
-| P3_RADAR | 329 / 300 | -0.487 (-2.4) | -0.457 (-2.08) | -0.207 (-0.94) | AYNI |
-| P3_SKOR_AL | 410 / 348 | -0.647 (-2.42) | -0.557 (-1.84) | -0.307 (-1.01) | AYNI |
-| P4_HAZIRLIK | 811 / 788 | -0.409 (-3.43) | -0.427 (-3.51) | -0.177 (-1.45) | AYNI |
+| ACIL_CIK | 48 / 39 | -1.502 (-1.5) | -0.554 (-0.81) | -0.429 (-0.63) | AYNI |
+| EKLEME_ADAYI | 5 / 4 | 1.15 (1.06) | 1.106 (0.72) | 1.356 (0.89) | AYNI |
+| IC_STOP | 232 / 232 | 0.155 (0.76) | 0.155 (0.76) | 0.28 (1.36) | AYNI |
+| P2_ADAY | 182 / 164 | -0.313 (-0.95) | -0.319 (-0.88) | -0.069 (-0.19) | AYNI |
+| P2_DIP_DONUS | 33 / 28 | 0.716 (0.56) | 1.372 (0.97) | 1.622 (1.15) | AYNI |
+| P3_HACIM_BEKLE | 437 / 437 | -0.644 (-4.32) | -0.644 (-4.32) | -0.394 (-2.64) | AYNI |
+| P3_RADAR | 343 / 314 | -0.552 (-2.7) | -0.529 (-2.38) | -0.279 (-1.26) | AYNI |
+| P3_SKOR_AL | 417 / 355 | -0.654 (-2.54) | -0.569 (-1.97) | -0.319 (-1.1) | AYNI |
+| P4_HAZIRLIK | 838 / 815 | -0.46 (-3.78) | -0.479 (-3.86) | -0.229 (-1.85) | AYNI |
 | POZ_AZALT | 39 / 7 | -2.056 (-2.08) | 2.111 (5.2) | 2.236 (5.5) | **DEGISTI** |
-| SEKTOR_ROTASYONU | 639 / 617 | -0.266 (-1.81) | -0.24 (-1.58) | 0.01 (0.07) | AYNI |
+| SEKTOR_ROTASYONU | 658 / 636 | -0.287 (-2.03) | -0.263 (-1.81) | -0.013 (-0.09) | AYNI |
 | STOP_KIRILDI | 3 / 0 | -2.432 (-1.0) | None (None) | None (None) | - |
-| TASIMA | 54 / 54 | -0.366 (-0.97) | -0.366 (-0.97) | -0.116 (-0.31) | AYNI |
+| TASIMA | 65 / 65 | -0.531 (-1.34) | -0.531 (-1.34) | -0.281 (-0.71) | AYNI |
 
 ## Seans kirilimi (giris adayi turleri havuzlu, net T+3 / T+5)
 
@@ -145,10 +145,10 @@ Alarm alis saatine gore; tum gecmis alarmlar. Betimleyicidir, hukum vermez.
 
 | Dilim | Olay | Sembol | Net T+3 ort (t_kume) | Isabet T+3 | Net T+5 ort (t_kume) |
 |---|---|---|---|---|---|
-| ACILIS (<10:15) | 135 | 29 | -0.329 (-0.92) | 44.4 | 0.183 (0.32) |
-| ANA (10:15-12:30) | 812 | 32 | -0.619 (-3.56) | 43.0 | -0.587 (-3.37) |
-| KAPANIS (>=15:45) | 525 | 32 | -0.517 (-2.74) | 40.6 | -0.594 (-2.36) |
-| OGLE (12:30-15:45) | 694 | 32 | -0.314 (-1.6) | 41.3 | -0.477 (-1.37) |
+| ACILIS (<10:15) | 147 | 29 | -0.387 (-1.13) | 43.1 | 0.122 (0.24) |
+| ANA (10:15-12:30) | 845 | 32 | -0.658 (-3.87) | 42.5 | -0.59 (-3.63) |
+| KAPANIS (>=15:45) | 533 | 32 | -0.527 (-2.89) | 40.4 | -0.605 (-2.52) |
+| OGLE (12:30-15:45) | 725 | 32 | -0.367 (-1.93) | 41.4 | -0.495 (-1.51) |
 
 ## Faktor kirilimi (giris adayi turleri havuzlu, net T+3 / T+5)
 
@@ -156,11 +156,11 @@ Sinyal barinda baskin skor bileseni; yalniz V163.1 (10.11.2026+) alarmlari tasir
 
 | Dilim | Olay | Sembol | Net T+3 ort (t_kume) | Isabet T+3 | Net T+5 ort (t_kume) |
 |---|---|---|---|---|---|
-| FLOW | 692 | 32 | -0.838 (-4.3) | 33.3 | -1.203 (-4.8) |
-| OBV | 151 | 32 | -0.164 (-0.47) | 46.2 | -0.713 (-1.14) |
-| RS | 57 | 28 | 0.287 (0.51) | 55.1 | -0.349 (-0.51) |
-| SECTOR | 17 | 12 | -0.826 (-1.27) | 53.3 | -1.364 (-2.13) |
-| TREND | 359 | 31 | -0.41 (-1.8) | 42.6 | -0.235 (-0.92) |
+| FLOW | 706 | 32 | -0.864 (-4.79) | 33.7 | -1.144 (-5.11) |
+| OBV | 155 | 32 | -0.242 (-0.69) | 45.1 | -0.564 (-0.95) |
+| RS | 61 | 28 | -0.029 (-0.05) | 50.0 | -0.284 (-0.44) |
+| SECTOR | 20 | 13 | -0.563 (-0.86) | 56.2 | -1.364 (-2.13) |
+| TREND | 418 | 31 | -0.479 (-2.2) | 42.3 | -0.333 (-1.22) |
 
 ## Hak kullanimi bayragi (temettu/bedelsiz gunu; kurul W50 K3)
 
@@ -171,21 +171,21 @@ Fiyatlar temettu duzeltmesiz (XU100 fiyat endeksiyle tutarli); hak kullanim gunu
 
 | Tur | Olay / T+3 bayrakli | Net T+3 tum (t_kume) | Net T+3 bayraksiz (t_kume) |
 |---|---|---|---|
-| ACIL_CIK | 47 / 3 | -1.381 (-1.36) | -1.471 (-1.38) |
-| IC_STOP | 208 / 3 | 0.058 (0.28) | 0.019 (0.1) |
-| P2_ADAY | 178 / 2 | -0.295 (-0.87) | -0.303 (-0.88) |
-| P3_HACIM_BEKLE | 407 / 4 | -0.625 (-3.9) | -0.618 (-3.86) |
-| P3_RADAR | 329 / 1 | -0.487 (-2.4) | -0.492 (-2.41) |
-| P3_SKOR_AL | 410 / 2 | -0.647 (-2.42) | -0.647 (-2.41) |
-| P4_HAZIRLIK | 811 / 12 | -0.409 (-3.43) | -0.373 (-3.14) |
+| ACIL_CIK | 48 / 3 | -1.502 (-1.5) | -1.599 (-1.52) |
+| IC_STOP | 232 / 3 | 0.155 (0.76) | 0.124 (0.62) |
+| P2_ADAY | 182 / 2 | -0.313 (-0.95) | -0.32 (-0.96) |
+| P3_HACIM_BEKLE | 437 / 4 | -0.644 (-4.32) | -0.638 (-4.28) |
+| P3_RADAR | 343 / 1 | -0.552 (-2.7) | -0.556 (-2.7) |
+| P3_SKOR_AL | 417 / 2 | -0.654 (-2.54) | -0.654 (-2.53) |
+| P4_HAZIRLIK | 838 / 12 | -0.46 (-3.78) | -0.427 (-3.5) |
 | POZ_AZALT | 39 / 1 | -2.056 (-2.08) | -2.156 (-2.14) |
-| SEKTOR_ROTASYONU | 639 / 15 | -0.266 (-1.81) | -0.249 (-1.65) |
-| TASIMA | 54 / 1 | -0.366 (-0.97) | -0.315 (-0.81) |
+| SEKTOR_ROTASYONU | 658 / 15 | -0.287 (-2.03) | -0.273 (-1.87) |
+| TASIMA | 65 / 1 | -0.531 (-1.34) | -0.489 (-1.19) |
 
 ## Veri butunlugu
 
-- Aralik 2026-07-07 - 2026-12-21, 117 islem gunu; gunluk alarm medyani 23, GUNLUK_OZET medyani 27.
-- Ham kayit 7815, eventId tekrari 256, tekil 7559.
+- Aralik 2026-07-07 - 2026-12-22, 118 islem gunu; gunluk alarm medyani 23.0, GUNLUK_OZET medyani 27.0.
+- Ham kayit 7917, eventId tekrari 256, tekil 7661.
 - Supheli eksik gun (alarm < medyanin yarisi ya da GUNLUK_OZET < medyanin %80'i): toplam 43, son 30 gunde 0. En yeni 15 (alarm/ozet): 2026-11-06 (29/2), 2026-10-28 (10/0), 2026-10-07 (25/0), 2026-10-05 (45/20), 2026-09-18 (3/4), 2026-09-17 (0/0), 2026-09-16 (0/0), 2026-09-15 (0/0), 2026-09-14 (0/0), 2026-09-11 (0/0), 2026-09-10 (0/0), 2026-09-09 (0/0), 2026-09-08 (0/0), 2026-09-07 (0/0), 2026-09-04 (6/0)
 - Tamamen bos alanlar: v112wr
 - Tanimsiz sinyal adlari: {'GERCEK_TEST': 1, 'GERCEK_TEST_KANAL_KONTROL': 1, 'GERCEK_TEST_P3_KONTROL': 1, '?': 7}
