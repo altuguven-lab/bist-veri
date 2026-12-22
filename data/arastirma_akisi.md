@@ -52,10 +52,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | 2026-12-15 | HALKB | Gedik Yatırım (B) | 45.7 | Endekse Paralel Getiri | YENI_KAYIT | ✅ (toplayıcı) |
 | 2026-12-15 | AKBNK | Gedik Yatırım (B) | 85.23 | Endeks Üstü Getiri | ASAGI (96.23 → -11.4%) | ✅ (toplayıcı) |
 | 2026-12-15 | TOASO | Deniz Yatırım (B) | 400.0 | AL | AYNI | ✅ (toplayıcı) |
-| 2026-12-14 | GARAN | Morgan Stanley (-) | 184.5 | Endeks Üstü Getiri | ⚠ YÖN ÇELİŞKİSİ: toplayıcı YUKARI (145.0 → 184.5), haber ASAGI ([2026-12-15](https://news.google.com/rss/articles/CBMiygFBVV95cUxPcG42NzBXVmxoOF9GLXl4b05UYzg2T3RWbTBYLV8tUnRUdGFvUy11UHdOZ1EyRHdxUWMxR3hFSEQ2ejhPWjREV19EMDdxdEJaRjM0NzJGZE5NcEE5czJjVF95MmYtdDZpV0I3QXR2WGtrSWNIWF9OcnFLLTFZR3Q5ZmZkZE9Zb1M4Q3dVUVl2MVl3VDhVb3IwamZjaWRZQk4xV3NsV2NKQlpjWmV5dHRhendKdHN6cWNjUGRaUWNoMnFuN25MVmg3akxR?oc=5)); önceki hedef kurumun son hedefi olmayabilir, yön teyitsiz | ✅ (toplayıcı) |
-| 2026-12-14 | ISCTR | Morgan Stanley (-) | 13.7 | Endekse Paralel Getiri | ⚠ YÖN ÇELİŞKİSİ: toplayıcı YUKARI (13.0 → 13.7), haber ASAGI ([2026-12-15](https://news.google.com/rss/articles/CBMiygFBVV95cUxPcG42NzBXVmxoOF9GLXl4b05UYzg2T3RWbTBYLV8tUnRUdGFvUy11UHdOZ1EyRHdxUWMxR3hFSEQ2ejhPWjREV19EMDdxdEJaRjM0NzJGZE5NcEE5czJjVF95MmYtdDZpV0I3QXR2WGtrSWNIWF9OcnFLLTFZR3Q5ZmZkZE9Zb1M4Q3dVUVl2MVl3VDhVb3IwamZjaWRZQk4xV3NsV2NKQlpjWmV5dHRhendKdHN6cWNjUGRaUWNoMnFuN25MVmg3akxR?oc=5)); önceki hedef kurumun son hedefi olmayabilir, yön teyitsiz | ✅ (toplayıcı) |
-| 2026-12-14 | AKBNK | Morgan Stanley (-) | 71.5 | Endekse Paralel Getiri | ⚠ YÖN ÇELİŞKİSİ: toplayıcı YUKARI (64.0 → 71.5), haber ASAGI ([2026-12-15](https://news.google.com/rss/articles/CBMiygFBVV95cUxPcG42NzBXVmxoOF9GLXl4b05UYzg2T3RWbTBYLV8tUnRUdGFvUy11UHdOZ1EyRHdxUWMxR3hFSEQ2ejhPWjREV19EMDdxdEJaRjM0NzJGZE5NcEE5czJjVF95MmYtdDZpV0I3QXR2WGtrSWNIWF9OcnFLLTFZR3Q5ZmZkZE9Zb1M4Q3dVUVl2MVl3VDhVb3IwamZjaWRZQk4xV3NsV2NKQlpjWmV5dHRhendKdHN6cWNjUGRaUWNoMnFuN25MVmg3akxR?oc=5)); önceki hedef kurumun son hedefi olmayabilir, yön teyitsiz | ✅ (toplayıcı) |
-| 2026-12-14 | YKBNK | Morgan Stanley (-) | 37.5 | Endekse Paralel Getiri | ⚠ YÖN ÇELİŞKİSİ: toplayıcı YUKARI (32.0 → 37.5), haber ASAGI ([2026-12-15](https://news.google.com/rss/articles/CBMiygFBVV95cUxPcG42NzBXVmxoOF9GLXl4b05UYzg2T3RWbTBYLV8tUnRUdGFvUy11UHdOZ1EyRHdxUWMxR3hFSEQ2ejhPWjREV19EMDdxdEJaRjM0NzJGZE5NcEE5czJjVF95MmYtdDZpV0I3QXR2WGtrSWNIWF9OcnFLLTFZR3Q5ZmZkZE9Zb1M4Q3dVUVl2MVl3VDhVb3IwamZjaWRZQk4xV3NsV2NKQlpjWmV5dHRhendKdHN6cWNjUGRaUWNoMnFuN25MVmg3akxR?oc=5)); önceki hedef kurumun son hedefi olmayabilir, yön teyitsiz | ✅ (toplayıcı) |
 
 ## Diğer BIST100 hedef/tavsiye (son 7 gün)
 
@@ -94,6 +90,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-22 [Günlük Açığa Satış Bilgileri 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/gunluk-aciga-satis-bilgileri-22-12-2026/) (diger)
 - 2026-12-21 [Uluslararası Piyasalar Kapanış Raporu – 21.12.2026](https://arastirma.isyatirim.com.tr/2026/12/22/uluslararasi-piyasalar-kapanis-raporu-21-12-2026/) (diger)
 - 2026-12-21 [İş Varant Raporu: İş Varant 21/12/2026](https://arastirma.isyatirim.com.tr/2026/12/21/is-varant-raporu-is-varant-21-12-2026/) (diger)
 - 2026-12-21 [FX Teknik Analiz Raporu 21/12/2026](https://arastirma.isyatirim.com.tr/2026/12/21/fx-teknik-analiz-raporu-21-12-2026/) (diger)
@@ -137,7 +134,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
 - 2026-12-16 **ING**: [Turkey 16 December Monitoring Turkey: Reserve pressures delay monetary easing Read this Article](https://think.ing.com/articles/monitoring-turkey-reserve-pressures-delay-monetary-easing/)
-- 2026-12-14 **ING**: [Quick take Turkey 10 December Turkish central bank holds rates, with timing key to future cuts Read this Quick take](https://think.ing.com/snaps/turkish-central-bank-on-pause-timing-key-for-resuming-cuts/)
 
 ## Küresel kurum görünümleri ve yayınları (son 14 gün; haber ◐, kurum sayfası ✅)
 
@@ -165,7 +161,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 ## Yabancı aracı kurum takas haberleri (son 7 gün, ◐; araştırma değil, işlem akışı)
 
 - 2026-12-17 HSBC: [HSBC Alım Satım Verileri: AKBNK Alındı, TUPRS Satıldı - Finans Hattı](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcHJ2RWstSFllMzBOWXd6cjhGdWk4N19RN0g2N2VlWUdxSzZHM3d2N0dEdkZuNWZJcWFjdi1LbjVKVXlTNHVYSkpBVWhpdzVyUl9RSW5KaEFiOTVFOTlQY2J0RjVvckZTcVNJTV81Z2c1QVMtcHRnYUI1OVBNZ1NBSjM0T3NyZw?oc=5)
-- 2026-12-14 HSBC: [HSBC İşlem Hacmi: YKBNK, ASELS, TUPRS Alım Satım Verileri - Finans Hattı](https://news.google.com/rss/articles/CBMicEFVX3lxTE5tQnBxYURzNUcyX1l5WmNCaEpZSHpNQzJCRXNNOGttTUZ4RDdjQTk2RFQyY0VfSmVScVFXcURqeVdMWkR4cTZOeFM1V09fdU01WHZvSUJ2MjI5alNYckhHZjVsMVJnS2JQY2NfdVpqMmg?oc=5)
 
 ## Diğer kurum haberleri (son 7 gün, ◐)
 
