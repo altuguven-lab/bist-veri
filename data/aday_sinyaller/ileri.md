@@ -1,6 +1,6 @@
 # Aday sinyal ailesi - ileri donem ve golge
 
-Ileri donem 2026-12-10 basladi · hukum 25 donemde (250 islem gunu) · uretim 2026-12-21T23:33 UTC
+Ileri donem 2026-12-10 basladi · hukum 25 donemde (250 islem gunu) · uretim 2026-12-22T16:43 UTC
 
 Salt olcum, tavsiye degildir. Ara bakis hukum degildir; erken durdurma yoktur.
 Evren notu (Asama 2 V1): A4 evreni 10.12 itibariyla sabit 32 hisse (ileri donemde hayatta kalma yanliligi yok; ama sonuc bu buyuk hisselere ozgudur). A2 her donem o gun gecerli BIST 100 agirlik dosyasini kullanir.
@@ -18,35 +18,35 @@ Aday (golge). Islem karari icin kullanilmaz; Telegram/AKSIYON/Pine yok (ARASTIRM
 
 | Hisse | Kapanis | ATR14 | Stop mesafesi % |
 |---|---|---|---|
-| ASTOR | 162.1 | 4.1214 | 5.09 |
-| TUPRS | 347.5 | 8.75 | 5.04 |
-| TCELL | 82.55 | 2.0179 | 4.89 |
-| TRMET | 99.85 | 2.3321 | 4.67 |
-| ULKER | 57.5 | 1.2536 | 4.36 |
-| ALARK | 107.2 | 2.2643 | 4.22 |
-| TOASO | 288.0 | 5.6857 | 3.95 |
-| ENJSA | 104.8 | 2.0429 | 3.9 |
-| FROTO | 63.15 | 1.2286 | 3.89 |
-| TRALT | 33.12 | 0.6371 | 3.85 |
-| TAVHL | 284.25 | 5.375 | 3.78 |
-| TTKOM | 41.98 | 0.77 | 3.67 |
-| SISE | 30.78 | 0.5443 | 3.54 |
-| ENKAI | 78.3 | 1.3679 | 3.49 |
-| PETKM | 14.81 | 0.2457 | 3.32 |
-| AEFES | 15.07 | 0.2429 | 3.22 |
-| ASELS | 354.25 | 5.625 | 3.18 |
-| HALKB | 34.98 | 0.55 | 3.14 |
-| MGROS | 415.0 | 6.4821 | 3.12 |
-| PGSUS | 167.9 | 2.5786 | 3.07 |
-| EREGL | 30.18 | 0.4514 | 2.99 |
-| VAKBN | 26.28 | 0.3871 | 2.95 |
-| BIMAS | 390.5 | 5.5893 | 2.86 |
-| THYAO | 337.75 | 4.8036 | 2.84 |
-| AKBNK | 57.05 | 0.7357 | 2.58 |
-| EKGYO | 15.17 | 0.1957 | 2.58 |
-| SAHOL | 74.3 | 0.9429 | 2.54 |
-| KCHOL | 181.1 | 2.15 | 2.37 |
-| OTKAR | 311.5 | 3.5714 | 2.29 |
-| YKBNK | 30.94 | 0.3171 | 2.05 |
-| ISCTR | 11.09 | 0.1093 | 1.97 |
-| GARAN | 139.8 | 1.3143 | 1.88 |
+| ASTOR | 131.4 | 5.7786 | 8.8 |
+| TCELL | 81.1 | 2.1036 | 5.19 |
+| TUPRS | 352.25 | 7.6429 | 4.34 |
+| TRMET | 98.0 | 2.0429 | 4.17 |
+| TTKOM | 40.0 | 0.8071 | 4.04 |
+| PGSUS | 164.8 | 3.1857 | 3.87 |
+| ENJSA | 104.8 | 2.0 | 3.82 |
+| TRALT | 32.36 | 0.6143 | 3.8 |
+| FROTO | 61.0 | 1.1321 | 3.71 |
+| SISE | 30.32 | 0.56 | 3.69 |
+| ENKAI | 77.95 | 1.425 | 3.66 |
+| TOASO | 290.75 | 5.3107 | 3.65 |
+| ULKER | 55.6 | 1.0071 | 3.62 |
+| HALKB | 37.22 | 0.6471 | 3.48 |
+| TAVHL | 279.75 | 4.8393 | 3.46 |
+| ALARK | 106.9 | 1.85 | 3.46 |
+| AEFES | 14.22 | 0.2386 | 3.36 |
+| MGROS | 403.0 | 6.75 | 3.35 |
+| BIMAS | 391.5 | 6.3929 | 3.27 |
+| VAKBN | 26.1 | 0.4014 | 3.08 |
+| OTKAR | 293.5 | 4.4464 | 3.03 |
+| AKBNK | 57.65 | 0.8607 | 2.99 |
+| THYAO | 333.5 | 4.9464 | 2.97 |
+| EKGYO | 14.55 | 0.2136 | 2.94 |
+| ASELS | 360.25 | 5.2857 | 2.93 |
+| PETKM | 14.47 | 0.2064 | 2.85 |
+| SAHOL | 73.85 | 0.9429 | 2.55 |
+| KCHOL | 178.2 | 2.1286 | 2.39 |
+| YKBNK | 31.42 | 0.3629 | 2.31 |
+| ISCTR | 11.23 | 0.1279 | 2.28 |
+| EREGL | 30.68 | 0.3186 | 2.08 |
+| GARAN | 140.0 | 1.2429 | 1.78 |
