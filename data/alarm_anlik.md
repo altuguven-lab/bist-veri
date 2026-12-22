@@ -14,4 +14,4 @@ Son 15 dk bar 2026-12-22 17:45:00+03:00 · fiyat Yahoo, birkaç dakika gecikmeli
 | 15:30 | THYAO | IC_STOP (risk) | PAS GEC | 336.0 | %-1.03 | 333.5 | %-0.74 |
 | 16:00 | EREGL | IC_STOP (risk) | ERKEN AL | 30.48 | %+0.13 | 30.68 | %+0.66 |
 
-Aday tablosu (2026-12-21 kararı) bugün: THYAO (ARASTIR) %-1.77 · DOHOL (ARASTIR) %-0.33 · BIMAS (ARASTIR) %-1.45 · TOASO (IZLE) %-0.77 · TUPRS (IZLE) %+0.50 · ALARK (IZLE) %-0.28 · ENKAI (IZLE) %-2.93 · TRGYO (IZLE) %-2.82 · EREGL (IZLE) %+0.79 · GARAN (IZLE) %-0.64 · YKBNK (IZLE) %-0.76
+Aday tablosu (2026-12-22 kararı) bugün: DOHOL (ARASTIR) %-0.33 · TOASO (ARASTIR) %-0.77 · TUPRS (ARASTIR) %+0.50 · ALARK (IZLE) %-0.28 · BIMAS (IZLE) %-1.45 · THYAO (IZLE) %-1.77 · ANSGR (IZLE) %-0.85
