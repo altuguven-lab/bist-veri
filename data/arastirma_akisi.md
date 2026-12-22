@@ -9,7 +9,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 30 |
 | haber | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
-| kurum_yayin_sayfalari | OK | 41 |
+| kurum_yayin_sayfalari | OK | 40 |
 | kuresel_gorunum | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
 | robots.txt arastirma.isyatirim.com.tr | IZINLI: robots.txt izin veriyor | - |
 | robots.txt hedeffiyat.com.tr | IZINLI: robots.txt izin veriyor | - |
