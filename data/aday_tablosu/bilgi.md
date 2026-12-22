@@ -1,6 +1,6 @@
 # Aday tablosu - bilgi katmani: son 5 gun KAP / Resmi Gazete (olcume girmez; tavsiye degildir)
 
-Uretim 2026-12-22T17:37 UTC | aday gunu 2026-12-22 | pencere 2026-12-18 → bugun | KAP listesi son kayit -
+Uretim 2026-12-22T22:20 UTC | aday gunu 2026-12-22 | pencere 2026-12-19 → bugun | KAP listesi son kayit -
 
 KANIT YOK: aday listesi dogrulanmadi. Bu katman yalniz 'bu hisseyle ilgili bilinmesi gereken bir gelisme var mi' kontrolu icindir.
 
@@ -16,7 +16,6 @@ KANIT YOK: aday listesi dogrulanmadi. Bu katman yalniz 'bu hisseyle ilgili bilin
 
 ## THYAO (IZLE, Ulastirma) — son 5 gunde kayit yok
 
-## ANSGR (IZLE, Sigorta) — 1 kayit
-- 2026-12-18 · RG (Sigorta): [Tasarruf Mevduatı Sigorta Fonu Fon Kurulunun 03/12/2026 Tarihli ve 2026/880 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-12.pdf) (✅ Resmi Gazete (baslik) · sektor eslesmesi kaba ◐)
+## ANSGR (IZLE, Sigorta) — son 5 gunde kayit yok
 
 Gozlem amaclidir, tavsiye degildir.

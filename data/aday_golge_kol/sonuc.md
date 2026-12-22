@@ -1,11 +1,11 @@
 # Aday tablosu gölge kolları (kapsam simetrisi + IC_STOP'suz veto)
 
-Üretim 2026-12-22T17:37 UTC · ön kayıt 2026-12-21 · kural ON_KAYIT_ADAY_KAPSAM (21.12.2026, paket190). Ana aday tablosunun kuralı değişmez. **KANIT YOK.** Gözlem amaçlıdır, tavsiye değildir.
+Üretim 2026-12-22T22:20 UTC · ön kayıt 2026-12-21 · kural ON_KAYIT_ADAY_KAPSAM (21.12.2026, paket190). Ana aday tablosunun kuralı değişmez. **KANIT YOK.** Gözlem amaçlıdır, tavsiye değildir.
 
 | Kol | Son gün seçimi | Ölçülen gün | Boş gün (kayıtlı) | Ana ile aynı (kayıtlı) | Ort. fark (puan) | NW t | Hüküm |
 |---|---|---|---|---|---|---|---|
-| KAPSAM | TOASO, TUPRS | 0/60 (geç yayın 0, kanıt yok 1) | 0 | 0 | - | - | BEKLIYOR |
-| ICSTOPSUZ | DOHOL, TOASO, TUPRS | 0/60 (geç yayın 0, kanıt yok 1) | 0 | 0 | - | - | BEKLIYOR |
+| KAPSAM | TOASO, TUPRS | 0/60 (geç yayın 0, kanıt yok 0) | 0 | 0 | - | - | BEKLIYOR |
+| ICSTOPSUZ | DOHOL, TOASO, TUPRS | 0/60 (geç yayın 0, kanıt yok 0) | 0 | 1 | - | - | BEKLIYOR |
 
 Teşhis (yalnız bilgi, hüküm yok): KAPSAM_ICSTOPSUZ — aynı 32 hisse havuzu, IC_STOP hariç. Son gün TOASO, TUPRS, THYAO; KAPSAM ile aynı seçim 0/8 gün; ölçülen 0 gün, ANA'ya göre ort. fark - puan.
 

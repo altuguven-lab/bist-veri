@@ -1,6 +1,6 @@
 # F+T ve F+T+A sepet karsilastirmasi (bilgi; tavsiye degildir)
 
-Uretim 2026-12-22T17:37 UTC | olculen gun 0/60 | ort. fark (FTA - FT) None puan | NW t None | plasebo p None | **BEKLIYOR**
+Uretim 2026-12-22T22:20 UTC | olculen gun 0/60 | ort. fark (FTA - FT) None puan | NW t None | plasebo p None | **BEKLIYOR**
 
 Kural surumu: ON_KAYIT_FTA + EK1 (18.12.2026, paket182). On kayit 2026-12-17, EK1 2026-12-18. Baslangic (aday tablosu on kaydi onayi): 2026-12-11; FTA onayindan once olculen gun: 0.
 
