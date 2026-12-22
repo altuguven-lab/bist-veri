@@ -1,6 +1,6 @@
 # Vadeli kurdan piyasa faizi ve reel faiz (bilgi katmanı)
 
-VİOP günü 2026-12-21 (Borsa İstanbul bülteni ✅). Spot 51.3191 (VIOP dosyasindaki ayni gun kapanisi (Yahoo USDTRY=X)). USD faizi %4.332 (ABD 13 haftalik hazine bonosu (^IRX, Yahoo, 2026-12-22 08:20)).
+VİOP günü 2026-12-21 (Borsa İstanbul bülteni ✅). Spot 51.3191 (VIOP dosyasindaki ayni gun kapanisi (Yahoo USDTRY=X)). USD faizi %4.33 (ABD 13 haftalik hazine bonosu (^IRX, Yahoo, 2026-12-22 09:20)).
 Vadeli kur beklenen kur DEĞİLDİR; faiz farkını yansıtır. Gözlem amaçlıdır, tavsiye değildir.
 
 **Gösterge (en uzun likit vade 2027-03-31, 100 gün):** piyasa TL faizi %36.42 (basit yıllık). Reel faiz: piyasa katilimcilari beklentisiyle %9.92, reel sektor beklentisiyle %3.58, hanehalki beklentisiyle %-4.76
@@ -11,7 +11,7 @@ Vadeli kur beklenen kur DEĞİLDİR; faiz farkını yansıtır. Gözlem amaçlı
 |---|---|---|---|---|---|---|---|
 | 2026-12-31 | 10 | 51.795 | 2,383,804 | 8,284 | evet | 38.22 | 40.06 |
 | 2027-01-29 | 39 | 53.058 | 1,726,000 | 9,334 | evet | 36.19 | 36.6 |
-| 2027-02-26 | 67 | 54.313 | 119,173 | 276 | evet | 36.37 | 36.19 |
+| 2027-02-26 | 67 | 54.313 | 119,173 | 276 | evet | 36.36 | 36.19 |
 | 2027-03-31 | 100 | 55.778 | 214,707 | 1,086 | evet | 36.42 | 35.54 |
 | 2027-04-30 | 130 | 57.076 | 46,638 | 37 | sığ | 36.31 | 34.79 |
 | 2027-05-31 | 161 | 58.381 | 35,099 | 0 | sığ | 36.12 | 33.95 |
