@@ -9,7 +9,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 30 |
 | haber | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
-| kurum_yayin_sayfalari | OK | 43 |
+| kurum_yayin_sayfalari | OK | 41 |
 | kuresel_gorunum | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
 | robots.txt arastirma.isyatirim.com.tr | IZINLI: robots.txt izin veriyor | - |
 | robots.txt hedeffiyat.com.tr | IZINLI: robots.txt izin veriyor | - |
@@ -104,6 +104,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-22 [İş Varant Raporu: İş Varant 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/is-varant-raporu-is-varant-22-12-2026/) (diger)
 - 2026-12-22 [ELÜS Günlük Bülteni 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/elus-gunluk-bulteni-22-12-2026/) (diger)
 - 2026-12-22 [FX Teknik Analiz Raporu 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/fx-teknik-analiz-raporu-22-12-2026/) (diger)
 - 2026-12-22 [En Çok Önerilenler Listesinde Değişiklikler](https://arastirma.isyatirim.com.tr/2026/12/22/en-cok-onerilenler-listesinde-degisiklikler-53/) (diger)
@@ -123,7 +124,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-21 [Pay Geri Alımları 21/12/2026](https://arastirma.isyatirim.com.tr/2026/12/21/pay-geri-alimlari-21-12-2026/) (diger)
 - 2026-12-21 [Teknik Bülten 21/12/2026](https://arastirma.isyatirim.com.tr/2026/12/21/teknik-bulten-21-12-2026/) (diger)
 - 2026-12-21 [Günlük Açığa Satış Bilgileri 21/12/2026](https://arastirma.isyatirim.com.tr/2026/12/21/gunluk-aciga-satis-bilgileri-21-12-2026/) (diger)
-- 2026-12-21 [Günlük Yabancı Oranları 21/12/2026](https://arastirma.isyatirim.com.tr/2026/12/21/gunluk-yabanci-oranlari-21-12-2026/) (diger)
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
