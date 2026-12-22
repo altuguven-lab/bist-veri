@@ -1,4 +1,4 @@
-# Akşam denetimi — 2026-12-21 (üretim 2026-12-22 02:18 TR)
+# Akşam denetimi — 2026-12-21 (üretim 2026-12-22 14:53 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
@@ -20,13 +20,14 @@ Bilgi: schedule / workflow_run çalışmaları: Arastirma Akisi (schedule) 2, BI
 - Köprü commit'leri (Cloudflare tek köprü; Pipedream 08.12'den beri kapalı): TV sinyal CF 30 commit / 153 kayıt, Piyasa günlük CF 1
 - GUNLUK_OZET kapsaması: {'durum': 'TAM', 'beklenen': 32, 'gelen': 32, 'eksik': [], 'ana_surum': 'v163.2', 'denetim_tr': '21.12 18:31'}
 - Alarm sayımı (aylık arşiv, eventId tekil): 121 (GUNLUK_OZET hariç), IC_STOP 19, P2_ADAY 4, P3_HACIM_BEKLE 37, P3_RADAR 12, P3_SKOR_AL 7, P4_HAZIRLIK 31, TASIMA 11
-- Portföy kaydı: son güncelleme 2026-08-26T06:50:00.787081+00:00 (117 gün) ⚠ 7 günden eski
+- Portföy kaydı: son güncelleme 2026-08-26T06:50:00.787081+00:00 (118 gün) ⚠ 7 günden eski
 
 ## (d) Veri tazeliği ve tutarlılık (brifing_on_kontrol.py, akşam)
 
 - Bayat/yok: KAP PDF ozetleri (son 2026-12-17 12:57)
 - Erişilemeyen: arastirma/haber: ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi
 - Erişilemeyen: arastirma/kuresel_gorunum: ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi
+- Hedef/fiyat oranı tuhaf: SAHOL Tacirler Yatırım 2026-12-22 (oran 2.31)
 - Hedef/fiyat oranı tuhaf: TURSG İş Yatırım 2026-12-18 (oran 2.28)
 - Hedef/fiyat oranı tuhaf: RGYAS Garanti BBVA Yatırım 2026-12-17 (oran 2.57)
 - Hedef/fiyat oranı tuhaf: EKGYO Garanti BBVA Yatırım 2026-12-17 (oran 2.76)
