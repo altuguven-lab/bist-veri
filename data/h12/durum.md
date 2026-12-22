@@ -1,6 +1,6 @@
 # H12 Yuksek hacimli P4_HAZIRLIK - ileriye donuk
 
-Uretim 2026-12-19T02:16 UTC | on kayit `350ebacca31eca52` | durum **KENAR_YOK**
+Uretim 2026-12-22T03:57 UTC | on kayit `350ebacca31eca52` | durum **KENAR_YOK**
 
 Salt olcum, tavsiye degildir. Ara raporlar hukum degildir.
 
