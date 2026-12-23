@@ -1,6 +1,14 @@
 # Resmi Gazete - piyasa ile ilgili basliklar (son 7 gun; salt veri, tavsiye degildir)
 
-Uretim 2026-12-22T20:31 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+Uretim 2026-12-23T05:24 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+
+## 2026-12-23 - sayi 33469 (17 baslik, 1 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261223.htm)
+- [–– 2027 Yılına Ait Genel Yatırım ve Finansman Programının Uygulanmasına İlişkin Usul ve Esasların Belirlenmesine Dair Tebliğ](https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-6.htm) — Hazine ve Maliye Bakanlığından
+  - Yururluk: MADDE 23- (1) Bu Tebliğin; a) 1 inci, 2 nci, 3 üncü, 4 üncü, 11 inci, 15 inci, 22 nci, 23 üncü ve 24 üncü maddeleri yayımı tarihinde, b) Diğer hükümleri 1/1/2027 tarihinde, yürürlüğe girer.
+  - …mu iktisadi teşebbüsleri ile bağlı ortaklıkları ve 24/11/1994 tarihli ve 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanuna tabi olup sermayesinin %50’sinden fazlası kamuya ait olan kuruluşları kapsar.
+  - (3) Sermayesinin %50’sinden fazlası doğrudan veya dolaylı olarak kamuya ait olan, kamu kontrolünde olan veya Sayıştayca denetlenen ikinci fıkra kapsamı dışındaki diğer i…
+  - …üncü fıkrası ile 18/4/2001 tarihli ve 4646 sayılı Doğal Gaz Piyasası Kanununun ek 1 inci maddesi kapsamında kurulanlar hariç olmak üzere sermayesinin %50’sinden fazlası kamu iktisadi teşebbüsüne ait olan işletme veya işletmeler topluluğundan oluşan anonim şirketleri, b) Bakanlık:
+  - MADDE 7- (1) 1/1/2027 tarihinden sonra sözleşmeli personel pozisyonlarına atanan personel, işe başlama tarihinden itibaren 3 yıl geçmedikçe halen görev yaptıkları kuruluşlara ve diğer kamu kurum ve kuruluşlarına atanamazlar.
 
 ## 2026-12-22 - sayi 33468 (7 baslik, 0 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261222.htm)
 - (ilgili baslik yok)
@@ -41,32 +49,5 @@ Uretim 2026-12-22T20:31 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil
 - [–– Reeskont ve Avans İşlemlerinde Uygulanacak Faiz Oranlarının Tespiti](https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-4.pdf) — Türkiye Cumhuriyet Merkez Bankasından
   - Bankamızca, vadesine en çok 3 ay kalan senetler karşılığında yapılacak reeskont işlemlerinde uygulanacak iskonto faiz oranı yıllık yüzde 36.75, avans işlemlerinde uygulanacak faiz oranı ise yıllık yüzde 37.75 olarak tespit edilmiştir.
   - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
-
-## 2026-12-16 - sayi 33462 (17 baslik, 8 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261216.htm)
-- [–– Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12131)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-1.pdf)
-  - Yururluk: MADDE 3- (1) Bu Karar yayımı tarihinde yürürlüğe girer.
-  - 16 Aralık 2026 ÇARŞAMBA Resmi Gazete Sayı : 33462 CUMHURBAŞKANI KARARI Karar Sayısı: 12131 Bazı mallara uygulanan özel tüketim vergisi tutarlarının yeniden belirlenmesine dair ekli Kararın yürürlüğe konulmasına, 4760 sayılı Özel Tüketim Vergisi Kanununun 12 nci maddesi gereğince karar verilmiştir. 1
-  - MADDE 1- (1) 6/6/2002 tarihli ve 4760 sayılı Özel Tüketim Vergisi Kanununa ekli (1) sayılı listenin (A) cetvelinde 2710.19.43.00.11 ile 2710.20.11.00.11 G.T.İ.P. numarası ile yer alan motorin türü malların özel tüketim vergisi tutarları 16,0166 TL/Litre olarak tespit edilmiştir.
-  - (2) Aynı Kanuna ekli (0) sayılı listenin (A) cetvelinde 2710.12.45.00.11, 2710.12.45.00.13 ve 2710.12.45.00.18 G.T.İ.P. numarası ile yer alan 95 oktan benzin türü malların özel tüketim vergisi tutarları 16,2777 TL/Litre, 2710.12.49.00.11, 2710.12.49.00.12 ve 2710.12.49.00.18 G.T.İ.P. numarası ile ye
-  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
-- [–– 4749 Sayılı Kanun Kapsamında Dış Finansman Sağlanmasına İlişkin Usul ve Esaslar Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-11.htm) — Hazine ve Maliye Bakanlığından
-  - Yururluk: MADDE 2- Bu Yönetmelik yayımı tarihinde yürürlüğe girer.
-- [–– Sigorta ve Reasürans Şirketleri ile Emeklilik Şirketlerinin Finansal Raporlamaları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-3.htm) — Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumundan
-  - Yururluk: MADDE 2- Bu Yönetmelik yayımı tarihinde yürürlüğe girer.
-  - MADDE 1- 14/7/2007 tarihli ve 26582 sayılı Resmî Gazete’de yayımlanan Sigorta ve Reasürans Şirketleri ile Emeklilik Şirketlerinin Finansal Raporlamaları Hakkında Yönetmeliğin geçici 1 inci maddesinin birinci fıkrasında yer alan “1/1/2027” ibaresi “1/1/2028” şeklinde değiştirilmiştir.
-- [–– Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-5.htm) — Hazine ve Maliye Bakanlığı (Gelir İdaresi Başkanlığı)’ ndan
-  - Yururluk: MADDE 2- Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.
-- [–– Vergi Usul Kanunu Genel Tebliği (Sıra No: 465)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 601)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-6.htm) — Hazine ve Maliye Bakanlığı (Gelir İdaresi Başkanlığı)’ndan
-  - Yururluk: MADDE 7- Bu Tebliğ yayımı tarihinde yürürlüğe girer.
-- [–– Zorunlu Karşılıklar Hakkında Tebliğ (Sayı: 2013/15)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/13)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-13.htm) — Türkiye Cumhuriyet Merkez Bankasından
-  - Yururluk: MADDE 3- Bu Tebliğ yayımı tarihinde yürürlüğe girer.
-  - MADDE 1- 25/12/2013 tarihli ve 28862 sayılı Resmî Gazete’de yayımlanan Zorunlu Karşılıklar Hakkında Tebliğ (Sayı: 2013/15)’in geçici 16 ncı maddesinin birinci fıkrasında yer alan “31/12/2026” ibaresi “28/1/2028” şeklinde değiştirilmiştir.
-  - MADDE 2- Aynı Tebliğin geçici 17 nci maddesinin birinci fıkrasında yer alan “ 31/12/2026 ” ibaresi “28/1/2028” şeklinde değiştirilmiştir.
-- [–– Sigorta ve Reasürans ile Emeklilik Şirketlerinin Finansal Tablolarının Sunumu Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ](https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-9.htm) — Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumundan
-  - Yururluk: MADDE 3- Bu Tebliğ yayımı tarihinde yürürlüğe girer.
-  - MADDE 2- Aynı Tebliğin 12 nci maddesinin birinci fıkrasında yer alan “ 1/1/2027 ” ibaresi “1/1/2028” şeklinde değiştirilmiştir.
-- [–– Sigortacılık Tekdüzen Hesap Planı ve İzahnamesi Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ](https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-10.htm) — Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumundan
-  - Yururluk: MADDE 2- Bu Tebliğ yayımı tarihinde yürürlüğe girer.
-  - MADDE 1- 1/10/2023 tarihli ve 32326 sayılı Resmî Gazete’de yayımlanan Sigortacılık Tekdüzen Hesap Planı ve İzahnamesi Hakkında Tebliğin 7 nci maddesinin birinci fıkrasında yer alan “1/1/2027” ibaresi “1/1/2028” şeklinde değiştirilmiştir.
 
 Gozlem amaclidir, tavsiye degildir.

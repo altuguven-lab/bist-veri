@@ -10,7 +10,7 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 | PPK Kararlari | OK | 21 |
 | Baskanin Konusmalari | OK | 30 |
 | Veri Yayimlama Takvimi | OK | 20 |
-| Duyuru metinleri | OK | 41 |
+| Duyuru metinleri | OK | 40 |
 
 ## Son 7 gün yayımlananlar
 
@@ -34,8 +34,6 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 
 ## Önümüzdeki 14 gün (Veri Yayımlama Takvimi)
 
-- 2026-12-22 10:00 Finansal Hizmetler İstatistikleri ve Finansal Hizmetler Güven Endeksi (Aralık 2026) (RİP)
-- 2026-12-22 14:30 Finansal Kesim Dışındaki Firmaların Döviz Varlık ve Yükümlülükleri (Ekim 2026) (RİP)
 - 2026-12-23 10:00 Hanehalkı Beklenti Anketi (Aralık 2026) (RİP)
 - 2026-12-23 10:00 Sektörel Enflasyon Beklentileri (Aralık 2026) (RİP)
 - 2026-12-24 14:30 Banka ve Kredi Kartı Sektörel Harcama İstatistikleri (51. Hafta 2026) (RİP)
@@ -53,6 +51,8 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 - 2026-12-31 14:30 Bankalarca İşletme Kredilerine Fiilen Uygulanan Azami Faiz Oranları (Aylık) (Kasım 2026) (RİP)
 - 2026-12-31 14:30 Finansman Şirketleri Kredi Faiz Oranları (Aylık Stok, Ağırlıklı Ortalama) (Kasım 2026) (RİP)
 - 2026-12-31 14:30 Kamu Bankalarınca Mevduatlara Fiilen Uygulanan Azami Faiz Oranları (Stok Veri %) (Aylık) (Kasım 2026) (RİP)
+- 2026-12-31 14:30 Kredi Kâr Oranları (Aylık Stok, Ağırlıklı Ortalama) (Kasım 2026) (RİP)
+- 2026-12-31 14:30 Mevduat Faiz Oranları (Aylık Stok, Ağırlıklı Ortalama) (Kasım 2026) (RİP)
 - 2026-12-31 14:30 Uluslararası Rezervler ve Döviz Likiditesi (Haftalık) (52. Hafta 2026) (RİP)
 
 Gözlem amaçlıdır, tavsiye değildir.
