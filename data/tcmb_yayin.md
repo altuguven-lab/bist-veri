@@ -14,6 +14,8 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 
 ## Son 7 gün yayımlananlar
 
+- 2026-12-23 10:00 [Veriler] [Sektörel Enflasyon Beklentileri (Aralık 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/egilim+anketleri/sektorel+enflasyon+beklentileri)
+- 2026-12-23 10:00 [Veriler] [Hanehalkı Beklenti Anketi (Aralık 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/egilim+anketleri/hanehalki+beklenti+anketi)
 - 2026-12-22 14:30 [Veriler] [Finansal Kesim Dışındaki Firmaların Döviz Varlık ve Yükümlülükleri (Ekim 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/parasal+ve+finansal+istatistikler/finansal+kesim+disindaki+firmalarin+doviz+varlik+ve+yukumlulukleri)
 - 2026-12-22 10:00 [Veriler] [Finansal Hizmetler İstatistikleri ve Finansal Hizmetler Güven Endeksi (Aralık 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/egilim+anketleri/finansal+hizmetler+istatistikleri+ve+finansal+hizmetler+guven+endeksi)
 - 2026-12-21 10:00 [Veriler] [İmalat Sanayi Kapasite Kullanım Oranı (Aralık 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/reel+sektor+istatistikleri/imalat+sanayi+kapasite+kullanim+orani)
@@ -25,7 +27,7 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 - 2026-12-17 14:30 [Veriler] [Haftalık Para ve Banka İstatistikleri](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/parasal+ve+finansal+istatistikler/haftalik+para+ve+banka+istatistikleri)
 - 2026-12-17 14:00 [Basin Duyurulari] [Para Politikası Kurulu Toplantı Özeti (2026-55)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/basin/2026/duy2026-55)
 - 2026-12-17 10:00 [Veriler] [Kısa Vadeli Dış Borç İstatistikleri (Ekim 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/odemeler+dengesi+ve+ilgili+istatistikler/kisa+vadeli+dis+borc+istatistiklerii)
-- 2026-12-16 10:00 [Veriler] [Konut Fiyat Endeksi (Kasım 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler++/reel+sektor+istatistikleri/konut+fiyat+endeksi)
+- 2026-12-16 10:00 [Veriler] [Konut Fiyat Endeksi (Kasım 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/reel+sektor+istatistikleri/konut+fiyat+endeksi)
 
 ## Basın duyuruları ve PPK: birincil metinden alanlar (data/tcmb_duyuru.json, data/tcmb_ppk.json)
 

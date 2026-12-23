@@ -1,13 +1,13 @@
 {
- "tarih": "2026-12-23T11:52:01.020392+00:00",
+ "tarih": "2026-12-23T14:22:07.714281+00:00",
  "kesif": [
   {
    "url": "https://www.tuik.gov.tr/Kurumsal/GetYillikHaberBulteniListesi?yil=2026",
    "yontem": "json",
    "durum": 200,
    "listeler": {
-    "yayindaOlanlarList": 3964,
-    "yayindaOlmayanlarList": 125
+    "yayindaOlanlarList": 3966,
+    "yayindaOlmayanlarList": 123
    },
    "olay": 4089,
    "gelecek": 128
@@ -25,8 +25,11 @@
   },
   {
    "url": "https://veriportali.tuik.gov.tr/",
-   "durum": "HATA",
-   "hata": "The read operation timed out"
+   "durum": 200,
+   "son_url": "https://veriportali.tuik.gov.tr/",
+   "tur": "text/html",
+   "boyut": 3946,
+   "baglantilar": []
   },
   {
    "url": "https://data.tuik.gov.tr/",
@@ -38,7 +41,7 @@
    "durum": 200,
    "son_url": "https://www.tuik.gov.tr/",
    "tur": "text/html",
-   "boyut": 441761,
+   "boyut": 441805,
    "baglantilar": [
     {
      "url": "https://www.tuik.gov.tr/Kurumsal/Haber_Bulteni_Hazirlama_El_Kitabi",
