@@ -1,6 +1,6 @@
 # Açılış boşluğu kaydı (15 dk alarmın kör noktası; bilgi, ölçüme girmez)
 
-Üretim 2026-12-23T17:37 UTC · son 40 işlem günü · eşik |boşluk| ≥ %3 · BIST 100 üyeleri (çeyrek üyeliği). Pine evreni bugünkü `config/universe.yml` (32 hisse; geçmiş günler için yaklaşık). Gözlem amaçlıdır, tavsiye değildir.
+Üretim 2026-12-23T22:06 UTC · son 40 işlem günü · eşik |boşluk| ≥ %3 · BIST 100 üyeleri (çeyrek üyeliği). Pine evreni bugünkü `config/universe.yml` (32 hisse; geçmiş günler için yaklaşık). Gözlem amaçlıdır, tavsiye değildir.
 
 - Boşluk: 107 (yukarı 64, aşağı 43); olası sermaye işlemi (|boşluk| ≥ %25) sayılmadı.
 - Yukarı boşlukların 51'i Pine evreni **dışında** (alarm imkânı yok); evrendeki 13 boşluğun 0'inde aynı gün giriş alarmı geldi, 0'inde 10:30'dan önce.
