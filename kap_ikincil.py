@@ -10,8 +10,14 @@ sonundaki tek kod. Sirket adindaki SANAYI, DURUM, GENEL gibi kelimeler artik kod
 "Guncelleme GG.AA.YYYY SS:DD" ya da "GG Ay YYYY SS:DD" okunur; dosyaya en yeni baslik tarihi ve TAZE/BAYAT (2 gun) yazilir.
 (d) paket167: "ayristirici: blok" kaynaklarda (CNN Turk) baslik baglantinin ARKASINDAKI bloktan okunur.
 (c) Sayfa acilip baslik cikmazsa ayristirma icin ornek data/kesif/kap_ikincil_<kaynak>.txt dosyasina yazilir (ilk 6000 karakter).
+paket198 (23.12; ISCTR geri alim bildirimi kacti): (e) ayristirici: haber -> haber sitesi akisi (tur: haberharitasi = news sitemap,
+tur: wpjson); kod adresin ilk parcasindan ya da basliktaki "(KOD)"dan; kodsuz ve "haric" desenine uyan haber alinmaz.
+(f) izlenenlere takip seti (config/universe.yml) ve model portfoy (data/model_portfoy/mp*.json) hisseleri eklendi.
+(g) bilinen kodlar: gunluk fiyat arsivindeki butun BIST kodlari; ISATR/ISBTR -> ISCTR gibi pay grubu esleri tek koda indirilir.
 """
 import datetime as dt
+import glob
+import gzip
 import json
 import os
 import re
@@ -37,8 +43,39 @@ T_NOKTA = re.compile(r"(\d{2})\.(\d{2})\.(\d{4})\s+(\d{2}):(\d{2})")
 T_AY = re.compile(r"(\d{1,2})\s+([A-Za-zÇĞİÖŞÜçğıöşü]+)\s+(\d{4})\s+(\d{2}):(\d{2})")
 
 
+ES_KOD = {"ISATR": "ISCTR", "ISBTR": "ISCTR", "ISKUR": "ISCTR", "KRDMA": "KRDMD", "KRDMB": "KRDMD"}
+PARANTEZ = re.compile(r"\(\s*#?([A-Z][A-Z0-9]{2,5}(?:\s*,\s*#?[A-Z][A-Z0-9]{2,5})*)\s*\)")
+TR_SAAT = dt.timezone(dt.timedelta(hours=3))
+
+
+def genis_izlenen(izl):
+    """paket198: aday/fon krizi listesine takip seti ve model portfoy hisseleri eklenir (var olan etiket korunur)."""
+    out = dict(izl)
+    for y in sorted(glob.glob("data/model_portfoy/mp*.json")):
+        try:
+            d = json.load(open(y, encoding="utf-8"))
+            for k in d["agirlik"]:
+                out.setdefault(k, f"model portfoy {d['ad']}")
+        except Exception:                                              # noqa: BLE001
+            continue
+    try:
+        from universe import yukle_evren
+        for k in yukle_evren()[0]:
+            out.setdefault(k, "takip seti")
+    except Exception:                                                  # noqa: BLE001
+        pass
+    return out
+
+
 def bilinen_kodlar(izl):
     out = set(izl)
+    arsiv = sorted(glob.glob("data/arsiv/gunluk/*/*/*.json.gz"))
+    if arsiv:                                                          # paket198: butun BIST kodlari
+        try:
+            with gzip.open(arsiv[-1], "rt", encoding="utf-8") as f:
+                out |= set(json.load(f)["veri"])
+        except Exception:                                              # noqa: BLE001
+            pass
     try:
         from universe import yukle_evren
         out |= set(yukle_evren()[0])
@@ -129,6 +166,7 @@ def blok_ayristir(metin, taban, desen, en_fazla=25):
         son = eslesme[i + 1].start() if i + 1 < len(eslesme) else min(len(metin), m.end() + 200000)
         parca = SVG.sub(" ", metin[m.end():son])
         parca = re.split(r"</ul>", parca, maxsplit=1)[0]
+        parca = re.sub(r"<(?:svg|script|style)\b.*$|<[^>]*$", " ", parca, flags=re.S | re.I)   # paket198: yarim kalan etiket (base64 gorsel)
         duz = re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", " ", parca))).strip()
         if len(duz) < 15:
             continue
@@ -139,7 +177,57 @@ def blok_ayristir(metin, taban, desen, en_fazla=25):
     return out
 
 
-def blok_topla(k):
+def _yerel(s):
+    """ISO zaman (saat dilimli) -> TSI 'YYYY-MM-DDTHH:MM'; okunamazsa None."""
+    try:
+        z = dt.datetime.fromisoformat((s or "").strip().replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return (z if z.tzinfo else z.replace(tzinfo=dt.timezone.utc)).astimezone(TR_SAAT).strftime("%Y-%m-%dT%H:%M")
+
+
+def haber_kodlari(baslik, link, bilinen):
+    """Haber sitesi: basliktaki '(KOD)' ya da adresin ilk parcasi ('/pgsus-pay-geri-alim/'). Yalniz bilinen BIST kodlari."""
+    aday = {c.strip().lstrip("#") for m in PARANTEZ.findall(baslik or "") for c in m.split(",")}
+    yol = [x for x in re.sub(r"^https?://[^/]+", "", link or "").split("?")[0].split("/") if x]
+    if yol:
+        aday.add(yol[-1].split("-")[0].upper())
+    return sorted({ES_KOD.get(c, c) for c in aday if c not in DISLA and (c in bilinen or c in ES_KOD)})
+
+
+def haber_ayristir(metin, tur, bilinen, haric=None, simdi=None):
+    """Haber akisi -> [{baslik, link, baslik_tarihi, kodlar}]; kodsuz, 'haric' ya da TAZE_GUN'den eski haber alinmaz."""
+    ham = []
+    if tur == "haberharitasi":
+        for blok in re.findall(r"<url>(.*?)</url>", metin, re.S):
+            al = {a: re.search(rf"<{a}>(.*?)</{a}>", blok, re.S) for a in ("loc", "news:title", "news:publication_date")}
+            if all(al.values()):
+                b, l, z = (ga.temiz(re.sub(r"<!\[CDATA\[(.*?)\]\]>", r"\1", al[a].group(1), flags=re.S))
+                           for a in ("news:title", "loc", "news:publication_date"))
+                ham.append((b, l, _yerel(z)))
+    elif tur == "wpjson":
+        try:
+            veri = json.loads(metin)
+        except ValueError:
+            veri = []
+        for p in veri if isinstance(veri, list) else []:
+            if isinstance(p, dict) and p.get("link"):
+                z = _yerel(p["date_gmt"]) if p.get("date_gmt") else (p.get("date") or "")[:16] or None
+                ham.append((ga.temiz((p.get("title") or {}).get("rendered", "")), p["link"], z))
+    bugun = (simdi or dt.datetime.now(dt.timezone.utc)).astimezone(TR_SAAT).date()
+    out, gor = [], set()
+    for b, l, z in ham:
+        k = haber_kodlari(b, l, bilinen)
+        if not (b and z and k) or l in gor or (haric and re.search(haric, l + " " + b, re.I)):
+            continue
+        if (bugun - dt.date.fromisoformat(z[:10])).days > TAZE_GUN:
+            continue
+        gor.add(l)
+        out.append({"baslik": b[:200], "link": l, "tarih": None, "baslik_tarihi": z, "kodlar": k})
+    return out, len(ham)
+
+
+def blok_topla(k, bilinen=None):
     """robots.txt kurali gorus_akisi ile ayni; YASAK/OKUNAMADI -> istek yok."""
     durum, aciklama = ga.robots_izin(k["url"])
     kayit = {"ad": k["ad"], "katman": k["katman"], "url": k["url"], "robots": durum, "robots_aciklama": aciklama,
@@ -152,6 +240,11 @@ def blok_topla(k):
     except Exception as e:                                             # noqa: BLE001
         kayit["sayfa"] = f"SAYFA_OKUNAMADI: {type(e).__name__}"
         return kayit, [], None
+    if k.get("ayristirici") == "haber":
+        o, kayit["ham_haber"] = haber_ayristir(metin, k["tur"], bilinen or set(), k.get("haric"))
+        kayit["sayfa"] = "OK" if kayit["ham_haber"] else "BASLIK_YOK"
+        kayit["baslik_sayisi"] = len(o)
+        return kayit, [dict(x, kaynak=k["ad"], katman=k["katman"]) for x in o], metin
     o = blok_ayristir(metin, k["url"], k.get("desen", "."))
     kayit["sayfa"] = "OK" if o else "BASLIK_YOK"
     kayit["baslik_sayisi"] = len(o)
@@ -165,7 +258,7 @@ def _ad_dosya(ad):
 def main():
     cfg = yaml.safe_load(open("config/kap_ikincil.yml", encoding="utf-8"))
     simdi = dt.datetime.now(dt.timezone.utc)
-    izl = izlenenler()
+    izl = genis_izlenen(izlenenler())
     bil = bilinen_kodlar(izl)
     durum, ogeler = [], []
     for k in cfg["kaynaklar"]:
@@ -175,20 +268,20 @@ def main():
             _son["metin"] = ga.getir(url)
             return _son["metin"]
 
-        if k.get("ayristirici") == "blok":
-            kayit, o, son["metin"] = blok_topla(k)
+        if k.get("ayristirici") in ("blok", "haber") and k.get("aktif") is not False:
+            kayit, o, son["metin"] = blok_topla(k, bil)
         else:
             kayit, o = ga.kaynak_topla(k, {}, getirici=getirici)
         if kayit.get("sayfa") == "BASLIK_YOK" and son.get("metin"):
             os.makedirs(KESIF, exist_ok=True)
             open(f"{KESIF}/kap_ikincil_{_ad_dosya(k['ad'])}.txt", "w", encoding="utf-8").write(kesif_ornegi(son["metin"]))
             kayit["kesif"] = f"{KESIF}/kap_ikincil_{_ad_dosya(k['ad'])}.txt"
-        kayit["en_yeni"], kayit["tazelik"] = tazelik([{"baslik_tarihi": baslik_tarihi(x["baslik"]), "tarih": x.get("tarih")} for x in o], simdi)
+        kayit["en_yeni"], kayit["tazelik"] = tazelik([{"baslik_tarihi": x.get("baslik_tarihi") or baslik_tarihi(x["baslik"]), "tarih": x.get("tarih")} for x in o], simdi)
         durum.append(kayit)
         for x in o:
             x["teyit"] = "ikincil - KAP'tan teyit edilmeli"
-            x["baslik_tarihi"] = baslik_tarihi(x["baslik"])
-            x["kodlar"] = kodlar(x["baslik"], x["link"], izl, bil)
+            x["baslik_tarihi"] = x.get("baslik_tarihi") or baslik_tarihi(x["baslik"])
+            x["kodlar"] = x.get("kodlar") or kodlar(x["baslik"], x["link"], izl, bil)
             x["izlenen"] = {c: izl[c] for c in x["kodlar"] if c in izl}
             x["onemli"] = bool(ONEMLI.search(x["baslik"]))
         ogeler += o
