@@ -33,5 +33,5 @@ def test_repo_faizi_nokta_zaman(tmp_path):
 
 
 def test_surum_ve_belge():
-    assert "1.1" in G.SURUM
+    assert "surum 1.3" in G.SURUM
     assert "Sürüm 1.1" in open("GOLGE_DEFTER_KURALLARI.md", encoding="utf-8").read()

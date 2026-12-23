@@ -89,8 +89,9 @@ def kiyas(seri, gunler, i, uyeler):
     return float(np.mean(r)) * 100 if len(r) >= 30 else None
 
 
-def olc(kayitlar, seri, uyelik, bas=None, yz=None, kollar_=None):
-    """paket195: yalniz ana aday kaydi ZAMANINDA yayimlanan gunler (ortak yayin kaydi, aday_tablosu.yayin_kaniti)."""
+def olc(kayitlar, seri, uyelik, bas=None, yz=None, kollar_=None, yz_kol=None):
+    """paket195: yalniz ana aday kaydi ZAMANINDA yayimlanan gunler (ortak yayin kaydi, aday_tablosu.yayin_kaniti).
+    paket203 (dis inceleme 23.12): KOL DOSYASININ kendi ilk commit'i de d+1 acilisindan once olmali (yz_kol); sonradan kurulan kol sayilmaz."""
     KOLLAR_ = kollar_ or KOLLAR
     gunler = list(seri)
     D = {k: [] for k in KOLLAR_}
@@ -99,6 +100,8 @@ def olc(kayitlar, seri, uyelik, bas=None, yz=None, kollar_=None):
         if bas and g < bas or not k.get("kollar") or g not in gunler:
             continue
         yd = A.yayin_kaniti({"gun": g, "yayin": k.get("ana_yayin")}, yz)
+        if yd == "ZAMANINDA" and yz_kol is not None:
+            yd = A.yayin_kaniti({"gun": g}, yz_kol)
         if yd != "ZAMANINDA":
             for kol in KOLLAR_:
                 bilgi[kol]["gec_yayin" if yd == "GEC_YAYIN" else "yayin_kaniti_yok"] += 1
@@ -187,8 +190,9 @@ def main():
     seri = A.gunluk_seri()
     uyelik = json.load(open(A.UYELIK, encoding="utf-8"))["donemler"]
     yz = A.yayin_zamanlari(sorted(kayitlar), bul=lambda p: None)      # aday tablosunun kalici yayin kaydi (ilk commit)
-    D, bilgi = olc(kayitlar, seri, uyelik, yz=yz)
-    Db, bilgi_b = olc(kayitlar, seri, uyelik, yz=yz, kollar_=BILGI_KOLLAR)
+    yz_kol = A.yayin_zamanlari(sorted(kayitlar), kok=f"{KOK}/gunluk", yol=f"{KOK}/yayin_zamani.json")   # bu kosuda yazilan dosya sonraki kosuda kanitlanir
+    D, bilgi = olc(kayitlar, seri, uyelik, yz=yz, yz_kol=yz_kol)
+    Db, bilgi_b = olc(kayitlar, seri, uyelik, yz=yz, kollar_=BILGI_KOLLAR, yz_kol=yz_kol)
     onay = onay_tarihi()
     h = hukum(D, onay, simdi)
     son_gun = max((g for g, k in kayitlar.items() if k.get("kollar")), default=None)

@@ -186,21 +186,8 @@ def islemler(kok):
 
 
 def sepet_farki(d, isl):
-    """Bilgi: her islem - ayni pencerede ayni tutarda BIST 100 esit agirlik (TL). Kiyas kurulamayan islem sayisi ayrica doner."""
-    top, eksik = 0.0, 0
-    for p in d["pozisyonlar"].values():
-        kz = G.kiyas_getiri(p["giris_gun"], d["son_islenen_gun"], False)
-        if kz is None:
-            eksik += 1
-            continue
-        top += p["adet"] * p["son_fiyat"] - p["maliyet_tl"] * (1 + kz / 100)
-    for x in isl:
-        if x["tur"] == "SAT":
-            if x.get("fazla_pct") is None:
-                eksik += 1
-            else:
-                top += x["kar_tl"] / x["getiri_pct"] * x["fazla_pct"] if x["getiri_pct"] else -x["kiyas_pct"] / 100 * x["adet"] * x["fiyat"]
-    return top, eksik
+    """paket203: hesap golge_defter.ayni_pencere'ye tasindi; KURAL raporu da ayni sayiyi verir."""
+    return G.ayni_pencere(d, isl)
 
 
 def ozet(d, isl):

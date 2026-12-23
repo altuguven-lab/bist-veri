@@ -1,13 +1,19 @@
-# Gölge işlem defteri kuralları — sürüm 1 (21.12.2026)
+# Gölge işlem defteri kuralları — sürüm 1.3 (ilk sürüm 21.12.2026)
 
 Sanal para; gerçek emir yok. Gözlem amaçlıdır, tavsiye değildir. Altuğ 21.12.2026: "Sen kendin yöneteceğin, alım satım yapacağın bir gölge dosya kur; bir hafta sonunda bakalım, sonra backtest yaparsın." Kurallar veri görülmeden yazıldı: ilk karar 21.12 kapanışı, ilk giriş 22.12 açılışı. Kural değişikliği yeni sürüm olarak yazılır; eski işlemler eski sürümle kalır.
 
 Aday listesi KANIT YOK. İlk hafta performans hükmü değildir: 10 günlük çıkış kuralı yüzünden 26.12'ye kadar zaman çıkışı olmaz. İlk haftanın çıktısı uygulanabilirliktir: atlanan girişler, kayma, kural ihlali, iki defterin farkı.
 
+## Sürüm 1.3 — hata düzeltmesi ve etiket (23.12.2026, paket203; dış inceleme 23.12; ilk çıkıştan önce)
+
+1. **Gecikmeli zaman çıkışı:** d+10 kapanışında hissenin fiyatı yoksa çıkış artık kaybolmaz: ZAMAN_ERTELENDI kaydı yazılır, fiyatın döndüğü ilk açılışta satılır (neden ZAMAN_GECIKMELI). Açılış fiyatı 0 ya da yoksa satış yazılmaz, bekler. Fiyatı olmayan bekleyen çıkış pozisyon yerini boşaltmaz. Kural (10 işlem günü) değişmedi; o güne kadar hiç çıkış olmamıştı.
+2. **Etiket:** "Defter − ikiz" farkı *yalnız* seçimin katkısı değildir; seçim, giriş gününün açılış–kapanış hareketi ve maliyeti birlikte içerir. Hisse seçimi sorusu "aynı pencere sepeti" satırından okunur. Günlük raporda ikisi yan yana durur.
+3. **Ölçü değişmedi:** Sürüm 1.2'nin resmî ölçüsü (defter − ikiz) yerinde kalır. İki sayı görüldükten sonra (22.12: ikize göre −3.800 TL, aynı pencereye göre +2.097 TL) ölçü değiştirmek sonuca göre seçim olurdu.
+
 ## Sürüm 1.2 — kayıt ve kıyas (21.12.2026, paket195; dış inceleme 21.12; ilk işlemden önce)
 
 1. **Yayın kanıtı:** plan, uygulanmadan önce dosyasının depoya ilk commit zamanıyla kontrol edilir (aday tablosu, FTA, Pine politikası ve gölge kollarla ortak yayın kaydı). Commit yoksa PLAN_KANIT_YOK, d+1 09:40 TR'den sonraysa PLAN_GEC: ikisi de uygulanmaz. Üretim saati kanıt sayılmaz.
-2. **Pasif ikiz:** her gün defterin önceki kapanıştaki hisse payı kadar BIST 100 eşit ağırlık + kalanı aynı nakit faizi (maliyetsiz). Defter − ikiz = seçimin katkısı; düşük düşüş ve faiz getirisi bu kıyasla ayrıştırılır.
+2. **Pasif ikiz:** her gün defterin önceki kapanıştaki hisse payı kadar BIST 100 eşit ağırlık + kalanı aynı nakit faizi (maliyetsiz). Defter − ikiz = seçimin katkısı (etiket sürüm 1.3'te düzeltildi); düşük düşüş ve faiz getirisi bu kıyasla ayrıştırılır.
 3. **Kayıt:** her AL kaydında karar fiyatı, açılış, boşluk, dolum, hedef ve gerçekleşen tutar, komisyon ve kayma (TL); her SAT kaydında kayma (TL). Seçim, büyüklük, giriş ve çıkış kuralları değişmedi.
 
 ## Kıyas aracı — 23.12.2026, paket196 (kural ve sürüm DEĞİŞMEDİ)

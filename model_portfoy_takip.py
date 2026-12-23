@@ -31,6 +31,20 @@ def sepet_getiri(seri, uyelik, g0, g1):
     return float(np.mean(v)) if len(v) >= 30 else None
 
 
+def sepet_disi(seri, uyelik, g0, g1):
+    """%11 sinirinda disarida birakilanlar. BIST gunluk fiyat marji %10 oldugundan bu boyda hareket normal seansta olusmaz (hak kullanimi, marj disi gun)."""
+    return [f"{k} %{(seri[g1][k][3] / seri[g0][k][3] - 1) * 100:+.1f}" for k in uyelik.get(G.ceyrek(g1), {}).get("uyeler", [])
+            if k in seri[g0] and k in seri[g1] and seri[g0][k][3] > 0 and abs(seri[g1][k][3] / seri[g0][k][3] - 1) > ESIK]
+
+
+def hak_uyari(p, son_gun, yol="data/hak_yahoo.json"):
+    """paket203: giristen sonra hak kullanimi gorulen ama duzeltmeler listesine islenmemis MP1 hisseleri (Yahoo, ikincil). %11 alti temettuler icin."""
+    var = {(x["gun"], x["kod"]) for x in p.get("duzeltmeler") or []}
+    ol = (G.oku(yol, {}) or {}).get("olaylar") or {}
+    return [f"{o['gun']} {k}: {o['tur']} {o['deger']} (Yahoo, ikincil) duzeltmeler listesinde yok; getiri temettu kadar DUSUK gorunur, teyit edip ekleyin"
+            for k in p["agirlik"] for o in ol.get(k) or [] if p["giris_gun"] < o["gun"] <= son_gun and (o["gun"], k) not in var]
+
+
 def hesapla(p, seri, uyelik, faiz, xu=None):
     gunler = [g for g in seri if g >= p["giris_gun"]]
     if not gunler or gunler[0] != p["giris_gun"]:
@@ -63,6 +77,9 @@ def hesapla(p, seri, uyelik, faiz, xu=None):
             s = sepet_getiri(seri, uyelik, o, g)
             if s is None:
                 eksik_gun.append(g)
+            disi = sepet_disi(seri, uyelik, o, g)
+            if disi:
+                uyari.append(f"{g} BIST 100 sepetinden cikarilan (%11 siniri, incelenmeli): {', '.join(disi)}")
             sep *= 1 + (s or 0)
             for kod, z in poz.items():
                 duzelt = duz.get((g, kod), [])
@@ -128,6 +145,8 @@ def main():
     uyelik = (G.oku("data/arsiv/endeks_uyelik_geri/bist100.json", {}) or {}).get("donemler") or {}
     xu = {g: (v.get("XU100") or {}).get("son") for g, v in (G.oku("data/bist_resmi_gecmis.json", {}) or {}).items() if isinstance(v, dict)}
     s = hesapla(p, K.ham_seri(), uyelik, G.repo_faizi(), xu)
+    if s:
+        s["uyari"] += hak_uyari(p, s["son_gun"])
     G.yaz(f"{KOK}/takip.json", s or {"ad": p["ad"], "durum": "BEKLIYOR", "giris_gun": p["giris_gun"]})
     open(f"{KOK}/takip.md", "w", encoding="utf-8").write(md(s, p))
     print(f"Model portfoy {p['ad']}: " + (f"{s['son_gun']} %{s['seyir'][-1]['getiri_pct']:+.2f}" if s else "bekliyor"))

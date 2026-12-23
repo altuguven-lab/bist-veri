@@ -113,7 +113,8 @@ def ozet(d, kok, bm):
             "islem": len(sat), "kazanan_orani_pct": round(sum(1 for x in sat if x["kar_tl"] > 0) / len(sat) * 100, 1) if sat else None,
             "ort_islem_getiri_pct": round(float(np.mean([x["getiri_pct"] for x in sat])), 3) if sat else None,
             "medyan_islem_getiri_pct": round(float(np.median([x["getiri_pct"] for x in sat])), 3) if sat else None,
-            "cikis": {n: sum(1 for x in sat if x["neden"] == n) for n in ("ZAMAN", "IPTAL")}, "atlanan": atl,
+            "cikis": {n: sum(1 for x in sat if x["neden"] == n) for n in ("ZAMAN", "IPTAL", "ZAMAN_GECIKMELI")}, "atlanan": atl,
+            "fiyati_donmeyen_acik": sum(1 for k in d["pozisyonlar"] if d["bekleyen_cikis"].get(k) == "ZAMAN_GECIKMELI"),
             "faiz_tl": round(d.get("faiz_tl", 0.0), 0), **fazla_ozet(sat),
             "ort_pozisyon": round(float(poz.mean()), 2), "ort_yatirim_orani_pct": round(float((1 - nakit / s).mean()) * 100, 1)}
 
@@ -173,10 +174,10 @@ def md(o):
               f"- {z['bas']} – {z['son']}: toplam %{z['toplam_getiri_pct']} · yıllık bileşik %{z['yillik_bilesik_pct']} "
               f"(BIST 100 eşit ağırlık %{z['bist100_esit_yillik_bilesik_pct']}) · en büyük düşüş %{z['en_buyuk_dusus_pct']}",
               f"- İşlem {z['islem']} · kazanan %{z['kazanan_orani_pct']} · ort. %{z['ort_islem_getiri_pct']} · medyan %{z['medyan_islem_getiri_pct']} · "
-              f"çıkış {z['cikis']} · atlanan {z['atlanan']} · ort. pozisyon {z['ort_pozisyon']} · ort. yatırım oranı %{z['ort_yatirim_orani_pct']}",
+              f"çıkış {z['cikis']} · fiyatı dönmeyen açık pozisyon {z.get('fiyati_donmeyen_acik', '-')} · atlanan {z['atlanan']} · ort. pozisyon {z['ort_pozisyon']} · ort. yatırım oranı %{z['ort_yatirim_orani_pct']}",
               f"- Nakit faizi toplam {z.get('faiz_tl', 0):,.0f} TL (önceki ay sonu politika faizi, nokta-zaman; boş nakde)",
               f"- **Pasif ikiz** (aynı günlük hisse payı BIST 100 eşit ağırlık + aynı nakit faizi): yıllık bileşik %{z.get('ikiz_yillik_bilesik_pct')} · "
-              f"**seçimin katkısı (defter − ikiz): {z.get('secim_katkisi_yillik_puan')} puan/yıl**",
+              f"**defter − ikiz: {z.get('secim_katkisi_yillik_puan')} puan/yıl** (seçim + giriş günü zamanlaması + maliyet)",
               f"- **Piyasaya göre fark** (işlem net getirisi − aynı pencerede BIST 100 eşit ağırlık): ort. %{z.get('ort_fazla_pct')} · medyan "
               f"%{z.get('medyan_fazla_pct')} · pozitif %{z.get('fazla_pozitif_pct')} · t (bağımsız, iyimser) {z.get('fazla_t_bagimsiz')} · "
               f"t (aylık küme) {z.get('fazla_t_aylik_kume')} · n {z.get('fazla_n')}", "",

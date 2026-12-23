@@ -16,7 +16,7 @@ Islemler islemler.jsonl'e yalniz eklenir. Baslangic: 21.12.2026 karari (ilk giri
 paket195 (21.12, surum 1.2, YALNIZ HESAP/KAYIT; dis inceleme 21.12): (a) plan uygulanmadan once plan dosyasinin DEPOYA ILK COMMIT
   zamani kontrol edilir (ortak yayin kaydi): commit yoksa PLAN_KANIT_YOK, d+1 09:40 TR'den sonraysa PLAN_GEC - ikisi de uygulanmaz;
   (b) PASIF IKIZ: her gun defterin bir onceki kapanistaki hisse payi kadar BIST 100 esit agirlik + kalani ayni nakit faizi (maliyetsiz);
-  defter - ikiz = secimin katkisi; (c) her AL/SAT kaydina kayma_tl. Secim, buyukluk, giris, cikis kurallari DEGISMEDI.
+  defter - ikiz = secim + giris gunu zamanlamasi + maliyet (etiket 23.12'de duzeltildi); (c) her AL/SAT kaydina kayma_tl. Secim, buyukluk, giris, cikis kurallari DEGISMEDI.
 paket193 (21.12, surum 1.1, YALNIZ HESAP): bos nakde TCMB 1 hafta repo orani islenir (basit, takvim gunu/365; oran o gun bilinen son
   karar, data/tcmb_faiz_tablolari.json); her SAT kaydina ayni pencerede BIST 100 esit agirlik getirisi (kiyas_pct, maliyetsiz) ve
   fazla_pct = getiri_pct - kiyas_pct yazilir. Secim, buyukluk, giris ve cikis kurallari DEGISMEDI.
@@ -39,7 +39,7 @@ SERMAYE = 1_000_000.0
 RISK, AZAMI_AGIRLIK, AZAMI_POZ, MIN_MESAFE = 0.01, 0.25, 3, 0.02
 BOSLUK, TAVAN, KOMISYON = 0.03, 0.095, 0.0005
 H = 10
-SURUM = "GOLGE_DEFTER_KURALLARI surum 1.2 (21.12.2026, paket191; paket193 nakit faizi ve piyasaya gore fark; paket195 yayin kaniti, pasif ikiz)"
+SURUM = "GOLGE_DEFTER_KURALLARI surum 1.3 (23.12.2026, paket203 gecikmeli zaman cikisi; paket191; paket193 nakit faizi ve piyasaya gore fark; paket195 yayin kaniti, pasif ikiz)"
 TR = dt.timezone(dt.timedelta(hours=3))
 
 
@@ -112,6 +112,25 @@ def ozsermaye(d, seri, g):
     return d["nakit"] + sum(p["adet"] * seri[g].get(k, (0, 0, 0, p["son_fiyat"], 0))[3] for k, p in d["pozisyonlar"].items())
 
 
+def ayni_pencere(d, isl):
+    """Islemler - ayni pencere sepeti (TL): her alimin maliyeti kadar BIST 100 esit agirlik, AYNI giris acilisindan. Hisse secimi sorusu bununla
+    okunur; pasif ikiz giris gununun acilis-kapanis hareketini gormez. Donus: (toplam, kiyas kurulamayan islem sayisi)."""
+    top, eksik = 0.0, 0
+    for p in d["pozisyonlar"].values():
+        kz = kiyas_getiri(p["giris_gun"], d["son_islenen_gun"], False)
+        if kz is None:
+            eksik += 1
+            continue
+        top += p["adet"] * p["son_fiyat"] - p["maliyet_tl"] * (1 + kz / 100)
+    for x in isl:
+        if x["tur"] == "SAT":
+            if x.get("fazla_pct") is None:
+                eksik += 1
+            else:
+                top += x["kar_tl"] / x["getiri_pct"] * x["fazla_pct"] if x["getiri_pct"] else -x["kiyas_pct"] / 100 * x["adet"] * x["fiyat"]
+    return top, eksik
+
+
 def islem(kok, kayit):
     os.makedirs(kok, exist_ok=True)
     with open(f"{kok}/islemler.jsonl", "a", encoding="utf-8") as f:
@@ -141,7 +160,7 @@ def plan_kur(d, g, i, seri, gunler, sektor, kayit, simdi):
     if kayit.get("durum") != "TAMAM" or kayit.get("yayin") == "GEC_YAYIN":
         plan["atlananlar"].append({"kod": "*", "neden": f"aday kaydi {kayit.get('durum')}/{kayit.get('yayin')}"})
         return plan
-    acik = set(d["pozisyonlar"]) - set(d["bekleyen_cikis"])
+    acik = set(d["pozisyonlar"]) - {k for k in d["bekleyen_cikis"] if k in seri[g]}   # paket203: fiyati olmayan bekleyen cikis yeri bosaltmaz
     sek = {sektor.get(k) for k in acik}
     for kod in kayit.get("arastir") or []:
         if kod in d["pozisyonlar"]:
@@ -199,7 +218,7 @@ def gun_isle(d, g, seri, gunler, sektor, kok, simdi, aday_oku, faiz_bul=None):
         d["faiz_tl"] = d.get("faiz_tl", 0.0) + f
     # 1) acilis: bekleyen iptal cikislari, sonra onceki gunun plani
     for kod in list(d["bekleyen_cikis"]):
-        if kod in d["pozisyonlar"] and kod in seri[g]:
+        if kod in d["pozisyonlar"] and kod in seri[g] and seri[g][kod][0] > 0:   # paket203: acilis 0 ise satis yazilmaz, bekler
             sat(d, kod, seri[g][kod][0], kayma(seri, gunler, i, kod), g, d["bekleyen_cikis"][kod], kok)
             d["bekleyen_cikis"].pop(kod)
     p = gunler[i - 1] if i > 0 else None
@@ -244,11 +263,15 @@ def gun_isle(d, g, seri, gunler, sektor, kok, simdi, aday_oku, faiz_bul=None):
     # 2) kapanis: zaman cikisi, iptal isareti
     for kod in list(d["pozisyonlar"]):
         pz = d["pozisyonlar"][kod]
+        ki = gunler.index(pz["karar_gun"])
         if kod not in seri[g]:
+            # paket203 (dis inceleme 23.12, P0): d+10'da fiyat yoksa cikis kaybolmaz; ilk gecerli acilista satilir (neden ZAMAN_GECIKMELI)
+            if i >= ki + H and kod not in d["bekleyen_cikis"]:
+                d["bekleyen_cikis"][kod] = "ZAMAN_GECIKMELI"
+                islem(kok, {"gun": g, "tur": "ZAMAN_ERTELENDI", "kod": kod, "karar_gun": pz["karar_gun"], "not": "d+10 kapanis fiyati yok; ilk acilista satilacak"})
             continue
         kap = seri[g][kod][3]
         pz["son_fiyat"] = kap
-        ki = gunler.index(pz["karar_gun"])
         if ki + H < len(gunler):
             pz["cikis_gunu"] = gunler[ki + H]
         if ki + H == i:
@@ -286,17 +309,23 @@ def calistir(seri, sektor, kok=KOK, simdi=None, aday_oku=None, faiz_bul=None, uy
 
 def md(d, kok=KOK):
     son = d["deger"][-1] if d["deger"] else None
+    sat_ = [json.loads(x) for x in open(f"{kok}/islemler.jsonl", encoding="utf-8")] if os.path.exists(f"{kok}/islemler.jsonl") else []
     L = ["# Gölge işlem defteri — KURAL (sanal para; gerçek emir yok; tavsiye değildir)", "",
          f"{SURUM}. Başlangıç 1.000.000 TL, ilk karar {BASLANGIC_KARAR}. Aday listesi KANIT YOK; bu defter kuralın uygulanabilirliğini ölçer.", ""]
     if son:
         L += [f"**{son['gun']} kapanışı:** özsermaye {son['ozsermaye']:,.0f} TL (%{son['getiri_pct']:+.2f}) · nakit {son['nakit']:,.0f} TL · "
               f"{son['pozisyon']} pozisyon · nakit faizi toplam {son.get('faiz_tl', 0):,.0f} TL (repo %{son.get('repo_pct')})",
               f"**Pasif ikiz** (aynı hisse payı BIST 100 eşit ağırlık + aynı nakit faizi): {son.get('ikiz_ozsermaye', 0):,.0f} TL "
-              f"(%{(son.get('ikiz_ozsermaye', SERMAYE) / SERMAYE - 1) * 100:+.2f}) · seçimin katkısı (defter − ikiz): "
-              f"{son['ozsermaye'] - son.get('ikiz_ozsermaye', SERMAYE):+,.0f} TL", ""]
+              f"(%{(son.get('ikiz_ozsermaye', SERMAYE) / SERMAYE - 1) * 100:+.2f}) · defter − ikiz: "
+              f"{son['ozsermaye'] - son.get('ikiz_ozsermaye', SERMAYE):+,.0f} TL"]
+        ap, ap_eksik = ayni_pencere(d, sat_)
+        L += [f"**İşlemler − aynı pencere sepeti** (aynı açılıştan, aynı tutarda BIST 100 eşit ağırlık; maliyet dahil): {ap:+,.0f} TL"
+              + (f" ({ap_eksik} işlemde kıyas kurulamadı)" if ap_eksik else ""), "",
+              "İkiz önceki kapanışın hisse payını kullanır: farkı hisse seçimini, giriş gününün açılış–kapanış hareketini ve maliyeti birlikte içerir. "
+              "Aynı pencere satırı giriş zamanlamasını ayırır. İkisi de hüküm değildir.", ""]
     L += ["## Açık pozisyonlar", "", "| Hisse | Adet | Giriş (gün, fiyat) | Son | Getiri | İptal | Çıkış günü |", "|---|---|---|---|---|---|---|"]
     for k, p in d["pozisyonlar"].items():
-        L.append(f"| {k}{' (iptal: ertesi açılış)' if k in d['bekleyen_cikis'] else ''} | {p['adet']} | {p['giris_gun']} {p['giris_fiyat']} | "
+        L.append(f"| {k}{' (çıkış bekliyor: ' + d['bekleyen_cikis'][k] + ')' if k in d['bekleyen_cikis'] else ''} | {p['adet']} | {p['giris_gun']} {p['giris_fiyat']} | "
                  f"{p['son_fiyat']} | %{(p['adet'] * p['son_fiyat'] / p['maliyet_tl'] - 1) * 100:+.2f} | {p['iptal']} | {p.get('cikis_gunu') or 'd+10'} |")
     if not d["pozisyonlar"]:
         L.append("| (yok) | | | | | | |")
@@ -310,7 +339,6 @@ def md(d, kok=KOK):
             L.append(f"- atlandı {a['kod']}: {a['neden']}")
         if not plan["emirler"] and not plan["atlananlar"]:
             L.append("- (aday yok)")
-    sat_ = [json.loads(x) for x in open(f"{kok}/islemler.jsonl", encoding="utf-8")] if os.path.exists(f"{kok}/islemler.jsonl") else []
     L += ["", "## Son işlemler", ""] + [f"- {x['gun']} {x['tur']} {x.get('kod', '')} " + " ".join(
         f"{k}={v}" for k, v in x.items() if k not in ("gun", "tur", "kod")) for x in sat_[-15:]] + ([] if sat_ else ["- (henüz yok)"])
     return "\n".join(L) + "\n\nGözlem amaçlıdır, tavsiye değildir.\n"

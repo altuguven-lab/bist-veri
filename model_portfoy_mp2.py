@@ -237,7 +237,7 @@ def yurut(p, seri, faiz, plan):
     if not gunler or gunler[0] != p["giris_gun"]:
         return None
     g0, i0, serm = gunler[0], tum.index(gunler[0]), p["sermaye"]
-    nakit, ref, adet, son, uyari, maliyet, islem = float(serm), {}, {}, {}, [], 0.0, []
+    nakit, ref, adet, son, uyari, maliyet, islem, faiz_tl = float(serm), {}, {}, {}, [], 0.0, [], 0.0
     for kod, w in p["agirlik"].items():
         if kod not in seri[g0]:
             continue
@@ -253,7 +253,8 @@ def yurut(p, seri, faiz, plan):
     for i, g in enumerate(gunler):
         if i:
             o = gunler[i - 1]
-            nakit *= 1 + (faiz(g) or 0) / 100 * M.gun_farki(o, g) / 365
+            fz = nakit * (faiz(g) or 0) / 100 * M.gun_farki(o, g) / 365
+            nakit, faiz_tl = nakit + fz, faiz_tl + fz
             durus, haric = plan.get(o, ("NORMAL", frozenset()))
             for kod in ref:
                 carp = 1.0
@@ -281,7 +282,7 @@ def yurut(p, seri, faiz, plan):
                 son[kod] = seri[g][kod][3] if kod in seri[g] else onc
         hisse = sum(adet[k] * son[k] for k in ref)
         seyir.append({"gun": g, "toplam": round(nakit + hisse, 2), "hisse_pay": round(hisse / (nakit + hisse) * 100, 1), "nakit": nakit})
-    return {"seyir": seyir, "uyari": uyari, "maliyet": round(maliyet, 2), "islem": islem}
+    return {"seyir": seyir, "uyari": uyari, "maliyet": round(maliyet, 2), "islem": islem, "faiz_tl": round(faiz_tl, 2)}
 
 
 def donemler(s1, s2, anahtar):
@@ -340,6 +341,10 @@ def md(s1, s2, iyi, red, olay, yok, skor, simdi):
           f"| MP2 (haber kararı) | {M.tl(e2['toplam'])} | {(e2['toplam'] / s1['_sermaye'] - 1) * 100:+.2f} | {e2['hisse_pay']:.1f} |",
           "", f"**Haber kararının katkısı: {'+' if e2['toplam'] >= e1['toplam'] else '-'}{M.tl(abs(e2['toplam'] - e1['toplam']))} TL** (işlem maliyeti {M.tl(s2['maliyet'])} TL dahil). "
           + ("Henüz duruş kararı yok; iki portföy aynıdır." if not karar and not s2["islem"] else f"Duruş kararı: {karar}.")]
+    fark, dfaiz = e2["toplam"] - e1["toplam"], s2["faiz_tl"] - s1["faiz_tl"]
+    if s2["islem"]:
+        L += ["", "| Farkın kaynağı | TL |", "|---|---|", f"| Hisse payını değiştirmenin fiyat etkisi | {fark - dfaiz + s2['maliyet']:+,.0f} |",
+              f"| Nakit faizi farkı | {dfaiz:+,.0f} |", f"| İşlem maliyeti | {-s2['maliyet']:+,.0f} |"]
     for ad, anahtar in (("Haftalık", hafta), ("Aylık", lambda g: g[:7])):
         L += ["", f"## {ad} ölçüm", "", "| Dönem | Gün | MP1 % | MP2 % | Fark (puan) | Şans bandı ± | BIST 100 sepeti % |", "|---|---|---|---|---|---|---|"]
         for k, m, a, b, c, d, h in donemler(s1, s2, anahtar):

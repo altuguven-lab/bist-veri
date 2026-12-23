@@ -1,0 +1,18 @@
+PAKET203 - Dis inceleme (23.12.2026) duzeltmeleri
+
+DUZELTILEN
+1. golge_defter.py          : d+10'da fiyat yoksa cikis kaybolmuyor; ilk gecerli acilista bir kez satiliyor. Acilis 0 ise satis yazilmiyor.
+2. golge_defter.py, golge_defter_kiyas.py, geri_test_uzun.py, brifing_on_kontrol.py : "secimin katkisi" etiketi kalkti; ikiz farki ile
+                              ayni pencere farki yan yana. Resmi olcu DEGISMEDI.
+3. yatirilabilir_referans.py: endeks ileri tasinmiyor; fark son ortak seansa kadar. XU030 once borsaistanbul.com kaydindan.
+4. aday_golge_kol.py        : kol dosyasinin kendi ilk commit zamani da denetleniyor.
+5. model_portfoy_takip.py   : islenmemis temettu/bedelsiz uyarisi ve sepetten cikarilan hisseler gorunuyor.
+6. model_portfoy_mp2.py     : MP2-MP1 farki fiyat etkisi, faiz ve maliyet diye ayriliyor.
+Belgeler: GOLGE_DEFTER_KURALLARI.md surum 1.3, gorevler/haftalik_kurul.md. Testler: tests/test_paket203.py, tests/test_paket193.py.
+
+YUKLEME
+A. paket203.zip icindekiler -> depo ana dizini (tests ve gorevler klasorleriyle).
+B. aday_tablosu.yml ayri dosyadir -> https://github.com/altuguven-lab/bist-veri/upload/main/.github/workflows
+C. (Istege bagli) Actions > geri test is akisini bir kez calistir: uzun geri test duzeltilmis cikis kuraliyla yenilenir.
+
+Gozlem amaclidir, tavsiye degildir.

@@ -80,11 +80,26 @@ def donem(h, l, xu, gf, w, yon, stopaj_l):
            "model_nakit_pct": nakit, "referans_brut_pct": ref_brut,
            "referans_net_senaryo_pct": round(ref_brut - (1 - w) * (l_brut - l_net), 3)}
     if xu is not None:
-        x = xu.reindex(h.index).ffill()
-        out["xu030_pct"] = top(x) if x.notna().all() else None
-        out["takip_farki_puan"] = None if out["xu030_pct"] is None else round(out["hisse_araci_pct"] - out["xu030_pct"], 3)
+        # paket203 (dis inceleme 23.12): endeks ileri TASINMAZ; fark yalniz iki tarafta da gercek fiyat olan ilk-son ortak seans arasinda
+        ortak = h.index.intersection(xu.dropna().index)
+        tam = len(ortak) >= 2 and ortak[0] == h.index[0]
+        out["xu030_pct"] = top(xu.loc[ortak]) if tam else None
+        out["hisse_araci_ortak_pct"] = top(h.loc[ortak]) if tam else None
+        out["takip_farki_puan"] = round(out["hisse_araci_ortak_pct"] - out["xu030_pct"], 3) if tam else None
+        out["takip_son"] = str(ortak[-1].date()) if tam else None
+        out["takip_eksik_seans"] = [str(g.date()) for g in h.index if g not in ortak]
     out["likidite_eksi_model_nakit_puan"] = None if nakit is None else round(l_net - nakit, 3)
     return out
+
+
+def resmi_xu030(yol="data/bist_resmi_gecmis.json"):
+    """borsaistanbul.com gun sonu XU030 (Actions okumasi). Yahoo'nun son seansi gecikebildigi icin once bu kullanilir."""
+    try:
+        d = json.load(open(yol, encoding="utf-8"))
+        s = {pd.Timestamp(g): float(v["XU030"]["son"]) for g, v in d.items() if (v.get("XU030") or {}).get("son")}
+        return pd.Series(s).sort_index() if s else None
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        return None
 
 
 def md(sonuc, cfg):
@@ -94,15 +109,20 @@ def md(sonuc, cfg):
          f"Referans portfoy: w = {cfg['w_bilgi']} hisse araci + {round(1 - cfg['w_bilgi'], 3)} likidite araci, ayin ilk islem gunu dengeleme, "
          f"tek yon maliyet %{cfg['tek_yon_maliyet'] * 100:.3f}. **w, 2x2 deneyinin payidir; stratejik agirlik degildir** (vade, likidite ihtiyaci "
          "ve kabul edilebilir dusus ile ayrica belirlenecek).", "",
-         "| Donem | Seans | Hisse araci % | XU030 % | Takip farki | Likidite brut % | Likidite net (senaryo) % | Model nakit % | "
+         "| Donem | Seans | Hisse araci % | XU030 % | XU030 farki (ortak seans) | Likidite brut % | Likidite net (senaryo) % | Model nakit % | "
          "Likidite net - model nakit | Referans brut % | Referans net (senaryo) % |", "|---|---|---|---|---|---|---|---|---|---|---|"]
     for ad, d in sonuc["donemler"].items():
         if not d or "yetersiz" in d:
             L.append(f"| {ad} | - | {d.get('yetersiz') if d else 'veri yok'} | | | | | | | | |")
             continue
-        L.append(f"| {ad} ({d['bas']} - {d['son']}) | {d['seans']} | {d['hisse_araci_pct']} | {d.get('xu030_pct')} | {d.get('takip_farki_puan')} | "
+        L.append(f"| {ad} ({d['bas']} - {d['son']}) | {d['seans']} | {d['hisse_araci_pct']} | {d.get('xu030_pct')} | {d.get('takip_farki_puan')}{' (' + d['takip_son'] + ' kapanisina kadar)' if d.get('takip_son') else ''} | "
                  f"{d['likidite_araci_brut_pct']} | {d['likidite_araci_net_senaryo_pct']} | {d['model_nakit_pct']} | {d['likidite_eksi_model_nakit_puan']} | "
                  f"{d['referans_brut_pct']} | {d['referans_net_senaryo_pct']} |")
+    for ad, d in sonuc["donemler"].items():
+        if d and d.get("takip_eksik_seans"):
+            L += ["", f"⚠ {ad}: XU030 kapanisi olmayan seans {', '.join(d['takip_eksik_seans'])}; fark bu seanslari icermez."]
+    L += ["", f"XU030 kaynagi: {sonuc.get('xu030_kaynak')}. Bu sutun portfoy kiyasindaki XU030'a gore farktir; BYF'nin kendi resmi takip endeksi "
+          "(fiyat ya da getiri endeksi) teyit edilmedi, bu yuzden fonun takip hatasi diye okunmaz."]
     L += ["", f"Stopaj: hisse araci %{cfg['hisse']['stopaj']} ({cfg['hisse']['stopaj_teyit']}); likidite araci %{cfg['likidite']['stopaj']} "
           f"({cfg['likidite']['stopaj_teyit']}). Net satirlari bu varsayimlara baglidir; vergi danismanligi degildir.",
           "Model nakit: portfoy kiyasinin nakit serisi (TCMB politika faizi, takvim gunu / 365). Likidite araci ile farki, model nakdin "
@@ -119,10 +139,13 @@ def main():
     bas_veri = min(x for x in (kt, cfg["baslangic"]) if x)
     h, sh = cek(cfg["hisse"]["yahoo"], bas_veri)
     l, sl = cek(cfg["likidite"]["yahoo"], bas_veri)
-    xu, _ = cek(["XU030.IS"], bas_veri)
+    xu, kaynak = resmi_xu030(), "borsaistanbul.com (data/bist_resmi_gecmis.json)"
+    if xu is None or not len(xu):
+        xu, kaynak = cek(["XU030.IS"], bas_veri)
+        kaynak = f"Yahoo {kaynak}"
     simdi = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M")
     sonuc = {"uretim_utc": simdi, "sembol": {"hisse": sh if h is not None else None, "likidite": sl if l is not None else None},
-             "donemler": {}, "hata": "; ".join(x for x, s in ((sh, h), (sl, l)) if s is None) or None}
+             "xu030_kaynak": kaynak, "donemler": {}, "hata": "; ".join(x for x, s in ((sh, h), (sl, l)) if s is None) or None}
     os.makedirs(KOK, exist_ok=True)
     ozet = lambda x: None if x is None else {"satir": int(len(x)), "ilk": str(x.index[0].date()), "son": str(x.index[-1].date())}
     sonuc["veri_ozet"] = {"hisse": ozet(h), "likidite": ozet(l), "xu030": ozet(xu), "kayit_tarihi": kt, "veri_bas": bas_veri}
