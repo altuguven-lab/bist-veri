@@ -1,21 +1,21 @@
 {
- "uretim_utc": "2026-12-23T05:21:36.020007+00:00",
+ "uretim_utc": "2026-12-23T09:52:25.584236+00:00",
  "kaynak_durumu": {
   "is_yatirim_rss": {
    "durum": "OK",
    "adet": 10
   },
   "hedeffiyat": {
-   "durum": "OK",
-   "adet": 30
+   "durum": "ERISILEMEDI",
+   "hata": "ROBOTS hedeffiyat.com.tr OKUNAMADI: URLError: <urlopen error timed out> - istek atilmadi"
   },
   "haber": {
    "durum": "ERISILEMEDI",
    "hata": "ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi"
   },
   "kurum_yayin_sayfalari": {
-   "durum": "OK",
-   "adet": 40
+   "durum": "BOS",
+   "adet": 0
   },
   "kuresel_gorunum": {
    "durum": "ERISILEMEDI",
@@ -24,12 +24,221 @@
  },
  "robots": {
   "arastirma.isyatirim.com.tr": "IZINLI: robots.txt izin veriyor",
-  "hedeffiyat.com.tr": "IZINLI: robots.txt izin veriyor",
+  "hedeffiyat.com.tr": "OKUNAMADI: URLError: <urlopen error timed out>",
   "news.google.com": "YASAK: robots.txt bu yolu yasakliyor",
-  "think.ing.com": "IZINLI: robots.txt izin veriyor"
+  "think.ing.com": "OKUNAMADI: URLError: <urlopen error timed out>"
  },
- "yeni_kayit": 2,
+ "yeni_kayit": 8,
  "kayitlar_7gun": [
+  {
+   "kaynak": "İş Yatırım RSS",
+   "teyit": "birincil",
+   "kurum": "İş Yatırım",
+   "kademe": "A",
+   "grup": "yerli",
+   "tarih": "2026-12-23",
+   "tip": "diger",
+   "baslik": "FX Teknik Analiz Raporu 23/12/2026",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kategoriler": [
+    "Yurtdışı Piyasalar"
+   ],
+   "link": "https://arastirma.isyatirim.com.tr/2026/12/23/fx-teknik-analiz-raporu-23-12-2026/",
+   "anahtar": "21cded4d8140927c",
+   "ilk_gorulme": "2026-12-23T09:52+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "İş Yatırım RSS",
+   "teyit": "birincil",
+   "kurum": "İş Yatırım",
+   "kademe": "A",
+   "grup": "yerli",
+   "tarih": "2026-12-23",
+   "tip": "diger",
+   "baslik": "İş Varant | Duyuru 23/12/2026",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kategoriler": [
+    "Yurtiçi Piyasalar",
+    "İş Varant Raporu",
+    "varantsecer",
+    "varantgunluk",
+    "varant bulten",
+    "varant"
+   ],
+   "link": "https://arastirma.isyatirim.com.tr/2026/12/23/is-varant-duyuru-23-12-2026/",
+   "anahtar": "4f01c37836b25d2f",
+   "ilk_gorulme": "2026-12-23T09:52+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "İş Yatırım RSS",
+   "teyit": "birincil",
+   "kurum": "İş Yatırım",
+   "kademe": "A",
+   "grup": "yerli",
+   "tarih": "2026-12-23",
+   "tip": "diger",
+   "baslik": "ELÜS Günlük Bülteni 23/12/2026",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kategoriler": [
+    "Genel",
+    "ELÜS Günlük Bülten",
+    "türib",
+    "elüs",
+    "tahıl"
+   ],
+   "link": "https://arastirma.isyatirim.com.tr/2026/12/23/elus-gunluk-bulteni-23-12-2026/",
+   "anahtar": "888a6090b04c4f4c",
+   "ilk_gorulme": "2026-12-23T09:52+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "İş Yatırım RSS",
+   "teyit": "birincil",
+   "kurum": "İş Yatırım",
+   "kademe": "A",
+   "grup": "yerli",
+   "tarih": "2026-12-23",
+   "tip": "diger",
+   "baslik": "Piyasalarda Bugün 23/12/2026",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kategoriler": [
+    "Genel",
+    "Piyasalarda Bugün",
+    "Yurtiçi Piyasalar",
+    "Günlük Raporlar",
+    "BIST100",
+    "en çok değer kaybedenler"
+   ],
+   "link": "https://arastirma.isyatirim.com.tr/2026/12/23/piyasalarda-bugun-23-12-2026/",
+   "anahtar": "519d83cf86126622",
+   "ilk_gorulme": "2026-12-23T09:52+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "İş Yatırım RSS",
+   "teyit": "birincil",
+   "kurum": "İş Yatırım",
+   "kademe": "A",
+   "grup": "yerli",
+   "tarih": "2026-12-23",
+   "tip": "diger",
+   "baslik": "Sermaye Artırımları/Azaltımları ve Temettü Ödemeleri 23/12/2026",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kategoriler": [
+    "Genel"
+   ],
+   "link": "https://arastirma.isyatirim.com.tr/2026/12/23/sermaye-artirimlari-azaltimlari-ve-temettu-odemeleri-23-12-2026/",
+   "anahtar": "b0d09f0114cee499",
+   "ilk_gorulme": "2026-12-23T09:52+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "İş Yatırım RSS",
+   "teyit": "birincil",
+   "kurum": "İş Yatırım",
+   "kademe": "A",
+   "grup": "yerli",
+   "tarih": "2026-12-23",
+   "tip": "diger",
+   "baslik": "Pay Geri Alımları 23/12/2026",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kategoriler": [
+    "Genel",
+    "Pay Geri Alımları",
+    "BIST100",
+    "BIST50",
+    "geri alım",
+    "hisse geri alım"
+   ],
+   "link": "https://arastirma.isyatirim.com.tr/2026/12/23/pay-geri-alimlari-23-12-2026/",
+   "anahtar": "85277774a52725d1",
+   "ilk_gorulme": "2026-12-23T09:52+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "İş Yatırım RSS",
+   "teyit": "birincil",
+   "kurum": "İş Yatırım",
+   "kademe": "A",
+   "grup": "yerli",
+   "tarih": "2026-12-23",
+   "tip": "diger",
+   "baslik": "Günlük Yabancı Oranları 23/12/2026",
+   "semboller": [
+    "FENER",
+    "GLYHO",
+    "TCELL"
+   ],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kategoriler": [
+    "Genel",
+    "Yurtiçi Piyasalar",
+    "Günlük Yabancı Oranları",
+    "yabancı payı",
+    "yabancı saklama",
+    "takas oranları"
+   ],
+   "link": "https://arastirma.isyatirim.com.tr/2026/12/23/gunluk-yabanci-oranlari-23-12-2026/",
+   "anahtar": "73d7f659da2e1ea1",
+   "ilk_gorulme": "2026-12-23T09:52+00:00",
+   "takip_setinde": true,
+   "revizyon": null
+  },
+  {
+   "kaynak": "İş Yatırım RSS",
+   "teyit": "birincil",
+   "kurum": "İş Yatırım",
+   "kademe": "A",
+   "grup": "yerli",
+   "tarih": "2026-12-23",
+   "tip": "diger",
+   "baslik": "Teknik Bülten 23/12/2026",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kategoriler": [
+    "Genel",
+    "Yurtiçi Piyasalar",
+    "Teknik Bülten",
+    "Günlük Raporlar",
+    "Gün içi hisse önerileri",
+    "borsa"
+   ],
+   "link": "https://arastirma.isyatirim.com.tr/2026/12/23/teknik-bulten-23-12-2026/",
+   "anahtar": "1c95e915d3bcda21",
+   "ilk_gorulme": "2026-12-23T09:52+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
   {
    "kaynak": "İş Yatırım RSS",
    "teyit": "birincil",

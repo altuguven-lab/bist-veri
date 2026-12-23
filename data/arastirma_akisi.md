@@ -7,14 +7,14 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | Kaynak | Durum | Adet |
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
-| hedeffiyat | OK | 30 |
+| hedeffiyat | ERISILEMEDI | ROBOTS hedeffiyat.com.tr OKUNAMADI: URLError: <urlopen error timed out> - istek atilmadi |
 | haber | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
-| kurum_yayin_sayfalari | OK | 40 |
+| kurum_yayin_sayfalari | BOS | 0 |
 | kuresel_gorunum | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
 | robots.txt arastirma.isyatirim.com.tr | IZINLI: robots.txt izin veriyor | - |
-| robots.txt hedeffiyat.com.tr | IZINLI: robots.txt izin veriyor | - |
+| robots.txt hedeffiyat.com.tr | OKUNAMADI: URLError: <urlopen error timed out> | - |
 | robots.txt news.google.com | YASAK: robots.txt bu yolu yasakliyor | - |
-| robots.txt think.ing.com | IZINLI: robots.txt izin veriyor | - |
+| robots.txt think.ing.com | OKUNAMADI: URLError: <urlopen error timed out> | - |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -94,6 +94,14 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-23 [FX Teknik Analiz Raporu 23/12/2026](https://arastirma.isyatirim.com.tr/2026/12/23/fx-teknik-analiz-raporu-23-12-2026/) (diger)
+- 2026-12-23 [İş Varant | Duyuru 23/12/2026](https://arastirma.isyatirim.com.tr/2026/12/23/is-varant-duyuru-23-12-2026/) (diger)
+- 2026-12-23 [ELÜS Günlük Bülteni 23/12/2026](https://arastirma.isyatirim.com.tr/2026/12/23/elus-gunluk-bulteni-23-12-2026/) (diger)
+- 2026-12-23 [Piyasalarda Bugün 23/12/2026](https://arastirma.isyatirim.com.tr/2026/12/23/piyasalarda-bugun-23-12-2026/) (diger)
+- 2026-12-23 [Sermaye Artırımları/Azaltımları ve Temettü Ödemeleri 23/12/2026](https://arastirma.isyatirim.com.tr/2026/12/23/sermaye-artirimlari-azaltimlari-ve-temettu-odemeleri-23-12-2026/) (diger)
+- 2026-12-23 [Pay Geri Alımları 23/12/2026](https://arastirma.isyatirim.com.tr/2026/12/23/pay-geri-alimlari-23-12-2026/) (diger)
+- 2026-12-23 [Günlük Yabancı Oranları 23/12/2026](https://arastirma.isyatirim.com.tr/2026/12/23/gunluk-yabanci-oranlari-23-12-2026/) (diger)
+- 2026-12-23 [Teknik Bülten 23/12/2026](https://arastirma.isyatirim.com.tr/2026/12/23/teknik-bulten-23-12-2026/) (diger)
 - 2026-12-23 [Günlük Açığa Satış Bilgileri 23/12/2026](https://arastirma.isyatirim.com.tr/2026/12/23/gunluk-aciga-satis-bilgileri-23-12-2026/) (diger)
 - 2026-12-22 [Uluslararası Piyasalar Kapanış Raporu – 22.12.2026](https://arastirma.isyatirim.com.tr/2026/12/23/uluslararasi-piyasalar-kapanis-raporu-22-12-2026/) (diger)
 - 2026-12-22 [İş Varant Raporu: İş Varant 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/is-varant-raporu-is-varant-22-12-2026/) (diger)
