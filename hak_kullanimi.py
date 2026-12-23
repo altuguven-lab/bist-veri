@@ -7,12 +7,17 @@ kullanim gunu kabul edilir. Fiyat bazli (temettu duzeltmesiz) getirilerde o gun 
 Ikinci kaynak: elle yuklenen KAP listesi arsivi data/kap_liste/arsiv/YYYY-MM.jsonl (kap_liste.py). Ayni kural: sirket Borsa Istanbul,
 ozet "Hak Kullanimi" iceriyor, bildirim gunu = hak kullanim gunu. kapsam(): KAP listesinin kapsadigi gunler; bu gunlerin disinda
 (liste yuklenmemis gunler) "hak kullanimi yok" DENEMEZ - karne kapsam disi gunleri ayrica sayar.
+
+23.12.2026 (paket200): ucuncu kaynak data/hak_yahoo.json (hak_yahoo.py; temettu ve bedelsiz, ikincil). YALNIZ 17.12.2026 ve sonrasi icin
+eklenir; KAP doneminin gunleri degismez.
 """
-import glob, gzip, json, os, re
+import datetime, glob, gzip, json, os, re
 from collections import defaultdict
 
 KOK = "data/arsiv/kap"
 LISTE_KOK = "data/kap_liste/arsiv"
+YAHOO = "data/hak_yahoo.json"
+YAHOO_BAS = "2026-12-17"
 
 
 def _katla(x):
@@ -45,6 +50,8 @@ def hak_kullanim_gunleri(kok=KOK):
                     out[s].add(g)
     for k, v in liste_gunleri().items():                               # 21.12 (paket184): 17.12 sonrasi elle yuklenen KAP listesi
         out[k] |= set(v)
+    for k, v in yahoo_gunleri().items():                               # 23.12 (paket200)
+        out[k] |= v
     return {k: sorted(v) for k, v in out.items()}
 
 
@@ -66,7 +73,26 @@ def liste_gunleri(kok=LISTE_KOK):
     return out
 
 
-def kapsam(kok_arsiv=KOK, kok_liste=LISTE_KOK):
+def yahoo_gunleri(yol=None):
+    try:
+        d = json.load(open(yol or YAHOO, encoding="utf-8"))
+    except Exception:                                                  # noqa: BLE001
+        return {}
+    out = {k: {o["gun"] for o in ol if o["gun"] >= YAHOO_BAS} for k, ol in (d.get("olaylar") or {}).items()}
+    return {k: v for k, v in out.items() if v}
+
+
+def yahoo_kapsam(yol=None):
+    """Yahoo okumasinin kapsadigi gunler (17.12.2026 .. kapsam_son)."""
+    try:
+        son = json.load(open(yol or YAHOO, encoding="utf-8")).get("kapsam_son")
+        a, b = datetime.date.fromisoformat(YAHOO_BAS), datetime.date.fromisoformat(son)
+    except Exception:                                                  # noqa: BLE001
+        return set()
+    return {(a + datetime.timedelta(days=i)).isoformat() for i in range((b - a).days + 1)}
+
+
+def kapsam(kok_arsiv=KOK, kok_liste=LISTE_KOK, yahoo=None):
     """Hak kullanimi bilgisinin bulundugu gunler: KAP arsivi dosya gunleri + KAP listesi kayit gunleri. Donus (gunler kumesi, son gun)."""
     g = set()
     for yol in glob.glob(os.path.join(kok_arsiv, "*", "*", "*.json.gz")):
@@ -79,6 +105,7 @@ def kapsam(kok_arsiv=KOK, kok_liste=LISTE_KOK):
             except Exception:                                          # noqa: BLE001
                 continue
     g.discard("")
+    g |= yahoo_kapsam(yahoo)
     return g, (max(g) if g else None)
 
 

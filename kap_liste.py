@@ -182,10 +182,13 @@ def izlenenler():
 
 def md(son, izl, durum, uyari):
     L = ["# KAP bildirim listesi (elle yuklenen KAP Excel'i; tavsiye degildir)", "",
+         "**ISTEGE BAGLI (Altug karari, 23.12.2026; paket200):** Bu listenin duzenli yuklenmesi beklenmez. Eski ya da bos olmasi EKSIK DEGILDIR; "
+         "brifing ve kurul 'KAP listesi yuklenmemis' uyarisi yazmaz, listeyi aksiyon ya da veri acigi saymaz (gorev metnindeki eski ifadenin yerine gecer). "
+         "KAP basliklari ve hak kullanimi gunleri `data/kap_ikincil.md` dosyasindan (ikincil) verilir.", "",
          "Kaynak: kap.org.tr bildirim listesi, Altug tarafindan elle indirildi (birincil). Otomatik KAP istegi yok (config/kap_erisim.yml).", ""]
     L += [f"- {d}" for d in durum] + [f"⚠ {u}" for u in uyari] + [""]
     if not son:
-        return "\n".join(L + ["Son 5 gunde bildirim yok ya da yukleme yapilmadi.", "", "Gozlem amaclidir, tavsiye degildir."]) + "\n"
+        return "\n".join(L + ["Son 5 gune ait yuklenmis bildirim yok (istege bagli; eksiklik sayilmaz).", "", "Gozlem amaclidir, tavsiye degildir."]) + "\n"
     gizli = 0
     satir = []
     for b in son:
@@ -242,7 +245,7 @@ def main():
     sinir = (dt.date.today() - dt.timedelta(days=5)).isoformat()
     son = sorted([b for b in tum if b["tarih"][:10] >= sinir], key=lambda b: b["tarih"], reverse=True)
     if tum and max(b["tarih"][:10] for b in tum) < (dt.date.today() - dt.timedelta(days=3)).isoformat():
-        uyari.append("Son yuklenen bildirim 3 gunden eski; KAP listesi yuklenmemis olabilir.")
+        durum.append(f"Son yuklenen bildirim: {max(b['tarih'][:10] for b in tum)} (istege bagli; daha yenisi beklenmiyor)")
     os.makedirs(KOK, exist_ok=True)
     izl = izlenenler()
     open(f"{KOK}/sonuc.md", "w", encoding="utf-8").write(md(son, izl, durum, uyari))

@@ -43,6 +43,8 @@ T_NOKTA = re.compile(r"(\d{2})\.(\d{2})\.(\d{4})\s+(\d{2}):(\d{2})")
 T_AY = re.compile(r"(\d{1,2})\s+([A-Za-zÇĞİÖŞÜçğıöşü]+)\s+(\d{4})\s+(\d{2}):(\d{2})")
 
 
+ONEMLI_HABER = re.compile(r"geri al|sermaye art|soru[şs]turma|temett|k[âa]r pay|birle[şs]|devr|sat[ıi]n al|s[öo]zle[şs]me|ihale|ceza|"
+                          r"endeks|iflas|konkordato|kayyum|kayyım|tedbir|dava|yeni i[şs]|sipari[şs]|onay|reddet", re.I)   # paket200: haber dili
 ES_KOD = {"ISATR": "ISCTR", "ISBTR": "ISCTR", "ISKUR": "ISCTR", "KRDMA": "KRDMD", "KRDMB": "KRDMD"}
 PARANTEZ = re.compile(r"\(\s*#?([A-Z][A-Z0-9]{2,5}(?:\s*,\s*#?[A-Z][A-Z0-9]{2,5})*)\s*\)")
 TR_SAAT = dt.timezone(dt.timedelta(hours=3))
@@ -283,7 +285,7 @@ def main():
             x["baslik_tarihi"] = x.get("baslik_tarihi") or baslik_tarihi(x["baslik"])
             x["kodlar"] = x.get("kodlar") or kodlar(x["baslik"], x["link"], izl, bil)
             x["izlenen"] = {c: izl[c] for c in x["kodlar"] if c in izl}
-            x["onemli"] = bool(ONEMLI.search(x["baslik"]))
+            x["onemli"] = bool(ONEMLI.search(x["baslik"]) or (x["izlenen"] and ONEMLI_HABER.search(x["baslik"])))
         ogeler += o
     yeni = len(ga.arsive_ekle(ogeler, simdi.strftime("%Y-%m-%dT%H:%MZ"), kok=ARSIV))
     os.makedirs("data", exist_ok=True)
@@ -311,6 +313,11 @@ def main():
     L += ["", "| Izlenen | Onemli | Kodlar | Tarih | Kaynak | Baslik |", "|---|---|---|---|---|---|"]
     L += [f"| {', '.join(f'{c} ({v})' for c, v in x['izlenen'].items()) or '-'} | {'●' if x['onemli'] else ''} | {', '.join(x['kodlar']) or '-'} | "
           f"{x.get('baslik_tarihi') or x.get('tarih') or '-'} | {x['kaynak']} | [{x['baslik'][:110]}]({x['link']}) |" for x in sirali[:60]]
+    try:
+        from hak_yahoo import md_bolum
+        L += md_bolum()
+    except Exception as e:                                             # noqa: BLE001
+        print("hak_yahoo bolumu eklenemedi:", type(e).__name__)
     L += ["", "Ikincil kaynaktir: KAP'taki asil bildirimle (elle) teyit edilmeden brifingde kesin bilgi olarak kullanilmaz.",
           "", "Gozlem amaclidir, tavsiye degildir."]
     open("data/kap_ikincil.md", "w", encoding="utf-8").write("\n".join(L) + "\n")

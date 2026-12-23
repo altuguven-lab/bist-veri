@@ -799,8 +799,8 @@ def main():
                         ([f"RG sektör ◐ {' | '.join(rg)}"] if rg else [])))
             bos = [r["kod"] for r in bi["satirlar"] if not (r["kap"] or r["resmi_gazete"] or r["kap_ikincil"])]
             if bos:
-                L.append(f"- Son 5 günde kayıt yok: {', '.join(bos)} (KAP listesi son kayıt {bi.get('kap_liste_son_kayit') or '-'}; "
-                         "liste yüklenmediyse 'kayıt yok' bilgi eksikliğidir)")
+                L.append(f"- Son 5 günde kayıt yok: {', '.join(bos)} ("
+                         "ikincil haber başlıkları ve Resmî Gazete taraması; haber siteleri her bildirimi yayımlamaz)")
     if resmi.get("spk_bulten_ozetleri"):
         L += ["", "## SPK bültenleri (son 7 gün)", ""] + [f"- {b['bulten_no']}: {b['durum']} · karar türleri {b['karar_turleri']} · BIST100 geçen {b['bist100_gecen']}"
                                                          for b in resmi["spk_bulten_ozetleri"]]
