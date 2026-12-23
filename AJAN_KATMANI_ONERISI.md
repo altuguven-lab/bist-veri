@@ -1,5 +1,7 @@
 # Komite notu: Ajan katmanı önerisi (20.11.2026)
 
+**Güncelleme (23.12.2026, paket201; Altuğ onayı):** A1 ve A2 `roller/` altında 4 haftalık denemeye alındı; güncel rol ve bütçe tablosu `roller/README.md`'dir. Aşağısı 20.11 tarihli öneri metnidir.
+
 **Durum:** Öneri. `AI_YONETIM_EKIBI_PROTOKOLU.md` §5 gereği protokole yeni katman eklemek komite kararı ister. 21.11 haftalık kurulunun gündemine alınır.
 **Karar sahibi:** Altuğ. Bu not tavsiye değildir; seçenekleri ve maliyetlerini sıralar.
 

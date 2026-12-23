@@ -3,8 +3,9 @@ arastirma akisi robots.txt kontrolu."""
 import json
 
 
-def test_hak_kullanimi_kap_listesinden(tmp_path):
+def test_hak_kullanimi_kap_listesinden(tmp_path, monkeypatch):
     import hak_kullanimi as H
+    monkeypatch.setattr(H, "YAHOO", str(tmp_path / "yok.json"))    # paket201: canli veri dosyasi testi etkilemesin
     kok = tmp_path / "liste"
     kok.mkdir()
     (kok / "2026-12.jsonl").write_text("\n".join([json.dumps(x, ensure_ascii=False) for x in [

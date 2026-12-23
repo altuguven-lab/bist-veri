@@ -17,7 +17,8 @@ def _kap(tmp, gun, bildirimler):
         json.dump({"tarih": gun, "bildirimler": bildirimler}, f)
 
 
-def test_hak_kullanim_gunleri(tmp_path):
+def test_hak_kullanim_gunleri(tmp_path, monkeypatch):
+    monkeypatch.setattr(hk, "YAHOO", str(tmp_path / "yok.json"))   # paket201: canli veri dosyasi testi etkilemesin
     _kap(tmp_path, "2026-12-09", [
         {"publishDate": "09.12.2026 09:05:59", "kapTitle": "BORSA İSTANBUL A.Ş.", "relatedStocks": "TCELL", "summary": "Hak Kullanımı"},
         {"publishDate": "09.12.2026 10:00:00", "kapTitle": "TURKCELL", "relatedStocks": "TCELL", "summary": "Hak Kullanımı"},
