@@ -1,20 +1,24 @@
 # KAP ikincil baslik takibi (ikincil - KAP'tan teyit edilmeli; tavsiye degildir)
 
-Uretim 2026-12-23 12:39 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 13.
+Uretim 2026-12-23 15:44 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 60.
 
-**Tazelik: TAZE** — en yeni baslik 2026-12-23T15:33 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
+**Tazelik: TAZE** — en yeni baslik 2026-12-23T18:37 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
 
 | Kaynak | robots | Sayfa | Baslik | En yeni | Tazelik |
 |---|---|---|---|---|---|
 | Habertürk KAP haberleri | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
 | Google Haberler - KAP bildirimi | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
 | Google Haberler - KAP özel durum | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
-| CNN Türk Finans KAP haberleri | IZINLI | OK | 19 | 2026-12-23T14:49 | TAZE |
-| Borsatek KAP haberleri | IZINLI | OK | 166 | 2026-12-23T15:33 | TAZE |
-| Rota Borsa sirket haberleri | IZINLI | OK | 19 | 2026-12-23T15:05 | TAZE |
+| CNN Türk Finans KAP haberleri | IZINLI | OK | 19 | 2026-12-23T18:19 | TAZE |
+| Borsatek KAP haberleri | IZINLI | OK | 163 | 2026-12-23T18:37 | TAZE |
+| Rota Borsa sirket haberleri | IZINLI | OK | 23 | 2026-12-23T18:35 | TAZE |
 
 | Izlenen | Onemli | Kodlar | Tarih | Kaynak | Baslik |
 |---|---|---|---|---|---|
+| TOASO (aday ARASTIR) | ● | TOASO | 2026-12-23T18:27 | Rota Borsa sirket haberleri | [Tofaş Otomobil (TOASO) kredi derecelendirme notu açıklandı](https://rotaborsa.com/tofas-otomobil-toaso-kredi-derecelendirme-notu-aciklandi-4/) |
+| KRDMD (model portfoy MP1) | ● | KRDMD | 2026-12-23T18:16 | CNN Türk Finans KAP haberleri | [Özel Durum Açıklaması Satış Duyurusu Hk 23 Aralık 2026 18:16 KRDMD](https://finans.cnnturk.com/kap-haberi/ozel-durum-aciklamasi-6b2be5ea5623134edb2e136c) |
+| TOASO (aday ARASTIR) | ● | TOASO | 2026-12-23T18:16 | CNN Türk Finans KAP haberleri | [Kredi Derecelendirmesi KREDİ DERECELENDİRME BİLDİRİMİ 23 Aralık 2026 18:16 TOASO](https://finans.cnnturk.com/kap-haberi/kredi-derecelendirmesi-6b2be5e302cc4f6e734a7bcd) |
+| KCHOL (takip seti) | ● | KCHOL | 2026-12-23T18:15 | CNN Türk Finans KAP haberleri | [Özel Durum Açıklaması Organizasyonel Değişiklik 23 Aralık 2026 18:15 KCHOL](https://finans.cnnturk.com/kap-haberi/ozel-durum-aciklamasi-6b2be58602cc4f6e734a7bba) |
 | OTKAR (takip seti) | ● | OTKAR | 2026-12-23T12:38 | Borsatek KAP haberleri | [Otokar, Koç Holding’e 4,8 milyon TL sermaye artırımı için Borsa’ya başvurdu](https://www.borsatek.com/otkar-koc-holding-sermaye-artirimi/) |
 | OTKAR (takip seti) | ● | OTKAR | 2026-12-23T09:10 | Borsatek KAP haberleri | [Otokar’ın 4,8 milyon TL sermaye artırımı SPK tarafından onaylandı](https://www.borsatek.com/otkar-sermaye-artirimi-spk-onay/) |
 | PEKGY (fon krizi) | ● | MIATK, PEKGY | 2026-12-23T00:22 | Rota Borsa sirket haberleri | [SPK’dan Peker GYO (PEKGY) ve Mia Teknoloji’ye (MIATK) ceza kararı](https://rotaborsa.com/spkdan-peker-gyo-pekgy-ve-mia-teknolojiye-miatk-ceza-karari/) |
@@ -28,57 +32,53 @@ Uretim 2026-12-23 12:39 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni 
 | ISCTR (takip seti) | ● | ISCTR | 2026-12-22T20:02 | Borsatek KAP haberleri | [Türkiye İş Bankası pay geri alım programını sonlandırdı](https://www.borsatek.com/isatr-pay-geri-alim-programi-sonlandi/) |
 | ALARK (aday IZLE) | ● | ALARK | 2026-12-22T19:24 | Rota Borsa sirket haberleri | [Alarko Holding’den (ALARK) hisse devri açıklaması](https://rotaborsa.com/alarko-holdingden-alark-hisse-devri-aciklamasi-2/) |
 | TTKOM (takip seti) | ● | TTKOM | 2026-12-22T18:39 | Borsatek KAP haberleri | [Türk Telekom 1,12 milyon adet payını daha geri aldı](https://www.borsatek.com/ttkom-1-12-milyon-pay-geri-alimi/) |
-| TRALT (takip seti) | ● | TRALT | 2026-12-22T18:13 | Rota Borsa sirket haberleri | [Türk Altın İşletmeleri (TRALT) Birleşmiş Milletler Küresel İlkeler Sözleşmesi imzacısı oldu](https://rotaborsa.com/turk-altin-isletmeleri-tralt-birlesmis-milletler-kuresel-ilkeler-sozlesmesi-imzacisi-oldu/) |
 | TRALT (takip seti) | ● | TRALT | 2026-12-22T18:10 | Borsatek KAP haberleri | [TRALT, Birleşmiş Milletler Küresel İlkeler Sözleşmesi’ni imzaladı](https://www.borsatek.com/tralt-bm-kuresel-ilkeler-sozlesmesini-imzaladi/) |
 | TTKOM (takip seti) | ● | TTKOM | 2026-12-21T19:17 | Borsatek KAP haberleri | [Türk Telekom kendi Eurobond’unu geri aldı](https://www.borsatek.com/ttkom-eurobond-geri-satin-alma-7/) |
 | TTKOM (takip seti) | ● | TTKOM | 2026-12-21T19:14 | Borsatek KAP haberleri | [Türk Telekom, pay geri alım programı kapsamında 478 bin adet pay satın aldı](https://www.borsatek.com/ttkom-pay-geri-alim-islemleri-4/) |
-| AYGAZ (model portfoy MP1) | ● | AYGAZ | 2026-12-21T17:00 | Borsatek KAP haberleri | [Aygaz genel kurulda nakit kâr payı dağıtımını onayladı](https://www.borsatek.com/aygaz-nakit-kar-payi-dagitimini-onayladi/) |
-| AYGAZ (model portfoy MP1) | ● | AYGAZ | 2026-12-21T16:31 | Borsatek KAP haberleri | [Aygaz olağanüstü genel kurulunda 1,02 milyar TL temettü kararı alındı](https://www.borsatek.com/aygaz-1-02-milyar-tl-kar-payi-dagitacak/) |
-| EKGYO (takip seti) | ● | EKGYO | 2026-12-21T16:22 | Borsatek KAP haberleri | [Emlak Konut GYO Bodrum Turgutreis ihalesinin ilk oturumunu tamamladı](https://www.borsatek.com/ekgyo-bodrum-turgutreis-ihalesi-ilk-oturumu/) |
+| KRDMD (model portfoy MP1) |  | KRDMD | 2026-12-23T18:23 | Rota Borsa sirket haberleri | [Kardemir’den (KRDMD) satış duyurusu](https://rotaborsa.com/kardemirden-krdmd-satis-duyurusu-12/) |
+| KRDMD (model portfoy MP1) |  | KRDMD | 2026-12-23T18:16 | Borsatek KAP haberleri | [Kardemir, Ocak-Mart 2027 dönemi için ürün satışı programladı](https://www.borsatek.com/krdma-ocak-mart-2027-satis-programi/) |
+| KCHOL (takip seti) |  | KCHOL | 2026-12-23T18:15 | Borsatek KAP haberleri | [Koç’de organizasyonel değişiklik; Arçelik Genel Müdürü doğrudan CEO’ya raporlayacak](https://www.borsatek.com/kchol-organizasyonel-degisiklik-arccelik/) |
+| EKGYO (takip seti) |  | EKGYO | 2026-12-23T16:50 | Rota Borsa sirket haberleri | [Emeklilik yatırım fonu Emlak Konut GYO’da (EKGYO) yüzde 3 sınırının altına düştü](https://rotaborsa.com/emeklilik-yatirim-fonu-emlak-konut-gyoda-ekgyo-yuzde-3-sinirinin-altina-dustu/) |
+| IEYHO (fon krizi) |  | IEYHO | 2026-12-23T16:05 | Borsatek KAP haberleri | [Işıklar Enerji, Çemaş Döküm paylarını Özışık İnşaat’a satıyor](https://www.borsatek.com/ieyho-cemas-pay-satisi/) |
+| TAVHL (takip seti) |  | TAVHL | 2026-12-23T15:53 | Rota Borsa sirket haberleri | [Tav Havalimanları’ndan (TAVHL) Almatı Havalimanı açıklaması](https://rotaborsa.com/tav-havalimanlarindan-tavhl-almati-havalimani-aciklamasi-2/) |
 | IEYHO (fon krizi) |  | IEYHO | 2026-12-23T15:05 | Borsatek KAP haberleri | [Işıklar Enerji’nin dolaylı iştiraki sermayesini artırdı](https://www.borsatek.com/ieyho-dolayli-istirak-sermaye-artirimi/) |
 | FROTO (takip seti) |  | FROTO | 2026-12-23T13:30 | Rota Borsa sirket haberleri | [Ford Otomotiv (FROTO) bilanço yorumu](https://rotaborsa.com/ford-otomotiv-froto-bilanco-yorumu-3/) |
 | ASTOR (fon krizi) |  | ASTOR | 2026-12-22T22:55 | Rota Borsa sirket haberleri | [Astor Enerji (ASTOR) hisselerinde Bank of America üzerinden yüklü satış](https://rotaborsa.com/astor-enerji-astor-hisselerinde-bank-of-america-uzerinden-yuklu-satis/) |
 | ASELS (takip seti) |  | ASELS | 2026-12-22T22:20 | Rota Borsa sirket haberleri | [Aselsan (ASELS) hisselerinde Bank of America (BofA) üzerinden yüklü alım](https://rotaborsa.com/aselsan-asels-hisselerinde-bank-of-america-bofa-uzerinden-yuklu-alim-23/) |
 | ASTOR (fon krizi) |  | ASTOR | 2026-12-22T20:16 | Rota Borsa sirket haberleri | [Borsa İstanbul’dan Astor Enerji’nin (ASTOR) başvurusuna cevap](https://rotaborsa.com/borsa-istanbuldan-astor-enerjinin-astor-basvurusuna-cevap/) |
-| - | ● | MOGAN | 2026-12-23T14:48 | CNN Türk Finans KAP haberleri | [Özel Durum Açıklaması GÜRİŞ İnşaat ve Mühendislik A.Ş. Pay Alım Bildirimi 23 Aralık 2026 14:48 MOGAN](https://finans.cnnturk.com/kap-haberi/ozel-durum-aciklamasi-6b2bb5265623134edb2e10c8) |
-| - | ● | - | 2026-12-23T14:44 | CNN Türk Finans KAP haberleri | [Genel Açıklama Sermaye Artırım Duyurusu 23 Aralık 2026 14:44 NTR](https://finans.cnnturk.com/kap-haberi/genel-aciklama-6b2bb42ac1f3ff49b7ff60c5) |
-| - | ● | KAPLM | 2026-12-23T14:43 | CNN Türk Finans KAP haberleri | [Özel Durum Açıklaması Şirketimiz Bursa Şubesi Adres Değişikliği Hakkında 23 Aralık 2026 14:43 KAPLM](https://finans.cnnturk.com/kap-haberi/ozel-durum-aciklamasi-6b2bb3ce5623134edb2e10c1) |
-| - | ● | BRKT | 2026-12-23T14:32 | CNN Türk Finans KAP haberleri | [Tertip İhraç Belgesi Yurt İçi Kira Sertifikası İhracına İlişkin SPK Tertip İhraç Onayı Hk. 23 Aralık 2026 14:3](https://finans.cnnturk.com/kap-haberi/tertip-ihrac-belgesi-6b2bb14e02cc4f6e734a7949) |
+| - | ● | RNPOL | 2026-12-23T18:37 | Borsatek KAP haberleri | [Rainbow Polikarbonat pay geri alım programını tamamladı](https://www.borsatek.com/rnpol-pay-geri-alim-tamamlandi-3/) |
+| - | ● | ISSEN | 2026-12-23T18:35 | Borsatek KAP haberleri | [İşbir Sentetik Dokuma, bağlı ortaklığı İnter Tekstil’i devralacak](https://www.borsatek.com/issen-inter-tekstil-birlesme-spk-onay/) |
+| - | ● | GLYHO | 2026-12-23T18:35 | Borsatek KAP haberleri | [Global Yatırım Holding, 23.12.2026’da pay geri alım işlemlerini güncelledi](https://www.borsatek.com/glyho-pay-geri-alim-23-12-2026/) |
+| - | ● | MAVI | 2026-12-23T18:35 | Rota Borsa sirket haberleri | [Mavi Giyim’den (MAVI) geri alım açıklaması](https://rotaborsa.com/mavi-giyimden-mavi-geri-alim-aciklamasi-58/) |
+| - | ● | MAVI | 2026-12-23T18:32 | Borsatek KAP haberleri | [Mavi Giyim’in pay geri alım işlemleri devam ediyor](https://www.borsatek.com/mavi-pay-geri-alim-23-12-2026/) |
+| - | ● | PRKME | 2026-12-23T18:32 | Borsatek KAP haberleri | [Park Elektrik’in pay geri alım işlemleri devam ediyor](https://www.borsatek.com/prkme-pay-geri-alim-2026/) |
+| - | ● | QUICK | 2026-12-23T18:27 | Borsatek KAP haberleri | [Quick Sigorta pay geri alım programında güncelleme yaptı](https://www.borsatek.com/quick-pay-geri-alim-guncellemesi-2/) |
+| - | ● | BAKAB | 2026-12-23T18:19 | CNN Türk Finans KAP haberleri | [Özel Durum Açıklaması Kredi Derecelendirme Notu 23 Aralık 2026 18:19 BAKAB](https://finans.cnnturk.com/kap-haberi/ozel-durum-aciklamasi-6b2be67102cc4f6e734a7bdc) |
+| - | ● | BAKAB | 2026-12-23T18:19 | Borsatek KAP haberleri | [Bak Ambalaj’ın kredi derecelendirmesi A- (tr) seviyesinde teyit edildi](https://www.borsatek.com/bakab-kredi-derecelendirme-notu/) |
+| - | ● | TUKAS | 2026-12-23T18:18 | Borsatek KAP haberleri | [Tukaş Gıda, pay geri alım programı kapsamında 1 milyon adet pay satın aldı](https://www.borsatek.com/tukas-pay-geri-alim-23-aralik/) |
+| - | ● | - | 2026-12-23T18:17 | CNN Türk Finans KAP haberleri | [Özel Durum Açıklaması Bankasürans iş birliğine ilişkin ihale sürecinin başlatılması 23 Aralık 2026 18:17 YKB](https://finans.cnnturk.com/kap-haberi/ozel-durum-aciklamasi-6b2be5ff02cc4f6e734a7bd3) |
+| - | ● | JCRAV | 2026-12-23T18:17 | CNN Türk Finans KAP haberleri | [Kredi Derecelendirmesi KREDİ DERECELENDİRME BİLDİRİMİ 23 Aralık 2026 18:17 JCRAV](https://finans.cnnturk.com/kap-haberi/kredi-derecelendirmesi-6b2be5fd5623134edb2e1372) |
+| - | ● | SANKO | 2026-12-23T18:16 | CNN Türk Finans KAP haberleri | [Payların Geri Alınmasına İlişkin Bildirim 23.12.2026 Tarihli Pay Geri Alım İşlemleri 23 Aralık 2026 18:16 SANK](https://finans.cnnturk.com/kap-haberi/paylarin-geri-alinmasina-iliskin-bildirim-6b2be5ce5623134edb2e1362) |
+| - | ● | JCRAV | 2026-12-23T18:16 | CNN Türk Finans KAP haberleri | [Kredi Derecelendirmesi KREDİ DERECELENDİRME BİLDİRİMİ 23 Aralık 2026 18:16 JCRAV](https://finans.cnnturk.com/kap-haberi/kredi-derecelendirmesi-6b2be5c35623134edb2e135d) |
+| - | ● | SANKO | 2026-12-23T18:16 | Borsatek KAP haberleri | [Sanko Pazarlama’nın pay geri alım programı 23 Aralık’ta devam etti](https://www.borsatek.com/sanko-pay-geri-alim-23-aralik/) |
+| - | ● | JCRAV | 2026-12-23T18:15 | CNN Türk Finans KAP haberleri | [Kredi Derecelendirmesi KREDİ DERECELENDİRME BİLDİRİMİ 23 Aralık 2026 18:15 JCRAV](https://finans.cnnturk.com/kap-haberi/kredi-derecelendirmesi-6b2be59e5623134edb2e1354) |
+| - | ● | ARCLK | 2026-12-23T18:15 | CNN Türk Finans KAP haberleri | [Özel Durum Açıklaması Üst Düzey Yönetici Değişikliği 23 Aralık 2026 18:15 ARCLK](https://finans.cnnturk.com/kap-haberi/ozel-durum-aciklamasi-6b2be58602cc4f6e734a7bb9) |
+| - | ● | TATGD | 2026-12-23T18:15 | CNN Türk Finans KAP haberleri | [Kredi Derecelendirmesi KREDİ DERECELENDİRME BİLDİRİMİ 23 Aralık 2026 18:15 TATGD](https://finans.cnnturk.com/kap-haberi/kredi-derecelendirmesi-6b2be57b02cc4f6e734a7bb8) |
+| - | ● | BAHKM | 2026-12-23T18:15 | Borsatek KAP haberleri | [Bahadir Kimya, pay geri alım programı kapsamında 4.000 adet pay satın aldı](https://www.borsatek.com/bahkm-pay-geri-alimi-23-aralik/) |
+| - | ● | GEDIK | 2026-12-23T18:13 | CNN Türk Finans KAP haberleri | [Payların Geri Alınmasına İlişkin Bildirim 23.12.2026 tarihli pay geri alım işlemleri 23 Aralık 2026 18:13 GEDI](https://finans.cnnturk.com/kap-haberi/paylarin-geri-alinmasina-iliskin-bildirim-6b2be52c02cc4f6e734a7bb6) |
+| - | ● | KOCMT | 2026-12-23T18:11 | CNN Türk Finans KAP haberleri | [Payların Geri Alınmasına İlişkin Bildirim 23.12.2026 Tarihli Pay Geri Alım İşlemleri Hk. 23 Aralık 2026 18:11 ](https://finans.cnnturk.com/kap-haberi/paylarin-geri-alinmasina-iliskin-bildirim-6b2be4bf02cc4f6e734a7bad) |
+| - | ● | KOCMT | 2026-12-23T18:11 | Borsatek KAP haberleri | [Koç Metalurji pay geri alım işlemlerini sürdürüyor](https://www.borsatek.com/kocmt-pay-geri-alim-23-12-2026/) |
+| - | ● | GLCVY | 2026-12-23T18:10 | Borsatek KAP haberleri | [GVY ihale kazandığı 1,91 milyar TL alacak portföyünü devraldı](https://www.borsatek.com/glcvy-ihale-alacak-portfoy-devir/) |
+| - | ● | BNTAS | 2026-12-23T18:10 | Borsatek KAP haberleri | [Bantaş Bandırma, pay geri alım programı kapsamında 2,28 milyon pay aldı](https://www.borsatek.com/bntas-pay-geri-alim-2026/) |
+| - | ● | CEMAS | 2026-12-23T16:11 | Borsatek KAP haberleri | [Çemaş Döküm, Işıklar Holding’den 27,5 milyon pay satın aldı](https://www.borsatek.com/cemas-pay-satinalma/) |
+| - | ● | BETAE | 2026-12-23T15:52 | Borsatek KAP haberleri | [Beta Enerji, 63,1 milyon TL’lik güç transformatörü sözleşmesi imzaladı](https://www.borsatek.com/betae-transformator-sozlesmesi-2/) |
 | - | ● | EGSER | 2026-12-23T13:00 | Borsatek KAP haberleri | [Ege Seramik, Toplu İş Sözleşmesi görüşmelerine başladı](https://www.borsatek.com/egser-toplu-is-sozlesmesi-gorusmeleri/) |
 | - | ● | EUPWR, GESAN | 2026-12-23T10:49 | Rota Borsa sirket haberleri | [Europower Enerji (EUPWR) ve Girişim Elektrik (GESAN) ortaklığı 2 milyarlık ihalede en iyi teklifi verdi](https://rotaborsa.com/europower-enerji-eupwr-ve-girisim-elektrik-gesan-ortakligi-2-milyarlik-ihalede-en-iyi-teklifi-verdi/) |
 | - | ● | EUPWR | 2026-12-23T10:46 | Borsatek KAP haberleri | [Europower Enerji ortaklığı TEİAŞ’ın 400 kV GIS ihalesini kazandı](https://www.borsatek.com/eupwr-teias-gis-ihalesi/) |
-| - | ● | SSAAT | 2026-12-23T08:59 | Borsatek KAP haberleri | [Saat ve Saat, Maurice Lacroix’i 17 milyon CHF’ye satın almak için sözleşme imzaladı](https://www.borsatek.com/ssaat-maurice-lacroix-satin-alma/) |
-| - | ● | SASA | 2026-12-23T00:29 | Rota Borsa sirket haberleri | [SPK Sasa Polyester’in (SASA) başvurusuna onay verdi](https://rotaborsa.com/spk-sasa-polyesterin-sasa-basvurusuna-onay-verdi-7/) |
-| - | ● | MERKO | 2026-12-22T21:23 | Borsatek KAP haberleri | [Merko Gıda, pay geri alım programı kapsamında 150 bin pay aldı](https://www.borsatek.com/merko-pay-geri-alim-150-bin/) |
-| - | ● | KLYPV | 2026-12-22T21:16 | Borsatek KAP haberleri | [Kalyon Güneş Teknolojileri pay geri alımlarını sürdürdü](https://www.borsatek.com/klypv-pay-geri-alim-islemleri-10/) |
-| - | ● | DOFER | 2026-12-22T20:56 | Borsatek KAP haberleri | [Dofer Yapı Malzemeleri, pay geri alım programı kapsamında hisse satın aldı](https://www.borsatek.com/dofer-pay-geri-alim-programi-8/) |
-| - | ● | EKIM | 2026-12-22T20:18 | Borsatek KAP haberleri | [Ekim Turizm’in pay geri alım programı tamamlandı](https://www.borsatek.com/ekim-pay-geri-alim-tamamlandi-3/) |
-| - | ● | AAGYO | 2026-12-22T20:15 | Borsatek KAP haberleri | [Ağaoğlu Avrasya’nın pay geri alım işlemleri tamamlandı](https://www.borsatek.com/aagyo-pay-geri-alim-tamamlandi-9/) |
-| - | ● | GUBRF | 2026-12-22T19:54 | Borsatek KAP haberleri | [Gübre Fabrikaları pay geri alım programını tamamladı](https://www.borsatek.com/gubrf-pay-geri-alim-programi-4/) |
-| - | ● | DAGI | 2026-12-22T19:35 | Borsatek KAP haberleri | [Dagi Giyim pay geri alım programı kapsamında hisse aldı](https://www.borsatek.com/dagi-pay-geri-alim-22-aralik/) |
-| - | ● | ESCAR | 2026-12-22T19:14 | Borsatek KAP haberleri | [Escar Filo, pay geri alımı programında 16,6 milyon paya ulaştı](https://www.borsatek.com/escar-pay-geri-alimi-16-6-milyon/) |
-| - | ● | COSMO | 2026-12-22T19:05 | Borsatek KAP haberleri | [Cosmos Yatırım Holding temettü dağıtmayacak](https://www.borsatek.com/cosmo-temettu-odenmemesi/) |
-| - | ● | SOKE | 2026-12-22T19:00 | Borsatek KAP haberleri | [Söke Değirmencilik pay geri alımlarını sürdürüyor](https://www.borsatek.com/soke-pay-geri-alim-2026-2/) |
-| - | ● | ULUUN | 2026-12-22T18:56 | Borsatek KAP haberleri | [Ulusoy Un Sanayi ve Ticaret A.Ş. pay geri alım işlemlerini güncelledi](https://www.borsatek.com/uluun-pay-geri-alim-guncellemesi/) |
-| - | ● | MCARD | 2026-12-22T18:45 | Borsatek KAP haberleri | [MKH geri alım programı kapsamında 28.000 adet pay aldı](https://www.borsatek.com/mcard-pay-geri-alim-28bin-adet/) |
-| - | ● | ALKA | 2026-12-22T18:42 | Borsatek KAP haberleri | [Alkim Kağıt, 275,6 milyon TL’lik F grubu pay halka arzı için SPK’ya başvurdu](https://www.borsatek.com/alka-sermaye-artirimi-halka-arz-spk/) |
-| - | ● | GLYHO | 2026-12-22T18:42 | Borsatek KAP haberleri | [Global Yatırım, pay geri alım programı kapsamında 300 bin pay geri aldı](https://www.borsatek.com/glyho-pay-geri-alim-300-bin/) |
-| - | ● | BORSK | 2026-12-22T18:42 | Borsatek KAP haberleri | [Bor Şeker genel kurulunda 250 milyon TL kâr payı dağıtımı onaylandı](https://www.borsatek.com/borsk-250-milyon-tl-kar-payi-dagitimi-onayi/) |
-| - | ● | EGEGY | 2026-12-22T18:41 | Borsatek KAP haberleri | [Egeyapı Avrupa GMYO 3,6 milyon TL’lik pay geri alımı yaptı](https://www.borsatek.com/egegy-pay-geri-alim-islemi/) |
-| - | ● | ALKA | 2026-12-22T18:41 | Borsatek KAP haberleri | [Alkim Kağıt bedelli sermaye artırımı için SPK’ya başvurdu](https://www.borsatek.com/alka-bedelli-sermaye-artirimi-spk-basvurusu/) |
-| - | ● | LKMNH | 2026-12-22T18:36 | Borsatek KAP haberleri | [Lokman Hekim 1,2 milyar TL fonla pay geri alımına devam ediyor](https://www.borsatek.com/lkmnh-pay-geri-alim-programi-guncellemesi/) |
-| - | ● | VBTYZ | 2026-12-22T18:34 | Borsatek KAP haberleri | [VBT Yazılım bir banka ile 1,3 milyon dolarlık sözleşme imzaladı](https://www.borsatek.com/vbtyz-yeni-yazilim-sozlesmesi-imzaladi/) |
-| - | ● | PCILT | 2026-12-22T18:33 | Borsatek KAP haberleri | [PC İletişim borsada pay geri alımı yaptı](https://www.borsatek.com/pcilt-pay-geri-alim-islemi-5/) |
-| - | ● | AHGAZ | 2026-12-22T18:32 | Borsatek KAP haberleri | [Ahlatcı Doğal Gaz’dan 2 milyar TL’lik program kapsamında yeni pay alımı](https://www.borsatek.com/ahgaz-pay-geri-alimi-22-12-2026/) |
-| - | ● | ARSAN | 2026-12-22T18:29 | Borsatek KAP haberleri | [Arsan Holding pay geri alım programı kapsamında 500 bin hisse aldı](https://www.borsatek.com/arsan-500-bin-adet-pay-geri-alimi-yapti/) |
-| - | ● | KPEKS | 2026-12-22T18:29 | Borsatek KAP haberleri | [Kapeks Kimya 750 milyon TL fonlu pay geri alım programını sürdürüyor](https://www.borsatek.com/kpeks-pay-geri-alim-programi-islemleri/) |
-| - | ● | YYLGD | 2026-12-22T18:23 | Borsatek KAP haberleri | [Yayla Agro Gıda 350 milyon TL’lik pay geri alım programını sürdürüyor](https://www.borsatek.com/yylgd-pay-geri-alim-programi-detaylari/) |
-| - | ● | KZGYO | 2026-12-22T18:21 | Borsatek KAP haberleri | [Kuzugrup GMYO hisse geri alım programı kapsamında 20.138 adet pay aldı](https://www.borsatek.com/kzgyo-pay-geri-alim-islemi-3/) |
-| - | ● | BNTAS | 2026-12-22T18:15 | Borsatek KAP haberleri | [Bantaş Bandırma Ambalaj geri alım programı kapsamında 230 bin pay aldı](https://www.borsatek.com/bntas-230-bin-adet-pay-geri-alimi-yapti/) |
 
 ## Hak kullanimi gunleri (temettu, bedelsiz) - Yahoo, ikincil
 
-Uretim 2026-12-23T12:39 UTC; 112/112 hisse okundu (OK). Gecmiste KAP gunlerinin %96.4 kadarini yakaladi. Bedelli artirim cogu zaman gorunmez. O gun hissedeki dusus ve cikis alarmi 'fiyat duzeltmesi kaynakli olabilir' notuyla okunur.
+Uretim 2026-12-23T15:43 UTC; 112/112 hisse okundu (OK). Gecmiste KAP gunlerinin %96.4 kadarini yakaladi. Bedelli artirim cogu zaman gorunmez. O gun hissedeki dusus ve cikis alarmi 'fiyat duzeltmesi kaynakli olabilir' notuyla okunur.
 
 - Yaklasan: 2026-12-23 AYGAZ (model portfoy MP1)
 - Yaklasan: 2027-01-06 ENKAI (takip seti)
