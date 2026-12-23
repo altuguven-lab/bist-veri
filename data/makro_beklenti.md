@@ -1,6 +1,6 @@
 # Beklentiler, sürprizler ve geniş gerçekleşen veri (bilgi katmanı)
 
-Üretim 2026-12-23T13:18 UTC. Kaynak TCMB EVDS (birincil ✅). Gözlem amaçlıdır, tavsiye değildir; hiçbir satır hisse sinyali değildir.
+Üretim 2026-12-23T19:37 UTC. Kaynak TCMB EVDS (birincil ✅). Gözlem amaçlıdır, tavsiye değildir; hiçbir satır hisse sinyali değildir.
 
 ## Beklentiler (anket)
 
@@ -30,7 +30,7 @@
 
 Hanehalkı dağılımı (2026-12): medyan aralık %40-49.99, %50 ve üstü bekleyen pay %31.2, %30 altı bekleyen pay %14.9.
 
-Piyasa katılımcılarının ilk PPK beklentisi %36.0 (2026-12 anketi); politika faizi %36.0 (2026-12-10 kararı) → beklenen değişim 0 baz puan. Fiili fonlama %39.0 (2026-12-22); fonlama − politika farkı 300 baz puan.
+Piyasa katılımcılarının ilk PPK beklentisi %36.0 (2026-12 anketi); politika faizi %36.0 (2026-12-10 kararı) → beklenen değişim 0 baz puan. Fiili fonlama %39.0 (2026-12-23); fonlama − politika farkı 300 baz puan.
 
 ## Enflasyon sürprizi (aylık TÜFE, gerçekleşen − PKA beklentisi)
 
@@ -80,7 +80,7 @@ Piyasa katılımcılarının ilk PPK beklentisi %36.0 (2026-12 anketi); politika
 | TUFE kira endeksi | 2026-11 | 162.716 | 38.61 | 1.69 | 33.62 | - | EKGYO |
 | Yurt ici UFE genel endeksi | VERI_YOK | - | - | - | - | - | - |
 
-İlk yayın arşivi: 16 yeni gözlem, 0 revizyon.
+İlk yayın arşivi: 0 yeni gözlem, 0 revizyon.
 Not: DİBS'ten enflasyon telafisi hesaplanmadı (⛔ EVDS'te getiri eğrisi yok, yalnız ISIN bazlı kupon oranı var).
 
 Çekilemeyen: TP.TUFE1YI.T1: HTTP Error 400: Bad Request
