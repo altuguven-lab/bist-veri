@@ -34,6 +34,11 @@ jobs:
         env:
           TCMB_EVDS_API_KEY: ${{ secrets.TCMB_EVDS_API_KEY }}
         run: python likidite_pano.py
+      - name: Dort sutun (paket199; betimleme, hukum yok)
+        continue-on-error: true
+        env:
+          TCMB_EVDS_API_KEY: ${{ secrets.TCMB_EVDS_API_KEY }}
+        run: python likidite_sutunlari.py
       - name: L1 olcumu (yalniz onayliysa)
         continue-on-error: true
         env:
