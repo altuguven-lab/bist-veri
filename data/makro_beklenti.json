@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-12-22T19:57",
+ "uretim_utc": "2026-12-23T13:18",
  "kaynak": "TCMB EVDS",
  "beklenti": [
   {
@@ -182,43 +182,43 @@
    "kod": "TP.ENFBEK.PKA12ENF",
    "ad": "Sektorel: piyasa katilimcilari 12 ay TUFE beklentisi (%)",
    "konu": "enflasyon_sektorel",
-   "son_donem": "2026-11",
-   "son": 24.04,
-   "onceki": 23.89,
-   "revizyon": 0.15,
-   "yil_once": 23.49,
+   "son_donem": "2026-12",
+   "son": 24.11,
+   "onceki": 24.04,
+   "revizyon": 0.07,
+   "yil_once": 23.35,
    "durum": "OK"
   },
   {
    "kod": "TP.ENFBEK.IYA12ENF",
    "ad": "Sektorel: reel sektor 12 ay TUFE beklentisi (%)",
    "konu": "enflasyon_sektorel",
-   "son_donem": "2026-11",
-   "son": 31.7,
-   "onceki": 31.8,
-   "revizyon": -0.1,
-   "yil_once": 35.7,
+   "son_donem": "2026-12",
+   "son": 31.5,
+   "onceki": 31.7,
+   "revizyon": -0.2,
+   "yil_once": 34.8,
    "durum": "OK"
   },
   {
    "kod": "TP.ENFBEK.HBA12ENF",
    "ad": "Sektorel: hanehalki 12 ay TUFE beklentisi (%)",
    "konu": "enflasyon_sektorel",
-   "son_donem": "2026-11",
-   "son": 43.24,
-   "onceki": 43.75,
-   "revizyon": -0.51,
-   "yil_once": 52.24,
+   "son_donem": "2026-12",
+   "son": 43.37,
+   "onceki": 43.24,
+   "revizyon": 0.13,
+   "yil_once": 50.9,
    "durum": "OK"
   },
   {
    "kod": "TP.ENFBEK.HBA1ENF",
    "ad": "Hanehalki: enflasyonun dusecegini bekleyen pay (%)",
    "konu": "enflasyon_yon",
-   "son_donem": "2026-11",
-   "son": 16.06,
-   "onceki": 16.56,
-   "revizyon": -0.5,
+   "son_donem": "2026-12",
+   "son": 17.02,
+   "onceki": 16.06,
+   "revizyon": 0.96,
    "yil_once": null,
    "durum": "OK"
   },
@@ -226,19 +226,19 @@
    "kod": "TP.ENFBEK.HBA3ENF",
    "ad": "Hanehalki: enflasyonun artacagini bekleyen pay (%)",
    "konu": "enflasyon_yon",
-   "son_donem": "2026-11",
-   "son": 67.01,
-   "onceki": 66.62,
-   "revizyon": 0.39,
+   "son_donem": "2026-12",
+   "son": 64.66,
+   "onceki": 67.01,
+   "revizyon": -2.35,
    "yil_once": null,
    "durum": "OK"
   }
  ],
  "dagilim": {
-  "son_donem": "2026-11",
-  "medyan_aralik": "30-39.99",
-  "pay_50_ve_ustu": 29.8,
-  "pay_30_alti": 18.5,
+  "son_donem": "2026-12",
+  "medyan_aralik": "40-49.99",
+  "pay_50_ve_ustu": 31.2,
+  "pay_30_alti": 14.9,
   "durum": "OK"
  },
  "kredi_anketi": [
@@ -616,7 +616,7 @@
   "TP.TUFE1YI.T1: HTTP Error 400: Bad Request"
  ],
  "vintage": {
-  "yeni": 0,
+  "yeni": 16,
   "revizyon": 0
  }
 }

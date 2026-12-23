@@ -1,6 +1,6 @@
 # Beklentiler, sürprizler ve geniş gerçekleşen veri (bilgi katmanı)
 
-Üretim 2026-12-22T19:57 UTC. Kaynak TCMB EVDS (birincil ✅). Gözlem amaçlıdır, tavsiye değildir; hiçbir satır hisse sinyali değildir.
+Üretim 2026-12-23T13:18 UTC. Kaynak TCMB EVDS (birincil ✅). Gözlem amaçlıdır, tavsiye değildir; hiçbir satır hisse sinyali değildir.
 
 ## Beklentiler (anket)
 
@@ -22,13 +22,13 @@
 | PKA: gelecek yil cari islemler dengesi beklentisi (milyar USD) | 2026-12 | -42676.07 | -43914.55 | 1238.48 | -25194.8 |
 | PKA: cari yil GSYH buyume beklentisi (%) | 2026-12 | 2.82 | 2.88 | -0.06 | 3.53 |
 | PKA: gelecek yil GSYH buyume beklentisi (%) | 2026-12 | 3.77 | 3.85 | -0.08 | 3.85 |
-| Sektorel: piyasa katilimcilari 12 ay TUFE beklentisi (%) | 2026-11 | 24.04 | 23.89 | 0.15 | 23.49 |
-| Sektorel: reel sektor 12 ay TUFE beklentisi (%) | 2026-11 | 31.7 | 31.8 | -0.1 | 35.7 |
-| Sektorel: hanehalki 12 ay TUFE beklentisi (%) | 2026-11 | 43.24 | 43.75 | -0.51 | 52.24 |
-| Hanehalki: enflasyonun dusecegini bekleyen pay (%) | 2026-11 | 16.06 | 16.56 | -0.5 | None |
-| Hanehalki: enflasyonun artacagini bekleyen pay (%) | 2026-11 | 67.01 | 66.62 | 0.39 | None |
+| Sektorel: piyasa katilimcilari 12 ay TUFE beklentisi (%) | 2026-12 | 24.11 | 24.04 | 0.07 | 23.35 |
+| Sektorel: reel sektor 12 ay TUFE beklentisi (%) | 2026-12 | 31.5 | 31.7 | -0.2 | 34.8 |
+| Sektorel: hanehalki 12 ay TUFE beklentisi (%) | 2026-12 | 43.37 | 43.24 | 0.13 | 50.9 |
+| Hanehalki: enflasyonun dusecegini bekleyen pay (%) | 2026-12 | 17.02 | 16.06 | 0.96 | None |
+| Hanehalki: enflasyonun artacagini bekleyen pay (%) | 2026-12 | 64.66 | 67.01 | -2.35 | None |
 
-Hanehalkı dağılımı (2026-11): medyan aralık %30-39.99, %50 ve üstü bekleyen pay %29.8, %30 altı bekleyen pay %18.5.
+Hanehalkı dağılımı (2026-12): medyan aralık %40-49.99, %50 ve üstü bekleyen pay %31.2, %30 altı bekleyen pay %14.9.
 
 Piyasa katılımcılarının ilk PPK beklentisi %36.0 (2026-12 anketi); politika faizi %36.0 (2026-12-10 kararı) → beklenen değişim 0 baz puan. Fiili fonlama %39.0 (2026-12-22); fonlama − politika farkı 300 baz puan.
 
@@ -80,7 +80,7 @@ Piyasa katılımcılarının ilk PPK beklentisi %36.0 (2026-12 anketi); politika
 | TUFE kira endeksi | 2026-11 | 162.716 | 38.61 | 1.69 | 33.62 | - | EKGYO |
 | Yurt ici UFE genel endeksi | VERI_YOK | - | - | - | - | - | - |
 
-İlk yayın arşivi: 0 yeni gözlem, 0 revizyon.
+İlk yayın arşivi: 16 yeni gözlem, 0 revizyon.
 Not: DİBS'ten enflasyon telafisi hesaplanmadı (⛔ EVDS'te getiri eğrisi yok, yalnız ISIN bazlı kupon oranı var).
 
 Çekilemeyen: TP.TUFE1YI.T1: HTTP Error 400: Bad Request

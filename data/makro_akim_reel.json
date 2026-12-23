@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-12-22T19:56:36.725899+00:00",
+ "uretim_utc": "2026-12-23T13:17:58.068795+00:00",
  "kaynak": "TCMB EVDS (birincil)",
  "seriler": {
   "yabanci_hisse_net_mn_usd": {
@@ -3473,10 +3473,6 @@
    "frekans": "isgunu",
    "gozlem": [
     {
-     "tarih": "04-05-2026",
-     "deger": 39.9917
-    },
-    {
      "tarih": "05-05-2026",
      "deger": 39.993
     },
@@ -4111,6 +4107,10 @@
     {
      "tarih": "21-12-2026",
      "deger": 38.9917
+    },
+    {
+     "tarih": "22-12-2026",
+     "deger": 38.9911
     }
    ]
   },
@@ -8439,6 +8439,10 @@
     {
      "tarih": "2026-11",
      "deger": 31.7
+    },
+    {
+     "tarih": "2026-12",
+     "deger": 31.5
     }
    ]
   },
@@ -8777,6 +8781,10 @@
     {
      "tarih": "2026-11",
      "deger": 43.24
+    },
+    {
+     "tarih": "2026-12",
+     "deger": 43.37
     }
    ]
   },
@@ -9397,8 +9405,8 @@
    },
    "ex_ante_reel_faiz_pct": 14.89,
    "tlref": {
-    "tarih": "21-12-2026",
-    "deger": 38.9917
+    "tarih": "22-12-2026",
+    "deger": 38.9911
    },
    "bis_politika_faizi": {
     "tarih": "2026-11",
@@ -9559,14 +9567,14 @@
     "kod": "TP.ENFBEK.IYA12ENF",
     "frekans": "aylik",
     "son": {
+     "tarih": "2026-12",
+     "deger": 31.5
+    },
+    "onceki": {
      "tarih": "2026-11",
      "deger": 31.7
     },
-    "onceki": {
-     "tarih": "2026-10",
-     "deger": 31.8
-    },
-    "degisim": -0.1,
+    "degisim": -0.2,
     "yon": "azaldi"
    },
    "enf_bek_12ay_hanehalki": {
@@ -9574,15 +9582,15 @@
     "kod": "TP.ENFBEK.HBA12ENF",
     "frekans": "aylik",
     "son": {
+     "tarih": "2026-12",
+     "deger": 43.37
+    },
+    "onceki": {
      "tarih": "2026-11",
      "deger": 43.24
     },
-    "onceki": {
-     "tarih": "2026-10",
-     "deger": 43.75
-    },
-    "degisim": -0.51,
-    "yon": "azaldi"
+    "degisim": 0.13,
+    "yon": "artti"
    },
    "uyp_net_mn_usd": {
     "etiket": "Uluslararasi yatirim pozisyonu, net (milyon USD)",
