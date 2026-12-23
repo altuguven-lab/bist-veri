@@ -1,7 +1,7 @@
 {
  "gun": "2026-12-23",
- "son_bar": "2026-12-23 10:15:00+03:00",
- "fiyat_guncelleme_utc": "2026-12-23T07:35:35.717896Z",
+ "son_bar": "2026-12-23 10:45:00+03:00",
+ "fiyat_guncelleme_utc": "2026-12-23T08:05:31.512800Z",
  "alarmlar": [
   {
    "saat_tr": "10:00",
@@ -11,8 +11,30 @@
    "tip": "risk",
    "alarm_fiyat": 121.8,
    "alarmda_gun_ici_pct": -7.31,
-   "son": 118.3,
-   "alarmdan_pct": -2.87
+   "son": 119.7,
+   "alarmdan_pct": -1.72
+  },
+  {
+   "saat_tr": "11:00",
+   "kod": "GARAN",
+   "sinyal": "IC_STOP",
+   "karar": "PAS GEC",
+   "tip": "risk",
+   "alarm_fiyat": 140.7,
+   "alarmda_gun_ici_pct": 0.5,
+   "son": 140.4,
+   "alarmdan_pct": -0.21
+  },
+  {
+   "saat_tr": "11:00",
+   "kod": "SISE",
+   "sinyal": "IC_STOP",
+   "karar": "IZLE",
+   "tip": "risk",
+   "alarm_fiyat": 31.1,
+   "alarmda_gun_ici_pct": 2.57,
+   "son": 31.08,
+   "alarmdan_pct": -0.06
   }
  ],
  "adaylar": [
@@ -20,43 +42,43 @@
    "kod": "DOHOL",
    "durum": "ARASTIR",
    "aday_gunu": "2026-12-22",
-   "gun_ici_pct": 0.22
+   "gun_ici_pct": 0.06
   },
   {
    "kod": "TOASO",
    "durum": "ARASTIR",
    "aday_gunu": "2026-12-22",
-   "gun_ici_pct": -0.77
+   "gun_ici_pct": -1.2
   },
   {
    "kod": "TUPRS",
    "durum": "ARASTIR",
    "aday_gunu": "2026-12-22",
-   "gun_ici_pct": -0.64
+   "gun_ici_pct": -0.85
   },
   {
    "kod": "ALARK",
    "durum": "IZLE",
    "aday_gunu": "2026-12-22",
-   "gun_ici_pct": 0.47
+   "gun_ici_pct": -0.09
   },
   {
    "kod": "BIMAS",
    "durum": "IZLE",
    "aday_gunu": "2026-12-22",
-   "gun_ici_pct": 0.83
+   "gun_ici_pct": 0.19
   },
   {
    "kod": "THYAO",
    "durum": "IZLE",
    "aday_gunu": "2026-12-22",
-   "gun_ici_pct": 1.05
+   "gun_ici_pct": 1.12
   },
   {
    "kod": "ANSGR",
    "durum": "IZLE",
    "aday_gunu": "2026-12-22",
-   "gun_ici_pct": 1.53
+   "gun_ici_pct": 0.86
   }
  ],
  "onceki_kapanis_gunu": "2026-12-22"
