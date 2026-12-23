@@ -5,6 +5,7 @@
 | Rol | Tür | Ne zaman | Ek kullanım |
 |---|---|---|---|
 | Sabah brifingi, Öğle, Kurul, Gölge defter | zamanlanmış görev | mevcut | — |
+| MP2 günlük haber kararı (paket202) | gölge defter görevinin ek adımı | işlem günü ~21:13 | yeni ajan yok; ≤3 arama |
 | **Gölge defter bekçisi** | zamanlanmış görev | işlem günü 08:23 | normal günde tek kısa okuma |
 | **Teyit Denetçisi** | kurulda alt ajan | haftada 1 | 1 ajan |
 | **Kırmızı Takım** | kurulda TEK alt ajan | haftada 1 | önceki 5–10 ajan yerine 1 |

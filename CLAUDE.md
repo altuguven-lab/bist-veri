@@ -10,6 +10,7 @@ BIST araştırma ve alarm sistemi. Sahibi Altuğ. Dil Türkçe. Gözlem amaçlı
 | Öğle ara brifingi | `gorevler/ogle_brifingi.md` |
 | Haftalık kurul | `gorevler/haftalik_kurul.md` |
 | Gölge defter kararları | `gorevler/golge_defter.md` |
+| MP2 günlük haber kararı (gölge defterin ek adımı) | `gorevler/mp2.md` |
 | Gölge defter bekçisi | `gorevler/golge_defter_bekci.md` |
 | Denetçi, kırmızı takım, kod inceleyici | `roller/` |
 
