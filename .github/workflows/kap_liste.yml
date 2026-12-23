@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - "data/kap_liste/girdi/**"
+      - "kap_liste.py"
   workflow_dispatch:
 permissions:
   contents: write
