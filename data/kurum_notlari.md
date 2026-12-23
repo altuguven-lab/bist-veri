@@ -1,6 +1,6 @@
 # Kurum notları (birincil sayfa özeti; salt veri, tavsiye değildir)
 
-Üretim 2026-12-22T21:11 UTC. Kaynak: kurumların kendi sayfaları, GitHub Actions okuması (robots.txt'e uyulur). Yalnız sayfanın tarihi, kurumun kendi kısa özeti ve rakamlı kısa cümleler; not metni kopyalanmaz.
+Üretim 2026-12-23T05:22 UTC. Kaynak: kurumların kendi sayfaları, GitHub Actions okuması (robots.txt'e uyulur). Yalnız sayfanın tarihi, kurumun kendi kısa özeti ve rakamlı kısa cümleler; not metni kopyalanmaz.
 
 ## 2026-12-16 · ING · [Turkey 16 December Monitoring Turkey: Reserve pressures delay monetary easing Read this Article](https://think.ing.com/articles/monitoring-turkey-reserve-pressures-delay-monetary-easing/)
 - sayfa tarihi: 2026-12-16 (json-ld) · okuma 2026-12-18T13:15 UTC
@@ -88,45 +88,5 @@
 - rakam: Following a small dip immediately after the start of the Iran conflict, eurozone growth numbers held remarkably well.
 - rakam: Market positioning for a terminal ECB rate of 3% or higher looks overblown, in our view.
 - rakam: Our base case is still for growth to hold up, but the rate implications of a broader slowdown would be significant.
-
-## 2026-12-15 · ING · [Hungary 15 December National Bank of Hungary review: The central bank votes off the drama We're back to a hawkish tone from the National Bank of Hunga](https://think.ing.com/articles/national-bank-of-hungary-review-the-central-bank-votes-the-drama-off/)
-- sayfa tarihi: 2026-12-15 (json-ld) · okuma 2026-12-18T15:59 UTC
-- kurumun özeti: We're back to a hawkish tone from the National Bank of Hungary in December
-- rakam: Only an on-hold decision was on the table, while the central bank's communication and updated forecasts signalled a hawkish shift
-- rakam: The National Bank of Hungary kept the base rate unchanged at 5.50% on 15 December, in line with widespread expectations.
-- rakam: This marked the fourth consecutive meeting with rates on hold.
-- rakam: We forecast inflation staying below 2.5% in the first quarter of next year, before rising towards 3.5% around mid-year.
-
-## 2026-12-15 · ING · [FX Sweden 15 December Riksbank can still look through inflation undershoots Krona depreciation remains a hawkish argument](https://think.ing.com/articles/riksbank-can-still-look-through-inflation-undershoots/)
-- sayfa tarihi: 2026-12-15 (json-ld) · okuma 2026-12-18T15:59 UTC
-- kurumun özeti: Krona depreciation remains a hawkish argument
-- rakam: We expect the door to remain open for at least one more hike
-- rakam: The Riksbank is highly likely to keep rates at 2.00% on 16 December.
-- rakam: Following October’s sharp decline in CPIF inflation to 1.1% and the ex-energy measure to 0.1% year-on-year, headline inflation rebounded to 1.9% in November, in line with consensus.
-- rakam: The ex-energy measure, however, still undershot expectations at 0.2%.
-
-## 2026-12-15 · ING · [FX Rates 15 December December ECB cheat sheet: FX concerns (re-)enter the room We look at four scenarios for the December ECB meeting](https://think.ing.com/articles/december-ecb-cheat-sheet-fx-concerns-re-enter-the-room/)
-- sayfa tarihi: 2026-12-15 (json-ld) · okuma 2026-12-18T15:59 UTC
-- kurumun özeti: We look at four scenarios for the December ECB meeting
-- rakam: A fully telegraphed 25bp hike on 17 December won’t come with a dovish pivot, in our view.
-- rakam: The timing of the near-guaranteed 25bp ECB rate hike on 17 December is unusual on several counts.
-- rakam: Headline inflation slowed to 3.7% in November and, more importantly, core inflation fell to 2.4%.
-- rakam: We expect nothing more than marginal downward revisions in inflation projections, insufficient to prompt markets to price out the additional hike currently expected in 2027.
-
-## 2026-12-15 · ING · [FX 15 December FX Daily: Relentless dollar strength The dollar had another strong session to start the week, with activity currencies hit by a flatten](https://think.ing.com/articles/fx-daily-relentless-dollar-strength/)
-- sayfa tarihi: 2026-12-15 (json-ld) · okuma 2026-12-18T15:59 UTC
-- kurumun özeti: The dollar had another strong session to start the week, with activity currencies hit by a flattening yield curve and shaky risk sentiment
-- rakam: Consensus expects headline prices to fall 0.1% MoM, with core PPI rising 0.2%.
-- rakam: The absence of second-round effects from the Iran war also questions the need for further tightening in 2027, even if a rate hike looks likely this week.
-- rakam: Private sector regular pay growth stands at just 3%.
-- rakam: Adjusting for compositional effects and another data collection error puts the true figure closer to 3.5%, broadly consistent with the BoE’s 2% inflation target over the medium term.
-
-## 2026-12-15 · ING · [Rates Spark 15 December Rates Spark: The end of year is nigh Sentiment remains fickle and year-end dynamics can add strain](https://think.ing.com/articles/rates-spark-the-end-of-year-is-nigh/)
-- sayfa tarihi: 2026-12-15 (json-ld) · okuma 2026-12-18T15:59 UTC
-- kurumun özeti: Sentiment remains fickle and year-end dynamics can add strain
-- rakam: With energy prices lower, bonds could be an attractive hedge against turbulence
-- rakam: Lower energy prices should remove some inflation fears, making bonds a less risky option
-- rakam: Luckily, we seem to be ending the year with lower energy prices, which should remove some of the inflation fears.
-- rakam: The unemployment rate is expected to remain steady at 4.6% and earnings growth should ease slightly.
 
 Gözlem amaçlıdır, tavsiye değildir.

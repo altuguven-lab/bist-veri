@@ -56,16 +56,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | 2026-12-17 | SAHOL | İş Yatırım (A) | 172.0 | AL | ASAGI (181.0 → -5.0%) | ✅ (toplayıcı) |
 | 2026-12-16 | TOASO | HSBC (-) | 450.0 | AL | YUKARI (380.0 → 18.4%) | ✅ (toplayıcı) |
 | 2026-12-16 | THYAO | Gedik Yatırım (B) | 483.0 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
-| 2026-12-15 | MGROS | İş Yatırım (A) | 957.2 | AL | ASAGI (1057.19 → -9.5%) | ✅ (toplayıcı) |
-| 2026-12-15 | BIMAS | İş Yatırım (A) | 594.6 | AL | YUKARI (492.38 → 20.8%) | ✅ (toplayıcı) |
-| 2026-12-15 | FROTO | Deniz Yatırım (B) | 102.93 | TUT | AYNI | ✅ (toplayıcı) |
-| 2026-12-15 | GARAN | Gedik Yatırım (B) | 192.98 | Endeks Üstü Getiri | YUKARI (191.74 → 0.6%) | ✅ (toplayıcı) |
-| 2026-12-15 | ISCTR | Gedik Yatırım (B) | 15.93 | Endeks Üstü Getiri | ASAGI (18.84 → -15.4%) | ✅ (toplayıcı) |
-| 2026-12-15 | YKBNK | Gedik Yatırım (B) | 47.43 | Endeks Üstü Getiri | ASAGI (50.38 → -5.9%) | ✅ (toplayıcı) |
-| 2026-12-15 | VAKBN | Gedik Yatırım (B) | 41.7 | Endeks Üstü Getiri | ASAGI (44.82 → -7.0%) | ✅ (toplayıcı) |
-| 2026-12-15 | HALKB | Gedik Yatırım (B) | 45.7 | Endekse Paralel Getiri | YENI_KAYIT | ✅ (toplayıcı) |
-| 2026-12-15 | AKBNK | Gedik Yatırım (B) | 85.23 | Endeks Üstü Getiri | ASAGI (96.23 → -11.4%) | ✅ (toplayıcı) |
-| 2026-12-15 | TOASO | Deniz Yatırım (B) | 400.0 | AL | AYNI | ✅ (toplayıcı) |
 
 ## Diğer BIST100 hedef/tavsiye (son 7 gün)
 
@@ -104,6 +94,8 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-23 [Günlük Açığa Satış Bilgileri 23/12/2026](https://arastirma.isyatirim.com.tr/2026/12/23/gunluk-aciga-satis-bilgileri-23-12-2026/) (diger)
+- 2026-12-22 [Uluslararası Piyasalar Kapanış Raporu – 22.12.2026](https://arastirma.isyatirim.com.tr/2026/12/23/uluslararasi-piyasalar-kapanis-raporu-22-12-2026/) (diger)
 - 2026-12-22 [İş Varant Raporu: İş Varant 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/is-varant-raporu-is-varant-22-12-2026/) (diger)
 - 2026-12-22 [ELÜS Günlük Bülteni 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/elus-gunluk-bulteni-22-12-2026/) (diger)
 - 2026-12-22 [FX Teknik Analiz Raporu 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/fx-teknik-analiz-raporu-22-12-2026/) (diger)
@@ -114,16 +106,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-22 [Günlük Yabancı Oranları 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/gunluk-yabanci-oranlari-22-12-2026/) (diger)
 - 2026-12-22 [Teknik Bülten 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/teknik-bulten-22-12-2026/) (diger)
 - 2026-12-22 [Günlük Açığa Satış Bilgileri 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/gunluk-aciga-satis-bilgileri-22-12-2026/) (diger)
-- 2026-12-21 [Uluslararası Piyasalar Kapanış Raporu – 21.12.2026](https://arastirma.isyatirim.com.tr/2026/12/22/uluslararasi-piyasalar-kapanis-raporu-21-12-2026/) (diger)
-- 2026-12-21 [İş Varant Raporu: İş Varant 21/12/2026](https://arastirma.isyatirim.com.tr/2026/12/21/is-varant-raporu-is-varant-21-12-2026/) (diger)
-- 2026-12-21 [FX Teknik Analiz Raporu 21/12/2026](https://arastirma.isyatirim.com.tr/2026/12/21/fx-teknik-analiz-raporu-21-12-2026/) (diger)
-- 2026-12-21 [ELÜS Günlük Bülteni 21/12/2026](https://arastirma.isyatirim.com.tr/2026/12/21/elus-gunluk-bulteni-21-12-2026/) (diger)
-- 2026-12-21 [İş Varant | İtfalar 21.12.2026](https://arastirma.isyatirim.com.tr/2026/12/21/is-varant-itfalar-21-12-2026/) (diger)
-- 2026-12-21 [Piyasalarda Bugün 21/12/2026](https://arastirma.isyatirim.com.tr/2026/12/21/piyasalarda-bugun-21-12-2026/) (diger)
-- 2026-12-21 [Sermaye Artırımları/Azaltımları ve Temettü Ödemeleri 21/12/2026](https://arastirma.isyatirim.com.tr/2026/12/21/sermaye-artirimlari-azaltimlari-ve-temettu-odemeleri-21-12-2026/) (diger)
-- 2026-12-21 [Pay Geri Alımları 21/12/2026](https://arastirma.isyatirim.com.tr/2026/12/21/pay-geri-alimlari-21-12-2026/) (diger)
-- 2026-12-21 [Teknik Bülten 21/12/2026](https://arastirma.isyatirim.com.tr/2026/12/21/teknik-bulten-21-12-2026/) (diger)
-- 2026-12-21 [Günlük Açığa Satış Bilgileri 21/12/2026](https://arastirma.isyatirim.com.tr/2026/12/21/gunluk-aciga-satis-bilgileri-21-12-2026/) (diger)
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
