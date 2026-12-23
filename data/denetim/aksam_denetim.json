@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2026-12-22T21:43:04.222779+00:00",
- "uretim_tr": "2026-12-23 00:43",
+ "uretim_utc": "2026-12-23T11:41:14.348081+00:00",
+ "uretim_tr": "2026-12-23 14:41",
  "denetlenen_gun": "2026-12-22",
  "not": "Yalniz okur. Salt veri, tavsiye degildir.",
  "calisma_sayisi": 189,
@@ -713,8 +713,8 @@
  },
  "portfoy": {
   "son_guncelleme_utc": "2026-08-26T06:50:00.787081+00:00",
-  "yas_gun": 118,
-  "uyari": "7 gunden eski"
+  "yas_gun": 119,
+  "uyari": null
  },
  "hazirlik": {
   "bayat_ya_da_yok": [
@@ -722,7 +722,7 @@
     "dosya": "data/kap_pdf_ozet.json",
     "ad": "KAP PDF ozetleri",
     "uretim_tr": "2026-12-17 12:57",
-    "yas_saat": 131.8,
+    "yas_saat": 145.7,
     "izin_saat": 74,
     "durum": "BAYAT"
    }
@@ -730,8 +730,16 @@
   "acik_celiskiler": [],
   "erisilemeyen": [
    {
+    "kaynak": "arastirma/hedeffiyat",
+    "neden": "ROBOTS hedeffiyat.com.tr OKUNAMADI: URLError: <urlopen error timed out> - istek atilmadi"
+   },
+   {
     "kaynak": "arastirma/haber",
     "neden": "ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi"
+   },
+   {
+    "kaynak": "arastirma/kurum_yayin_sayfalari",
+    "neden": "BOS"
    },
    {
     "kaynak": "arastirma/kuresel_gorunum",
@@ -868,26 +876,6 @@
     "kapanis_tarihi": "2026-12-22",
     "oran": 2.33,
     "link": "https://hedeffiyat.com.tr/hedef-fiyat/haci-%C3%B6mer-sabanci-holding-a%C5%9F-hedef-fiyat-2026-12316"
-   },
-   {
-    "sembol": "MGROS",
-    "kurum": "İş Yatırım",
-    "tarih": "2026-12-15",
-    "hedef_tl": 957.2,
-    "kapanis": 403.0,
-    "kapanis_tarihi": "2026-12-22",
-    "oran": 2.38,
-    "link": "https://hedeffiyat.com.tr/hedef-fiyat/migros-ticaret-a%C5%9F-hedef-fiyat-2026-12289"
-   },
-   {
-    "sembol": "SOKM",
-    "kurum": "İş Yatırım",
-    "tarih": "2026-12-15",
-    "hedef_tl": 95.9,
-    "kapanis": 34.4,
-    "kapanis_tarihi": "2026-12-22",
-    "oran": 2.79,
-    "link": "https://hedeffiyat.com.tr/hedef-fiyat/sok-marketler-ticaret-hedef-fiyat-2026-12288"
    }
   ],
   "bilanco_son_tarihi_gecmis": []

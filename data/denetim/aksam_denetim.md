@@ -1,4 +1,4 @@
-# Akşam denetimi — 2026-12-22 (üretim 2026-12-23 00:43 TR)
+# Akşam denetimi — 2026-12-22 (üretim 2026-12-23 14:41 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
@@ -17,12 +17,13 @@ Bilgi: schedule / workflow_run çalışmaları: Aday tablosu (schedule) 1, Aksam
 - Köprü commit'leri (Cloudflare tek köprü; Pipedream 08.12'den beri kapalı): TV sinyal CF 26 commit / 102 kayıt, Piyasa günlük CF 1
 - GUNLUK_OZET kapsaması: {'durum': 'TAM', 'beklenen': 32, 'gelen': 32, 'eksik': [], 'ana_surum': 'v163.2', 'denetim_tr': '22.12 18:31'}
 - Alarm sayımı (aylık arşiv, eventId tekil): 70 (GUNLUK_OZET hariç), ACIL_CIK 1, EKLEME_ADAYI 1, IC_STOP 11, P2_DIP_DONUS 2, P3_HACIM_BEKLE 12, P3_RADAR 3, P4_HAZIRLIK 12, SEKTOR_ROTASYONU 27, TASIMA 1
-- Portföy kaydı: son güncelleme 2026-08-26T06:50:00.787081+00:00 (118 gün) ⚠ 7 günden eski
 
 ## (d) Veri tazeliği ve tutarlılık (brifing_on_kontrol.py, akşam)
 
 - Bayat/yok: KAP PDF ozetleri (son 2026-12-17 12:57)
+- Erişilemeyen: arastirma/hedeffiyat: ROBOTS hedeffiyat.com.tr OKUNAMADI: URLError: <urlopen error timed out> - istek atilmadi
 - Erişilemeyen: arastirma/haber: ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi
+- Erişilemeyen: arastirma/kurum_yayin_sayfalari: BOS
 - Erişilemeyen: arastirma/kuresel_gorunum: ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi
 - Hedef/fiyat oranı tuhaf: MGROS Tacirler Yatırım 2026-12-22 (oran 2.23)
 - Hedef/fiyat oranı tuhaf: SAHOL Tacirler Yatırım 2026-12-22 (oran 2.37)
@@ -37,7 +38,5 @@ Bilgi: schedule / workflow_run çalışmaları: Aday tablosu (schedule) 1, Aksam
 - Hedef/fiyat oranı tuhaf: LILAK İş Yatırım 2026-12-17 (oran 2.42)
 - Hedef/fiyat oranı tuhaf: HTTBT İş Yatırım 2026-12-17 (oran 2.34)
 - Hedef/fiyat oranı tuhaf: SAHOL İş Yatırım 2026-12-17 (oran 2.33)
-- Hedef/fiyat oranı tuhaf: MGROS İş Yatırım 2026-12-15 (oran 2.38)
-- Hedef/fiyat oranı tuhaf: SOKM İş Yatırım 2026-12-15 (oran 2.79)
 
 Gözlem amaçlıdır, tavsiye değildir.
