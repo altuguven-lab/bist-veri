@@ -10,6 +10,12 @@ Aday listesi KANIT YOK. İlk hafta performans hükmü değildir: 10 günlük ç�
 2. **Pasif ikiz:** her gün defterin önceki kapanıştaki hisse payı kadar BIST 100 eşit ağırlık + kalanı aynı nakit faizi (maliyetsiz). Defter − ikiz = seçimin katkısı; düşük düşüş ve faiz getirisi bu kıyasla ayrıştırılır.
 3. **Kayıt:** her AL kaydında karar fiyatı, açılış, boşluk, dolum, hedef ve gerçekleşen tutar, komisyon ve kayma (TL); her SAT kaydında kayma (TL). Seçim, büyüklük, giriş ve çıkış kuralları değişmedi.
 
+## Kıyas aracı — 23.12.2026, paket196 (kural ve sürüm DEĞİŞMEDİ)
+
+1. **Tek motor:** CLAUDE satırları `golge_defter_kiyas.py` ile KURAL defterinin kendi motorundan geçirilir; elle hesap yapılmaz. Girdi, "Kararlar" sayfasının okunmuş hâlidir; depoya kayıt yazılmaz.
+2. **Sessiz gün:** aday kaydı TAMAM olup d+1 09:40'a kadar satır yazılmayan gün KARAR_YOK diye raporlanır ve geriye doldurulmaz. 21.12.2026 böyle bir gündür: CLAUDE defterinin ilk kararı 22.12, ilk girişi 23.12 açılışıdır.
+3. **Bilgi satırı:** pasif ikiz önceki kapanışın hisse payını kullandığından giriş gününün açılış–kapanış hareketini görmez. Araç, her işlemin yanına aynı açılıştan başlayan aynı tutarda BIST 100 eşit ağırlık sepetini de koyar. Sürüm 1.2'nin resmî ölçüsü değişmez.
+
 ## Sürüm 1.1 — yalnız hesap düzeltmesi (21.12.2026, paket193; ilk işlemden önce)
 
 Geri test (21.12) boş nakdin faizsiz sayıldığını gösterdi; gerçekte nakit repo ya da para piyasası fonunda değerlenir. İki ekleme, ikisi de seçim, büyüklük, giriş ve çıkış kurallarını DEĞİŞTİRMEZ:
