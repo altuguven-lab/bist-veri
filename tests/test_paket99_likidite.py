@@ -47,7 +47,7 @@ def test_fred_csv():
 def test_fed_net_birimler():
     i = pd.to_datetime(["2026-11-25"])
     w = pd.Series([6_500_000.0], index=i)        # milyon -> 6500 milyar
-    t = pd.Series([800.0], index=i)
+    t = pd.Series([800_000.0], index=i)          # paket199: WTREGEN de milyon -> 800 milyar
     r = pd.Series([100.0], index=i)
     assert lp.fed_net(w, t, r).iloc[0] == 5600.0
 

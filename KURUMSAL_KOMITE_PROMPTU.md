@@ -73,6 +73,8 @@ Kapsama ve köprü, kurum taraması 18:40, kapanış ve kur, sabahki teyitsizler
 2. **Model riski:** H14 resmi bakışı (`data/h14/ara_bakis.json`), karne ve plasebo, gölge izlemeler (H6, H10c), envanterde durum değişikliği.
 3. **Risk:** açık pozisyonlar varsa `RISK_KURALLARI.md` uyumu, konsantrasyon (sektör, banka+holding ≤ %40), korelasyon, stres senaryoları (aşağıda).
 4. **Makro:** haftanın verileri, yabancı akımı (EVDS), reel faiz, CDS, rezervler; gelecek haftanın takvimi (`data/takvim.json` güncellenir).
+   - **Likidite, dört sütun (paket199):** `data/likidite/dort_sutun.md` okunur (fonlama, kredi, bilanço kapasitesi, piyasa likiditesi). Her sütun için tek satır: yönü ne, **nedeni ne** (tarihli kaynakla; bulunamazsa "neden belirsiz"), hangi koşul bunu değiştirir. Bir karşı görüş verilir. Likidite artışı tek başına olumlu sayılmaz: ekonomi iyileştiği için mi, merkez bankası stresi söndürdüğü için mi arttığı ayrılır.
+   - Bu bölüm bağlamdır: L1 ileri hükmü (`data/likidite/sonuc.md`) GEÇTİ olmadan hisse oranını, aday listesini ya da alarmları değiştirmez.
 5. **Kurum ve uyum:** SPK bülteni, MKK/KAP kümeleri, MSCI gelişmeleri.
 6. **Kullanılabilirlik raporu** (İcra Trader'ı).
 7. **Şeytanın Avukatı** kapanış itirazları.

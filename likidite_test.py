@@ -25,6 +25,7 @@ import likidite_pano as lp
 import portfoy_kiyas as pk
 
 ON_KAYIT = "ON_KAYIT_LIKIDITE.md"
+EK1 = "ON_KAYIT_LIKIDITE_EK1.md"           # paket199: WTREGEN birim duzeltmesi
 CIKTI = "data/likidite"
 TARIHSEL_BAS = "2016-07-01"
 CARPAN_SIKI = 0.5
@@ -216,6 +217,32 @@ def tarihsel_rejim(anahtar):
     return df, hatalar
 
 
+def ek1_kosusu(xu, takvim, gf, hedef, anahtar, donem, kayit):
+    """EK1: ayni kural ve ayni donem, duzeltilmis birim. Eski hatali birim AYNI gunku veriyle de kosulur ki fark yalniz birimden okunsun.
+    Ilk 'tarihsel' sonuc ve rejim_kayit satirlari DEGISMEZ."""
+    ham, hatalar = lp.veri_topla(anahtar)
+    if "FED_NET" not in ham or "FED_NET_HATALI" not in ham:
+        return {"durum": "VERI_YOK", "not": "FRED cekilemedi; sonraki kosuda yeniden denenir. " + "; ".join(hatalar)}
+    cum = lp.cumalar(lp.VERI_BAS, lp.son_cuma(dt.date.today()))
+    yeni = lp.haftalik_tablo(ham, cum)
+    eski = lp.haftalik_tablo(dict(ham, FED_NET=ham["FED_NET_HATALI"]), cum)
+    out = {}
+    for ad, df in (("yeni", yeni), ("eski", eski)):
+        h = df["rejim"][df["z_bilesik"].notna()]
+        out[ad] = degerlendir(xu, takvim, gf, hedef, h, donem[0], donem[1], np.random.default_rng(TOHUM))
+    s = out["yeni"]
+    s["ayni_veri_hatali_birim"] = {k: out["eski"][k] for k in ("L1", "fark", "plasebo_p", "siki_gun", "hukum")}
+    ortak = yeni["z_bilesik"].notna() & eski["z_bilesik"].notna()
+    s["rejimi_degisen_hafta"] = [int((yeni["rejim"] != eski["rejim"])[ortak].sum()), int(ortak.sum())]
+    s["ileri_kayit_kiyasi"] = [{"hafta": k["hafta"], "kayitli": k["rejim"], "duzeltilmis": str(yeni["rejim"].get(pd.Timestamp(k["hafta"]), "YOK")),
+                                "duzeltilmis_z": round(float(yeni["z_bilesik"].get(pd.Timestamp(k["hafta"]), np.nan)), 2)}
+                               for k in kayit if k["hafta"] < "2026-12-23"]
+    s["veri_hatalari"] = hatalar
+    s["fed_bilgi"] = rejim_getiri(xu, gf, pd.Series(np.where(yeni["z_KU_FED_NET_LIKIDITE"] <= -lp.ESIK, "SIKI", np.where(
+        yeni["z_KU_FED_NET_LIKIDITE"] >= lp.ESIK, "GEVSEK", "NOTR")), index=yeni.index)[yeni["z_KU_FED_NET_LIKIDITE"].notna()])
+    return s
+
+
 def tekil_bilesen_bilgi(xu, gf, df):
     """Bilgi (hukum vermez; defterde deneme sayilir): her bilesenin tek basina z <= -0,5 haftalarindaki 20 g fazla getiri."""
     out = {}
@@ -228,7 +255,7 @@ def tekil_bilesen_bilgi(xu, gf, df):
 
 def md(s):
     t = ["# Likidite rejimi x P1 (L1)", "", f"Uretim {s['uretim_utc']} UTC | on kayit sha `{s['on_kayit_sha'][:16]}`. Salt olcum, tavsiye degildir.", ""]
-    for ad in ("tarihsel", "ileri"):
+    for ad in ("tarihsel", "tarihsel_ek1", "ileri"):
         x = s.get(ad)
         if not x:
             continue
@@ -240,6 +267,11 @@ def md(s):
         for k in ("P1", "L1"):
             o = x[k]
             t.append(f"| {k} | {o['yillik_getiri_pct']} | {o['sharpe_nakit_ustu']} | {o['azami_dusus_pct']} | {o['cvar5_gunluk_pct']} |")
+        if ad == "tarihsel" and s.get("tarihsel_ek1"):
+            t += ["", "**Not (EK1):** Bu ilk sonuc, Fed net likidite bileseninde hatali birimle (WTREGEN milyon yerine milyar) uretildi. Degistirilmedi; duzeltilmis kosu asagida."]
+        if x.get("ayni_veri_hatali_birim"):
+            t += ["", f"- Ayni gunun verisi, eski hatali birim: {x['ayni_veri_hatali_birim']}", f"- Rejimi degisen hafta: {x['rejimi_degisen_hafta'][0]} / {x['rejimi_degisen_hafta'][1]}",
+                  f"- Ileri donemde hatali birimle kaydedilen haftalar: {x['ileri_kayit_kiyasi']}", f"- Fed net likidite tek basina (bilgi): {x['fed_bilgi']}"]
         t += ["", f"- Fark L1−P1: {x['fark']}", f"- Kontrol (fiyat trendi, ayni SIKI orani) farki: {x['kontrol_fiyat_trendi']}",
               f"- Plasebo p (dairesel kaydirma, {PLASEBO_SIM}): {x['plasebo_p']} | SIKI gun: {x['siki_gun']} | SIKI hafta orani: {x['siki_hafta_orani']}",
               f"- Gunluk fark, yillik %, blok bootstrap %95 GA: {x['gunluk_fark_yillik_ci95_pct']}",
@@ -277,6 +309,13 @@ def main():
         s["tekil_bilgi"] = tekil_bilesen_bilgi(xu, gf, df)
     bas = kayit_tarihi()
     kayit = json.load(open(os.path.join(CIKTI, "rejim_kayit.json"), encoding="utf-8")) if os.path.exists(os.path.join(CIKTI, "rejim_kayit.json")) else []
+    if eski.get("tarihsel_ek1") and not eski["tarihsel_ek1"].get("durum"):
+        s["tarihsel_ek1"] = eski["tarihsel_ek1"]                                        # bir kez
+    elif onayli(EK1):
+        try:
+            s["tarihsel_ek1"] = ek1_kosusu(xu, takvim, gf, hedef, anahtar, s["tarihsel"]["donem"], kayit)
+        except Exception as e:                                                         # noqa: BLE001
+            s["tarihsel_ek1"] = {"durum": "HATA", "not": type(e).__name__}
     if not bas:
         s["ileri"] = {"durum": "BASLAMADI", "not": "Onay commit'i bulunamadi (fetch-depth 0?)."}
     else:
@@ -302,6 +341,8 @@ def main():
     open(os.path.join(CIKTI, "sonuc.md"), "w", encoding="utf-8").write(md(s))
     hk = {"L1_tarihsel": s["tarihsel"].get("hukum", s["tarihsel"].get("durum"))}
     hk.update({f"tekil_{k}": "BILGI" for k in (s.get("tekil_bilgi") or {})})       # kural 10: tekil bilesenler de deneme sayilir
+    if (s.get("tarihsel_ek1") or {}).get("hukum"):
+        hk["L1_tarihsel_EK1"] = s["tarihsel_ek1"]["hukum"]
     if s["ileri"].get("hukum"):
         hk["L1_ileri"] = s["ileri"]["hukum"]
     from arastirma_defteri import deneme_ekle, evren_bilgisi                      # 10.12 paket110: yalniz ekleme (kayit butunlugu)

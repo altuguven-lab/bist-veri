@@ -54,7 +54,10 @@ BILESENLER = [
 # negatif deger TCMB'nin fazla TL'yi cektigini gosterir; yon, rezerv hareketine ve sterilizasyona gore degisir.
 BILGI_SERILERI = {"TP.APIFON3": "TCMB net fonlama (bin TL)", "TP.APIFON2.TOP": "Sterilizasyon (bin TL)",
                   "TP.PPIBSM": "Bankalar serbest mevduati (bin TL)", "TP.HPBITABLO1.11": "M2 (bin TL)"}
-FRED = {"WALCL": 1e-3, "WTREGEN": 1.0, "RRPONTSYD": 1.0}     # WALCL milyon USD -> milyar; digerleri milyar USD
+# paket199 (EK1): WTREGEN FRED'de MILYON USD'dir (sayfa: "Millions of U.S. Dollars"); 23.12'ye kadar milyar sayiliyordu.
+FRED = {"WALCL": 1e-3, "WTREGEN": 1e-3, "RRPONTSYD": 1.0}    # milyar USD'ye cevrim: WALCL ve WTREGEN milyon, RRPONTSYD milyar
+FRED_HATALI = {"WALCL": 1e-3, "WTREGEN": 1.0, "RRPONTSYD": 1.0}   # yalniz EK1 kiyasi icin (eski, hatali birim)
+FRED_ARALIK = {"WALCL": (2000, 12000), "WTREGEN": (0, 3000), "RRPONTSYD": (0, 4000)}   # milyar USD; son deger disindaysa seri kullanilmaz
 FRED_URL = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={seri}"
 
 
@@ -94,11 +97,21 @@ def yahoo_seri(kod):
     return s
 
 
-def fed_net(walcl, tga, rrp):
+def birim_denetle(f):
+    """paket199: milyar USD'ye cevrilen son deger makul aralikta degilse ValueError (birim degisikligi sessizce gecmesin)."""
+    for k, s in f.items():
+        son = float(s.iloc[-1]) * FRED[k]
+        alt, ust = FRED_ARALIK[k]
+        if not alt <= son <= ust:
+            raise ValueError(f"BIRIM_SUPHELI {k}: {son:.0f} milyar USD")
+
+
+def fed_net(walcl, tga, rrp, birim=None):
     """Haftalik (WALCL Carsamba) net likidite, milyar USD. TGA ve RRP o tarihteki son degerle hizalanir."""
-    w = walcl * FRED["WALCL"]
-    t = tga.reindex(w.index, method="ffill")
-    r = rrp.reindex(w.index, method="ffill").fillna(0.0)        # RRP 2013 oncesi pratikte sifir
+    b = birim or FRED
+    w = walcl * b["WALCL"]
+    t = tga.reindex(w.index, method="ffill") * b["WTREGEN"]
+    r = rrp.reindex(w.index, method="ffill").fillna(0.0) * b["RRPONTSYD"]        # RRP 2013 oncesi pratikte sifir
     return (w - t - r).dropna()
 
 
@@ -193,9 +206,11 @@ def veri_topla(anahtar):
             hatalar.append(f"EVDS {kod}: {type(e).__name__}")
     try:
         f = {k: fred_seri(k) for k in FRED}
+        birim_denetle(f)
         ham["FED_NET"] = fed_net(f["WALCL"], f["WTREGEN"], f["RRPONTSYD"])
+        ham["FED_NET_HATALI"] = fed_net(f["WALCL"], f["WTREGEN"], f["RRPONTSYD"], FRED_HATALI)     # yalniz EK1 kiyasi
     except Exception as e:                                          # noqa: BLE001
-        hatalar.append(f"FRED: {type(e).__name__}")
+        hatalar.append(f"FRED: {e}" if str(e).startswith("BIRIM_SUPHELI") else f"FRED: {type(e).__name__}")
     for b in BILESENLER:
         if b["kaynak"] == "yahoo":
             try:
