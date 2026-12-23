@@ -1,0 +1,138 @@
+{
+ "uretim_utc": "2026-12-23T11:45",
+ "sutunlar": {
+  "FONLAMA": {
+   "ad": "Fonlama",
+   "gostergeler": [
+    {
+     "ad": "TCMB ortalama fonlama maliyeti (%)",
+     "grup": "TR",
+     "seri": "TP.APIFON4",
+     "son": 39.0,
+     "tarih": "2026-12-22",
+     "degisim_4h": 0.77,
+     "z": -0.3,
+     "yon": "YATAY"
+    },
+    {
+     "ad": "TL mevduat faizi, 3 aya kadar (%)",
+     "grup": "TR",
+     "seri": "TP.TRY.MT02",
+     "son": 44.04,
+     "tarih": "2026-12-11",
+     "degisim_4h": 2.07,
+     "z": -0.55,
+     "yon": "SIKISIYOR"
+    },
+    {
+     "ad": "Chicago Fed NFCI, risk alt endeksi",
+     "grup": "ABD",
+     "seri": "NFCIRISK",
+     "son": -0.472,
+     "tarih": "2026-12-11",
+     "degisim_4h": 0.01,
+     "z": -0.3,
+     "yon": "YATAY"
+    }
+   ],
+   "yon_TR": "YATAY",
+   "yon_ABD": "YATAY"
+  },
+  "KREDI": {
+   "ad": "Kredi",
+   "gostergeler": [
+    {
+     "ad": "Kredi stoku, son 13 hafta artisi (%)",
+     "grup": "TR",
+     "seri": "TP.HPBITABLO6.1",
+     "son": 5.68,
+     "tarih": "2026-12-11",
+     "degisim_4h": -0.085,
+     "z": -0.08,
+     "yon": "YATAY"
+    },
+    {
+     "ad": "TL ticari kredi faizi (%)",
+     "grup": "TR",
+     "seri": "TP.KTF17",
+     "son": 51.38,
+     "tarih": "2026-12-11",
+     "degisim_4h": 2.39,
+     "z": -0.69,
+     "yon": "SIKISIYOR"
+    },
+    {
+     "ad": "Chicago Fed NFCI, kredi alt endeksi",
+     "grup": "ABD",
+     "seri": "NFCICREDIT",
+     "son": 0.008,
+     "tarih": "2026-12-11",
+     "degisim_4h": 0.001,
+     "z": -0.05,
+     "yon": "YATAY"
+    }
+   ],
+   "yon_TR": "YATAY",
+   "yon_ABD": "YATAY"
+  },
+  "BILANCO_KAPASITESI": {
+   "ad": "Bilanço kapasitesi (dolaylı)",
+   "gostergeler": [
+    {
+     "ad": "Bankalar serbest mevduati (bin TL, 13 hafta %)",
+     "grup": "TR",
+     "seri": "TP.PPIBSM",
+     "son": 25.435,
+     "tarih": "2026-12-23",
+     "degisim_4h": 4.843,
+     "z": 0.1,
+     "yon": "YATAY"
+    },
+    {
+     "ad": "Chicago Fed NFCI, kaldirac alt endeksi",
+     "grup": "ABD",
+     "seri": "NFCILEVERAGE",
+     "son": -0.023,
+     "tarih": "2026-12-11",
+     "degisim_4h": -0.082,
+     "z": 0.72,
+     "yon": "GEVSIYOR"
+    }
+   ],
+   "yon_TR": "YATAY",
+   "yon_ABD": "GEVSIYOR"
+  },
+  "PIYASA_LIKIDITESI": {
+   "ad": "Piyasa likiditesi",
+   "gostergeler": [
+    {
+     "ad": "BIST 100 fiyat etkisi (Amihud, 100 mn TL islem basina %)",
+     "grup": "TR",
+     "seri": "depo arsivi",
+     "z": null,
+     "yon": "GEVSIYOR",
+     "son": 0.664,
+     "onceki": 0.82,
+     "oran": 0.81,
+     "tarih": "2026-12-22",
+     "hisse": 100,
+     "gunluk_medyan_hacim_mn": 176
+    },
+    {
+     "ad": "VIX",
+     "grup": "ABD",
+     "seri": "^VIX",
+     "son": 17.31,
+     "tarih": "2026-12-23",
+     "degisim_4h": -6.5,
+     "z": 1.22,
+     "yon": "GEVSIYOR"
+    }
+   ],
+   "yon_TR": "GEVSIYOR",
+   "yon_ABD": "GEVSIYOR"
+  }
+ },
+ "hatalar": [],
+ "not": "Betimleme; getiri testi yapilmadi. Portfoy, aday listesi ya da alarm karari icin kullanilmaz."
+}
