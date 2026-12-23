@@ -235,7 +235,7 @@ def main():
     z = zaman(pf.get("son_guncelleme_utc") or "")
     sonuc["portfoy"] = {"son_guncelleme_utc": pf.get("son_guncelleme_utc"),
                         "yas_gun": (SIMDI - z).days if z else None,
-                        "uyari": "7 gunden eski" if z and (SIMDI - z).days > 7 else None}
+                        "uyari": None}    # 23.12 (paket197): uyari uretilmez
 
     # 6. Hazirlik ozeti
     sonuc["hazirlik"] = {"bayat_ya_da_yok": [t for t in hz.get("tazelik") or [] if t.get("durum") in ("BAYAT", "YOK", "ZAMAN_ALANI_YOK")],
@@ -274,8 +274,8 @@ def md(s):
     a = s.get("alarm_sayimi")
     L.append(f"- Alarm sayımı (aylık arşiv, eventId tekil): {a['toplam']} (GUNLUK_OZET hariç), " + ", ".join(f"{t} {n}" for t, n in sorted(a["sinyal"].items()))
              if a else "- Alarm sayımı: hazırlık dosyasında bu gün yok")
-    p = s["portfoy"]
-    L += [f"- Portföy kaydı: son güncelleme {p['son_guncelleme_utc']} ({p['yas_gun']} gün)" + (" ⚠ 7 günden eski" if p.get("uyari") else ""), "",
+    # 23.12.2026 (paket197): portfoy kaydi satiri kaldirildi; Altug yeniden isteyene kadar gercek pozisyon takip edilmez.
+    L += ["",
           "## (d) Veri tazeliği ve tutarlılık (brifing_on_kontrol.py, akşam)", ""]
     h = s["hazirlik"]
     L += [f"- Bayat/yok: {t['ad']} (son {t.get('uretim_tr', '-')})" for t in h["bayat_ya_da_yok"]] or ["- Bayat dosya yok."]
