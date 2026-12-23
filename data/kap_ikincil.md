@@ -1,48 +1,46 @@
 # KAP ikincil baslik takibi (ikincil - KAP'tan teyit edilmeli; tavsiye degildir)
 
-Uretim 2026-12-23 09:43 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 20.
+Uretim 2026-12-23 12:07 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 28.
 
-**Tazelik: TAZE** — en yeni baslik 2026-12-23T12:38 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
+**Tazelik: TAZE** — en yeni baslik 2026-12-23T15:05 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
 
 | Kaynak | robots | Sayfa | Baslik | En yeni | Tazelik |
 |---|---|---|---|---|---|
 | Habertürk KAP haberleri | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
 | Google Haberler - KAP bildirimi | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
 | Google Haberler - KAP özel durum | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
-| CNN Türk Finans KAP haberleri | IZINLI | OK | 19 | 2026-12-23T11:54 | TAZE |
-| Borsatek KAP haberleri | IZINLI | OK | 160 | 2026-12-23T12:38 | TAZE |
-| Rota Borsa sirket haberleri | IZINLI | OK | 16 | 2026-12-23T10:49 | TAZE |
+| CNN Türk Finans KAP haberleri | IZINLI | OK | 19 | 2026-12-23T14:37 | TAZE |
+| Borsatek KAP haberleri | IZINLI | OK | 164 | 2026-12-23T14:58 | TAZE |
+| Rota Borsa sirket haberleri | IZINLI | OK | 19 | 2026-12-23T15:05 | TAZE |
 
 | Izlenen | Onemli | Kodlar | Tarih | Kaynak | Baslik |
 |---|---|---|---|---|---|
 | OTKAR (takip seti) | ● | OTKAR | 2026-12-23T12:38 | Borsatek KAP haberleri | [Otokar, Koç Holding’e 4,8 milyon TL sermaye artırımı için Borsa’ya başvurdu](https://www.borsatek.com/otkar-koc-holding-sermaye-artirimi/) |
 | OTKAR (takip seti) | ● | OTKAR | 2026-12-23T09:10 | Borsatek KAP haberleri | [Otokar’ın 4,8 milyon TL sermaye artırımı SPK tarafından onaylandı](https://www.borsatek.com/otkar-sermaye-artirimi-spk-onay/) |
 | PEKGY (fon krizi) | ● | MIATK, PEKGY | 2026-12-23T00:22 | Rota Borsa sirket haberleri | [SPK’dan Peker GYO (PEKGY) ve Mia Teknoloji’ye (MIATK) ceza kararı](https://rotaborsa.com/spkdan-peker-gyo-pekgy-ve-mia-teknolojiye-miatk-ceza-karari/) |
+| FROTO (takip seti) | ● | FROTO | 2026-12-22T22:48 | Rota Borsa sirket haberleri | [Ford Otomotiv’den (FROTO) Rekabet Kurulu soruşturması hakkında açıklama](https://rotaborsa.com/ford-otomotivden-froto-rekabet-kurulu-sorusturmasi-hakkinda-aciklama/) |
+| FROTO (takip seti) | ● | FROTO | 2026-12-22T22:41 | Borsatek KAP haberleri | [Ford Otomotiv’e Rekabet Kurulu soruşturması açıldı](https://www.borsatek.com/froto-rekabet-kurulu-sorusturma/) |
 | PGSUS (takip seti) | ● | PGSUS | 2026-12-22T20:47 | Rota Borsa sirket haberleri | [Pegasus’tan (PGSUS) geri alım açıklaması](https://rotaborsa.com/pegasustan-pgsus-geri-alim-aciklamasi-5/) |
 | PGSUS (takip seti) | ● | PGSUS | 2026-12-22T20:43 | Borsatek KAP haberleri | [Pegasus, pay geri alım programı kapsamında 50.000 TL nominal değerli pay geri aldı](https://www.borsatek.com/pgsus-pay-geri-alim-22-12-2026/) |
 | ISCTR (takip seti) | ● | ISCTR | 2026-12-22T20:21 | Rota Borsa sirket haberleri | [Türkiye İş Bankası’ndan (ISCTR) geri alım kararı](https://rotaborsa.com/turkiye-is-bankasindan-isctr-geri-alim-karari/) |
+| ISCTR (takip seti) | ● | ISCTR | 2026-12-22T20:18 | Borsatek KAP haberleri | [Türkiye İş Bankası 1 milyar adet payı geri alacak](https://www.borsatek.com/isatr-pay-geri-alim-programi/) |
+| ASTOR (fon krizi) | ● | ASTOR | 2026-12-22T20:13 | Borsatek KAP haberleri | [Astor Enerji, Borsa İstanbul’un endeks başvurusunu reddettiğini duyurdu](https://www.borsatek.com/astor-borsa-endeks-bassvurusu-reddedildi/) |
 | ISCTR (takip seti) | ● | ISCTR | 2026-12-22T20:02 | Borsatek KAP haberleri | [Türkiye İş Bankası pay geri alım programını sonlandırdı](https://www.borsatek.com/isatr-pay-geri-alim-programi-sonlandi/) |
+| ALARK (aday IZLE) | ● | ALARK | 2026-12-22T19:24 | Rota Borsa sirket haberleri | [Alarko Holding’den (ALARK) hisse devri açıklaması](https://rotaborsa.com/alarko-holdingden-alark-hisse-devri-aciklamasi-2/) |
+| TTKOM (takip seti) | ● | TTKOM | 2026-12-22T18:39 | Borsatek KAP haberleri | [Türk Telekom 1,12 milyon adet payını daha geri aldı](https://www.borsatek.com/ttkom-1-12-milyon-pay-geri-alimi/) |
 | TRALT (takip seti) | ● | TRALT | 2026-12-22T18:13 | Rota Borsa sirket haberleri | [Türk Altın İşletmeleri (TRALT) Birleşmiş Milletler Küresel İlkeler Sözleşmesi imzacısı oldu](https://rotaborsa.com/turk-altin-isletmeleri-tralt-birlesmis-milletler-kuresel-ilkeler-sozlesmesi-imzacisi-oldu/) |
 | TRALT (takip seti) | ● | TRALT | 2026-12-22T18:10 | Borsatek KAP haberleri | [TRALT, Birleşmiş Milletler Küresel İlkeler Sözleşmesi’ni imzaladı](https://www.borsatek.com/tralt-bm-kuresel-ilkeler-sozlesmesini-imzaladi/) |
+| TTKOM (takip seti) | ● | TTKOM | 2026-12-21T19:17 | Borsatek KAP haberleri | [Türk Telekom kendi Eurobond’unu geri aldı](https://www.borsatek.com/ttkom-eurobond-geri-satin-alma-7/) |
 | TTKOM (takip seti) | ● | TTKOM | 2026-12-21T19:14 | Borsatek KAP haberleri | [Türk Telekom, pay geri alım programı kapsamında 478 bin adet pay satın aldı](https://www.borsatek.com/ttkom-pay-geri-alim-islemleri-4/) |
 | AYGAZ (model portfoy MP1) | ● | AYGAZ | 2026-12-21T17:00 | Borsatek KAP haberleri | [Aygaz genel kurulda nakit kâr payı dağıtımını onayladı](https://www.borsatek.com/aygaz-nakit-kar-payi-dagitimini-onayladi/) |
 | AYGAZ (model portfoy MP1) | ● | AYGAZ | 2026-12-21T16:31 | Borsatek KAP haberleri | [Aygaz olağanüstü genel kurulunda 1,02 milyar TL temettü kararı alındı](https://www.borsatek.com/aygaz-1-02-milyar-tl-kar-payi-dagitacak/) |
 | EKGYO (takip seti) | ● | EKGYO | 2026-12-21T16:22 | Borsatek KAP haberleri | [Emlak Konut GYO Bodrum Turgutreis ihalesinin ilk oturumunu tamamladı](https://www.borsatek.com/ekgyo-bodrum-turgutreis-ihalesi-ilk-oturumu/) |
+| FROTO (takip seti) |  | FROTO | 2026-12-23T13:30 | Rota Borsa sirket haberleri | [Ford Otomotiv (FROTO) bilanço yorumu](https://rotaborsa.com/ford-otomotiv-froto-bilanco-yorumu-3/) |
 | ASTOR (fon krizi) |  | ASTOR | 2026-12-22T22:55 | Rota Borsa sirket haberleri | [Astor Enerji (ASTOR) hisselerinde Bank of America üzerinden yüklü satış](https://rotaborsa.com/astor-enerji-astor-hisselerinde-bank-of-america-uzerinden-yuklu-satis/) |
-| FROTO (takip seti) |  | FROTO | 2026-12-22T22:48 | Rota Borsa sirket haberleri | [Ford Otomotiv’den (FROTO) Rekabet Kurulu soruşturması hakkında açıklama](https://rotaborsa.com/ford-otomotivden-froto-rekabet-kurulu-sorusturmasi-hakkinda-aciklama/) |
-| FROTO (takip seti) |  | FROTO | 2026-12-22T22:41 | Borsatek KAP haberleri | [Ford Otomotiv’e Rekabet Kurulu soruşturması açıldı](https://www.borsatek.com/froto-rekabet-kurulu-sorusturma/) |
 | ASELS (takip seti) |  | ASELS | 2026-12-22T22:20 | Rota Borsa sirket haberleri | [Aselsan (ASELS) hisselerinde Bank of America (BofA) üzerinden yüklü alım](https://rotaborsa.com/aselsan-asels-hisselerinde-bank-of-america-bofa-uzerinden-yuklu-alim-23/) |
-| ISCTR (takip seti) |  | ISCTR | 2026-12-22T20:18 | Borsatek KAP haberleri | [Türkiye İş Bankası 1 milyar adet payı geri alacak](https://www.borsatek.com/isatr-pay-geri-alim-programi/) |
 | ASTOR (fon krizi) |  | ASTOR | 2026-12-22T20:16 | Rota Borsa sirket haberleri | [Borsa İstanbul’dan Astor Enerji’nin (ASTOR) başvurusuna cevap](https://rotaborsa.com/borsa-istanbuldan-astor-enerjinin-astor-basvurusuna-cevap/) |
-| ASTOR (fon krizi) |  | ASTOR | 2026-12-22T20:13 | Borsatek KAP haberleri | [Astor Enerji, Borsa İstanbul’un endeks başvurusunu reddettiğini duyurdu](https://www.borsatek.com/astor-borsa-endeks-bassvurusu-reddedildi/) |
-| ALARK (aday IZLE) |  | ALARK | 2026-12-22T19:24 | Rota Borsa sirket haberleri | [Alarko Holding’den (ALARK) hisse devri açıklaması](https://rotaborsa.com/alarko-holdingden-alark-hisse-devri-aciklamasi-2/) |
-| TTKOM (takip seti) |  | TTKOM | 2026-12-22T18:39 | Borsatek KAP haberleri | [Türk Telekom 1,12 milyon adet payını daha geri aldı](https://www.borsatek.com/ttkom-1-12-milyon-pay-geri-alimi/) |
-| TTKOM (takip seti) |  | TTKOM | 2026-12-21T19:17 | Borsatek KAP haberleri | [Türk Telekom kendi Eurobond’unu geri aldı](https://www.borsatek.com/ttkom-eurobond-geri-satin-alma-7/) |
-| - | ● | - | 2026-12-23T11:52 | CNN Türk Finans KAP haberleri | [Borsa Dışı Repo - Ters Repo Sözleşmesi Borsa Dışı Repo / Ters Repo İşlemleri - 22.12.2026 23 Aralık 2026 11:52](https://finans.cnnturk.com/kap-haberi/borsa-disi-repo-ters-repo-sozlesmesi-6b2b8bb002cc4f6e734a784d) |
-| - | ● | - | 2026-12-23T11:52 | CNN Türk Finans KAP haberleri | [Borsa Dışı Repo - Ters Repo Sözleşmesi Borsa Dışı Repo / Ters Repo İşlemleri - 22.12.2026 23 Aralık 2026 11:52](https://finans.cnnturk.com/kap-haberi/borsa-disi-repo-ters-repo-sozlesmesi-6b2b8bb05623134edb2e0fb7) |
-| - | ● | - | 2026-12-23T11:52 | CNN Türk Finans KAP haberleri | [Borsa Dışı Repo - Ters Repo Sözleşmesi Borsa Dışı Repo / Ters Repo İşlemleri - 22.12.2026 23 Aralık 2026 11:52](https://finans.cnnturk.com/kap-haberi/borsa-disi-repo-ters-repo-sozlesmesi-6b2b8bb05623134edb2e0fb9) |
-| - | ● | - | 2026-12-23T11:52 | CNN Türk Finans KAP haberleri | [Borsa Dışı Repo - Ters Repo Sözleşmesi Borsa Dışı Repo / Ters Repo İşlemleri - 22.12.2026 23 Aralık 2026 11:52](https://finans.cnnturk.com/kap-haberi/borsa-disi-repo-ters-repo-sozlesmesi-6b2b8bb0c1f3ff49b7ff5fbf) |
-| - | ● | - | 2026-12-23T11:52 | CNN Türk Finans KAP haberleri | [Borsa Dışı Repo - Ters Repo Sözleşmesi Borsa Dışı Repo / Ters Repo İşlemleri - 22.12.2026 23 Aralık 2026 11:52](https://finans.cnnturk.com/kap-haberi/borsa-disi-repo-ters-repo-sozlesmesi-6b2b8bb0c1f3ff49b7ff5fc1) |
+| - | ● | BRKT | 2026-12-23T14:32 | CNN Türk Finans KAP haberleri | [Tertip İhraç Belgesi Yurt İçi Kira Sertifikası İhracına İlişkin SPK Tertip İhraç Onayı Hk. 23 Aralık 2026 14:3](https://finans.cnnturk.com/kap-haberi/tertip-ihrac-belgesi-6b2bb14e02cc4f6e734a7949) |
+| - | ● | EGSER | 2026-12-23T13:00 | Borsatek KAP haberleri | [Ege Seramik, Toplu İş Sözleşmesi görüşmelerine başladı](https://www.borsatek.com/egser-toplu-is-sozlesmesi-gorusmeleri/) |
 | - | ● | EUPWR, GESAN | 2026-12-23T10:49 | Rota Borsa sirket haberleri | [Europower Enerji (EUPWR) ve Girişim Elektrik (GESAN) ortaklığı 2 milyarlık ihalede en iyi teklifi verdi](https://rotaborsa.com/europower-enerji-eupwr-ve-girisim-elektrik-gesan-ortakligi-2-milyarlik-ihalede-en-iyi-teklifi-verdi/) |
 | - | ● | EUPWR | 2026-12-23T10:46 | Borsatek KAP haberleri | [Europower Enerji ortaklığı TEİAŞ’ın 400 kV GIS ihalesini kazandı](https://www.borsatek.com/eupwr-teias-gis-ihalesi/) |
 | - | ● | SSAAT | 2026-12-23T08:59 | Borsatek KAP haberleri | [Saat ve Saat, Maurice Lacroix’i 17 milyon CHF’ye satın almak için sözleşme imzaladı](https://www.borsatek.com/ssaat-maurice-lacroix-satin-alma/) |
@@ -75,6 +73,17 @@ Uretim 2026-12-23 09:43 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni 
 | - | ● | BNTAS | 2026-12-22T18:15 | Borsatek KAP haberleri | [Bantaş Bandırma Ambalaj geri alım programı kapsamında 230 bin pay aldı](https://www.borsatek.com/bntas-230-bin-adet-pay-geri-alimi-yapti/) |
 | - | ● | SANKO | 2026-12-22T18:14 | Borsatek KAP haberleri | [Sanko Pazarlama 18,48-18,76 TL aralığından pay geri alımı yaptı](https://www.borsatek.com/sanko-pay-geri-alim-islemi-6/) |
 | - | ● | KOCMT | 2026-12-22T18:11 | Borsatek KAP haberleri | [Koç Metalurji pay geri alım programı kapsamında yeni hisse aldı](https://www.borsatek.com/kocmt-pay-geri-alim-islemi-3/) |
+| - | ● | EGEPO | 2026-12-22T18:10 | Borsatek KAP haberleri | [Nasmed 30 milyon TL’lik pay geri alım programı başlattı](https://www.borsatek.com/egepo-pay-geri-alim-programi-baslatti/) |
+| - | ● | ALBTN | 2026-12-22T18:05 | Borsatek KAP haberleri | [Albayrak Hazır Beton genel kurulda kâr payı dağıtmama kararı aldı](https://www.borsatek.com/albtn-genel-kurul-kararlari-tescil-edildi/) |
+
+## Hak kullanimi gunleri (temettu, bedelsiz) - Yahoo, ikincil
+
+Uretim 2026-12-23T12:06 UTC; 112/112 hisse okundu (OK). Gecmiste KAP gunlerinin %96.4 kadarini yakaladi. Bedelli artirim cogu zaman gorunmez. O gun hissedeki dusus ve cikis alarmi 'fiyat duzeltmesi kaynakli olabilir' notuyla okunur.
+
+- Yaklasan: 2026-12-23 AYGAZ (model portfoy MP1)
+- Yaklasan: 2027-01-06 ENKAI (takip seti)
+- Son 7 gun: 2026-12-23 AYGAZ temettu 4.65 TL/pay
+- Son 7 gun: 2026-12-16 BIMAS temettu 2.5 TL/pay
 
 Ikincil kaynaktir: KAP'taki asil bildirimle (elle) teyit edilmeden brifingde kesin bilgi olarak kullanilmaz.
 
