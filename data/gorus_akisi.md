@@ -1,6 +1,6 @@
 # Görüş akışı (Katman B: ekonomist, düşünce kuruluşu, uluslararası kurum, sektör bültenleri)
 
-Üretim 2026-12-23T12:44 UTC. Yalnız başlık ve bağlantı; metin kopyalanmaz. Konu etiketi başlıktan; görüşün yönü otomatik sınıflanmaz. Gözlem amaçlıdır, tavsiye değildir.
+Üretim 2026-12-23T15:52 UTC. Yalnız başlık ve bağlantı; metin kopyalanmaz. Konu etiketi başlıktan; görüşün yönü otomatik sınıflanmaz. Gözlem amaçlıdır, tavsiye değildir.
 
 ## Kaynak durumu (robots.txt bu çalışmada okundu)
 
@@ -17,7 +17,7 @@
 | İSO Türkiye İmalat PMI | mikro | ✅ IZINLI (robots.txt izin veriyor) | OK | 6 | bakilamadi |
 | TİM ihracat rakamları | mikro | ✅ IZINLI (robots.txt izin veriyor) | OK | 25 | izinli (16.12 ilk calisma) |
 | ODMD otomotiv pazarı | mikro | ✅ IZINLI (robots.txt erisilemez HTTP 404 (RFC 9309 2.3.1.3: kural yok)) | OK | 1 | okunamadi |
-| OSD üretim bültenleri | mikro | ⛔ OKUNAMADI (URLError: <urlopen error timed out>) | ISTENMEDI | 0 | izinli (16.12 ilk calisma) |
+| OSD üretim bültenleri | mikro | ✅ IZINLI (robots.txt erisilemez HTTP 404 (RFC 9309 2.3.1.3: kural yok)) | OK | 21 | izinli (16.12 ilk calisma) |
 | DHMİ yolcu istatistikleri | mikro | ✅ IZINLI (robots.txt erisilemez HTTP 404 (RFC 9309 2.3.1.3: kural yok)) | OK | 11 | izinli (16.12 ilk calisma) |
 | Türkiye Çelik Üreticileri Derneği | mikro | ✅ IZINLI (robots.txt izin veriyor) | OK | 10 | bakilamadi |
 

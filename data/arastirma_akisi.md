@@ -7,14 +7,14 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | Kaynak | Durum | Adet |
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
-| hedeffiyat | ERISILEMEDI | ROBOTS hedeffiyat.com.tr OKUNAMADI: URLError: <urlopen error timed out> - istek atilmadi |
+| hedeffiyat | OK | 30 |
 | haber | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
-| kurum_yayin_sayfalari | BOS | 0 |
+| kurum_yayin_sayfalari | OK | 37 |
 | kuresel_gorunum | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
 | robots.txt arastirma.isyatirim.com.tr | IZINLI: robots.txt izin veriyor | - |
-| robots.txt hedeffiyat.com.tr | OKUNAMADI: URLError: <urlopen error timed out> | - |
+| robots.txt hedeffiyat.com.tr | IZINLI: robots.txt izin veriyor | - |
 | robots.txt news.google.com | YASAK: robots.txt bu yolu yasakliyor | - |
-| robots.txt think.ing.com | OKUNAMADI: URLError: <urlopen error timed out> | - |
+| robots.txt think.ing.com | IZINLI: robots.txt izin veriyor | - |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -94,6 +94,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-23 [İş Varant Raporu: İş Varant 23/12/2026](https://arastirma.isyatirim.com.tr/2026/12/23/is-varant-raporu-is-varant-23-12-2026/) (diger)
 - 2026-12-23 [FX Teknik Analiz Raporu 23/12/2026](https://arastirma.isyatirim.com.tr/2026/12/23/fx-teknik-analiz-raporu-23-12-2026/) (diger)
 - 2026-12-23 [İş Varant | Duyuru 23/12/2026](https://arastirma.isyatirim.com.tr/2026/12/23/is-varant-duyuru-23-12-2026/) (diger)
 - 2026-12-23 [ELÜS Günlük Bülteni 23/12/2026](https://arastirma.isyatirim.com.tr/2026/12/23/elus-gunluk-bulteni-23-12-2026/) (diger)
@@ -113,7 +114,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-22 [Pay Geri Alımları 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/pay-geri-alimlari-22-12-2026/) (diger)
 - 2026-12-22 [Günlük Yabancı Oranları 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/gunluk-yabanci-oranlari-22-12-2026/) (diger)
 - 2026-12-22 [Teknik Bülten 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/teknik-bulten-22-12-2026/) (diger)
-- 2026-12-22 [Günlük Açığa Satış Bilgileri 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/gunluk-aciga-satis-bilgileri-22-12-2026/) (diger)
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
@@ -149,6 +149,8 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Küresel kurum görünümleri ve yayınları (son 14 gün; haber ◐, kurum sayfası ✅)
 
+- 2026-12-23 **ING**: [Manufacturing and Retail 23 December Bio-energie in 2027: groei in Europa, stagnatie in VS Vooruitzichten voor bio-energie zoals biomethaan groen gas en biobrandstoffen](https://think.ing.com/articles/bio-energie-in-2027-groei-in-europa-stagnatie-in-vs/)
+- 2026-12-23 **ING**: [Report 23 December Wrapping up Europe’s Pitch Book with fun facts for the festive season Europe’s Pitch Book, all wrapped up in one festive package](https://think.ing.com/reports/wrapping-up-europes-pitch-book-with-fun-facts-for-the-festive-season-report/)
 - 2026-12-22 **ING**: [Poland 22 December Polish retail sales remain resilient as government shields consumers from… Polish retail sales beat expectations in November](https://think.ing.com/articles/polish-retail-sales-remain-resilient-as-government-shields-consumers-from-energy-shock/)
 - 2026-12-21 **ING**: [Poland 21 December Polish economic activity rebounds in November as previous weakness fades Stronger Polish activity in November](https://think.ing.com/articles/poland-economic-activity-rebounds-in-november-as-previous-weakness-fades/)
 - 2026-12-18 **JPMorgan**: [JPMorgan Leaves Bitcoin Out of Its 2027 Outlook, Weeks After Tipping It to Beat Gold - BeInCrypto](https://news.google.com/rss/articles/CBMiakFVX3lxTE1xdEp2SjlvX0lrNG9KRW5PN2pzNF9zajRRMjFDTW9OaFdtZzNhanQ4akNiV295ZEdteW1CbU54a01qY3ZFbThEcFUzSnNBVmFtRDNKZzd3Xy1nTUVGM0dIa29EQVFlaEdVaEE?oc=5)
@@ -167,8 +169,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-17 **ING**: [17 December Dutch construction volumes to stagnate in 2027 ING Research expects Dutch construction output to shrink slightly in 2026 and stay flat in 2027](https://think.ing.com/articles/dutch-construction-volumes-stagnate-2027/)
 - 2026-12-16 **Barclays**: [Republic Services stock rating upgraded by Barclays on 2027 growth outlook - Investing.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxPN0x3VE5qREFYeXkzV0UwODlhdVp0aTF3eGNWVkltczEyeVZmMzhGclNRZV8xVkJNZ1VkWjdhTVlfQktNTzg5dGVpOWxudXByX2RjYjJsUi1BRHhFZFRSUmJyMHNRUFZlcmhwbHVPTVY4QzQwLVNoWk5GLTlvb21NM2hjMC1PdEZqRVJydmRyNUZpYzFZbFUwWFlQYzBkRVhMRDlZY2N4ZVpsWV9mQndLajdpYjFVeWlRT2tQVXVpVXFVaExRN3JfQnBmMlozZkE?oc=5)
 - 2026-12-16 **UBS**: [UBS forecast sees gold back above $5,500/oz in 2027 if AI bet fails and economy falters - Kitco](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNGRMZG5CVlY2QzRTX1NYck54X0VhVWZ1Zlc4WlJkZzQwVjgtY2wzdUVibHAzaUNzYmxpRFBJdS12YThiajdGNXRqaUdPUFBNR3hfZ2wxS1p6SnpZa25ZVG1HMV94TEZaYzdyRk5nQjA4dXRJcG9fN3Q2WU05STJHT3BoRnNPSUU2bjJNSXdnTUZzVmQ0TG1HZmdPN3k1S0RvT0VKR2dNbHViNVhBX1QyaTJiUVBfVV9iNVdn?oc=5)
-- 2026-12-16 **ING**: [Commodities, Food & Agri 16 December What Australia's gold sale tells us about central bank demand Australia's gold sale is not, on its own, a bearish signal](https://think.ing.com/articles/what-australias-gold-sale-tells-us-about-central-bank-demand/)
-- 2026-12-16 **ING**: [Czech Republic 16 December Czech producer prices firm, but oil outlook points to lower inflation Pricing have firmed across production sectors, which we interpret as evidence of second-round effects f](https://think.ing.com/articles/czech-produer-prices-firm-but-oil-outlook-points-to-lower-inflation/)
 
 ## Yabancı aracı kurum takas haberleri (son 7 gün, ◐; araştırma değil, işlem akışı)
 

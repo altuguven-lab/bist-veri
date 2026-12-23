@@ -1,21 +1,21 @@
 {
- "uretim_utc": "2026-12-23T12:43:34.112471+00:00",
+ "uretim_utc": "2026-12-23T15:51:45.554864+00:00",
  "kaynak_durumu": {
   "is_yatirim_rss": {
    "durum": "OK",
    "adet": 10
   },
   "hedeffiyat": {
-   "durum": "ERISILEMEDI",
-   "hata": "ROBOTS hedeffiyat.com.tr OKUNAMADI: URLError: <urlopen error timed out> - istek atilmadi"
+   "durum": "OK",
+   "adet": 30
   },
   "haber": {
    "durum": "ERISILEMEDI",
    "hata": "ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi"
   },
   "kurum_yayin_sayfalari": {
-   "durum": "BOS",
-   "adet": 0
+   "durum": "OK",
+   "adet": 37
   },
   "kuresel_gorunum": {
    "durum": "ERISILEMEDI",
@@ -24,12 +24,75 @@
  },
  "robots": {
   "arastirma.isyatirim.com.tr": "IZINLI: robots.txt izin veriyor",
-  "hedeffiyat.com.tr": "OKUNAMADI: URLError: <urlopen error timed out>",
+  "hedeffiyat.com.tr": "IZINLI: robots.txt izin veriyor",
   "news.google.com": "YASAK: robots.txt bu yolu yasakliyor",
-  "think.ing.com": "OKUNAMADI: URLError: <urlopen error timed out>"
+  "think.ing.com": "IZINLI: robots.txt izin veriyor"
  },
- "yeni_kayit": 0,
+ "yeni_kayit": 3,
  "kayitlar_7gun": [
+  {
+   "kaynak": "İş Yatırım RSS",
+   "teyit": "birincil",
+   "kurum": "İş Yatırım",
+   "kademe": "A",
+   "grup": "yerli",
+   "tarih": "2026-12-23",
+   "tip": "diger",
+   "baslik": "İş Varant Raporu: İş Varant 23/12/2026",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kategoriler": [
+    "Yurtiçi Piyasalar",
+    "İş Varant Raporu",
+    "is varant",
+    "isvarant",
+    "varantsecer",
+    "varantgunluk"
+   ],
+   "link": "https://arastirma.isyatirim.com.tr/2026/12/23/is-varant-raporu-is-varant-23-12-2026/",
+   "anahtar": "739ea9a64e85a2f0",
+   "ilk_gorulme": "2026-12-23T15:51+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "ING THINK - son yayınlar",
+   "teyit": "birincil",
+   "kurum": "ING",
+   "kademe": null,
+   "grup": "yabanci",
+   "tarih": "2026-12-23",
+   "tip": "kurum_yayini",
+   "baslik": "Manufacturing and Retail 23 December Bio-energie in 2027: groei in Europa, stagnatie in VS Vooruitzichten voor bio-energie zoals biomethaan groen gas en biobrandstoffen",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "link": "https://think.ing.com/articles/bio-energie-in-2027-groei-in-europa-stagnatie-in-vs/",
+   "anahtar": "0d712556438c3dfe",
+   "ilk_gorulme": "2026-12-23T15:51+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "ING THINK - son yayınlar",
+   "teyit": "birincil",
+   "kurum": "ING",
+   "kademe": null,
+   "grup": "yabanci",
+   "tarih": "2026-12-23",
+   "tip": "kurum_yayini",
+   "baslik": "Report 23 December Wrapping up Europe’s Pitch Book with fun facts for the festive season Europe’s Pitch Book, all wrapped up in one festive package",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "link": "https://think.ing.com/reports/wrapping-up-europes-pitch-book-with-fun-facts-for-the-festive-season-report/",
+   "anahtar": "9c0d53263a17a10e",
+   "ilk_gorulme": "2026-12-23T15:51+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
   {
    "kaynak": "İş Yatırım RSS",
    "teyit": "birincil",
