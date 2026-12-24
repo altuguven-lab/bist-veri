@@ -94,6 +94,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-24 [Uluslararası Piyasalar Kapanış Raporu – 24.12.2026](https://arastirma.isyatirim.com.tr/2026/12/24/uluslararasi-piyasalar-kapanis-raporu-24-12-2026-2/) (diger)
 - 2026-12-24 [İş Varant Raporu: İş Varant 24/12/2026](https://arastirma.isyatirim.com.tr/2026/12/24/is-varant-raporu-is-varant-24-12-2026/) (diger)
 - 2026-12-24 [İş Varant | İtfalar 23.12.2026](https://arastirma.isyatirim.com.tr/2026/12/24/is-varant-itfalar-23-12-2026/) (diger)
 - 2026-12-24 [ELÜS Günlük Bülteni 24/12/2026](https://arastirma.isyatirim.com.tr/2026/12/24/elus-gunluk-bulteni-24-12-2026/) (diger)
@@ -113,7 +114,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-23 [Pay Geri Alımları 23/12/2026](https://arastirma.isyatirim.com.tr/2026/12/23/pay-geri-alimlari-23-12-2026/) (diger)
 - 2026-12-23 [Günlük Yabancı Oranları 23/12/2026](https://arastirma.isyatirim.com.tr/2026/12/23/gunluk-yabanci-oranlari-23-12-2026/) (diger)
 - 2026-12-23 [Teknik Bülten 23/12/2026](https://arastirma.isyatirim.com.tr/2026/12/23/teknik-bulten-23-12-2026/) (diger)
-- 2026-12-23 [Günlük Açığa Satış Bilgileri 23/12/2026](https://arastirma.isyatirim.com.tr/2026/12/23/gunluk-aciga-satis-bilgileri-23-12-2026/) (diger)
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
