@@ -68,3 +68,5 @@ aileler:
   - {id: POZ_AZALT, on_kayit: ON_KAYIT_POZ_AZALT.md, deneme: 0, bekleyen: 1, not: "ONAYLANDI 17.12.2026 (paket171). P2a pozisyonlarinda POZ_AZALT: koru / yari / cik golge; birincil olay duzeyinde koru - cik; yalniz ileri, tek bakis (40 olay)."}
   # --- 24.12.2026 (paket204) ---
   - {id: FED_DOLAR, on_kayit: ON_KAYIT_FED_DOLAR.md, deneme: 49, bekleyen: 1, donem: "2015-01..2026-11 (secim)", not: "Fed net likiditesi + dolar -> Nasdaq-100 sonraki 3 ay. 48 = fikrin secildigi kesifte bakilan iliski sayisi (24.12 sohbet calismasi). Asama A 2003-2014 bir kez, sonra ileri; 49 = 48 + Asama A."}
+  # --- 24.12.2026 (paket205) ---
+  - {id: HV1, bekleyen: 0, deneme: 14, durum: KAPANDI, donem: "2012-01..2026-11", not: "TCMB haftalik veriler (yabanci DIBS ve hisse net, YP mevduat, altin haric rezerv) -> XU100 sonraki 20 gun oynaklik ve azami dusus. Kesif; olcut veri cekilmeden yazildi. 2 birincil KATKI_YOK, 12 bilgi. Rapor raporlar/hv1_tcmb_haftalik_2026-12-24.md. Kural 6: ayni fikir parametre degistirilerek yeniden acilmaz."}

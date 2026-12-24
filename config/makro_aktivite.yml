@@ -21,3 +21,12 @@ seriler:
   - {kod: TP.HPBITABLO4.3,  ad: "YP mevduat, yurt ici gercek kisiler (milyon USD)", tur: stok, grup: dolarizasyon, reel: false, hisseler: []}
   - {kod: TP.HPBITABLO4.8,  ad: "YP mevduat, yurt ici tuzel kisiler (milyon USD)", tur: stok, grup: dolarizasyon, reel: false, hisseler: []}
 enflasyon: {kod: TP.TUKFIY2025.GENEL, ad: "TUFE genel endeks (2025=100)"}
+# 24.12 (paket205): yalniz ILK YAYIN arsivi (data/arsiv/makro_vintage). Tabloya, brifinge ve hicbir hesaba girmez.
+# Neden: HV1 kesfi (raporlar/hv1_tcmb_haftalik_2026-12-24.md) revize seriyle yapildi; ileride "o gun bilinen" veriyle olcum icin gerekli.
+yalniz_arsiv:
+  - {kod: TP.MKNETHAR.M7,   ad: "Yurt disi yerlesikler, hisse net (milyon USD)"}
+  - {kod: TP.MKNETHAR.M8,   ad: "Yurt disi yerlesikler, DIBS kesin alim net (milyon USD)"}
+  - {kod: TP.HPBITABLO5.1,  ad: "YP mevduat degisimi, parite etkisi haric, toplam (milyon USD)"}
+  - {kod: TP.HPBITABLO5.7,  ad: "YP mevduat degisimi, parite etkisi haric, tuzel (milyon USD)"}
+  - {kod: TP.AB.C1,         ad: "TCMB altin rezervi (milyon USD)"}
+  - {kod: TP.AB.C2,         ad: "TCMB altin haric doviz rezervi (milyon USD)"}

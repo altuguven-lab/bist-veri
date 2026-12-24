@@ -155,6 +155,12 @@ def main():
         except Exception as e:                                         # noqa: BLE001
             hatalar.append(f"{t['kod']}: {str(e)[:80]}")
             seriler.append({"kod": t["kod"], "ad": t["ad"], "durum": "HATA"})
+    for t in cfg.get("yalniz_arsiv", []):                              # 24.12 paket205: yalniz ilk yayin arsivi; tabloya ve brifinge girmez
+        try:
+            x, b = vintage_yaz(t["kod"], cek(t["kod"], bas, bugun, anahtar), simdi)
+            vy, vr = vy + x, vr + b
+        except Exception as e:                                         # noqa: BLE001
+            hatalar.append(f"{t['kod']}: {str(e)[:80]}")
     out = {"uretim_utc": simdi, "kaynak": "TCMB EVDS", "seriler": seriler, "hatalar": hatalar, "vintage": {"yeni": vy, "revizyon": vr}}
     json.dump(out, open(f"{CIKTI}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=str)
     open(f"{CIKTI}.md", "w", encoding="utf-8").write(md(out))
