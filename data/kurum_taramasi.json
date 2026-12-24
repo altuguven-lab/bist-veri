@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2026-12-24T20:45:39.783988+00:00",
- "uretim_tr": "2026-12-24 23:45",
+ "uretim_utc": "2026-12-24T22:45:32.256060+00:00",
+ "uretim_tr": "2026-12-25 01:45",
  "pencere_gun": 7,
  "not": "Salt veri toplama; tavsiye degildir. Brifing bu dosyayi kurum_kumesi.json ile birlikte okur. Durumu OK olmayan kaynak icin 'yok' denmez.",
  "kaynaklar": [
@@ -10,7 +10,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-22",
-   "kontrol_tr": "2026-12-24 23:45",
+   "kontrol_tr": "2026-12-25 01:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-22",
@@ -76,7 +76,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-24",
-   "kontrol_tr": "2026-12-24 23:45",
+   "kontrol_tr": "2026-12-25 01:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-24",
@@ -149,7 +149,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-07",
-   "kontrol_tr": "2026-12-24 23:45",
+   "kontrol_tr": "2026-12-25 01:45",
    "son_7_gun": []
   },
   {
@@ -158,7 +158,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-23",
-   "kontrol_tr": "2026-12-24 23:45",
+   "kontrol_tr": "2026-12-25 01:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-23",
@@ -179,109 +179,24 @@
   }
  ],
  "kap": {
-  "arsiv_son_gun": "2026-12-17",
+  "arsiv_son_gun": null,
   "arsiv_durum": "BAYAT_YA_DA_YOK",
-  "kurum_bildirimleri": [
-   {
-    "gun": "2026-12-17",
-    "zaman": "17.12.2026 09:13:19",
-    "kurum": "KAMUYU AYDINLATMA PLATFORMU",
-    "konu": "Kamuyu Aydınlatma Platformu Duyurusu",
-    "ozet": "Yatırım Fonlarına İlişkin Rehberin 9.8. maddesi gereğince yapılan açıklama",
-    "kod": "",
-    "ilgili": "BFS, FTL, FYI, NBH, PKV, PPP, PRV, PUC, RIA",
-    "kritik": false,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1712862"
-   },
-   {
-    "gun": "2026-12-17",
-    "zaman": "17.12.2026 09:10:40",
-    "kurum": "BORSA İSTANBUL A.Ş.",
-    "konu": "BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu",
-    "ozet": "İşleme Açılan Varantlar",
-    "kod": "",
-    "ilgili": "BNPPI, TBY",
-    "kritik": false,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1712861"
-   },
-   {
-    "gun": "2026-12-17",
-    "zaman": "17.12.2026 09:07:04",
-    "kurum": "KAMUYU AYDINLATMA PLATFORMU",
-    "konu": "Kamuyu Aydınlatma Platformu Duyurusu",
-    "ozet": "Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama",
-    "kod": "",
-    "ilgili": "BIGCH, CELHA, EUYO, HHY, IZFAS, PDC, TGSAS",
-    "kritik": false,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1712857"
-   }
-  ],
+  "kurum_bildirimleri": [],
   "portfoy_sirketleri": [],
   "tasfiye_tedbir_diger": [],
-  "rutin_sayim": {
-   "Pay Alım Satım Bildirimi": 19
-  }
+  "rutin_sayim": {}
  },
  "izleme": {
   "terim_sayisi": 20,
   "kod_sayisi": 13,
-  "eslesmeler": [
-   {
-    "gun": "2026-12-17",
-    "zaman": "17.12.2026 09:57:46",
-    "kurum": "IŞIKLAR ENERJİ VE YAPI HOLDİNG A.Ş.",
-    "konu": "Özel Durum Açıklaması (Genel)",
-    "ozet": "Sahte İnternet Sitesi Hk.da",
-    "kod": "IEYHO",
-    "ilgili": "",
-    "kritik": false,
-    "url": "https://www.kap.org.tr/tr/Bildirim/1712886",
-    "eslesen": [
-     "IEYHO"
-    ]
-   }
-  ],
-  "devre_kesici_sayim": {
-   "ANELE": {
-    "2026-12-17": 1
-   },
-   "DSTKF": {
-    "2026-12-17": 1
-   },
-   "KTLEV": {
-    "2026-12-17": 2
-   },
-   "OZATD": {
-    "2026-12-17": 1
-   },
-   "SELEC": {
-    "2026-12-17": 1
-   },
-   "TEHOL": {
-    "2026-12-17": 5
-   }
-  },
+  "eslesmeler": [],
+  "devre_kesici_sayim": {},
   "not": "Eslesme yalniz KAP arsivinde gecen ifadedir; ilgili sirket hakkinda hukum degildir."
  },
  "takvim": {
   "durum": "OK",
   "dosya_guncelleme": "2026-12-21 (paket189; kurul 19.12 takvim eklemeleri, Claude depo verisiyle teyit etti)",
   "olaylar": [
-   {
-    "tarih": "2026-12-23",
-    "saat_tr": "10:00",
-    "olay": "TCMB hanehalki beklenti anketi ve sektorel enflasyon beklentileri (Aralik)",
-    "teyit": "birincil",
-    "kaynak": "data/tcmb_yayin.json (TCMB takvim API)"
-   },
-   {
-    "tarih": "2026-12-23",
-    "saat_tr": "10:00",
-    "olay": "TUIK hizmet, perakende ticaret ve insaat guven endeksleri (Aralik)",
-    "teyit": "birincil",
-    "kaynak": "data/tuik_takvim.json",
-    "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit"
-   },
    {
     "tarih": "2026-12-24",
     "saat_tr": "14:30",
@@ -423,7 +338,7 @@
   "uyari": null
  },
  "kontrol_edilemeyenler": [
-  "KAP arsivi: BAYAT_YA_DA_YOK (son gun 2026-12-17)",
+  "KAP arsivi: BAYAT_YA_DA_YOK (son gun None)",
   "takvim: 2026-12-31 Stopaj kurallarinin bitisi (Resmi Gazete karari bekleniyor) - birincil kaynakla teyit edilmedi",
   "takvim: 2027-01-01 Pay Senedi Repo Pazari'nda yalniz BIST 30 paylari - birincil kaynakla teyit edilmedi"
  ]

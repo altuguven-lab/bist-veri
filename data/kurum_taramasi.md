@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-24 23:45
+# Kurum taramasi - 2026-12-25 01:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -10,7 +10,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-24 | 3 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 0 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-23 | 3 |
-| KAP arsivi | **BAYAT_YA_DA_YOK** | 2026-12-17 | 3 kurum bildirimi |
+| KAP arsivi | **BAYAT_YA_DA_YOK** | - | 0 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
 
@@ -37,27 +37,9 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## KAP: kurum bildirimleri (SPK, BIST, Takasbank, MKK, KAP)
 
-- 17.12.2026 09:13:19 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1712862) Yatırım Fonlarına İlişkin Rehberin 9.8. maddesi gereğince yapılan açıklama
-- 17.12.2026 09:10:40 BORSA İSTANBUL A.Ş. - [BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu](https://www.kap.org.tr/tr/Bildirim/1712861) İşleme Açılan Varantlar
-- 17.12.2026 09:07:04 KAMUYU AYDINLATMA PLATFORMU - [Kamuyu Aydınlatma Platformu Duyurusu](https://www.kap.org.tr/tr/Bildirim/1712857) Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama
-
-## Izleme listesi eslesmeleri
-
-- 17.12.2026 09:57:46 IŞIKLAR ENERJİ VE YAPI HOLDİNG A.Ş. - [Özel Durum Açıklaması (Genel)](https://www.kap.org.tr/tr/Bildirim/1712886) eslesen: IEYHO
-
-## Izlenen kodlarda pay bazli devre kesici (gun: adet)
-
-- ANELE: 12-17: 1
-- DSTKF: 12-17: 1
-- KTLEV: 12-17: 2
-- OZATD: 12-17: 1
-- SELEC: 12-17: 1
-- TEHOL: 12-17: 5
 
 ## Takvim (bugun-1 .. +14 gun)
 
-- 2026-12-23 10:00 TCMB hanehalki beklenti anketi ve sektorel enflasyon beklentileri (Aralik) (teyitli)
-- 2026-12-23 10:00 TUIK hizmet, perakende ticaret ve insaat guven endeksleri (Aralik) (teyitli)
 - 2026-12-24 14:30 TCMB haftalik para-banka, menkul kiymet istatistikleri, uluslararasi rezervler (51. hafta) (teyitli)
 - 2026-12-24 16:30 ABD haftalik issizlik basvurulari (kurala gore)
 - 2026-12-24 17:00 TCMB haftalik mevduat/kredi faiz oranlari (51. hafta) (teyitli)
@@ -76,7 +58,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Kontrol edilemeyenler
 
-- KAP arsivi: BAYAT_YA_DA_YOK (son gun 2026-12-17)
+- KAP arsivi: BAYAT_YA_DA_YOK (son gun None)
 - takvim: 2026-12-31 Stopaj kurallarinin bitisi (Resmi Gazete karari bekleniyor) - birincil kaynakla teyit edilmedi
 - takvim: 2027-01-01 Pay Senedi Repo Pazari'nda yalniz BIST 30 paylari - birincil kaynakla teyit edilmedi
 
