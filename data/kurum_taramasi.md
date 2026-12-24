@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-24 15:45
+# Kurum taramasi - 2026-12-24 17:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -7,7 +7,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | Kaynak | Durum | En son kayit | Son 7 gun |
 |---|---|---|---|
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-22 | 1 |
-| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-18 | 1 |
+| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-24 | 2 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 0 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-23 | 3 |
 | KAP arsivi | **BAYAT_YA_DA_YOK** | 2026-12-17 | 3 kurum bildirimi |
@@ -19,6 +19,9 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## takasbank (son 7 gun)
 
+- 2026-12-24 [MKT Hizmeti Verilen Piyasalardaki Prosedür Değişiklikleri Hk.](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2187-55f65cd7-8e0a-41af-b006-64d2c500fd98.pdf)
+  - PDF konu: MKT Hizmeti Verilen Piyasalardaki Prosedür Değişiklikleri Hk.
+  - PDF yururluk: Söz konusu değişikliklerden 31.12.2026 tarihi itibarıyla uygulanması öngörülen düzenlemelere uyum sağlanması amacıyla, Borsa İstanbul A.Ş Para Piyasası Takas ve Merkezi Karşı Taraf Hizmeti Esasları Prosedürü ve Borsa İst
 - 2026-12-18 [Aracı Kurum, Banka ve Kolektif Yatırım Kuruluşları Tarafından Yapılacak Repo ve Ters Repo İşlemle...](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2186-b9e31a5e-d5cb-4ab8-9cf7-f336aa038f6d.pdf)
   - PDF konu: Aracı Kurum, Banka ve Kolektif Yatırım Kuruluşları Tarafından Yapılacak Repo ve Ters Repo İşlemlerine İlişkin Bildirim, Virman ve Depo Esasları ve Kılavuz Hk.
   - PDF yururluk: İşbu Genel Mektup 01.01.2027 tarihi itibarıyla yürürlüğe girecektir.
