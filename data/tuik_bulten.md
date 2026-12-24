@@ -1,6 +1,6 @@
 # TÜİK haber bültenleri
 
-Üretim: 2026-12-24 17:22 TR · liste: OK · içerik: YOK
+Üretim: 2026-12-24 17:55 TR · liste: HATA · içerik: YOK
 
 Kaynak: www.tuik.gov.tr ana sayfa bülten listesi ve veriportali.tuik.gov.tr bülten sayfaları (birincil). Salt veri, tavsiye değildir.
 
@@ -12,5 +12,10 @@ Kaynak: www.tuik.gov.tr ana sayfa bülten listesi ve veriportali.tuik.gov.tr bü
 | [Tarımsal Girdi Fiyat Endeksi](https://veriportali.tuik.gov.tr/tr/press/58087) | Ekim 2026 |  |  |  |  | ATLANDI |
 | [Türkiye Gençlik Endeksi](https://veriportali.tuik.gov.tr/tr/press/62070) | 2025 |  |  |  |  | ATLANDI |
 | [Gelir Dağılımı İstatistikleri](https://veriportali.tuik.gov.tr/tr/press/58147) | 2026 |  |  |  |  | ATLANDI |
+
+## Notlar
+
+- Ana sayfa okunamadi: The read operation timed out
+- Liste okunamadi; 2026-12-24T14:22:10.206336+00:00 tarihli son basarili liste gosteriliyor.
 
 Gözlem amaçlıdır, tavsiye değildir.
