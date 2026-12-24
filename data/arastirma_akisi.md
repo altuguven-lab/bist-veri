@@ -94,6 +94,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-24 [İş Varant Raporu: İş Varant 24/12/2026](https://arastirma.isyatirim.com.tr/2026/12/24/is-varant-raporu-is-varant-24-12-2026/) (diger)
 - 2026-12-24 [İş Varant | İtfalar 23.12.2026](https://arastirma.isyatirim.com.tr/2026/12/24/is-varant-itfalar-23-12-2026/) (diger)
 - 2026-12-24 [ELÜS Günlük Bülteni 24/12/2026](https://arastirma.isyatirim.com.tr/2026/12/24/elus-gunluk-bulteni-24-12-2026/) (diger)
 - 2026-12-24 [Pay Geri Alımları 24/12/2026](https://arastirma.isyatirim.com.tr/2026/12/24/pay-geri-alimlari-24-12-2026/) (diger)
