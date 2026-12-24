@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-24 03:45
+# Kurum taramasi - 2026-12-24 05:46
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -7,7 +7,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | Kaynak | Durum | En son kayit | Son 7 gun |
 |---|---|---|---|
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-22 | 1 |
-| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-18 | 1 |
+| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **ERISILEMEDI** | - | 0 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 0 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-23 | 3 |
 | KAP arsivi | **BAYAT_YA_DA_YOK** | 2026-12-17 | 3 kurum bildirimi |
@@ -16,12 +16,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 - 2026-12-22 [Bülten No : 2026/92 Yayımlanma : 22 Aralık 2026 Salı](https://spk.gov.tr/data/6b2ae5958f95db2514e44131/2026-92.pdf)
 - Son bulten 2026/92: karar turleri {'islem_yasagi': 3, 'tedbir': 4, 'suc_duyurusu': 1, 'idari_para_cezasi': 12, 'tasfiye': 1, 'ilke_karari': 2, 'halka_arz_onayi': 4}; gecen kodlar -
-
-## takasbank (son 7 gun)
-
-- 2026-12-18 [Aracı Kurum, Banka ve Kolektif Yatırım Kuruluşları Tarafından Yapılacak Repo ve Ters Repo İşlemle...](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2186-b9e31a5e-d5cb-4ab8-9cf7-f336aa038f6d.pdf)
-  - PDF konu: Aracı Kurum, Banka ve Kolektif Yatırım Kuruluşları Tarafından Yapılacak Repo ve Ters Repo İşlemlerine İlişkin Bildirim, Virman ve Depo Esasları ve Kılavuz Hk.
-  - PDF yururluk: İşbu Genel Mektup 01.01.2027 tarihi itibarıyla yürürlüğe girecektir.
 
 ## bist (son 7 gun)
 
@@ -70,6 +64,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Kontrol edilemeyenler
 
+- takasbank: ERISILEMEDI (robots.txt izin vermiyor)
 - KAP arsivi: BAYAT_YA_DA_YOK (son gun 2026-12-17)
 - takvim: 2026-12-31 Stopaj kurallarinin bitisi (Resmi Gazete karari bekleniyor) - birincil kaynakla teyit edilmedi
 - takvim: 2027-01-01 Pay Senedi Repo Pazari'nda yalniz BIST 30 paylari - birincil kaynakla teyit edilmedi
