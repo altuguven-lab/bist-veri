@@ -1,4 +1,4 @@
-# Akşam denetimi — 2026-12-23 (üretim 2026-12-24 00:39 TR)
+# Akşam denetimi — 2026-12-23 (üretim 2026-12-24 14:46 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
@@ -21,8 +21,19 @@ Bilgi: schedule / workflow_run çalışmaları: Aday tablosu (schedule) 1, Aksam
 ## (d) Veri tazeliği ve tutarlılık (brifing_on_kontrol.py, akşam)
 
 - Bayat/yok: KAP PDF ozetleri (son 2026-12-17 12:57)
+- Erişilemeyen: TCMB faiz tablosu bir_hafta_repo (Actions): robots.txt okunamadi: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issue (3. deneme)
+- Erişilemeyen: TCMB faiz tablosu gecelik (Actions): robots.txt okunamadi: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issue (3. deneme)
+- Erişilemeyen: TCMB faiz tablosu gec_likidite_penceresi (Actions): robots.txt okunamadi: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issue (3. deneme)
+- Erişilemeyen: TCMB faiz tablosu reeskont_avans (Actions): robots.txt okunamadi: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issue (3. deneme)
+- Erişilemeyen: arastirma/hedeffiyat: ROBOTS hedeffiyat.com.tr OKUNAMADI: URLError: <urlopen error timed out> - istek atilmadi
 - Erişilemeyen: arastirma/haber: ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi
+- Erişilemeyen: arastirma/kurum_yayin_sayfalari: BOS
 - Erişilemeyen: arastirma/kuresel_gorunum: ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi
+- Erişilemeyen: tcmb_yayin/Veriler: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)>
+- Erişilemeyen: tcmb_yayin/Yayinlar: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)>
+- Erişilemeyen: tcmb_yayin/Basin Duyurulari: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)>
+- Erişilemeyen: tcmb_yayin/PPK Kararlari: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)>
+- Erişilemeyen: tcmb_yayin/Baskanin Konusmalari: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)>
 - Hedef/fiyat oranı tuhaf: MGROS Tacirler Yatırım 2026-12-22 (oran 2.23)
 - Hedef/fiyat oranı tuhaf: SAHOL Tacirler Yatırım 2026-12-22 (oran 2.36)
 - Hedef/fiyat oranı tuhaf: ASTOR Tacirler Yatırım 2026-12-22 (oran 2.54)

@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2026-12-23T21:39:55.377353+00:00",
- "uretim_tr": "2026-12-24 00:39",
+ "uretim_utc": "2026-12-24T11:46:37.256389+00:00",
+ "uretim_tr": "2026-12-24 14:46",
  "denetlenen_gun": "2026-12-23",
  "not": "Yalniz okur. Salt veri, tavsiye degildir.",
  "calisma_sayisi": 202,
@@ -709,7 +709,7 @@
  },
  "portfoy": {
   "son_guncelleme_utc": "2026-08-26T06:50:00.787081+00:00",
-  "yas_gun": 119,
+  "yas_gun": 120,
   "uyari": null
  },
  "hazirlik": {
@@ -718,7 +718,7 @@
     "dosya": "data/kap_pdf_ozet.json",
     "ad": "KAP PDF ozetleri",
     "uretim_tr": "2026-12-17 12:57",
-    "yas_saat": 155.7,
+    "yas_saat": 169.8,
     "izin_saat": 74,
     "durum": "BAYAT"
    }
@@ -726,12 +726,56 @@
   "acik_celiskiler": [],
   "erisilemeyen": [
    {
+    "kaynak": "TCMB faiz tablosu bir_hafta_repo (Actions)",
+    "neden": "robots.txt okunamadi: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issue (3. deneme)"
+   },
+   {
+    "kaynak": "TCMB faiz tablosu gecelik (Actions)",
+    "neden": "robots.txt okunamadi: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issue (3. deneme)"
+   },
+   {
+    "kaynak": "TCMB faiz tablosu gec_likidite_penceresi (Actions)",
+    "neden": "robots.txt okunamadi: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issue (3. deneme)"
+   },
+   {
+    "kaynak": "TCMB faiz tablosu reeskont_avans (Actions)",
+    "neden": "robots.txt okunamadi: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issue (3. deneme)"
+   },
+   {
+    "kaynak": "arastirma/hedeffiyat",
+    "neden": "ROBOTS hedeffiyat.com.tr OKUNAMADI: URLError: <urlopen error timed out> - istek atilmadi"
+   },
+   {
     "kaynak": "arastirma/haber",
     "neden": "ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi"
    },
    {
+    "kaynak": "arastirma/kurum_yayin_sayfalari",
+    "neden": "BOS"
+   },
+   {
     "kaynak": "arastirma/kuresel_gorunum",
     "neden": "ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi"
+   },
+   {
+    "kaynak": "tcmb_yayin/Veriler",
+    "neden": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)>"
+   },
+   {
+    "kaynak": "tcmb_yayin/Yayinlar",
+    "neden": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)>"
+   },
+   {
+    "kaynak": "tcmb_yayin/Basin Duyurulari",
+    "neden": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)>"
+   },
+   {
+    "kaynak": "tcmb_yayin/PPK Kararlari",
+    "neden": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)>"
+   },
+   {
+    "kaynak": "tcmb_yayin/Baskanin Konusmalari",
+    "neden": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)>"
    }
   ],
   "hedef_fiyat_tuhaf": [
