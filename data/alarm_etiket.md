@@ -1,23 +1,23 @@
 # Alarm etiketleri (karne hukmune gore)
 
-Karne 2026-12-23T21:35:26.332506+00:00 · SPK suzgeci 2026-12-23 · portfoy kiyasi (P2) {'P2a': 'BEKLIYOR', 'P2b': 'BEKLIYOR', 'P3': 'BEKLIYOR', 'P3_E100': 'BEKLIYOR', 'P5': 'BEKLIYOR', 'P6': 'BEKLIYOR', 'P7': 'BEKLIYOR'}.
+Karne 2026-12-24T16:42:26.642916+00:00 · SPK suzgeci 2026-12-24 · portfoy kiyasi (P2) {'P2a': 'BEKLIYOR', 'P2b': 'BEKLIYOR', 'P3': 'BEKLIYOR', 'P3_E100': 'BEKLIYOR', 'P5': 'BEKLIYOR', 'P6': 'BEKLIYOR', 'P7': 'BEKLIYOR'}.
 Kural: KALITELI -> AKSIYON (giris turunde ayrica P2 KATKI_VAR; yoksa IZLE), ADAY -> IZLE, digerleri BILGI.
 
 | Tur | Etiket | Karne hukmu | Olay | Net T+3 | t (kume) | SPK penceresi disarida: olay / net T+3 |
 |---|---|---|---|---|---|---|
-| IC_STOP | **IZLE** | ADAY | 224 | 0.065 | 0.33 | -12 / -0.008 |
-| P2_DIP_DONUS | **IZLE** | ADAY | 31 | 0.716 | 0.56 | -0 / 0.716 |
-| ACIL_CIK | **BILGI** | KENAR_YOK | 47 | -1.381 | -1.36 | -2 / -1.486 |
-| EKLEME_ADAYI | **BILGI** | YETERSIZ_ORNEK | 4 | 1.15 | 1.06 | -0 / 1.149 |
-| P2_ADAY | **BILGI** | KENAR_YOK | 182 | -0.31 | -0.91 | -4 / -0.377 |
-| P3_HACIM_BEKLE | **BILGI** | TERS | 427 | -0.615 | -3.96 | -8 / -0.587 |
-| P3_RADAR | **BILGI** | KENAR_YOK | 340 | -0.495 | -2.45 | -5 / -0.416 |
-| P3_SKOR_AL | **BILGI** | KENAR_YOK | 417 | -0.644 | -2.43 | -7 / -0.682 |
-| P4_HAZIRLIK | **BILGI** | KENAR_YOK | 828 | -0.411 | -3.52 | -10 / -0.39 |
+| IC_STOP | **IZLE** | ADAY | 249 | 0.241 | 1.25 | -14 / 0.159 |
+| P2_DIP_DONUS | **IZLE** | ADAY | 34 | 0.716 | 0.56 | -0 / 0.716 |
+| ACIL_CIK | **BILGI** | KENAR_YOK | 49 | -1.502 | -1.5 | -2 / -1.61 |
+| EKLEME_ADAYI | **BILGI** | YETERSIZ_ORNEK | 5 | 1.15 | 1.06 | -0 / 1.149 |
+| P2_ADAY | **BILGI** | KENAR_YOK | 186 | -0.31 | -1.01 | -4 / -0.371 |
+| P3_HACIM_BEKLE | **BILGI** | TERS | 477 | -0.572 | -3.96 | -9 / -0.536 |
+| P3_RADAR | **BILGI** | KENAR_YOK | 362 | -0.52 | -2.7 | -6 / -0.435 |
+| P3_SKOR_AL | **BILGI** | KENAR_YOK | 427 | -0.615 | -2.41 | -7 / -0.65 |
+| P4_HAZIRLIK | **BILGI** | KENAR_YOK | 891 | -0.437 | -3.7 | -11 / -0.412 |
 | POZ_AZALT | **BILGI** | KENAR_YOK | 39 | -2.056 | -2.08 | -0 / -2.056 |
-| SEKTOR_ROTASYONU | **BILGI** | KENAR_YOK | 639 | -0.279 | -1.97 | -42 / -0.203 |
+| SEKTOR_ROTASYONU | **BILGI** | KENAR_YOK | 700 | -0.283 | -2.01 | -42 / -0.209 |
 | STOP_KIRILDI | **BILGI** | YETERSIZ_ORNEK | 3 | -2.432 | -1.0 | -0 / -2.432 |
-| TASIMA | **BILGI** | KENAR_YOK | 64 | -0.32 | -0.87 | -3 / -0.276 |
+| TASIMA | **BILGI** | KENAR_YOK | 70 | -0.355 | -1.08 | -3 / -0.326 |
 
 ## SPK suzgecinde olan semboller (alarm verirlerse BILGI): 48
 

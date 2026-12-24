@@ -1,8 +1,8 @@
 {
- "uretim_utc": "2026-12-23T21:55",
+ "uretim_utc": "2026-12-24T16:43",
  "on_kayit_sha": "0529bca3f6bf2195d71d9bfa9b3b4fb0bfc3b52ed03ae164875799076664a84f",
  "baslangic": "2026-12-10",
- "gecen_gun": 10,
+ "gecen_gun": 11,
  "alarmlar": {
   "ACIL_CIK": {
    "hukum": "ARA_RAPOR",
@@ -82,32 +82,68 @@
   },
   "IC_STOP": {
    "hukum": "ARA_RAPOR",
-   "olay": 29,
-   "olgun": 0,
-   "farkli_seans": 0,
+   "olay": 30,
+   "olgun": 5,
+   "farkli_seans": 1,
    "bayrakli_oran": 0.0,
-   "ort_d10": null,
+   "ort_d10": -0.329,
    "t_gun_kumeli": null,
-   "G_kume": null,
-   "plasebo_p": null,
+   "G_kume": 1,
+   "plasebo_p": 0.9648,
    "hafta_bootstrap_ga95": null,
-   "carpiklik": null,
-   "kumulatif_azami_dusus_puan": null,
-   "en_kotu": null,
+   "carpiklik": 1.401,
+   "kumulatif_azami_dusus_puan": -11.68,
+   "en_kotu": -4.291,
    "ikincil": {
-    "d3": null,
+    "d3": {
+     "n": 5,
+     "ort": 0.863,
+     "medyan": 0.726
+    },
     "d20": null,
-    "d10_iyimser": null,
-    "d10_muhafazakar": null,
-    "d10_cift_yon": null,
-    "d10_stres": null,
-    "d10_cift_yon_stres": null,
+    "d10_iyimser": {
+     "n": 5,
+     "ort": -0.241,
+     "medyan": -3.038
+    },
+    "d10_muhafazakar": {
+     "n": 5,
+     "ort": -0.198,
+     "medyan": -2.661
+    },
+    "d10_cift_yon": {
+     "n": 5,
+     "ort": -0.454,
+     "medyan": -2.879
+    },
+    "d10_stres": {
+     "n": 5,
+     "ort": -0.454,
+     "medyan": -2.879
+    },
+    "d10_cift_yon_stres": {
+     "n": 5,
+     "ort": -0.704,
+     "medyan": -3.129
+    },
     "d10_ertesi_acilis": null,
-    "seans_ici": null,
-    "d10_xu100": null,
-    "d10_sektor": null
+    "seans_ici": {
+     "n": 5,
+     "ort": -0.271,
+     "medyan": -0.221
+    },
+    "d10_xu100": {
+     "n": 5,
+     "ort": 0.414,
+     "medyan": -2.011
+    },
+    "d10_sektor": {
+     "n": 4,
+     "ort": -4.79,
+     "medyan": -6.218
+    }
    },
-   "plasebo_ort_d10": null,
+   "plasebo_ort_d10": 5.614,
    "G_kohortu": {
     "olay": 0,
     "ort_d10": null,
@@ -115,11 +151,16 @@
     "etiket_sarti_10_olay": false
    },
    "poz_kaynak": {
-    "NONE": 17,
+    "NONE": 18,
     "RESEARCH": 12
    },
-   "surum_kirilimi": {}
+   "surum_kirilimi": {
+    "v163.2": {
+     "n": 5,
+     "ort": -0.329
+    }
+   }
   }
  },
- "defter_bilgi": "toplam deneme 159; global esik z 3.42 (aile esigi kural 10'a gore ayrica)"
+ "defter_bilgi": "toplam deneme 222; global esik z 3.51 (aile esigi kural 10'a gore ayrica)"
 }
