@@ -1,6 +1,30 @@
 # Resmi Gazete - piyasa ile ilgili basliklar (son 7 gun; salt veri, tavsiye degildir)
 
-Uretim 2026-12-23T20:03 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+Uretim 2026-12-24T05:24 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+
+## 2026-12-24 - sayi 33470 (22 baslik, 8 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261224.htm)
+- [–– 23/11/2021 Tarihli ve 4858 Sayılı Cumhurbaşkanı Kararıyla Onaylanan Ekonomik İşbirliği Teşkilatı (EİT) Kültür Enstitüsü Şartının Türkiye Cumhuriyeti Bakımından Sona Erdirilmesi Hakkında Karar (Kara](https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-12.pdf)
+  - 24 Aralık 2026 PERŞEMBE Resmi Gazete Sayı : 33470 CUMHURBAŞKANI KARARI Karar Sayısı: 12140 23/11/2021 tarihli ve 4858 sayılı Cumhurbaşkanı Kararıyla onaylanan “Ekon…
+  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
+- [–– Hasılat Esaslı Vergilendirme Usulü Uygulanacak Sektör ve Vergi Oranı Hakkında Karar (Karar Sayısı: 12144)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-16.pdf)
+  - Yururluk: MADDE 2- Bu Karar 1/1/2027 tarihinde yürürlüğe girer.
+  - 24 Aralık 2026 PERŞEMBE Resmi Gazete Sayı : 33470 CUMHURBAŞKANI KARARI Karar Sayısı: 12144 Hasılat esaslı vergilendirme usulü uygulanacak sektör ve vergi oranı hakk…
+  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
+- [–– 5510 Sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun Geçici 108 inci Maddesinin Uygulanma Süresinin 31/12/2027 Tarihine Kadar Uzatılması Hakkında Karar (Karar Sayısı: 12145)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-17.pdf)
+  - 24 Aralık 2026 PERŞEMBE Resmi Gazete Sayı : 33470 CUMHURBAŞKANI KARARI Karar Sayısı: 12145 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun geçici…
+  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
+- [–– Elektrik, Su ve Gaz Sayaçları Muayene Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-4.htm) — Sanayi ve Teknoloji Bakanlığından
+  - Yururluk: MADDE 2- Bu Yönetmelik yayımı tarihinde yürürlüğe girer.
+  - MADDE 3- (1) Bu maddenin yayımı tarihi itibarıyla kullanımda olan elektrik sayaçlarından 1/1/2016 -31/12/2016 tarihleri arasında piyasaya arz edilmiş veya son muayenesi bu tarihler arasında gerçekleştirilmiş olanların 31/12/2027 tarihine kadar mua…
+- [–– Ölçü ve Ölçü Aletlerinden Alınacak Muayene ve Damgalama Ücret Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-5.htm) — Sanayi ve Teknoloji Bakanlığından
+  - Yururluk: MADDE 2- Bu Yönetmelik 1/1/2027 tarihinde yürürlüğe girer.
+- [–– Türkiye Ürün İhtisas Borsasında Aracılık Faaliyetleri ile Aracıların Gözetimi ve Denetimi Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-6.htm) — Ticaret Bakanlığından
+  - Yururluk: MADDE 2- Ticaret Bakanlığı ile Sermaye Piyasası Kurulunca birlikte hazırlanan bu Yönetmelik yayımı tarihinde yürürlüğe girer.
+  - MADDE 1- 20/4/2019 tarihli ve 30751 sayılı Resmî Gazete’de yayımlanan Türkiye Ürün İhtisas Borsasında Aracılık Faaliyetleri ile Aracıların Gözetimi ve Denetimi Hakkında Yönetmeliğin geçici 1 inci maddesinde yer alan “31/12/2026” ibaresi “31/12/2028” şeklinde değiştirilmiştir.
+- [–– Türkiye Odalar ve Borsalar Birliği ile Odalar ve Borsalar Bütçe ve Muhasebe Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-7.htm) — Türkiye Odalar ve Borsalar Birliğinden
+  - Yururluk: MADDE 10- Bu Yönetmeliğin; a) 5 inci, 6 ncı , 7 nci , 8 inci ve 9 uncu maddeleri 1/1/2027 tarihinde, b) Diğer maddeleri yayımı tarihinde, yürürlüğe girer.
+- [–– Su, Elektrik ve Gaz Sayaçları Tamir ve Ayar Ücret Tarifesi Hakkında Tebliğ (No: MSÜGGM – 2026/1)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-8.htm) — Sanayi ve Teknoloji Bakanlığından
+  - Yururluk: MADDE 6- (1) Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.
 
 ## 2026-12-23 - sayi 33469 (17 baslik, 1 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261223.htm)
 - [–– 2027 Yılına Ait Genel Yatırım ve Finansman Programının Uygulanmasına İlişkin Usul ve Esasların Belirlenmesine Dair Tebliğ](https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-6.htm) — Hazine ve Maliye Bakanlığından
@@ -43,11 +67,6 @@ Uretim 2026-12-23T20:03 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil
   - Yururluk: MADDE 2- Bu Tebliğ yayımı tarihinde yürürlüğe girer.
 - [–– Tasarruf Mevduatı Sigorta Fonu Fon Kurulunun 03/12/2026 Tarihli ve 2026/880 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-12.pdf) — Tasarruf Mevduatı Sigorta Fonu Başkanlığından
   - TASARRUF MEVDUATI SİGORTA FONU FON KURULU KARARI Karar No: 2026/880 Karar Tarihi: 03.12.2026 Fon Kurulu Başkanlığının 02.12.2026 tarihli yazıları ekinde gönderilen Tasarruf Mevduatı Sigorta Fonunun (Fon) 02.12.2026 tarihli ve 80249167-020.01-9 sayılı yazısının incelenmesi sonucunda; “Sigortaya Tabi 
-  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
-
-## 2026-12-17 - sayi 33463 (18 baslik, 1 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261217.htm)
-- [–– Reeskont ve Avans İşlemlerinde Uygulanacak Faiz Oranlarının Tespiti](https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-4.pdf) — Türkiye Cumhuriyet Merkez Bankasından
-  - Bankamızca, vadesine en çok 3 ay kalan senetler karşılığında yapılacak reeskont işlemlerinde uygulanacak iskonto faiz oranı yıllık yüzde 36.75, avans işlemlerinde uygulanacak faiz oranı ise yıllık yüzde 37.75 olarak tespit edilmiştir.
   - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
 
 Gozlem amaclidir, tavsiye degildir.
