@@ -1,8 +1,8 @@
 # KAP ikincil baslik takibi (ikincil - KAP'tan teyit edilmeli; tavsiye degildir)
 
-Uretim 2026-12-23 20:54 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 49.
+Uretim 2026-12-24 05:43 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 2.
 
-**Tazelik: TAZE** — en yeni baslik 2026-12-23T22:42 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
+**Tazelik: TAZE** — en yeni baslik 2026-12-24T08:32 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
 
 | Kaynak | robots | Sayfa | Baslik | En yeni | Tazelik |
 |---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Uretim 2026-12-23 20:54 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni 
 | Google Haberler - KAP bildirimi | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
 | Google Haberler - KAP özel durum | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
 | CNN Türk Finans KAP haberleri | IZINLI | OK | 19 | 2026-12-23T22:42 | TAZE |
-| Borsatek KAP haberleri | IZINLI | OK | 172 | 2026-12-23T22:42 | TAZE |
+| Borsatek KAP haberleri | IZINLI | OK | 172 | 2026-12-24T08:32 | TAZE |
 | Rota Borsa sirket haberleri | IZINLI | OK | 22 | 2026-12-23T21:51 | TAZE |
 
 | Izlenen | Onemli | Kodlar | Tarih | Kaynak | Baslik |
@@ -40,7 +40,7 @@ Uretim 2026-12-23 20:54 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni 
 | EREGL (takip seti) |  | EREGL | 2026-12-23T19:22 | Borsatek KAP haberleri | [Ereğli Demir Çelik’in kayıtlı sermaye tavanı 14 milyar TL’ye çıkarıldı](https://www.borsatek.com/eregl-sermaye-tavani-artirimi/) |
 | KRDMD (model portfoy MP1) |  | KRDMD | 2026-12-23T18:23 | Rota Borsa sirket haberleri | [Kardemir’den (KRDMD) satış duyurusu](https://rotaborsa.com/kardemirden-krdmd-satis-duyurusu-12/) |
 | KRDMD (model portfoy MP1) |  | KRDMD | 2026-12-23T18:16 | Borsatek KAP haberleri | [Kardemir, Ocak-Mart 2027 dönemi için ürün satışı programladı](https://www.borsatek.com/krdma-ocak-mart-2027-satis-programi/) |
-| KCHOL (aday IZLE) |  | KCHOL | 2026-12-23T18:15 | Borsatek KAP haberleri | [Koç’de organizasyonel değişiklik; Arçelik Genel Müdürü doğrudan CEO’ya raporlayacak](https://www.borsatek.com/kchol-organizasyonel-degisiklik-arccelik/) |
+| KCHOL (aday IZLE) |  | KCHOL | 2026-12-23T18:15 | Borsatek KAP haberleri | [Koç’ta organizasyonel değişiklik; Arçelik Genel Müdürü doğrudan CEO’ya raporlayacak](https://www.borsatek.com/kchol-organizasyonel-degisiklik-arccelik/) |
 | EKGYO (takip seti) |  | EKGYO | 2026-12-23T16:50 | Rota Borsa sirket haberleri | [Emeklilik yatırım fonu Emlak Konut GYO’da (EKGYO) yüzde 3 sınırının altına düştü](https://rotaborsa.com/emeklilik-yatirim-fonu-emlak-konut-gyoda-ekgyo-yuzde-3-sinirinin-altina-dustu/) |
 | IEYHO (fon krizi) |  | IEYHO | 2026-12-23T16:05 | Borsatek KAP haberleri | [Işıklar Enerji, Çemaş Döküm paylarını Özışık İnşaat’a satıyor](https://www.borsatek.com/ieyho-cemas-pay-satisi/) |
 | TAVHL (takip seti) |  | TAVHL | 2026-12-23T15:53 | Rota Borsa sirket haberleri | [Tav Havalimanları’ndan (TAVHL) Almatı Havalimanı açıklaması](https://rotaborsa.com/tav-havalimanlarindan-tavhl-almati-havalimani-aciklamasi-2/) |
@@ -78,12 +78,10 @@ Uretim 2026-12-23 20:54 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni 
 
 ## Hak kullanimi gunleri (temettu, bedelsiz) - Yahoo, ikincil
 
-Uretim 2026-12-23T20:54 UTC; 112/112 hisse okundu (OK). Gecmiste KAP gunlerinin %96.4 kadarini yakaladi. Bedelli artirim cogu zaman gorunmez. O gun hissedeki dusus ve cikis alarmi 'fiyat duzeltmesi kaynakli olabilir' notuyla okunur.
+Uretim 2026-12-24T05:43 UTC; 112/112 hisse okundu (OK). Gecmiste KAP gunlerinin %96.4 kadarini yakaladi. Bedelli artirim cogu zaman gorunmez. O gun hissedeki dusus ve cikis alarmi 'fiyat duzeltmesi kaynakli olabilir' notuyla okunur.
 
-- Yaklasan: 2026-12-23 AYGAZ (model portfoy MP1)
 - Yaklasan: 2027-01-06 ENKAI (takip seti)
 - Son 7 gun: 2026-12-23 AYGAZ temettu 4.65 TL/pay
-- Son 7 gun: 2026-12-16 BIMAS temettu 2.5 TL/pay
 
 Ikincil kaynaktir: KAP'taki asil bildirimle (elle) teyit edilmeden brifingde kesin bilgi olarak kullanilmaz.
 
