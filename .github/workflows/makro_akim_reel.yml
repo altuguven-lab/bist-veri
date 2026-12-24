@@ -24,6 +24,10 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          # 24.12 (paket206): sirada bekleyen kosu, tetiklendigi andaki ESKI commit'i aliyordu; once biten kosunun commit'iyle
+          # ayni dosyalarda cakisip dusuyordu (51593569915). ref: main -> is basladigi andaki guncel dal alinir.
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
