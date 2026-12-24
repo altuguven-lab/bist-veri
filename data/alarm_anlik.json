@@ -1,7 +1,7 @@
 {
  "gun": "2026-12-24",
- "son_bar": null,
- "fiyat_guncelleme_utc": "2026-12-24T07:05:35.420044Z",
+ "son_bar": "2026-12-24 10:15:00+03:00",
+ "fiyat_guncelleme_utc": "2026-12-24T07:35:35.015263Z",
  "alarmlar": [
   {
    "saat_tr": "10:00",
@@ -11,8 +11,8 @@
    "tip": "giris",
    "alarm_fiyat": 30.98,
    "alarmda_gun_ici_pct": 0.78,
-   "son": null,
-   "alarmdan_pct": null
+   "son": 31.08,
+   "alarmdan_pct": 0.32
   },
   {
    "saat_tr": "10:00",
@@ -22,8 +22,30 @@
    "tip": "giris",
    "alarm_fiyat": 170.2,
    "alarmda_gun_ici_pct": 1.25,
-   "son": null,
-   "alarmdan_pct": null
+   "son": 169.2,
+   "alarmdan_pct": -0.59
+  },
+  {
+   "saat_tr": "10:15",
+   "kod": "HALKB",
+   "sinyal": "P3_SKOR_AL",
+   "karar": "ADAY AL",
+   "tip": "giris",
+   "alarm_fiyat": 38.14,
+   "alarmda_gun_ici_pct": 3.03,
+   "son": 38.06,
+   "alarmdan_pct": -0.21
+  },
+  {
+   "saat_tr": "10:15",
+   "kod": "YKBNK",
+   "sinyal": "P3_SKOR_AL",
+   "karar": "ADAY AL",
+   "tip": "giris",
+   "alarm_fiyat": 32.76,
+   "alarmda_gun_ici_pct": 2.95,
+   "son": 32.78,
+   "alarmdan_pct": 0.06
   }
  ],
  "adaylar": [
@@ -31,61 +53,61 @@
    "kod": "TOASO",
    "durum": "ARASTIR",
    "aday_gunu": "2026-12-23",
-   "gun_ici_pct": null
+   "gun_ici_pct": 0.0
   },
   {
    "kod": "DOHOL",
    "durum": "ARASTIR",
    "aday_gunu": "2026-12-23",
-   "gun_ici_pct": null
+   "gun_ici_pct": 0.95
   },
   {
    "kod": "TUPRS",
    "durum": "ARASTIR",
    "aday_gunu": "2026-12-23",
-   "gun_ici_pct": null
+   "gun_ici_pct": 1.07
   },
   {
    "kod": "THYAO",
    "durum": "IZLE",
    "aday_gunu": "2026-12-23",
-   "gun_ici_pct": null
+   "gun_ici_pct": 1.4
   },
   {
    "kod": "BIMAS",
    "durum": "IZLE",
    "aday_gunu": "2026-12-23",
-   "gun_ici_pct": null
+   "gun_ici_pct": 0.83
   },
   {
    "kod": "ALARK",
    "durum": "IZLE",
    "aday_gunu": "2026-12-23",
-   "gun_ici_pct": null
+   "gun_ici_pct": 0.57
   },
   {
    "kod": "GLYHO",
    "durum": "IZLE",
    "aday_gunu": "2026-12-23",
-   "gun_ici_pct": null
+   "gun_ici_pct": 2.42
   },
   {
    "kod": "TRENJ",
    "durum": "IZLE",
    "aday_gunu": "2026-12-23",
-   "gun_ici_pct": null
+   "gun_ici_pct": 1.27
   },
   {
    "kod": "CCOLA",
    "durum": "IZLE",
    "aday_gunu": "2026-12-23",
-   "gun_ici_pct": null
+   "gun_ici_pct": 0.65
   },
   {
    "kod": "KCHOL",
    "durum": "IZLE",
    "aday_gunu": "2026-12-23",
-   "gun_ici_pct": null
+   "gun_ici_pct": 0.72
   }
  ],
  "onceki_kapanis_gunu": "2026-12-23"
