@@ -24,4 +24,4 @@ Son 15 dk bar 2026-12-24 17:45:00+03:00 · fiyat Yahoo, birkaç dakika gecikmeli
 | 17:45 | TCELL | P3_SKOR_AL (giris) | ADAY AL | 81.45 | %+0.87 | 81.45 | %+0.00 |
 | 18:01 | AKBNK | IC_STOP (risk) | PAS GEC | 58.8 | %+1.64 | 58.8 | %+0.00 |
 
-Aday tablosu (2026-12-23 kararı) bugün: TOASO (ARASTIR) %-0.17 · DOHOL (ARASTIR) %+2.06 · TUPRS (ARASTIR) %-0.36 · THYAO (IZLE) %+0.29 · BIMAS (IZLE) %+0.96 · ALARK (IZLE) %+0.10 · GLYHO (IZLE) %+2.23 · TRENJ (IZLE) %+1.72 · CCOLA (IZLE) %+0.00 · KCHOL (IZLE) %+0.17
+Aday tablosu (2026-12-24 kararı) bugün: BIMAS (ARASTIR) %+0.96 · DOHOL (ARASTIR) %+2.06 · TOASO (ARASTIR) %-0.17 · ASELS (IZLE) %+1.88 · THYAO (IZLE) %+0.29 · PGSUS (IZLE) %-1.84 · TUPRS (IZLE) %-0.36 · EREGL (IZLE) %+2.93 · GLYHO (IZLE) %+2.23 · HALKB (IZLE) %+4.11 · TRENJ (IZLE) %+1.72 · GARAN (IZLE) %+0.86 · YKBNK (IZLE) %+3.39 · KCHOL (IZLE) %+0.17 · TTKOM (IZLE) %+1.53
