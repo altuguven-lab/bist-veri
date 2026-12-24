@@ -1,6 +1,6 @@
 # Görüş akışı (Katman B: ekonomist, düşünce kuruluşu, uluslararası kurum, sektör bültenleri)
 
-Üretim 2026-12-23T20:56 UTC. Yalnız başlık ve bağlantı; metin kopyalanmaz. Konu etiketi başlıktan; görüşün yönü otomatik sınıflanmaz. Gözlem amaçlıdır, tavsiye değildir.
+Üretim 2026-12-24T05:21 UTC. Yalnız başlık ve bağlantı; metin kopyalanmaz. Konu etiketi başlıktan; görüşün yönü otomatik sınıflanmaz. Gözlem amaçlıdır, tavsiye değildir.
 
 ## Kaynak durumu (robots.txt bu çalışmada okundu)
 

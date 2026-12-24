@@ -9,7 +9,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 30 |
 | haber | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
-| kurum_yayin_sayfalari | OK | 34 |
+| kurum_yayin_sayfalari | OK | 33 |
 | kuresel_gorunum | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
 | robots.txt arastirma.isyatirim.com.tr | IZINLI: robots.txt izin veriyor | - |
 | robots.txt hedeffiyat.com.tr | IZINLI: robots.txt izin veriyor | - |
@@ -54,8 +54,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | 2026-12-17 | EKGYO | İş Yatırım (A) | 27.83 | AL | ASAGI (33.15 → -16.0%) | ✅ (toplayıcı) |
 | 2026-12-17 | TTKOM | İş Yatırım (A) | 71.06 | AL | ASAGI (88.75 → -19.9%) | ✅ (toplayıcı) |
 | 2026-12-17 | SAHOL | İş Yatırım (A) | 172.0 | AL | ASAGI (181.0 → -5.0%) | ✅ (toplayıcı) |
-| 2026-12-16 | TOASO | HSBC (-) | 450.0 | AL | YUKARI (380.0 → 18.4%) | ✅ (toplayıcı) |
-| 2026-12-16 | THYAO | Gedik Yatırım (B) | 483.0 | Endeks Üstü Getiri | AYNI | ✅ (toplayıcı) |
 
 ## Diğer BIST100 hedef/tavsiye (son 7 gün)
 
@@ -94,6 +92,8 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-24 [Günlük Açığa Satış Bilgileri 24/12/2026](https://arastirma.isyatirim.com.tr/2026/12/24/gunluk-aciga-satis-bilgileri-24-12-2026/) (diger)
+- 2026-12-23 [Uluslararası Piyasalar Kapanış Raporu – 23.12.2026](https://arastirma.isyatirim.com.tr/2026/12/24/uluslararasi-piyasalar-kapanis-raporu-23-12-2026/) (diger)
 - 2026-12-23 [İş Varant Raporu: İş Varant 23/12/2026](https://arastirma.isyatirim.com.tr/2026/12/23/is-varant-raporu-is-varant-23-12-2026/) (diger)
 - 2026-12-23 [FX Teknik Analiz Raporu 23/12/2026](https://arastirma.isyatirim.com.tr/2026/12/23/fx-teknik-analiz-raporu-23-12-2026/) (diger)
 - 2026-12-23 [İş Varant | Duyuru 23/12/2026](https://arastirma.isyatirim.com.tr/2026/12/23/is-varant-duyuru-23-12-2026/) (diger)
@@ -104,16 +104,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-23 [Günlük Yabancı Oranları 23/12/2026](https://arastirma.isyatirim.com.tr/2026/12/23/gunluk-yabanci-oranlari-23-12-2026/) (diger)
 - 2026-12-23 [Teknik Bülten 23/12/2026](https://arastirma.isyatirim.com.tr/2026/12/23/teknik-bulten-23-12-2026/) (diger)
 - 2026-12-23 [Günlük Açığa Satış Bilgileri 23/12/2026](https://arastirma.isyatirim.com.tr/2026/12/23/gunluk-aciga-satis-bilgileri-23-12-2026/) (diger)
-- 2026-12-22 [Uluslararası Piyasalar Kapanış Raporu – 22.12.2026](https://arastirma.isyatirim.com.tr/2026/12/23/uluslararasi-piyasalar-kapanis-raporu-22-12-2026/) (diger)
-- 2026-12-22 [İş Varant Raporu: İş Varant 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/is-varant-raporu-is-varant-22-12-2026/) (diger)
-- 2026-12-22 [ELÜS Günlük Bülteni 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/elus-gunluk-bulteni-22-12-2026/) (diger)
-- 2026-12-22 [FX Teknik Analiz Raporu 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/fx-teknik-analiz-raporu-22-12-2026/) (diger)
-- 2026-12-22 [En Çok Önerilenler Listesinde Değişiklikler](https://arastirma.isyatirim.com.tr/2026/12/22/en-cok-onerilenler-listesinde-degisiklikler-53/) (diger)
-- 2026-12-22 [Piyasalarda Bugün 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/piyasalarda-bugun-22-12-2026/) (diger)
-- 2026-12-22 [TRCAS.IS: Turcas Holding Toplantı Notları](https://arastirma.isyatirim.com.tr/2026/12/22/trcas-is-turcas-holding-toplanti-notlari/) (diger)
-- 2026-12-22 [Pay Geri Alımları 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/pay-geri-alimlari-22-12-2026/) (diger)
-- 2026-12-22 [Günlük Yabancı Oranları 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/gunluk-yabanci-oranlari-22-12-2026/) (diger)
-- 2026-12-22 [Teknik Bülten 22/12/2026](https://arastirma.isyatirim.com.tr/2026/12/22/teknik-bulten-22-12-2026/) (diger)
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
@@ -145,7 +135,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Kurumların kendi Türkiye notları (ING THINK vb., birincil ✅; yeni görülenler önce)
 
-- 2026-12-16 **ING**: [Turkey 16 December Monitoring Turkey: Reserve pressures delay monetary easing Read this Article](https://think.ing.com/articles/monitoring-turkey-reserve-pressures-delay-monetary-easing/)
+- (yok)
 
 ## Küresel kurum görünümleri ve yayınları (son 14 gün; haber ◐, kurum sayfası ✅)
 
@@ -167,8 +157,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-17 **ING**: [17 December FX Daily: One last central bank super-Thursday We expect hikes by the ECB and BoE today](https://think.ing.com/articles/fx-daily-one-last-central-bank-super-thursday/)
 - 2026-12-17 **ING**: [Real Estate, Housing & Construction 17 December Dutch construction volumes to stagnate in 2027 ING Research expects Dutch construction output to shrink slightly in 2026 and stay flat in 2027](https://think.ing.com/articles/dutch-construction-volumes-stagnate-2027/)
 - 2026-12-17 **ING**: [17 December Dutch construction volumes to stagnate in 2027 ING Research expects Dutch construction output to shrink slightly in 2026 and stay flat in 2027](https://think.ing.com/articles/dutch-construction-volumes-stagnate-2027/)
-- 2026-12-16 **Barclays**: [Republic Services stock rating upgraded by Barclays on 2027 growth outlook - Investing.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxPN0x3VE5qREFYeXkzV0UwODlhdVp0aTF3eGNWVkltczEyeVZmMzhGclNRZV8xVkJNZ1VkWjdhTVlfQktNTzg5dGVpOWxudXByX2RjYjJsUi1BRHhFZFRSUmJyMHNRUFZlcmhwbHVPTVY4QzQwLVNoWk5GLTlvb21NM2hjMC1PdEZqRVJydmRyNUZpYzFZbFUwWFlQYzBkRVhMRDlZY2N4ZVpsWV9mQndLajdpYjFVeWlRT2tQVXVpVXFVaExRN3JfQnBmMlozZkE?oc=5)
-- 2026-12-16 **UBS**: [UBS forecast sees gold back above $5,500/oz in 2027 if AI bet fails and economy falters - Kitco](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNGRMZG5CVlY2QzRTX1NYck54X0VhVWZ1Zlc4WlJkZzQwVjgtY2wzdUVibHAzaUNzYmxpRFBJdS12YThiajdGNXRqaUdPUFBNR3hfZ2wxS1p6SnpZa25ZVG1HMV94TEZaYzdyRk5nQjA4dXRJcG9fN3Q2WU05STJHT3BoRnNPSUU2bjJNSXdnTUZzVmQ0TG1HZmdPN3k1S0RvT0VKR2dNbHViNVhBX1QyaTJiUVBfVV9iNVdn?oc=5)
 
 ## Yabancı aracı kurum takas haberleri (son 7 gün, ◐; araştırma değil, işlem akışı)
 

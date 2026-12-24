@@ -1,14 +1,6 @@
 # Kurum notları (birincil sayfa özeti; salt veri, tavsiye değildir)
 
-Üretim 2026-12-23T20:57 UTC. Kaynak: kurumların kendi sayfaları, GitHub Actions okuması (robots.txt'e uyulur). Yalnız sayfanın tarihi, kurumun kendi kısa özeti ve rakamlı kısa cümleler; not metni kopyalanmaz.
-
-## 2026-12-16 · ING · [Turkey 16 December Monitoring Turkey: Reserve pressures delay monetary easing Read this Article](https://think.ing.com/articles/monitoring-turkey-reserve-pressures-delay-monetary-easing/)
-- sayfa tarihi: 2026-12-16 (json-ld) · okuma 2026-12-18T13:15 UTC
-- kurumun özeti: Monitoring Turkey on monthly economic developments
-- rakam: Reserves declined over this period, partly due to lower gold prices and partly as foreign investors reacted to developments in the funds.
-- rakam: The first of these measures effectively raised the average funding cost by around 300 basis points, creating a tightening effect on financial conditions.
-- rakam: The CBT’s net FX position recorded a US$28.5bn decline over 13-27 November, not only due to lower gold prices, but more importantly also because of large net FX sales during this period.
-- rakam: We currently expect the rate cuts to resume in March.
+Üretim 2026-12-24T05:22 UTC. Kaynak: kurumların kendi sayfaları, GitHub Actions okuması (robots.txt'e uyulur). Yalnız sayfanın tarihi, kurumun kendi kısa özeti ve rakamlı kısa cümleler; not metni kopyalanmaz.
 
 ## 2026-12-18 · ING · [FX 18 December FX Daily: Hawkish BoJ hike gives yen a chance A 25bp hike has provided a little support to the yen](https://think.ing.com/articles/fx-daily-hawkish-boj-hike-gives-yen-a-chance/)
 - sayfa tarihi: 2026-12-18 (json-ld) · okuma 2026-12-18T13:15 UTC
@@ -57,36 +49,5 @@
 - rakam: We now see a stronger dollar into 1Q27, but still expect a turn lower in the greenback from 2Q27.
 - rakam: All assume a 25bp hike, which has been fully priced in for some time.
 - rakam: Markets have, however, recently become less convinced about another hike in 2027.
-
-## 2026-12-16 · ING · [Commodities, Food & Agri 16 December What Australia's gold sale tells us about central bank demand Australia's gold sale is not, on its own, a bearish](https://think.ing.com/articles/what-australias-gold-sale-tells-us-about-central-bank-demand/)
-- sayfa tarihi: 2026-12-16 (json-ld) · okuma 2026-12-18T13:15 UTC
-- kurumun özeti: Australia's gold sale is not, on its own, a bearish signal
-- rakam: The sale raised around A$7.2 billion, with the proceeds retained in foreign currency reserves.
-- rakam: Gold's rally had lifted its share of the RBA's unhedged reserves portfolio to 22% by the end of July, despite the bank keeping its holdings unchanged at 80 tonnes since 1997.
-- rakam: The RBA has now introduced a 10% benchmark allocation to gold and will buy or sell to keep its holdings broadly aligned with that target.
-- rakam: Central banks bought an estimated 675 tonnes of gold in the first nine months of 2026, 6% more than a year earlier.
-
-## 2026-12-16 · ING · [Czech Republic 16 December Czech producer prices firm, but oil outlook points to lower inflation Pricing have firmed across production sectors, which ](https://think.ing.com/articles/czech-produer-prices-firm-but-oil-outlook-points-to-lower-inflation/)
-- sayfa tarihi: 2026-12-16 (json-ld) · okuma 2026-12-18T13:15 UTC
-- kurumun özeti: Pricing have firmed across production sectors, which we interpret as evidence of second-round effects from higher input costs
-- rakam: The potential for lower oil prices brings our inflation outlook down and reduces the need for any policy tightening
-- rakam: Czech industrial producer prices rose 4.7% year-on-year and 0.3% month-on-month in November, coming in slightly stronger than market participants had expected.
-- rakam: Prices of construction work were 4.4% higher than last November and picked up by 0.2% from the previous month.
-- rakam: The annual rate of price growth in market services increased marginally to 3.2% in November, with prices rising by 0.1% on the month.
-
-## 2026-12-16 · ING · [16 December FX Daily: Currency weakness to enter policy equation We expect a hawkish hold by Sweden's Riksbank today](https://think.ing.com/articles/fx-daily-currency-weakness-to-enter-policy-equation/)
-- sayfa tarihi: 2026-12-16 (json-ld) · okuma 2026-12-18T13:15 UTC
-- kurumun özeti: We expect a hawkish hold by Sweden's Riksbank today
-- rakam: We now see a stronger dollar into 1Q27, but still expect a turn lower in the greenback from 2Q27.
-- rakam: There was little reaction to the hotter-than-expected US core PPI at 0.4% MoM yesterday, signalling most of the inflation story is already baked in.
-- rakam: That may be a somewhat mechanical reaction to equity weakness, but the curve is also tentatively building for lower interest rates down the road, possibly on the back of lower energy prices.
-- rakam: It’s quite telling that the USD overnight rate priced one-year ahead is around 40bp below its September and early-December highs.
-
-## 2026-12-16 · ING · [16 December Rates Spark: Inflation first but growth a close second Disappointing eurozone PMIs would make a dovish turn in markets more likely](https://think.ing.com/articles/rates-spark-inflation-first-but-growth-a-close-second/)
-- sayfa tarihi: 2026-12-16 (json-ld) · okuma 2026-12-18T13:15 UTC
-- kurumun özeti: Disappointing eurozone PMIs would make a dovish turn in markets more likely
-- rakam: Following a small dip immediately after the start of the Iran conflict, eurozone growth numbers held remarkably well.
-- rakam: Market positioning for a terminal ECB rate of 3% or higher looks overblown, in our view.
-- rakam: Our base case is still for growth to hold up, but the rate implications of a broader slowdown would be significant.
 
 Gözlem amaçlıdır, tavsiye değildir.
