@@ -1,0 +1,1486 @@
+{
+ "gun": "2026-12-24",
+ "veri_kesimi": "2026-12-24",
+ "uye": 100,
+ "fiyatsiz_uye": [],
+ "arastir": [
+  "BIMAS",
+  "DOHOL",
+  "TOASO"
+ ],
+ "izle": [
+  "ASELS",
+  "THYAO",
+  "PGSUS",
+  "TUPRS",
+  "EREGL",
+  "GLYHO",
+  "HALKB",
+  "TRENJ",
+  "GARAN",
+  "YKBNK",
+  "KCHOL",
+  "TTKOM"
+ ],
+ "satirlar": [
+  {
+   "kod": "DOHOL",
+   "F": 1,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 2,
+   "rs20_puan": 25.55,
+   "neden": [],
+   "kombinasyon": "F+T",
+   "durum": "ARASTIR"
+  },
+  {
+   "kod": "TOASO",
+   "F": 1,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 2,
+   "rs20_puan": 21.83,
+   "neden": [],
+   "kombinasyon": "F+T",
+   "durum": "ARASTIR"
+  },
+  {
+   "kod": "ENERY",
+   "F": 1,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": 21.75,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "F",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "AHGAZ",
+   "F": 1,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": 19.93,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "F",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "ASELS",
+   "F": 1,
+   "T": 0,
+   "A": 1,
+   "C": 1,
+   "skor": 2,
+   "rs20_puan": 19.01,
+   "neden": [
+    "CELISKI"
+   ],
+   "kombinasyon": "F+A",
+   "durum": "IZLE"
+  },
+  {
+   "kod": "ISDMR",
+   "F": 1,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": 15.21,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "F",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "ALTNY",
+   "F": 1,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": 14.99,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "F",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "ISCTR",
+   "F": 1,
+   "T": 0,
+   "A": 0,
+   "C": 1,
+   "skor": 1,
+   "rs20_puan": 12.96,
+   "neden": [
+    "SKOR<2",
+    "CELISKI"
+   ],
+   "kombinasyon": "F",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "THYAO",
+   "F": 1,
+   "T": 1,
+   "A": 0,
+   "C": 1,
+   "skor": 2,
+   "rs20_puan": 12.9,
+   "neden": [
+    "CELISKI"
+   ],
+   "kombinasyon": "F+T",
+   "durum": "IZLE"
+  },
+  {
+   "kod": "BIMAS",
+   "F": 1,
+   "T": 1,
+   "A": 1,
+   "C": 0,
+   "skor": 3,
+   "rs20_puan": 12.71,
+   "neden": [],
+   "kombinasyon": "F+T+A",
+   "durum": "ARASTIR"
+  },
+  {
+   "kod": "PGSUS",
+   "F": 1,
+   "T": 0,
+   "A": 1,
+   "C": 0,
+   "skor": 2,
+   "rs20_puan": 12.17,
+   "neden": [
+    "ILK3_DISI"
+   ],
+   "kombinasyon": "F+A",
+   "durum": "IZLE"
+  },
+  {
+   "kod": "TUPRS",
+   "F": 1,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 2,
+   "rs20_puan": 10.79,
+   "neden": [
+    "ILK3_DISI"
+   ],
+   "kombinasyon": "F+T",
+   "durum": "IZLE"
+  },
+  {
+   "kod": "EREGL",
+   "F": 1,
+   "T": 0,
+   "A": 1,
+   "C": 0,
+   "skor": 2,
+   "rs20_puan": 9.95,
+   "neden": [
+    "ILK3_DISI"
+   ],
+   "kombinasyon": "F+A",
+   "durum": "IZLE"
+  },
+  {
+   "kod": "TTRAK",
+   "F": 1,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": 9.93,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "F",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "GLYHO",
+   "F": 1,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 2,
+   "rs20_puan": 8.3,
+   "neden": [
+    "ILK3_DISI"
+   ],
+   "kombinasyon": "F+T",
+   "durum": "IZLE"
+  },
+  {
+   "kod": "GLRMK",
+   "F": 1,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": 8.18,
+   "neden": [
+    "SPK",
+    "SKOR<2"
+   ],
+   "kombinasyon": "F",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "BRSAN",
+   "F": 1,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": 7.58,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "F",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "HALKB",
+   "F": 1,
+   "T": 0,
+   "A": 1,
+   "C": 1,
+   "skor": 2,
+   "rs20_puan": 7.45,
+   "neden": [
+    "CELISKI"
+   ],
+   "kombinasyon": "F+A",
+   "durum": "IZLE"
+  },
+  {
+   "kod": "TRENJ",
+   "F": 1,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 2,
+   "rs20_puan": 7.12,
+   "neden": [
+    "ILK3_DISI"
+   ],
+   "kombinasyon": "F+T",
+   "durum": "IZLE"
+  },
+  {
+   "kod": "MPARK",
+   "F": 1,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": 7.03,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "F",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "ANSGR",
+   "F": 0,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": 6.43,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "T",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "ENTRA",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": 6.41,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "ENKAI",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": 6.26,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "TRMET",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": 6.1,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "ALARK",
+   "F": 0,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": 5.4,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "T",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "AKSEN",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": 5.16,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "MGROS",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": 4.87,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "CCOLA",
+   "F": 0,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": 4.25,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "T",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "ISMEN",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": 4.09,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "TAVHL",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": 3.77,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "GARAN",
+   "F": 0,
+   "T": 1,
+   "A": 1,
+   "C": 0,
+   "skor": 2,
+   "rs20_puan": 3.48,
+   "neden": [
+    "ILK3_DISI"
+   ],
+   "kombinasyon": "T+A",
+   "durum": "IZLE"
+  },
+  {
+   "kod": "BERA",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": 3.16,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "TRALT",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": 2.87,
+   "neden": [
+    "SPK",
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "ANHYT",
+   "F": 0,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": 2.81,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "T",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "GWIND",
+   "F": 0,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": 2.59,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "T",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "SAHOL",
+   "F": 0,
+   "T": 1,
+   "A": 0,
+   "C": 1,
+   "skor": 1,
+   "rs20_puan": 2.59,
+   "neden": [
+    "SKOR<2",
+    "CELISKI"
+   ],
+   "kombinasyon": "T",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "BRYAT",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": 2.52,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "AKFYE",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": 2.28,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "ECILC",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": 2.25,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "CVKMD",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": 2.16,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "KORDS",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": 2.13,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "ENJSA",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": 2.11,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "CIMSA",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": 2.06,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "SISE",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 1,
+   "skor": 0,
+   "rs20_puan": 1.84,
+   "neden": [
+    "SKOR<2",
+    "CELISKI"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "AYGAZ",
+   "F": 0,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": 1.54,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "T",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "ECZYT",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": 1.15,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "YKBNK",
+   "F": 0,
+   "T": 1,
+   "A": 1,
+   "C": 1,
+   "skor": 2,
+   "rs20_puan": 1.09,
+   "neden": [
+    "CELISKI"
+   ],
+   "kombinasyon": "T+A",
+   "durum": "IZLE"
+  },
+  {
+   "kod": "OBAMS",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": 0.82,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "TKFEN",
+   "F": 0,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": 0.47,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "T",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "RGYAS",
+   "F": 0,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": 0.32,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "T",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "TUKAS",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": 0.26,
+   "neden": [
+    "SPK",
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "KCHOL",
+   "F": 0,
+   "T": 1,
+   "A": 1,
+   "C": 0,
+   "skor": 2,
+   "rs20_puan": 0.26,
+   "neden": [
+    "ILK3_DISI"
+   ],
+   "kombinasyon": "T+A",
+   "durum": "IZLE"
+  },
+  {
+   "kod": "AKBNK",
+   "F": 0,
+   "T": 1,
+   "A": 0,
+   "C": 1,
+   "skor": 1,
+   "rs20_puan": 0.17,
+   "neden": [
+    "SKOR<2",
+    "CELISKI"
+   ],
+   "kombinasyon": "T",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "TRGYO",
+   "F": 0,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": -0.33,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "T",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "OTKAR",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -0.34,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "BTCIM",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -0.56,
+   "neden": [
+    "SPK",
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "TABGD",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -1.22,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "PETKM",
+   "F": 0,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": -1.22,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "T",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "AGHOL",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -1.55,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "TURSG",
+   "F": 0,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": -2.05,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "T",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "AEFES",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -2.06,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "KRDMD",
+   "F": 0,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": -2.16,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "T",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "RYSAS",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -2.42,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "GUBRF",
+   "F": 0,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": -2.72,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "T",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "TCELL",
+   "F": 0,
+   "T": 0,
+   "A": 1,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": -2.89,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "A",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "HEKTS",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -3.31,
+   "neden": [
+    "SPK",
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "GRSEL",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -3.48,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "LMKDC",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -4.15,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "FROTO",
+   "F": 0,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": -4.24,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "T",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "TSKB",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -4.33,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "EGEEN",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -5.29,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "TTKOM",
+   "F": 0,
+   "T": 1,
+   "A": 1,
+   "C": 1,
+   "skor": 2,
+   "rs20_puan": -5.3,
+   "neden": [
+    "CELISKI"
+   ],
+   "kombinasyon": "T+A",
+   "durum": "IZLE"
+  },
+  {
+   "kod": "EUREN",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -5.46,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "SOKM",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -5.73,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "FENER",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -6.89,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "ULKER",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -7.35,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "TCKRC",
+   "F": 0,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": -7.71,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "T",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "OYAKC",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -7.94,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "SASA",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -8.06,
+   "neden": [
+    "SPK",
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "ARCLK",
+   "F": 0,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": -8.23,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "T",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "ASTOR",
+   "F": 0,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": -8.29,
+   "neden": [
+    "SPK",
+    "SKOR<2"
+   ],
+   "kombinasyon": "T",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "EKGYO",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -9.19,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "DOAS",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -9.35,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "KCAER",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -9.42,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "PAHOL",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -9.44,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "ZOREN",
+   "F": 0,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": -10.12,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "T",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "SNGYO",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -10.31,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "CANTE",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -10.43,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "AKCNS",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -11.83,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "KARSN",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -11.9,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "VAKBN",
+   "F": 0,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": -12.14,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "T",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "ALBRK",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -12.18,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "VESTL",
+   "F": 0,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": -13.1,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "T",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "EGGUB",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -13.14,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "AKSA",
+   "F": 0,
+   "T": 1,
+   "A": 0,
+   "C": 0,
+   "skor": 1,
+   "rs20_puan": -14.86,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "T",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "BINHO",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -15.68,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "ODAS",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -16.3,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "MAVI",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -17.2,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "KATMR",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -17.84,
+   "neden": [
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  },
+  {
+   "kod": "CWENE",
+   "F": 0,
+   "T": 0,
+   "A": 0,
+   "C": 0,
+   "skor": 0,
+   "rs20_puan": -19.26,
+   "neden": [
+    "SPK",
+    "SKOR<2"
+   ],
+   "kombinasyon": "-",
+   "durum": "ELENDI"
+  }
+ ],
+ "durum": "TAMAM",
+ "eksik": [],
+ "kaynak": {
+  "fiyat": {
+   "gun": "2026-12-24",
+   "dosya": "data/arsiv/gunluk/2026/12/24.json.gz",
+   "iz": "d4089f4e0999"
+  },
+  "alarm": {
+   "dosyalar": [
+    "data/tv_alerts_latest.json",
+    "data/arsiv/tv_alerts_2026_12.json"
+   ],
+   "iz": {
+    "data/tv_alerts_latest.json": "6cdfdaca3e6f",
+    "data/arsiv/tv_alerts_2026_12.json": "73e21bc0783a"
+   },
+   "kayit": 209,
+   "ozet_sembol": 32,
+   "giris_turleri": [
+    "P1_AL",
+    "P1_KALITELI_AL",
+    "P2_ADAY",
+    "P2_DESTEK_DONUS",
+    "P2_DIP_DONUS",
+    "P2_ERKEN_AL",
+    "P3_SKOR_AL"
+   ]
+  },
+  "temel": {
+   "P3": {
+    "uretim": "2026-12-08",
+    "fiyat_tarihi": "2026-12-04",
+    "iz": "051bda1f222b"
+   },
+   "H6": {
+    "ay": "2026-11",
+    "dondurma": "2026-12-01T06:11",
+    "iz": "37e34718ba4b"
+   }
+  },
+  "spk": {
+   "yontem": "nokta-zaman (spk_suzgec.hesapla, bulten tarihi <= seans)",
+   "son_bulten_tarihi": "2026-12-22",
+   "bulten_sayisi": 716,
+   "iz": "6f2708880a98"
+  },
+  "uyelik_iz": "e25a60210c97"
+ },
+ "uretim_utc": "2026-12-24T17:37",
+ "karar_kesim_tr": "2026-12-24 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli)",
+ "d1_acilis_utc": "2026-12-25T07:00",
+ "yayin": "ZAMANINDA"
+}

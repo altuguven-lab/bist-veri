@@ -1,20 +1,20 @@
 {
- "uretim_utc": "2026-12-23T22:06",
- "gun_sayisi": 40,
+ "uretim_utc": "2026-12-24T17:37",
+ "gun_sayisi": 41,
  "pine_evreni_boyu": 32,
  "esik_pct": 3.0,
  "ozet": {
-  "bosluk": 107,
-  "yukari": 64,
+  "bosluk": 108,
+  "yukari": 65,
   "asagi": 43,
   "yukari_pine_evreninde": 13,
-  "yukari_pine_disinda": 51,
+  "yukari_pine_disinda": 52,
   "yukari_evrende_ayni_gun_giris_alarmi": 0,
   "yukari_evrende_1030_oncesi_alarm": 0,
   "yukari_onceki_gun_arastir": 1,
   "yukari_onceki_gun_izle": 0,
-  "yukari_ort_bosluk": 5.14,
-  "yukari_ort_gun_ici": -1.35
+  "yukari_ort_bosluk": 5.13,
+  "yukari_ort_gun_ici": -1.38
  },
  "gunluk": [
   {
@@ -216,6 +216,11 @@
    "gun": "2026-12-23",
    "bosluk_sayisi": 2,
    "alarm_kaydi": 195
+  },
+  {
+   "gun": "2026-12-24",
+   "bosluk_sayisi": 1,
+   "alarm_kaydi": 209
   }
  ],
  "satirlar": [
@@ -1391,6 +1396,17 @@
    "bosluk_pct": 3.74,
    "gun_ici_pct": 4.81,
    "pine_evreni": true,
+   "ilk_giris_alarmi": null,
+   "alarm_1030_oncesi": false,
+   "onceki_gun_aday_durumu": "ELENDI",
+   "olasi_sermaye_islemi": false
+  },
+  {
+   "gun": "2026-12-24",
+   "kod": "ANHYT",
+   "bosluk_pct": 4.49,
+   "gun_ici_pct": -3.34,
+   "pine_evreni": false,
    "ilk_giris_alarmi": null,
    "alarm_1030_oncesi": false,
    "onceki_gun_aday_durumu": "ELENDI",
