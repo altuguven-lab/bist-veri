@@ -1,6 +1,6 @@
 # Beklentiler, sürprizler ve geniş gerçekleşen veri (bilgi katmanı)
 
-Üretim 2026-12-23T19:37 UTC. Kaynak TCMB EVDS (birincil ✅). Gözlem amaçlıdır, tavsiye değildir; hiçbir satır hisse sinyali değildir.
+Üretim 2026-12-24T13:18 UTC. Kaynak TCMB EVDS (birincil ✅). Gözlem amaçlıdır, tavsiye değildir; hiçbir satır hisse sinyali değildir.
 
 ## Beklentiler (anket)
 
