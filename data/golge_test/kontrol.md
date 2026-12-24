@@ -1,9 +1,10 @@
 # Kopru oz testi (risk olayi: kopru -> arsiv bacagi)
 
-Uretim 2026-12-23T22:19 UTC | ilk test gunu 2026-12-11 | 9/9 gun TAM
+Uretim 2026-12-24T16:47 UTC | ilk test gunu 2026-12-11 | 10/10 gun TAM
 
 | Gun | Durum | Eksik olay | T4b fark | Olay | Kabul gecikmesi (sn, en cok) |
 |---|---|---|---|---|---|
+| 2026-12-24 | TAM | - | - | 3 | 57.0 |
 | 2026-12-23 | TAM | - | - | 3 | 57.0 |
 | 2026-12-22 | TAM | - | - | 3 | 57.0 |
 | 2026-12-21 | TAM | - | - | 3 | 57.0 |
