@@ -72,6 +72,8 @@ Sorun çalışmanın azlığı değil, sorulan sorudur: "Hangi teknik kalıp 3 g
 
 **Ek 11.12-B (ONAYLANDI, İSTEĞE BAĞLI; Altuğ ayrıca "Ek 11.12-B ONAYLANDI" yazarsa yürürlüğe girer):** Kural 7'ye istisna — ADAY_TABLOSU'nun ARAŞTIR / İZLE satırları brifinge **"aday tablosu (gölge, ölçümde; işlem önerisi değildir)"** başlığıyla girebilir. Onaylanmazsa tablo yalnız depoda (`data/aday_tablosu/sonuc.md`) durur ve hüküm GEÇTİ olana kadar brifinge girmez.
 
+**Ek 24.12 (ONAYLANDI 24.12.2026; bu dosyanın ve `ON_KAYIT_FED_DOLAR.md`'nin commit'iyle yürürlüğe girer):** Yuva 6 — **Fed net likiditesi + dolar → Nasdaq-100 sonraki 3 ay (FD1)**. Yalnız ölçüm; sinyal, alarm, Telegram, AKSIYON, Pine ve portföy ağırlığı üretmez, brifinge girmez. Kural 1'in yuva sınırına bu ek ile istisna yapılır. Aşama A (2003–2014) teyit etmezse yuva hemen kapanır ve yeniden açılmaz.
+
 ## Sıradaki aday sorular (sırayla; açık soru kapanınca biri açılır)
 
 0. **(04.12, paket80; sıranın başına) Satış/çıkış ailesi — portföy modellerinde tez bozulması ve risk çıkışı.**
