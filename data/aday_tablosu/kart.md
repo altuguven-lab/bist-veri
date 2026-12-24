@@ -3,15 +3,15 @@
 KANIT YOK: aday listesi dogrulanmadi. Kart, karar aninda bilinenleri ve islemin gercekte nasil gerceklesebilecegini gosterir; alim-satim onerisi degildir. Kayma ve tez iptal kurali VARSAYIMDIR (gozlenmedi/olculmedi).
 
 ## 2026-12-24 · TOASO (F+T; skor 2)
-- Karar: kesim 2026-12-24 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit - UTC) · veri kesimi 2026-12-24
+- Karar: kesim 2026-12-24 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit 2026-12-24T17:37 UTC) · veri kesimi 2026-12-24
 - RS20 21.83 (evrende 2/100) · sektor Metal Esya Makina medyani -8.23 → fark 30.06
 - Likidite 20g ort. 1167.5 mn TL (yuksek) · gun ici aralik medyani %3.72 · kayma varsayimi tek yon %0.05
 - Karar fiyati (d kapanis) 290.75 · tez iptal seviyesi 241.7 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
-- KAP birincil ✅: son 5 gunde yok · ikincil ◐: 2026-12-23T18:27 Tofaş Otomobil (TOASO) kredi derecelendirme notu açıklandı
+- KAP birincil ✅: son 5 gunde yok · ikincil ◐: -
 - Masa: d+1 acilis seansi (09:40-10:00 TR emir toplama) · durum d+1 verisi bekleniyor
 
 ## 2026-12-24 · DOHOL (F+T; skor 2)
-- Karar: kesim 2026-12-24 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit - UTC) · veri kesimi 2026-12-24
+- Karar: kesim 2026-12-24 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit 2026-12-24T17:37 UTC) · veri kesimi 2026-12-24
 - RS20 25.55 (evrende 1/100) · sektor Holding ve Yatirim medyani 2.04 → fark 23.51
 - Likidite 20g ort. 352.6 mn TL (orta) · gun ici aralik medyani %3.0 · kayma varsayimi tek yon %0.1
 - Karar fiyati (d kapanis) 18.35 · tez iptal seviyesi 14.34 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
@@ -19,7 +19,7 @@ KANIT YOK: aday listesi dogrulanmadi. Kart, karar aninda bilinenleri ve islemin 
 - Masa: d+1 acilis seansi (09:40-10:00 TR emir toplama) · durum d+1 verisi bekleniyor
 
 ## 2026-12-24 · BIMAS (F+T+A; skor 3)
-- Karar: kesim 2026-12-24 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit - UTC) · veri kesimi 2026-12-24
+- Karar: kesim 2026-12-24 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit 2026-12-24T17:37 UTC) · veri kesimi 2026-12-24
 - RS20 12.71 (evrende 10/100) · sektor Perakende Ticaret medyani -5.73 → fark 18.44
 - Likidite 20g ort. 3914.9 mn TL (yuksek) · gun ici aralik medyani %2.51 · kayma varsayimi tek yon %0.05
 - Karar fiyati (d kapanis) 394.75 · tez iptal seviyesi 365.75 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
