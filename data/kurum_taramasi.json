@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2026-12-24T02:46:04.449439+00:00",
- "uretim_tr": "2026-12-24 05:46",
+ "uretim_utc": "2026-12-24T04:45:35.898973+00:00",
+ "uretim_tr": "2026-12-24 07:45",
  "pencere_gun": 7,
  "not": "Salt veri toplama; tavsiye degildir. Brifing bu dosyayi kurum_kumesi.json ile birlikte okur. Durumu OK olmayan kaynak icin 'yok' denmez.",
  "kaynaklar": [
@@ -10,7 +10,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-22",
-   "kontrol_tr": "2026-12-24 05:45",
+   "kontrol_tr": "2026-12-24 07:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-22",
@@ -73,11 +73,34 @@
   {
    "kaynak": "takasbank",
    "url": "https://www.takasbank.com.tr/tr/duyurular",
-   "durum": "ERISILEMEDI",
-   "hata": "robots.txt izin vermiyor",
-   "en_son_kayit": null,
-   "kontrol_tr": "2026-12-24 05:45",
-   "son_7_gun": []
+   "durum": "OK",
+   "hata": null,
+   "en_son_kayit": "2026-12-18",
+   "kontrol_tr": "2026-12-24 07:45",
+   "son_7_gun": [
+    {
+     "tarih": "2026-12-18",
+     "baslik": "Aracı Kurum, Banka ve Kolektif Yatırım Kuruluşları Tarafından Yapılacak Repo ve Ters Repo İşlemle...",
+     "url": "https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2186-b9e31a5e-d5cb-4ab8-9cf7-f336aa038f6d.pdf",
+     "pdf_ozet": {
+      "konu": "Aracı Kurum, Banka ve Kolektif Yatırım Kuruluşları Tarafından Yapılacak Repo ve Ters Repo İşlemlerine İlişkin Bildirim, Virman ve Depo Esasları ve Kılavuz Hk.",
+      "yururluk": [
+       "İşbu Genel Mektup 01.01.2027 tarihi itibarıyla yürürlüğe girecektir."
+      ],
+      "degisen_bolum": [],
+      "evren_satirlari": {},
+      "metindeki_tarihler": [
+       "2021-06-30",
+       "2024-06-14",
+       "2024-12-02",
+       "2026-08-28",
+       "2026-12-18",
+       "2027-01-01"
+      ],
+      "not": "Otomatik cikarim; ayrinti ve degerler icin PDF okunmalidir. Onceki degerler belgede yoksa degisimin yonu bilinmez."
+     }
+    }
+   ]
   },
   {
    "kaynak": "tspb",
@@ -85,7 +108,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-07",
-   "kontrol_tr": "2026-12-24 05:46",
+   "kontrol_tr": "2026-12-24 07:45",
    "son_7_gun": []
   },
   {
@@ -94,7 +117,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-23",
-   "kontrol_tr": "2026-12-24 05:46",
+   "kontrol_tr": "2026-12-24 07:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-23",
@@ -359,7 +382,6 @@
   "uyari": null
  },
  "kontrol_edilemeyenler": [
-  "takasbank: ERISILEMEDI (robots.txt izin vermiyor)",
   "KAP arsivi: BAYAT_YA_DA_YOK (son gun 2026-12-17)",
   "takvim: 2026-12-31 Stopaj kurallarinin bitisi (Resmi Gazete karari bekleniyor) - birincil kaynakla teyit edilmedi",
   "takvim: 2027-01-01 Pay Senedi Repo Pazari'nda yalniz BIST 30 paylari - birincil kaynakla teyit edilmedi"
