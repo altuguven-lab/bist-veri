@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-24 17:45
+# Kurum taramasi - 2026-12-24 19:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -7,7 +7,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | Kaynak | Durum | En son kayit | Son 7 gun |
 |---|---|---|---|
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-22 | 1 |
-| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-24 | 2 |
+| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-24 | 3 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 0 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-23 | 3 |
 | KAP arsivi | **BAYAT_YA_DA_YOK** | 2026-12-17 | 3 kurum bildirimi |
@@ -19,6 +19,9 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## takasbank (son 7 gun)
 
+- 2026-12-24 [TÜRİB Elektronik Ürün Senedi Piyasası Ücret Tarife Değişikliği](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2188-815073b2-7b6a-448b-910f-787417429e50.pdf)
+  - PDF konu: TÜRİB Elektronik Ürün Senedi Piyasası Ücret Tarife Değişikliği İlgili :
+  - PDF yururluk: Söz konusu değişiklikler, 01 Ocak 2027 tarihinden itibaren uygulamaya alınacak olup Ücret ve Komisyon Tarifesine Takasbank internet sitesi (www.takasbank.com.tr) Mevzuat/Ücret Tarifeleri bölümünden ulaşılabilecektir.
 - 2026-12-24 [MKT Hizmeti Verilen Piyasalardaki Prosedür Değişiklikleri Hk.](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2187-55f65cd7-8e0a-41af-b006-64d2c500fd98.pdf)
   - PDF konu: MKT Hizmeti Verilen Piyasalardaki Prosedür Değişiklikleri Hk.
   - PDF yururluk: Söz konusu değişikliklerden 31.12.2026 tarihi itibarıyla uygulanması öngörülen düzenlemelere uyum sağlanması amacıyla, Borsa İstanbul A.Ş Para Piyasası Takas ve Merkezi Karşı Taraf Hizmeti Esasları Prosedürü ve Borsa İst
