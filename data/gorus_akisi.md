@@ -1,12 +1,12 @@
 # Görüş akışı (Katman B: ekonomist, düşünce kuruluşu, uluslararası kurum, sektör bültenleri)
 
-Üretim 2026-12-24T15:51 UTC. Yalnız başlık ve bağlantı; metin kopyalanmaz. Konu etiketi başlıktan; görüşün yönü otomatik sınıflanmaz. Gözlem amaçlıdır, tavsiye değildir.
+Üretim 2026-12-24T16:53 UTC. Yalnız başlık ve bağlantı; metin kopyalanmaz. Konu etiketi başlıktan; görüşün yönü otomatik sınıflanmaz. Gözlem amaçlıdır, tavsiye değildir.
 
 ## Kaynak durumu (robots.txt bu çalışmada okundu)
 
 | Kaynak | Katman | robots | Sayfa | Başlık | 16.12 elle bakış |
 |---|---|---|---|---|---|
-| Mahfi Eğilmez (blog) | ekonomist | ✅ IZINLI (robots.txt izin veriyor) | OK | 25 | izinli (/search, /share-widget yasak) |
+| Mahfi Eğilmez (blog) | ekonomist | ✅ IZINLI (robots.txt erisilemez HTTP 404 (RFC 9309 2.3.1.3: kural yok)) | OK | 25 | izinli (/search, /share-widget yasak) |
 | TEPAV | dusunce | ✅ IZINLI (robots.txt izin veriyor) | OK | 15 | izinli (/api/ ve _rsc yasak) |
 | BETAM (Bahçeşehir Üniv.) | dusunce | ✅ IZINLI (robots.txt izin veriyor) | OK | 5 | izinli (/wp-admin/ yasak) |
 | Koç Üniv. EAF | dusunce | ◐ haber sorgusu DEVRE_DISI (21.12 kesif: robots.txt 404 (izinli) ama sayfa HTTP 403 (erisim engeli, asilmaz). Haber sorgusuyla izlenir.) | ISTENMEDI | 0 | okunamadi (yonlendirme) |
@@ -21,9 +21,9 @@
 | DHMİ yolcu istatistikleri | mikro | ✅ IZINLI (robots.txt erisilemez HTTP 404 (RFC 9309 2.3.1.3: kural yok)) | OK | 11 | izinli (16.12 ilk calisma) |
 | Türkiye Çelik Üreticileri Derneği | mikro | ✅ IZINLI (robots.txt izin veriyor) | OK | 10 | bakilamadi |
 
-## Bu çalışmada yeni görülen (1)
+## Bu çalışmada yeni görülen (0)
 
-- [Mahfi Eğilmez (blog)] 2026-12-24 [Mali Baskınlık ve Türkiye](https://www.mahfiegilmez.com/2026/12/mali-basknlk-ve-turkiye.html) · birincil
+- (yeni başlık yok)
 
 Ekonomist haber sorguları (Google Haberler RSS): 0/16 izinli; robots.txt gereği istek atılmayan: EBRD, Ekonomist anketleri, Hakan Kara, Haluk Bürümcekçi, IMF, Koç Üniv. EAF, Mahfi Eğilmez, Murat Üçer, ODMD, Refet Gürkaynak, Selva Bahar Baziki, Selva Demiralp, Stopaj kararları, TÜSİAD, İSO PMI, Şebnem Turhan (derleme).
 
