@@ -1,0 +1,27 @@
+# FED NET LIKIDITESI + DOLAR OLCUMU (24.12.2026, paket204) - ON_KAYIT_FED_DOLAR.md. Salt olcum; tavsiye degildir.
+# Asama A bir kez; Asama B yalniz A teyit ederse, ayda bir skor kaydi. Ayin 9'u: FRED kur serileri ay sonunu gecmis olur.
+name: Fed dolar olcumu
+on:
+  schedule:
+    - cron: "23 7 9 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: fed-dolar
+  cancel-in-progress: false
+jobs:
+  olc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install yfinance==0.2.66 pandas numpy PyYAML==6.0.2
+      - run: python fed_dolar_oncu.py
+      - name: Yayinla
+        env:
+          YAYIN_AD: fed-dolar-bot
+        run: bash yayinla.sh "Fed dolar olcumu $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/fed_dolar/asama_a.json data/fed_dolar/asama_b.json data/fed_dolar/asama_b_hukum.json data/fed_dolar/ileri_kayit.json data/fed_dolar/deneme_kaydi.json data/fed_dolar/sonuc.md
