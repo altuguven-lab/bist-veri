@@ -9,12 +9,12 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 32 |
 | haber | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
-| kurum_yayin_sayfalari | BOS | 0 |
+| kurum_yayin_sayfalari | OK | 32 |
 | kuresel_gorunum | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
 | robots.txt arastirma.isyatirim.com.tr | IZINLI: robots.txt izin veriyor | - |
 | robots.txt hedeffiyat.com.tr | IZINLI: robots.txt izin veriyor | - |
 | robots.txt news.google.com | YASAK: robots.txt bu yolu yasakliyor | - |
-| robots.txt think.ing.com | OKUNAMADI: URLError: <urlopen error timed out> | - |
+| robots.txt think.ing.com | IZINLI: robots.txt izin veriyor | - |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
