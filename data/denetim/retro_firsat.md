@@ -1,10 +1,10 @@
-# Retro Firsat Envanteri (2026-06-01 -> 2026-12-18)
-Evren: 32 sembol | Esik: T->T+3 >= +3% | Toplam pencere: 386 (haftada ort. 13.5)
+# Retro Firsat Envanteri (2026-06-01 -> 2026-12-25)
+Evren: 32 sembol | Esik: T->T+3 >= +3% | Toplam pencere: 402 (haftada ort. 13.6)
 
 ## Donem karsilastirmasi (taban orani)
 - Kulucka ONCESI (5 hafta): 75 firsat | kova: {'5-8%': 30, '8%+': 9, '3-5%': 36}
-- KULUCKA donemi: 311 firsat | kova: {'3-5%': 166, '8%+': 51, '5-8%': 94}
-- Kuluckada SINYALSIZ kacan: 311 / 311
+- KULUCKA donemi: 327 firsat | kova: {'3-5%': 175, '8%+': 52, '5-8%': 100}
+- Kuluckada SINYALSIZ kacan: 327 / 327
 
 ## Haftalik dagilim
 - 2026-W23: 19 firsat
@@ -34,12 +34,14 @@ Evren: 32 sembol | Esik: T->T+3 >= +3% | Toplam pencere: 386 (haftada ort. 13.5)
 - 2026-W48: 23 firsat
 - 2026-W49: 3 firsat
 - 2026-W50: 10 firsat
-- 2026-W51: 8 firsat
+- 2026-W51: 21 firsat
+- 2026-W52: 3 firsat
 
 ## Kaçan Fırsat: Olay-Tabanlı (bilanço) vs Teknik ayrımı (05.08 EKI)
-- Toplam kacan: 311 | Bilancoya yakin (+/-3 gun): 0 (%0.0) | Teknik/aciklanamayan: 311 (%100.0)
+- Toplam kacan: 327 | Bilancoya yakin (+/-3 gun): 0 (%0.0) | Teknik/aciklanamayan: 327 (%100.0)
 
 ## Kuluckada kacan pencereler (buyukten kucuge, [BILANCO] etiketli olanlar bilancoya yakin)
+- ISCTR | 2026-12-22 | +21.1%
 - HALKB | 2026-08-31 | +17.2%
 - TRMET | 2026-07-20 | +15.9%
 - PETKM | 2026-07-14 | +15.8%
@@ -59,9 +61,9 @@ Evren: 32 sembol | Esik: T->T+3 >= +3% | Toplam pencere: 386 (haftada ort. 13.5)
 - ISCTR | 2026-09-03 | +10.8%
 - ASTOR | 2026-11-26 | +10.7%
 - TUPRS | 2026-08-03 | +10.7%
-- TOASO | 2026-09-02 | +10.6%
 
 ## En buyuk 10 pencere (tum donem)
+- ISCTR | 2026-12-22 | +21.1% | KULUCKA
 - HALKB | 2026-08-31 | +17.2% | KULUCKA
 - TRMET | 2026-07-20 | +15.9% | KULUCKA
 - PETKM | 2026-07-14 | +15.8% | KULUCKA
@@ -71,7 +73,6 @@ Evren: 32 sembol | Esik: T->T+3 >= +3% | Toplam pencere: 386 (haftada ort. 13.5)
 - EREGL | 2026-11-25 | +13.9% | KULUCKA
 - TRALT | 2026-10-30 | +13.3% | KULUCKA
 - THYAO | 2026-11-03 | +12.9% | KULUCKA
-- ENJSA | 2026-10-30 | +12.4% | KULUCKA
 
 ---
 Okuma kurali: taban orani, P1 uretimiyle YAN YANA okunur;
