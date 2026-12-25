@@ -1,98 +1,143 @@
 {
  "gun": "2026-12-25",
- "son_bar": null,
- "fiyat_guncelleme_utc": "2026-12-25T07:05:37.454417Z",
- "alarmlar": [],
+ "son_bar": "2026-12-25 10:15:00+03:00",
+ "fiyat_guncelleme_utc": "2026-12-25T07:35:47.629305Z",
+ "alarmlar": [
+  {
+   "saat_tr": "10:15",
+   "kod": "THYAO",
+   "sinyal": "IC_STOP",
+   "karar": "PAS GEC",
+   "tip": "risk",
+   "alarm_fiyat": 339.5,
+   "alarmda_gun_ici_pct": -0.22,
+   "son": 339.25,
+   "alarmdan_pct": -0.07
+  },
+  {
+   "saat_tr": "10:15",
+   "kod": "EREGL",
+   "sinyal": "IC_STOP",
+   "karar": "IZLE",
+   "tip": "risk",
+   "alarm_fiyat": 31.68,
+   "alarmda_gun_ici_pct": 0.19,
+   "son": 31.58,
+   "alarmdan_pct": -0.32
+  },
+  {
+   "saat_tr": "10:15",
+   "kod": "ENJSA",
+   "sinyal": "IC_STOP",
+   "karar": "IZLE",
+   "tip": "risk",
+   "alarm_fiyat": 105.1,
+   "alarmda_gun_ici_pct": 0.1,
+   "son": 105.1,
+   "alarmdan_pct": 0.0
+  },
+  {
+   "saat_tr": "10:30",
+   "kod": "SISE",
+   "sinyal": "IC_STOP",
+   "karar": "PAS GEC",
+   "tip": "risk",
+   "alarm_fiyat": 30.82,
+   "alarmda_gun_ici_pct": -0.26,
+   "son": 30.9,
+   "alarmdan_pct": 0.26
+  }
+ ],
  "adaylar": [
   {
    "kod": "BIMAS",
    "durum": "ARASTIR",
    "aday_gunu": "2026-12-24",
-   "gun_ici_pct": null
+   "gun_ici_pct": -0.13
   },
   {
    "kod": "DOHOL",
    "durum": "ARASTIR",
    "aday_gunu": "2026-12-24",
-   "gun_ici_pct": null
+   "gun_ici_pct": 0.33
   },
   {
    "kod": "TOASO",
    "durum": "ARASTIR",
    "aday_gunu": "2026-12-24",
-   "gun_ici_pct": null
+   "gun_ici_pct": -0.34
   },
   {
    "kod": "ASELS",
    "durum": "IZLE",
    "aday_gunu": "2026-12-24",
-   "gun_ici_pct": null
+   "gun_ici_pct": -0.21
   },
   {
    "kod": "THYAO",
    "durum": "IZLE",
    "aday_gunu": "2026-12-24",
-   "gun_ici_pct": null
+   "gun_ici_pct": -0.29
   },
   {
    "kod": "PGSUS",
    "durum": "IZLE",
    "aday_gunu": "2026-12-24",
-   "gun_ici_pct": null
+   "gun_ici_pct": 0.36
   },
   {
    "kod": "TUPRS",
    "durum": "IZLE",
    "aday_gunu": "2026-12-24",
-   "gun_ici_pct": null
+   "gun_ici_pct": 0.07
   },
   {
    "kod": "EREGL",
    "durum": "IZLE",
    "aday_gunu": "2026-12-24",
-   "gun_ici_pct": null
+   "gun_ici_pct": -0.13
   },
   {
    "kod": "GLYHO",
    "durum": "IZLE",
    "aday_gunu": "2026-12-24",
-   "gun_ici_pct": null
+   "gun_ici_pct": 0.96
   },
   {
    "kod": "HALKB",
    "durum": "IZLE",
    "aday_gunu": "2026-12-24",
-   "gun_ici_pct": null
+   "gun_ici_pct": 0.21
   },
   {
    "kod": "TRENJ",
    "durum": "IZLE",
    "aday_gunu": "2026-12-24",
-   "gun_ici_pct": null
+   "gun_ici_pct": -0.29
   },
   {
    "kod": "GARAN",
    "durum": "IZLE",
    "aday_gunu": "2026-12-24",
-   "gun_ici_pct": null
+   "gun_ici_pct": 0.07
   },
   {
    "kod": "YKBNK",
    "durum": "IZLE",
    "aday_gunu": "2026-12-24",
-   "gun_ici_pct": null
+   "gun_ici_pct": 0.37
   },
   {
    "kod": "KCHOL",
    "durum": "IZLE",
    "aday_gunu": "2026-12-24",
-   "gun_ici_pct": null
+   "gun_ici_pct": 0.0
   },
   {
    "kod": "TTKOM",
    "durum": "IZLE",
    "aday_gunu": "2026-12-24",
-   "gun_ici_pct": null
+   "gun_ici_pct": 0.0
   }
  ],
  "onceki_kapanis_gunu": "2026-12-24"
