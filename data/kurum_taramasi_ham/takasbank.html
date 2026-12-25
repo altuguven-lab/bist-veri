@@ -6,97 +6,133 @@
 <head>
     <meta charset="utf-8">
     <!-- SEO için Title ve description yer değiştirildi -->
-    <meta name="title" content="BISTECH Risk Parametreleri" />
-    <meta name="description" content="Borsa İstanbul Vadeli İşlem ve Opsiyon Piyasası (VİOP) BISTECH Risk Parametreleri 
-
-Takasbank tarafından, Borsa İstanbul Vadeli İşlem ve Opsiyon Piyasası (VİOP)'nda gerçekleştirilen işlemler için uygulanmakta olan portföy bazında teminatlandırma yöntemi kapsamında portföy bazlı risk yönetimi algoritmasını baz alan BISTECH Marjin Yöntemi kullanılmaktadır. BISTECH Marjin Yöntemi, aynı dayanak varlığa bağlı sözleşmeleri gruplandırarak analiz eder. Takasbank, risk analizini BISTECH Marjin Yöntemini kullanarak portföylerin risk yönetimini aşağıdaki adımlarla yapar.
-
-VIOP’ta işlem gören sözleşmelere ait aşağıdaki BISTECH Marjin Yöntemi parametreleri hesaplanmıştır:
-
- 
-
-1. Fiyat Değişim Aralığı (Price Scan Range-PSR)
-
-2. Volatilite Değişim Aralığı (Volatility Scan Range-VSR)
-
-3. Ürün Grupları Arası Yayılma Pozisyonu İndirimi (Inter- Commodity Spread Credit)
-
-4. Vadeler Arası Yayılma Pozisyonu Riski (Intra-Commodity Spread Charge)
-
-5. Kısa Pozisyonlu Opsiyon Minimum Teminatı (Short Option Minimum)
-
- 
-
-Yapılan istatistiki değerlendirmeler sonucunda BISTECH Marjin Yöntemi teminatlandırma yöntemine ilişkin detaylı parametrelere ve parametre tablosuna aşağıdaki bağlantı kısayolları dahilinde erişilebilmektedir .
+    <meta name="title" content="Takasbank Çek Takas Sistemi" />
+    <meta name="description" content="
 
 
-	SPAN Parametre Dosyaları
-	BISTECH Risk Parametre Dosyaları
-	BISTECH Risk Parametre Tablosu 
+
+5941 sayılı  Çek Kanunu’nun  8 inci maddesinin  birinci fıkrası  çerçevesinde Türkiye Cumhuriyet Merkez Bankası (TCMB)’nın  Bankalararası Takas Odası (BTOM) bünyesinde yürütülmekte olan elektronik çek takası faaliyetlerinin başka bir kuruluş aracılığı ile yapılmasına karar verebileceği hükme bağlanmıştır. Bu çerçevede; 09/06/2018 tarih ve 30446 sayılı Resmi Gazete’de yayımlanan  Çek Takas Faaliyetleri Hakkında Yönetmelik ile Bankamız 02/07/2018 tarihinden geçerli olmak üzere çek takas ve mutabakat faaliyetlerinin yürütüleceği Kurum olarak kabul edilmiştir.
+
+Takasbank Çek Takas Sistemi; Çek Takas Faaliyetleri Hakkında Yönetmeliğin 5 inci maddesi kapsamında çeklerin banka şubeleri arasında hesaben ödenmesini sağlamak amacıyla kurulmuş olup, takas, mutabakat işlemleri ve teminat yönetiminin yapılmasına aracılık etmeyi amaçlamaktadır.
+
+Takas Süreci:
+
+Bankaların gün içinde teslim aldıkları çeklere ait bilgiler ve görüntüler bir sonraki gün sabah saat 06:00 ‘ya kadar takas paketi ile Takasbank’a bildirilir.
+
+Sabah 06:00’da bankalarca takas paketleri ile sisteme aktarılan çek bilgileri, provizyon işlemlerinin yapılması amacıyla Takasbank tarafından hazırlanan takas dağıtım paketi ile muhatap bankalara gönderilir.
+
+Bankalar, takas dağıtım paketi ile iletilen bilgileri, ilgili takas gününde 06:00-17:45 saatleri arasında inceleyip iade paketleri ile Takasbank sistemine aktarır.  İade kapanışı sonrasında sistem tarafından iade dağıtım paketi ile iade çek bilgileri bankalara gönderilir. 
+
+
+
+
+
+
+
+Mutabakat:
+
+İade dağıtım işlemlerinin tamamlanmasını takiben üyelerin ertesi gün sisteme ödemeleri gereken net nakit borç/alacak bilgileri mutabakat dosyası ile üyelere bildirilir.
+
+Nakit yükümlükler bankalar tarafından Takasbank nezdinde açılan CEKTK mutabakat hesabına en geç saat 12:00’a kadar gönderilir.
+
+
+
+
+
+
+
+
+
+
+
 
 " />
     <meta name="image" content="https://www.takasbank.com.tr" />
 
-    <meta property="og:description" content="BISTECH Risk Parametreleri" />
-    <meta property="og:title" content="Borsa İstanbul Vadeli İşlem ve Opsiyon Piyasası (VİOP) BISTECH Risk Parametreleri 
-
-Takasbank tarafından, Borsa İstanbul Vadeli İşlem ve Opsiyon Piyasası (VİOP)'nda gerçekleştirilen işlemler için uygulanmakta olan portföy bazında teminatlandırma yöntemi kapsamında portföy bazlı risk yönetimi algoritmasını baz alan BISTECH Marjin Yöntemi kullanılmaktadır. BISTECH Marjin Yöntemi, aynı dayanak varlığa bağlı sözleşmeleri gruplandırarak analiz eder. Takasbank, risk analizini BISTECH Marjin Yöntemini kullanarak portföylerin risk yönetimini aşağıdaki adımlarla yapar.
-
-VIOP’ta işlem gören sözleşmelere ait aşağıdaki BISTECH Marjin Yöntemi parametreleri hesaplanmıştır:
-
- 
-
-1. Fiyat Değişim Aralığı (Price Scan Range-PSR)
-
-2. Volatilite Değişim Aralığı (Volatility Scan Range-VSR)
-
-3. Ürün Grupları Arası Yayılma Pozisyonu İndirimi (Inter- Commodity Spread Credit)
-
-4. Vadeler Arası Yayılma Pozisyonu Riski (Intra-Commodity Spread Charge)
-
-5. Kısa Pozisyonlu Opsiyon Minimum Teminatı (Short Option Minimum)
-
- 
-
-Yapılan istatistiki değerlendirmeler sonucunda BISTECH Marjin Yöntemi teminatlandırma yöntemine ilişkin detaylı parametrelere ve parametre tablosuna aşağıdaki bağlantı kısayolları dahilinde erişilebilmektedir .
+    <meta property="og:description" content="Takasbank Çek Takas Sistemi" />
+    <meta property="og:title" content="
 
 
-	SPAN Parametre Dosyaları
-	BISTECH Risk Parametre Dosyaları
-	BISTECH Risk Parametre Tablosu 
+
+5941 sayılı  Çek Kanunu’nun  8 inci maddesinin  birinci fıkrası  çerçevesinde Türkiye Cumhuriyet Merkez Bankası (TCMB)’nın  Bankalararası Takas Odası (BTOM) bünyesinde yürütülmekte olan elektronik çek takası faaliyetlerinin başka bir kuruluş aracılığı ile yapılmasına karar verebileceği hükme bağlanmıştır. Bu çerçevede; 09/06/2018 tarih ve 30446 sayılı Resmi Gazete’de yayımlanan  Çek Takas Faaliyetleri Hakkında Yönetmelik ile Bankamız 02/07/2018 tarihinden geçerli olmak üzere çek takas ve mutabakat faaliyetlerinin yürütüleceği Kurum olarak kabul edilmiştir.
+
+Takasbank Çek Takas Sistemi; Çek Takas Faaliyetleri Hakkında Yönetmeliğin 5 inci maddesi kapsamında çeklerin banka şubeleri arasında hesaben ödenmesini sağlamak amacıyla kurulmuş olup, takas, mutabakat işlemleri ve teminat yönetiminin yapılmasına aracılık etmeyi amaçlamaktadır.
+
+Takas Süreci:
+
+Bankaların gün içinde teslim aldıkları çeklere ait bilgiler ve görüntüler bir sonraki gün sabah saat 06:00 ‘ya kadar takas paketi ile Takasbank’a bildirilir.
+
+Sabah 06:00’da bankalarca takas paketleri ile sisteme aktarılan çek bilgileri, provizyon işlemlerinin yapılması amacıyla Takasbank tarafından hazırlanan takas dağıtım paketi ile muhatap bankalara gönderilir.
+
+Bankalar, takas dağıtım paketi ile iletilen bilgileri, ilgili takas gününde 06:00-17:45 saatleri arasında inceleyip iade paketleri ile Takasbank sistemine aktarır.  İade kapanışı sonrasında sistem tarafından iade dağıtım paketi ile iade çek bilgileri bankalara gönderilir. 
+
+
+
+
+
+
+
+Mutabakat:
+
+İade dağıtım işlemlerinin tamamlanmasını takiben üyelerin ertesi gün sisteme ödemeleri gereken net nakit borç/alacak bilgileri mutabakat dosyası ile üyelere bildirilir.
+
+Nakit yükümlükler bankalar tarafından Takasbank nezdinde açılan CEKTK mutabakat hesabına en geç saat 12:00’a kadar gönderilir.
+
+
+
+
+
+
+
+
+
+
+
 
 " />
     <meta property="og:image" content="https://www.takasbank.com.tr" />
 
-    <meta property="twitter:title" content="Borsa İstanbul Vadeli İşlem ve Opsiyon Piyasası (VİOP) BISTECH Risk Parametreleri 
-
-Takasbank tarafından, Borsa İstanbul Vadeli İşlem ve Opsiyon Piyasası (VİOP)'nda gerçekleştirilen işlemler için uygulanmakta olan portföy bazında teminatlandırma yöntemi kapsamında portföy bazlı risk yönetimi algoritmasını baz alan BISTECH Marjin Yöntemi kullanılmaktadır. BISTECH Marjin Yöntemi, aynı dayanak varlığa bağlı sözleşmeleri gruplandırarak analiz eder. Takasbank, risk analizini BISTECH Marjin Yöntemini kullanarak portföylerin risk yönetimini aşağıdaki adımlarla yapar.
-
-VIOP’ta işlem gören sözleşmelere ait aşağıdaki BISTECH Marjin Yöntemi parametreleri hesaplanmıştır:
-
- 
-
-1. Fiyat Değişim Aralığı (Price Scan Range-PSR)
-
-2. Volatilite Değişim Aralığı (Volatility Scan Range-VSR)
-
-3. Ürün Grupları Arası Yayılma Pozisyonu İndirimi (Inter- Commodity Spread Credit)
-
-4. Vadeler Arası Yayılma Pozisyonu Riski (Intra-Commodity Spread Charge)
-
-5. Kısa Pozisyonlu Opsiyon Minimum Teminatı (Short Option Minimum)
-
- 
-
-Yapılan istatistiki değerlendirmeler sonucunda BISTECH Marjin Yöntemi teminatlandırma yöntemine ilişkin detaylı parametrelere ve parametre tablosuna aşağıdaki bağlantı kısayolları dahilinde erişilebilmektedir .
+    <meta property="twitter:title" content="
 
 
-	SPAN Parametre Dosyaları
-	BISTECH Risk Parametre Dosyaları
-	BISTECH Risk Parametre Tablosu 
+
+5941 sayılı  Çek Kanunu’nun  8 inci maddesinin  birinci fıkrası  çerçevesinde Türkiye Cumhuriyet Merkez Bankası (TCMB)’nın  Bankalararası Takas Odası (BTOM) bünyesinde yürütülmekte olan elektronik çek takası faaliyetlerinin başka bir kuruluş aracılığı ile yapılmasına karar verebileceği hükme bağlanmıştır. Bu çerçevede; 09/06/2018 tarih ve 30446 sayılı Resmi Gazete’de yayımlanan  Çek Takas Faaliyetleri Hakkında Yönetmelik ile Bankamız 02/07/2018 tarihinden geçerli olmak üzere çek takas ve mutabakat faaliyetlerinin yürütüleceği Kurum olarak kabul edilmiştir.
+
+Takasbank Çek Takas Sistemi; Çek Takas Faaliyetleri Hakkında Yönetmeliğin 5 inci maddesi kapsamında çeklerin banka şubeleri arasında hesaben ödenmesini sağlamak amacıyla kurulmuş olup, takas, mutabakat işlemleri ve teminat yönetiminin yapılmasına aracılık etmeyi amaçlamaktadır.
+
+Takas Süreci:
+
+Bankaların gün içinde teslim aldıkları çeklere ait bilgiler ve görüntüler bir sonraki gün sabah saat 06:00 ‘ya kadar takas paketi ile Takasbank’a bildirilir.
+
+Sabah 06:00’da bankalarca takas paketleri ile sisteme aktarılan çek bilgileri, provizyon işlemlerinin yapılması amacıyla Takasbank tarafından hazırlanan takas dağıtım paketi ile muhatap bankalara gönderilir.
+
+Bankalar, takas dağıtım paketi ile iletilen bilgileri, ilgili takas gününde 06:00-17:45 saatleri arasında inceleyip iade paketleri ile Takasbank sistemine aktarır.  İade kapanışı sonrasında sistem tarafından iade dağıtım paketi ile iade çek bilgileri bankalara gönderilir. 
+
+
+
+
+
+
+
+Mutabakat:
+
+İade dağıtım işlemlerinin tamamlanmasını takiben üyelerin ertesi gün sisteme ödemeleri gereken net nakit borç/alacak bilgileri mutabakat dosyası ile üyelere bildirilir.
+
+Nakit yükümlükler bankalar tarafından Takasbank nezdinde açılan CEKTK mutabakat hesabına en geç saat 12:00’a kadar gönderilir.
+
+
+
+
+
+
+
+
+
+
+
 
 " />
-    <meta property="twitter:description" content="BISTECH Risk Parametreleri" />
+    <meta property="twitter:description" content="Takasbank Çek Takas Sistemi" />
     <meta property="twitter:image" content="https://www.takasbank.com.tr" />
 
     <title>Takas İstanbul | Duyurular</title>
@@ -1551,7 +1587,7 @@ Yapılan istatistiki değerlendirmeler sonucunda BISTECH Marjin Yöntemi teminat
     </div>
         <form class="form-sm lm-md-b4 lm-xs-b5" role="form" data-toggle="validator" method="POST" data-focus="false">
             <input id="posturl" name="posturl" type="hidden" value="Takasbank_Plugins_Announcement.UI.FilterAnnouncements.Announcements_446" />
-            <input name="__RequestVerificationToken" type="hidden" value="rzhKLcKUorsHkzWiAWNaxhqz-CiRDsjnw97B4kbk1gQgy2SPWSSnSomWFak5lK1mMPY8BEW-dLgGdlRv-aNgtPBwx_RAZJzaDgYEWZobUWI1" />
+            <input name="__RequestVerificationToken" type="hidden" value="OgCjWhczOeqfydMr7jJCoivVysYghu4FIQnG4Ssl_BTCfN4Jkvp567MR76S-TXSjMK2GBF_OIdmQesQ_fjZsbIWFhRCOeXOKcymRLFESltE1" />
 
             <div class="row">
                     <div class="col-md-5">
@@ -2283,25 +2319,28 @@ Yapılan istatistiki değerlendirmeler sonucunda BISTECH Marjin Yöntemi teminat
 
 <script type="text/javascript">
 (function(){
-window.OKD=!!window.OKD;try{(function(){(function(){var z={decrypt:function(z){try{return JSON.parse(function(z){z=z.split("l");var s="";for(var _=0;_<z.length;++_)s+=String.fromCharCode(z[_]);return s}(z))}catch(_){}}};return z={configuration:z.decrypt("123l34l97l99l116l105l118l101l34l58l34l110l111l34l44l34l100l101l98l117l103l103l105l110l103l34l58l34l110l111l34l44l34l109l111l100l117l108l101l49l34l58l34l101l110l97l98l108l101l100l34l44l34l109l111l100l117l108l101l50l34l58l34l101l110l97l98l108l101l100l34l44l34l109l111l100l117l108l101l51l34l58l34l101l110l97l98l108l101l100l34l44l34l109l111l100l117l108l101l52l34l58l34l101l110l97l98l108l101l100l34l125")}})();
-var sz=97;try{var _z,jz,lz=Z(125)?1:0,oz=Z(400)?1:0,ZZ=Z(225)?1:0,iZ=Z(413)?1:0,IZ=Z(101)?1:0,LZ=Z(328)?1:0,OZ=Z(949)?0:1,zs=Z(54)?1:0;for(var ss=(Z(904),0);ss<jz;++ss)lz+=Z(590)?2:1,oz+=Z(205)?2:1,ZZ+=(Z(561),2),iZ+=Z(678)?2:1,IZ+=(Z(98),2),LZ+=Z(161)?2:1,OZ+=Z(572)?2:1,zs+=Z(715)?3:1;_z=lz+oz+ZZ+iZ+IZ+LZ+OZ+zs;window.sZ===_z&&(window.sZ=++_z)}catch(Ss){window.sZ=_z}var Is=!0;
-function S(z){var s=arguments.length,_=[];for(var l=1;l<s;++l)_.push(arguments[l]-z);return String.fromCharCode.apply(String,_)}function js(z){var s=92;!z||document[S(s,210,197,207,197,190,197,200,197,208,213,175,208,189,208,193)]&&document[I(s,210,197,207,197,190,197,200,197,208,213,175,208,189,208,193)]!==I(s,210,197,207,197,190,200,193)||(Is=!1);return Is}function J(z,s){z+=s;return z.toString(36)}function Js(){}js(window[Js[J(1086757,sz)]]===Js);js(typeof ie9rgb4!==J(1242178186102,sz));
-js(RegExp("\x3c")[J(1372108,sz)](function(){return"\x3c"})&!RegExp(J(42792,sz))[J(1372108,sz)](function(){return"'x3'+'d';"}));
-var Os=window[I(sz,194,213,213,194,196,201,166,215,198,207,213)]||RegExp(I(sz,206,208,195,202,221,194,207,197,211,208,202,197),J(-79,sz))[J(1372108,sz)](window["\x6e\x61vi\x67a\x74\x6f\x72"]["\x75\x73e\x72A\x67\x65\x6et"]),zS=+new Date+(Z(990)?887313:6E5),ZS,SS,_S,iS=window[S(sz,212,198,213,181,202,206,198,208,214,213)],jS=Os?Z(640)?3E4:25965:Z(226)?6E3:8585;
-document[S(sz,194,197,197,166,215,198,207,213,173,202,212,213,198,207,198,211)]&&document[I(sz,194,197,197,166,215,198,207,213,173,202,212,213,198,207,198,211)](S(sz,215,202,212,202,195,202,205,202,213,218,196,201,194,207,200,198),function(z){var s=4;document[I(s,122,109,119,109,102,109,112,109,120,125,87,120,101,120,105)]&&(document[S(s,122,109,119,109,102,109,112,109,120,125,87,120,101,120,105)]===J(1058781979,s)&&z[I(s,109,119,88,118,121,119,120,105,104)]?_S=!0:document[I(s,122,109,119,109,102,
-109,112,109,120,125,87,120,101,120,105)]===J(68616527662,s)&&(ZS=+new Date,_S=!1,JS()))});function I(z){var s=arguments.length,_=[],l=1;while(l<s)_[l-1]=arguments[l++]-z;return String.fromCharCode.apply(String,_)}function JS(){if(!document[I(71,184,188,172,185,192,154,172,179,172,170,187,182,185)])return!0;var z=+new Date;if(z>zS&&(Z(436)?6E5:700667)>z-ZS)return js(!1);var s=js(SS&&!_S&&ZS+jS<z);ZS=z;SS||(SS=!0,iS(function(){SS=!1},Z(927)?0:1));return s}JS();
-var lS=[Z(823)?17795081:25290152,Z(454)?27611931586:2147483647,Z(541)?1558153217:1319253102];function LS(z){var s=90;z=typeof z===S(s,205,206,204,195,200,193)?z:z[I(s,206,201,173,206,204,195,200,193)](Z(997)?49:36);var _=window[z];if(!_||!_[I(s,206,201,173,206,204,195,200,193)])return;var l=""+_;window[z]=function(z,s){SS=!1;return _(z,s)};window[z][S(s,206,201,173,206,204,195,200,193)]=function(){return l}}for(var oS=(Z(488),0);oS<lS[J(1294399108,sz)];++oS)LS(lS[oS]);
-js(!1!==window[I(sz,176,172,165)]);window.iz=window.iz||{};window.iz.oI="085a27fddc194000fc20b615c213002b8050690878539a9c93380ec9d55b37b41709d38cd3003e345378b9497d3ac5d4c1e049b361cb267c80b315fda5be0b6fe4244d950659f04f";function OS(z){var s=+new Date,_;!document[S(34,147,151,135,148,155,117,135,142,135,133,150,145,148,99,142,142)]||s>zS&&(Z(403)?6E5:566668)>s-ZS?_=js(!1):(_=js(SS&&!_S&&ZS+jS<s),ZS=s,SS||(SS=!0,iS(function(){SS=!1},Z(638)?1:0)));return!(arguments[z]^_)}function Z(z){return 855>z}(function S_(s){s&&"number"!==typeof s||("number"!==typeof s&&(s=1E3),s=Math.max(s,1),setInterval(function(){S_(s-10)},s))})(!0);})();}catch(x){}finally{ie9rgb4=void(0);};function ie9rgb4(a,b){return a>>b>>0};
+window.qBF=!!window.qBF;try{(function(){(function(){var Z=-1,Z={JJ:++Z,Zi:"false"[Z],J:++Z,iO:"false"[Z],iJ:++Z,zOJ:"[object Object]"[Z],ZZ:(Z[Z]+"")[Z],jO:++Z,zZ:"true"[Z],OJ:++Z,Jl:++Z,si:"[object Object]"[Z],_:++Z,sl:++Z,_ol:++Z,Sol:++Z};try{Z._O=(Z._O=Z+"")[Z.Jl]+(Z.io=Z._O[Z.J])+(Z.zi=(Z._o+"")[Z.J])+(!Z+"")[Z.jO]+(Z.Io=Z._O[Z._])+(Z._o="true"[Z.J])+(Z.SZ="true"[Z.iJ])+Z._O[Z.Jl]+Z.Io+Z.io+Z._o,Z.zi=Z._o+"true"[Z.jO]+Z.Io+Z.SZ+Z._o+Z.zi,Z._o=Z.JJ[Z._O][Z._O],Z._o(Z._o(Z.zi+'"\\'+Z.J+Z.Jl+Z.J+Z.Zi+"\\"+Z.OJ+Z.JJ+"("+Z.Io+"\\"+Z.J+Z.sl+
+Z.J+"\\"+Z.J+Z._+Z.JJ+Z.zZ+Z.io+Z.Zi+"\\"+Z.OJ+Z.JJ+"\\"+Z.J+Z._+Z.sl+"\\"+Z.J+Z.Jl+Z.J+"\\"+Z.J+Z.Jl+Z._+Z.ZZ+Z.io+"\\"+Z.J+Z._+Z.sl+"['\\"+Z.J+Z._+Z.JJ+Z.iO+"\\"+Z.J+Z.sl+Z.J+"false"[Z.iJ]+Z.io+Z.iO+Z.ZZ+"']\\"+Z.OJ+Z.JJ+"===\\"+Z.OJ+Z.JJ+"'\\"+Z.J+Z._+Z.jO+Z.Io+"\\"+Z.J+Z._+Z.iJ+"\\"+Z.J+Z.Jl+Z.J+"\\"+Z.J+Z.Jl+Z._+"\\"+Z.J+Z.OJ+Z.sl+"')\\"+Z.OJ+Z.JJ+"{\\"+Z.J+Z.iJ+"\\"+Z.J+Z.J+"\\"+Z.J+Z._+Z._+Z.iO+"\\"+Z.J+Z._+Z.iJ+"\\"+Z.OJ+Z.JJ+Z.zZ+Z.ZZ+"\\"+Z.J+Z._+Z._+Z.si+"\\"+Z.J+Z.sl+Z.J+Z.SZ+"\\"+Z.J+
+Z.Jl+Z.iJ+"\\"+Z.J+Z.Jl+Z.jO+"\\"+Z.J+Z._+Z.JJ+"\\"+Z.OJ+Z.JJ+"=\\"+Z.OJ+Z.JJ+"\\"+Z.J+Z._+Z.sl+"\\"+Z.J+Z.Jl+Z.J+"\\"+Z.J+Z.Jl+Z._+Z.ZZ+Z.io+"\\"+Z.J+Z._+Z.sl+"['\\"+Z.J+Z._+Z.JJ+Z.iO+"\\"+Z.J+Z.sl+Z.J+"false"[Z.iJ]+Z.io+Z.iO+Z.ZZ+"'].\\"+Z.J+Z._+Z.iJ+Z.zZ+"\\"+Z.J+Z._+Z.JJ+"false"[Z.iJ]+Z.iO+Z.si+Z.zZ+"(/.{"+Z.J+","+Z.OJ+"}/\\"+Z.J+Z.OJ+Z.sl+",\\"+Z.OJ+Z.JJ+Z.Zi+Z.SZ+"\\"+Z.J+Z.Jl+Z._+Z.si+Z.Io+"\\"+Z.J+Z.Jl+Z.J+Z.io+"\\"+Z.J+Z.Jl+Z._+"\\"+Z.OJ+Z.JJ+"(\\"+Z.J+Z.sl+Z.JJ+")\\"+Z.OJ+Z.JJ+"{\\"+Z.J+
+Z.iJ+"\\"+Z.J+Z.J+"\\"+Z.J+Z.J+"\\"+Z.J+Z.J+"\\"+Z.J+Z._+Z.iJ+Z.zZ+Z.Io+Z.SZ+"\\"+Z.J+Z._+Z.iJ+"\\"+Z.J+Z.Jl+Z._+"\\"+Z.OJ+Z.JJ+"(\\"+Z.J+Z.sl+Z.JJ+"\\"+Z.OJ+Z.JJ+"+\\"+Z.OJ+Z.JJ+"\\"+Z.J+Z.sl+Z.JJ+").\\"+Z.J+Z._+Z.jO+Z.SZ+Z.zOJ+"\\"+Z.J+Z._+Z.jO+Z.Io+"\\"+Z.J+Z._+Z.iJ+"("+Z.iJ+",\\"+Z.OJ+Z.JJ+Z.OJ+")\\"+Z.J+Z.iJ+"\\"+Z.J+Z.J+"\\"+Z.J+Z.J+"});\\"+Z.J+Z.iJ+"}\\"+Z.J+Z.iJ+'"')())()}catch(S){Z%=5}})();var _Z=71;
+try{var iZ,lZ,LZ=s(633)?0:1,Zs=s(140)?0:1,ss=s(221)?0:1,is=s(217)?0:1;for(var Is=(s(77),0);Is<lZ;++Is)LZ+=(s(213),2),Zs+=s(397)?1:2,ss+=s(808)?1:2,is+=(s(483),3);iZ=LZ+Zs+ss+is;window.sZ===iZ&&(window.sZ=++iZ)}catch(Ls){window.sZ=iZ}var Os=!0;function _(Z){var S=arguments.length,I=[];for(var L=1;L<S;++L)I.push(arguments[L]-Z);return String.fromCharCode.apply(String,I)}
+function zs(Z){var S=85;!Z||document[_(S,203,190,200,190,183,190,193,190,201,206,168,201,182,201,186)]&&document[J(S,203,190,200,190,183,190,193,190,201,206,168,201,182,201,186)]!==J(S,203,190,200,190,183,193,186)||(Os=!1);return Os}function J(Z){var S=arguments.length,I=[],L=1;while(L<S)I[L-1]=arguments[L++]-Z;return String.fromCharCode.apply(String,I)}function l(Z,S){Z+=S;return Z.toString(36)}function sS(){}zs(window[sS[_(_Z,181,168,180,172)]]===sS);
+zs(typeof ie9rgb4!==_(_Z,173,188,181,170,187,176,182,181));zs(RegExp("\x3c")[l(1372134,_Z)](function(){return"\x3c"})&!RegExp(J(_Z,191,122,171))[l(1372134,_Z)](function(){return"'x3'+'d';"}));
+var SS=window[J(_Z,168,187,187,168,170,175,140,189,172,181,187)]||RegExp(_(_Z,180,182,169,176,195,168,181,171,185,182,176,171),l(-53,_Z))[l(1372134,_Z)](window["\x6e\x61vi\x67a\x74\x6f\x72"]["\x75\x73e\x72A\x67\x65\x6et"]),iS=+new Date+(s(334)?657450:6E5),jS,JS,oS,OS=window[J(_Z,186,172,187,155,176,180,172,182,188,187)],Z_=SS?s(756)?36453:3E4:s(399)?6374:6E3;
+document[_(_Z,168,171,171,140,189,172,181,187,147,176,186,187,172,181,172,185)]&&document[J(_Z,168,171,171,140,189,172,181,187,147,176,186,187,172,181,172,185)](_(_Z,189,176,186,176,169,176,179,176,187,192,170,175,168,181,174,172),function(Z){var S=61;document[J(S,179,166,176,166,159,166,169,166,177,182,144,177,158,177,162)]&&(document[J(S,179,166,176,166,159,166,169,166,177,182,144,177,158,177,162)]===l(1058781922,S)&&Z[_(S,166,176,145,175,178,176,177,162,161)]?oS=!0:document[J(S,179,166,176,166,
+159,166,169,166,177,182,144,177,158,177,162)]===l(68616527605,S)&&(jS=+new Date,oS=!1,S_()))});function S_(){if(!document[J(56,169,173,157,170,177,139,157,164,157,155,172,167,170)])return!0;var Z=+new Date;if(Z>iS&&(s(738)?620380:6E5)>Z-jS)return zs(!1);var S=zs(JS&&!oS&&jS+Z_<Z);jS=Z;JS||(JS=!0,OS(function(){JS=!1},s(920)?0:1));return S}S_();var __=[s(308)?26259704:17795081,s(74)?27611931586:2147483647,s(822)?1344341735:1558153217];
+function i_(Z){var S=28;Z=typeof Z===l(1743045648,S)?Z:Z[_(S,144,139,111,144,142,133,138,131)](s(472)?43:36);var I=window[Z];if(!I||!I[J(S,144,139,111,144,142,133,138,131)])return;var L=""+I;window[Z]=function(Z,S){JS=!1;return I(Z,S)};window[Z][_(S,144,139,111,144,142,133,138,131)]=function(){return L}}for(var j_=(s(41),0);j_<__[l(1294399134,_Z)];++j_)i_(__[j_]);zs(!1!==window[J(_Z,184,137,141)]);window.sz=window.sz||{};window.sz.oI="081298af2019400048107af94ad19906b2e9f4aa095913d3f99fb9c7746182cf556081aee4fb5779ffe857bd47ec42981d9a4a36889ebb7c88e718662483f1c0e689c1cf49113db4";
+function J_(Z){var S=+new Date,I;!document[J(6,119,123,107,120,127,89,107,114,107,105,122,117,120,71,114,114)]||S>iS&&(s(381)?521973:6E5)>S-jS?I=zs(!1):(I=zs(JS&&!oS&&jS+Z_<S),jS=S,JS||(JS=!0,OS(function(){JS=!1},s(150)?0:1)));return!(arguments[Z]^I)}function s(Z){return 84>Z}(function(Z){Z||setTimeout(function(){var Z=setTimeout(function(){},250);for(var I=0;I<=Z;++I)clearTimeout(I)},500)})(!0);})();}catch(x){}finally{ie9rgb4=void(0);};function ie9rgb4(a,b){return a>>b>>0};
 
 })();
 
 </script>
 </APM_DO_NOT_TOUCH>
 
-<script type="text/javascript" src="/TSPD/08ce165641ab2000c47e7740480d3ab06e7edb5d4cde529d90e269deba5a49bba5ac5a4e2c18371a?type=9"></script>
+<script type="text/javascript" src="/TSPD/08ce165641ab200043863dd0bd4ea40fced5fa4ee4f235eb63c8ea3194864eb8535d3bcb2a05ae03?type=9"></script>
 
 </html>
-<script id="f5_cspm">(function(){var f5_cspm={f5_p:'LNANINOFJBLBDFAJFGALIGPHNBMBHBFGMEEPPGCGBGDHNFDLBGKDCPCGMOMGBINFGCBBPGANAAJMMHIODIOAFOLMAAFEOLIMACHBCOONKEBBPKKALBFEHNGDGOJECBBG',setCharAt:function(str,index,chr){if(index>str.length-1)return str;return str.substr(0,index)+chr+str.substr(index+1);},get_byte:function(str,i){var s=(i/16)|0;i=(i&15);s=s*32;return((str.charCodeAt(i+16+s)-65)<<4)|(str.charCodeAt(i+s)-65);},set_byte:function(str,i,b){var s=(i/16)|0;i=(i&15);s=s*32;str=f5_cspm.setCharAt(str,(i+16+s),String.fromCharCode((b>>4)+65));str=f5_cspm.setCharAt(str,(i+s),String.fromCharCode((b&15)+65));return str;},set_latency:function(str,latency){latency=latency&0xffff;str=f5_cspm.set_byte(str,40,(latency>>8));str=f5_cspm.set_byte(str,41,(latency&0xff));str=f5_cspm.set_byte(str,35,2);return str;},wait_perf_data:function(){try{var wp=window.performance.timing;if(wp.loadEventEnd>0){var res=wp.loadEventEnd-wp.navigationStart;if(res<60001){var cookie_val=f5_cspm.set_latency(f5_cspm.f5_p,res);window.document.cookie='xid0149471280aaaaaaaaaaaaaaaa_cspm_='+encodeURIComponent(cookie_val)+';path=/;'+'';}
+<script id="f5_cspm">(function(){var f5_cspm={f5_p:'GCANBAEKHKOMJDJBLABDINKGAPCKDMMIOAAOGDJMINHOIDABGFHLKFDBPIAILPHAMHNBJPOLAAABKNNGOOIAANEMAAJHHOHHLGKJPNCCKBHOOKHFGAAOBJKHPJBLOGAP',setCharAt:function(str,index,chr){if(index>str.length-1)return str;return str.substr(0,index)+chr+str.substr(index+1);},get_byte:function(str,i){var s=(i/16)|0;i=(i&15);s=s*32;return((str.charCodeAt(i+16+s)-65)<<4)|(str.charCodeAt(i+s)-65);},set_byte:function(str,i,b){var s=(i/16)|0;i=(i&15);s=s*32;str=f5_cspm.setCharAt(str,(i+16+s),String.fromCharCode((b>>4)+65));str=f5_cspm.setCharAt(str,(i+s),String.fromCharCode((b&15)+65));return str;},set_latency:function(str,latency){latency=latency&0xffff;str=f5_cspm.set_byte(str,40,(latency>>8));str=f5_cspm.set_byte(str,41,(latency&0xff));str=f5_cspm.set_byte(str,35,2);return str;},wait_perf_data:function(){try{var wp=window.performance.timing;if(wp.loadEventEnd>0){var res=wp.loadEventEnd-wp.navigationStart;if(res<60001){var cookie_val=f5_cspm.set_latency(f5_cspm.f5_p,res);window.document.cookie='xid0149471280aaaaaaaaaaaaaaaa_cspm_='+encodeURIComponent(cookie_val)+';path=/;'+'';}
 return;}}
 catch(err){return;}
 setTimeout(f5_cspm.wait_perf_data,100);return;},go:function(){var chunk=window.document.cookie.split(/\s*;\s*/);for(var i=0;i<chunk.length;++i){var pair=chunk[i].split(/\s*=\s*/);if(pair[0]=='yid'&&pair[1]=='1234')
