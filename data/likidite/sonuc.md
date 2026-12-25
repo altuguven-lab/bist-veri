@@ -1,6 +1,6 @@
 # Likidite rejimi x P1 (L1)
 
-Uretim 2026-12-23T11:45 UTC | on kayit sha `60d425463c9af8c9`. Salt olcum, tavsiye degildir.
+Uretim 2026-12-25T20:51 UTC | on kayit sha `60d425463c9af8c9`. Salt olcum, tavsiye degildir.
 
 ## Tarihsel 2016-07-01 .. 2026-11-30: **KENAR_YOK**
 
@@ -24,7 +24,7 @@ Uretim 2026-12-23T11:45 UTC | on kayit sha `60d425463c9af8c9`. Salt olcum, tavsi
 | P1 | 27.7 | 0.159 | -28.29 | -3.215 |
 | L1 | 26.76 | 0.124 | -28.39 | -3.181 |
 
-- Ayni gunun verisi, eski hatali birim: {'L1': {'yillik_getiri_pct': np.float64(27.15), 'sharpe_nakit_ustu': 0.138, 'azami_dusus_pct': -26.13, 'cvar5_gunluk_pct': -3.172, 'gun': 2590}, 'fark': {'d_sharpe': -0.021, 'd_azami_dusus_puan': 2.16, 'd_cvar5_puan': 0.043}, 'plasebo_p': 0.5165, 'siki_gun': 193, 'hukum': 'KENAR_YOK'}
+- Ayni gunun verisi, eski hatali birim: {'L1': {'yillik_getiri_pct': 27.15, 'sharpe_nakit_ustu': 0.138, 'azami_dusus_pct': -26.13, 'cvar5_gunluk_pct': -3.172, 'gun': 2590}, 'fark': {'d_sharpe': -0.021, 'd_azami_dusus_puan': 2.16, 'd_cvar5_puan': 0.043}, 'plasebo_p': 0.5165, 'siki_gun': 193, 'hukum': 'KENAR_YOK'}
 - Rejimi degisen hafta: 82 / 769
 - Ileri donemde hatali birimle kaydedilen haftalar: [{'hafta': '2026-12-04', 'kayitli': 'SIKI', 'duzeltilmis': 'SIKI', 'duzeltilmis_z': -1.08}, {'hafta': '2026-12-11', 'kayitli': 'SIKI', 'duzeltilmis': 'SIKI', 'duzeltilmis_z': -0.78}, {'hafta': '2026-12-18', 'kayitli': 'SIKI', 'duzeltilmis': 'SIKI', 'duzeltilmis_z': -0.82}]
 - Fed net likidite tek basina (bilgi): {'GEVSEK': {'hafta': 127, 'ort_20g_fazla_pct': -0.02}, 'NOTR': {'hafta': 257, 'ort_20g_fazla_pct': 0.24}, 'SIKI': {'hafta': 202, 'ort_20g_fazla_pct': 1.41}}
@@ -37,7 +37,7 @@ Uretim 2026-12-23T11:45 UTC | on kayit sha `60d425463c9af8c9`. Salt olcum, tavsi
 
 ## Ileri: BEKLIYOR
 
-Ileri baslangic 2026-12-10; 8 islem gunu, 9 SIKI gun (hukum: >= 120 gun ve >= 10 SIKI gun; en gec 250 gun).
+Ileri baslangic 2026-12-10; 11 islem gunu, 12 SIKI gun (hukum: >= 120 gun ve >= 10 SIKI gun; en gec 250 gun).
 
 ## Tekil bilesenler (bilgi, hukum vermez)
 
@@ -50,6 +50,6 @@ Ileri baslangic 2026-12-10; 8 islem gunu, 9 SIKI gun (hukum: >= 120 gun ve >= 10
 - KU_DOLAR: {'GEVSEK': {'hafta': 188, 'ort_20g_fazla_pct': 0.98}, 'NOTR': {'hafta': 225, 'ort_20g_fazla_pct': 0.04}, 'SIKI': {'hafta': 171, 'ort_20g_fazla_pct': 0.97}}
 - KU_ABD10Y: {'GEVSEK': {'hafta': 167, 'ort_20g_fazla_pct': -0.19}, 'NOTR': {'hafta': 229, 'ort_20g_fazla_pct': 0.47}, 'SIKI': {'hafta': 188, 'ort_20g_fazla_pct': 1.5}}
 
-Defter bilgisi: defter toplam deneme 158; global esik z 3.42
+Defter bilgisi: defter toplam deneme 222; global esik z 3.51
 
 Gozlem amaclidir, tavsiye degildir.
