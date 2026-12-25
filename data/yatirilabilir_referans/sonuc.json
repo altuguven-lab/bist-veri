@@ -1,7 +1,7 @@
 {
- "uretim_utc": "2026-12-24T21:23",
+ "uretim_utc": "2026-12-25T21:26",
  "sembol": {
-  "hisse": "ZPX30.IS",
+  "hisse": null,
   "likidite": "ZTLRK.IS"
  },
  "xu030_kaynak": "borsaistanbul.com (data/bist_resmi_gecmis.json)",
@@ -27,30 +27,20 @@
    "yetersiz": "olculemez: Yahoo bu BYF'ler icin gecmis fiyat vermiyor"
   }
  },
- "hata": null,
+ "hata": "ZPX30.IS: YFRateLimitError; ZPX30F.IS: YFRateLimitError",
  "veri_ozet": {
-  "hisse": {
-   "satir": 1,
-   "ilk": "2026-12-24",
-   "son": "2026-12-24"
-  },
+  "hisse": null,
   "likidite": {
    "satir": 1,
-   "ilk": "2026-12-24",
-   "son": "2026-12-24"
+   "ilk": "2026-12-25",
+   "son": "2026-12-25"
   },
   "xu030": {
-   "satir": 25,
+   "satir": 26,
    "ilk": "2026-11-20",
-   "son": "2026-12-24"
+   "son": "2026-12-25"
   },
   "kayit_tarihi": "2026-12-03",
-  "veri_bas": "2026-12-03",
-  "ortak": 1,
-  "doldurulan": {
-   "hisse": 0,
-   "likidite": 0
-  }
- },
- "gunluk_eklenen": 1
+  "veri_bas": "2026-12-03"
+ }
 }
