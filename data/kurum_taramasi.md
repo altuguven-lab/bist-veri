@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-25 13:45
+# Kurum taramasi - 2026-12-25 15:33
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -7,7 +7,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | Kaynak | Durum | En son kayit | Son 7 gun |
 |---|---|---|---|
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-22 | 1 |
-| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-24 | 3 |
+| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-25 | 4 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 0 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-23 | 3 |
 | KAP arsivi | **BAYAT_YA_DA_YOK** | - | 0 kurum bildirimi |
@@ -19,6 +19,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## takasbank (son 7 gun)
 
+- 2026-12-25 [26 Aralık 2026 Planlı Çalışması Hk.](https://www.takasbank.com.tr/tr/duyurular/duyuru-detay/26-aralik-2026-planli-calismasi-hk)
 - 2026-12-24 [TÜRİB Elektronik Ürün Senedi Piyasası Ücret Tarife Değişikliği](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2188-815073b2-7b6a-448b-910f-787417429e50.pdf)
   - PDF konu: TÜRİB Elektronik Ürün Senedi Piyasası Ücret Tarife Değişikliği İlgili :
   - PDF yururluk: Söz konusu değişiklikler, 01 Ocak 2027 tarihinden itibaren uygulamaya alınacak olup Ücret ve Komisyon Tarifesine Takasbank internet sitesi (www.takasbank.com.tr) Mevzuat/Ücret Tarifeleri bölümünden ulaşılabilecektir.
