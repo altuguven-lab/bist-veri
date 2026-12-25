@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-25 19:45
+# Kurum taramasi - 2026-12-25 21:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -9,7 +9,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-22 | 1 |
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-25 | 4 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 0 |
-| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-23 | 3 |
+| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-25 | 4 |
 | KAP arsivi | **BAYAT_YA_DA_YOK** | - | 0 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
@@ -32,6 +32,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## bist (son 7 gun)
 
+- 2026-12-25 [25 Aralık 2026 ASTOR ve VESTL Pay Vadeli İşlem Sözleşmelerinde Yeni Vade Aylarının İşleme Açılmaması Hk. Duyuru](https://www.borsaistanbul.com/duyuru/15669/astor-ve-vestl-pay-vadeli-islem-sozlesmelerinde-yeni-vade-aylarinin-isleme-acilmamasi-hk-duyuru)
 - 2026-12-23 [23 Aralık 2026 2027 Yılı Resmi Tatil Günleri Nedeniyle Borsa Piyasa ve Pazarlarında Uygulanacak İşlem, Tescil ve Takas Esasları Hk.](https://www.borsaistanbul.com/duyuru/15666/2027-yili-resmi-tatil-gunleri-nedeniyle-borsa-piyasa-ve-pazarlarinda-uygulanacak-islem-tescil-ve-takas-esaslari-hk)
 - 2026-12-19 [19 Aralık 2026 BIST Pay Endeksleri Dönemsel Değişiklikleri](https://www.borsaistanbul.com/duyuru/15665/bist-pay-endeksleri-donemsel-degisiklikleri)
 - 2026-12-19 [19 Aralık 2026 Yıldız Pazar, Ana Pazar ve Alt Pazarda İşlem Gören Payların Yeniden Belirlenmesi Hk. Duyuru](https://www.borsaistanbul.com/duyuru/15664/yildiz-pazar-ana-pazar-ve-alt-pazarda-islem-goren-paylarin-yeniden-belirlenmesi-hk-duyuru)
