@@ -1,6 +1,6 @@
 # Resmi Gazete - piyasa ile ilgili basliklar (son 7 gun; salt veri, tavsiye degildir)
 
-Uretim 2026-12-25T11:53 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+Uretim 2026-12-25T14:23 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
 
 ## 2026-12-25 - sayi 33471 (26 baslik, 7 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225.htm)
 - [–– Elektrik ve Doğal Gaz İletim Sistemi Yatırımlarına İlişkin İş ve İşlemler ile İlgili 2026/16 Sayılı Cumhurbaşkanlığı Genelgesi](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-5.pdf) — Cumhurbaşkanlığından
@@ -73,5 +73,7 @@ Uretim 2026-12-25T11:53 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil
 - [–– Elektrik Piyasası Yan Hizmetler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-4.htm) — Enerji Piyasası Düzenleme Kurumundan
   - Yururluk: MADDE 3- Bu Yönetmelik yayımı tarihinde yürürlüğe girer.
   - MADDE 2- Aynı Yönetmeliğin geçici 11 inci maddesinde yer alan “ 31/12/2026 ” ibaresi “1/1/2028” olarak değiştirilmiştir.
+
+Okunamayan: 2026-12-25 ROBOTS_YASAK_YA_DA_OKUNAMADI; 2026-12-24M1 ROBOTS_YASAK_YA_DA_OKUNAMADI; 2026-12-23M1 ROBOTS_YASAK_YA_DA_OKUNAMADI; 2026-12-22M1 ROBOTS_YASAK_YA_DA_OKUNAMADI; 2026-12-21M1 ROBOTS_YASAK_YA_DA_OKUNAMADI; 2026-12-20M1 ROBOTS_YASAK_YA_DA_OKUNAMADI; 2026-12-19M1 ROBOTS_YASAK_YA_DA_OKUNAMADI
 
 Gozlem amaclidir, tavsiye degildir.
