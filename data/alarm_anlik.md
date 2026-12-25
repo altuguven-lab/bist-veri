@@ -11,4 +11,4 @@ Son 15 dk bar 2026-12-25 17:45:00+03:00 · fiyat Yahoo, birkaç dakika gecikmeli
 | 12:45 | ULKER | P2_ADAY (giris) | ADAY AL | 56.6 | %+0.35 | 56.85 | %+0.44 |
 | 13:45 | TRMET | P2_ADAY (giris) | ADAY AL | 99.8 | %+0.05 | 99.75 | %-0.05 |
 
-Aday tablosu (2026-12-24 kararı) bugün: BIMAS (ARASTIR) %-0.38 · DOHOL (ARASTIR) %+2.56 · TOASO (ARASTIR) %-1.38 · ASELS (IZLE) %-0.48 · THYAO (IZLE) %-0.96 · PGSUS (IZLE) %-0.79 · TUPRS (IZLE) %-0.86 · EREGL (IZLE) %-1.52 · GLYHO (IZLE) %+0.96 · HALKB (IZLE) %+1.09 · TRENJ (IZLE) %-0.37 · GARAN (IZLE) %-0.50 · YKBNK (IZLE) %+0.37 · KCHOL (IZLE) %-0.50 · TTKOM (IZLE) %-0.78
+Aday tablosu (2026-12-25 kararı) bugün: THYAO (IZLE) %-0.96 · GLYHO (IZLE) %+0.96 · BIMAS (IZLE) %-0.38 · TUPRS (IZLE) %-0.86
