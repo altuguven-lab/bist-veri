@@ -1,4 +1,4 @@
-# Akşam denetimi — 2026-12-24 (üretim 2026-12-25 00:40 TR)
+# Akşam denetimi — 2026-12-24 (üretim 2026-12-25 14:41 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
@@ -23,19 +23,14 @@ Bilgi: schedule / workflow_run çalışmaları: Aday tablosu (schedule) 1, Aksam
 ## (d) Veri tazeliği ve tutarlılık (brifing_on_kontrol.py, akşam)
 
 - Bayat/yok: KAP PDF ozetleri (son 2026-12-17 12:57)
+- Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: KAP arsivi: BAYAT_YA_DA_YOK (son gun None)
 - Erişilemeyen: arastirma/haber: ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi
+- Erişilemeyen: arastirma/kurum_yayin_sayfalari: BOS
 - Erişilemeyen: arastirma/kuresel_gorunum: ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi
 - Hedef/fiyat oranı tuhaf: MGROS Tacirler Yatırım 2026-12-22 (oran 2.21)
 - Hedef/fiyat oranı tuhaf: SAHOL Tacirler Yatırım 2026-12-22 (oran 2.34)
 - Hedef/fiyat oranı tuhaf: ASTOR Tacirler Yatırım 2026-12-22 (oran 2.47)
 - Hedef/fiyat oranı tuhaf: RGYAS Gedik Yatırım 2026-12-22 (oran 2.26)
 - Hedef/fiyat oranı tuhaf: TURSG İş Yatırım 2026-12-18 (oran 2.27)
-- Hedef/fiyat oranı tuhaf: RGYAS Garanti BBVA Yatırım 2026-12-17 (oran 2.66)
-- Hedef/fiyat oranı tuhaf: EKGYO Garanti BBVA Yatırım 2026-12-17 (oran 2.87)
-- Hedef/fiyat oranı tuhaf: TURSG İş Yatırım 2026-12-17 (oran 2.27)
-- Hedef/fiyat oranı tuhaf: KOTON İş Yatırım 2026-12-17 (oran 2.47)
-- Hedef/fiyat oranı tuhaf: LILAK İş Yatırım 2026-12-17 (oran 2.34)
-- Hedef/fiyat oranı tuhaf: HTTBT İş Yatırım 2026-12-17 (oran 2.24)
-- Hedef/fiyat oranı tuhaf: SAHOL İş Yatırım 2026-12-17 (oran 2.3)
 
 Gözlem amaçlıdır, tavsiye değildir.

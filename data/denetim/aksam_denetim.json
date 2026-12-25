@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2026-12-24T21:40:47.796481+00:00",
- "uretim_tr": "2026-12-25 00:40",
+ "uretim_utc": "2026-12-25T11:41:33.483148+00:00",
+ "uretim_tr": "2026-12-25 14:41",
  "denetlenen_gun": "2026-12-24",
  "not": "Yalniz okur. Salt veri, tavsiye degildir.",
  "calisma_sayisi": 191,
@@ -728,7 +728,7 @@
  },
  "portfoy": {
   "son_guncelleme_utc": "2026-08-26T06:50:00.787081+00:00",
-  "yas_gun": 120,
+  "yas_gun": 121,
   "uyari": null
  },
  "hazirlik": {
@@ -737,7 +737,7 @@
     "dosya": "data/kap_pdf_ozet.json",
     "ad": "KAP PDF ozetleri",
     "uretim_tr": "2026-12-17 12:57",
-    "yas_saat": 179.7,
+    "yas_saat": 193.7,
     "izin_saat": 74,
     "durum": "BAYAT"
    }
@@ -745,8 +745,16 @@
   "acik_celiskiler": [],
   "erisilemeyen": [
    {
+    "kaynak": "kurum_taramasi/kontrol_edilemeyen",
+    "neden": "KAP arsivi: BAYAT_YA_DA_YOK (son gun None)"
+   },
+   {
     "kaynak": "arastirma/haber",
     "neden": "ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi"
+   },
+   {
+    "kaynak": "arastirma/kurum_yayin_sayfalari",
+    "neden": "BOS"
    },
    {
     "kaynak": "arastirma/kuresel_gorunum",
@@ -803,76 +811,6 @@
     "kapanis_tarihi": "2026-12-24",
     "oran": 2.27,
     "link": "https://hedeffiyat.com.tr/hedef-fiyat/t%C3%BCrkiye-sigorta-hedef-fiyat-2026-12338"
-   },
-   {
-    "sembol": "RGYAS",
-    "kurum": "Garanti BBVA Yatırım",
-    "tarih": "2026-12-17",
-    "hedef_tl": 398.0,
-    "kapanis": 149.5,
-    "kapanis_tarihi": "2026-12-24",
-    "oran": 2.66,
-    "link": "https://hedeffiyat.com.tr/hedef-fiyat/r%C3%B6nesans-gayrimenkul-yatirim-a%C5%9F-hedef-fiyat-2026-12344"
-   },
-   {
-    "sembol": "EKGYO",
-    "kurum": "Garanti BBVA Yatırım",
-    "tarih": "2026-12-17",
-    "hedef_tl": 42.0,
-    "kapanis": 14.62,
-    "kapanis_tarihi": "2026-12-24",
-    "oran": 2.87,
-    "link": "https://hedeffiyat.com.tr/hedef-fiyat/emlak-konut-gyo-hedef-fiyat-2026-12341"
-   },
-   {
-    "sembol": "TURSG",
-    "kurum": "İş Yatırım",
-    "tarih": "2026-12-17",
-    "hedef_tl": 5.91,
-    "kapanis": 2.6,
-    "kapanis_tarihi": "2026-12-24",
-    "oran": 2.27,
-    "link": "https://hedeffiyat.com.tr/hedef-fiyat/t%C3%BCrkiye-sigorta-hedef-fiyat-2026-12338"
-   },
-   {
-    "sembol": "KOTON",
-    "kurum": "İş Yatırım",
-    "tarih": "2026-12-17",
-    "hedef_tl": 18.37,
-    "kapanis": 7.43,
-    "kapanis_tarihi": "2026-12-24",
-    "oran": 2.47,
-    "link": "https://hedeffiyat.com.tr/hedef-fiyat/koton-ma%C4%9Fazacilik-tekstil-sanayi-ve-ticaret-a%C5%9F-hedef-fiyat-2026-12336"
-   },
-   {
-    "sembol": "LILAK",
-    "kurum": "İş Yatırım",
-    "tarih": "2026-12-17",
-    "hedef_tl": 42.0,
-    "kapanis": 17.93,
-    "kapanis_tarihi": "2026-12-24",
-    "oran": 2.34,
-    "link": "https://hedeffiyat.com.tr/hedef-fiyat/lila-kagit-sanayi-ve-ticaret-anonim-hedef-fiyat-2026-12324"
-   },
-   {
-    "sembol": "HTTBT",
-    "kurum": "İş Yatırım",
-    "tarih": "2026-12-17",
-    "hedef_tl": 51.7,
-    "kapanis": 23.12,
-    "kapanis_tarihi": "2026-12-24",
-    "oran": 2.24,
-    "link": "https://hedeffiyat.com.tr/hedef-fiyat/hitit-bilgisayar-hedef-fiyat-2026-12318"
-   },
-   {
-    "sembol": "SAHOL",
-    "kurum": "İş Yatırım",
-    "tarih": "2026-12-17",
-    "hedef_tl": 172.0,
-    "kapanis": 74.8,
-    "kapanis_tarihi": "2026-12-24",
-    "oran": 2.3,
-    "link": "https://hedeffiyat.com.tr/hedef-fiyat/haci-%C3%B6mer-sabanci-holding-a%C5%9F-hedef-fiyat-2026-12316"
    }
   ],
   "bilanco_son_tarihi_gecmis": []
