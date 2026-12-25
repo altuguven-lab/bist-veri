@@ -1,6 +1,6 @@
 # Gunluk aday tablosu (golge olcum; tavsiye degildir)
 
-Uretim 2026-12-25T17:37 UTC | ileri kayit 11 gun (veri eksik 1, temiz bos liste 0) | olculen 1/60 | ort. fark -6.739 | NW t None | bootstrap None | plasebo p None | **BEKLIYOR**
+Uretim 2026-12-25T22:07 UTC | ileri kayit 11 gun (veri eksik 1, temiz bos liste 0) | olculen 1/60 | ort. fark -6.739 | NW t None | bootstrap None | plasebo p None | **BEKLIYOR**
 
 Takvim zamanli olcum (Ek 3 adayi, bilgi): aktif gun 1, gunluk ort. -3.0213 puan, NW t (gecikme 5) None, plasebo p None, kesinlesmemis (giris gruplari olgunlasmamis) gun 9 | HUKUM OLCUMU (Ek 3): VERI_YOK n 1/250, esik 3.697; DUSUK GUC (1 puanda ~%22; KENAR_YOK = olculemedi).
 

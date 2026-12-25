@@ -1,6 +1,6 @@
 # Aday tablosu - bilgi katmani: son 5 gun KAP / Resmi Gazete (olcume girmez; tavsiye degildir)
 
-Uretim 2026-12-25T17:37 UTC | aday gunu 2026-12-25 | pencere 2026-12-21 → bugun | KAP listesi son kayit -
+Uretim 2026-12-25T22:07 UTC | aday gunu 2026-12-25 | pencere 2026-12-22 → bugun | KAP listesi son kayit -
 
 KANIT YOK: aday listesi dogrulanmadi. Bu katman yalniz 'bu hisseyle ilgili bilinmesi gereken bir gelisme var mi' kontrolu icindir.
 
