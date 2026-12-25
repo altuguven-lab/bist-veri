@@ -1,8 +1,8 @@
 # KAP ikincil baslik takibi (ikincil - KAP'tan teyit edilmeli; tavsiye degildir)
 
-Uretim 2026-12-25 09:43 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 18.
+Uretim 2026-12-25 12:35 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 19.
 
-**Tazelik: TAZE** — en yeni baslik 2026-12-25T11:35 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
+**Tazelik: TAZE** — en yeni baslik 2026-12-25T15:25 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
 
 | Kaynak | robots | Sayfa | Baslik | En yeni | Tazelik |
 |---|---|---|---|---|---|
@@ -10,13 +10,15 @@ Uretim 2026-12-25 09:43 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni 
 | Google Haberler - KAP bildirimi | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
 | Google Haberler - KAP özel durum | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
 | CNN Türk Finans KAP haberleri | IZINLI | OK | 18 | - | TARIH_YOK |
-| Borsatek KAP haberleri | IZINLI | OK | 181 | 2026-12-25T11:35 | TAZE |
-| Rota Borsa sirket haberleri | IZINLI | OK | 23 | 2026-12-25T11:08 | TAZE |
+| Borsatek KAP haberleri | IZINLI | OK | 187 | 2026-12-25T15:23 | TAZE |
+| Rota Borsa sirket haberleri | IZINLI | OK | 26 | 2026-12-25T15:25 | TAZE |
 
 Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP haberleri); json'da 'taze': false.
 
 | Izlenen | Onemli | Kodlar | Tarih | Kaynak | Baslik |
 |---|---|---|---|---|---|
+| OTKAR (takip seti) | ● | OTKAR | 2026-12-25T14:15 | Borsatek KAP haberleri | [Otokar, Koç Holding’e tahsisli sermaye artırımı için ihraç belgesini aldı](https://www.borsatek.com/otkar-ihrac-belgesi-koc-holding/) |
+| OTKAR (takip seti) | ● | OTKAR | 2026-12-25T14:15 | Borsatek KAP haberleri | [Otokar, Koç Holding’e 4,8 milyon TL sermaye artırımı için SPK onayı aldı](https://www.borsatek.com/otkar-koc-holding-sermaye-artirimi-2/) |
 | FROTO (takip seti) | ● | FROTO | 2026-12-25T11:19 | Borsatek KAP haberleri | [Ford Otomotiv’den 10,77 milyar TL kar payı dağıtım kararı](https://www.borsatek.com/froto-ford-kar-payi-dagitim/) |
 | PGSUS (aday IZLE) | ● | PGSUS | 2026-12-24T19:31 | Rota Borsa sirket haberleri | [Pegasus’tan (PGSUS) geri alım açıklaması](https://rotaborsa.com/pegasustan-pgsus-geri-alim-aciklamasi-6/) |
 | PGSUS (aday IZLE) | ● | PGSUS | 2026-12-24T19:23 | Borsatek KAP haberleri | [PHT pay geri alım programı kapsamında 55.000 TL nominal değerli pay geri aldı](https://www.borsatek.com/pgsus-pay-geri-alim-24-aralik/) |
@@ -32,6 +34,11 @@ Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP habe
 | RGYAS (model portfoy MP1) | ● | RGYAS | 2026-12-23T21:04 | Borsatek KAP haberleri | [Rönesans Gayrimenkul, Burgazada İnşaat’ı 18,3 milyon dolara satın aldı](https://www.borsatek.com/rgyas-burgazada-insaat-satinalma/) |
 | ISCTR (takip seti) | ● | ISCTR | 2026-12-23T19:37 | Borsatek KAP haberleri | [İş Bankası 15 milyar TL bütçeli pay geri alım programını başlattı](https://www.borsatek.com/isatr-15-milyar-tl-pay-geri-alim-programi/) |
 | GLYHO (aday IZLE) | ● | GLYHO | 2026-12-23T18:35 | Borsatek KAP haberleri | [Global Yatırım Holding, 23.12.2026’da pay geri alım işlemlerini güncelledi](https://www.borsatek.com/glyho-pay-geri-alim-23-12-2026/) |
+| EKGYO (takip seti) |  | EKGYO | 2026-12-25T13:41 | Borsatek KAP haberleri | [Emlak Konut GYO, Senfoni Etiler projesinde şirket payını 2,8 milyar TL’den 5,8 milyar TL’ye çıkardı](https://www.borsatek.com/ekgyo-senfoni-etiler-stg-artisi/) |
+| EKGYO (takip seti) |  | EKGYO | 2026-12-25T13:40 | Borsatek KAP haberleri | [Emlak Konut, Ataşehir 173 projesi gelir payı 1,16 milyar TL’ye yükseldi](https://www.borsatek.com/ekgyo-atasehir-173-gelir-payi/) |
+| EKGYO (takip seti) |  | EKGYO | 2026-12-25T13:39 | Borsatek KAP haberleri | [Emlak Konut’un Çekmeköy 2. Etap projesi kesin kabulden geçti](https://www.borsatek.com/ekgyo-cekmekoyu-2-etap-kesin-kabul/) |
+| EKGYO (takip seti) |  | EKGYO | 2026-12-25T13:38 | Borsatek KAP haberleri | [Emlak Konut GYO, Batıyakası projesinde kısmi geçici kabulü tamamladı](https://www.borsatek.com/ekgyo-batiyakasi-kismi-gecici-kabul/) |
+| ISCTR (takip seti) |  | ISCTR | 2026-12-25T13:24 | Rota Borsa sirket haberleri | [Türkiye İş Bankası (ISCTR) bilanço yorumu](https://rotaborsa.com/turkiye-is-bankasi-isctr-bilanco-yorumu-2/) |
 | EREGL (aday IZLE) |  | EREGL | 2026-12-25T08:59 | Rota Borsa sirket haberleri | [Güzel Enerji’den Erdemir’de (EREGL) hisse satış açıklaması](https://rotaborsa.com/guzel-enerjiden-erdemirde-eregl-hisse-satis-aciklamasi-2/) |
 | ENKAI (takip seti) |  | ENKAI | 2026-12-25T08:53 | Rota Borsa sirket haberleri | [Mehmet Sinan Tara’dan Enka İnşaat’ta (ENKAI) hisse alış açıklaması](https://rotaborsa.com/mehmet-sinan-taradan-enka-insaatta-enkai-hisse-alis-aciklamasi-106/) |
 | KTLEV (fon krizi) |  | KTLEV | 2026-12-24T22:32 | Rota Borsa sirket haberleri | [Katılımevim (KTLEV) hisseleri Bank of America üzerinden yüklü alımlarla tavan kapattı](https://rotaborsa.com/katilimevim-ktlev-hisseleri-bank-of-america-uzerinden-yuklu-alimlarla-tavan-kapatti/) |
@@ -42,12 +49,15 @@ Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP habe
 | ASTOR (fon krizi) |  | ASTOR | 2026-12-24T13:38 | Rota Borsa sirket haberleri | [Astor Enerji (ASTOR) bilanço yorumu](https://rotaborsa.com/astor-enerji-astor-bilanco-yorumu-4/) |
 | VSNMD (fon krizi) |  | VSNMD | 2026-12-24T13:01 | Borsatek KAP haberleri | [Vişne Madencilik’in bağlı ortaklığı Gana’da şirket kurdu](https://www.borsatek.com/vsnmd-ganada-yeni-sirket-kurulusu/) |
 | YKBNK (aday IZLE) |  | YKBNK | 2026-12-24T13:00 | Borsatek KAP haberleri | [İş Yatırım, Yapı Kredi hissesini (YKBNK) model portföyüne ekledi](https://www.borsatek.com/is-yatirim-yapi-kredi-hissesini-portfoye-ekledi/) |
-| THYAO (aday IZLE) |  | THYAO | 2026-12-24T08:59 | Rota Borsa sirket haberleri | [BofA, Türk Hava Yolları (THYAO) hisselerinde yüzde 3 sınırını aştı](https://rotaborsa.com/bofa-turk-hava-yollari-thyao-hisselerinde-yuzde-3-sinirini-asti-2/) |
 | EREGL (aday IZLE) |  | EREGL | 2026-12-23T19:22 | Borsatek KAP haberleri | [Ereğli Demir Çelik’in kayıtlı sermaye tavanı 14 milyar TL’ye çıkarıldı](https://www.borsatek.com/eregl-sermaye-tavani-artirimi/) |
 | KRDMD (model portfoy MP1) |  | KRDMD | 2026-12-23T18:16 | Borsatek KAP haberleri | [Kardemir, Ocak-Mart 2027 dönemi için ürün satışı programladı](https://www.borsatek.com/krdma-ocak-mart-2027-satis-programi/) |
 | KCHOL (aday IZLE) |  | KCHOL | 2026-12-23T18:15 | Borsatek KAP haberleri | [Koç’ta organizasyonel değişiklik; Arçelik Genel Müdürü doğrudan CEO’ya raporlayacak](https://www.borsatek.com/kchol-organizasyonel-degisiklik-arccelik/) |
 | IEYHO (fon krizi) |  | IEYHO | 2026-12-23T16:05 | Borsatek KAP haberleri | [Işıklar Enerji, Çemaş Döküm paylarını Özışık İnşaat’a satıyor](https://www.borsatek.com/ieyho-cemas-pay-satisi/) |
-| IEYHO (fon krizi) |  | IEYHO | 2026-12-23T15:05 | Borsatek KAP haberleri | [Işıklar Enerji’nin dolaylı iştiraki sermayesini artırdı](https://www.borsatek.com/ieyho-dolayli-istirak-sermaye-artirimi/) |
+| - | ● | GUBRF | 2026-12-25T15:14 | Rota Borsa sirket haberleri | [Gübretaş (GUBRF) kredi derecelendirme notu açıklandı](https://rotaborsa.com/gubretas-gubrf-kredi-derecelendirme-notu-aciklandi-4/) |
+| - | ● | MARBL | 2026-12-25T14:47 | Borsatek KAP haberleri | [Tureks Turunç Madencilik Niğde’de mermer ocağı ruhsatı devraldı](https://www.borsatek.com/marbl-mermer-ocak-ruhsati-devir/) |
+| - | ● | GENIL | 2026-12-25T14:04 | Borsatek KAP haberleri | [Gen İlaç kar payının 2. ve 3. taksit dağıtım tarihleri belli oldu](https://www.borsatek.com/genil-kar-payi-taksit-tarihleri/) |
+| - | ● | BETAE | 2026-12-25T13:49 | Rota Borsa sirket haberleri | [Beta Enerji (BETAE) yeni ihale kazandı](https://rotaborsa.com/beta-enerji-betae-yeni-ihale-kazandi-2/) |
+| - | ● | BETAE | 2026-12-25T13:47 | Borsatek KAP haberleri | [Beta Enerji, TEİAŞ’ın transformatör ihalesinde birinci oldu](https://www.borsatek.com/betae-teias-transformator-ihale/) |
 | - | ● | SDTTR | 2026-12-25T11:04 | Borsatek KAP haberleri | [SDT Uzay ve Savunma, 10,1 milyon dolarlık savunma sözleşmesi imzaladı](https://www.borsatek.com/sdttr-savunma-sozlesmesi/) |
 | - | ● | EUPWR | 2026-12-25T09:38 | Rota Borsa sirket haberleri | [Europower Enerji (EUPWR) TEİAŞ ihalesinde en iyi teklifi verdi](https://rotaborsa.com/europower-enerji-eupwr-teias-ihalesinde-en-iyi-teklifi-verdi-4/) |
 | - | ● | EGEEN | 2026-12-25T09:37 | Rota Borsa sirket haberleri | [Ege Endüstri (EGEEN) bağlı ortaklığın sermaye artırımına katılma kararı aldı](https://rotaborsa.com/ege-endustri-egeen-bagli-ortakligin-sermaye-artirimina-katilma-karari-aldi-7/) |
@@ -67,20 +77,10 @@ Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP habe
 | - | ● | ULUUN | 2026-12-24T19:20 | Borsatek KAP haberleri | [Ulusoy Un, pay geri alım programında 29,9 milyon TL nominal pay geri aldı](https://www.borsatek.com/uluun-pay-geri-alim-2026/) |
 | - | ● | PCILT | 2026-12-24T18:59 | Borsatek KAP haberleri | [PC İletişim, pay geri alım programı kapsamında 100.250 lot pay aldı](https://www.borsatek.com/pcilt-pay-geri-alim-24-aralik/) |
 | - | ● | GUBRF | 2026-12-24T18:50 | Borsatek KAP haberleri | [Gübre Fabrikaları, pay geri alım programı kapsamında 4 milyar TL’lik geri alım yaptı](https://www.borsatek.com/gubrf-pay-geri-alim-programi-5/) |
-| - | ● | ARDYZ | 2026-12-24T18:43 | Borsatek KAP haberleri | [Ard Grup Bilişim 2025 yılı kar payı 28 Aralık 2026’da dağıtılacak](https://www.borsatek.com/ardyz-2025-kar-payi-dagitim-karari/) |
-| - | ● | ARDYZ | 2026-12-24T18:39 | Rota Borsa sirket haberleri | [ARD Bilişim (ARDYZ) temettü kararını açıkladı](https://rotaborsa.com/ard-bilisim-ardyz-temettu-kararini-acikladi-3/) |
-| - | ● | ULUFA | 2026-12-24T18:35 | Borsatek KAP haberleri | [Ulusal Faktoring geri alım programında 1,73 milyon pay aldı](https://www.borsatek.com/ulufa-pay-geri-alim-1-73-milyon/) |
-| - | ● | KPEKS | 2026-12-24T18:33 | Borsatek KAP haberleri | [Kapeks Kimya, pay geri alım programını güncelledi](https://www.borsatek.com/kpeks-pay-geri-alim-programi-2/) |
-| - | ● | QUICK | 2026-12-24T18:32 | Borsatek KAP haberleri | [Quick Sigorta pay geri alımına devam etti](https://www.borsatek.com/quick-pay-geri-alim-guncellemesi-3/) |
-| - | ● | GSDHO | 2026-12-24T18:29 | Borsatek KAP haberleri | [GSD Holding’in bağlı ortaklığı 254 milyon TL alacak portföyü satın aldı](https://www.borsatek.com/gsdho-alacak-portfoyu-satini-aldi-2/) |
-| - | ● | BULGS | 2026-12-24T18:29 | Borsatek KAP haberleri | [Bulls Girişim Sermayesi, geri alım programında 2,89 milyon pay aldı](https://www.borsatek.com/bulgs-pay-geri-alim-2026/) |
-| - | ● | ISSEN | 2026-12-24T18:27 | Borsatek KAP haberleri | [İşbir Sentetik, İnter Tekstil ile birleşmek için SPK’dan onay aldı](https://www.borsatek.com/issen-inter-tekstil-birlesme-spk-onayi/) |
-| - | ● | RNPOL | 2026-12-24T18:22 | Borsatek KAP haberleri | [Rainbow Polikarbonat hisse geri alım işlemlerine devam etti](https://www.borsatek.com/rnpol-pay-geri-alim-islemleri-4/) |
-| - | ● | ARCLK | 2026-12-24T18:21 | Borsatek KAP haberleri | [Arçelik’in 40 milyar TL’lik borçlanma belgesi SPK’dan onay aldı](https://www.borsatek.com/arclk-borclanma-belgesi-onay/) |
 
 ## Hak kullanimi gunleri (temettu, bedelsiz) - Yahoo, ikincil
 
-Uretim 2026-12-25T09:43 UTC; 112/112 hisse okundu (OK). Gecmiste KAP gunlerinin %96.4 kadarini yakaladi. Bedelli artirim cogu zaman gorunmez. O gun hissedeki dusus ve cikis alarmi 'fiyat duzeltmesi kaynakli olabilir' notuyla okunur.
+Uretim 2026-12-25T12:34 UTC; 112/112 hisse okundu (OK). Gecmiste KAP gunlerinin %96.4 kadarini yakaladi. Bedelli artirim cogu zaman gorunmez. O gun hissedeki dusus ve cikis alarmi 'fiyat duzeltmesi kaynakli olabilir' notuyla okunur.
 
 - Yaklasan: 2027-01-06 ENKAI (takip seti)
 - Son 7 gun: 2026-12-25 GWIND temettu 0.7407 TL/pay
