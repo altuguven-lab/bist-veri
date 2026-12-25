@@ -7,14 +7,14 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | Kaynak | Durum | Adet |
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
-| hedeffiyat | OK | 30 |
+| hedeffiyat | OK | 31 |
 | haber | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
-| kurum_yayin_sayfalari | BOS | 0 |
+| kurum_yayin_sayfalari | OK | 32 |
 | kuresel_gorunum | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
 | robots.txt arastirma.isyatirim.com.tr | IZINLI: robots.txt izin veriyor | - |
 | robots.txt hedeffiyat.com.tr | IZINLI: robots.txt izin veriyor | - |
 | robots.txt news.google.com | YASAK: robots.txt bu yolu yasakliyor | - |
-| robots.txt think.ing.com | OKUNAMADI: URLError: <urlopen error timed out> | - |
+| robots.txt think.ing.com | IZINLI: robots.txt izin veriyor | - |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -55,6 +55,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 | Tarih | Sembol | Kurum (kademe) | Hedef TL | Tavsiye | Revizyon | Kaynak |
 |---|---|---|---|---|---|---|
+| 2026-12-25 | ARCLK | Şeker Yatırım (-) | 111.0 | AL | AYNI | ✅ (toplayıcı) |
 | 2026-12-22 | TTRAK | Tacirler Yatırım (B) | 495.0 | TUT | ASAGI (530.0 → -6.6%) | ✅ (toplayıcı) |
 | 2026-12-22 | MPARK | Tacirler Yatırım (B) | 635.0 | AL | ASAGI (645.0 → -1.6%) | ✅ (toplayıcı) |
 | 2026-12-22 | TABGD | Tacirler Yatırım (B) | 325.0 | AL | ASAGI (411.0 → -20.9%) | ✅ (toplayıcı) |
@@ -84,10 +85,10 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | 2026-12-18 | AKGRT | İş Yatırım (A) | 5.72 | AL | AYNI | ✅ (toplayıcı) |
 | 2026-12-18 | TURSG | İş Yatırım (A) | 5.91 | AL | AYNI | ✅ (toplayıcı) |
 | 2026-12-18 | ANHYT | İş Yatırım (A) | 162.9 | AL | AYNI | ✅ (toplayıcı) |
-| 2026-12-18 | ANSGR | İş Yatırım (A) | 45.08 | AL | AYNI | ✅ (toplayıcı) |
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-25 [YILLIK STRATEJİ RAPORU 2027 Piyasa Görünümü](https://arastirma.isyatirim.com.tr/2026/12/25/yillik-strateji-raporu-2027-piyasa-gorunumu/) (strateji)
 - 2026-12-25 [Eurotahvil Piyasasında Neler Oluyor 25/12/2026](https://arastirma.isyatirim.com.tr/2026/12/25/eurotahvil-piyasasinda-neler-oluyor-25-12-2026/) (diger)
 - 2026-12-25 [ELÜS Günlük Bülteni 25/12/2026](https://arastirma.isyatirim.com.tr/2026/12/25/elus-gunluk-bulteni-25-12-2026/) (diger)
 - 2026-12-25 [Piyasalarda Bugün 25/12/2026](https://arastirma.isyatirim.com.tr/2026/12/25/piyasalarda-bugun-25-12-2026/) (diger)

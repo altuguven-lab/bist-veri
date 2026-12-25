@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-12-25T09:51:38.881169+00:00",
+ "uretim_utc": "2026-12-25T12:39:41.836991+00:00",
  "kaynak_durumu": {
   "is_yatirim_rss": {
    "durum": "OK",
@@ -7,15 +7,15 @@
   },
   "hedeffiyat": {
    "durum": "OK",
-   "adet": 30
+   "adet": 31
   },
   "haber": {
    "durum": "ERISILEMEDI",
    "hata": "ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi"
   },
   "kurum_yayin_sayfalari": {
-   "durum": "BOS",
-   "adet": 0
+   "durum": "OK",
+   "adet": 32
   },
   "kuresel_gorunum": {
    "durum": "ERISILEMEDI",
@@ -26,10 +26,66 @@
   "arastirma.isyatirim.com.tr": "IZINLI: robots.txt izin veriyor",
   "hedeffiyat.com.tr": "IZINLI: robots.txt izin veriyor",
   "news.google.com": "YASAK: robots.txt bu yolu yasakliyor",
-  "think.ing.com": "OKUNAMADI: URLError: <urlopen error timed out>"
+  "think.ing.com": "IZINLI: robots.txt izin veriyor"
  },
- "yeni_kayit": 8,
+ "yeni_kayit": 2,
  "kayitlar_7gun": [
+  {
+   "kaynak": "İş Yatırım RSS",
+   "teyit": "birincil",
+   "kurum": "İş Yatırım",
+   "kademe": "A",
+   "grup": "yerli",
+   "tarih": "2026-12-25",
+   "tip": "strateji",
+   "baslik": "YILLIK STRATEJİ RAPORU 2027 Piyasa Görünümü",
+   "semboller": [],
+   "hedef_tl": null,
+   "tavsiye": null,
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kategoriler": [
+    "Yurtdışı Piyasalar",
+    "Market Update",
+    "İngiltere piyasası",
+    "yurtdışı hisse",
+    "FTSE100",
+    "Amerika piyasası"
+   ],
+   "link": "https://arastirma.isyatirim.com.tr/2026/12/25/yillik-strateji-raporu-2027-piyasa-gorunumu/",
+   "anahtar": "853d7ab32e159f71",
+   "ilk_gorulme": "2026-12-25T12:39+00:00",
+   "takip_setinde": false,
+   "revizyon": null
+  },
+  {
+   "kaynak": "hedeffiyat.com.tr",
+   "teyit": "toplayici",
+   "kurum": "Şeker Yatırım",
+   "kademe": null,
+   "grup": "yerli",
+   "tarih": "2026-12-25",
+   "tip": "hedef_fiyat",
+   "baslik": "Şeker Yatırım, ARCLK - Arçelik için hedef fiyatını 111 TL, tavsiyesini AL olarak korudu",
+   "semboller": [
+    "ARCLK"
+   ],
+   "hedef_tl": 111.0,
+   "tavsiye": "AL",
+   "kurumun_belirttigi_onceki_hedef": null,
+   "kurumun_belirttigi_yon": "AYNI",
+   "potansiyel": "%100.72",
+   "link": "https://hedeffiyat.com.tr/hedef-fiyat/ar%C3%A7elik-a%C5%9F-hedef-fiyat-2026-11832",
+   "anahtar": "e89038e195f42ec3",
+   "ilk_gorulme": "2026-12-25T12:39+00:00",
+   "takip_setinde": false,
+   "revizyon": {
+    "yon": "AYNI",
+    "onceki_hedef": 111.0
+   },
+   "revizyon_etkin": {
+    "yon": "AYNI"
+   }
+  },
   {
    "kaynak": "İş Yatırım RSS",
    "teyit": "birincil",
