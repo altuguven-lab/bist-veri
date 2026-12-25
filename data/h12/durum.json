@@ -1,50 +1,60 @@
 {
- "uretim_utc": "2026-12-24T03:21:00.223009+00:00",
+ "uretim_utc": "2026-12-25T03:11:10.721157+00:00",
  "on_kayit_sha256": "350ebacca31eca527ab6a4835b0f92440ad420f1aa85f64c64fbce649ff92c74",
- "git_sha": "16a9e42bbdf79fa189672257b0f7df64e3245da7",
+ "git_sha": "4aa1f5d99ac6f022d0f5ae2d74d8a77ea93a77d2",
  "hukum": "KENAR_YOK",
  "baslangic": "2026-11-05T00:00:00Z",
  "ilerleme": {
-  "ana_T3_hesaplanan": 170,
+  "ana_T3_hesaplanan": 184,
   "hedef": 100,
   "bitis_tarihi": "2027-04-30"
  },
  "ana_relvol_ge1": {
-  "n": 170,
-  "ort": -0.771,
-  "t": -4.13,
-  "gun": 29
+  "n": 184,
+  "ort": -0.669,
+  "t": -3.26,
+  "gun": 31
  },
  "karsilastirma_relvol_lt1": {
-  "n": 347,
-  "ort": -0.37,
-  "t": -2.72,
-  "gun": 30
+  "n": 383,
+  "ort": -0.505,
+  "t": -3.27,
+  "gun": 32
  },
  "plasebo_63g": {
-  "n": 170,
-  "ort": 0.868,
-  "t": 1.96,
-  "gun": 29
+  "n": 184,
+  "ort": 0.945,
+  "t": 2.31,
+  "gun": 31
  },
  "ek": {
   "sektore_gore_T3": {
-   "n": 156,
-   "ort": -0.266,
-   "t": -1.48,
-   "gun": 29
+   "n": 167,
+   "ort": -0.214,
+   "t": -1.18,
+   "gun": 31
   },
   "net_T5": {
-   "n": 164,
-   "ort": -0.727,
-   "t": -3.96,
-   "gun": 27
+   "n": 170,
+   "ort": -0.809,
+   "t": -4.38,
+   "gun": 29
   },
   "aylik_ort": {
    "2026-11": -0.724,
-   "2026-12": -0.833
+   "2026-12": -0.61
   },
   "en_buyuk_5": [
+   {
+    "sembol": "ISCTR",
+    "gun": "2026-12-18",
+    "net_T3": 10.4
+   },
+   {
+    "sembol": "AEFES",
+    "gun": "2026-12-17",
+    "net_T3": -7.05
+   },
    {
     "sembol": "TRMET",
     "gun": "2026-11-26",
@@ -59,16 +69,6 @@
     "sembol": "TRMET",
     "gun": "2026-12-10",
     "net_T3": -6.58
-   },
-   {
-    "sembol": "THYAO",
-    "gun": "2026-12-09",
-    "net_T3": 6.56
-   },
-   {
-    "sembol": "EKGYO",
-    "gun": "2026-11-26",
-    "net_T3": -6.53
    }
   ]
  },
