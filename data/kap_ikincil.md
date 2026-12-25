@@ -1,8 +1,8 @@
 # KAP ikincil baslik takibi (ikincil - KAP'tan teyit edilmeli; tavsiye degildir)
 
-Uretim 2026-12-24 20:53 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 28.
+Uretim 2026-12-25 05:43 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 21.
 
-**Tazelik: TAZE** — en yeni baslik 2026-12-24T23:03 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
+**Tazelik: TAZE** — en yeni baslik 2026-12-25T01:53 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
 
 | Kaynak | robots | Sayfa | Baslik | En yeni | Tazelik |
 |---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Uretim 2026-12-24 20:53 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni 
 | Google Haberler - KAP bildirimi | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
 | Google Haberler - KAP özel durum | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
 | CNN Türk Finans KAP haberleri | IZINLI | OK | 18 | - | TARIH_YOK |
-| Borsatek KAP haberleri | IZINLI | OK | 180 | 2026-12-24T23:03 | TAZE |
+| Borsatek KAP haberleri | IZINLI | OK | 183 | 2026-12-25T01:53 | TAZE |
 | Rota Borsa sirket haberleri | IZINLI | OK | 18 | 2026-12-24T22:32 | TAZE |
 
 Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP haberleri); json'da 'taze': false.
@@ -49,6 +49,7 @@ Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP habe
 | KCHOL (aday IZLE) |  | KCHOL | 2026-12-23T18:15 | Borsatek KAP haberleri | [Koç’ta organizasyonel değişiklik; Arçelik Genel Müdürü doğrudan CEO’ya raporlayacak](https://www.borsatek.com/kchol-organizasyonel-degisiklik-arccelik/) |
 | IEYHO (fon krizi) |  | IEYHO | 2026-12-23T16:05 | Borsatek KAP haberleri | [Işıklar Enerji, Çemaş Döküm paylarını Özışık İnşaat’a satıyor](https://www.borsatek.com/ieyho-cemas-pay-satisi/) |
 | IEYHO (fon krizi) |  | IEYHO | 2026-12-23T15:05 | Borsatek KAP haberleri | [Işıklar Enerji’nin dolaylı iştiraki sermayesini artırdı](https://www.borsatek.com/ieyho-dolayli-istirak-sermaye-artirimi/) |
+| - | ● | ENDAE | 2026-12-25T01:53 | Borsatek KAP haberleri | [ENDA Enerji Holding, pay geri alım programı kapsamında 3.000 pay aldı](https://www.borsatek.com/endae-pay-geri-alim-2026/) |
 | - | ● | KLYPV | 2026-12-24T22:02 | Borsatek KAP haberleri | [Kalyon Güneş Teknolojileri pay geri alım işlemlerine devam etti](https://www.borsatek.com/klypv-pay-geri-alim-islemleri-11/) |
 | - | ● | MANAS | 2026-12-24T22:02 | Borsatek KAP haberleri | [Manas Enerji, Kocaeli Su ve Kanalizasyon İdaresi ihalesini 28,1 milyon TL’ye kazandı](https://www.borsatek.com/manas-kocaeli-su-kanalizasyon-ihale/) |
 | - | ● | BTCIM | 2026-12-24T21:39 | Borsatek KAP haberleri | [Batıçim’in bağlı ortaklığı Batıbeton, Grey Beton paylarını devraldı](https://www.borsatek.com/btcim-batibeton-grey-beton-devralma/) |
@@ -76,11 +77,10 @@ Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP habe
 | - | ● | SASA | 2026-12-24T18:12 | Borsatek KAP haberleri | [SPK, Sasa Polyester’in 500 milyon dolarlık borçlanma ihracını onayladı](https://www.borsatek.com/sasa-500-milyon-dolarlik-ihrac-onayi/) |
 | - | ● | RALYH | 2026-12-24T18:11 | Borsatek KAP haberleri | [Ral Yatırım yeni bağımsız yönetim kurulu üyeleri için SPK’ya başvurdu](https://www.borsatek.com/ralyh-bagimsiz-yonetim-kurulu-uyesi-adaylari/) |
 | - | ● | BASGZ | 2026-12-24T18:10 | Borsatek KAP haberleri | [Başkent Doğalgaz’dan 671 bin TL’lik pay geri alımı](https://www.borsatek.com/basgz-pay-geri-alimi-yapti-3/) |
-| - | ● | OYLUM | 2026-12-24T18:01 | Borsatek KAP haberleri | [Oylum Sınai Yatırımlar’ın pay geri alımları 6,4 milyon TL’ye ulaştı](https://www.borsatek.com/oylum-pay-geri-alimlari-6-milyon-tl-ye-ulasti/) |
 
 ## Hak kullanimi gunleri (temettu, bedelsiz) - Yahoo, ikincil
 
-Uretim 2026-12-24T20:52 UTC; 112/112 hisse okundu (OK). Gecmiste KAP gunlerinin %96.4 kadarini yakaladi. Bedelli artirim cogu zaman gorunmez. O gun hissedeki dusus ve cikis alarmi 'fiyat duzeltmesi kaynakli olabilir' notuyla okunur.
+Uretim 2026-12-25T05:43 UTC; 112/112 hisse okundu (OK). Gecmiste KAP gunlerinin %96.4 kadarini yakaladi. Bedelli artirim cogu zaman gorunmez. O gun hissedeki dusus ve cikis alarmi 'fiyat duzeltmesi kaynakli olabilir' notuyla okunur.
 
 - Yaklasan: 2027-01-06 ENKAI (takip seti)
 - Son 7 gun: 2026-12-23 AYGAZ temettu 4.65 TL/pay
