@@ -1,8 +1,8 @@
 # Resmi Gazete - piyasa ile ilgili basliklar (son 7 gun; salt veri, tavsiye degildir)
 
-Uretim 2026-12-25T05:35 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+Uretim 2026-12-25T07:24 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
 
-## 2026-12-25 - sayi 33471 (26 baslik, 6 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225.htm)
+## 2026-12-25 - sayi 33471 (26 baslik, 7 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225.htm)
 - [–– Elektrik ve Doğal Gaz İletim Sistemi Yatırımlarına İlişkin İş ve İşlemler ile İlgili 2026/16 Sayılı Cumhurbaşkanlığı Genelgesi](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-5.pdf) — Cumhurbaşkanlığından
   - …oğrudan ilgilendiren bu süreçlerde TEİAŞ ve BOTAŞ ile iş birliği yapılarak gerekli desteğin sağlanması hususunda bilgilerini ve gereğini rica ederim. 24 Aralık 2026 Recep Tayyip ERDOĞAN CUMHURBAŞKANI
   - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
@@ -12,6 +12,9 @@ Uretim 2026-12-25T05:35 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil
   - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
 - [–– 4646 Sayılı Doğal Gaz Piyasası Kanununun (Elektrik Piyasası Kanununda Değişiklik Yapılması ve Doğal Gaz Piyasası Hakkında Kanun) 9 uncu Maddesi Uyarınca 2027 Yılında Uygulanacak İdari Para Cezaları](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-11.htm) — Enerji Piyasası Düzenleme Kurumundan
   - Yururluk: MADDE 4- (1) Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.
+  - …440 sayılı Resmî Gazete’de yayımlanan Vergi Usul Kanunu Genel Tebliği (Sıra No: 599)’ nde 2026 yılı için yeniden değerleme oranı olarak tespit edilen % 27,83 (yirmi yedi virgül seksen üç) oranında artırılarak yeniden belirlenmesidir.
+- [–– 5015 Sayılı Petrol Piyasası Kanununun 19 uncu Maddesi Uyarınca 2027 Yılında Uygulanacak İdari Para Cezaları Hakkında Tebliğ](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-12.htm) — Enerji Piyasası Düzenleme Kurumundan
+  - Yururluk: MADDE 5- (1) Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.
   - …440 sayılı Resmî Gazete’de yayımlanan Vergi Usul Kanunu Genel Tebliği (Sıra No: 599)’ nde 2026 yılı için yeniden değerleme oranı olarak tespit edilen % 27,83 (yirmi yedi virgül seksen üç) oranında artırılarak yeniden belirlenmesidir.
 - [–– 5307 Sayılı Sıvılaştırılmış Petrol Gazları (LPG) Piyasası Kanunu ve Elektrik Piyasası Kanununda Değişiklik Yapılmasına Dair Kanunun 16 ncı Maddesi Uyarınca 2027 Yılında Uygulanacak İdari Para Cezal](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-13.htm) — Enerji Piyasası Düzenleme Kurumundan
   - Yururluk: MADDE 4- (1) Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.
