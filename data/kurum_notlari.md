@@ -1,6 +1,6 @@
 # Kurum notları (birincil sayfa özeti; salt veri, tavsiye değildir)
 
-Üretim 2026-12-25T12:40 UTC. Kaynak: kurumların kendi sayfaları, GitHub Actions okuması (robots.txt'e uyulur). Yalnız sayfanın tarihi, kurumun kendi kısa özeti ve rakamlı kısa cümleler; not metni kopyalanmaz.
+Üretim 2026-12-25T15:52 UTC. Kaynak: kurumların kendi sayfaları, GitHub Actions okuması (robots.txt'e uyulur). Yalnız sayfanın tarihi, kurumun kendi kısa özeti ve rakamlı kısa cümleler; not metni kopyalanmaz.
 
 ## 2026-12-18 · ING · [FX 18 December FX Daily: Hawkish BoJ hike gives yen a chance A 25bp hike has provided a little support to the yen](https://think.ing.com/articles/fx-daily-hawkish-boj-hike-gives-yen-a-chance/)
 - sayfa tarihi: 2026-12-18 (json-ld) · okuma 2026-12-18T13:15 UTC

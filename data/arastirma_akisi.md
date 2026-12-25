@@ -7,7 +7,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | Kaynak | Durum | Adet |
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
-| hedeffiyat | OK | 31 |
+| hedeffiyat | OK | 32 |
 | haber | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
 | kurum_yayin_sayfalari | OK | 32 |
 | kuresel_gorunum | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
@@ -55,6 +55,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 | Tarih | Sembol | Kurum (kademe) | Hedef TL | Tavsiye | Revizyon | Kaynak |
 |---|---|---|---|---|---|---|
+| 2026-12-25 | ARCLK | Gedik Yatırım (B) | 104.1 | Endekse Paralel Getiri | AYNI | ✅ (toplayıcı) |
 | 2026-12-25 | ARCLK | Şeker Yatırım (-) | 111.0 | AL | AYNI | ✅ (toplayıcı) |
 | 2026-12-22 | TTRAK | Tacirler Yatırım (B) | 495.0 | TUT | ASAGI (530.0 → -6.6%) | ✅ (toplayıcı) |
 | 2026-12-22 | MPARK | Tacirler Yatırım (B) | 635.0 | AL | ASAGI (645.0 → -1.6%) | ✅ (toplayıcı) |
@@ -84,10 +85,10 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | 2026-12-21 | AKGRT | Gedik Yatırım (B) | 5.3 | Endeks Üstü Getiri | ASAGI (9.1 → -41.8%) ⚠ buyuk fark: pay/hak duzeltmesi ya da eski kayit olabilir, teyitsiz | ✅ (toplayıcı) |
 | 2026-12-18 | AKGRT | İş Yatırım (A) | 5.72 | AL | AYNI | ✅ (toplayıcı) |
 | 2026-12-18 | TURSG | İş Yatırım (A) | 5.91 | AL | AYNI | ✅ (toplayıcı) |
-| 2026-12-18 | ANHYT | İş Yatırım (A) | 162.9 | AL | AYNI | ✅ (toplayıcı) |
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-25 [İş Varant Raporu: İş Varant 25/12/2026](https://arastirma.isyatirim.com.tr/2026/12/25/is-varant-raporu-is-varant-25-12-2026/) (diger)
 - 2026-12-25 [YILLIK STRATEJİ RAPORU 2027 Piyasa Görünümü](https://arastirma.isyatirim.com.tr/2026/12/25/yillik-strateji-raporu-2027-piyasa-gorunumu/) (strateji)
 - 2026-12-25 [Eurotahvil Piyasasında Neler Oluyor 25/12/2026](https://arastirma.isyatirim.com.tr/2026/12/25/eurotahvil-piyasasinda-neler-oluyor-25-12-2026/) (diger)
 - 2026-12-25 [ELÜS Günlük Bülteni 25/12/2026](https://arastirma.isyatirim.com.tr/2026/12/25/elus-gunluk-bulteni-25-12-2026/) (diger)
