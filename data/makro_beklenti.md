@@ -1,6 +1,6 @@
 # Beklentiler, sürprizler ve geniş gerçekleşen veri (bilgi katmanı)
 
-Üretim 2026-12-25T13:18 UTC. Kaynak TCMB EVDS (birincil ✅). Gözlem amaçlıdır, tavsiye değildir; hiçbir satır hisse sinyali değildir.
+Üretim 2026-12-25T19:20 UTC. Kaynak TCMB EVDS (birincil ✅). Gözlem amaçlıdır, tavsiye değildir; hiçbir satır hisse sinyali değildir.
 
 ## Beklentiler (anket)
 
@@ -30,7 +30,7 @@
 
 Hanehalkı dağılımı (2026-12): medyan aralık %40-49.99, %50 ve üstü bekleyen pay %31.2, %30 altı bekleyen pay %14.9.
 
-Piyasa katılımcılarının ilk PPK beklentisi %36.0 (2026-12 anketi); politika faizi %36.0 (2026-12-10 kararı) → beklenen değişim 0 baz puan. Fiili fonlama %39.0 (2026-12-24); fonlama − politika farkı 300 baz puan.
+Piyasa katılımcılarının ilk PPK beklentisi %36.0 (2026-12 anketi); politika faizi %36.0 (2026-12-10 kararı) → beklenen değişim 0 baz puan. Fiili fonlama %39.0 (2026-12-25); fonlama − politika farkı 300 baz puan.
 
 ## Enflasyon sürprizi (aylık TÜFE, gerçekleşen − PKA beklentisi)
 

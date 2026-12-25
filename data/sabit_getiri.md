@@ -1,6 +1,6 @@
 # Sabit getiri karşılaştırması (stopaj sonrası; bilgi katmanı)
 
-Üretim 2026-12-25T13:20 UTC. Tam mükellef gerçek kişi varsayımı. Ölçüm ve sıralamadır; kişisel yatırım tavsiyesi değildir.
+Üretim 2026-12-25T19:22 UTC. Tam mükellef gerçek kişi varsayımı. Ölçüm ve sıralamadır; kişisel yatırım tavsiyesi değildir.
 Mevduat faizleri TCMB'nin haftalık yeni açılan hesap ortalamasıdır (✅ EVDS); bankadan bankaya ve tutara göre değişir.
 
 ⚠ Stopaj kuralı 'Devlet tahvili / hazine bonosu (TL), 22.12.2021-31.12.2026 arasi edinilen' 2026-12-31 tarihinde bitiyor; sonrası için Resmî Gazete'yi izle.
@@ -12,9 +12,9 @@ Kur senaryoları: anket: TL yılda %19.9 değer kaybı (PKA 12 ay USD/TRY (2026-
 
 | Araç | Son veri | Brüt % | Stopaj % | Net yıllık % | TL (anket) % | TL reel (anket) % | USD (anket) % | TL (vadeli) % | TL reel (vadeli) % | USD (vadeli) % | Başabaş değer kaybı % | Fiyat türü |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| TL DİBS 2 yıl (gösterge) | 2026-12-24 | 38.15 | 0 (bitiş 2026-12-31; sonrası %10 → net %34.34) | 38.15 | 38.15 | 11.31 | 15.22 | 38.15 | 11.31 | 4.08 | - | gosterge |
-| TL DİBS 5 yıl (gösterge) | 2026-12-24 | 36.27 | 0 (bitiş 2026-12-31; sonrası %10 → net %32.64) | 36.27 | 36.27 | 9.8 | 13.65 | 36.27 | 9.8 | 2.67 | - | gosterge |
-| TL DİBS 10 yıl (gösterge) | 2026-12-24 | 34.63 | 0 (bitiş 2026-12-31; sonrası %10 → net %31.17) | 34.63 | 34.63 | 8.48 | 12.29 | 34.63 | 8.48 | 1.43 | - | gosterge |
+| TL DİBS 2 yıl (gösterge) | 2026-12-25 | 38.01 | 0 (bitiş 2026-12-31; sonrası %10 → net %34.21) | 38.01 | 38.01 | 11.2 | 15.1 | 38.01 | 11.2 | 3.98 | - | gosterge |
+| TL DİBS 5 yıl (gösterge) | 2026-12-25 | 36.25 | 0 (bitiş 2026-12-31; sonrası %10 → net %32.62) | 36.25 | 36.25 | 9.78 | 13.64 | 36.25 | 9.78 | 2.65 | - | gosterge |
+| TL DİBS 10 yıl (gösterge) | 2026-12-25 | 34.68 | 0 (bitiş 2026-12-31; sonrası %10 → net %31.21) | 34.68 | 34.68 | 8.52 | 12.33 | 34.68 | 8.52 | 1.47 | - | gosterge |
 | TL mevduat 3 aya kadar | 18-12-2026 | 44.97 | 17.5 (bitiş 2026-12-31; sonrası belirsiz) | 42.59 | 42.59 | 14.89 | 18.92 | 42.59 | 14.89 | 7.43 | - | ortalama |
 | TL mevduat 1 yıla kadar | 18-12-2026 | 40.58 | 15 (bitiş 2026-12-31; sonrası belirsiz) | 34.49 | 34.49 | 8.36 | 12.17 | 34.49 | 8.36 | 1.33 | - | ortalama |
 | TL mevduat 1 yıldan uzun | 18-12-2026 | 41.0 | 10 (bitiş 2026-12-31; sonrası belirsiz) | 36.33 | 36.33 | 9.85 | 13.7 | 36.33 | 9.85 | 2.71 | - | ortalama |
