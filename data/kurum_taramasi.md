@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-25 23:45
+# Kurum taramasi - 2026-12-26 01:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -7,7 +7,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | Kaynak | Durum | En son kayit | Son 7 gun |
 |---|---|---|---|
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-22 | 1 |
-| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-25 | 4 |
+| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-25 | 3 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 0 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-25 | 4 |
 | KAP arsivi | **BAYAT_YA_DA_YOK** | - | 0 kurum bildirimi |
@@ -26,9 +26,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 2026-12-24 [MKT Hizmeti Verilen Piyasalardaki Prosedür Değişiklikleri Hk.](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2187-55f65cd7-8e0a-41af-b006-64d2c500fd98.pdf)
   - PDF konu: MKT Hizmeti Verilen Piyasalardaki Prosedür Değişiklikleri Hk.
   - PDF yururluk: Söz konusu değişikliklerden 31.12.2026 tarihi itibarıyla uygulanması öngörülen düzenlemelere uyum sağlanması amacıyla, Borsa İstanbul A.Ş Para Piyasası Takas ve Merkezi Karşı Taraf Hizmeti Esasları Prosedürü ve Borsa İst
-- 2026-12-18 [Aracı Kurum, Banka ve Kolektif Yatırım Kuruluşları Tarafından Yapılacak Repo ve Ters Repo İşlemle...](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2186-b9e31a5e-d5cb-4ab8-9cf7-f336aa038f6d.pdf)
-  - PDF konu: Aracı Kurum, Banka ve Kolektif Yatırım Kuruluşları Tarafından Yapılacak Repo ve Ters Repo İşlemlerine İlişkin Bildirim, Virman ve Depo Esasları ve Kılavuz Hk.
-  - PDF yururluk: İşbu Genel Mektup 01.01.2027 tarihi itibarıyla yürürlüğe girecektir.
 
 ## bist (son 7 gun)
 
@@ -42,9 +39,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Takvim (bugun-1 .. +14 gun)
 
-- 2026-12-24 14:30 TCMB haftalik para-banka, menkul kiymet istatistikleri, uluslararasi rezervler (51. hafta) (teyitli)
-- 2026-12-24 16:30 ABD haftalik issizlik basvurulari (kurala gore)
-- 2026-12-24 17:00 TCMB haftalik mevduat/kredi faiz oranlari (51. hafta) (teyitli)
 - 2026-12-25 saat ? ABD Noel tatili (ABD piyasalari kapali) (teyitli)
 - 2026-12-28 10:00 TUIK ekonomik guven endeksi (Aralik) (teyitli)
 - 2026-12-30 10:00 TUIK isgucu istatistikleri (Kasim) (teyitli)
@@ -57,11 +51,13 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 2027-01-01 saat ? Pay Senedi Repo Pazari'nda yalniz BIST 30 paylari (TEYITSIZ)
 - 2027-01-02 saat ? BIST 100 2027Q1 donem degisikligi ilk islem gunu (9 giren / 9 cikan) (teyitli)
 - 2027-01-07 16:30 ABD haftalik issizlik basvurulari (kurala gore)
+- UYARI: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
 
 ## Kontrol edilemeyenler
 
 - KAP arsivi: BAYAT_YA_DA_YOK (son gun None)
 - takvim: 2026-12-31 Stopaj kurallarinin bitisi (Resmi Gazete karari bekleniyor) - birincil kaynakla teyit edilmedi
 - takvim: 2027-01-01 Pay Senedi Repo Pazari'nda yalniz BIST 30 paylari - birincil kaynakla teyit edilmedi
+- takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
 
 Gozlem amaclidir, tavsiye degildir.

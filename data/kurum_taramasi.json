@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2026-12-25T20:45:54.463611+00:00",
- "uretim_tr": "2026-12-25 23:45",
+ "uretim_utc": "2026-12-25T22:45:53.632971+00:00",
+ "uretim_tr": "2026-12-26 01:45",
  "pencere_gun": 7,
  "not": "Salt veri toplama; tavsiye degildir. Brifing bu dosyayi kurum_kumesi.json ile birlikte okur. Durumu OK olmayan kaynak icin 'yok' denmez.",
  "kaynaklar": [
@@ -10,7 +10,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-22",
-   "kontrol_tr": "2026-12-25 23:45",
+   "kontrol_tr": "2026-12-26 01:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-22",
@@ -76,7 +76,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-25",
-   "kontrol_tr": "2026-12-25 23:45",
+   "kontrol_tr": "2026-12-26 01:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-25",
@@ -123,28 +123,6 @@
       ],
       "not": "Otomatik cikarim; ayrinti ve degerler icin PDF okunmalidir. Onceki degerler belgede yoksa degisimin yonu bilinmez."
      }
-    },
-    {
-     "tarih": "2026-12-18",
-     "baslik": "Aracı Kurum, Banka ve Kolektif Yatırım Kuruluşları Tarafından Yapılacak Repo ve Ters Repo İşlemle...",
-     "url": "https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2186-b9e31a5e-d5cb-4ab8-9cf7-f336aa038f6d.pdf",
-     "pdf_ozet": {
-      "konu": "Aracı Kurum, Banka ve Kolektif Yatırım Kuruluşları Tarafından Yapılacak Repo ve Ters Repo İşlemlerine İlişkin Bildirim, Virman ve Depo Esasları ve Kılavuz Hk.",
-      "yururluk": [
-       "İşbu Genel Mektup 01.01.2027 tarihi itibarıyla yürürlüğe girecektir."
-      ],
-      "degisen_bolum": [],
-      "evren_satirlari": {},
-      "metindeki_tarihler": [
-       "2021-06-30",
-       "2024-06-14",
-       "2024-12-02",
-       "2026-08-28",
-       "2026-12-18",
-       "2027-01-01"
-      ],
-      "not": "Otomatik cikarim; ayrinti ve degerler icin PDF okunmalidir. Onceki degerler belgede yoksa degisimin yonu bilinmez."
-     }
     }
    ]
   },
@@ -154,7 +132,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-07",
-   "kontrol_tr": "2026-12-25 23:45",
+   "kontrol_tr": "2026-12-26 01:45",
    "son_7_gun": []
   },
   {
@@ -163,7 +141,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-25",
-   "kontrol_tr": "2026-12-25 23:45",
+   "kontrol_tr": "2026-12-26 01:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-25",
@@ -207,30 +185,6 @@
   "durum": "OK",
   "dosya_guncelleme": "2026-12-21 (paket189; kurul 19.12 takvim eklemeleri, Claude depo verisiyle teyit etti)",
   "olaylar": [
-   {
-    "tarih": "2026-12-24",
-    "saat_tr": "14:30",
-    "olay": "TCMB haftalik para-banka, menkul kiymet istatistikleri, uluslararasi rezervler (51. hafta)",
-    "teyit": "birincil",
-    "kaynak": "data/tcmb_yayin.json (TCMB takvim API)",
-    "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit"
-   },
-   {
-    "tarih": "2026-12-24",
-    "saat_tr": "16:30",
-    "olay": "ABD haftalik issizlik basvurulari",
-    "teyit": "kural",
-    "kaynak": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261561.pdf",
-    "aciklama": "DOL bulteni: 'EMBARGOED UNTIL 8:30 A.M. (Eastern) Thursday' (19.11 goruldu). Resmi tatil haftalarinda gun kayabilir."
-   },
-   {
-    "tarih": "2026-12-24",
-    "saat_tr": "17:00",
-    "olay": "TCMB haftalik mevduat/kredi faiz oranlari (51. hafta)",
-    "teyit": "birincil",
-    "kaynak": "data/tcmb_yayin.json (TCMB takvim API)",
-    "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit"
-   },
    {
     "tarih": "2026-12-25",
     "saat_tr": null,
@@ -345,11 +299,12 @@
     "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit"
    }
   ],
-  "uyari": null
+  "uyari": "Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)"
  },
  "kontrol_edilemeyenler": [
   "KAP arsivi: BAYAT_YA_DA_YOK (son gun None)",
   "takvim: 2026-12-31 Stopaj kurallarinin bitisi (Resmi Gazete karari bekleniyor) - birincil kaynakla teyit edilmedi",
-  "takvim: 2027-01-01 Pay Senedi Repo Pazari'nda yalniz BIST 30 paylari - birincil kaynakla teyit edilmedi"
+  "takvim: 2027-01-01 Pay Senedi Repo Pazari'nda yalniz BIST 30 paylari - birincil kaynakla teyit edilmedi",
+  "takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)"
  ]
 }
