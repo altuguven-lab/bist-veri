@@ -1,6 +1,27 @@
 # Resmi Gazete - piyasa ile ilgili basliklar (son 7 gun; salt veri, tavsiye degildir)
 
-Uretim 2026-12-24T20:05 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+Uretim 2026-12-25T05:35 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+
+## 2026-12-25 - sayi 33471 (26 baslik, 6 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225.htm)
+- [–– Elektrik ve Doğal Gaz İletim Sistemi Yatırımlarına İlişkin İş ve İşlemler ile İlgili 2026/16 Sayılı Cumhurbaşkanlığı Genelgesi](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-5.pdf) — Cumhurbaşkanlığından
+  - …oğrudan ilgilendiren bu süreçlerde TEİAŞ ve BOTAŞ ile iş birliği yapılarak gerekli desteğin sağlanması hususunda bilgilerini ve gereğini rica ederim. 24 Aralık 2026 Recep Tayyip ERDOĞAN CUMHURBAŞKANI
+  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
+- [–– Asgari Ücret Tespit Komisyonu Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-6-1.pdf) — Çalışma ve Sosyal Güvenlik Bakanlığından
+  - Asgari ücretin belirlenmesi sırasında, Komisyonumuz, bu çerçevede bir karar alınması için çalışmış, işçilerin geçim şartları ve enflasyon hedefi gibi faktörleri değerlendirmiştir.
+  - İşte bu çerçevede hareket eden Komisyonumuz; işçinin günlük asgari ücretini; 1/1/2027 ilâ 31/12/2027 tarihleri arasında 1432,20 Türk Lirası (bindörtyüzotuziki lira yirmi kuruş) olarak belirlemiştir.
+  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
+- [–– 4646 Sayılı Doğal Gaz Piyasası Kanununun (Elektrik Piyasası Kanununda Değişiklik Yapılması ve Doğal Gaz Piyasası Hakkında Kanun) 9 uncu Maddesi Uyarınca 2027 Yılında Uygulanacak İdari Para Cezaları](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-11.htm) — Enerji Piyasası Düzenleme Kurumundan
+  - Yururluk: MADDE 4- (1) Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.
+  - …440 sayılı Resmî Gazete’de yayımlanan Vergi Usul Kanunu Genel Tebliği (Sıra No: 599)’ nde 2026 yılı için yeniden değerleme oranı olarak tespit edilen % 27,83 (yirmi yedi virgül seksen üç) oranında artırılarak yeniden belirlenmesidir.
+- [–– 5307 Sayılı Sıvılaştırılmış Petrol Gazları (LPG) Piyasası Kanunu ve Elektrik Piyasası Kanununda Değişiklik Yapılmasına Dair Kanunun 16 ncı Maddesi Uyarınca 2027 Yılında Uygulanacak İdari Para Cezal](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-13.htm) — Enerji Piyasası Düzenleme Kurumundan
+  - Yururluk: MADDE 4- (1) Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.
+  - …440 sayılı Resmî Gazete’de yayımlanan Vergi Usul Kanunu Genel Tebliği (Sıra No: 599)’ nde 2026 yılı için yeniden değerleme oranı olarak tespit edilen % 27,83 (yirmi yedi virgül seksen üç) oranında artırılarak yeniden belirlenmesidir.
+- [–– 6446 Sayılı Elektrik Piyasası Kanununun 16 ncı Maddesi Uyarınca 2027 Yılında Uygulanacak İdari Para Cezaları Hakkında Tebliğ](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-14.htm) — Enerji Piyasası Düzenleme Kurumundan
+  - Yururluk: MADDE 4- (1) Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.
+  - …440 sayılı Resmî Gazete’de yayımlanan Vergi Usul Kanunu Genel Tebliği (Sıra No: 599)’ nde 2026 yılı için yeniden değerleme oranı olarak tespit edilen % 27,83 (yirmi yedi virgül seksen üç) oranında artırılarak yeniden belirlenmesidir.
+- [–– Tehlikeli Maddeler İçin Yaptırılacak Zorunlu Sorumluluk Sigortalarına İlişkin Tarife ve Talimatta Değişiklik Yapılmasına Dair Tarife ve Talimat](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-15.htm) — Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumundan
+  - Yururluk: MADDE 5- Bu Tarife ve Talimat 1/1/2027 tarihinde yürürlüğe girer.
+  - Hesaplamalar sonucunda bulunacak tutarlar 1.000 TL katlarına iblağ edilir.”
 
 ## 2026-12-24 - sayi 33470 (22 baslik, 8 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261224.htm)
 - [–– 23/11/2021 Tarihli ve 4858 Sayılı Cumhurbaşkanı Kararıyla Onaylanan Ekonomik İşbirliği Teşkilatı (EİT) Kültür Enstitüsü Şartının Türkiye Cumhuriyeti Bakımından Sona Erdirilmesi Hakkında Karar (Kara](https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-12.pdf)
@@ -49,24 +70,5 @@ Uretim 2026-12-24T20:05 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil
 - [–– Elektrik Piyasası Yan Hizmetler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-4.htm) — Enerji Piyasası Düzenleme Kurumundan
   - Yururluk: MADDE 3- Bu Yönetmelik yayımı tarihinde yürürlüğe girer.
   - MADDE 2- Aynı Yönetmeliğin geçici 11 inci maddesinde yer alan “ 31/12/2026 ” ibaresi “1/1/2028” olarak değiştirilmiştir.
-
-## 2026-12-18 - sayi 33464 (17 baslik, 5 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218.htm)
-- [–– Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-7.htm) — Hazine ve Maliye Bakanlığı (Gelir İdaresi Başkanlığı)’ndan
-  - Yururluk: MADDE 8- Bu Tebliğ yayımı tarihinde yürürlüğe girer.
-  - Madde 113- Şehir içi yolcu taşımacılığı faaliyetinde bulunan ve bu faaliyetlerinden kaynaklanan hasılatlarının tamamını elektronik ücret toplama sistemleri aracılığıyla elde eden mükelleflerin talep etmeleri hâlinde söz konusu faaliyetlerinden elde ettikleri gayrisafi hasılatlarının (25/10/1984 tari
-  - Bay (B), hasılat esaslı kazanç tespiti usulüne geçmek için 15/12/2025 tarihinde bağlı bulunduğu vergi dairesi müdürlüğüne başvuruda bulunmuştur.
-  - Vergi dairesince mükellefin başvurusu incelenerek, şartları taşıdığı tespit edilmiş ve hasılat esaslı kazanç tespiti usulüne geçebileceği 25/12/2025 tarihinde kendisine bildirilmiştir.
-  - Buna göre, mükellef kendisine yapılan bildirim tarihini takip eden yılın başından, yani 1/1/2026 tarihinden itibaren bu faaliyetinden elde ettiği kazancını hasılat esaslı kazanç tespiti usulüne göre hesaplayacaktır.”
-- [–– Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hakkında Tebliğ (Sayı: 2020/16)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/14)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-8.htm) — Türkiye Cumhuriyet Merkez Bankasından
-  - Yururluk: MADDE 3- Bu Tebliğin; a) 1 inci maddesi 1/1/2027 tarihinde, b) Diğer maddeleri yayımı tarihinde, yürürlüğe girer.
-  - MADDE 1- 31/10/2020 tarihli ve 31290 sayılı Resmî Gazete’de yayımlanan Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hakkında Tebliğ (Sayı: 2020/16)’in 4 üncü maddesinin birinci fıkrasının (a) bendinde yer alan “otuz bin” ibaresi “kırk bin” şeklinde, (b) bendinde yer alan “otuz bin Türk l
-  - MADDE 2- Aynı Tebliğin geçici 5 inci maddesine aşağıdaki fıkra eklenmiştir. “(4) 17/12/2026 tarihli ve 11619 sayılı Bankacılık Düzenleme ve Denetleme Kurulu Kararının 1 inci maddesi uyarınca kredi kartı borçlarının yapılandırılması halinde uygulanacak aylık akdi faiz oranı, Bankalarca Ticari Müşteri
-- [–– Finansal Tüketicilerden Alınacak Ücretlere İlişkin Usûl ve Esaslar Hakkında Tebliğ (Sayı: 2020/7)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/15)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-9.htm) — Türkiye Cumhuriyet Merkez Bankasından
-  - Yururluk: MADDE 2- Bu Tebliğ yayımı tarihinde yürürlüğe girer.
-- [–– Bankalarca Ticari Müşterilerden Alınabilecek Ücretlere İlişkin Usul ve Esaslar Hakkında Tebliğ (Sayı: 2020/4)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/16)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-10.htm) — Türkiye Cumhuriyet Merkez Bankasından
-  - Yururluk: MADDE 2- Bu Tebliğ yayımı tarihinde yürürlüğe girer.
-- [–– Tasarruf Mevduatı Sigorta Fonu Fon Kurulunun 03/12/2026 Tarihli ve 2026/880 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-12.pdf) — Tasarruf Mevduatı Sigorta Fonu Başkanlığından
-  - TASARRUF MEVDUATI SİGORTA FONU FON KURULU KARARI Karar No: 2026/880 Karar Tarihi: 03.12.2026 Fon Kurulu Başkanlığının 02.12.2026 tarihli yazıları ekinde gönderilen Tasarruf Mevduatı Sigorta Fonunun (Fon) 02.12.2026 tarihli ve 80249167-020.01-9 sayılı yazısının incelenmesi sonucunda; “Sigortaya Tabi 
-  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
 
 Gozlem amaclidir, tavsiye degildir.
