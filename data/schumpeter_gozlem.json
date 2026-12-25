@@ -1,5 +1,5 @@
 {
- "olusturma_utc": "2026-12-25T17:33:40.238164Z",
+ "olusturma_utc": "2026-12-25T22:01:23.868122Z",
  "on_kayit_surumu": 2,
  "on_kayit_tarihi": "2026-10-11",
  "h1": {
@@ -15,8 +15,8 @@
      "2026-11-23",
      "2026-12-22"
     ],
-    "taban_ort_t5_pct": 0.172,
-    "taban_ort_t10_pct": 0.303
+    "taban_ort_t5_pct": 0.151,
+    "taban_ort_t10_pct": 0.297
    },
    "HAVACILIK": {
     "uye_sayisi": 3,
@@ -28,8 +28,8 @@
      "2026-11-03",
      "2026-12-04"
     ],
-    "taban_ort_t5_pct": -0.029,
-    "taban_ort_t10_pct": -0.071
+    "taban_ort_t5_pct": -0.024,
+    "taban_ort_t10_pct": -0.063
    },
    "SINAI": {
     "uye_sayisi": 3,
@@ -41,8 +41,8 @@
      "2026-12-03",
      "2026-12-23"
     ],
-    "taban_ort_t5_pct": 0.174,
-    "taban_ort_t10_pct": 0.338
+    "taban_ort_t5_pct": 0.171,
+    "taban_ort_t10_pct": 0.342
    },
    "ENERJI": {
     "uye_sayisi": 4,
@@ -54,8 +54,8 @@
      "2026-11-26",
      "2026-12-18"
     ],
-    "taban_ort_t5_pct": 0.586,
-    "taban_ort_t10_pct": 1.212
+    "taban_ort_t5_pct": 0.606,
+    "taban_ort_t10_pct": 1.226
    },
    "OTOMOTIV": {
     "uye_sayisi": 3,
@@ -67,16 +67,16 @@
      "2026-11-11",
      "2026-12-16"
     ],
-    "taban_ort_t5_pct": -0.282,
-    "taban_ort_t10_pct": -0.618
+    "taban_ort_t5_pct": -0.268,
+    "taban_ort_t10_pct": -0.615
    }
   },
   "guncel": {
    "BANKACILIK": {
-    "tarih": "2026-12-25",
-    "breadth_simdi": 0.83,
-    "breadth_5g_once": 0.0,
-    "sektor_rs5_pct": 7.0,
+    "tarih": "2026-12-24",
+    "breadth_simdi": 0.67,
+    "breadth_5g_once": 0.33,
+    "sektor_rs5_pct": 4.52,
     "durum": "YAYILIYOR",
     "uyeler": [
      "AKBNK",
@@ -88,11 +88,11 @@
     ]
    },
    "HAVACILIK": {
-    "tarih": "2026-12-25",
-    "breadth_simdi": 0.0,
-    "breadth_5g_once": 0.33,
-    "sektor_rs5_pct": -1.72,
-    "durum": "NORMAL",
+    "tarih": "2026-12-24",
+    "breadth_simdi": 0.33,
+    "breadth_5g_once": 1.0,
+    "sektor_rs5_pct": -1.36,
+    "durum": "DAGILIYOR",
     "uyeler": [
      "THYAO",
      "PGSUS",
@@ -100,11 +100,11 @@
     ]
    },
    "SINAI": {
-    "tarih": "2026-12-25",
-    "breadth_simdi": 0.67,
+    "tarih": "2026-12-24",
+    "breadth_simdi": 0.33,
     "breadth_5g_once": 0.33,
-    "sektor_rs5_pct": 1.16,
-    "durum": "YAYILIYOR",
+    "sektor_rs5_pct": -0.2,
+    "durum": "NORMAL",
     "uyeler": [
      "EREGL",
      "SISE",
@@ -112,11 +112,11 @@
     ]
    },
    "ENERJI": {
-    "tarih": "2026-12-25",
-    "breadth_simdi": 0.0,
-    "breadth_5g_once": 1.0,
-    "sektor_rs5_pct": -6.07,
-    "durum": "DAGILIYOR",
+    "tarih": "2026-12-24",
+    "breadth_simdi": 0.25,
+    "breadth_5g_once": 0.25,
+    "sektor_rs5_pct": -4.82,
+    "durum": "NORMAL",
     "uyeler": [
      "TUPRS",
      "PETKM",
@@ -125,10 +125,10 @@
     ]
    },
    "OTOMOTIV": {
-    "tarih": "2026-12-25",
+    "tarih": "2026-12-24",
     "breadth_simdi": 0.0,
-    "breadth_5g_once": 1.0,
-    "sektor_rs5_pct": -4.74,
+    "breadth_5g_once": 0.67,
+    "sektor_rs5_pct": -2.99,
     "durum": "DAGILIYOR",
     "uyeler": [
      "FROTO",
@@ -141,37 +141,37 @@
    "t5_kesif": {
     "n_olay": 86,
     "olay_ort_pct": -0.326,
-    "taban_ort_pct": 0.124,
-    "fark_ort_pct": -0.43,
-    "t": -1.24,
-    "p": 0.2134,
+    "taban_ort_pct": 0.127,
+    "fark_ort_pct": -0.433,
+    "t": -1.25,
+    "p": 0.2096,
     "verdikt": "KESIFSEL (verdikt yok)"
    },
    "t5_teyit": {
-    "n_olay": 15,
-    "olay_ort_pct": 0.557,
-    "taban_ort_pct": 0.124,
-    "fark_ort_pct": 0.433,
-    "t": 0.36,
-    "p": 0.7186,
+    "n_olay": 14,
+    "olay_ort_pct": 1.03,
+    "taban_ort_pct": 0.127,
+    "fark_ort_pct": 0.937,
+    "t": 0.8,
+    "p": 0.4229,
     "verdikt": "ORNEK YETERSIZ"
    },
    "t10_kesif": {
     "n_olay": 87,
     "olay_ort_pct": 0.277,
-    "taban_ort_pct": 0.233,
-    "fark_ort_pct": 0.084,
-    "t": 0.16,
-    "p": 0.8768,
+    "taban_ort_pct": 0.237,
+    "fark_ort_pct": 0.08,
+    "t": 0.15,
+    "p": 0.8831,
     "verdikt": "KESIFSEL (verdikt yok)"
    },
    "t10_teyit": {
     "n_olay": 13,
     "olay_ort_pct": 1.239,
-    "taban_ort_pct": 0.233,
-    "fark_ort_pct": 1.016,
+    "taban_ort_pct": 0.237,
+    "fark_ort_pct": 1.012,
     "t": 0.62,
-    "p": 0.5346,
+    "p": 0.5361,
     "verdikt": "ORNEK YETERSIZ"
    }
   }
@@ -265,26 +265,26 @@
   }
  },
  "viop_teyit": {
-  "tarih": "2026-12-24",
+  "tarih": "2026-12-25",
   "sektorler": {
    "BANKACILIK": {
     "viop_uye": 6,
-    "yeni_long": 3,
-    "yeni_short": 0
+    "yeni_long": 2,
+    "yeni_short": 2
    },
    "HAVACILIK": {
     "viop_uye": 3,
-    "yeni_long": 1,
+    "yeni_long": 0,
     "yeni_short": 1
    },
    "SINAI": {
     "viop_uye": 3,
-    "yeni_long": 2,
+    "yeni_long": 1,
     "yeni_short": 0
    },
    "ENERJI": {
     "viop_uye": 4,
-    "yeni_long": 0,
+    "yeni_long": 1,
     "yeni_short": 1
    },
    "OTOMOTIV": {
