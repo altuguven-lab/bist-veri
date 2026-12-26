@@ -1,57 +1,57 @@
 {
- "uretim_utc": "2026-12-19T13:24:50.435049+00:00",
+ "uretim_utc": "2026-12-26T14:18:39.092493+00:00",
  "on_kayit_sha256": "010ff1eacdfd737e69b9a952208fb778ee6f1097b5b476c3004f8d067f934e46",
- "git_sha": "a28f7a09be800a6bcba9998986dfc0fc4b43d80d",
- "gun_sayisi": 987,
+ "git_sha": "9310ef300b5c70d5ec3d2c2895441121650dd874",
+ "gun_sayisi": 992,
  "asama1": {
   "H10D": {
-   "n": 839,
-   "ort": 0.4841,
-   "t": 1.03,
+   "n": 844,
+   "ort": 0.4563,
+   "t": 0.97,
    "is_n": 138,
-   "is_ort": 1.59,
-   "oos_n": 701,
-   "oos_ort": 0.266,
+   "is_ort": 1.586,
+   "oos_n": 706,
+   "oos_ort": 0.236,
    "yillar": {
     "2021": 2.269,
-    "2023": 1.585,
+    "2023": 1.581,
     "2024": -1.189,
-    "2025": 1.794,
-    "2026": 0.277
+    "2025": 1.829,
+    "2026": 0.15
    },
    "hukum": "KENAR_YOK"
   },
   "H10E": {
-   "n": 838,
-   "ort": 0.4546,
-   "t": 1.43,
+   "n": 843,
+   "ort": 0.4032,
+   "t": 1.26,
    "is_n": 138,
-   "is_ort": 0.413,
-   "oos_n": 700,
-   "oos_ort": 0.463,
+   "is_ort": 0.357,
+   "oos_n": 705,
+   "oos_ort": 0.412,
    "yillar": {
     "2021": 1.072,
-    "2023": 0.408,
-    "2024": -0.399,
-    "2025": 1.521,
-    "2026": 0.313
+    "2023": 0.352,
+    "2024": -0.416,
+    "2025": 1.546,
+    "2026": 0.156
    },
    "hukum": "KENAR_YOK"
   },
   "H10F": {
-   "n": 838,
-   "ort": 0.2046,
-   "t": 0.64,
+   "n": 843,
+   "ort": 0.1532,
+   "t": 0.48,
    "is_n": 138,
-   "is_ort": 0.163,
-   "oos_n": 700,
-   "oos_ort": 0.213,
+   "is_ort": 0.107,
+   "oos_n": 705,
+   "oos_ort": 0.162,
    "yillar": {
     "2021": 0.822,
-    "2023": 0.158,
-    "2024": -0.649,
-    "2025": 1.271,
-    "2026": 0.063
+    "2023": 0.102,
+    "2024": -0.666,
+    "2025": 1.296,
+    "2026": -0.094
    },
    "hukum": "BILGI"
   }
@@ -59,30 +59,30 @@
  "asama1_yorum": "HISSE_OZELLIGI: H10c kenari zamanlamadan gelmiyor; 'rapor gunu al' kurali gecerli sayilmaz",
  "asama2": {
   "baslangic": "2026-12-03",
-  "gun": 2,
+  "gun": 7,
   "gerekli_gun": 60,
   "H10e": {
-   "n": 2,
+   "n": 7,
    "ort": null,
    "t": null,
    "is_n": 0,
    "is_ort": null,
-   "oos_n": 2,
-   "oos_ort": 3.208,
+   "oos_n": 7,
+   "oos_ort": -2.032,
    "yillar": {
-    "2026": 3.208
+    "2026": -2.032
    }
   },
   "H10f": {
-   "n": 2,
+   "n": 7,
    "ort": null,
    "t": null,
    "is_n": 0,
    "is_ort": null,
-   "oos_n": 2,
-   "oos_ort": 2.958,
+   "oos_n": 7,
+   "oos_ort": -2.282,
    "yillar": {
-    "2026": 2.958
+    "2026": -2.282
    }
   },
   "hukum": "BASLATILMADI",
@@ -95,9 +95,9 @@
  },
  "eslesme_ortalama_z_fark": 0.085,
  "kapsama": {
-  "olay": 4087,
-  "h10d": 3995,
-  "h10e": 3986,
+  "olay": 4103,
+  "h10d": 4011,
+  "h10e": 4002,
   "tavan_suphe": 20
  },
  "en_buyuk_5_katki": [
@@ -127,9 +127,9 @@
    "h10e": 95.26
   }
  ],
- "fiyat_hatasi_sayisi": 33,
+ "fiyat_hatasi_sayisi": 34,
  "meta": {
-  "data_asof": "2026-12-19",
+  "data_asof": "2026-12-26",
   "price_provider": "yfinance",
   "adjustment": "ham_kapanis+bedelsiz_duzeltme (h_testleri.panel_kur adj=False)",
   "universe_asof": "yabanci payi yayin evreni",
@@ -150,11 +150,11 @@
     "dosya": 1
    },
    "sektor_haritasi": {
-    "hash": "9a8ea8f8d2c2c752",
+    "hash": "2d413e89950b16b1",
     "dosya": 2
    },
    "faiz_makro": {
-    "hash": "fec83eb09378fa60",
+    "hash": "c69454a8a8260ecd",
     "dosya": 2
    },
    "kap_haber": {
@@ -166,11 +166,11 @@
   "transaction_cost_model": "gidis-donus %0,25 (ON_KAYIT_H10D)",
   "research_family": "H10D",
   "trial_count": {
-   "alt": 155,
-   "merkez": 201,
-   "ust": 402
+   "alt": 222,
+   "merkez": 268,
+   "ust": 536
   },
-  "code_commit": "a28f7a09be800a6bcba9998986dfc0fc4b43d80d",
+  "code_commit": "9310ef300b5c70d5ec3d2c2895441121650dd874",
   "paketler": {
    "pandas": "3.1.2",
    "numpy": "2.4.6",
