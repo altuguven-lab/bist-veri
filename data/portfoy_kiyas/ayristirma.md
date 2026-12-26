@@ -6,8 +6,8 @@ Kesif; hukme girmez. Ayristirma: P2 - NAKIT = piyasa maruziyeti (ESIT_MARUZIYET 
 
 | Portfoy | Gun | Ort. hisse payi | Plasebo hisse payi (medyan; %5-%95) | P2 % | Esit maruziyetli XU030 % | Nakit % | Piyasa maruziyeti (puan) | Secim+zamanlama+maliyet (puan) |
 |---|---|---|---|---|---|---|---|---|
-| P2a | 104 | 0.2667 | 0.2908 (0.2781-0.3041) | 2.18 | 10.184 | 16.246 | -6.062 | -8.004 |
-| P2b | 104 | 0.0429 | 0.0484 (0.0408-0.056) | 10.219 | 12.162 | 16.246 | -4.084 | -1.943 |
+| P2a | 104 | 0.2667 | 0.2901 (0.2779-0.3008) | 2.18 | 10.184 | 16.246 | -6.062 | -8.004 |
+| P2b | 104 | 0.0429 | 0.0481 (0.0404-0.0564) | 10.219 | 12.162 | 16.246 | -4.084 | -1.943 |
 
 ## Asama B (ileri)
 
@@ -15,7 +15,7 @@ Kesif; hukme girmez. Ayristirma: P2 - NAKIT = piyasa maruziyeti (ESIT_MARUZIYET 
 
 | Portfoy | Gun | Ort. hisse payi | Plasebo hisse payi (medyan; %5-%95) | P2 % | Esit maruziyetli XU030 % | Nakit % | Piyasa maruziyeti (puan) | Secim+zamanlama+maliyet (puan) |
 |---|---|---|---|---|---|---|---|---|
-| P2a | 10 | 0.2932 | 0.2858 (0.25-0.3182) | 0.936 | 2.123 | 1.389 | 0.734 | -1.187 |
-| P2b | 10 | 0.2428 | 0.2562 (0.2185-0.287) | 0.115 | 1.919 | 1.389 | 0.53 | -1.804 |
+| P2a | 14 | 0.2975 | 0.3149 (0.2825-0.3437) | 1.837 | 2.724 | 1.99 | 0.734 | -0.887 |
+| P2b | 14 | 0.2469 | 0.2819 (0.2513-0.3118) | 0.879 | 2.27 | 1.99 | 0.28 | -1.391 |
 
 Gozlem amaclidir, tavsiye degildir.
