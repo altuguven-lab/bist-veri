@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-26 23:46
+# Kurum taramasi - 2026-12-27 01:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -9,7 +9,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-22 | 1 |
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-25 | 3 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 0 |
-| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-25 | 4 |
+| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-25 | 2 |
 | KAP arsivi | **BAYAT_YA_DA_YOK** | - | 0 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
@@ -31,15 +31,12 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 - 2026-12-25 [25 Aralık 2026 ASTOR ve VESTL Pay Vadeli İşlem Sözleşmelerinde Yeni Vade Aylarının İşleme Açılmaması Hk. Duyuru](https://www.borsaistanbul.com/duyuru/15669/astor-ve-vestl-pay-vadeli-islem-sozlesmelerinde-yeni-vade-aylarinin-isleme-acilmamasi-hk-duyuru)
 - 2026-12-23 [23 Aralık 2026 2027 Yılı Resmi Tatil Günleri Nedeniyle Borsa Piyasa ve Pazarlarında Uygulanacak İşlem, Tescil ve Takas Esasları Hk.](https://www.borsaistanbul.com/duyuru/15666/2027-yili-resmi-tatil-gunleri-nedeniyle-borsa-piyasa-ve-pazarlarinda-uygulanacak-islem-tescil-ve-takas-esaslari-hk)
-- 2026-12-19 [19 Aralık 2026 BIST Pay Endeksleri Dönemsel Değişiklikleri](https://www.borsaistanbul.com/duyuru/15665/bist-pay-endeksleri-donemsel-degisiklikleri)
-- 2026-12-19 [19 Aralık 2026 Yıldız Pazar, Ana Pazar ve Alt Pazarda İşlem Gören Payların Yeniden Belirlenmesi Hk. Duyuru](https://www.borsaistanbul.com/duyuru/15664/yildiz-pazar-ana-pazar-ve-alt-pazarda-islem-goren-paylarin-yeniden-belirlenmesi-hk-duyuru)
 
 ## KAP: kurum bildirimleri (SPK, BIST, Takasbank, MKK, KAP)
 
 
 ## Takvim (bugun-1 .. +14 gun)
 
-- 2026-12-25 saat ? ABD Noel tatili (ABD piyasalari kapali) (teyitli)
 - 2026-12-28 10:00 TUIK ekonomik guven endeksi (Aralik) (teyitli)
 - 2026-12-30 10:00 TUIK isgucu istatistikleri (Kasim) (teyitli)
 - 2026-12-31 10:00 TUIK dis ticaret istatistikleri (Kasim) (teyitli)
