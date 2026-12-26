@@ -1,4 +1,4 @@
-# Akşam denetimi — 2026-12-25 (üretim 2026-12-26 00:41 TR)
+# Akşam denetimi — 2026-12-25 (üretim 2026-12-26 14:10 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
@@ -16,13 +16,14 @@ Bilgi: schedule / workflow_run çalışmaları: Aday tablosu (schedule) 1, Aksam
 ## (c) Köprü ve alarmlar
 
 - Köprü commit'leri (Cloudflare tek köprü; Pipedream 08.12'den beri kapalı): TV sinyal CF 13 commit / 78 kayıt, Piyasa günlük CF 1
-- GUNLUK_OZET kapsaması: {'durum': 'EKSIK', 'beklenen': 32, 'gelen': 0, 'eksik': ['AKBNK', 'YKBNK', 'GARAN', 'ISCTR', 'SAHOL', 'KCHOL', 'THYAO', 'TAVHL', 'EREGL', 'ASELS', 'ASTOR', 'MGROS', 'BIMAS', 'TUPRS', 'TOASO', 'FROTO', 'ENKAI', 'TTKOM', 'AEFES', 'PGSUS', 'HALKB', 'VAKBN', 'OTKAR', 'PETKM', 'SISE', 'EKGYO', 'TRMET', 'ALARK', 'ENJSA', 'ULKER', 'TRALT', 'TCELL'], 'ana_surum': 'v163.2', 'denetim_tr': '26.12 00:38'}
+- GUNLUK_OZET kapsaması: {'durum': 'EKSIK', 'beklenen': 32, 'gelen': 0, 'eksik': ['AKBNK', 'YKBNK', 'GARAN', 'ISCTR', 'SAHOL', 'KCHOL', 'THYAO', 'TAVHL', 'EREGL', 'ASELS', 'ASTOR', 'MGROS', 'BIMAS', 'TUPRS', 'TOASO', 'FROTO', 'ENKAI', 'TTKOM', 'AEFES', 'PGSUS', 'HALKB', 'VAKBN', 'OTKAR', 'PETKM', 'SISE', 'EKGYO', 'TRMET', 'ALARK', 'ENJSA', 'ULKER', 'TRALT', 'TCELL'], 'ana_surum': 'v163.2', 'denetim_tr': '26.12 09:21'}
 - Alarm sayımı (aylık arşiv, eventId tekil): 78 (GUNLUK_OZET hariç), IC_STOP 4, P2_ADAY 2, P2_DIP_DONUS 1, P3_HACIM_BEKLE 19, P3_RADAR 2, P4_HAZIRLIK 14, SEKTOR_ROTASYONU 36
 
 ## (d) Veri tazeliği ve tutarlılık (brifing_on_kontrol.py, akşam)
 
 - Bayat/yok: KAP PDF ozetleri (son 2026-12-17 12:57)
 - Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: KAP arsivi: BAYAT_YA_DA_YOK (son gun None)
+- Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
 - Erişilemeyen: arastirma/haber: ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi
 - Erişilemeyen: arastirma/kuresel_gorunum: ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi
 - Hedef/fiyat oranı tuhaf: MGROS Tacirler Yatırım 2026-12-22 (oran 2.23)

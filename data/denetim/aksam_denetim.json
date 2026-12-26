@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2026-12-25T21:41:27.832557+00:00",
- "uretim_tr": "2026-12-26 00:41",
+ "uretim_utc": "2026-12-26T11:10:02.972545+00:00",
+ "uretim_tr": "2026-12-26 14:10",
  "denetlenen_gun": "2026-12-25",
  "not": "Yalniz okur. Salt veri, tavsiye degildir.",
  "calisma_sayisi": 184,
@@ -733,7 +733,7 @@
    "TCELL"
   ],
   "ana_surum": "v163.2",
-  "denetim_tr": "26.12 00:38"
+  "denetim_tr": "26.12 09:21"
  },
  "alarm_sayimi": {
   "tarih": "2026-12-25",
@@ -768,7 +768,7 @@
  },
  "portfoy": {
   "son_guncelleme_utc": "2026-08-26T06:50:00.787081+00:00",
-  "yas_gun": 121,
+  "yas_gun": 122,
   "uyari": null
  },
  "hazirlik": {
@@ -777,7 +777,7 @@
     "dosya": "data/kap_pdf_ozet.json",
     "ad": "KAP PDF ozetleri",
     "uretim_tr": "2026-12-17 12:57",
-    "yas_saat": 203.7,
+    "yas_saat": 217.2,
     "izin_saat": 98,
     "durum": "BAYAT"
    }
@@ -787,6 +787,10 @@
    {
     "kaynak": "kurum_taramasi/kontrol_edilemeyen",
     "neden": "KAP arsivi: BAYAT_YA_DA_YOK (son gun None)"
+   },
+   {
+    "kaynak": "kurum_taramasi/kontrol_edilemeyen",
+    "neden": "takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)"
    },
    {
     "kaynak": "arastirma/haber",

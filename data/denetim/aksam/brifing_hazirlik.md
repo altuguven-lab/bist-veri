@@ -1,10 +1,11 @@
-# Brifing hazırlık (2026-12-26 00:41 TR)
+# Brifing hazırlık (2026-12-26 14:10 TR)
 
 Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Açık maddeler (Teyitsiz listesinin başlangıcı)
 
 - kurum_taramasi/kontrol_edilemeyen: KAP arsivi: BAYAT_YA_DA_YOK (son gun None)
+- kurum_taramasi/kontrol_edilemeyen: takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
 - arastirma/haber: ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi
 - arastirma/kuresel_gorunum: ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi
 - Bayat dosya: KAP PDF ozetleri (son uretim 2026-12-17 12:57)
@@ -18,27 +19,27 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 | Kaynak | Üretim (TR) | Yaş (sa) | İzin (sa) | Durum |
 |---|---|---|---|---|
-| TCMB yayin akisi | 2026-12-25 22:57 | 1.7 | 32 | GUNCEL |
-| TCMB duyuru metinleri | 2026-12-25 22:57 | 1.7 | 32 | GUNCEL |
-| TCMB PPK karar gecmisi | 2026-12-25 22:57 | 1.7 | 32 | GUNCEL |
-| TCMB EVDS (kur, politika faizi) | 2026-12-25 22:22 | 2.3 | 50 | GUNCEL |
-| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2026-12-25 23:45 | 0.9 | 50 | GUNCEL |
-| KAP PDF ozetleri | 2026-12-17 12:57 | 203.7 | 98 | BAYAT |
-| Arastirma akisi | 2026-12-25 23:56 | 0.7 | 50 | GUNCEL |
-| Kurum kumesi | 2026-12-25 23:45 | 0.9 | 50 | GUNCEL |
-| TUIK takvimi | 2026-12-25 22:57 | 1.7 | 50 | GUNCEL |
-| TUIK bultenleri | 2026-12-25 22:59 | 1.7 | 50 | GUNCEL |
-| TCMB faiz tablolari | 2026-12-25 22:59 | 1.7 | 50 | GUNCEL |
-| Resmi Gazete fihristi | 2026-12-25 22:59 | 1.7 | 50 | GUNCEL |
-| Endeks/kur (Yahoo) | 2026-12-25 23:26 | 1.2 | 42 | GUNCEL |
-| BIST resmi | 2026-12-25 23:41 | 1.0 | 50 | GUNCEL |
-| TL tahvil | 2026-12-25 18:26 | 6.2 | 50 | GUNCEL |
-| Likidite panosu (haftalik) | 2026-12-25 23:49 | 0.9 | 216 | GUNCEL |
-| Takvim (takvim.json) | 2026-12-21 00:00 | 120.7 | 192 | GUNCEL |
-| Kurum notlari | 2026-12-25 23:58 | 0.7 | 50 | GUNCEL |
-| Kuresel asya | 2026-12-25 17:16 | 7.4 | 50 | GUNCEL |
-| Kuresel avrupa | 2026-12-24 18:40 | 30.0 | 50 | GUNCEL (önceki gün) |
-| Kuresel amerika | 2026-12-24 22:38 | 26.0 | 50 | GUNCEL (önceki gün) |
+| TCMB yayin akisi | 2026-12-25 22:57 | 15.2 | 32 | GUNCEL |
+| TCMB duyuru metinleri | 2026-12-25 22:57 | 15.2 | 32 | GUNCEL |
+| TCMB PPK karar gecmisi | 2026-12-25 22:57 | 15.2 | 32 | GUNCEL |
+| TCMB EVDS (kur, politika faizi) | 2026-12-25 22:22 | 15.8 | 50 | GUNCEL |
+| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2026-12-26 13:45 | 0.4 | 50 | GUNCEL |
+| KAP PDF ozetleri | 2026-12-17 12:57 | 217.2 | 98 | BAYAT |
+| Arastirma akisi | 2026-12-25 23:56 | 14.2 | 50 | GUNCEL |
+| Kurum kumesi | 2026-12-26 13:45 | 0.4 | 50 | GUNCEL |
+| TUIK takvimi | 2026-12-25 22:57 | 15.2 | 50 | GUNCEL |
+| TUIK bultenleri | 2026-12-25 22:59 | 15.2 | 50 | GUNCEL |
+| TCMB faiz tablolari | 2026-12-25 22:59 | 15.2 | 50 | GUNCEL |
+| Resmi Gazete fihristi | 2026-12-25 22:59 | 15.2 | 50 | GUNCEL |
+| Endeks/kur (Yahoo) | 2026-12-25 23:26 | 14.7 | 42 | GUNCEL |
+| BIST resmi | 2026-12-25 23:41 | 14.5 | 50 | GUNCEL |
+| TL tahvil | 2026-12-25 18:26 | 19.7 | 50 | GUNCEL |
+| Likidite panosu (haftalik) | 2026-12-25 23:49 | 14.4 | 216 | GUNCEL |
+| Takvim (takvim.json) | 2026-12-21 00:00 | 134.2 | 192 | GUNCEL |
+| Kurum notlari | 2026-12-25 23:58 | 14.2 | 50 | GUNCEL |
+| Kuresel asya | 2026-12-25 17:16 | 20.9 | 50 | GUNCEL |
+| Kuresel avrupa | 2026-12-24 18:40 | 43.5 | 50 | GUNCEL (önceki gün) |
+| Kuresel amerika | 2026-12-24 22:38 | 39.5 | 50 | GUNCEL (önceki gün) |
 
 ## TCMB duyuruları (son 7 gün)
 
@@ -267,7 +268,7 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 - **TOASO** (F+T): RS20 21.83 (sıra 2/100), sektöre göre 30.06 · likidite 1167.5 mn TL (yuksek) · karar fiyatı 290.75 · tez iptal 241.7
 - Son 10 günde d+1 açılışı limitte olan aday (işlem gerçekleşmeyebilirdi): 2026-12-15 DOHOL (%9.97)
 
-### Adaylar için son 5 gün KAP / Resmî Gazete (bilgi katmanı; ölçüme girmez, KANIT YOK; 2026-12-25T17:37 UTC)
+### Adaylar için son 5 gün KAP / Resmî Gazete (bilgi katmanı; ölçüme girmez, KANIT YOK; 2026-12-25T22:07 UTC)
 
 - **THYAO** (IZLE): RG sektör ◐ 4646 Sayılı Doğal Gaz Piyasası Kanununun (Elektrik Piyasası  | 5307 Sayılı Sıvılaştırılmış Petrol Gazları (LPG) Piyasası Ka | Elektrik ve Doğal Gaz İletim Sistemi Yatırımlarına İlişkin İ
 - **GLYHO** (IZLE): KAP ikincil ◐ 2 başlık
@@ -280,8 +281,8 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Düzenleme takvimi ve SPK süzgeci (spk_suzgec.py)
 
-- 2026-12-31 (6 gün): Kredili islemlerde ozkaynak oraninin esnek uygulanmasi seans sonunda sona erer (yeni karar yoksa) · etki: Uzatilmazsa Ocak basinda teminat tamamlama satislari; kaldiracli alimin yogun oldugu kucuk hisseler · teyit: birincil
-- 2027-01-31 (37 gün): Yatirim fonlarinda portfoy ve yatirim sinirlamalarina nihai ve tam uyum (kademeli uyum yok) · etki: Fonlarin yogunlastigi hisselerde Ocak sonuna kadar satis baskisi olasiligi · teyit: birincil
+- 2026-12-31 (5 gün): Kredili islemlerde ozkaynak oraninin esnek uygulanmasi seans sonunda sona erer (yeni karar yoksa) · etki: Uzatilmazsa Ocak basinda teminat tamamlama satislari; kaldiracli alimin yogun oldugu kucuk hisseler · teyit: birincil
+- 2027-01-31 (36 gün): Yatirim fonlarinda portfoy ve yatirim sinirlamalarina nihai ve tam uyum (kademeli uyum yok) · etki: Fonlarin yogunlastigi hisselerde Ocak sonuna kadar satis baskisi olasiligi · teyit: birincil
 - SPK yaptırım bölümlerinde geçen (90 gün ya da tedbir süresi): ALKLC, ANELE, BAYRK, BIGEN, BTCIM, DESPC, EDATA, EGEGY, EPLAS, ESEN, EUKYO, GESAN, GOZDE, GRTHO, GSDDE, HKTM, IEYHO, ISVEA, IZFAS, KARCL, KONYA, KTLEV, KUYAS, MANAS, ODINE, OZATD, PASEU, PEKGY, SELEC, SKBNK, SKYLP, SMRVA, SVGYO, TATEN, TEHOL, TERA, TMPOL, TRALT, TRHOL, TUKAS, VSNMD
 - Gerçek para süzgecinde hariç (manipülasyon/bilgi suistimali gerekçeli ya da suç duyurusu): ALKLC, ANELE, BAYRK, BIGEN, BTCIM, DESPC, EDATA, EGEGY, EPLAS, ESEN, EUKYO, GESAN, GOZDE, GRTHO, GSDDE, HKTM, IEYHO, ISVEA, IZFAS, KARCL, KONYA, KTLEV, KUYAS, MANAS, ODINE, OZATD, PASEU, PEKGY, SELEC, SKBNK, SKYLP, SMRVA, SVGYO, TATEN, TEHOL, TERA, TMPOL, TRALT, TRHOL, TUKAS, VSNMD
 - Pay satış bilgi formu (14 gün): -
