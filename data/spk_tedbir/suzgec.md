@@ -1,9 +1,9 @@
-# SPK suzgeci ve duzenleme takvimi (2026-12-26)
+# SPK suzgeci ve duzenleme takvimi (2026-12-27)
 
 ## Takvim
 
-- 2026-12-31 (5 gun): Kredili islemlerde ozkaynak oraninin esnek uygulanmasi seans sonunda sona erer (yeni karar yoksa) - etki: Uzatilmazsa Ocak basinda teminat tamamlama satislari; kaldiracli alimin yogun oldugu kucuk hisseler [teyit: birincil]
-- 2027-01-31 (36 gun): Yatirim fonlarinda portfoy ve yatirim sinirlamalarina nihai ve tam uyum (kademeli uyum yok) - etki: Fonlarin yogunlastigi hisselerde Ocak sonuna kadar satis baskisi olasiligi [teyit: birincil]
+- 2026-12-31 (4 gun): Kredili islemlerde ozkaynak oraninin esnek uygulanmasi seans sonunda sona erer (yeni karar yoksa) - etki: Uzatilmazsa Ocak basinda teminat tamamlama satislari; kaldiracli alimin yogun oldugu kucuk hisseler [teyit: birincil]
+- 2027-01-31 (35 gun): Yatirim fonlarinda portfoy ve yatirim sinirlamalarina nihai ve tam uyum (kademeli uyum yok) - etki: Fonlarin yogunlastigi hisselerde Ocak sonuna kadar satis baskisi olasiligi [teyit: birincil]
 
 ## SPK yaptirim bolumlerinde gecen (90 gun ya da tedbir suresi)
 
@@ -22,7 +22,7 @@
 - GOZDE: 2026/50 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay
 - GRTHO: 2026/80 suc_duyurusu [islem_bazli_manipulasyon]
 - GSDDE: 2026/44 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay
-- HKTM: 2026/42 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay; 2026/88 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay
+- HKTM: 2026/88 islem_yasagi+tedbir [islem_bazli_manipulasyon] 6 ay
 - IEYHO: 2026/70 suc_duyurusu [islem_bazli_manipulasyon] 6 ay
 - ISVEA: 2026/79 suc_duyurusu [islem_bazli_manipulasyon]
 - IZFAS: 2026/87 suc_duyurusu [diger]; 2026/87 islem_yasagi+tedbir [diger] 6 ay (varsayilan)
