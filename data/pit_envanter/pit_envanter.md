@@ -1,13 +1,14 @@
 # PIT envanteri (salt denetim; hukum degistirmez)
 
-24 deneme klasoru; o tarihteki gercek uyelerle (PIT) calisan: 11; yalniz endeks: 3. Olumlu tarihsel hukmu PIT disi evrenle alinanlar ISARETLI.
+25 deneme klasoru; o tarihteki gercek uyelerle (PIT) calisan: 11; yalniz endeks: 3. Olumlu tarihsel hukmu PIT disi evrenle alinanlar ISARETLI.
 Kural 13 yururluk: 2026-12-11 | yururlukten sonra eklenip evren_turu PIT/ENDEKS/ILERI olmayan kayit: h10d, h5
 
 | Klasor | Evren | Deneme | Olumlu hukum | Isaret | Betik |
 |---|---|---|---|---|---|
 | a4_pit | PIT | 1 | A4_PIT=TARIHSEL_TEYIT |  | a4_pit.py |
-| aday_tablosu | BUGUNKU_LISTE+PIT | 0 | - |  | aday_bilgi.py, aday_tablosu.py, fta_guc.py |
+| aday_tablosu | BUGUNKU_LISTE+PIT | 0 | - |  | aday_bilgi.py, aday_kart.py, aday_tablosu.py |
 | cikis | ENDEKS | 0 | - |  | cikis_ailesi.py |
+| fed_dolar | BILINMIYOR | 1 | - |  | fed_dolar_oncu.py |
 | h10 | PIT | 3 | H10c=GECTI |  | bist100_tarama.py, h10_yabanci_olay.py |
 | h10d | PIT | 0 | - |  | h10d_duyarlilik.py, h10d_eslestirilmis.py, uc_olay_dogrulama.py |
 | h11 | PIT | 1 | - |  | h11_yabanci_momentum.py |
@@ -21,7 +22,7 @@ Kural 13 yururluk: 2026-12-11 | yururlukten sonra eklenip evren_turu PIT/ENDEKS/
 | h8 | BUGUNKU_LISTE | 15 | - |  | h8_kesif_bataryasi.py |
 | h9 | PIT | 3 | - |  | h9_endeks_olay.py |
 | h_testleri | BUGUNKU_LISTE | 3 | H2=ZAYIF (tekrar: H2_ILERI=BEKLIYOR) | **EVET** | h_testleri.py |
-| likidite | PIT | 9 | - |  | likidite_pano.py, likidite_test.py, rotasyon_pano.py |
+| likidite | PIT | 10 | - |  | likidite_pano.py, likidite_sutunlari.py, likidite_test.py |
 | portfoy_kiyas | BUGUNKU_LISTE+SABIT_EVREN | 0 | - |  | alarm_etiket.py, karar_panosu.py, p2a_fark.py |
 | risk | PIT | 7 | R1=GECTI |  | risk_bataryasi.py |
 | risk_r3b | PIT | 1 | - |  | risk_r3b.py |

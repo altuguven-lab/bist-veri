@@ -1,5 +1,5 @@
 {
- "klasor_sayisi": 24,
+ "klasor_sayisi": 25,
  "pit": 11,
  "endeks": 3,
  "isaretli": [
@@ -21,7 +21,7 @@
    "olumlu": {
     "A4_PIT": "TARIHSEL_TEYIT"
    },
-   "ilk_kayit": "2026-12-20",
+   "ilk_kayit": "2026-12-27",
    "kural13": false,
    "kural13_kayitlar": [],
    "isaret": false
@@ -30,17 +30,21 @@
    "klasor": "aday_tablosu",
    "betikler": [
     "aday_bilgi.py",
+    "aday_kart.py",
     "aday_tablosu.py",
+    "alarm_anlik.py",
     "fta_guc.py",
+    "golge_defter.py",
     "kap_liste.py",
     "karar_panosu.py",
     "kayit_butunluk.py",
+    "pine_politika.py",
     "yakalama.py"
    ],
    "evren": "BUGUNKU_LISTE+PIT",
    "deneme": 0,
    "olumlu": {},
-   "ilk_kayit": "2026-12-20",
+   "ilk_kayit": "2026-12-27",
    "kural13": false,
    "kural13_kayitlar": [],
    "isaret": false
@@ -53,7 +57,20 @@
    "evren": "ENDEKS",
    "deneme": 0,
    "olumlu": {},
-   "ilk_kayit": "2026-12-20",
+   "ilk_kayit": "2026-12-27",
+   "kural13": false,
+   "kural13_kayitlar": [],
+   "isaret": false
+  },
+  {
+   "klasor": "fed_dolar",
+   "betikler": [
+    "fed_dolar_oncu.py"
+   ],
+   "evren": "BILINMIYOR",
+   "deneme": 1,
+   "olumlu": {},
+   "ilk_kayit": "2026-12-27",
    "kural13": false,
    "kural13_kayitlar": [],
    "isaret": false
@@ -69,7 +86,7 @@
    "olumlu": {
     "H10c": "GECTI"
    },
-   "ilk_kayit": "2026-12-20",
+   "ilk_kayit": "2026-12-27",
    "kural13": false,
    "kural13_kayitlar": [],
    "isaret": false
@@ -84,11 +101,12 @@
    "evren": "PIT",
    "deneme": 0,
    "olumlu": {},
-   "ilk_kayit": "2026-12-20",
+   "ilk_kayit": "2026-12-27",
    "kural13": true,
    "kural13_kayitlar": [
     "#1",
-    "#2"
+    "#2",
+    "#3"
    ],
    "isaret": false
   },
@@ -100,7 +118,7 @@
    "evren": "PIT",
    "deneme": 1,
    "olumlu": {},
-   "ilk_kayit": "2026-12-20",
+   "ilk_kayit": "2026-12-27",
    "kural13": false,
    "kural13_kayitlar": [],
    "isaret": false
@@ -113,7 +131,7 @@
    "evren": "ENDEKS",
    "deneme": 1,
    "olumlu": {},
-   "ilk_kayit": "2026-12-20",
+   "ilk_kayit": "2026-12-27",
    "kural13": false,
    "kural13_kayitlar": [],
    "isaret": false
@@ -127,7 +145,7 @@
    "evren": "ILERI",
    "deneme": 0,
    "olumlu": {},
-   "ilk_kayit": "2026-12-20",
+   "ilk_kayit": "2026-12-27",
    "kural13": false,
    "kural13_kayitlar": [],
    "isaret": false
@@ -141,7 +159,7 @@
    "evren": "BUGUNKU_LISTE",
    "deneme": 1,
    "olumlu": {},
-   "ilk_kayit": "2026-12-20",
+   "ilk_kayit": "2026-12-27",
    "kural13": false,
    "kural13_kayitlar": [],
    "isaret": false
@@ -154,7 +172,7 @@
    "evren": "BUGUNKU_LISTE",
    "deneme": 2,
    "olumlu": {},
-   "ilk_kayit": "2026-12-20",
+   "ilk_kayit": "2026-12-27",
    "kural13": false,
    "kural13_kayitlar": [],
    "isaret": false
@@ -167,7 +185,7 @@
    "evren": "BUGUNKU_LISTE",
    "deneme": 0,
    "olumlu": {},
-   "ilk_kayit": "2026-12-20",
+   "ilk_kayit": "2026-12-27",
    "kural13": true,
    "kural13_kayitlar": [
     "#45",
@@ -181,7 +199,17 @@
     "#53",
     "#54",
     "#55",
-    "#56"
+    "#56",
+    "#57",
+    "#58",
+    "#59",
+    "#60",
+    "#61",
+    "#62",
+    "#63",
+    "#64",
+    "#65",
+    "#66"
    ],
    "isaret": false
   },
@@ -200,7 +228,7 @@
    "evren": "BUGUNKU_LISTE+PIT",
    "deneme": 1,
    "olumlu": {},
-   "ilk_kayit": "2026-12-20",
+   "ilk_kayit": "2026-12-27",
    "kural13": false,
    "kural13_kayitlar": [],
    "isaret": false
@@ -213,7 +241,7 @@
    "evren": "ENDEKS",
    "deneme": 1,
    "olumlu": {},
-   "ilk_kayit": "2026-12-20",
+   "ilk_kayit": "2026-12-27",
    "kural13": false,
    "kural13_kayitlar": [],
    "isaret": false
@@ -226,7 +254,7 @@
    "evren": "BUGUNKU_LISTE",
    "deneme": 15,
    "olumlu": {},
-   "ilk_kayit": "2026-12-20",
+   "ilk_kayit": "2026-12-27",
    "kural13": false,
    "kural13_kayitlar": [],
    "isaret": false
@@ -239,7 +267,7 @@
    "evren": "PIT",
    "deneme": 3,
    "olumlu": {},
-   "ilk_kayit": "2026-12-20",
+   "ilk_kayit": "2026-12-27",
    "kural13": false,
    "kural13_kayitlar": [],
    "isaret": false
@@ -254,7 +282,7 @@
    "olumlu": {
     "H2": "ZAYIF"
    },
-   "ilk_kayit": "2026-12-20",
+   "ilk_kayit": "2026-12-27",
    "kural13": false,
    "kural13_kayitlar": [],
    "pit_tekrari": "H2_ILERI=BEKLIYOR",
@@ -264,14 +292,15 @@
    "klasor": "likidite",
    "betikler": [
     "likidite_pano.py",
+    "likidite_sutunlari.py",
     "likidite_test.py",
     "rotasyon_pano.py",
     "toparlanma_betimleme.py"
    ],
    "evren": "PIT",
-   "deneme": 9,
+   "deneme": 10,
    "olumlu": {},
-   "ilk_kayit": "2026-12-20",
+   "ilk_kayit": "2026-12-27",
    "kural13": false,
    "kural13_kayitlar": [],
    "isaret": false
@@ -289,7 +318,7 @@
    "evren": "BUGUNKU_LISTE+SABIT_EVREN",
    "deneme": 0,
    "olumlu": {},
-   "ilk_kayit": "2026-12-20",
+   "ilk_kayit": "2026-12-27",
    "kural13": false,
    "kural13_kayitlar": [],
    "isaret": false
@@ -304,7 +333,7 @@
    "olumlu": {
     "R1": "GECTI"
    },
-   "ilk_kayit": "2026-12-20",
+   "ilk_kayit": "2026-12-27",
    "kural13": false,
    "kural13_kayitlar": [],
    "isaret": false
@@ -317,7 +346,7 @@
    "evren": "PIT",
    "deneme": 1,
    "olumlu": {},
-   "ilk_kayit": "2026-12-20",
+   "ilk_kayit": "2026-12-27",
    "kural13": false,
    "kural13_kayitlar": [],
    "isaret": false
@@ -330,7 +359,7 @@
    "evren": "PIT",
    "deneme": 1,
    "olumlu": {},
-   "ilk_kayit": "2026-12-20",
+   "ilk_kayit": "2026-12-27",
    "kural13": false,
    "kural13_kayitlar": [],
    "isaret": false
@@ -343,7 +372,7 @@
    "evren": "PIT",
    "deneme": 10,
    "olumlu": {},
-   "ilk_kayit": "2026-12-20",
+   "ilk_kayit": "2026-12-27",
    "kural13": false,
    "kural13_kayitlar": [],
    "isaret": false
@@ -356,7 +385,7 @@
    "evren": "PIT",
    "deneme": 2,
    "olumlu": {},
-   "ilk_kayit": "2026-12-20",
+   "ilk_kayit": "2026-12-27",
    "kural13": false,
    "kural13_kayitlar": [],
    "isaret": false
