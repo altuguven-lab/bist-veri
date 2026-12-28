@@ -1,32 +1,11 @@
 {
-  "cekim_zamani_utc": "2026-12-25T19:22:29.937051+00:00",
+  "cekim_zamani_utc": "2026-12-28T07:01:22.965610+00:00",
   "kaynak": "TCMB EVDS - resmi Merkez Bankasi veri sistemi",
-  "baslangic_tarihi": "2026-11-25",
+  "baslangic_tarihi": "2026-11-28",
   "bitis_tarihi_sorgu": "2999-01-01",
-  "cekim_tarihi": "2026-12-25",
+  "cekim_tarihi": "2026-12-28",
   "usd_try_seri_kodu": "TP.DK.USD.A.YTL",
   "usd_try_kayitlar": [
-    {
-      "Tarih": "25-11-2026",
-      "TP_DK_USD_A_YTL": "50.53760000",
-      "UNIXTIME": {
-        "$numberLong": "1795554000"
-      }
-    },
-    {
-      "Tarih": "26-11-2026",
-      "TP_DK_USD_A_YTL": "50.55310000",
-      "UNIXTIME": {
-        "$numberLong": "1795640400"
-      }
-    },
-    {
-      "Tarih": "27-11-2026",
-      "TP_DK_USD_A_YTL": "50.58660000",
-      "UNIXTIME": {
-        "$numberLong": "1795726800"
-      }
-    },
     {
       "Tarih": "28-11-2026",
       "TP_DK_USD_A_YTL": null,
@@ -248,13 +227,6 @@
   "politika_faiz_seri_kodu": "TP.BISPOLFAIZ.TUR",
   "politika_faiz_kayitlar": [
     {
-      "Tarih": "2026-6",
-      "TP_BISPOLFAIZ_TUR": "37.00000000",
-      "UNIXTIME": {
-        "$numberLong": "1780261200"
-      }
-    },
-    {
       "Tarih": "2026-7",
       "TP_BISPOLFAIZ_TUR": "37.00000000",
       "UNIXTIME": {
@@ -297,27 +269,6 @@
     "TP.DK.EUR.S.YTL": "EUR_satis"
   },
   "doviz_kayitlar": [
-    {
-      "Tarih": "25-11-2026",
-      "USD_alis": 50.5376,
-      "USD_satis": 50.6286,
-      "EUR_alis": 55.219,
-      "EUR_satis": 55.3185
-    },
-    {
-      "Tarih": "26-11-2026",
-      "USD_alis": 50.5531,
-      "USD_satis": 50.6441,
-      "EUR_alis": 55.2971,
-      "EUR_satis": 55.3967
-    },
-    {
-      "Tarih": "27-11-2026",
-      "USD_alis": 50.5866,
-      "USD_satis": 50.6777,
-      "EUR_alis": 55.4968,
-      "EUR_satis": 55.5968
-    },
     {
       "Tarih": "30-11-2026",
       "USD_alis": 50.6044,
@@ -468,27 +419,6 @@
   ],
   "doviz_not": "TCMB gosterge (doviz) kurlari, alis ve satis ayri. 'Tarih' EVDS kayit tarihidir; brifingde hangi serinin (alis/satis) verildigi yazilmalidir.",
   "kayitlar": [
-    {
-      "Tarih": "25-11-2026",
-      "TP_DK_USD_A_YTL": "50.53760000",
-      "UNIXTIME": {
-        "$numberLong": "1795554000"
-      }
-    },
-    {
-      "Tarih": "26-11-2026",
-      "TP_DK_USD_A_YTL": "50.55310000",
-      "UNIXTIME": {
-        "$numberLong": "1795640400"
-      }
-    },
-    {
-      "Tarih": "27-11-2026",
-      "TP_DK_USD_A_YTL": "50.58660000",
-      "UNIXTIME": {
-        "$numberLong": "1795726800"
-      }
-    },
     {
       "Tarih": "28-11-2026",
       "TP_DK_USD_A_YTL": null,
