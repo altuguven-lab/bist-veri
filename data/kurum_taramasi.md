@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-28 15:46
+# Kurum taramasi - 2026-12-28 17:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -7,7 +7,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | Kaynak | Durum | En son kayit | Son 7 gun |
 |---|---|---|---|
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-22 | 1 |
-| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-28 | 4 |
+| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-28 | 5 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 0 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-25 | 2 |
 | KAP arsivi | **BAYAT_YA_DA_YOK** | - | 0 kurum bildirimi |
@@ -19,6 +19,9 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## takasbank (son 7 gun)
 
+- 2026-12-28 [Takasbank Elektronik Referans Mektubu Yönetim Hizmeti Ücreti Tarife Değişikliği Hk.](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2190-befc8262-6b3b-4afa-8568-541564df6c0d.pdf)
+  - PDF konu: Takasbank Elektronik Referans Mektubu Yönetim Hizmeti Ücreti Tarife Değişikliği Hk.
+  - PDF yururluk: Söz konusu değişiklikler, 01 Ocak 2027 tarihinden itibaren uygulamaya alınacak olup Ücret ve Komisyon Tarifesine, Takasbank internet sitesi (www.takasbank.com.tr) Mevzuat/ Ücret Tarifeleri bölümünden ulaşılabilecektir.
 - 2026-12-28 [Takasbank Para Piyasası (TPP) Üyelik Aidatı, İşlem Düzeltme Ücreti ve Temerrüt Üst Sınırında Yapı...](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2189-13015876-b942-4cbb-b800-bb27c7140a3e.pdf)
   - PDF konu: Takasbank Para Piyasası (TPP) Üyelik Aidatı, İşlem Düzeltme Ücreti ve Temerrüt Üst Sınırında Yapılacak Değişiklikler Hk.
   - PDF yururluk: Ücret/Oran (Eski) Ücret/Oran (Yeni) Üyelik Aidatı 6,354 TL + BSMV 8,122 TL + BSMV İşlem Düzeltme Ücreti (Takasbank Para Piyasası'nda gerçekleşen işlemlerin müşteri tipinin düzeltilmesi halinde alınan ücret) Düzeltilen iş
