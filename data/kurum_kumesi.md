@@ -1,6 +1,6 @@
 # Kurum kumesi dedektoru
 
-Uretim 2026-12-28T10:45 UTC, son 14 gun. Salt isaretleme; tavsiye degildir.
+Uretim 2026-12-28T12:03 UTC, son 14 gun. Salt isaretleme; tavsiye degildir.
 
 | Tarih | Kurum | Konu | Hisse | BIST100 | Neden | Ornek hisseler |
 |---|---|---|---|---|---|---|
