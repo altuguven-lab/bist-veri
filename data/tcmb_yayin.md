@@ -10,7 +10,7 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 | PPK Kararlari | OK | 21 |
 | Baskanin Konusmalari | OK | 30 |
 | Veri Yayimlama Takvimi | OK | 18 |
-| Duyuru metinleri | OK | 40 |
+| Duyuru metinleri | OK | 39 |
 
 ## Son 7 gün yayımlananlar
 
@@ -23,8 +23,6 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 - 2026-12-22 10:00 [Veriler] [Finansal Hizmetler İstatistikleri ve Finansal Hizmetler Güven Endeksi (Aralık 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/egilim+anketleri/finansal+hizmetler+istatistikleri+ve+finansal+hizmetler+guven+endeksi)
 - 2026-12-21 10:00 [Veriler] [İmalat Sanayi Kapasite Kullanım Oranı (Aralık 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/reel+sektor+istatistikleri/imalat+sanayi+kapasite+kullanim+orani)
 - 2026-12-21 10:00 [Veriler] [İktisadi Yönelim İstatistikleri ve Reel Kesim Güven Endeksi (Aralık 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/egilim+anketleri/iktisadi+yonelim+istatistikleri+ve+reel+kesim+guven+endeksi)
-- 2026-12-18 10:00 [Veriler] [Uluslararası Yatırım Pozisyonu (Ekim 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/odemeler+dengesi+ve+ilgili+istatistikler/uluslararasi+yatirim+pozisyonu)
-- 2026-12-18 00:00 [Yayinlar] [2027 Para Politikası](http://www.tcmb.gov.tr/wps/wcm/connect/ea5d7e65-1943-4d8e-9178-3a1b3e1010db/2027_Para_Politikas%C4%B1_Metni.pdf?MOD=AJPERES)
 
 ## Basın duyuruları ve PPK: birincil metinden alanlar (data/tcmb_duyuru.json, data/tcmb_ppk.json)
 

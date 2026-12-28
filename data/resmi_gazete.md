@@ -1,6 +1,27 @@
 # Resmi Gazete - piyasa ile ilgili basliklar (son 7 gun; salt veri, tavsiye degildir)
 
-Uretim 2026-12-25T19:59 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+Uretim 2026-12-28T05:23 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+
+## 2026-12-28 - sayi 33474 (10 baslik, 1 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261228.htm)
+- [– T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri](http://www.resmigazete.gov.tr/main.aspx?home=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228.htm&main=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228-5.htm)
+  - (metin okunamadi: henuz okunmadi; baglantiyi acin)
+
+## 2026-12-27 - sayi 33473 (8 baslik, 1 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261227.htm)
+- [– T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri](http://www.resmigazete.gov.tr/main.aspx?home=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261227.htm&main=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261227-5.htm)
+  - (metin okunamadi: henuz okunmadi; baglantiyi acin)
+
+## 2026-12-26 - sayi 33472 (15 baslik, 4 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226.htm)
+- [–– 2027 Yılı Bilirkişilik Asgari Ücret Tarifesi](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-6.htm) — Adalet Bakanlığından
+  - Yururluk: MADDE 17- (1) Bu Tarife 1/1/ 2027 tarihinde yürürlüğe girer.
+  - MADDE 7- (1) Bu Tarifeye göre özel hukuk tüzel kişilerine 6 ncı maddede belirtilen dava ve işler için 9000,00 TL bilirkişi ücreti verilir.
+- [–– Hukuk Muhakemeleri Kanunu Gider Avansı Tarifesi](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-7.htm) — Adalet Bakanlığından
+  - Yururluk: MADDE 8- (1) Bu Tarife 1/1/2027 tarihinde yürürlüğe girer.
+  - MADDE 4- (1) Davacı veya talepte bulunan, taraf sayısının beş katı tutarında tebligat ücreti ile diğer iş ve işlemler için 700 TL toplamını avans olarak öder.
+  - MADDE 6- (1) 1/10/2011 tarihinden önce açılmış olan davalarda, tamamlanmış işlemleri etkilememek kaydıyla, Hukuk Muhakemeleri Kanununun 120 nci maddesinin ikinci fıkrasına göre gider avansı ikmal ettirilir.
+- [–– Malvarlığının Dondurulması Kararı (Karar Sayısı: 2026/5)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-10.pdf) — Hazine ve Maliye Bakanlığından
+  - MALV ARLIĞININ DONDURULMASI KARARI Karar Sayısı : 2026/5 Karar Tarihi : 25/12/2026 26 Aralık 2026 CUMARTESİ Resmî Gazete Sayı : 33472
+- [–– Malvarlığının Dondurulması Kararının Kaldırılması Kararı (Karar Sayısı: 2026/7)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-11.pdf) — Hazine ve Maliye Bakanlığından
+  - MALV ARLIĞININ DONDURULMASI KARARININ KALDIRILMASI KARARI Karar Sayısı : 2026/7 Karar Tarihi : 25/12/2026 26 Aralık 2026 CUMARTESİ Resmî Gazete Sayı : 33472
 
 ## 2026-12-25 - sayi 33471 (26 baslik, 7 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225.htm)
 - [–– Elektrik ve Doğal Gaz İletim Sistemi Yatırımlarına İlişkin İş ve İşlemler ile İlgili 2026/16 Sayılı Cumhurbaşkanlığı Genelgesi](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-5.pdf) — Cumhurbaşkanlığından
@@ -60,18 +81,5 @@ Uretim 2026-12-25T19:59 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil
 
 ## 2026-12-22 - sayi 33468 (7 baslik, 0 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261222.htm)
 - (ilgili baslik yok)
-
-## 2026-12-21 - sayi 33467 (6 baslik, 1 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261221.htm)
-- [– T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri](http://www.resmigazete.gov.tr/main.aspx?home=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221.htm&main=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-5.htm)
-  - (metin okunamadi: henuz okunmadi; baglantiyi acin)
-
-## 2026-12-20 - sayi 33466 (6 baslik, 1 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261220.htm)
-- [– T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri](http://www.resmigazete.gov.tr/main.aspx?home=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220.htm&main=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-5.htm)
-  - (metin okunamadi: henuz okunmadi; baglantiyi acin)
-
-## 2026-12-19 - sayi 33465 (11 baslik, 1 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261219.htm)
-- [–– Elektrik Piyasası Yan Hizmetler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-4.htm) — Enerji Piyasası Düzenleme Kurumundan
-  - Yururluk: MADDE 3- Bu Yönetmelik yayımı tarihinde yürürlüğe girer.
-  - MADDE 2- Aynı Yönetmeliğin geçici 11 inci maddesinde yer alan “ 31/12/2026 ” ibaresi “1/1/2028” olarak değiştirilmiştir.
 
 Gozlem amaclidir, tavsiye degildir.

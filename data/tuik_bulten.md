@@ -1,6 +1,6 @@
 # TÜİK haber bültenleri
 
-Üretim: 2026-12-25 22:59 TR · liste: OK · içerik: YOK
+Üretim: 2026-12-28 08:23 TR · liste: OK · içerik: YOK
 
 Kaynak: www.tuik.gov.tr ana sayfa bülten listesi ve veriportali.tuik.gov.tr bülten sayfaları (birincil). Salt veri, tavsiye değildir.
 
