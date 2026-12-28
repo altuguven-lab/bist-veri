@@ -1,42 +1,42 @@
 {
  "ozet": {
-  "uretim_utc": "2026-12-25T22:07",
-  "kayit_gunu": 11,
+  "uretim_utc": "2026-12-28T17:37",
+  "kayit_gunu": 12,
   "veri_eksik_gunu": 1,
   "temiz_bos_liste_gunu": 0,
-  "olculen_gun": 1,
+  "olculen_gun": 2,
   "gereken_gun": 60,
   "olcum": "gerceklesebilir (d+1 acilis -> d+10 kapanis)",
-  "ort_fark_pct": -6.739,
+  "ort_fark_pct": -1.717,
   "nw_t": null,
   "bootstrap95": null,
   "plasebo_p": null,
   "hukum": "BEKLIYOR",
-  "bilgi_kapanis_kapanis_ort_pct": -7.07,
+  "bilgi_kapanis_kapanis_ort_pct": -2.13,
   "t10_dislanan": 0,
-  "tekrar_orani": 0.0,
+  "tekrar_orani": 0.167,
   "kombinasyon": {
    "F+T": {
-    "ort": -13.031,
-    "aday": 2
+    "ort": -4.994,
+    "aday": 4
    },
    "F+T+A": {
-    "ort": 5.845,
-    "aday": 1
+    "ort": 4.837,
+    "aday": 2
    }
   },
   "gun_sayaci": {
-   "adayli": 10,
-   "olgun": 1,
+   "adayli": 11,
+   "olgun": 2,
    "olculemeyen": 0,
    "gec_yayin": 0,
    "yayin_commit": 10,
-   "yayin_uretim": 0,
-   "yayin_kaniti_yok": 0
+   "yayin_uretim": 1,
+   "yayin_kaniti_yok": 1
   },
   "ardisik": {
    "test": "ADAY_TABLOSU",
-   "n": 1,
+   "n": 2,
    "N": 60,
    "birim": "olculen gun",
    "onayli": true,
@@ -50,7 +50,7 @@
   },
   "ardisik_takvim": {
    "test": "ADAY_TAKVIM",
-   "n": 1,
+   "n": 2,
    "N": 250,
    "birim": "aktif gun",
    "onayli": true,
@@ -87,19 +87,45 @@
     "TKFEN": -10.591,
     "GUBRF": -15.4716
    }
+  },
+  {
+   "gun": "2026-12-14",
+   "fark_pct": 3.3043436134280935,
+   "kapanis_fark_pct": 2.8105163633994974,
+   "aday": 3,
+   "dislanan_t10": 0,
+   "kodlar": [
+    "BIMAS",
+    "TOASO",
+    "CCOLA"
+   ],
+   "kombinasyon": {
+    "TOASO": "F+T",
+    "CCOLA": "F+T",
+    "BIMAS": "F+T+A"
+   },
+   "aday_fark": {
+    "BIMAS": 3.8284,
+    "TOASO": 8.3422,
+    "CCOLA": -2.2576
+   }
   }
  ],
  "takvim": {
-  "aktif_gun": 1,
+  "aktif_gun": 2,
   "kesinlesmemis_gun": 9,
-  "ort_gunluk_pct": -3.0213,
+  "ort_gunluk_pct": -1.6594,
   "nw_t_lag5": null,
   "ilk_gun": "2026-12-14",
-  "son_gun": "2026-12-14",
+  "son_gun": "2026-12-15",
   "seri": [
    [
     "2026-12-14",
     -3.0213
+   ],
+   [
+    "2026-12-15",
+    -0.2975
    ]
   ],
   "plasebo_p": null

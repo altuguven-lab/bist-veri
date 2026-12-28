@@ -2,9 +2,9 @@
 
 GOLGE_DEFTER_KURALLARI surum 1.3 (23.12.2026, paket203 gecikmeli zaman cikisi; paket191; paket193 nakit faizi ve piyasaya gore fark; paket195 yayin kaniti, pasif ikiz). Başlangıç 1.000.000 TL, ilk karar 2026-12-21. Aday listesi KANIT YOK; bu defter kuralın uygulanabilirliğini ölçer.
 
-**2026-12-25 kapanışı:** özsermaye 1,002,653 TL (%+0.27) · nakit 766,861 TL · 3 pozisyon · nakit faizi toplam 3,251 TL (repo %36.0)
-**Pasif ikiz** (aynı hisse payı BIST 100 eşit ağırlık + aynı nakit faizi): 1,007,350 TL (%+0.74) · defter − ikiz: -4,698 TL
-**İşlemler − aynı pencere sepeti** (aynı açılıştan, aynı tutarda BIST 100 eşit ağırlık; maliyet dahil): +1,253 TL
+**2026-12-28 kapanışı:** özsermaye 1,002,492 TL (%+0.25) · nakit 769,130 TL · 3 pozisyon · nakit faizi toplam 5,520 TL (repo %36.0)
+**Pasif ikiz** (aynı hisse payı BIST 100 eşit ağırlık + aynı nakit faizi): 1,008,186 TL (%+0.82) · defter − ikiz: -5,694 TL
+**İşlemler − aynı pencere sepeti** (aynı açılıştan, aynı tutarda BIST 100 eşit ağırlık; maliyet dahil): +291 TL
 
 İkiz önceki kapanışın hisse payını kullanır: farkı hisse seçimini, giriş gününün açılış–kapanış hareketini ve maliyeti birlikte içerir. Aynı pencere satırı giriş zamanlamasını ayırır. İkisi de hüküm değildir.
 
@@ -12,13 +12,15 @@ GOLGE_DEFTER_KURALLARI surum 1.3 (23.12.2026, paket203 gecikmeli zaman cikisi; p
 
 | Hisse | Adet | Giriş (gün, fiyat) | Son | Getiri | İptal | Çıkış günü |
 |---|---|---|---|---|---|---|
-| THYAO | 303 | 2026-12-22 339.9199 | 337.25 | %-0.84 | 309.5 | d+10 |
-| DOHOL | 2136 | 2026-12-22 18.1381 | 18.76 | %+3.38 | 14.34 | d+10 |
-| BIMAS | 238 | 2026-12-22 397.1985 | 393.0 | %-1.11 | 359.75 | d+10 |
+| THYAO | 303 | 2026-12-22 339.9199 | 333.5 | %-1.94 | 309.5 | d+10 |
+| DOHOL | 2136 | 2026-12-22 18.1381 | 18.6 | %+2.50 | 14.34 | d+10 |
+| BIMAS | 238 | 2026-12-22 397.1985 | 389.0 | %-2.11 | 359.75 | d+10 |
 
-## Yarınki plan (2026-12-25 kararı; d+1 açılışı; üretim 2026-12-25T17:37 UTC)
+## Yarınki plan (2026-12-28 kararı; d+1 açılışı; üretim 2026-12-28T17:37 UTC)
 
-- atlandı *: aday kaydi VERI_EKSIK/ZAMANINDA
+- atlandı DOHOL: ELDE
+- atlandı TOASO: AZAMI_POZISYON
+- atlandı ANSGR: AZAMI_POZISYON
 
 ## Son işlemler
 

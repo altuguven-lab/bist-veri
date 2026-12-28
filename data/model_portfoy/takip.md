@@ -1,30 +1,30 @@
 # Model portföy takibi — MP1 (sanal para; KANIT YOK; tavsiye değildir)
 
-Alış 2026-12-23 kapanışı · son 2026-12-25 · 2 işlem günü · başlangıç 1.000.000 TL
+Alış 2026-12-23 kapanışı · son 2026-12-28 · 3 işlem günü · başlangıç 1.000.000 TL
 
-**Toplam 1.002.045 TL (%+0.20)** · hisselerden 866 TL (alış maliyeti dahil) · nakit faizinden 1.180 TL
+**Toplam 1.004.172 TL (%+0.42)** · hisselerden 1.220 TL (alış maliyeti dahil) · nakit faizinden 2.952 TL
 
 | Kıyas | Getiri % | MP1 farkı (puan) |
 |---|---|---|
-| Aynı hisse oranıyla BIST 100 eşit ağırlık + faiz | +0.91 | -0.71 |
-| XU100 | +1.13 | -0.93 |
-| Tamamı faizde | +0.20 | +0.01 |
-| Hedef: faiz + 20 puan | +0.31 | -0.10 |
+| Aynı hisse oranıyla BIST 100 eşit ağırlık + faiz | +0.84 | -0.42 |
+| XU100 | +0.86 | -0.44 |
+| Tamamı faizde | +0.49 | -0.08 |
+| Hedef: faiz + 20 puan | +0.77 | -0.35 |
 
 | Hisse | Adet | Alış | Son | Getiri % | Kazanç (TL) |
 |---|---|---|---|---|---|
-| DOHOL | 1792 | 17.96 | 18.76 | +4.30 | 1.385 |
-| AYGAZ | 162 | 235.7 | 241 | +2.10 | 801 |
-| VAKBN | 1540 | 26.14 | 26.68 | +1.96 | 791 |
-| RGYAS | 337 | 149.2 | 151 | +1.05 | 531 |
-| BIMAS | 128 | 390.25 | 393 | +0.60 | 302 |
-| SAHOL | 679 | 74.1 | 74.6 | +0.57 | 289 |
-| CCOLA | 473 | 76.45 | 76.35 | -0.28 | -102 |
-| TUPRS | 121 | 349 | 345.25 | -1.17 | -496 |
-| TOASO | 110 | 291.75 | 286.5 | -1.90 | -610 |
-| KRDMD | 876 | 34.46 | 32.18 | -6.71 | -2.027 |
+| AYGAZ | 162 | 235.7 | 254 | +7.60 | 2.907 |
+| DOHOL | 1792 | 17.96 | 18.6 | +3.41 | 1.099 |
+| RGYAS | 337 | 149.2 | 151.8 | +1.59 | 801 |
+| VAKBN | 1540 | 26.14 | 26.58 | +1.58 | 637 |
+| TUPRS | 121 | 349 | 351 | +0.47 | 200 |
+| CCOLA | 473 | 76.45 | 76.6 | +0.05 | 17 |
+| BIMAS | 128 | 390.25 | 389 | -0.42 | -210 |
+| TOASO | 110 | 291.75 | 287 | -1.73 | -555 |
+| SAHOL | 679 | 74.1 | 72.65 | -2.05 | -1.035 |
+| KRDMD | 876 | 34.46 | 31.48 | -8.74 | -2.641 |
 
-Ara sonuç, hüküm değildir (2/60 işlem günü).
+Ara sonuç, hüküm değildir (3/60 işlem günü).
 
 
 ## Seyir (son 20 gün)
@@ -34,5 +34,6 @@ Ara sonuç, hüküm değildir (2/60 işlem günü).
 | 2026-12-23 | 999.520 | -0.05 | +0.00 | +0.00 | +0.00 | +0.00 |
 | 2026-12-24 | 1.002.542 | +0.25 | +0.80 | +1.32 | +0.10 | +0.15 |
 | 2026-12-25 | 1.002.045 | +0.20 | +0.91 | +1.13 | +0.20 | +0.31 |
+| 2026-12-28 | 1.004.172 | +0.42 | +0.84 | +0.86 | +0.49 | +0.77 |
 
 Gözlem amaçlıdır, tavsiye değildir.
