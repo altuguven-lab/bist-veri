@@ -1,100 +1,33 @@
 {
- "gun": "2026-12-25",
- "son_bar": "2026-12-25 17:45:00+03:00",
- "fiyat_guncelleme_utc": "2026-12-25T20:26:55.088254Z",
- "alarmlar": [
-  {
-   "saat_tr": "10:15",
-   "kod": "THYAO",
-   "sinyal": "IC_STOP",
-   "karar": "PAS GEC",
-   "tip": "risk",
-   "alarm_fiyat": 339.5,
-   "alarmda_gun_ici_pct": -0.22,
-   "son": 337.0,
-   "alarmdan_pct": -0.74
-  },
-  {
-   "saat_tr": "10:15",
-   "kod": "EREGL",
-   "sinyal": "IC_STOP",
-   "karar": "IZLE",
-   "tip": "risk",
-   "alarm_fiyat": 31.68,
-   "alarmda_gun_ici_pct": 0.19,
-   "son": 31.14,
-   "alarmdan_pct": -1.7
-  },
-  {
-   "saat_tr": "10:15",
-   "kod": "ENJSA",
-   "sinyal": "IC_STOP",
-   "karar": "IZLE",
-   "tip": "risk",
-   "alarm_fiyat": 105.1,
-   "alarmda_gun_ici_pct": 0.1,
-   "son": 104.8,
-   "alarmdan_pct": -0.29
-  },
-  {
-   "saat_tr": "10:30",
-   "kod": "SISE",
-   "sinyal": "IC_STOP",
-   "karar": "PAS GEC",
-   "tip": "risk",
-   "alarm_fiyat": 30.82,
-   "alarmda_gun_ici_pct": -0.26,
-   "son": 31.44,
-   "alarmdan_pct": 2.01
-  },
-  {
-   "saat_tr": "12:45",
-   "kod": "ULKER",
-   "sinyal": "P2_ADAY",
-   "karar": "ADAY AL",
-   "tip": "giris",
-   "alarm_fiyat": 56.6,
-   "alarmda_gun_ici_pct": 0.35,
-   "son": 56.85,
-   "alarmdan_pct": 0.44
-  },
-  {
-   "saat_tr": "13:45",
-   "kod": "TRMET",
-   "sinyal": "P2_ADAY",
-   "karar": "ADAY AL",
-   "tip": "giris",
-   "alarm_fiyat": 99.8,
-   "alarmda_gun_ici_pct": 0.05,
-   "son": 99.75,
-   "alarmdan_pct": -0.05
-  }
- ],
+ "gun": "2026-12-28",
+ "son_bar": null,
+ "fiyat_guncelleme_utc": "2026-12-28T07:05:35.430045Z",
+ "alarmlar": [],
  "adaylar": [
   {
    "kod": "THYAO",
    "durum": "IZLE",
    "aday_gunu": "2026-12-25",
-   "gun_ici_pct": -0.96
+   "gun_ici_pct": null
   },
   {
    "kod": "GLYHO",
    "durum": "IZLE",
    "aday_gunu": "2026-12-25",
-   "gun_ici_pct": 0.96
+   "gun_ici_pct": null
   },
   {
    "kod": "BIMAS",
    "durum": "IZLE",
    "aday_gunu": "2026-12-25",
-   "gun_ici_pct": -0.38
+   "gun_ici_pct": null
   },
   {
    "kod": "TUPRS",
    "durum": "IZLE",
    "aday_gunu": "2026-12-25",
-   "gun_ici_pct": -0.86
+   "gun_ici_pct": null
   }
  ],
- "onceki_kapanis_gunu": "2026-12-24"
+ "onceki_kapanis_gunu": "2026-12-25"
 }
