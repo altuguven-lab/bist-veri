@@ -1,7 +1,7 @@
 {
  "gun": "2026-12-28",
- "son_bar": "2026-12-28 15:45:00+03:00",
- "fiyat_guncelleme_utc": "2026-12-28T13:05:33.299696Z",
+ "son_bar": "2026-12-28 16:15:00+03:00",
+ "fiyat_guncelleme_utc": "2026-12-28T13:35:33.010719Z",
  "alarmlar": [
   {
    "saat_tr": "14:45",
@@ -11,8 +11,8 @@
    "tip": "risk",
    "alarm_fiyat": 39.22,
    "alarmda_gun_ici_pct": 0.82,
-   "son": 39.08,
-   "alarmdan_pct": -0.36
+   "son": 39.22,
+   "alarmdan_pct": 0.0
   },
   {
    "saat_tr": "15:00",
@@ -22,8 +22,8 @@
    "tip": "risk",
    "alarm_fiyat": 30.88,
    "alarmda_gun_ici_pct": -1.09,
-   "son": 30.94,
-   "alarmdan_pct": 0.19
+   "son": 30.92,
+   "alarmdan_pct": 0.13
   },
   {
    "saat_tr": "15:00",
@@ -33,8 +33,8 @@
    "tip": "risk",
    "alarm_fiyat": 14.84,
    "alarmda_gun_ici_pct": 0.13,
-   "son": 14.86,
-   "alarmdan_pct": 0.13
+   "son": 14.88,
+   "alarmdan_pct": 0.27
   },
   {
    "saat_tr": "15:00",
@@ -44,8 +44,8 @@
    "tip": "risk",
    "alarm_fiyat": 58.05,
    "alarmda_gun_ici_pct": 2.11,
-   "son": 57.45,
-   "alarmdan_pct": -1.03
+   "son": 57.35,
+   "alarmdan_pct": -1.21
   },
   {
    "saat_tr": "15:30",
@@ -55,8 +55,19 @@
    "tip": "giris",
    "alarm_fiyat": 105.5,
    "alarmda_gun_ici_pct": 0.76,
-   "son": 105.5,
-   "alarmdan_pct": 0.0
+   "son": 105.3,
+   "alarmdan_pct": -0.19
+  },
+  {
+   "saat_tr": "16:15",
+   "kod": "ISCTR",
+   "sinyal": "IC_STOP",
+   "karar": "PAS GEC",
+   "tip": "risk",
+   "alarm_fiyat": 13.69,
+   "alarmda_gun_ici_pct": 0.66,
+   "son": 13.72,
+   "alarmdan_pct": 0.22
   }
  ],
  "adaylar": [
@@ -64,7 +75,7 @@
    "kod": "THYAO",
    "durum": "IZLE",
    "aday_gunu": "2026-12-25",
-   "gun_ici_pct": -1.11
+   "gun_ici_pct": -1.19
   },
   {
    "kod": "GLYHO",
@@ -76,13 +87,13 @@
    "kod": "BIMAS",
    "durum": "IZLE",
    "aday_gunu": "2026-12-25",
-   "gun_ici_pct": -0.76
+   "gun_ici_pct": -0.89
   },
   {
    "kod": "TUPRS",
    "durum": "IZLE",
    "aday_gunu": "2026-12-25",
-   "gun_ici_pct": 2.24
+   "gun_ici_pct": 2.39
   }
  ],
  "onceki_kapanis_gunu": "2026-12-25"
