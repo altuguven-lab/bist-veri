@@ -7,7 +7,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | Kaynak | Durum | Adet |
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
-| hedeffiyat | OK | 30 |
+| hedeffiyat | OK | 31 |
 | haber | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
 | kurum_yayin_sayfalari | OK | 32 |
 | kuresel_gorunum | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
@@ -23,6 +23,11 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 | Tarih | Sembol | Kurum (kademe) | Hedef TL | Tavsiye | Revizyon | Kaynak |
 |---|---|---|---|---|---|---|
+| 2026-12-28 | THYAO | Phillip Capital (B) | 483.0 | Endeks Üstü Getiri | YUKARI (473.6 → 2.0%) | ✅ (toplayıcı) |
+| 2026-12-28 | TCELL | Phillip Capital (B) | 144.45 | Endeks Üstü Getiri | ASAGI (162.97 → -11.4%) | ✅ (toplayıcı) |
+| 2026-12-28 | YKBNK | Phillip Capital (B) | 58.3 | Endeks Üstü Getiri | YUKARI (51.1 → 14.1%) | ✅ (toplayıcı) |
+| 2026-12-28 | ASELS | Phillip Capital (B) | 552.0 | Endeks Üstü Getiri | ASAGI (565.0 → -2.3%) | ✅ (toplayıcı) |
+| 2026-12-28 | MGROS | Phillip Capital (B) | 728.9 | Endeks Üstü Getiri | ASAGI (731.0 → -0.3%) | ✅ (toplayıcı) |
 | 2026-12-24 | ASELS | KuveytTürk Yatırım (-) | 540.0 | AL | AYNI | ✅ (toplayıcı) |
 | 2026-12-24 | YKBNK | İş Yatırım (A) | 48.0 | - | AYNI | ✅ |
 | 2026-12-22 | THYAO | Tacirler Yatırım (B) | 424.0 | AL | YUKARI (414.0 → 2.4%) | ✅ (toplayıcı) |
@@ -47,6 +52,12 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 | Tarih | Sembol | Kurum (kademe) | Hedef TL | Tavsiye | Revizyon | Kaynak |
 |---|---|---|---|---|---|---|
+| 2026-12-28 | TRGYO | Phillip Capital (B) | 165.0 | Endeks Üstü Getiri | YENI_KAYIT | ✅ (toplayıcı) |
+| 2026-12-28 | TABGD | Phillip Capital (B) | 336.0 | Endeks Üstü Getiri | YENI_KAYIT | ✅ (toplayıcı) |
+| 2026-12-28 | GWIND | Phillip Capital (B) | 32.0 | Endeks Üstü Getiri | ASAGI (49.1 → -34.8%) | ✅ (toplayıcı) |
+| 2026-12-28 | BRSAN | Phillip Capital (B) | 965.0 | Endeks Üstü Getiri | YENI_KAYIT | ✅ (toplayıcı) |
+| 2026-12-28 | AYGAZ | ÜNLÜ & Co (A-) | 402.0 | AL | YUKARI (185.0 → 117.3%) ⚠ buyuk fark: pay/hak duzeltmesi ya da eski kayit olabilir, teyitsiz | ✅ (toplayıcı) |
+| 2026-12-28 | ARCLK | Yapı Kredi Yatırım (A) | 110.0 | AL | AYNI | ✅ (toplayıcı) |
 | 2026-12-25 | ARCLK | Gedik Yatırım (B) | 104.1 | Endekse Paralel Getiri | AYNI | ✅ (toplayıcı) |
 | 2026-12-25 | ARCLK | Şeker Yatırım (-) | 111.0 | AL | AYNI | ✅ (toplayıcı) |
 | 2026-12-22 | TTRAK | Tacirler Yatırım (B) | 495.0 | TUT | ASAGI (530.0 → -6.6%) | ✅ (toplayıcı) |
@@ -71,14 +82,18 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | 2026-12-21 | LOGO | KuveytTürk Yatırım (-) | 196.0 | AL | ASAGI (210.0 → -6.7%) | ✅ (toplayıcı) |
 | 2026-12-21 | HTTBT | KuveytTürk Yatırım (-) | 48.0 | AL | ASAGI (60.0 → -20.0%) | ✅ (toplayıcı) |
 | 2026-12-21 | EBEBK | KuveytTürk Yatırım (-) | 108.0 | AL | YUKARI (105.0 → 2.9%) | ✅ (toplayıcı) |
-| 2026-12-21 | MAVI | KuveytTürk Yatırım (-) | 51.0 | AL | ASAGI (52.0 → -1.9%) | ✅ (toplayıcı) |
-| 2026-12-21 | KOTON | KuveytTürk Yatırım (-) | 14.0 | AL | ASAGI (16.0 → -12.5%) | ✅ (toplayıcı) |
-| 2026-12-21 | RGYAS | Ahlatcı Yatırım (-) | 312.68 | AL | YENI_KAYIT | ✅ (toplayıcı) |
-| 2026-12-21 | AKGRT | Gedik Yatırım (B) | 5.3 | Endeks Üstü Getiri | ASAGI (9.1 → -41.8%) ⚠ buyuk fark: pay/hak duzeltmesi ya da eski kayit olabilir, teyitsiz | ✅ (toplayıcı) |
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
-- (yok)
+- 2026-12-28 [Market Update – Küba Neden Hedefte?](https://arastirma.isyatirim.com.tr/2026/12/28/market-update-kuba-neden-hedefte/) (diger)
+- 2026-12-28 [FX Teknik Analiz Raporu 28/12/2026](https://arastirma.isyatirim.com.tr/2026/12/28/fx-teknik-analiz-raporu-28-12-2026/) (diger)
+- 2026-12-28 [ELÜS Günlük Bülteni 28/12/2026](https://arastirma.isyatirim.com.tr/2026/12/28/elus-gunluk-bulteni-28-12-2026/) (diger)
+- 2026-12-28 [Piyasalarda Bugün 28/12/2026](https://arastirma.isyatirim.com.tr/2026/12/28/piyasalarda-bugun-28-12-2026/) (diger)
+- 2026-12-28 [Sermaye Artırımları/Azaltımları ve Temettü Ödemeleri 28/12/2026](https://arastirma.isyatirim.com.tr/2026/12/28/sermaye-artirimlari-azaltimlari-ve-temettu-odemeleri-28-12-2026/) (diger)
+- 2026-12-28 [Pay Geri Alımları 28/12/2026](https://arastirma.isyatirim.com.tr/2026/12/28/pay-geri-alimlari-28-12-2026/) (diger)
+- 2026-12-28 [Günlük Yabancı Oranları 28/12/2026](https://arastirma.isyatirim.com.tr/2026/12/28/gunluk-yabanci-oranlari-28-12-2026/) (diger)
+- 2026-12-28 [Teknik Bülten 28/12/2026](https://arastirma.isyatirim.com.tr/2026/12/28/teknik-bulten-28-12-2026/) (diger)
+- 2026-12-28 [Günlük Açığa Satış Bilgileri 28/12/2026](https://arastirma.isyatirim.com.tr/2026/12/28/gunluk-aciga-satis-bilgileri-28-12-2026/) (diger)
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
