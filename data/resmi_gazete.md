@@ -1,6 +1,10 @@
 # Resmi Gazete - piyasa ile ilgili basliklar (son 7 gun; salt veri, tavsiye degildir)
 
-Uretim 2026-12-28T17:57 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+Uretim 2026-12-28T21:44 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+
+## 2026-12-29 - sayi 33475 (11 baslik, 1 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261229.htm)
+- [–– 2027 Yılı Arabuluculuk Asgari Ücret Tarifesi](https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-4.htm) — Adalet Bakanlığından
+  - Yururluk: MADDE 8- (1) Bu Tarife 1/1/2027 tarihinde yürürlüğe girer.
 
 ## 2026-12-28 - sayi 33474 (10 baslik, 1 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261228.htm)
 - [– T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri](http://www.resmigazete.gov.tr/main.aspx?home=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228.htm&main=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228-5.htm)
@@ -78,8 +82,5 @@ Uretim 2026-12-28T17:57 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil
   - (3) Sermayesinin %50’sinden fazlası doğrudan veya dolaylı olarak kamuya ait olan, kamu kontrolünde olan veya Sayıştayca denetlenen ikinci fıkra kapsamı dışındaki diğer i…
   - …üncü fıkrası ile 18/4/2001 tarihli ve 4646 sayılı Doğal Gaz Piyasası Kanununun ek 1 inci maddesi kapsamında kurulanlar hariç olmak üzere sermayesinin %50’sinden fazlası kamu iktisadi teşebbüsüne ait olan işletme veya işletmeler topluluğundan oluşan anonim şirketleri, b) Bakanlık:
   - MADDE 7- (1) 1/1/2027 tarihinden sonra sözleşmeli personel pozisyonlarına atanan personel, işe başlama tarihinden itibaren 3 yıl geçmedikçe halen görev yaptıkları kuruluşlara ve diğer kamu kurum ve kuruluşlarına atanamazlar.
-
-## 2026-12-22 - sayi 33468 (7 baslik, 0 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261222.htm)
-- (ilgili baslik yok)
 
 Gozlem amaclidir, tavsiye degildir.

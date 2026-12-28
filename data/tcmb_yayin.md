@@ -21,8 +21,6 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 - 2026-12-23 10:00 [Veriler] [Hanehalkı Beklenti Anketi (Aralık 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/egilim+anketleri/hanehalki+beklenti+anketi)
 - 2026-12-22 14:30 [Veriler] [Finansal Kesim Dışındaki Firmaların Döviz Varlık ve Yükümlülükleri (Ekim 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/parasal+ve+finansal+istatistikler/finansal+kesim+disindaki+firmalarin+doviz+varlik+ve+yukumlulukleri)
 - 2026-12-22 10:00 [Veriler] [Finansal Hizmetler İstatistikleri ve Finansal Hizmetler Güven Endeksi (Aralık 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/egilim+anketleri/finansal+hizmetler+istatistikleri+ve+finansal+hizmetler+guven+endeksi)
-- 2026-12-21 10:00 [Veriler] [İmalat Sanayi Kapasite Kullanım Oranı (Aralık 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/reel+sektor+istatistikleri/imalat+sanayi+kapasite+kullanim+orani)
-- 2026-12-21 10:00 [Veriler] [İktisadi Yönelim İstatistikleri ve Reel Kesim Güven Endeksi (Aralık 2026)](http://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/istatistikler/egilim+anketleri/iktisadi+yonelim+istatistikleri+ve+reel+kesim+guven+endeksi)
 
 ## Basın duyuruları ve PPK: birincil metinden alanlar (data/tcmb_duyuru.json, data/tcmb_ppk.json)
 
