@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-28 13:45
+# Kurum taramasi - 2026-12-28 15:46
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -7,7 +7,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | Kaynak | Durum | En son kayit | Son 7 gun |
 |---|---|---|---|
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-22 | 1 |
-| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-25 | 3 |
+| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-28 | 4 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 0 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-25 | 2 |
 | KAP arsivi | **BAYAT_YA_DA_YOK** | - | 0 kurum bildirimi |
@@ -19,6 +19,9 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## takasbank (son 7 gun)
 
+- 2026-12-28 [Takasbank Para Piyasası (TPP) Üyelik Aidatı, İşlem Düzeltme Ücreti ve Temerrüt Üst Sınırında Yapı...](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2189-13015876-b942-4cbb-b800-bb27c7140a3e.pdf)
+  - PDF konu: Takasbank Para Piyasası (TPP) Üyelik Aidatı, İşlem Düzeltme Ücreti ve Temerrüt Üst Sınırında Yapılacak Değişiklikler Hk.
+  - PDF yururluk: Ücret/Oran (Eski) Ücret/Oran (Yeni) Üyelik Aidatı 6,354 TL + BSMV 8,122 TL + BSMV İşlem Düzeltme Ücreti (Takasbank Para Piyasası'nda gerçekleşen işlemlerin müşteri tipinin düzeltilmesi halinde alınan ücret) Düzeltilen iş
 - 2026-12-25 [26 Aralık 2026 Planlı Çalışması Hk.](https://www.takasbank.com.tr/tr/duyurular/duyuru-detay/26-aralik-2026-planli-calismasi-hk)
 - 2026-12-24 [TÜRİB Elektronik Ürün Senedi Piyasası Ücret Tarife Değişikliği](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2188-815073b2-7b6a-448b-910f-787417429e50.pdf)
   - PDF konu: TÜRİB Elektronik Ürün Senedi Piyasası Ücret Tarife Değişikliği İlgili :
