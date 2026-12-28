@@ -1,12 +1,12 @@
-# BIST100 tarama - 2026-12-21 16:19
+# BIST100 tarama - 2026-12-28 17:37
 
-Deger taramasi: 2026-12-21T13:18:31.286808+00:00 | H6 siralamasi: 2026-10-30T07:21:42.062288+00:00
+Deger taramasi: 2026-12-28T14:36:53.020871+00:00 | H6 siralamasi: 2026-10-30T07:21:42.062288+00:00
 
 Salt olcum, tavsiye degildir. K1 = bilanco surprizi ust %20 + tahmini degerin altinda (orta guven). Kanit AYLIK ufukta (H6 F5). Kisa vade (10 gun) icin yalniz H10c listesi var (asagida). Deger tek basina OOS'ta ise yaramadi (H6 F3). Kurum kumesi/MKK listesinde yer almak sirket hakkinda hukum degildir.
 
 ## H10c - Yabanci payi kesintisiz artan 5 hisse (10 islem gunu ufku; GECTI, golge izlemesi yok)
 
-Rapor: 2026-12-21 ([Is Yatirim](https://arastirma.isyatirim.com.tr/2026/12/21/gunluk-yabanci-oranlari-21-12-2026/)). GMTAS (10 gun), GLYHO (10 gun), AYGAZ (7 gun), TTRAK (7 gun), BURCE (7 gun)
+Rapor: 2026-12-28 ([Is Yatirim](https://arastirma.isyatirim.com.tr/2026/12/28/gunluk-yabanci-oranlari-28-12-2026/)). GMTAS (10 gun), GLYHO (10 gun), FENER (9 gun), BRSAN (8 gun), ARMGD (7 gun)
 
 Gecmiste 10 gunde BIST100 EW'yi ort. +%1,22 gecti (t 3,38, OOS +%1,05). Plasebo da guclu (t 4,04): etki rapor anindan cok hissenin kalici ozelligi olabilir. Maliyet dusulmemis.
 
@@ -14,20 +14,20 @@ Gecmiste 10 gunde BIST100 EW'yi ort. +%1,22 gecti (t 3,38, OOS +%1,05). Plasebo 
 
 | Hisse | Sektor | F5 | Bilesik | Fiyat | Tahmini deger | Potansiyel % | Yontem dagilimi % | Analist ort % (n) | Bilanco | Etiket |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TOASO | Otomotiv | 0.85 | 0.644 | 291.25 | 355.75 | 22.1 | 8.0 | 48.4 (12) | 2026/09 | devre_kesici_10g=1 |
-| KRDMD | Metal | 0.89 | 0.679 | 35.5 | 52.21 | 47.1 | 13.9 | 47.9 (6) | 2026/09 | - |
-| TCKRC | Metal | 0.97 | 0.64 | 110.8 | 180.57 | 63.0 | 69.4 | - (0) | 2026/09 | devre_kesici_10g=1 |
-| GWIND | Enerji | 0.88 | 0.675 | 17.7 | 41.68 | 135.5 | 70.1 | 101.3 (3) | 2026/09 | devre_kesici_10g=2 |
-| GUBRF | Kimya | 0.82 | 0.564 | 272.0 | 480.47 | 76.6 | 94.1 | - (0) | 2026/09 | - |
+| TOASO | Otomotiv | 0.85 | 0.644 | 287.5 | 355.5 | 23.7 | 7.4 | 49.3 (12) | 2026/09 | devre_kesici_10g=1 |
+| KRDMD | Metal | 0.89 | 0.679 | 31.58 | 52.63 | 66.7 | 16.4 | 60.5 (6) | 2026/09 | - |
+| TCKRC | Metal | 0.97 | 0.64 | 106.6 | 179.83 | 68.7 | 72.4 | - (0) | 2026/09 | devre_kesici_10g=1 |
+| GWIND | Enerji | 0.88 | 0.675 | 16.2 | 41.55 | 156.5 | 77.5 | 119.9 (3) | 2026/09 | devre_kesici_10g=2 |
+| GUBRF | Kimya | 0.82 | 0.564 | 258.5 | 482.81 | 86.8 | 99.8 | - (0) | 2026/09 | - |
 
 ## K2 - Bilesik skor ust dilim + tahmini degerin altinda (orta guven)
 
 | Hisse | Sektor | F5 | Bilesik | Fiyat | Tahmini deger | Potansiyel % | Yontem dagilimi % | Analist ort % (n) | Bilanco | Etiket |
 |---|---|---|---|---|---|---|---|---|---|---|
-| AKBNK | Banka | 0.68 | 0.682 | 59.0 | 85.27 | 44.5 | 65.1 | 48.4 (14) | 2026/09 | - |
-| YKBNK | Banka | 0.69 | 0.657 | 31.64 | 44.52 | 40.7 | 59.1 | 43.9 (14) | 2026/09 | - |
-| GARAN | Banka | 0.57 | 0.692 | 142.2 | 190.47 | 33.9 | 85.6 | 29.1 (15) | 2026/09 | kurum_kumesi=1 |
-| AKSA | Kimya | 0.79 | 0.65 | 9.97 | 12.38 | 24.2 | 36.3 | 56.0 (3) | 2026/09 | - |
+| AKBNK | Banka | 0.68 | 0.682 | 58.15 | 85.61 | 47.2 | 65.8 | 50.5 (14) | 2026/09 | - |
+| GARAN | Banka | 0.57 | 0.692 | 138.4 | 189.32 | 36.8 | 86.9 | 32.6 (15) | 2026/09 | - |
+| YKBNK | Banka | 0.69 | 0.657 | 33.16 | 44.58 | 34.4 | 55.7 | 39.2 (14) | 2026/09 | - |
+| AKSA | Kimya | 0.79 | 0.65 | 9.87 | 12.21 | 23.7 | 37.0 | 54.2 (3) | 2026/09 | - |
 
 ## K3 - Bilanco surprizi ust %20 ama degerlenemeyen (deger yorumu yok)
 
