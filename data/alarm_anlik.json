@@ -1,7 +1,7 @@
 {
  "gun": "2026-12-28",
- "son_bar": "2026-12-28 14:45:00+03:00",
- "fiyat_guncelleme_utc": "2026-12-28T12:05:33.851439Z",
+ "son_bar": "2026-12-28 15:15:00+03:00",
+ "fiyat_guncelleme_utc": "2026-12-28T12:35:33.556882Z",
  "alarmlar": [
   {
    "saat_tr": "14:45",
@@ -22,8 +22,8 @@
    "tip": "risk",
    "alarm_fiyat": 30.88,
    "alarmda_gun_ici_pct": -1.09,
-   "son": 31.0,
-   "alarmdan_pct": 0.39
+   "son": 30.84,
+   "alarmdan_pct": -0.13
   },
   {
    "saat_tr": "15:00",
@@ -33,8 +33,8 @@
    "tip": "risk",
    "alarm_fiyat": 14.84,
    "alarmda_gun_ici_pct": 0.13,
-   "son": 14.87,
-   "alarmdan_pct": 0.2
+   "son": 14.84,
+   "alarmdan_pct": 0.0
   },
   {
    "saat_tr": "15:00",
@@ -44,8 +44,19 @@
    "tip": "risk",
    "alarm_fiyat": 58.05,
    "alarmda_gun_ici_pct": 2.11,
-   "son": 58.2,
-   "alarmdan_pct": 0.26
+   "son": 57.9,
+   "alarmdan_pct": -0.26
+  },
+  {
+   "saat_tr": "15:30",
+   "kod": "ENJSA",
+   "sinyal": "P2_ADAY",
+   "karar": "ADAY AL",
+   "tip": "giris",
+   "alarm_fiyat": 105.5,
+   "alarmda_gun_ici_pct": 0.76,
+   "son": 105.4,
+   "alarmdan_pct": -0.09
   }
  ],
  "adaylar": [
@@ -53,25 +64,25 @@
    "kod": "THYAO",
    "durum": "IZLE",
    "aday_gunu": "2026-12-25",
-   "gun_ici_pct": -0.89
+   "gun_ici_pct": -1.11
   },
   {
    "kod": "GLYHO",
    "durum": "IZLE",
    "aday_gunu": "2026-12-25",
-   "gun_ici_pct": -1.77
+   "gun_ici_pct": -2.28
   },
   {
    "kod": "BIMAS",
    "durum": "IZLE",
    "aday_gunu": "2026-12-25",
-   "gun_ici_pct": -0.57
+   "gun_ici_pct": -0.95
   },
   {
    "kod": "TUPRS",
    "durum": "IZLE",
    "aday_gunu": "2026-12-25",
-   "gun_ici_pct": 2.24
+   "gun_ici_pct": 2.1
   }
  ],
  "onceki_kapanis_gunu": "2026-12-25"
