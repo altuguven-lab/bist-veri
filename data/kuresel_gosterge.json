@@ -43,9 +43,9 @@
     "ozet_ortalama_yuzde": -0.8
   },
   "avrupa": {
-    "guncelleme_zamani_utc": "2026-12-24T15:40:20.037679+00:00",
+    "guncelleme_zamani_utc": "2026-12-28T09:21:31.787610+00:00",
     "seans_tarihleri": [
-      "2026-12-24"
+      "2026-12-28"
     ],
     "uyari": null,
     "endeksler": [
@@ -53,37 +53,34 @@
         "isim": "DAX",
         "kod": "^GDAXI",
         "bolge": "Almanya",
-        "seans_tarihi": "2026-12-23",
-        "hata": "bugun bar yok/yetersiz (0); son seans 23.12 - seans acilmamis olabilir"
+        "seans_tarihi": "2026-12-28",
+        "bar_sayisi": 14,
+        "son_bar_utc": "09:05",
+        "onceki_seans_tarihi": "2026-12-23",
+        "onceki_seans_son_bara_gore_yuzde": 0.28,
+        "degisim_yuzde": 0.02
       },
       {
         "isim": "CAC 40",
         "kod": "^FCHI",
         "bolge": "Fransa",
-        "seans_tarihi": "2026-12-24",
-        "bar_sayisi": 90,
-        "son_bar_utc": "15:25",
-        "onceki_seans_tarihi": "2026-12-23",
-        "onceki_seans_son_bara_gore_yuzde": 0.34,
-        "degisim_yuzde": 0.13
+        "seans_tarihi": "2026-12-28",
+        "bar_sayisi": 14,
+        "son_bar_utc": "09:05",
+        "onceki_seans_tarihi": "2026-12-24",
+        "onceki_seans_son_bara_gore_yuzde": 0.17,
+        "degisim_yuzde": 0.1
       },
       {
         "isim": "FTSE 100",
         "kod": "^FTSE",
         "bolge": "Ingiltere",
         "seans_tarihi": "2026-12-24",
-        "bar_sayisi": 54,
-        "son_bar_utc": "12:25",
-        "onceki_seans_tarihi": "2026-12-23",
-        "onceki_seans_son_bara_gore_yuzde": 0.37,
-        "degisim_yuzde": 0.05
+        "hata": "bugun bar yok/yetersiz (0); son seans 24.12 - seans acilmamis olabilir"
       }
     ],
     "ozet_yon": "NOTR",
-    "ozet_ortalama_yuzde": 0.09,
-    "onceki_gun": true,
-    "son_deneme_utc": "2026-12-25T15:41:27.411155+00:00",
-    "son_deneme_notu": "bu denemede hicbir endeks okunamadi (seans yok/veri yok); onceki basarili okuma korundu"
+    "ozet_ortalama_yuzde": 0.06
   },
   "amerika": {
     "guncelleme_zamani_utc": "2026-12-24T19:38:52.542428+00:00",
