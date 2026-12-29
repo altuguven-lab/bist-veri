@@ -1,8 +1,8 @@
 # KAP ikincil baslik takibi (ikincil - KAP'tan teyit edilmeli; tavsiye degildir)
 
-Uretim 2026-12-29 09:43 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 32.
+Uretim 2026-12-29 13:56 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 22.
 
-**Tazelik: TAZE** — en yeni baslik 2026-12-29T12:05 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
+**Tazelik: TAZE** — en yeni baslik 2026-12-29T16:50 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
 
 | Kaynak | robots | Sayfa | Baslik | En yeni | Tazelik |
 |---|---|---|---|---|---|
@@ -10,8 +10,8 @@ Uretim 2026-12-29 09:43 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni 
 | Google Haberler - KAP bildirimi | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
 | Google Haberler - KAP özel durum | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
 | CNN Türk Finans KAP haberleri | IZINLI | OK | 18 | - | TARIH_YOK |
-| Borsatek KAP haberleri | IZINLI | OK | 116 | 2026-12-29T12:05 | TAZE |
-| Rota Borsa sirket haberleri | IZINLI | OK | 16 | 2026-12-29T11:40 | TAZE |
+| Borsatek KAP haberleri | IZINLI | OK | 136 | 2026-12-29T16:50 | TAZE |
+| Rota Borsa sirket haberleri | IZINLI | OK | 18 | 2026-12-29T15:57 | TAZE |
 
 Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP haberleri); json'da 'taze': false.
 
@@ -27,12 +27,16 @@ Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP habe
 | TUPRS (aday IZLE) | ● | TUPRS | 2026-12-28T18:17 | Rota Borsa sirket haberleri | [Tüpraş (TUPRS) kredi derecelendirme notu açıklandı](https://rotaborsa.com/tupras-tuprs-kredi-derecelendirme-notu-aciklandi-4/) |
 | ASELS (takip seti) | ● | ASELS | 2026-12-28T09:03 | Rota Borsa sirket haberleri | [Aselsan (ASELS) yeni sözleşmeleri duyurdu](https://rotaborsa.com/aselsan-asels-yeni-sozlesmeleri-duyurdu-4/) |
 | ASELS (takip seti) | ● | ASELS | 2026-12-28T09:00 | Borsatek KAP haberleri | [Aselsan, TUSAŞ ile 549 milyon dolarlık sözleşme imzaladı](https://www.borsatek.com/asels-tusas-sozlesme/) |
+| AEFES (takip seti) |  | AEFES | 2026-12-29T15:57 | Rota Borsa sirket haberleri | [Anadolu Efes (AEFES) bilanço yorumu](https://rotaborsa.com/anadolu-efes-aefes-bilanco-yorumu-2/) |
 | KTLEV (fon krizi) |  | KTLEV | 2026-12-28T22:17 | Rota Borsa sirket haberleri | [Katılımevim’de (KTLEV) Genel Müdür değişimi](https://rotaborsa.com/katilimevimde-ktlev-genel-mudur-degisimi/) |
 | KTLEV (fon krizi) |  | KTLEV | 2026-12-28T22:12 | Borsatek KAP haberleri | [Katılımevim’de yönetim kurulu altı üyeyle oluşturuldu](https://www.borsatek.com/ktlev-yonetim-kurulu-secimi/) |
 | TUPRS (aday IZLE) |  | TUPRS | 2026-12-28T22:06 | Rota Borsa sirket haberleri | [Tüpraş (TUPRS) hisselerinde OYAK Yatırım üzerinden yüklü alım](https://rotaborsa.com/tupras-tuprs-hisselerinde-oyak-yatirim-uzerinden-yuklu-alim-2/) |
 | TUPRS (aday IZLE) |  | TUPRS | 2026-12-28T18:50 | Rota Borsa sirket haberleri | [Tüpraş (TUPRS) İzmit Rafinerisi fuel oil dönüşüm tesisi 45 gün duracak](https://rotaborsa.com/tupras-tuprs-izmit-rafinerisi-fuel-oil-donusum-tesisi-45-gun-duracak/) |
 | TOASO (aday ARASTIR) |  | TOASO | 2026-12-28T18:33 | Borsatek KAP haberleri | [Tofaş, Bursa fabrikasında yıl sonu envanteri için üretime ara verecek](https://www.borsatek.com/toaso-uretim-durdurma-yilsonu/) |
 | OTKAR (takip seti) |  | OTKAR | 2026-12-28T18:22 | Borsatek KAP haberleri | [Otokar, Koç Holding’e 4,8 milyon TL nominal değerli pay sattı](https://www.borsatek.com/otkar-koc-holding-pay-satisi/) |
+| - | ● | FONET | 2026-12-29T15:46 | Borsatek KAP haberleri | [Fonet Bilgi, Kartal Koşuyolu Hastanesi ile 54,8 milyon TL sözleşme imzaladı](https://www.borsatek.com/fonet-hastane-hbys-sozlesmesi/) |
+| - | ● | ULAS | 2026-12-29T14:26 | Borsatek KAP haberleri | [Ulaşlar Turizm sermaye artırımı fonlarının kullanım alanları revize edildi](https://www.borsatek.com/ulas-sermaye-artirimi-fon-kullanim/) |
+| - | ● | METEN | 2026-12-29T14:25 | Borsatek KAP haberleri | [Metgün Enerji, Sivas RES projesi için sözleşmeyi imzaladı](https://www.borsatek.com/meten-sivas-res-sozlesme/) |
 | - | ● | ECOGR | 2026-12-29T10:54 | Borsatek KAP haberleri | [Ecogreen Enerji’nin bağlı ortaklığı Elazığ GES sözleşmesini imzaladı](https://www.borsatek.com/ecogr-elazig-ges-sozlesme-imzalandi/) |
 | - | ● | ECOGR | 2026-12-29T10:53 | Borsatek KAP haberleri | [Ecogreen Enerji, Kütahya RES projesinin sözleşmesini imzaladı](https://www.borsatek.com/ecogr-kutahya-res-sozlesmesi/) |
 | - | ● | ARDYZ | 2026-12-29T09:10 | Borsatek KAP haberleri | [ARD Grup Bilişim’den 1,35 milyar TL’lik iletişim altyapı sözleşmesi](https://www.borsatek.com/ardyz-iletisim-altyapi-sozlesmesi/) |
@@ -73,14 +77,10 @@ Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP habe
 | - | ● | ALBRK | 2026-12-28T15:09 | Borsatek KAP haberleri | [Albaraka Türk’ün esas sözleşme değişikliğine SPK onayı geldi](https://www.borsatek.com/albrk-esas-sozlesme-degisikligi-spk-onay/) |
 | - | ● | CWENE | 2026-12-28T14:42 | Borsatek KAP haberleri | [CW Enerji, 2027 için 520 milyon TL’lik ürün satış sözleşmesi imzaladı](https://www.borsatek.com/cwene-2027-urun-satis-sozlesmesi/) |
 | - | ● | FORMT | 2026-12-28T13:57 | Borsatek KAP haberleri | [Formet Metal, Proline Sandalye’nin kalan %48 hissesini 270 milyon TL’ye satın aldı](https://www.borsatek.com/formt-proline-hisse-satin-alma/) |
-| - | ● | CWENE | 2026-12-28T13:15 | Borsatek KAP haberleri | [CW Enerji, 2027 için 962,5 milyon TL’lik ürün satışı sözleşmesi imzaladı](https://www.borsatek.com/cwene-2027-urun-satisi-sozlesmesi/) |
-| - | ● | AKSEN | 2026-12-28T09:33 | Borsatek KAP haberleri | [Aksa Enerji, 865 MW’lik doğalgaz santralinin varlıklarını satın alıyor](https://www.borsatek.com/aksen-865-mw-doalgaz-santrali-varlik-satini/) |
-| - | ● | ARDYZ | 2026-12-28T09:18 | Borsatek KAP haberleri | [Ard Grup Bilişim’den 249,8 milyon TL’lik yazılım ve donanım tedarik sözleşmesi](https://www.borsatek.com/ardyz-yazilim-donanim-sozlesmesi/) |
-| - | ● | ENDAE | 2026-12-28T09:07 | Borsatek KAP haberleri | [Enda Enerji pay geri alım programı kapsamında 398.124 pay satın aldı](https://www.borsatek.com/endae-pay-geri-alim-398124/) |
 
 ## Hak kullanimi gunleri (temettu, bedelsiz) - Yahoo, ikincil
 
-Uretim 2026-12-29T09:43 UTC; 112/112 hisse okundu (OK). Gecmiste KAP gunlerinin %96.4 kadarini yakaladi. Bedelli artirim cogu zaman gorunmez. O gun hissedeki dusus ve cikis alarmi 'fiyat duzeltmesi kaynakli olabilir' notuyla okunur.
+Uretim 2026-12-29T13:55 UTC; 112/112 hisse okundu (OK). Gecmiste KAP gunlerinin %96.4 kadarini yakaladi. Bedelli artirim cogu zaman gorunmez. O gun hissedeki dusus ve cikis alarmi 'fiyat duzeltmesi kaynakli olabilir' notuyla okunur.
 
 - Yaklasan: 2027-01-06 ENKAI (takip seti)
 - Son 7 gun: 2026-12-25 GWIND temettu 0.7407 TL/pay
