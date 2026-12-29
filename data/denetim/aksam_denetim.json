@@ -1,9 +1,9 @@
 {
- "uretim_utc": "2026-12-29T16:57:23.365100+00:00",
- "uretim_tr": "2026-12-29 19:57",
+ "uretim_utc": "2026-12-29T22:28:59.358286+00:00",
+ "uretim_tr": "2026-12-30 01:28",
  "denetlenen_gun": "2026-12-29",
  "not": "Yalniz okur. Salt veri, tavsiye degildir.",
- "calisma_sayisi": 174,
+ "calisma_sayisi": 192,
  "cf_slotlari": [
   {
    "slot_utc": "05:00",
@@ -553,8 +553,8 @@
     "Aksam Denetimi"
    ],
    "baslangic_tr": "19:57",
-   "sonuc": "in_progress",
-   "durum": "CALISIYOR",
+   "sonuc": "success",
+   "durum": "OK",
    "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/52569181645"
   },
   {
@@ -564,7 +564,10 @@
    "workflow": [
     "H5 Alarm Filtresi"
    ],
-   "durum": "BEKLIYOR"
+   "baslangic_tr": "20:11",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/52571793590"
   },
   {
    "slot_utc": "17:30",
@@ -573,7 +576,10 @@
    "workflow": [
     "Konsensus Topla"
    ],
-   "durum": "BEKLIYOR"
+   "baslangic_tr": "20:31",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/52575492516"
   },
   {
    "slot_utc": "17:36",
@@ -582,13 +588,14 @@
    "workflow": [
     "Aday tablosu"
    ],
-   "durum": "BEKLIYOR"
+   "baslangic_tr": "20:37",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/52576603984"
   }
  ],
  "cf_ozet": {
-  "BEKLIYOR": 3,
-  "CALISIYOR": 1,
-  "OK": 45
+  "OK": 49
  },
  "basarisiz": [
   {
@@ -603,7 +610,7 @@
   "Aday tablosu (schedule)": 1,
   "Aksam Denetimi (schedule)": 2,
   "Alarm Karnesi (schedule)": 1,
-  "Arastirma Akisi (schedule)": 2,
+  "Arastirma Akisi (schedule)": 3,
   "Açığa Satış Topla (schedule)": 2,
   "BIST Resmi Veri (schedule)": 1,
   "BIST Veri Guncelleme (schedule)": 1,
@@ -615,20 +622,20 @@
   "H4 Golge Izleme (schedule)": 1,
   "H5 Alarm Filtresi (schedule)": 1,
   "H6 Golge Izleme (schedule)": 1,
-  "Haber Akisi Guncelle (schedule)": 2,
+  "Haber Akisi Guncelle (schedule)": 3,
   "IP8 gunluk sinyal arsivi (schedule)": 1,
   "KAP Bildirim Guncelle (schedule)": 1,
   "KAP Finansal Rapor Tarihleri (schedule)": 1,
   "KAP PDF Ozet (schedule)": 1,
-  "KAP ikincil (schedule)": 2,
+  "KAP ikincil (schedule)": 3,
   "Konsensus Topla (schedule)": 1,
   "Kopru Nabiz (schedule)": 1,
   "Kopru Sessizlik Izleyici (schedule)": 3,
   "Kopru oz testi (schedule)": 1,
-  "Kuresel Gosterge (schedule)": 3,
+  "Kuresel Gosterge (schedule)": 4,
   "Kurum Taramasi (schedule)": 3,
-  "Makro Akim Reel (schedule)": 1,
-  "Makro Guncel Durum (workflow_run)": 5,
+  "Makro Akim Reel (schedule)": 2,
+  "Makro Guncel Durum (workflow_run)": 6,
   "Paket83 Olcum (schedule)": 1,
   "Paket83 Olcum (workflow_run)": 2,
   "Risk ve Saglik Paketi (schedule)": 1,
@@ -637,8 +644,9 @@
   "Seans Kapanisi Paketi (schedule)": 1,
   "Senaryo Esik Kontrolu (schedule)": 1,
   "TCMB EVDS Veri (schedule)": 1,
-  "TCMB EVDS Veri (workflow_run)": 3,
-  "TCMB Yayin Takibi (schedule)": 3,
+  "TCMB EVDS Veri (workflow_run)": 4,
+  "TCMB Yayin Takibi (schedule)": 4,
+  "TV Arsiv Birlestir (schedule)": 1,
   "VIOP Hisse Vadeli Özet (schedule)": 2,
   "Veri Arsivi Gunluk (schedule)": 1,
   "Veri Arsivi Haber (schedule)": 4,
@@ -651,7 +659,7 @@
   "cloudflare_tv_sinyal": 34,
   "cloudflare_kayit": 218,
   "piyasa_gunluk_cf": 1,
-  "toplam_commit": 232
+  "toplam_commit": 250
  },
  "gunluk_ozet_kapsama": {
   "durum": "TAM",
@@ -714,8 +722,16 @@
     "dosya": "data/kap_pdf_ozet.json",
     "ad": "KAP PDF ozetleri",
     "uretim_tr": "2026-12-17 12:57",
-    "yas_saat": 295.0,
+    "yas_saat": 300.5,
     "izin_saat": 122,
+    "durum": "BAYAT"
+   },
+   {
+    "dosya": "data/takvim.json",
+    "ad": "Takvim (takvim.json)",
+    "uretim_tr": "2026-12-21 00:00",
+    "yas_saat": 217.5,
+    "izin_saat": 216,
     "durum": "BAYAT"
    }
   ],
@@ -735,11 +751,19 @@
    },
    {
     "kaynak": "kurum_taramasi/kontrol_edilemeyen",
+    "neden": "takvim: 2026-12-31 Stopaj kurallarinin bitisi (Resmi Gazete karari bekleniyor) - birincil kaynakla teyit edilmedi"
+   },
+   {
+    "kaynak": "kurum_taramasi/kontrol_edilemeyen",
     "neden": "takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)"
    },
    {
     "kaynak": "arastirma/haber",
     "neden": "ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi"
+   },
+   {
+    "kaynak": "arastirma/kurum_yayin_sayfalari",
+    "neden": "BOS"
    },
    {
     "kaynak": "arastirma/kuresel_gorunum",
