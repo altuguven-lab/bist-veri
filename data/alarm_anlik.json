@@ -1,122 +1,57 @@
 {
- "gun": "2026-12-28",
- "son_bar": "2026-12-28 17:45:00+03:00",
- "fiyat_guncelleme_utc": "2026-12-28T17:33:16.510004Z",
- "alarmlar": [
-  {
-   "saat_tr": "14:45",
-   "kod": "HALKB",
-   "sinyal": "IC_STOP",
-   "karar": "AL",
-   "tip": "risk",
-   "alarm_fiyat": 39.22,
-   "alarmda_gun_ici_pct": 0.82,
-   "son": 39.26,
-   "alarmdan_pct": 0.1
-  },
-  {
-   "saat_tr": "15:00",
-   "kod": "EREGL",
-   "sinyal": "IC_STOP",
-   "karar": "PAS GEC",
-   "tip": "risk",
-   "alarm_fiyat": 30.88,
-   "alarmda_gun_ici_pct": -1.09,
-   "son": 30.92,
-   "alarmdan_pct": 0.13
-  },
-  {
-   "saat_tr": "15:00",
-   "kod": "PETKM",
-   "sinyal": "IC_STOP",
-   "karar": "PAS GEC",
-   "tip": "risk",
-   "alarm_fiyat": 14.84,
-   "alarmda_gun_ici_pct": 0.13,
-   "son": 14.69,
-   "alarmdan_pct": -1.01
-  },
-  {
-   "saat_tr": "15:00",
-   "kod": "ULKER",
-   "sinyal": "IC_STOP",
-   "karar": "PAS GEC",
-   "tip": "risk",
-   "alarm_fiyat": 58.05,
-   "alarmda_gun_ici_pct": 2.11,
-   "son": 57.15,
-   "alarmdan_pct": -1.55
-  },
-  {
-   "saat_tr": "15:30",
-   "kod": "ENJSA",
-   "sinyal": "P2_ADAY",
-   "karar": "ADAY AL",
-   "tip": "giris",
-   "alarm_fiyat": 105.5,
-   "alarmda_gun_ici_pct": 0.76,
-   "son": 104.5,
-   "alarmdan_pct": -0.95
-  },
-  {
-   "saat_tr": "16:15",
-   "kod": "ISCTR",
-   "sinyal": "IC_STOP",
-   "karar": "PAS GEC",
-   "tip": "risk",
-   "alarm_fiyat": 13.69,
-   "alarmda_gun_ici_pct": 0.66,
-   "son": 13.59,
-   "alarmdan_pct": -0.73
-  },
-  {
-   "saat_tr": "16:45",
-   "kod": "YKBNK",
-   "sinyal": "IC_STOP",
-   "karar": "ADAY AL",
-   "tip": "risk",
-   "alarm_fiyat": 33.14,
-   "alarmda_gun_ici_pct": 0.42,
-   "son": 33.18,
-   "alarmdan_pct": 0.12
-  },
-  {
-   "saat_tr": "17:00",
-   "kod": "TUPRS",
-   "sinyal": "IC_STOP",
-   "karar": "PAS GEC",
-   "tip": "risk",
-   "alarm_fiyat": 351.25,
-   "alarmda_gun_ici_pct": 1.74,
-   "son": 350.75,
-   "alarmdan_pct": -0.14
-  }
- ],
+ "gun": "2026-12-29",
+ "son_bar": null,
+ "fiyat_guncelleme_utc": "2026-12-29T07:05:43.753508Z",
+ "alarmlar": [],
  "adaylar": [
+  {
+   "kod": "DOHOL",
+   "durum": "ARASTIR",
+   "aday_gunu": "2026-12-28",
+   "gun_ici_pct": null
+  },
+  {
+   "kod": "TOASO",
+   "durum": "ARASTIR",
+   "aday_gunu": "2026-12-28",
+   "gun_ici_pct": null
+  },
+  {
+   "kod": "ANSGR",
+   "durum": "ARASTIR",
+   "aday_gunu": "2026-12-28",
+   "gun_ici_pct": null
+  },
+  {
+   "kod": "TUPRS",
+   "durum": "IZLE",
+   "aday_gunu": "2026-12-28",
+   "gun_ici_pct": null
+  },
   {
    "kod": "THYAO",
    "durum": "IZLE",
-   "aday_gunu": "2026-12-25",
-   "gun_ici_pct": -1.19
-  },
-  {
-   "kod": "GLYHO",
-   "durum": "IZLE",
-   "aday_gunu": "2026-12-25",
-   "gun_ici_pct": -3.1
+   "aday_gunu": "2026-12-28",
+   "gun_ici_pct": null
   },
   {
    "kod": "BIMAS",
    "durum": "IZLE",
-   "aday_gunu": "2026-12-25",
-   "gun_ici_pct": -0.89
+   "aday_gunu": "2026-12-28",
+   "gun_ici_pct": null
   },
   {
-   "kod": "TUPRS",
+   "kod": "GLYHO",
    "durum": "IZLE",
-   "aday_gunu": "2026-12-25",
-   "gun_ici_pct": 1.59
+   "aday_gunu": "2026-12-28",
+   "gun_ici_pct": null
+  },
+  {
+   "kod": "AYGAZ",
+   "durum": "IZLE",
+   "aday_gunu": "2026-12-28",
+   "gun_ici_pct": null
   }
  ],
- "onceki_kapanis_gunu": "2026-12-25"
+ "onceki_kapanis_gunu": "2026-12-28"
 }
