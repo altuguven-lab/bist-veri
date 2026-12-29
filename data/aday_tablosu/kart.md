@@ -3,7 +3,7 @@
 KANIT YOK: aday listesi dogrulanmadi. Kart, karar aninda bilinenleri ve islemin gercekte nasil gerceklesebilecegini gosterir; alim-satim onerisi degildir. Kayma ve tez iptal kurali VARSAYIMDIR (gozlenmedi/olculmedi).
 
 ## 2026-12-29 · THYAO (F+T+A; skor 3)
-- Karar: kesim 2026-12-29 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit - UTC) · veri kesimi 2026-12-29
+- Karar: kesim 2026-12-29 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit 2026-12-29T17:37 UTC) · veri kesimi 2026-12-29
 - RS20 8.33 (evrende 17/100) · sektor Ulastirma medyani 2.71 → fark 5.62
 - Likidite 20g ort. 8211.4 mn TL (yuksek) · gun ici aralik medyani %2.27 · kayma varsayimi tek yon %0.05
 - Karar fiyati (d kapanis) 336.0 · tez iptal seviyesi 309.5 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
@@ -11,15 +11,15 @@ KANIT YOK: aday listesi dogrulanmadi. Kart, karar aninda bilinenleri ve islemin 
 - Masa: d+1 acilis seansi (09:40-10:00 TR emir toplama) · durum d+1 verisi bekleniyor
 
 ## 2026-12-29 · ISCTR (F+A; skor 2)
-- Karar: kesim 2026-12-29 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit - UTC) · veri kesimi 2026-12-29
+- Karar: kesim 2026-12-29 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit 2026-12-29T17:37 UTC) · veri kesimi 2026-12-29
 - RS20 19.89 (evrende 5/100) · sektor Banka medyani 2.58 → fark 17.31
 - Likidite 20g ort. 6529.0 mn TL (yuksek) · gun ici aralik medyani %2.63 · kayma varsayimi tek yon %0.05
 - Karar fiyati (d kapanis) 13.9 · tez iptal seviyesi 11.01 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
-- KAP birincil ✅: son 5 gunde yok · ikincil ◐: 2026-12-29T18:26 Türkiye İş Bankası C grubu paylarında geri alım yapıyor; 2026-12-28T18:36 İş Bankası C Grubu paylarında geri alım yapıyor; 2026-12-29T18:44 Türkiye İş Bankası’ndan (ISCTR) geri alım açıklaması; 2026-12-28T18:38 Türkiye İş Bankası’ndan (ISCTR) dev geri alım
+- KAP birincil ✅: son 5 gunde yok · ikincil ◐: 2026-12-29T18:26 Türkiye İş Bankası C grubu paylarında geri alım yapıyor; 2026-12-28T18:36 İş Bankası C Grubu paylarında geri alım yapıyor; 2026-12-29T18:44 Türkiye İş Bankası’ndan (ISCTR) geri alım açıklaması
 - Masa: d+1 acilis seansi (09:40-10:00 TR emir toplama) · durum d+1 verisi bekleniyor
 
 ## 2026-12-29 · DOHOL (F+T; skor 2)
-- Karar: kesim 2026-12-29 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit - UTC) · veri kesimi 2026-12-29
+- Karar: kesim 2026-12-29 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit 2026-12-29T17:37 UTC) · veri kesimi 2026-12-29
 - RS20 24.95 (evrende 2/100) · sektor Holding ve Yatirim medyani -1.78 → fark 26.73
 - Likidite 20g ort. 347.8 mn TL (orta) · gun ici aralik medyani %2.84 · kayma varsayimi tek yon %0.1
 - Karar fiyati (d kapanis) 18.95 · tez iptal seviyesi 14.34 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
