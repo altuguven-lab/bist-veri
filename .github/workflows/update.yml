@@ -87,3 +87,24 @@ jobs:
           done
           echo "5 denemeden sonra push basarisiz"
           exit 1
+
+  # 29.12 (paket208): seansta 2 saat hicbir hisseden canli alarm gelmezse "saglik" etiketli kayit acar (GitHub e-postasi).
+  # Fiyat isinden bagimsiz; biri hata verirse digeri etkilenmez.
+  sessizlik:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install PyYAML==6.0.2
+      - name: Alarm sessizligi
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python saglik_kontrol.py sessizlik
