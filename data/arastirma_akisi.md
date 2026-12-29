@@ -85,6 +85,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-29 [İş Varant Raporu: İş Varant 29/12/2026](https://arastirma.isyatirim.com.tr/2026/12/29/is-varant-raporu-is-varant-29-12-2026/) (diger)
 - 2026-12-29 [FX Teknik Analiz Raporu 29/12/2026](https://arastirma.isyatirim.com.tr/2026/12/29/fx-teknik-analiz-raporu-29-12-2026/) (diger)
 - 2026-12-29 [ELÜS Günlük Bülteni 29/12/2026](https://arastirma.isyatirim.com.tr/2026/12/29/elus-gunluk-bulteni-29-12-2026/) (diger)
 - 2026-12-29 [Piyasalarda Bugün 29/12/2026](https://arastirma.isyatirim.com.tr/2026/12/29/piyasalarda-bugun-29-12-2026/) (diger)
