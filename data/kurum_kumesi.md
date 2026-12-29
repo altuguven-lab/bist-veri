@@ -1,8 +1,7 @@
 # Kurum kumesi dedektoru
 
-Uretim 2026-12-28T22:50 UTC, son 14 gun. Salt isaretleme; tavsiye degildir.
+Uretim 2026-12-29T00:45 UTC, son 14 gun. Salt isaretleme; tavsiye degildir.
 
 | Tarih | Kurum | Konu | Hisse | BIST100 | Neden | Ornek hisseler |
 |---|---|---|---|---|---|---|
 | 2026-12-15 | MERKEZİ KAYIT KURULUŞU A.Ş. | SPK İşlem Yasağı Nedeniyle Pay Duyurusu | 6 | 1 | KRITIK_KONU | DAPGM, DGNMO, EGEGY, KUYAS, RALYH, THYAO |
-| 2026-12-14 | MERKEZİ KAYIT KURULUŞU A.Ş. | Merkezi Kayıt Kuruluşu A.Ş. Duyurusu | 5 | 0 | NADIR (son 1 yilda gunlerin %0.0'inde) | BUCIM, KFILO, ONCSM, PSDTC, TRKFN |
