@@ -1,6 +1,6 @@
 # Resmi Gazete - piyasa ile ilgili basliklar (son 7 gun; salt veri, tavsiye degildir)
 
-Uretim 2026-12-29T15:52 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+Uretim 2026-12-29T19:17 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
 
 ## 2026-12-29 - sayi 33475 (11 baslik, 1 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261229.htm)
 - [–– 2027 Yılı Arabuluculuk Asgari Ücret Tarifesi](https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-4.htm) — Adalet Bakanlığından
