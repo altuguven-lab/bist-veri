@@ -1,6 +1,6 @@
 # Görüş akışı (Katman B: ekonomist, düşünce kuruluşu, uluslararası kurum, sektör bültenleri)
 
-Üretim 2026-12-29T05:21 UTC. Yalnız başlık ve bağlantı; metin kopyalanmaz. Konu etiketi başlıktan; görüşün yönü otomatik sınıflanmaz. Gözlem amaçlıdır, tavsiye değildir.
+Üretim 2026-12-29T09:51 UTC. Yalnız başlık ve bağlantı; metin kopyalanmaz. Konu etiketi başlıktan; görüşün yönü otomatik sınıflanmaz. Gözlem amaçlıdır, tavsiye değildir.
 
 ## Kaynak durumu (robots.txt bu çalışmada okundu)
 
@@ -21,9 +21,9 @@
 | DHMİ yolcu istatistikleri | mikro | ✅ IZINLI (robots.txt erisilemez HTTP 404 (RFC 9309 2.3.1.3: kural yok)) | OK | 11 | izinli (16.12 ilk calisma) |
 | Türkiye Çelik Üreticileri Derneği | mikro | ✅ IZINLI (robots.txt izin veriyor) | OK | 10 | bakilamadi |
 
-## Bu çalışmada yeni görülen (1)
+## Bu çalışmada yeni görülen (0)
 
-- [TEPAV] - [01 Değerlendirme Notu PDF Ankara’nın evsiz çocukları: Ölçemediğimiz bir sorunu çözebilir miyiz? TEPAV · 29 Aralık 2026](https://www.tepav.org.tr/tr/yayin/s/2428) · birincil
+- (yeni başlık yok)
 
 Ekonomist haber sorguları (Google Haberler RSS): 0/16 izinli; robots.txt gereği istek atılmayan: EBRD, Ekonomist anketleri, Hakan Kara, Haluk Bürümcekçi, IMF, Koç Üniv. EAF, Mahfi Eğilmez, Murat Üçer, ODMD, Refet Gürkaynak, Selva Bahar Baziki, Selva Demiralp, Stopaj kararları, TÜSİAD, İSO PMI, Şebnem Turhan (derleme).
 
