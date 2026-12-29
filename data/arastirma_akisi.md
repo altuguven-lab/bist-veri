@@ -7,14 +7,14 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | Kaynak | Durum | Adet |
 |---|---|---|
 | is_yatirim_rss | OK | 10 |
-| hedeffiyat | OK | 30 |
+| hedeffiyat | OK | 23 |
 | haber | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
-| kurum_yayin_sayfalari | OK | 33 |
+| kurum_yayin_sayfalari | BOS | 0 |
 | kuresel_gorunum | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
 | robots.txt arastirma.isyatirim.com.tr | IZINLI: robots.txt izin veriyor | - |
 | robots.txt hedeffiyat.com.tr | IZINLI: robots.txt izin veriyor | - |
 | robots.txt news.google.com | YASAK: robots.txt bu yolu yasakliyor | - |
-| robots.txt think.ing.com | IZINLI: robots.txt izin veriyor | - |
+| robots.txt think.ing.com | OKUNAMADI: URLError: <urlopen error timed out> | - |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -85,6 +85,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-29 [Uluslararası Piyasalar Kapanış Raporu – 29.12.2026](https://arastirma.isyatirim.com.tr/2026/12/30/uluslararasi-piyasalar-kapanis-raporu-29-12-2026/) (diger)
 - 2026-12-29 [İş Varant Raporu: İş Varant 29/12/2026](https://arastirma.isyatirim.com.tr/2026/12/29/is-varant-raporu-is-varant-29-12-2026/) (diger)
 - 2026-12-29 [FX Teknik Analiz Raporu 29/12/2026](https://arastirma.isyatirim.com.tr/2026/12/29/fx-teknik-analiz-raporu-29-12-2026/) (diger)
 - 2026-12-29 [ELÜS Günlük Bülteni 29/12/2026](https://arastirma.isyatirim.com.tr/2026/12/29/elus-gunluk-bulteni-29-12-2026/) (diger)
