@@ -1,6 +1,6 @@
 # H4 Golge Izleme
 
-Guncelleme 2026-12-16T02:41 UTC | on kayit `024472ca95aac04b`
+Guncelleme 2026-12-29T15:43 UTC | on kayit `024472ca95aac04b`
 
 Salt olcum, tavsiye degildir. Listeler giris gunu dondurulur.
 
@@ -11,6 +11,7 @@ Salt olcum, tavsiye degildir. Listeler giris gunu dondurulur.
 | Ceyrek | Giris | Sirket | Ufuk | IYI sek net | KOTU sek net | Fark brut |
 |---|---|---|---|---|---|---|
 | 2026/09 | 2026-11-30 | 89 | 10 | 1.738 | -1.974 | 2.3 |
+| 2026/09 | 2026-11-30 | 89 | 20 | 4.105 | -5.473 | 7.249 |
 
 ### 2026/09 listeleri (donduruldu 2026-12-02)
 - IYI: TUPRS, TCKRC, VESTL, YEOTK, ANHYT, PETKM, TOASO, AYGAZ, KRDMD, TKFEN, KORDS, GWIND, GUBRF, DOHOL, BIMAS, OBAMS, TAVHL, ENJSA, ANSGR, TRENJ, BRSAN, ASELS, SAHOL, KCHOL, CCOLA, ISDMR, ARCLK, AHGAZ, KARSN
