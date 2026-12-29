@@ -1,13 +1,12 @@
-# Akşam denetimi — 2026-12-28 (üretim 2026-12-28 19:57 TR)
+# Akşam denetimi — 2026-12-28 (üretim 2026-12-29 03:48 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
-## (a) Cloudflare zamanlı tetikleri: {'BEKLIYOR': 3, 'CALISIYOR': 1, 'HATA': 3, 'OK': 42}
+## (a) Cloudflare zamanlı tetikleri: {'HATA': 3, 'OK': 46}
 
 - 09:04 risk_saglik_tetikle → Risk ve Saglik Paketi: **HATA** (failure, 09:05) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/52236519008)
 - 14:36 risk_saglik_tetikle → Risk ve Saglik Paketi: **HATA** (failure, 14:37) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/52286858544)
 - 19:46 golge_oztest_tetikle → Kopru oz testi: **HATA** (cancelled, 19:47) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/52340295140)
-- 19:56 aksam_denetim_tetikle → Aksam Denetimi: **CALISIYOR** (in_progress, 19:57) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/52342063233)
 
 ## (b) Başarısız çalışmalar (3)
 
@@ -15,7 +14,7 @@ Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir
 - 14:37 Risk ve Saglik Paketi (repository_dispatch): saglik / Saglik kontrolu [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/52286858544)
 - 09:05 Risk ve Saglik Paketi (repository_dispatch): saglik / Saglik kontrolu [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/52236519008)
 
-Bilgi: schedule / workflow_run çalışmaları: Arastirma Akisi (schedule) 1, BIST100 Tarama (workflow_run) 1, BIST100 Uyelik Geri (schedule) 1, Bilanco Takvimi (schedule) 1, Deger Tarama (workflow_run) 1, Endeks KAP Topla (schedule) 1, Haber Akisi Guncelle (schedule) 3, KAP Bildirim Guncelle (schedule) 1, KAP Finansal Rapor Tarihleri (schedule) 2, KAP PDF Ozet (schedule) 1, KAP ikincil (schedule) 1, Kurum Taramasi (schedule) 1, Makro Guncel Durum (workflow_run) 2, PIT envanteri (schedule) 1, Paket83 Olcum (workflow_run) 1, TCMB EVDS Veri (workflow_run) 1, Temel Veri Topla (schedule) 1, Veri Arsivi Haber (schedule) 4
+Bilgi: schedule / workflow_run çalışmaları: Arastirma Akisi (schedule) 2, BIST Veri Guncelleme (schedule) 1, BIST100 Tarama (workflow_run) 1, BIST100 Uyelik Geri (schedule) 1, Bilanco Takvimi (schedule) 1, Deger Tarama (workflow_run) 1, Endeks KAP Topla (schedule) 1, Gunluk Gozlem Cetveli (schedule) 1, H6 Golge Izleme (schedule) 1, Haber Akisi Guncelle (schedule) 3, KAP Bildirim Guncelle (schedule) 1, KAP Finansal Rapor Tarihleri (schedule) 2, KAP PDF Ozet (schedule) 1, KAP ikincil (schedule) 2, Kopru Nabiz (schedule) 1, Kuresel Gosterge (schedule) 2, Kurum Taramasi (schedule) 1, Makro Guncel Durum (workflow_run) 3, PIT envanteri (schedule) 1, Paket83 Olcum (workflow_run) 1, Pazartesi Paketi (schedule) 1, Risk ve Saglik Paketi (schedule) 1, Sabah Veri Paketi (schedule) 1, TCMB EVDS Veri (schedule) 1, TCMB EVDS Veri (workflow_run) 1, TCMB Yayin Takibi (schedule) 1, TV Arsiv Birlestir (schedule) 1, Temel Veri Topla (schedule) 1, Veri Arsivi Haber (schedule) 4, Yabanci Oran Arsiv (schedule) 1
 
 ## (c) Köprü ve alarmlar
 
