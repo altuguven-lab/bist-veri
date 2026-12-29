@@ -1,0 +1,19 @@
+name: E-posta Denemesi
+# 29.12.2026: yalniz elle calisir. Bir deneme kaydi acar ve bilerek KIRMIZI biter; iki e-posta yolunu birden dener. Veriye dokunmaz.
+on:
+  workflow_dispatch:
+permissions:
+  issues: write
+jobs:
+  deneme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Deneme kaydi ac
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh issue create -R "$GITHUB_REPOSITORY" --title "DENEME - e-posta uyarisi $(TZ=Europe/Istanbul date +'%d.%m.%Y %H:%M')" --body "Bu bir denemedir, ariza yok. Bu e-postayi aldiysaniz alarm uyarilari size ulasir. Kaydi kapatabilirsiniz."
+      - name: Bilerek basarisiz bitir
+        run: |
+          echo "Beklenen sonuc: bu is kirmizi biter (basarisiz is e-postasi denemesi)."
+          exit 1
