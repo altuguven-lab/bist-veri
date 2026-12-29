@@ -1,0 +1,37 @@
+name: Alarm Uyum Kontrolu
+# paket206. Salt denetim: canli alarmlari kendi kurallariyla ve 15 dk fiyat arsiviyle karsilastirir. Getiri olcmez, bildirim gondermez.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "10 6 * * 6"    # Cumartesi 09:10 TR (haftalik kuruldan once)
+permissions:
+  contents: write
+concurrency:
+  group: alarm-uyum
+  cancel-in-progress: false
+jobs:
+  uyum:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Uyum kontrolu
+        run: python alarm_uyum.py
+      - name: Commit
+        run: |
+          git config user.name "uyum-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/alarm_uyum
+          git diff --staged --quiet && exit 0
+          git commit -m "Alarm uyum kontrolu $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]"
+          for i in 1 2 3 4 5; do
+            if git push; then exit 0; fi
+            sleep $(( (RANDOM % 8) + 3 ))
+            git pull --rebase origin main
+          done
+          exit 1
