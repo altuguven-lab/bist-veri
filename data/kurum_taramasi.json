@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2026-12-29T20:46:16.263652+00:00",
- "uretim_tr": "2026-12-29 23:46",
+ "uretim_utc": "2026-12-29T22:46:10.132090+00:00",
+ "uretim_tr": "2026-12-30 01:46",
  "pencere_gun": 7,
  "not": "Salt veri toplama; tavsiye degildir. Brifing bu dosyayi kurum_kumesi.json ile birlikte okur. Durumu OK olmayan kaynak icin 'yok' denmez.",
  "kaynaklar": [
@@ -10,19 +10,13 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-29",
-   "kontrol_tr": "2026-12-29 23:45",
+   "kontrol_tr": "2026-12-30 01:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-29",
      "baslik": "Bülten No : 206/93 Yayımlanma : 29 Aralık 2026 Salı",
      "url": "https://spk.gov.tr/data/6b3409828f95db22bc39dd16/2026-93.pdf",
      "bulten_no": "2026/93"
-    },
-    {
-     "tarih": "2026-12-22",
-     "baslik": "Bülten No : 2026/92 Yayımlanma : 22 Aralık 2026 Salı",
-     "url": "https://spk.gov.tr/data/6b2ae5958f95db2514e44131/2026-92.pdf",
-     "bulten_no": "2026/92"
     }
    ],
    "son_bulten_ozet": {
@@ -67,30 +61,6 @@
      "not": "Sayimlar metinde gecen ifadelerdir; karar ayrintisi icin PDF okunmalidir. Bultende adi gecmek ilgili sirket hakkinda hukum degildir.",
      "tarih": "2026-12-29",
      "pdf": "https://spk.gov.tr/data/6b3409828f95db22bc39dd16/2026-93.pdf"
-    },
-    "2026/92": {
-     "durum": "OK",
-     "bulten_no": "2026/92",
-     "sayfa_karakter": 17904,
-     "sayfa_sayisi": 6,
-     "metin_yetersiz": false,
-     "karar_turleri": {
-      "islem_yasagi": 3,
-      "tedbir": 4,
-      "suc_duyurusu": 1,
-      "idari_para_cezasi": 12,
-      "tasfiye": 1,
-      "ilke_karari": 2,
-      "halka_arz_onayi": 4
-     },
-     "karar_kodlari": {},
-     "bist100_gecen": [],
-     "gecen_kodlar": [],
-     "pay_satis_kodlari": [],
-     "kod_gerekce": {},
-     "not": "Sayimlar metinde gecen ifadelerdir; karar ayrintisi icin PDF okunmalidir. Bultende adi gecmek ilgili sirket hakkinda hukum degildir.",
-     "tarih": "2026-12-22",
-     "pdf": "https://spk.gov.tr/data/6b2ae5958f95db2514e44131/2026-92.pdf"
     }
    }
   },
@@ -100,7 +70,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-29",
-   "kontrol_tr": "2026-12-29 23:45",
+   "kontrol_tr": "2026-12-30 01:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-29",
@@ -273,7 +243,7 @@
    "durum": "ERISILEMEDI",
    "hata": "robots.txt izin vermiyor",
    "en_son_kayit": null,
-   "kontrol_tr": "2026-12-29 23:45",
+   "kontrol_tr": "2026-12-30 01:45",
    "son_7_gun": []
   },
   {
@@ -282,7 +252,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-29",
-   "kontrol_tr": "2026-12-29 23:46",
+   "kontrol_tr": "2026-12-30 01:46",
    "son_7_gun": [
     {
      "tarih": "2026-12-29",
@@ -326,14 +296,6 @@
   "durum": "OK",
   "dosya_guncelleme": "2026-12-21 (paket189; kurul 19.12 takvim eklemeleri, Claude depo verisiyle teyit etti)",
   "olaylar": [
-   {
-    "tarih": "2026-12-28",
-    "saat_tr": "10:00",
-    "olay": "TUIK ekonomik guven endeksi (Aralik)",
-    "teyit": "birincil",
-    "kaynak": "data/tuik_takvim.json",
-    "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit"
-   },
    {
     "tarih": "2026-12-30",
     "saat_tr": "10:00",

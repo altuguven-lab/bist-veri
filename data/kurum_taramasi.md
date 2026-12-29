@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-29 23:46
+# Kurum taramasi - 2026-12-30 01:46
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -6,7 +6,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 | Kaynak | Durum | En son kayit | Son 7 gun |
 |---|---|---|---|
-| [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-29 | 2 |
+| [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-29 | 1 |
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-29 | 9 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **ERISILEMEDI** | - | 0 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-29 | 4 |
@@ -15,8 +15,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 ## spk_bulten (son 7 gun)
 
 - 2026-12-29 [Bülten No : 206/93 Yayımlanma : 29 Aralık 2026 Salı](https://spk.gov.tr/data/6b3409828f95db22bc39dd16/2026-93.pdf)
-- 2026-12-22 [Bülten No : 2026/92 Yayımlanma : 22 Aralık 2026 Salı](https://spk.gov.tr/data/6b2ae5958f95db2514e44131/2026-92.pdf)
-- Bulten 2026/92 (2026-12-22): karar turleri {'islem_yasagi': 3, 'tedbir': 4, 'suc_duyurusu': 1, 'idari_para_cezasi': 12, 'tasfiye': 1, 'ilke_karari': 2, 'halka_arz_onayi': 4}; gecen kodlar -
 - Son bulten 2026/93: karar turleri {'tedbir': 1, 'tasfiye': 1, 'ilke_karari': 8, 'halka_arz_onayi': 5}; gecen kodlar -
 
 ## takasbank (son 7 gun)
@@ -59,7 +57,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Takvim (bugun-1 .. +14 gun)
 
-- 2026-12-28 10:00 TUIK ekonomik guven endeksi (Aralik) (teyitli)
 - 2026-12-30 10:00 TUIK isgucu istatistikleri (Kasim) (teyitli)
 - 2026-12-31 10:00 TUIK dis ticaret istatistikleri (Kasim) (teyitli)
 - 2026-12-31 16:30 ABD haftalik issizlik basvurulari (kurala gore)
