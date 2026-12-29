@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2026-12-29T04:45:39.825942+00:00",
- "uretim_tr": "2026-12-29 07:45",
+ "uretim_utc": "2026-12-29T06:46:09.492529+00:00",
+ "uretim_tr": "2026-12-29 09:46",
  "pencere_gun": 7,
  "not": "Salt veri toplama; tavsiye degildir. Brifing bu dosyayi kurum_kumesi.json ile birlikte okur. Durumu OK olmayan kaynak icin 'yok' denmez.",
  "kaynaklar": [
@@ -10,7 +10,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-22",
-   "kontrol_tr": "2026-12-29 07:45",
+   "kontrol_tr": "2026-12-29 09:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-22",
@@ -76,7 +76,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-28",
-   "kontrol_tr": "2026-12-29 07:45",
+   "kontrol_tr": "2026-12-29 09:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-28",
@@ -168,10 +168,10 @@
   {
    "kaynak": "tspb",
    "url": "https://www.tspb.org.tr/duyurular/",
-   "durum": "OK",
-   "hata": null,
-   "en_son_kayit": "2026-12-07",
-   "kontrol_tr": "2026-12-29 07:45",
+   "durum": "ERISILEMEDI",
+   "hata": "robots.txt izin vermiyor",
+   "en_son_kayit": null,
+   "kontrol_tr": "2026-12-29 09:45",
    "son_7_gun": []
   },
   {
@@ -180,7 +180,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-25",
-   "kontrol_tr": "2026-12-29 07:45",
+   "kontrol_tr": "2026-12-29 09:46",
    "son_7_gun": [
     {
      "tarih": "2026-12-25",
@@ -323,6 +323,7 @@
   "uyari": "Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)"
  },
  "kontrol_edilemeyenler": [
+  "tspb: ERISILEMEDI (robots.txt izin vermiyor)",
   "KAP arsivi: BAYAT_YA_DA_YOK (son gun None)",
   "takvim: 2026-12-31 Stopaj kurallarinin bitisi (Resmi Gazete karari bekleniyor) - birincil kaynakla teyit edilmedi",
   "takvim: 2027-01-01 Pay Senedi Repo Pazari'nda yalniz BIST 30 paylari - birincil kaynakla teyit edilmedi",
