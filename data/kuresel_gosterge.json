@@ -1,26 +1,29 @@
 {
   "asya": {
-    "guncelleme_zamani_utc": "2026-12-29T05:21:43.177662+00:00",
+    "guncelleme_zamani_utc": "2026-12-29T15:26:04.415421+00:00",
     "seans_tarihleri": [
+      "2026-12-28",
       "2026-12-29"
     ],
-    "uyari": null,
+    "uyari": "bolumdeki bazi endeksler bugunun seansi degil",
     "endeksler": [
       {
         "isim": "Nikkei 225",
         "kod": "^N225",
         "bolge": "Japonya",
-        "seans_tarihi": "2026-12-29",
-        "onceki_seans_tarihi": "2026-12-28",
-        "degisim_yuzde": 0.97
+        "seans_tarihi": "2026-12-28",
+        "onceki_seans_tarihi": "2026-12-25",
+        "uyari": "bugun_degil: son kapanis 28.12 (tatil ya da veri gecikmesi)",
+        "degisim_yuzde": -0.49
       },
       {
         "isim": "Kospi",
         "kod": "^KS11",
         "bolge": "G.Kore",
-        "seans_tarihi": "2026-12-29",
-        "onceki_seans_tarihi": "2026-12-28",
-        "degisim_yuzde": 1.39
+        "seans_tarihi": "2026-12-28",
+        "onceki_seans_tarihi": "2026-12-24",
+        "uyari": "bugun_degil: son kapanis 28.12 (tatil ya da veri gecikmesi)",
+        "degisim_yuzde": -2.05
       },
       {
         "isim": "Sanghay Bilesik",
@@ -28,7 +31,7 @@
         "bolge": "Cin",
         "seans_tarihi": "2026-12-29",
         "onceki_seans_tarihi": "2026-12-28",
-        "degisim_yuzde": 0.21
+        "degisim_yuzde": 0.25
       },
       {
         "isim": "Hang Seng",
@@ -36,11 +39,11 @@
         "bolge": "H.Kong",
         "seans_tarihi": "2026-12-29",
         "onceki_seans_tarihi": "2026-12-28",
-        "degisim_yuzde": 0.88
+        "degisim_yuzde": 0.5
       }
     ],
-    "ozet_yon": "RISK-ON",
-    "ozet_ortalama_yuzde": 0.86
+    "ozet_yon": "RISK-OFF",
+    "ozet_ortalama_yuzde": -0.45
   },
   "avrupa": {
     "guncelleme_zamani_utc": "2026-12-29T09:21:29.074945+00:00",
@@ -84,7 +87,8 @@
       }
     ],
     "ozet_yon": "NOTR",
-    "ozet_ortalama_yuzde": -0.16
+    "ozet_ortalama_yuzde": -0.16,
+    "onceki_gun": false
   },
   "amerika": {
     "guncelleme_zamani_utc": "2026-12-29T14:51:34.011662+00:00",
@@ -128,6 +132,7 @@
       }
     ],
     "ozet_yon": "NOTR",
-    "ozet_ortalama_yuzde": -0.05
+    "ozet_ortalama_yuzde": -0.05,
+    "onceki_gun": false
   }
 }
