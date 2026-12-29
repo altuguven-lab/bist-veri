@@ -1,4 +1,4 @@
-# Akşam denetimi — 2026-12-28 (üretim 2026-12-29 03:48 TR)
+# Akşam denetimi — 2026-12-28 (üretim 2026-12-29 15:53 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
@@ -25,6 +25,8 @@ Bilgi: schedule / workflow_run çalışmaları: Arastirma Akisi (schedule) 2, BI
 ## (d) Veri tazeliği ve tutarlılık (brifing_on_kontrol.py, akşam)
 
 - Bayat/yok: KAP PDF ozetleri (son 2026-12-17 12:57)
+- Erişilemeyen: kurum_taramasi/tspb: robots.txt izin vermiyor
+- Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: tspb: ERISILEMEDI (robots.txt izin vermiyor)
 - Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: KAP arsivi: BAYAT_YA_DA_YOK (son gun None)
 - Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
 - Erişilemeyen: arastirma/haber: ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi
