@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-12-29T01:13",
+ "uretim_utc": "2026-12-29T17:37",
  "on_kayit": "2026-12-21",
  "bilgi": {
   "KAPSAM": {
@@ -7,18 +7,18 @@
    "bos": 0,
    "ayni_secim": 0,
    "gec_yayin": 6,
-   "yayin_kaniti_yok": 0
+   "yayin_kaniti_yok": 1
   },
   "ICSTOPSUZ": {
    "gun": 0,
    "bos": 0,
    "ayni_secim": 4,
    "gec_yayin": 6,
-   "yayin_kaniti_yok": 0
+   "yayin_kaniti_yok": 1
   }
  },
  "hukum": {},
- "son_gun": "2026-12-28",
+ "son_gun": "2026-12-29",
  "teshis": {
   "KAPSAM_ICSTOPSUZ": {
    "bilgi": {
@@ -26,38 +26,40 @@
     "bos": 0,
     "ayni_secim": 0,
     "gec_yayin": 6,
-    "yayin_kaniti_yok": 0
+    "yayin_kaniti_yok": 1
    },
    "D": []
   }
  },
  "son": {
   "ANA": [
+   "THYAO",
    "DOHOL",
-   "TOASO",
-   "ANSGR"
+   "ISCTR"
   ],
   "KAPSAM": [
-   "TOASO"
+   "THYAO",
+   "ISCTR"
   ],
   "VETOSUZ": [
+   "THYAO",
    "DOHOL",
-   "TOASO",
-   "ANSGR"
+   "ASELS"
   ],
   "ICSTOPSUZ": [
+   "THYAO",
    "DOHOL",
-   "TOASO",
-   "ANSGR"
+   "ASELS"
   ],
   "KAPSAM_ICSTOPSUZ": [
-   "TOASO",
-   "TUPRS"
+   "THYAO",
+   "ASELS",
+   "ISCTR"
   ]
  },
  "D": {
   "KAPSAM": [],
   "ICSTOPSUZ": []
  },
- "kayitli_gun": 11
+ "kayitli_gun": 12
 }
