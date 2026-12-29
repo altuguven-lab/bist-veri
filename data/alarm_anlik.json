@@ -1,7 +1,7 @@
 {
  "gun": "2026-12-29",
- "son_bar": "2026-12-29 10:15:00+03:00",
- "fiyat_guncelleme_utc": "2026-12-29T07:35:48.000759Z",
+ "son_bar": "2026-12-29 10:45:00+03:00",
+ "fiyat_guncelleme_utc": "2026-12-29T08:05:31.916229Z",
  "alarmlar": [
   {
    "saat_tr": "10:30",
@@ -11,8 +11,41 @@
    "tip": "giris",
    "alarm_fiyat": 372.0,
    "alarmda_gun_ici_pct": 1.92,
-   "son": 370.5,
-   "alarmdan_pct": -0.4
+   "son": 372.5,
+   "alarmdan_pct": 0.13
+  },
+  {
+   "saat_tr": "10:45",
+   "kod": "TRMET",
+   "sinyal": "P3_SKOR_AL",
+   "karar": "ADAY AL",
+   "tip": "giris",
+   "alarm_fiyat": 102.9,
+   "alarmda_gun_ici_pct": 2.59,
+   "son": 102.8,
+   "alarmdan_pct": -0.1
+  },
+  {
+   "saat_tr": "11:00",
+   "kod": "HALKB",
+   "sinyal": "IC_STOP",
+   "karar": "IZLE",
+   "tip": "risk",
+   "alarm_fiyat": 39.86,
+   "alarmda_gun_ici_pct": 1.58,
+   "son": 39.96,
+   "alarmdan_pct": 0.25
+  },
+  {
+   "saat_tr": "11:00",
+   "kod": "YKBNK",
+   "sinyal": "IC_STOP",
+   "karar": "ADAY AL",
+   "tip": "risk",
+   "alarm_fiyat": 33.68,
+   "alarmda_gun_ici_pct": 1.38,
+   "son": 33.7,
+   "alarmdan_pct": 0.06
   }
  ],
  "adaylar": [
@@ -20,49 +53,49 @@
    "kod": "DOHOL",
    "durum": "ARASTIR",
    "aday_gunu": "2026-12-28",
-   "gun_ici_pct": 0.86
+   "gun_ici_pct": 0.54
   },
   {
    "kod": "TOASO",
    "durum": "ARASTIR",
    "aday_gunu": "2026-12-28",
-   "gun_ici_pct": 0.61
+   "gun_ici_pct": 0.17
   },
   {
    "kod": "ANSGR",
    "durum": "ARASTIR",
    "aday_gunu": "2026-12-28",
-   "gun_ici_pct": -0.18
+   "gun_ici_pct": -0.09
   },
   {
    "kod": "TUPRS",
    "durum": "IZLE",
    "aday_gunu": "2026-12-28",
-   "gun_ici_pct": -0.14
+   "gun_ici_pct": 0.14
   },
   {
    "kod": "THYAO",
    "durum": "IZLE",
    "aday_gunu": "2026-12-28",
-   "gun_ici_pct": 0.6
+   "gun_ici_pct": 0.75
   },
   {
    "kod": "BIMAS",
    "durum": "IZLE",
    "aday_gunu": "2026-12-28",
-   "gun_ici_pct": 1.41
+   "gun_ici_pct": 1.86
   },
   {
    "kod": "GLYHO",
    "durum": "IZLE",
    "aday_gunu": "2026-12-28",
-   "gun_ici_pct": 1.11
+   "gun_ici_pct": 0.39
   },
   {
    "kod": "AYGAZ",
    "durum": "IZLE",
    "aday_gunu": "2026-12-28",
-   "gun_ici_pct": -1.18
+   "gun_ici_pct": -0.79
   }
  ],
  "onceki_kapanis_gunu": "2026-12-28"
