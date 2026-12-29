@@ -1,6 +1,30 @@
 # Resmi Gazete - piyasa ile ilgili basliklar (son 7 gun; salt veri, tavsiye degildir)
 
-Uretim 2026-12-29T19:17 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+Uretim 2026-12-29T21:25 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+
+## 2026-12-30 - sayi 33476 (22 baslik, 9 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261230.htm)
+- [–– Ticari İthalat Maksadı Dışında Yurt Dışından Getirilecek Televizyon, Radyo, Video ve Birleşik Cihazlar ile Görsel ve/veya İşitsel Yayınları Alabilen Diğer Cihazlardan 2027 Yılında Alınacak Maktu Üc](https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-16.pdf)
+  - 30 Aralık 2026 ÇARŞAMBA Resmi Gazete Sayı : 33476 CUMHURBAŞKANI KARARI Karar Sayısı: 12171 Ticari ithalat maksadı dışında yurt dışından getirilecek televizyon, rady…
+  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
+- [–– Oda ve Borsa Üyelerine Verilecek Disiplin ve Para Cezaları ile Disiplin Kurulu ve Yüksek Disiplin Kurulu Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-3.htm) — Ticaret Bakanlığından
+  - Yururluk: MADDE 2- Bu Yönetmelik yayımı tarihinde yürürlüğe girer.
+- [–– Türkiye Odalar ve Borsalar Birliği Genel Kurul Çalışma Esasları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-4.htm) — Türkiye Odalar ve Borsalar Birliğinden
+  - Yururluk: MADDE 12- Bu Yönetmelik yayımı tarihinde yürürlüğe girer.
+- [–– Türkiye Odalar ve Borsalar Birliği ile Odalar ve Borsalar Organ Seçimleri Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-5.htm) — Türkiye Odalar ve Borsalar Birliğinden
+  - Yururluk: MADDE 5- Bu Yönetmelik yayımı tarihinde yürürlüğe girer.
+- [–– Yetki Belgesi ve Sertifika Bedelleri Hakkında Tebliğ (Sıra Numarası: 2027/1)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-7.htm) — Enerji ve Tabii Kaynaklar Bakanlığından
+  - Yururluk: MADDE 3- (1) Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.
+- [–– 5627 Sayılı Enerji Verimliliği Kanununun 10 uncu Maddesine Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ (Sıra Numarası: 2027/2)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-8.htm) — Enerji ve Tabii Kaynaklar Bakanlığından
+  - Yururluk: MADDE 3- (1) Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.
+  - MADDE 1- (1) 18/4/2007 tarihli ve 5627 sayılı Enerji Verimliliği Kanununun 10 uncu maddesinde düzenlenmiş olan idari para cezaları, 2026 yılı yeniden değerleme oranı olan %27,83 (yirmi yedi virgül seksen üç) oranında artırılarak ekteki tabloda yer aldığı gibi uygulanacaktır.
+- [–– 2027 Yılı Serbest Muhasebecilik, Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Asgari Ücret Tarifesi](https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-9.htm) — Hazine ve Maliye Bakanlığı (Gelir İdaresi Başkanlığı)’ ndan
+  - Yururluk: MADDE 2- (1) Bu Tarife 1/1/2027 tarihinde yürürlüğe girer.
+- [–– Gümrük Müşavirliği ve Yetkilendirilmiş Gümrük Müşavirliği Asgari Ücret Tarifesine İlişkin Tebliğde Değişiklik Yapılmasına Dair Tebliğ](https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-10.htm) — Ticaret Bakanlığından
+  - Yururluk: MADDE 3- Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.
+  - …şavirliği ve Yetkilendirilmiş Gümrük Müşavirliği Asgari Ücret Tarifesine İlişkin Tebliğin 5 inci maddesinin birinci fıkrasının (b) bendinde yer alan “% 20” ibaresi “% 15” şeklinde, (ç) bendinde yer alan “78.000” ibaresi “101.400” ve “26.000” ibaresi “33.800” şeklinde değiştirilmiştir.
+- [–– 2027 Yılı Helal Akreditasyon Kurumu İdari Para Cezalarının Yeniden Değerlemesine İlişkin Tebliğ](https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-14.htm) — Helal Akreditasyon Kurumundan
+  - Yururluk: MADDE 2- (1) Bu Tebliğ yayımı tarihinde yürürlüğe girer.
+  - …440 sayılı Resmî Gazete’de yayımlanan Vergi Usul Kanunu Genel Tebliği (Sıra No: 599)’ nde 2026 yılı için yeniden değerleme oranı olarak tespit edilen %27,83 (yirmi yedi virgül seksen üç) artışın uygulanması sonrasında, bu Tebliğin yayımı tarihinden 31/12/2027 tarihine kadar geçerli olmak üzere beli
 
 ## 2026-12-29 - sayi 33475 (11 baslik, 1 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261229.htm)
 - [–– 2027 Yılı Arabuluculuk Asgari Ücret Tarifesi](https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-4.htm) — Adalet Bakanlığından
@@ -74,13 +98,5 @@ Uretim 2026-12-29T19:17 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil
   - Yururluk: MADDE 10- Bu Yönetmeliğin; a) 5 inci, 6 ncı , 7 nci , 8 inci ve 9 uncu maddeleri 1/1/2027 tarihinde, b) Diğer maddeleri yayımı tarihinde, yürürlüğe girer.
 - [–– Su, Elektrik ve Gaz Sayaçları Tamir ve Ayar Ücret Tarifesi Hakkında Tebliğ (No: MSÜGGM – 2026/1)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-8.htm) — Sanayi ve Teknoloji Bakanlığından
   - Yururluk: MADDE 6- (1) Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.
-
-## 2026-12-23 - sayi 33469 (17 baslik, 1 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261223.htm)
-- [–– 2027 Yılına Ait Genel Yatırım ve Finansman Programının Uygulanmasına İlişkin Usul ve Esasların Belirlenmesine Dair Tebliğ](https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-6.htm) — Hazine ve Maliye Bakanlığından
-  - Yururluk: MADDE 23- (1) Bu Tebliğin; a) 1 inci, 2 nci, 3 üncü, 4 üncü, 11 inci, 15 inci, 22 nci, 23 üncü ve 24 üncü maddeleri yayımı tarihinde, b) Diğer hükümleri 1/1/2027 tarihinde, yürürlüğe girer.
-  - …mu iktisadi teşebbüsleri ile bağlı ortaklıkları ve 24/11/1994 tarihli ve 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanuna tabi olup sermayesinin %50’sinden fazlası kamuya ait olan kuruluşları kapsar.
-  - (3) Sermayesinin %50’sinden fazlası doğrudan veya dolaylı olarak kamuya ait olan, kamu kontrolünde olan veya Sayıştayca denetlenen ikinci fıkra kapsamı dışındaki diğer i…
-  - …üncü fıkrası ile 18/4/2001 tarihli ve 4646 sayılı Doğal Gaz Piyasası Kanununun ek 1 inci maddesi kapsamında kurulanlar hariç olmak üzere sermayesinin %50’sinden fazlası kamu iktisadi teşebbüsüne ait olan işletme veya işletmeler topluluğundan oluşan anonim şirketleri, b) Bakanlık:
-  - MADDE 7- (1) 1/1/2027 tarihinden sonra sözleşmeli personel pozisyonlarına atanan personel, işe başlama tarihinden itibaren 3 yıl geçmedikçe halen görev yaptıkları kuruluşlara ve diğer kamu kurum ve kuruluşlarına atanamazlar.
 
 Gozlem amaclidir, tavsiye degildir.
