@@ -35,6 +35,10 @@ def yillik_bilesik(net_pct, kotasyon, vade_gun):
         return None
     if kotasyon == "yillik_bilesik":
         return net_pct
+    if kotasyon == "yari_yillik_basit":
+        # 29.12 (paket210): TR02Y/TR05Y/TR10Y yilda iki kuponlu tahvilin BASIT yillik getirisidir (25.12: TR02Y 38,01; ayni gun
+        # TRT081128T15 basit 38,03, bilesik 41,65). Once bilesik saniliyordu; DIBS 3-4 puan dusuk gorunuyordu.
+        return ((1 + net_pct / 200) ** 2 - 1) * 100
     v = max(int(vade_gun), 1)
     return ((1 + net_pct / 100 * v / 365) ** (365 / v) - 1) * 100
 
@@ -156,6 +160,8 @@ def md(out):
           "Alım kararı için banka/aracı kurum kotasyonu ve net nakit akışı ayrıca alınmalıdır; bu tablo karşılaştırma altyapısıdır.",
           "Stopajı belirsiz araçlar net sıralamaya girmez (16.12 kuralı); kural Resmî Gazete ile netleşince otomatik geri girer."]
     L += ["", "Veri bulunamayan araçlar: " + "; ".join(f"{e['ad']} ({e['neden']})" for e in out.get("eksik") or [])]
+    L += ["", "Brüt % kotasyon oranıdır (basit). Net yıllık % stopaj sonrası bileşiktir: tahvilde kupon, mevduatta vade sonu tutar aynı faizle yeniden "
+          "yatırılır varsayılır. 29.12.2026'da (paket210) DİBS satırlarının basit getirisi bileşiğe çevrildi; daha eski arşiv satırları 3–4 puan düşüktür."]
     L += ["", "Notlar: EUR araçları USD kur senaryosuyla çevrilir (yaklaşık). Kısa vadeli mevduat ve fon aynı faizle yenileme varsayar. "
           "EVDS mevduat faizi hacim ağırlıklıdır; büyük tutarlı hesapların yüksek faizi ortalamayı yukarı çeker. Tahvil getirileri vadeye kadar tutma varsayar; fiyat riski "
           "(faiz değişince değer kaybı/kazancı) ayrıca vardır. Stopaj kaynakları ◐ (banka tablosu ve haber); asıl kaynak Resmî Gazete."]
@@ -213,7 +219,7 @@ def main():
     var = os.path.exists(yol) and any(json.loads(s).get("gun") == gun for s in open(yol, encoding="utf-8") if s.strip())
     if not var:
         with open(yol, "a", encoding="utf-8") as f:
-            f.write(json.dumps({"gun": gun, "araclar": [{k: r.get(k) for k in ("ad", "son_tarih", "brut_pct", "stopaj_pct", "net_yillik_pct")}
+            f.write(json.dumps({"gun": gun, "yontem": "paket210", "araclar": [{k: r.get(k) for k in ("ad", "son_tarih", "brut_pct", "stopaj_pct", "net_yillik_pct")}
                                                         for r in sonuc], "senaryolar": sen}, ensure_ascii=False) + "\n")
     print(f"Sabit getiri: {sum(1 for r in sonuc if r.get('durum') == 'OK')}/{len(sonuc)} arac; uyari {len(uyarilar)}")
     return 0

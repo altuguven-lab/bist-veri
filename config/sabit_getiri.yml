@@ -1,13 +1,14 @@
 # SABIT GETIRI KARSILASTIRMASI (16.12.2026, paket141). Bilgi katmani; olcum ve siralama, kisisel tavsiye degildir.
 # kaynak: evds (TCMB haftalik akim faizi, birincil) | piyasa_gunluk (TL gosterge tahvil getirisi; TradingView TVC, kullanicinin
 #   aboneligi, Cloudflare kopru) | evds_gunluk (TLREF)
-# kotasyon: basit (mevduat akim faizi, vade gun sayisiyla bilesige cevrilir) | yillik_bilesik (tahvil getirisi kabaca)
+# kotasyon: basit (mevduat akim faizi, vade gun sayisiyla bilesige cevrilir) | yillik_bilesik (cevrilmez)
+#   yari_yillik_basit (29.12.2026, paket210: DIBS gosterge getirisi yilda iki kuponlu basit orandir; bilesik = (1+y/2)^2-1)
 # ucret_pct: fon yonetim ucreti vb. (yillik, brut getiriden dusulur). para_birimi: TRY | USD | EUR
 # Seriler veriye bakilmadan kapsam gerekcesiyle secildi; esik/agirlik yok.
 araclar:
-  - {ad: "TL DİBS 2 yıl (gösterge)", kaynak: piyasa_gunluk, seri: TR02Y, kotasyon: yillik_bilesik, vade_gun: 730, para_birimi: TRY, stopaj: dibs_tl}
-  - {ad: "TL DİBS 5 yıl (gösterge)", kaynak: piyasa_gunluk, seri: TR05Y, kotasyon: yillik_bilesik, vade_gun: 1825, para_birimi: TRY, stopaj: dibs_tl}
-  - {ad: "TL DİBS 10 yıl (gösterge)", kaynak: piyasa_gunluk, seri: TR10Y, kotasyon: yillik_bilesik, vade_gun: 3650, para_birimi: TRY, stopaj: dibs_tl}
+  - {ad: "TL DİBS 2 yıl (gösterge)", kaynak: piyasa_gunluk, seri: TR02Y, kotasyon: yari_yillik_basit, vade_gun: 730, para_birimi: TRY, stopaj: dibs_tl}
+  - {ad: "TL DİBS 5 yıl (gösterge)", kaynak: piyasa_gunluk, seri: TR05Y, kotasyon: yari_yillik_basit, vade_gun: 1825, para_birimi: TRY, stopaj: dibs_tl}
+  - {ad: "TL DİBS 10 yıl (gösterge)", kaynak: piyasa_gunluk, seri: TR10Y, kotasyon: yari_yillik_basit, vade_gun: 3650, para_birimi: TRY, stopaj: dibs_tl}
   - {ad: "TL mevduat 3 aya kadar", kaynak: evds, seri: TP.TRY.MT02, kotasyon: basit, vade_gun: 91, para_birimi: TRY, stopaj: mevduat_tl_6ay}
   - {ad: "TL mevduat 1 yıla kadar", kaynak: evds, seri: TP.TRY.MT04, kotasyon: basit, vade_gun: 365, para_birimi: TRY, stopaj: mevduat_tl_1yil}
   - {ad: "TL mevduat 1 yıldan uzun", kaynak: evds, seri: TP.TRY.MT05, kotasyon: basit, vade_gun: 400, para_birimi: TRY, stopaj: mevduat_tl_1yil_ustu}
