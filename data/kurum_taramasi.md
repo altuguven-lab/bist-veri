@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-29 15:45
+# Kurum taramasi - 2026-12-29 17:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -7,9 +7,9 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | Kaynak | Durum | En son kayit | Son 7 gun |
 |---|---|---|---|
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-22 | 1 |
-| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-28 | 5 |
+| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-29 | 9 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **ERISILEMEDI** | - | 0 |
-| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-25 | 2 |
+| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-29 | 4 |
 | KAP arsivi | **BAYAT_YA_DA_YOK** | - | 0 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
@@ -19,6 +19,18 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## takasbank (son 7 gun)
 
+- 2026-12-29 [2027 Yılı Çek Takas Sistemi Ücret Tarifesi Değişiklikleri Hk.](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2194-e6551aa1-5973-45fb-8a0a-86e7937f084f.pdf)
+  - PDF konu: 2027 Yılı Çek Takas Sistemi Ücret Tarifesi Değişiklikleri Hk.
+  - PDF yururluk: 01/01/2027 tarihinden itibaren geçerli olacak şekilde güncellenen Çek Takas Sistemi Ücret Tarifesi ekte tarafınıza gönderilmektedir.
+- 2026-12-29 [2027 Yılı Kitle Fonlama Emanet Yetkilisi Ücret Tarifesi Değişiklikleri Hk.](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2193-8f17e226-a249-45f0-aa2a-e71943d36bd9.pdf)
+  - PDF konu: 2027 Yılı Kitle Fonlama Emanet Yetkilisi Ücret Tarifesi Değişiklikleri Hk.
+  - PDF yururluk: Kitle Fonlama Emanet Yetkilisi hizmetimiz kapsamında ücret tarifesi 01/01/2027 tarihinden itibaren geçerli olacak şekilde güncellenmiş olup güncellenen ücretlere ilişkin tarife listesi ekte tarafınıza gönderilmektedir.
+- 2026-12-29 [EFT, EMKT ve SWIFT Ücret Tarife Değişiklikleri Hk.](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2192-a0097dc5-a79d-40e3-806d-8f75a92bfc55.pdf)
+  - PDF konu: EFT, EMKT ve SWIFT Ücret Tarife Değişiklikleri Hk.
+  - PDF yururluk: Bankamız EFT (Elektronik Fon Transferi) ücretleri, EMKT (Elektronik Menkul Kıymet Transferi) ücretleri, Takasbank Elektronik Transfer Sistemi (TETS) ücretleri, Gecikmeli EFT ücretleri ve Yabancı Para Transfer (SWIFT-Küre
+- 2026-12-29 [2027 Yılı Altın Transfer Sistemi Ücret Tarifesi Değişiklikleri Hk.](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2191-aa268e74-bc50-4c69-b02a-74cc7d40b4ab.pdf)
+  - PDF konu: 2027 Yılı Altın Transfer Sistemi Ücret Tarifesi Değişiklikleri Hk.
+  - PDF yururluk: Altın Transfer Sistemi üyelik ve işlem ücretleri 01/01/2027 tarihinden itibaren geçerli olacak şekilde güncellenmiş olup ekte tarafınıza gönderilmektedir.
 - 2026-12-28 [Takasbank Elektronik Referans Mektubu Yönetim Hizmeti Ücreti Tarife Değişikliği Hk.](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2190-befc8262-6b3b-4afa-8568-541564df6c0d.pdf)
   - PDF konu: Takasbank Elektronik Referans Mektubu Yönetim Hizmeti Ücreti Tarife Değişikliği Hk.
   - PDF yururluk: Söz konusu değişiklikler, 01 Ocak 2027 tarihinden itibaren uygulamaya alınacak olup Ücret ve Komisyon Tarifesine, Takasbank internet sitesi (www.takasbank.com.tr) Mevzuat/ Ücret Tarifeleri bölümünden ulaşılabilecektir.
@@ -35,6 +47,8 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## bist (son 7 gun)
 
+- 2026-12-29 [29 Aralık 2026 BIST Fon Endeksleri Dönemsel Değişiklikleri](https://www.borsaistanbul.com/duyuru/15671/bist-fon-endeksleri-donemsel-degisiklikleri)
+- 2026-12-29 [29 Aralık 2026 BIST Özel Sektör Eurobond Endeksleri Dönemsel Değişiklikleri](https://www.borsaistanbul.com/duyuru/15670/bist-ozel-sektor-eurobond-endeksleri-donemsel-degisiklikleri)
 - 2026-12-25 [25 Aralık 2026 ASTOR ve VESTL Pay Vadeli İşlem Sözleşmelerinde Yeni Vade Aylarının İşleme Açılmaması Hk. Duyuru](https://www.borsaistanbul.com/duyuru/15669/astor-ve-vestl-pay-vadeli-islem-sozlesmelerinde-yeni-vade-aylarinin-isleme-acilmamasi-hk-duyuru)
 - 2026-12-23 [23 Aralık 2026 2027 Yılı Resmi Tatil Günleri Nedeniyle Borsa Piyasa ve Pazarlarında Uygulanacak İşlem, Tescil ve Takas Esasları Hk.](https://www.borsaistanbul.com/duyuru/15666/2027-yili-resmi-tatil-gunleri-nedeniyle-borsa-piyasa-ve-pazarlarinda-uygulanacak-islem-tescil-ve-takas-esaslari-hk)
 
