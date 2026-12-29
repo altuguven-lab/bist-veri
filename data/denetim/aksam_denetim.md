@@ -1,26 +1,22 @@
-# Akşam denetimi — 2026-12-28 (üretim 2026-12-29 15:53 TR)
+# Akşam denetimi — 2026-12-29 (üretim 2026-12-29 19:57 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
-## (a) Cloudflare zamanlı tetikleri: {'HATA': 3, 'OK': 46}
+## (a) Cloudflare zamanlı tetikleri: {'BEKLIYOR': 3, 'CALISIYOR': 1, 'OK': 45}
 
-- 09:04 risk_saglik_tetikle → Risk ve Saglik Paketi: **HATA** (failure, 09:05) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/52236519008)
-- 14:36 risk_saglik_tetikle → Risk ve Saglik Paketi: **HATA** (failure, 14:37) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/52286858544)
-- 19:46 golge_oztest_tetikle → Kopru oz testi: **HATA** (cancelled, 19:47) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/52340295140)
+- 19:56 aksam_denetim_tetikle → Aksam Denetimi: **CALISIYOR** (in_progress, 19:57) [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/52569181645)
 
-## (b) Başarısız çalışmalar (3)
+## (b) Başarısız çalışmalar (1)
 
-- 17:45 Kurum Taramasi (schedule): tara / Commit [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/52318364936)
-- 14:37 Risk ve Saglik Paketi (repository_dispatch): saglik / Saglik kontrolu [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/52286858544)
-- 09:05 Risk ve Saglik Paketi (repository_dispatch): saglik / Saglik kontrolu [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/52236519008)
+- 15:19 E-posta Denemesi (workflow_dispatch): deneme / Bilerek basarisiz bitir [çalışma](https://github.com/altuguven-lab/bist-veri/actions/runs/52519211942)
 
-Bilgi: schedule / workflow_run çalışmaları: Arastirma Akisi (schedule) 2, BIST Veri Guncelleme (schedule) 1, BIST100 Tarama (workflow_run) 1, BIST100 Uyelik Geri (schedule) 1, Bilanco Takvimi (schedule) 1, Deger Tarama (workflow_run) 1, Endeks KAP Topla (schedule) 1, Gunluk Gozlem Cetveli (schedule) 1, H6 Golge Izleme (schedule) 1, Haber Akisi Guncelle (schedule) 3, KAP Bildirim Guncelle (schedule) 1, KAP Finansal Rapor Tarihleri (schedule) 2, KAP PDF Ozet (schedule) 1, KAP ikincil (schedule) 2, Kopru Nabiz (schedule) 1, Kuresel Gosterge (schedule) 2, Kurum Taramasi (schedule) 1, Makro Guncel Durum (workflow_run) 3, PIT envanteri (schedule) 1, Paket83 Olcum (workflow_run) 1, Pazartesi Paketi (schedule) 1, Risk ve Saglik Paketi (schedule) 1, Sabah Veri Paketi (schedule) 1, TCMB EVDS Veri (schedule) 1, TCMB EVDS Veri (workflow_run) 1, TCMB Yayin Takibi (schedule) 1, TV Arsiv Birlestir (schedule) 1, Temel Veri Topla (schedule) 1, Veri Arsivi Haber (schedule) 4, Yabanci Oran Arsiv (schedule) 1
+Bilgi: schedule / workflow_run çalışmaları: Aday tablosu (schedule) 1, Aksam Denetimi (schedule) 2, Alarm Karnesi (schedule) 1, Arastirma Akisi (schedule) 2, Açığa Satış Topla (schedule) 2, BIST Resmi Veri (schedule) 1, BIST Veri Guncelleme (schedule) 1, Bilanco Takvimi (schedule) 1, Dusuk Teyit x Yuksek Hareket Gozlem (schedule) 1, Gunluk Gozlem Cetveli (schedule) 1, H12 P4 Hacimli (schedule) 1, H16 Alarm Rejim (schedule) 1, H4 Golge Izleme (schedule) 1, H5 Alarm Filtresi (schedule) 1, H6 Golge Izleme (schedule) 1, Haber Akisi Guncelle (schedule) 2, IP8 gunluk sinyal arsivi (schedule) 1, KAP Bildirim Guncelle (schedule) 1, KAP Finansal Rapor Tarihleri (schedule) 1, KAP PDF Ozet (schedule) 1, KAP ikincil (schedule) 2, Konsensus Topla (schedule) 1, Kopru Nabiz (schedule) 1, Kopru Sessizlik Izleyici (schedule) 3, Kopru oz testi (schedule) 1, Kuresel Gosterge (schedule) 3, Kurum Taramasi (schedule) 3, Makro Akim Reel (schedule) 1, Makro Guncel Durum (workflow_run) 5, Paket83 Olcum (schedule) 1, Paket83 Olcum (workflow_run) 2, Risk ve Saglik Paketi (schedule) 1, SQZ Skoru (VIOP Sikisma Radari) (schedule) 1, Sabah Veri Paketi (schedule) 1, Seans Kapanisi Paketi (schedule) 1, Senaryo Esik Kontrolu (schedule) 1, TCMB EVDS Veri (schedule) 1, TCMB EVDS Veri (workflow_run) 3, TCMB Yayin Takibi (schedule) 3, VIOP Hisse Vadeli Özet (schedule) 2, Veri Arsivi Gunluk (schedule) 1, Veri Arsivi Haber (schedule) 4, Yabanci Oran Arsiv (schedule) 1, Yakalama orani (schedule) 1, Yatirilabilir referans (schedule) 1
 
 ## (c) Köprü ve alarmlar
 
-- Köprü commit'leri (Cloudflare tek köprü; Pipedream 08.12'den beri kapalı): TV sinyal CF 15 commit / 99 kayıt, Piyasa günlük CF 1
-- GUNLUK_OZET kapsaması: {'durum': 'TAM', 'beklenen': 32, 'gelen': 32, 'eksik': [], 'ana_surum': 'v163.2', 'denetim_tr': '28.12 18:31'}
-- Alarm sayımı (aylık arşiv, eventId tekil): 67 (GUNLUK_OZET hariç), IC_STOP 9, P2_ADAY 1, P3_HACIM_BEKLE 6, P3_SKOR_AL 1, P4_HAZIRLIK 9, SEKTOR_ROTASYONU 41
+- Köprü commit'leri (Cloudflare tek köprü; Pipedream 08.12'den beri kapalı): TV sinyal CF 34 commit / 218 kayıt, Piyasa günlük CF 1
+- GUNLUK_OZET kapsaması: {'durum': 'TAM', 'beklenen': 32, 'gelen': 32, 'eksik': [], 'ana_surum': 'v163.2', 'denetim_tr': '29.12 18:31'}
+- Alarm sayımı (aylık arşiv, eventId tekil): 186 (GUNLUK_OZET hariç), EKLEME_ADAYI 1, IC_STOP 22, P2_ADAY 16, P3_HACIM_BEKLE 48, P3_RADAR 17, P3_SKOR_AL 20, P4_HAZIRLIK 53, TASIMA 9
 
 ## (d) Veri tazeliği ve tutarlılık (brifing_on_kontrol.py, akşam)
 
@@ -31,9 +27,7 @@ Bilgi: schedule / workflow_run çalışmaları: Arastirma Akisi (schedule) 2, BI
 - Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: Gelecek haftanin tek seferlik olaylari girilmemis (yalniz kurallar var)
 - Erişilemeyen: arastirma/haber: ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi
 - Erişilemeyen: arastirma/kuresel_gorunum: ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi
-- Hedef/fiyat oranı tuhaf: MGROS Tacirler Yatırım 2026-12-22 (oran 2.26)
-- Hedef/fiyat oranı tuhaf: SAHOL Tacirler Yatırım 2026-12-22 (oran 2.41)
-- Hedef/fiyat oranı tuhaf: ASTOR Tacirler Yatırım 2026-12-22 (oran 2.28)
-- Hedef/fiyat oranı tuhaf: RGYAS Gedik Yatırım 2026-12-22 (oran 2.23)
+- Hedef/fiyat oranı tuhaf: SAHOL Tacirler Yatırım 2026-12-22 (oran 2.3)
+- Hedef/fiyat oranı tuhaf: ASTOR Tacirler Yatırım 2026-12-22 (oran 2.26)
 
 Gözlem amaçlıdır, tavsiye değildir.
