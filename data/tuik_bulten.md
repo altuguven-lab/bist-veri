@@ -1,6 +1,6 @@
 # TÜİK haber bültenleri
 
-Üretim: 2026-12-29 14:53 TR · liste: OK · içerik: YOK
+Üretim: 2026-12-29 17:23 TR · liste: HATA · içerik: YOK
 
 Kaynak: www.tuik.gov.tr ana sayfa bülten listesi ve veriportali.tuik.gov.tr bülten sayfaları (birincil). Salt veri, tavsiye değildir.
 
@@ -12,5 +12,10 @@ Kaynak: www.tuik.gov.tr ana sayfa bülten listesi ve veriportali.tuik.gov.tr bü
 | [Bitkisel Üretim İstatistikleri](https://veriportali.tuik.gov.tr/tr/press/58007) | 2026 |  |  |  |  | ATLANDI |
 | [Küçük ve Orta Büyüklükteki Girişim İstatistikleri](https://veriportali.tuik.gov.tr/tr/press/58014) | 2025 |  |  |  |  | ATLANDI |
 | [Yıllık Sanayi ve Hizmet İstatistikleri Yatırım Harcamaları](https://veriportali.tuik.gov.tr/tr/press/58309) | 2025 |  |  |  |  | ATLANDI |
+
+## Notlar
+
+- Ana sayfa okunamadi: The read operation timed out
+- Liste okunamadi; 2026-12-29T11:53:49.785689+00:00 tarihli son basarili liste gosteriliyor.
 
 Gözlem amaçlıdır, tavsiye değildir.
