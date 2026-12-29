@@ -1,56 +1,68 @@
 {
  "gun": "2026-12-29",
- "son_bar": null,
- "fiyat_guncelleme_utc": "2026-12-29T07:05:43.753508Z",
- "alarmlar": [],
+ "son_bar": "2026-12-29 10:15:00+03:00",
+ "fiyat_guncelleme_utc": "2026-12-29T07:35:48.000759Z",
+ "alarmlar": [
+  {
+   "saat_tr": "10:30",
+   "kod": "ASELS",
+   "sinyal": "P3_SKOR_AL",
+   "karar": "ADAY AL",
+   "tip": "giris",
+   "alarm_fiyat": 372.0,
+   "alarmda_gun_ici_pct": 1.92,
+   "son": 370.5,
+   "alarmdan_pct": -0.4
+  }
+ ],
  "adaylar": [
   {
    "kod": "DOHOL",
    "durum": "ARASTIR",
    "aday_gunu": "2026-12-28",
-   "gun_ici_pct": null
+   "gun_ici_pct": 0.86
   },
   {
    "kod": "TOASO",
    "durum": "ARASTIR",
    "aday_gunu": "2026-12-28",
-   "gun_ici_pct": null
+   "gun_ici_pct": 0.61
   },
   {
    "kod": "ANSGR",
    "durum": "ARASTIR",
    "aday_gunu": "2026-12-28",
-   "gun_ici_pct": null
+   "gun_ici_pct": -0.18
   },
   {
    "kod": "TUPRS",
    "durum": "IZLE",
    "aday_gunu": "2026-12-28",
-   "gun_ici_pct": null
+   "gun_ici_pct": -0.14
   },
   {
    "kod": "THYAO",
    "durum": "IZLE",
    "aday_gunu": "2026-12-28",
-   "gun_ici_pct": null
+   "gun_ici_pct": 0.6
   },
   {
    "kod": "BIMAS",
    "durum": "IZLE",
    "aday_gunu": "2026-12-28",
-   "gun_ici_pct": null
+   "gun_ici_pct": 1.41
   },
   {
    "kod": "GLYHO",
    "durum": "IZLE",
    "aday_gunu": "2026-12-28",
-   "gun_ici_pct": null
+   "gun_ici_pct": 1.11
   },
   {
    "kod": "AYGAZ",
    "durum": "IZLE",
    "aday_gunu": "2026-12-28",
-   "gun_ici_pct": null
+   "gun_ici_pct": -1.18
   }
  ],
  "onceki_kapanis_gunu": "2026-12-28"
