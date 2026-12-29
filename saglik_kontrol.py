@@ -155,10 +155,36 @@ def issue_ac(baslik, govde):
     # kanallarinda sonraki TUM ariza kayitlarini engelliyordu (izleyici fiilen sessizdi).
     if acik_issue_var_mi(baslik):
         print(f"Atlandi (acik issue var): {baslik}")
-        return
+        return False
     r = github_api(f"/repos/{REPO}/issues", "POST",
                    {"title": baslik, "body": govde, "labels": ["saglik"]})
     print(f"ISSUE ACILDI: {baslik}" if r else f"ISSUE ACILAMADI: {baslik}")
+    return bool(r)
+
+
+def sessizlik_ariza(a):
+    """(baslik, aciklama) ya da None. a: tv_alerts_latest.json icerigi."""
+    # 18:11'deki gunluk ozet, ogleden sonraki kesintiyi gizlemesin diye sayilmaz.
+    zaman = [k.get("zaman_utc") or "" for k in a.get("sinyal_gecmisi", []) if k.get("sinyal") != "GUNLUK_OZET"]
+    sure = sessizlik_dk(simdi_utc(), max(zaman, default=""))
+    if sure is None or sure < SESSIZLIK_ESIK_DK:
+        return None
+    return ("SAGLIK: ALARM SESSIZLIGI",
+            f"Seansta {sure} dakika hicbir hisseden canli alarm gelmedi (esik {SESSIZLIK_ESIK_DK} dk). Son alarm: {max(zaman, default='-')} (UTC). "
+            "TradingView > Alarmlar: 'Durduruldu' yaziyor mu? Uyelik ve canli veri aboneligi etkin mi? "
+            "Yarim gun seansta dikkate almayin.")
+
+
+def yalniz_sessizlik():
+    """29.12 (paket208): update.yml seansta 30 dakikada bir cagirir (python saglik_kontrol.py sessizlik). Kayit YENI acildiysa 1 doner:
+    is kirmizi biter, GitHub hem kayit hem basarisiz is e-postasi gonderir. Ayni gun tekrar etmez. Dosya okunamazsa susar
+    (tam saglik kontrolunun isi)."""
+    a = oku("data/tv_alerts_latest.json")
+    ariza = None if "_okuma_hatasi" in a else sessizlik_ariza(a)
+    if not ariza:
+        print("Alarm sessizligi yok")
+        return 0
+    return int(issue_ac(f"{ariza[0]} - {simdi_utc().strftime('%d.%m.%Y')}", ariza[1] + "\n\nRunbook: FELAKET_RUNBOOK.md"))
 
 
 def main():
@@ -198,15 +224,10 @@ def main():
         arizalar.append(("SAGLIK: SINYAL kanali", f"tv_alerts_latest.json okunamadi: {a['_okuma_hatasi']}"))
     else:
         # 08.12 (paket89): Pipedream kota denetimi kaldirildi (kopru Cloudflare)
-        # 29.12 (paket207): seans ici sessizlik. Asil uyari kopruden Telegram'a gider; bu yedektir.
-        # 18:11'deki gunluk ozet, ogleden sonraki kesintiyi gizlemesin diye sayilmaz.
-        zaman = [k.get("zaman_utc") or "" for k in a.get("sinyal_gecmisi", []) if k.get("sinyal") != "GUNLUK_OZET"]
-        sure = sessizlik_dk(simdi_utc(), max(zaman, default=""))
-        if sure is not None and sure >= SESSIZLIK_ESIK_DK:
-            arizalar.append(("SAGLIK: ALARM SESSIZLIGI",
-                             f"Seansta {sure} dakika hicbir hisseden canli alarm gelmedi (esik {SESSIZLIK_ESIK_DK} dk). "
-                             "TradingView > Alarmlar: 'Durduruldu' yaziyor mu? Uyelik ve canli veri aboneligi etkin mi? "
-                             "Yarim gun seansta dikkate almayin."))
+        # 29.12 (paket207/208): seans ici sessizlik
+        ariza = sessizlik_ariza(a)
+        if ariza:
+            arizalar.append(ariza)
 
     # 4) Portfoy ve islem gunlugu (K2): varlik + gecerlilik + zorunlu alanlar
     # 24.08 DUZELTME: islem_gunlugu.json 20.08'de olay-tabanli semaya
@@ -308,4 +329,6 @@ def main():
 
 
 if __name__ == "__main__":
+    if sys.argv[1:] == ["sessizlik"]:
+        sys.exit(yalniz_sessizlik())
     main()
