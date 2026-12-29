@@ -3,15 +3,15 @@
 KANIT YOK: aday listesi dogrulanmadi. Kart, karar aninda bilinenleri ve islemin gercekte nasil gerceklesebilecegini gosterir; alim-satim onerisi degildir. Kayma ve tez iptal kurali VARSAYIMDIR (gozlenmedi/olculmedi).
 
 ## 2026-12-28 · TOASO (F+T; skor 2)
-- Karar: kesim 2026-12-28 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit - UTC) · veri kesimi 2026-12-28
+- Karar: kesim 2026-12-28 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit 2026-12-28T17:37 UTC) · veri kesimi 2026-12-28
 - RS20 17.67 (evrende 6/100) · sektor Metal Esya Makina medyani -7.49 → fark 25.16
 - Likidite 20g ort. 1115.1 mn TL (yuksek) · gun ici aralik medyani %3.58 · kayma varsayimi tek yon %0.05
 - Karar fiyati (d kapanis) 287.0 · tez iptal seviyesi 241.7 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
-- KAP birincil ✅: son 5 gunde yok · ikincil ◐: 2026-12-28T18:33 Tofaş, Bursa fabrikasında yıl sonu envanteri için üretime ara verecek
+- KAP birincil ✅: son 5 gunde yok · ikincil ◐: -
 - Masa: d+1 acilis seansi (09:40-10:00 TR emir toplama) · durum d+1 verisi bekleniyor
 
 ## 2026-12-28 · DOHOL (F+T; skor 2)
-- Karar: kesim 2026-12-28 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit - UTC) · veri kesimi 2026-12-28
+- Karar: kesim 2026-12-28 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit 2026-12-28T17:37 UTC) · veri kesimi 2026-12-28
 - RS20 30.2 (evrende 1/100) · sektor Holding ve Yatirim medyani 0.29 → fark 29.91
 - Likidite 20g ort. 341.6 mn TL (orta) · gun ici aralik medyani %3.0 · kayma varsayimi tek yon %0.1
 - Karar fiyati (d kapanis) 18.6 · tez iptal seviyesi 14.34 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
@@ -19,7 +19,7 @@ KANIT YOK: aday listesi dogrulanmadi. Kart, karar aninda bilinenleri ve islemin 
 - Masa: d+1 acilis seansi (09:40-10:00 TR emir toplama) · durum d+1 verisi bekleniyor
 
 ## 2026-12-28 · ANSGR (F+T; skor 2)
-- Karar: kesim 2026-12-28 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit - UTC) · veri kesimi 2026-12-28
+- Karar: kesim 2026-12-28 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit 2026-12-28T17:37 UTC) · veri kesimi 2026-12-28
 - RS20 16.92 (evrende 8/100) · sektor Sigorta medyani -0.58 → fark 17.5
 - Likidite 20g ort. 72.4 mn TL (dusuk) · gun ici aralik medyani %3.11 · kayma varsayimi tek yon %0.25
 - Karar fiyati (d kapanis) 22.74 · tez iptal seviyesi 19.94 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
