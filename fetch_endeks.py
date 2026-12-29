@@ -78,10 +78,16 @@ GUN_SONU_SAKLA = 7
 
 
 def onceki_dosya():
+    """29.12 (paket209): bir gosterge tek calismada cekilemezse 'gostergeler'den duser. Gun sonu gecmisi bu yuzden siliniyordu
+    (29.12 12:05 XU100; terminalde tum yuzdeler bos kaldi). Gecmis ayrica 'gun_sonlari_yedek' alaninda tasinir."""
     try:
-        return json.load(open("data/endeks_intraday.json", encoding="utf-8")).get("gostergeler") or {}
+        d = json.load(open("data/endeks_intraday.json", encoding="utf-8"))
     except Exception:
         return {}
+    out = dict(d.get("gostergeler") or {})
+    for ad, gs in (d.get("gun_sonlari_yedek") or {}).items():
+        out.setdefault(ad, {"gun_sonlari": gs})
+    return out
 
 
 def gun_sonu_kontrol(ad, v, eski):
@@ -92,6 +98,11 @@ def gun_sonu_kontrol(ad, v, eski):
             gs[x["t"][:10]] = x["k"]          # her tarihin son bari (seri zaman sirali)
     elif v.get("bar_zamani"):
         gs[v["bar_zamani"][:10]] = v["son"]
+    # 29.12 (paket209): onceki gun hic yoksa tarihi bilinen onceki kapanisla tamamla (previous_close'un tarihi kesin degil, kullanilmaz)
+    bar_gun, ot = (v.get("bar_zamani") or "")[:10], v.get("onceki_kapanis_tarihi")
+    if ot and v.get("onceki_kapanis") and v.get("onceki_kapanis_kaynak") in ("gunluk_seri", "depo_gunluk_arsiv") \
+            and ot < bar_gun and not any(t < bar_gun for t in gs):
+        gs[ot] = v["onceki_kapanis"]
     gs = dict(sorted(gs.items())[-GUN_SONU_SAKLA:])
     v["gun_sonlari"] = gs
     v["degisim_guvenilir"] = True
@@ -201,6 +212,7 @@ def main():
         "kaynak": "Yahoo Finance (yfinance) - birkac dakika gecikmeli, ANLIK DEGIL. Resmi kapanis icin borsaistanbul.com/TCMB esastir.",
         "eksik": [a for a in GOSTERGELER if a not in sonuc],
         "gostergeler": sonuc,
+        "gun_sonlari_yedek": {a: x["gun_sonlari"] for a, x in {**eski, **sonuc}.items() if x.get("gun_sonlari")},
     })
     print(f"Tamamlandi: {len(sonuc)}/{len(GOSTERGELER)} gosterge. Eksik: {[a for a in GOSTERGELER if a not in sonuc]}")
 
