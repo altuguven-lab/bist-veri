@@ -1,6 +1,6 @@
 # Yakalama orani ve getiri ayristirmasi (bilgi katmani; tavsiye degildir)
 
-Uretim 2026-12-29T02:00 UTC | on kayit: 2026-12-16
+Uretim 2026-12-29T23:47 UTC | on kayit: 2026-12-16
 
 R = P (piyasa, BIST 100 esit agirlik) + S (secim: ayni hissenin yakin pencerelerdeki ortalamasi - piyasa) + Z (zamanlama: secilen giris aninin yakin girislere ustunlugu). Yakalama = R / pencere icindeki en iyi tek alis-satis. Birim: olay basina %, maliyet sonrasi.
 
@@ -8,7 +8,7 @@ Olay, kaydirilmis 20 pencerenin hepsi (giris -10..+10 islem gunu) fiyatlanabildi
 
 | Grup | Olay (gun) / bekleyen / olculemez | R | P | S | Z | Z gun-t | Z plasebo p | Yakalama medyan | Tavan ort. | Hukum |
 |---|---|---|---|---|---|---|---|---|---|---|
-| ADAY | 0 / 33 / 0 | - | - | - | - | - | - | - | - | VERI_YOK |
+| ADAY | 0 / 36 / 0 | - | - | - | - | - | - | - | - | VERI_YOK |
 | P2a | 3 (3) / 13 / 0 | 1.315 | -0.606 | 0.953 | 0.968 | 0.49 | 0.2892 | 0.427 | 4.379 | BEKLIYOR (gereken 40) |
 | P2b | 2 (2) / 9 / 0 | -0.555 | -0.359 | 0.332 | -0.527 | None | 0.5851 | -0.806 | 2.735 | BEKLIYOR (gereken 40) |
 
