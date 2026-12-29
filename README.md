@@ -23,6 +23,7 @@ araştırma (backtest) katmanı.
 > - **Telegram:** Worker gönderir; alarm etiketi (AKSİYON/İZLE/BİLGİ) `data/alarm_etiket.json`'dan KV'ye alınır.
 > - **Pipedream: DEVRE DIŞI (08.12.2026, paket89).** Kota nedeniyle 05.12'den beri 503 dönüyordu; IP-8 ve V195 kayıtları 04.12'den sonra yazılmadı. Bütün alarmlar (V163, IP-8, V195, PIYASA_GUNLUK) artık Cloudflare köprüsüne gider. Google Sheets yazımı Pipedream'e bağlıysa o da durmuştur.
 > - **Tazelik uyarısı:** IP-8 kaydı 10:30'a, V195 kaydı 18:40'a kadar gelmezse köprü Telegram'a uyarı gönderir; `saglik_kontrol.py` işlem günü takvimine göre GitHub Issue açar.
+> - **Alarm sessizliği (29.12, paket207):** Seansta 2 saat hiçbir hisseden canlı alarm gelmezse köprü Telegram'a uyarı gönderir (30 dakikada bir bakar); `saglik_kontrol.py` 14:36 ve 18:44 çalışmalarında yedek olarak GitHub Issue açar.
 > - **Son doğrulanmış teslim:** Arşivde Cloudflare kökenli kayıtlar ve günlük özet kapsaması (`gunluk_ozet_kapsama.py`).
 > - **Zamanlayıcı:** GitHub `schedule:` gecikmeli çalıştığı için işler Worker'ın zamanlı tetiğinden (repository_dispatch, `ZAMANLI` tablosu) başlatılır.
 >

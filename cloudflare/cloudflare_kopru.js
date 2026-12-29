@@ -658,12 +658,52 @@ export async function kuyrukUyari(env, zamanMs) {
   return out;
 }
 
+// 29.12 (paket207): SEANS ICI SESSIZLIK. 25.12 14:00'te TradingView butun alarmlari durdurdu, 28.12'ye kadar fark edilmedi.
+// Seansta (10:00-18:00 TR) 30 dakikada bir bakar: 2 saattir hicbir hisseden canli alarm gelmediyse Telegram'a uyari.
+// Ayni kesinti icin bir kez uyarir. Depo okunamazsa ya da kayit kuyrukta bekliyorsa uyarmaz (kuyrukUyari'nin isi).
+export const SESSIZLIK_ESIK_DK = 120;
+export function sessizlikDk(zamanMs, sonIso) {
+  const d = new Date(zamanMs);
+  const acilis = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), 7, 0);
+  const son = Date.parse(sonIso || "");
+  return Math.floor((zamanMs - Math.max(acilis, Number.isFinite(son) ? son : 0)) / 60000);
+}
+export async function sessizlikUyari(env, zamanMs) {
+  const d = new Date(zamanMs);
+  const dk = d.getUTCHours() * 60 + d.getUTCMinutes(), g = d.getUTCDay();
+  if (dk % 30 !== 0 || dk < 9 * 60 || dk > 15 * 60 || g === 0 || g === 6 || !env.TELEGRAM_TOKEN || !env.TELEGRAM_CHAT) return null;
+  const m = await gh(env).oku(PATH).catch(() => null);
+  if (!m?.icerik) return "okunamadi";
+  const son = (m.icerik.sinyal_gecmisi || []).map((k) => k.zaman_utc || "").sort().pop() || "";
+  const sure = sessizlikDk(zamanMs, son);
+  if (sure < SESSIZLIK_ESIK_DK) return "tamam";
+  const bugun = trTarih(zamanMs);
+  const kv = `uyari:sessiz:${bugun}:${son}`;
+  if (await env.OLAYLAR.get(kv)) return "zaten uyarildi";
+  try {
+    const r = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/contents/config/market_calendar.yml?ref=main`,
+      { headers: { Authorization: `Bearer ${env.GITHUB_TOKEN}`, Accept: "application/vnd.github.raw", "User-Agent": "bist-veri-cloudflare" } });
+    if (r.ok && (await r.text()).includes(bugun)) return "tatil";
+  } catch (e) { /* takvim okunamazsa denetime devam */ }
+  if ((await env.OLAYLAR.list({ prefix: "ev:" })).keys.length) return "kuyrukta kayit var";
+  const sonTr = son ? new Date(Date.parse(son) + 3 * 3600 * 1000).toISOString().slice(0, 16).replace("T", " ") : "-";
+  const y = await fetch(`https://api.telegram.org/bot${env.TELEGRAM_TOKEN}/sendMessage`, {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ chat_id: env.TELEGRAM_CHAT, text: `ALARM SESSIZLIGI | Seansta ${sure} dakikadir hicbir hisseden alarm gelmedi. ` +
+      `Son alarm: ${sonTr} TR.\nTradingView > Alarmlar: "Durduruldu" yaziyor mu? Uyelik ve canli veri aboneligi etkin mi? ` +
+      `(Yarim gun seansta bu uyariyi dikkate almayin.)` }),
+  }).catch(() => null);
+  if (!y?.ok) return "gonderilemedi";                                     // kilit yazilmaz; 30 dk sonra yeniden denenir
+  await env.OLAYLAR.put(kv, "1", { expirationTtl: 2 * 24 * 3600 });
+  return `uyari: ${sure} dk`;
+}
+
 export default {
   fetch: (request, env, ctx) => kabul(request, env, ctx),
   // iki aktarma birbirinden bagimsiz: biri hata verirse digeri yine calisir
   // aktarmalar ve zamanli tetik birbirinden bagimsiz: biri hata verirse digerleri yine calisir
   scheduled: (event, env, ctx) => ctx.waitUntil(Promise.allSettled([
     aktar(env), aktar(env, new Date(), "gv:", GOLGE_PATH, GOLGE_ARSIV), piyasaAktar(env), zamanliTetik(env, event.scheduledTime), etiketTazele(env, event.scheduledTime),
-    tazelikUyari(env, event.scheduledTime), kuyrukUyari(env, event.scheduledTime),
+    tazelikUyari(env, event.scheduledTime), kuyrukUyari(env, event.scheduledTime), sessizlikUyari(env, event.scheduledTime),
     ozTest(env, event.scheduledTime), testAktar(env, event.scheduledTime)])),
 };

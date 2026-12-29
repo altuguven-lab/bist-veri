@@ -6,7 +6,7 @@ Uc veri kanalinin canliligini denetler; ariza durumunda GitHub Issue acar
 Denetimler:
 1. bist_quotes.json  : seans saatinde 30 dk'dan eskiyse ARIZA
 2. haber_akisi.json  : 2 saatten eskiyse ARIZA (7/24 kanal)
-3. tv_alerts_latest  : okunabilir/gecerli JSON mu (sinyal yoklugu ariza DEGIL)
+3. tv_alerts_latest  : okunabilir/gecerli JSON mu; (29.12.2026, paket207) seansta 2 saat hic alarm yoksa ARIZA
 4. kaynak_sagligi    : haber kaynagi 0 haber veriyorsa bilgi notu
 5. (08.12.2026, paket89) Pipedream devre disi: kota denetimi kaldirildi. IP-8 / V195 gunluk kayitlari artik
    Cloudflare koprusunden gelir ve ISLEM GUNU takvimine gore denetlenir (beklenen kayit tarihi; 80 saatlik esik degil).
@@ -75,6 +75,25 @@ def beklenen_tarih(simdi, saat_utc, tatiller):
 
 def simdi_utc():
     return datetime.datetime.now(datetime.timezone.utc)
+
+
+SESSIZLIK_ESIK_DK = 120
+
+
+def sessizlik_dk(simdi, son_iso):
+    """29.12 (paket207): seansta son canli alarmdan (ya da 10:00 TR acilistan) bu yana gecen dakika. Seans sonrasi calismada
+    18:00 TR esas alinir. Islem gunu degilse ya da acilistan once None."""
+    g = simdi.replace(second=0, microsecond=0)
+    if simdi.weekday() >= 5 or simdi.strftime("%Y-%m-%d") in TATIL_GUNLERI:
+        return None
+    acilis, kapanis = g.replace(hour=SEANS_BAS, minute=0), g.replace(hour=SEANS_SON, minute=0)
+    if simdi < acilis:
+        return None
+    try:
+        son = datetime.datetime.fromisoformat(str(son_iso).replace("Z", "+00:00"))
+    except ValueError:
+        son = acilis
+    return max(0, int((min(simdi, kapanis) - max(son, acilis)).total_seconds() // 60))
 
 
 def oku(yol):
@@ -178,7 +197,16 @@ def main():
     if "_okuma_hatasi" in a:
         arizalar.append(("SAGLIK: SINYAL kanali", f"tv_alerts_latest.json okunamadi: {a['_okuma_hatasi']}"))
     else:
-        pass   # 08.12 (paket89): Pipedream kota denetimi kaldirildi (kopru Cloudflare)
+        # 08.12 (paket89): Pipedream kota denetimi kaldirildi (kopru Cloudflare)
+        # 29.12 (paket207): seans ici sessizlik. Asil uyari kopruden Telegram'a gider; bu yedektir.
+        # 18:11'deki gunluk ozet, ogleden sonraki kesintiyi gizlemesin diye sayilmaz.
+        zaman = [k.get("zaman_utc") or "" for k in a.get("sinyal_gecmisi", []) if k.get("sinyal") != "GUNLUK_OZET"]
+        sure = sessizlik_dk(simdi_utc(), max(zaman, default=""))
+        if sure is not None and sure >= SESSIZLIK_ESIK_DK:
+            arizalar.append(("SAGLIK: ALARM SESSIZLIGI",
+                             f"Seansta {sure} dakika hicbir hisseden canli alarm gelmedi (esik {SESSIZLIK_ESIK_DK} dk). "
+                             "TradingView > Alarmlar: 'Durduruldu' yaziyor mu? Uyelik ve canli veri aboneligi etkin mi? "
+                             "Yarim gun seansta dikkate almayin."))
 
     # 4) Portfoy ve islem gunlugu (K2): varlik + gecerlilik + zorunlu alanlar
     # 24.08 DUZELTME: islem_gunlugu.json 20.08'de olay-tabanli semaya
