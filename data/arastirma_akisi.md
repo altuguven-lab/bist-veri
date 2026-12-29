@@ -55,13 +55,13 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 | Tarih | Sembol | Kurum (kademe) | Hedef TL | Tavsiye | Revizyon | Kaynak |
 |---|---|---|---|---|---|---|
+| 2026-12-29 | BRSAN | Phillip Capital (B) | 712.0 | Endeks Üstü Getiri | ASAGI (965.0 → -26.2%) | ✅ (toplayıcı) |
 | 2026-12-29 | ALBRK | ÜNLÜ & Co (A-) | 9.51 | AL | YENI_KAYIT | ✅ (toplayıcı) |
 | 2026-12-29 | TSKB | ÜNLÜ & Co (A-) | 12.93 | AL | ASAGI (16.8 → -23.0%) | ✅ (toplayıcı) |
 | 2026-12-29 | YUNSA | KuveytTürk Yatırım (-) | 8.6 | AL | YENI_KAYIT | ✅ (toplayıcı) |
 | 2026-12-28 | TRGYO | Phillip Capital (B) | 165.0 | Endeks Üstü Getiri | YENI_KAYIT | ✅ (toplayıcı) |
 | 2026-12-28 | TABGD | Phillip Capital (B) | 336.0 | Endeks Üstü Getiri | YENI_KAYIT | ✅ (toplayıcı) |
 | 2026-12-28 | GWIND | Phillip Capital (B) | 32.0 | Endeks Üstü Getiri | ASAGI (49.1 → -34.8%) | ✅ (toplayıcı) |
-| 2026-12-28 | BRSAN | Phillip Capital (B) | 965.0 | Endeks Üstü Getiri | YENI_KAYIT | ✅ (toplayıcı) |
 | 2026-12-28 | AYGAZ | ÜNLÜ & Co (A-) | 402.0 | AL | YUKARI (185.0 → 117.3%) ⚠ buyuk fark: pay/hak duzeltmesi ya da eski kayit olabilir, teyitsiz | ✅ (toplayıcı) |
 | 2026-12-28 | ARCLK | Yapı Kredi Yatırım (A) | 110.0 | AL | AYNI | ✅ (toplayıcı) |
 | 2026-12-25 | ARCLK | Gedik Yatırım (B) | 104.1 | Endekse Paralel Getiri | AYNI | ✅ (toplayıcı) |
