@@ -1,46 +1,56 @@
 {
- "uretim_utc": "2026-12-25T21:26",
+ "uretim_utc": "2026-12-29T00:42",
  "sembol": {
-  "hisse": null,
+  "hisse": "ZPX30.IS",
   "likidite": "ZTLRK.IS"
  },
  "xu030_kaynak": "borsaistanbul.com (data/bist_resmi_gecmis.json)",
  "donemler": {
   "Ileri (gunluk kayit)": {
    "bas": "2026-12-18",
-   "son": "2026-12-24",
-   "seans": 4,
-   "hisse_araci_pct": 1.247,
-   "likidite_araci_brut_pct": 0.617,
-   "likidite_araci_net_senaryo_pct": 0.509,
-   "model_nakit_pct": 0.395,
-   "referans_brut_pct": 0.759,
-   "referans_net_senaryo_pct": 0.675,
-   "xu030_pct": 1.096,
-   "hisse_araci_ortak_pct": 1.247,
-   "takip_farki_puan": 0.151,
-   "takip_son": "2026-12-24",
+   "son": "2026-12-28",
+   "seans": 5,
+   "hisse_araci_pct": 1.353,
+   "likidite_araci_brut_pct": 0.844,
+   "likidite_araci_net_senaryo_pct": 0.696,
+   "model_nakit_pct": 0.494,
+   "referans_brut_pct": 0.959,
+   "referans_net_senaryo_pct": 0.844,
+   "xu030_pct": 0.465,
+   "hisse_araci_ortak_pct": 1.353,
+   "takip_farki_puan": 0.888,
+   "takip_son": "2026-12-28",
    "takip_eksik_seans": [],
-   "likidite_eksi_model_nakit_puan": 0.114
+   "likidite_eksi_model_nakit_puan": 0.202
   },
   "Portfoy kiyasi ileri donemi (bilgi)": {
    "yetersiz": "olculemez: Yahoo bu BYF'ler icin gecmis fiyat vermiyor"
   }
  },
- "hata": "ZPX30.IS: YFRateLimitError; ZPX30F.IS: YFRateLimitError",
+ "hata": null,
  "veri_ozet": {
-  "hisse": null,
+  "hisse": {
+   "satir": 1,
+   "ilk": "2026-12-28",
+   "son": "2026-12-28"
+  },
   "likidite": {
    "satir": 1,
-   "ilk": "2026-12-25",
-   "son": "2026-12-25"
+   "ilk": "2026-12-28",
+   "son": "2026-12-28"
   },
   "xu030": {
-   "satir": 26,
+   "satir": 27,
    "ilk": "2026-11-20",
-   "son": "2026-12-25"
+   "son": "2026-12-28"
   },
   "kayit_tarihi": "2026-12-03",
-  "veri_bas": "2026-12-03"
- }
+  "veri_bas": "2026-12-03",
+  "ortak": 1,
+  "doldurulan": {
+   "hisse": 0,
+   "likidite": 0
+  }
+ },
+ "gunluk_eklenen": 1
 }
