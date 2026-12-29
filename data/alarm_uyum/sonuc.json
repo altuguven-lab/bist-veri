@@ -1,0 +1,674 @@
+{
+ "uretim_utc": "2026-12-29T08:16",
+ "surum": "v163.2",
+ "donem": [
+  "2026-11-11",
+  "2026-12-28"
+ ],
+ "alarm": 4979,
+ "kontroller": {
+  "K1_fiyat": {
+   "uyumlu": 3191,
+   "uyumsuz": 0,
+   "olculemedi": 1057,
+   "uyum_pct": 100.0
+  },
+  "K2_relvol": {
+   "uyumlu": 3043,
+   "uyumsuz": 35,
+   "olculemedi": 1170,
+   "uyum_pct": 98.9
+  },
+  "K3_p3_skor_al": {
+   "uyumlu": 119,
+   "uyumsuz": 0,
+   "olculemedi": 3,
+   "uyum_pct": 100.0
+  },
+  "K5_ic_stop": {
+   "uyumlu": 352,
+   "uyumsuz": 0,
+   "olculemedi": 5,
+   "uyum_pct": 100.0
+  },
+  "K6_bekleme": {
+   "uyumlu": 2845,
+   "uyumsuz": 18,
+   "olculemedi": 0,
+   "uyum_pct": 99.4
+  },
+  "K7_gunluk_ozet": {
+   "uyumlu": 1020,
+   "uyumsuz": 36,
+   "olculemedi": 0,
+   "uyum_pct": 96.6
+  },
+  "K8_mesaj": {
+   "uyumlu": 3507,
+   "uyumsuz": 0,
+   "olculemedi": 0,
+   "uyum_pct": 100.0
+  }
+ },
+ "K4_kacan_p3": {
+  "bakilan_bar": 136,
+  "p3_geldi": 101,
+  "aday_eksik": 35
+ },
+ "p3_bilgi": {
+  "htf<1": 10,
+  "rejim<1": 9,
+  "hesaplanan_relvol<1.2": 2
+ },
+ "fiyat_fark_medyan_pct": 0.0,
+ "relvol_oran_medyan": 1.001,
+ "yeniden_baslama": [
+  {
+   "sembol": "AEFES",
+   "gun": "2026-11-18",
+   "saat": "18:00",
+   "sayac": [
+    200,
+    199
+   ]
+  },
+  {
+   "sembol": "AEFES",
+   "gun": "2026-12-14",
+   "saat": "10:00",
+   "sayac": [
+    204,
+    197
+   ]
+  },
+  {
+   "sembol": "AEFES",
+   "gun": "2026-12-21",
+   "saat": "18:00",
+   "sayac": [
+    221,
+    199
+   ]
+  },
+  {
+   "sembol": "AKBNK",
+   "gun": "2026-12-10",
+   "saat": "10:00",
+   "sayac": [
+    63,
+    59
+   ]
+  },
+  {
+   "sembol": "AKBNK",
+   "gun": "2026-12-17",
+   "saat": "14:00",
+   "sayac": [
+    63,
+    59
+   ]
+  },
+  {
+   "sembol": "ALARK",
+   "gun": "2026-12-07",
+   "saat": "16:45",
+   "sayac": [
+    181,
+    180
+   ]
+  },
+  {
+   "sembol": "ALARK",
+   "gun": "2026-12-14",
+   "saat": "14:00",
+   "sayac": [
+    181,
+    171
+   ]
+  },
+  {
+   "sembol": "ASELS",
+   "gun": "2026-12-07",
+   "saat": "14:15",
+   "sayac": [
+    285,
+    263
+   ]
+  },
+  {
+   "sembol": "ASELS",
+   "gun": "2026-12-16",
+   "saat": "11:00",
+   "sayac": [
+    270,
+    259
+   ]
+  },
+  {
+   "sembol": "ASELS",
+   "gun": "2026-12-25",
+   "saat": "12:30",
+   "sayac": [
+    285,
+    264
+   ]
+  },
+  {
+   "sembol": "ASTOR",
+   "gun": "2026-12-10",
+   "saat": "10:00",
+   "sayac": [
+    211,
+    204
+   ]
+  },
+  {
+   "sembol": "ASTOR",
+   "gun": "2026-12-25",
+   "saat": "10:30",
+   "sayac": [
+    228,
+    206
+   ]
+  },
+  {
+   "sembol": "BIMAS",
+   "gun": "2026-11-18",
+   "saat": "12:45",
+   "sayac": [
+    249,
+    229
+   ]
+  },
+  {
+   "sembol": "BIMAS",
+   "gun": "2026-12-01",
+   "saat": "10:30",
+   "sayac": [
+    232,
+    230
+   ]
+  },
+  {
+   "sembol": "BIMAS",
+   "gun": "2026-12-10",
+   "saat": "11:15",
+   "sayac": [
+    231,
+    222
+   ]
+  },
+  {
+   "sembol": "EKGYO",
+   "gun": "2026-11-12",
+   "saat": "13:00",
+   "sayac": [
+    196,
+    181
+   ]
+  },
+  {
+   "sembol": "EKGYO",
+   "gun": "2026-12-07",
+   "saat": "14:15",
+   "sayac": [
+    196,
+    181
+   ]
+  },
+  {
+   "sembol": "EKGYO",
+   "gun": "2026-12-10",
+   "saat": "11:15",
+   "sayac": [
+    181,
+    174
+   ]
+  },
+  {
+   "sembol": "ENJSA",
+   "gun": "2026-12-10",
+   "saat": "10:00",
+   "sayac": [
+    219,
+    210
+   ]
+  },
+  {
+   "sembol": "ENJSA",
+   "gun": "2026-12-17",
+   "saat": "10:00",
+   "sayac": [
+    211,
+    210
+   ]
+  },
+  {
+   "sembol": "ENKAI",
+   "gun": "2026-12-01",
+   "saat": "09:45",
+   "sayac": [
+    156,
+    142
+   ]
+  },
+  {
+   "sembol": "ENKAI",
+   "gun": "2026-12-11",
+   "saat": "18:00",
+   "sayac": [
+    142,
+    135
+   ]
+  },
+  {
+   "sembol": "EREGL",
+   "gun": "2026-12-14",
+   "saat": "18:00",
+   "sayac": [
+    88,
+    82
+   ]
+  },
+  {
+   "sembol": "FROTO",
+   "gun": "2026-11-12",
+   "saat": "10:15",
+   "sayac": [
+    148,
+    135
+   ]
+  },
+  {
+   "sembol": "FROTO",
+   "gun": "2026-12-09",
+   "saat": "18:00",
+   "sayac": [
+    139,
+    136
+   ]
+  },
+  {
+   "sembol": "GARAN",
+   "gun": "2026-12-10",
+   "saat": "14:00",
+   "sayac": [
+    85,
+    76
+   ]
+  },
+  {
+   "sembol": "HALKB",
+   "gun": "2026-11-23",
+   "saat": "11:00",
+   "sayac": [
+    161,
+    160
+   ]
+  },
+  {
+   "sembol": "HALKB",
+   "gun": "2026-12-11",
+   "saat": "15:30",
+   "sayac": [
+    161,
+    156
+   ]
+  },
+  {
+   "sembol": "ISCTR",
+   "gun": "2026-11-12",
+   "saat": "10:15",
+   "sayac": [
+    65,
+    58
+   ]
+  },
+  {
+   "sembol": "ISCTR",
+   "gun": "2026-12-14",
+   "saat": "09:45",
+   "sayac": [
+    58,
+    57
+   ]
+  },
+  {
+   "sembol": "ISCTR",
+   "gun": "2026-12-21",
+   "saat": "09:45",
+   "sayac": [
+    64,
+    57
+   ]
+  },
+  {
+   "sembol": "KCHOL",
+   "gun": "2026-12-10",
+   "saat": "15:15",
+   "sayac": [
+    142,
+    139
+   ]
+  },
+  {
+   "sembol": "KCHOL",
+   "gun": "2026-12-10",
+   "saat": "18:00",
+   "sayac": [
+    142,
+    139
+   ]
+  },
+  {
+   "sembol": "KCHOL",
+   "gun": "2026-12-11",
+   "saat": "16:15",
+   "sayac": [
+    142,
+    139
+   ]
+  },
+  {
+   "sembol": "KCHOL",
+   "gun": "2026-12-14",
+   "saat": "18:00",
+   "sayac": [
+    142,
+    139
+   ]
+  },
+  {
+   "sembol": "KCHOL",
+   "gun": "2026-12-25",
+   "saat": "10:30",
+   "sayac": [
+    150,
+    140
+   ]
+  },
+  {
+   "sembol": "MGROS",
+   "gun": "2026-12-14",
+   "saat": "11:45",
+   "sayac": [
+    231,
+    216
+   ]
+  },
+  {
+   "sembol": "MGROS",
+   "gun": "2026-12-21",
+   "saat": "10:15",
+   "sayac": [
+    236,
+    220
+   ]
+  },
+  {
+   "sembol": "OTKAR",
+   "gun": "2026-12-09",
+   "saat": "17:45",
+   "sayac": [
+    168,
+    166
+   ]
+  },
+  {
+   "sembol": "PETKM",
+   "gun": "2026-12-09",
+   "saat": "18:00",
+   "sayac": [
+    167,
+    161
+   ]
+  },
+  {
+   "sembol": "PETKM",
+   "gun": "2026-12-24",
+   "saat": "18:00",
+   "sayac": [
+    168,
+    167
+   ]
+  },
+  {
+   "sembol": "PGSUS",
+   "gun": "2026-11-12",
+   "saat": "15:45",
+   "sayac": [
+    107,
+    97
+   ]
+  },
+  {
+   "sembol": "PGSUS",
+   "gun": "2026-12-09",
+   "saat": "17:00",
+   "sayac": [
+    100,
+    95
+   ]
+  },
+  {
+   "sembol": "PGSUS",
+   "gun": "2026-12-17",
+   "saat": "15:30",
+   "sayac": [
+    98,
+    97
+   ]
+  },
+  {
+   "sembol": "SAHOL",
+   "gun": "2026-12-09",
+   "saat": "18:00",
+   "sayac": [
+    166,
+    161
+   ]
+  },
+  {
+   "sembol": "SISE",
+   "gun": "2026-12-11",
+   "saat": "10:45",
+   "sayac": [
+    122,
+    121
+   ]
+  },
+  {
+   "sembol": "TAVHL",
+   "gun": "2026-12-09",
+   "saat": "18:00",
+   "sayac": [
+    177,
+    171
+   ]
+  },
+  {
+   "sembol": "THYAO",
+   "gun": "2026-11-18",
+   "saat": "10:00",
+   "sayac": [
+    30,
+    27
+   ]
+  },
+  {
+   "sembol": "THYAO",
+   "gun": "2026-12-01",
+   "saat": "10:30",
+   "sayac": [
+    30,
+    27
+   ]
+  },
+  {
+   "sembol": "THYAO",
+   "gun": "2026-12-14",
+   "saat": "09:45",
+   "sayac": [
+    27,
+    26
+   ]
+  },
+  {
+   "sembol": "TOASO",
+   "gun": "2026-12-14",
+   "saat": "10:45",
+   "sayac": [
+    202,
+    192
+   ]
+  },
+  {
+   "sembol": "TOASO",
+   "gun": "2026-12-14",
+   "saat": "18:00",
+   "sayac": [
+    192,
+    191
+   ]
+  },
+  {
+   "sembol": "TRALT",
+   "gun": "2026-11-18",
+   "saat": "13:15",
+   "sayac": [
+    222,
+    212
+   ]
+  },
+  {
+   "sembol": "TRALT",
+   "gun": "2026-11-26",
+   "saat": "14:15",
+   "sayac": [
+    213,
+    212
+   ]
+  },
+  {
+   "sembol": "TRALT",
+   "gun": "2026-12-14",
+   "saat": "18:00",
+   "sayac": [
+    219,
+    212
+   ]
+  },
+  {
+   "sembol": "TRMET",
+   "gun": "2026-11-12",
+   "saat": "10:30",
+   "sayac": [
+    258,
+    256
+   ]
+  },
+  {
+   "sembol": "TRMET",
+   "gun": "2026-12-14",
+   "saat": "18:00",
+   "sayac": [
+    266,
+    253
+   ]
+  },
+  {
+   "sembol": "TRMET",
+   "gun": "2026-12-24",
+   "saat": "18:00",
+   "sayac": [
+    255,
+    254
+   ]
+  },
+  {
+   "sembol": "TTKOM",
+   "gun": "2026-12-11",
+   "saat": "17:45",
+   "sayac": [
+    181,
+    174
+   ]
+  },
+  {
+   "sembol": "TUPRS",
+   "gun": "2026-12-10",
+   "saat": "12:15",
+   "sayac": [
+    166,
+    163
+   ]
+  },
+  {
+   "sembol": "ULKER",
+   "gun": "2026-12-11",
+   "saat": "18:00",
+   "sayac": [
+    150,
+    144
+   ]
+  },
+  {
+   "sembol": "ULKER",
+   "gun": "2026-12-17",
+   "saat": "18:00",
+   "sayac": [
+    157,
+    145
+   ]
+  },
+  {
+   "sembol": "VAKBN",
+   "gun": "2026-12-11",
+   "saat": "10:45",
+   "sayac": [
+    170,
+    163
+   ]
+  },
+  {
+   "sembol": "YKBNK",
+   "gun": "2026-12-14",
+   "saat": "10:00",
+   "sayac": [
+    60,
+    58
+   ]
+  }
+ ],
+ "cift_kopya": [
+  {
+   "sembol": "KCHOL",
+   "gun": "2026-12-10",
+   "saat": "15:45"
+  },
+  {
+   "sembol": "KCHOL",
+   "gun": "2026-12-17",
+   "saat": "12:00"
+  },
+  {
+   "sembol": "KCHOL",
+   "gun": "2026-12-24",
+   "saat": "11:00"
+  }
+ ],
+ "sessiz_dilim": [
+  {
+   "gun": "2026-12-25",
+   "ilk_bar": "14:00",
+   "son_bar": "18:00",
+   "bar": 17
+  },
+  {
+   "gun": "2026-12-28",
+   "ilk_bar": "09:45",
+   "son_bar": "14:15",
+   "bar": 19
+  }
+ ]
+}
