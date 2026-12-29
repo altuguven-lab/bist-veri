@@ -1,27 +1,27 @@
 # Vadeli kurdan piyasa faizi ve reel faiz (bilgi katmanı)
 
-VİOP günü 2026-12-28 (Borsa İstanbul bülteni ✅). Spot 51.648 (VIOP dosyasindaki ayni gun kapanisi (Yahoo USDTRY=X)). USD faizi %4.343 (ABD 13 haftalik hazine bonosu (^IRX, Yahoo, 2026-12-29 09:20)).
+VİOP günü 2026-12-29 (Borsa İstanbul bülteni ✅). Spot 51.6937 (VIOP dosyasindaki ayni gun kapanisi (Yahoo USDTRY=X)). USD faizi %4.343 (ABD 13 haftalik hazine bonosu (^IRX, Yahoo, 2026-12-29 09:20)).
 Vadeli kur beklenen kur DEĞİLDİR; faiz farkını yansıtır. Gözlem amaçlıdır, tavsiye değildir.
 
-**Gösterge (en uzun likit vade 2027-03-31, 93 gün):** piyasa TL faizi %34.5 (basit yıllık). Reel faiz: piyasa katilimcilari beklentisiyle %8.37, reel sektor beklentisiyle %2.28, hanehalki beklentisiyle %-6.19
+**Gösterge (en uzun likit vade 2027-03-31, 92 gün):** piyasa TL faizi %34.18 (basit yıllık). Reel faiz: piyasa katilimcilari beklentisiyle %8.11, reel sektor beklentisiyle %2.04, hanehalki beklentisiyle %-6.41
 
-**Taşıma primi:** likit vade (2027-03-31) yıllık değer kaybı %33.31 vs PKA 12 ay kur beklentisi 61.8865 (2026-12; değer kaybı %19.82) → fark 13.49 puan. Fark daralırsa piyasa daha hızlı değer kaybı ya da faiz düşüşü fiyatlıyor.
+**Taşıma primi:** likit vade (2027-03-31) yıllık değer kaybı %32.93 vs PKA 12 ay kur beklentisi 61.8865 (2026-12; değer kaybı %19.72) → fark 13.21 puan. Fark daralırsa piyasa daha hızlı değer kaybı ya da faiz düşüşü fiyatlıyor.
 
 | Vade | Gün | Uzlaşma | AP | Hacim (mn TL) | Likit | Piyasa TL faizi % | Değer kaybı (yıllık) % |
 |---|---|---|---|---|---|---|---|
-| 2026-12-31 | 3 | 51.723 | 2,157,467 | 13,647 | evet | 22.02 | 19.31 |
-| 2027-01-29 | 32 | 52.957 | 2,126,133 | 9,507 | evet | 33.36 | 33.04 |
-| 2027-02-26 | 60 | 54.13 | 189,240 | 2,729 | evet | 33.79 | 33.05 |
-| 2027-03-31 | 93 | 55.573 | 252,050 | 2,097 | evet | 34.5 | 33.31 |
-| 2027-04-30 | 123 | 56.869 | 46,761 | 64 | sığ | 34.78 | 33.08 |
-| 2027-05-31 | 154 | 58.252 | 35,121 | 1 | sığ | 35.2 | 33.0 |
-| 2027-06-30 | 184 | 59.561 | 12,841 | 0 | sığ | 35.4 | 32.68 |
-| 2027-07-30 | 214 | 60.955 | 17,223 | 1 | sığ | 35.86 | 32.66 |
-| 2027-08-31 | 246 | 62.454 | 3,886 | 0 | sığ | 36.3 | 32.56 |
-| 2027-09-30 | 276 | 64.006 | 8,273 | 1 | sığ | 37.03 | 32.8 |
-| 2027-10-27 | 303 | 65.56 | 2,168 | 0 | sığ | 37.96 | 33.28 |
-| 2027-11-30 | 337 | 67.158 | 1,515 | 0 | sığ | 38.17 | 32.9 |
-| 2027-12-31 | 368 | 68.785 | 14,042 | 46 | sığ | 38.69 | 32.87 |
+| 2026-12-31 | 2 | 51.7 | 1,917,929 | 30,641 | evet | 6.57 | 2.25 |
+| 2027-01-29 | 31 | 52.929 | 2,451,234 | 30,110 | evet | 32.58 | 32.06 |
+| 2027-02-26 | 59 | 54.076 | 225,770 | 2,235 | evet | 33.05 | 32.14 |
+| 2027-03-31 | 92 | 55.539 | 258,001 | 424 | evet | 34.18 | 32.93 |
+| 2027-04-30 | 122 | 56.83 | 46,796 | 120 | sığ | 34.5 | 32.76 |
+| 2027-05-31 | 153 | 58.181 | 35,129 | 20 | sığ | 34.83 | 32.58 |
+| 2027-06-30 | 183 | 59.582 | 12,844 | 1 | sığ | 35.44 | 32.74 |
+| 2027-07-30 | 213 | 60.948 | 17,225 | 1 | sığ | 35.8 | 32.61 |
+| 2027-08-31 | 245 | 62.454 | 3,887 | 0 | sığ | 36.26 | 32.54 |
+| 2027-09-30 | 275 | 64.005 | 8,276 | 0 | sığ | 36.99 | 32.78 |
+| 2027-10-27 | 302 | 65.658 | 2,168 | 0 | sığ | 38.17 | 33.51 |
+| 2027-11-30 | 336 | 67.119 | 1,476 | 24 | sığ | 38.05 | 32.8 |
+| 2027-12-31 | 367 | 68.792 | 14,779 | 51 | sığ | 38.68 | 32.87 |
 
 Enflasyon beklentileri (12 ay, EVDS ✅): piyasa katilimcilari %24.11 (2026-12), reel sektor %31.5 (2026-12), hanehalki %43.37 (2026-12)
 Likit vade kuralı: hacim ≥ 100 mn TL ve AP ≥ 50,000.
