@@ -9,7 +9,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 30 |
 | haber | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
-| kurum_yayin_sayfalari | OK | 32 |
+| kurum_yayin_sayfalari | OK | 33 |
 | kuresel_gorunum | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
 | robots.txt arastirma.isyatirim.com.tr | IZINLI: robots.txt izin veriyor | - |
 | robots.txt hedeffiyat.com.tr | IZINLI: robots.txt izin veriyor | - |
@@ -85,6 +85,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-30 [İş Varant Raporu: İş Varant 30/12/2026](https://arastirma.isyatirim.com.tr/2026/12/30/is-varant-raporu-is-varant-30-12-2026/) (diger)
 - 2026-12-30 [FX Teknik Analiz Raporu 30/12/2026](https://arastirma.isyatirim.com.tr/2026/12/30/fx-teknik-analiz-raporu-30-12-2026/) (diger)
 - 2026-12-30 [ELÜS Günlük Bülteni 30/12/2026](https://arastirma.isyatirim.com.tr/2026/12/30/elus-gunluk-bulteni-30-12-2026/) (diger)
 - 2026-12-30 [İş Varant | Duyuru 30/12/2026](https://arastirma.isyatirim.com.tr/2026/12/30/is-varant-duyuru-30-12-2026/) (diger)
