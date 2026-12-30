@@ -1,8 +1,8 @@
 # KAP ikincil baslik takibi (ikincil - KAP'tan teyit edilmeli; tavsiye degildir)
 
-Uretim 2026-12-30 09:43 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 25.
+Uretim 2026-12-30 13:08 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 23.
 
-**Tazelik: TAZE** — en yeni baslik 2026-12-30T12:13 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
+**Tazelik: TAZE** — en yeni baslik 2026-12-30T16:01 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
 
 | Kaynak | robots | Sayfa | Baslik | En yeni | Tazelik |
 |---|---|---|---|---|---|
@@ -10,8 +10,8 @@ Uretim 2026-12-30 09:43 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni 
 | Google Haberler - KAP bildirimi | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
 | Google Haberler - KAP özel durum | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
 | CNN Türk Finans KAP haberleri | IZINLI | OK | 18 | - | TARIH_YOK |
-| Borsatek KAP haberleri | IZINLI | OK | 203 | 2026-12-30T12:13 | TAZE |
-| Rota Borsa sirket haberleri | IZINLI | OK | 26 | 2026-12-30T12:12 | TAZE |
+| Borsatek KAP haberleri | IZINLI | OK | 215 | 2026-12-30T16:01 | TAZE |
+| Rota Borsa sirket haberleri | IZINLI | OK | 23 | 2026-12-30T15:04 | TAZE |
 
 Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP haberleri); json'da 'taze': false.
 
@@ -47,11 +47,12 @@ Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP habe
 | TUPRS (aday IZLE) |  | TUPRS | 2026-12-29T22:03 | Rota Borsa sirket haberleri | [Tüpraş (TUPRS) hisselerinde 2 kurum üzerinden yüklü alım](https://rotaborsa.com/tupras-tuprs-hisselerinde-2-kurum-uzerinden-yuklu-alim-27/) |
 | PEKGY (fon krizi) |  | PEKGY | 2026-12-29T18:55 | Rota Borsa sirket haberleri | [Peker GYO’nun (PEKGY) ünvanı TERA GYO olarak değişmeyecek](https://rotaborsa.com/peker-gyonun-pekgy-unvani-tera-gyo-olarak-degismeyecek/) |
 | PEKGY (fon krizi) |  | PEKGY | 2026-12-29T18:32 | Borsatek KAP haberleri | [Peker Gayrimenkul’ün ünvan değişikliği başvurusu geri çekildi](https://www.borsatek.com/pekgy-unvan-degisikligi-basvurusu-geri-cekildi/) |
-| AEFES (takip seti) |  | AEFES | 2026-12-29T17:52 | Rota Borsa sirket haberleri | [Anadolu Efes (AEFES) bilanço tarihi açıklandı](https://rotaborsa.com/anadolu-efes-aefes-bilanco-tarihi-aciklandi-7/) |
-| AEFES (takip seti) |  | AEFES | 2026-12-29T15:57 | Rota Borsa sirket haberleri | [Anadolu Efes (AEFES) bilanço yorumu](https://rotaborsa.com/anadolu-efes-aefes-bilanco-yorumu-2/) |
 | KTLEV (fon krizi) |  | KTLEV | 2026-12-28T22:12 | Borsatek KAP haberleri | [Katılımevim’de yönetim kurulu altı üyeyle oluşturuldu](https://www.borsatek.com/ktlev-yonetim-kurulu-secimi/) |
 | TOASO (aday IZLE) |  | TOASO | 2026-12-28T18:33 | Borsatek KAP haberleri | [Tofaş, Bursa fabrikasında yıl sonu envanteri için üretime ara verecek](https://www.borsatek.com/toaso-uretim-durdurma-yilsonu/) |
 | OTKAR (takip seti) |  | OTKAR | 2026-12-28T18:22 | Borsatek KAP haberleri | [Otokar, Koç Holding’e 4,8 milyon TL nominal değerli pay sattı](https://www.borsatek.com/otkar-koc-holding-pay-satisi/) |
+| - | ● | CMBTN | 2026-12-30T15:07 | Borsatek KAP haberleri | [Çimbeton’un Rekabet Kurulu cezasına karşı açtığı dava reddedildi](https://www.borsatek.com/cmbtn-rekabet-cezasi-davasi-reddedildi/) |
+| - | ● | EUPWR | 2026-12-30T14:16 | Borsatek KAP haberleri | [Europower Enerji’ye 1,14 milyon dolarlık ihalede sözleşme daveti](https://www.borsatek.com/eupwr-yesilirmak-edas-sozlesme-daveti/) |
+| - | ● | MEDTR | 2026-12-30T13:44 | Borsatek KAP haberleri | [Meditera, Sakarya’da 22 kalemlik tıbbi sarf ihalesine katıldı](https://www.borsatek.com/medtr-sakarya-tibbi-sarf-ihalesi/) |
 | - | ● | RYGYO | 2026-12-30T09:25 | Borsatek KAP haberleri | [Reysaş Gayrimenkul, lojistik depo için 25 yıllık kira sözleşmesi imzaladı](https://www.borsatek.com/rygyo-25-yillik-depo-kira-sozlesmesi/) |
 | - | ● | PATEK | 2026-12-30T09:22 | Borsatek KAP haberleri | [Pasifik Teknoloji 2027 için bilişim bakım ve destek sözleşmesi imzaladı](https://www.borsatek.com/patek-2027-bilisim-bakim-sozlesmesi/) |
 | - | ● | BKRGY | 2026-12-29T21:40 | Borsatek KAP haberleri | [Bakırcı Gayrimenkul’de pay geri alımı 473 bin TL nominale ulaştı](https://www.borsatek.com/bkrgy-pay-geri-alimi-2/) |
@@ -76,11 +77,10 @@ Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP habe
 | - | ● | FORMT | 2026-12-29T17:15 | Borsatek KAP haberleri | [Formet Metal, MKF Mobilya’nın tamamını satın aldı](https://www.borsatek.com/formt-mkf-mobilya-hisse-satinalmasi/) |
 | - | ● | SEGYO | 2026-12-29T16:57 | Borsatek KAP haberleri | [Şeker Gayrimenkul Yatırım’ın sermaye artırımına SPK onayı çıktı](https://www.borsatek.com/segyo-sermaye-artirimi-spk-onay/) |
 | - | ● | FONET | 2026-12-29T15:46 | Borsatek KAP haberleri | [Fonet Bilgi, Kartal Koşuyolu Hastanesi ile 54,8 milyon TL sözleşme imzaladı](https://www.borsatek.com/fonet-hastane-hbys-sozlesmesi/) |
-| - | ● | ULAS | 2026-12-29T14:26 | Borsatek KAP haberleri | [Ulaşlar Turizm sermaye artırımı fonlarının kullanım alanları revize edildi](https://www.borsatek.com/ulas-sermaye-artirimi-fon-kullanim/) |
 
 ## Hak kullanimi gunleri (temettu, bedelsiz) - Yahoo, ikincil
 
-Uretim 2026-12-30T09:43 UTC; 112/112 hisse okundu (OK). Gecmiste KAP gunlerinin %96.4 kadarini yakaladi. Bedelli artirim cogu zaman gorunmez. O gun hissedeki dusus ve cikis alarmi 'fiyat duzeltmesi kaynakli olabilir' notuyla okunur.
+Uretim 2026-12-30T13:07 UTC; 112/112 hisse okundu (OK). Gecmiste KAP gunlerinin %96.4 kadarini yakaladi. Bedelli artirim cogu zaman gorunmez. O gun hissedeki dusus ve cikis alarmi 'fiyat duzeltmesi kaynakli olabilir' notuyla okunur.
 
 - Yaklasan: 2027-01-06 ENKAI (takip seti)
 - Son 7 gun: 2026-12-25 GWIND temettu 0.7407 TL/pay
