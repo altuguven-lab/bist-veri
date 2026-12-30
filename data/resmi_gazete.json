@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-12-30T18:45",
+ "uretim_utc": "2026-12-30T20:51",
  "kaynak": "resmigazete.gov.tr gunluk fihrist (birincil, Actions okumasi)",
  "durum": [
   {
@@ -8,13 +8,22 @@
    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230.htm",
    "durum": 200,
    "sayi": null,
-   "baslik": 22,
-   "onemli": 7
+   "baslik": 23,
+   "onemli": 8
   },
   {
    "gun": "2026-12-30",
    "ek": "M1",
    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230M1.htm",
+   "durum": 200,
+   "sayi": null,
+   "baslik": 1,
+   "onemli": 0
+  },
+  {
+   "gun": "2026-12-30",
+   "ek": "M2",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230M2.htm",
    "durum": 404
   },
   {
@@ -55,6 +64,24 @@
   }
  ],
  "gunler": [
+  {
+   "gun": "2026-12-30",
+   "ek": "M1",
+   "sayi": "33476",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230M1.htm",
+   "ogeler": [
+    {
+     "baslik": "–– İstatistik Pozisyonlarına Bölünmüş Türk Gümrük Tarife Cetveli (Karar Sayısı: 12174)",
+     "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230M1-1.pdf",
+     "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+     "onemli": false,
+     "kurum": null,
+     "icerik": null
+    }
+   ],
+   "okuma_utc": "2026-12-30T20:51",
+   "sayi_kaynagi": "teblig sayfasi"
+  },
   {
    "gun": "2026-12-30",
    "ek": "",
@@ -1225,6 +1252,6 @@
    "sayi_kaynagi": "teblig sayfasi"
   }
  ],
- "icerik_okunan": 0,
+ "icerik_okunan": 1,
  "not": "Baslik + yayimlayan kurum + metinden kisa alinti (oran/tutar/tarih ve yururluk cumlesi); tam metin saklanmaz. 'onemli' = baslik ya da kurum eslesmesi. Salt veri, tavsiye degildir."
 }
