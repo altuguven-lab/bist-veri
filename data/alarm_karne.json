@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-12-30T16:43:08.152838+00:00",
+ "uretim_utc": "2026-12-30T22:29:25.977995+00:00",
  "surum": "v1",
  "hak_kullanimi": {
   "kaynak": "data/arsiv/kap (17.12'ye kadar) + data/kap_liste/arsiv (istege bagli KAP listesi) + data/hak_yahoo.json (17.12 sonrasi, ikincil) - Borsa Istanbul 'Hak Kullanimi' bildirimleri; bildirim gunu = hak kullanim gunu",
@@ -132,127 +132,127 @@
     }
    },
    "IC_STOP": {
-    "olay_tum": 295,
+    "olay_tum": 274,
     "bayrakli_T3": 3,
     "net_T3_tum": {
-     "n": 253,
-     "kume": 34,
-     "ort": 0.085,
-     "t_kume": 0.41,
-     "t_naif": 0.42,
-     "p": 0.6809,
-     "isabet_pct": 54.5,
+     "n": 249,
+     "kume": 33,
+     "ort": 0.081,
+     "t_kume": 0.39,
+     "t_naif": 0.39,
+     "p": 0.6996,
+     "isabet_pct": 54.2,
      "ga95_bootstrap": [
-      -0.339,
-      0.468
+      -0.308,
+      0.465
      ]
     },
     "net_T3_bayraksiz": {
-     "n": 250,
-     "kume": 34,
-     "ort": 0.06,
-     "t_kume": 0.3,
-     "t_naif": 0.29,
-     "p": 0.7675,
-     "isabet_pct": 54.4,
+     "n": 246,
+     "kume": 33,
+     "ort": 0.056,
+     "t_kume": 0.27,
+     "t_naif": 0.27,
+     "p": 0.7873,
+     "isabet_pct": 54.1,
      "ga95_bootstrap": [
-      -0.36,
+      -0.34,
       0.445
      ]
     }
    },
    "P2_ADAY": {
-    "olay_tum": 205,
+    "olay_tum": 199,
     "bayrakli_T3": 2,
     "net_T3_tum": {
-     "n": 188,
-     "kume": 65,
-     "ort": -0.246,
-     "t_kume": -0.81,
-     "t_naif": -0.84,
-     "p": 0.4162,
-     "isabet_pct": 44.7,
+     "n": 186,
+     "kume": 64,
+     "ort": -0.296,
+     "t_kume": -0.98,
+     "t_naif": -1.02,
+     "p": 0.3274,
+     "isabet_pct": 44.6,
      "ga95_bootstrap": [
-      -0.869,
-      0.321
+      -0.888,
+      0.302
      ]
     },
     "net_T3_bayraksiz": {
-     "n": 186,
-     "kume": 65,
-     "ort": -0.252,
-     "t_kume": -0.82,
-     "t_naif": -0.85,
-     "p": 0.4099,
+     "n": 184,
+     "kume": 64,
+     "ort": -0.302,
+     "t_kume": -0.99,
+     "t_naif": -1.03,
+     "p": 0.3219,
      "isabet_pct": 44.6,
      "ga95_bootstrap": [
-      -0.882,
-      0.32
+      -0.9,
+      0.304
      ]
     }
    },
    "P3_HACIM_BEKLE": {
-    "olay_tum": 539,
+    "olay_tum": 519,
     "bayrakli_T3": 4,
     "net_T3_tum": {
-     "n": 491,
-     "kume": 34,
-     "ort": -0.508,
-     "t_kume": -3.8,
-     "t_naif": -3.71,
-     "p": 0.0001,
-     "isabet_pct": 37.1,
+     "n": 477,
+     "kume": 33,
+     "ort": -0.512,
+     "t_kume": -3.72,
+     "t_naif": -3.69,
+     "p": 0.0002,
+     "isabet_pct": 37.5,
      "ga95_bootstrap": [
-      -0.769,
-      -0.255
+      -0.778,
+      -0.254
      ]
     },
     "net_T3_bayraksiz": {
-     "n": 487,
-     "kume": 34,
-     "ort": -0.502,
-     "t_kume": -3.76,
-     "t_naif": -3.65,
+     "n": 473,
+     "kume": 33,
+     "ort": -0.506,
+     "t_kume": -3.68,
+     "t_naif": -3.63,
      "p": 0.0002,
-     "isabet_pct": 37.2,
+     "isabet_pct": 37.6,
      "ga95_bootstrap": [
-      -0.767,
+      -0.772,
       -0.25
      ]
     }
    },
    "P3_RADAR": {
-    "olay_tum": 391,
+    "olay_tum": 379,
     "bayrakli_T3": 1,
     "net_T3_tum": {
-     "n": 364,
-     "kume": 83,
-     "ort": -0.498,
-     "t_kume": -2.52,
-     "t_naif": -2.85,
-     "p": 0.0119,
-     "isabet_pct": 44.2,
+     "n": 362,
+     "kume": 82,
+     "ort": -0.486,
+     "t_kume": -2.44,
+     "t_naif": -2.77,
+     "p": 0.0145,
+     "isabet_pct": 44.5,
      "ga95_bootstrap": [
-      -0.891,
-      -0.107
+      -0.885,
+      -0.095
      ]
     },
     "net_T3_bayraksiz": {
-     "n": 363,
-     "kume": 83,
-     "ort": -0.502,
-     "t_kume": -2.52,
-     "t_naif": -2.86,
-     "p": 0.0117,
-     "isabet_pct": 44.1,
+     "n": 361,
+     "kume": 82,
+     "ort": -0.49,
+     "t_kume": -2.45,
+     "t_naif": -2.78,
+     "p": 0.0142,
+     "isabet_pct": 44.3,
      "ga95_bootstrap": [
-      -0.897,
-      -0.107
+      -0.889,
+      -0.097
      ]
     }
    },
    "P3_SKOR_AL": {
-    "olay_tum": 457,
+    "olay_tum": 448,
     "bayrakli_T3": 2,
     "net_T3_tum": {
      "n": 427,
@@ -282,32 +282,32 @@
     }
    },
    "P4_HAZIRLIK": {
-    "olay_tum": 956,
+    "olay_tum": 933,
     "bayrakli_T3": 12,
     "net_T3_tum": {
-     "n": 900,
-     "kume": 69,
-     "ort": -0.431,
-     "t_kume": -3.89,
-     "t_naif": -3.87,
+     "n": 891,
+     "kume": 68,
+     "ort": -0.425,
+     "t_kume": -3.8,
+     "t_naif": -3.79,
      "p": 0.0001,
-     "isabet_pct": 41.4,
+     "isabet_pct": 41.6,
      "ga95_bootstrap": [
-      -0.645,
-      -0.2
+      -0.636,
+      -0.176
      ]
     },
     "net_T3_bayraksiz": {
-     "n": 888,
-     "kume": 69,
-     "ort": -0.401,
-     "t_kume": -3.63,
-     "t_naif": -3.62,
-     "p": 0.0003,
-     "isabet_pct": 41.6,
+     "n": 879,
+     "kume": 68,
+     "ort": -0.395,
+     "t_kume": -3.54,
+     "t_naif": -3.53,
+     "p": 0.0004,
+     "isabet_pct": 41.8,
      "ga95_bootstrap": [
-      -0.619,
-      -0.165
+      -0.605,
+      -0.14
      ]
     }
    },
@@ -345,34 +345,34 @@
     "olay_tum": 743,
     "bayrakli_T3": 15,
     "net_T3_tum": {
-     "n": 721,
-     "kume": 64,
-     "ort": -0.298,
-     "t_kume": -2.32,
-     "t_naif": -2.59,
-     "p": 0.0206,
-     "isabet_pct": 42.3,
+     "n": 700,
+     "kume": 63,
+     "ort": -0.296,
+     "t_kume": -2.23,
+     "t_naif": -2.53,
+     "p": 0.0255,
+     "isabet_pct": 42.9,
      "ga95_bootstrap": [
-      -0.544,
-      -0.051
+      -0.555,
+      -0.036
      ]
     },
     "net_T3_bayraksiz": {
-     "n": 706,
-     "kume": 64,
-     "ort": -0.285,
-     "t_kume": -2.16,
-     "t_naif": -2.45,
-     "p": 0.031,
-     "isabet_pct": 42.5,
+     "n": 685,
+     "kume": 63,
+     "ort": -0.283,
+     "t_kume": -2.08,
+     "t_naif": -2.39,
+     "p": 0.0378,
+     "isabet_pct": 43.1,
      "ga95_bootstrap": [
-      -0.538,
-      -0.036
+      -0.549,
+      -0.017
      ]
     }
    },
    "TASIMA": {
-    "olay_tum": 83,
+    "olay_tum": 76,
     "bayrakli_T3": 1,
     "net_T3_tum": {
      "n": 70,
@@ -453,7 +453,7 @@
   "tekrar": 256,
   "tekil": 8684
  },
- "xu100_son_gun": "2026-12-30",
+ "xu100_son_gun": "2026-12-29",
  "turler": {
   "ACIL_CIK": {
    "sinif": "KRITIK",
@@ -619,81 +619,81 @@
     ]
    },
    "mutlak_T5": {
-    "n": 49,
+    "n": 48,
     "kume": 20,
-    "ort": 1.558,
-    "t_kume": 0.81,
-    "t_naif": 1.2,
-    "p": 0.4203,
-    "isabet_pct": 57.1,
+    "ort": 1.314,
+    "t_kume": 0.68,
+    "t_naif": 1.01,
+    "p": 0.4976,
+    "isabet_pct": 56.2,
     "ga95_bootstrap": [
-     -1.991,
-     5.281
+     -2.08,
+     5.075
     ]
    },
    "rel_T5": {
-    "n": 49,
+    "n": 48,
     "kume": 20,
-    "ort": 1.548,
-    "t_kume": 0.96,
-    "t_naif": 1.41,
-    "p": 0.3363,
-    "isabet_pct": 51.0,
+    "ort": 1.412,
+    "t_kume": 0.86,
+    "t_naif": 1.27,
+    "p": 0.3875,
+    "isabet_pct": 50.0,
     "ga95_bootstrap": [
-     -1.243,
-     4.787
+     -1.345,
+     4.734
     ]
    },
    "sek_rel_T5": {
-    "n": 46,
+    "n": 45,
     "kume": 20,
-    "ort": 1.139,
-    "t_kume": 0.78,
-    "t_naif": 0.93,
-    "p": 0.434,
-    "isabet_pct": 58.7,
+    "ort": 1.013,
+    "t_kume": 0.68,
+    "t_naif": 0.81,
+    "p": 0.4939,
+    "isabet_pct": 57.8,
     "ga95_bootstrap": [
-     -1.492,
-     3.993
+     -1.634,
+     3.883
     ]
    },
    "yon_T5": {
-    "n": 49,
+    "n": 48,
     "kume": 20,
-    "ort": -1.548,
-    "t_kume": -0.96,
-    "t_naif": -1.41,
-    "p": 0.3363,
-    "isabet_pct": 49.0,
+    "ort": -1.412,
+    "t_kume": -0.86,
+    "t_naif": -1.27,
+    "p": 0.3875,
+    "isabet_pct": 50.0,
     "ga95_bootstrap": [
-     -4.787,
-     1.243
+     -4.734,
+     1.345
     ]
    },
    "net_T5": {
-    "n": 49,
+    "n": 48,
     "kume": 20,
-    "ort": -1.673,
-    "t_kume": -1.04,
-    "t_naif": -1.52,
-    "p": 0.2987,
-    "isabet_pct": 49.0,
+    "ort": -1.537,
+    "t_kume": -0.94,
+    "t_naif": -1.38,
+    "p": 0.3469,
+    "isabet_pct": 50.0,
     "ga95_bootstrap": [
-     -4.912,
-     1.118
+     -4.859,
+     1.22
     ]
    },
    "af_net_T5": {
-    "n": 49,
+    "n": 48,
     "kume": 20,
-    "ort": -1.749,
-    "t_kume": -1.12,
-    "t_naif": -1.55,
-    "p": 0.2643,
-    "isabet_pct": 44.9,
+    "ort": -1.535,
+    "t_kume": -0.96,
+    "t_naif": -1.35,
+    "p": 0.3382,
+    "isabet_pct": 45.8,
     "ga95_bootstrap": [
-     -4.746,
-     1.105
+     -4.58,
+     1.371
     ]
    },
    "mutlak_T10": {
@@ -818,16 +818,16 @@
       ]
      },
      "net_T5": {
-      "n": 33,
+      "n": 32,
       "kume": 13,
-      "ort": -0.664,
-      "t_kume": -0.48,
-      "t_naif": -0.68,
-      "p": 0.6323,
-      "isabet_pct": 48.5,
+      "ort": -0.428,
+      "t_kume": -0.31,
+      "t_naif": -0.44,
+      "p": 0.756,
+      "isabet_pct": 50.0,
       "ga95_bootstrap": [
-       -3.536,
-       1.567
+       -3.329,
+       1.73
       ]
      }
     }
@@ -958,7 +958,7 @@
     "yon_T5": false
    },
    "hukum": "KENAR_YOK",
-   "hukum_gerekce": "net T+3 -1.576 (t_kume -1.6), T+5 -1.673 (t_kume -1.04)"
+   "hukum_gerekce": "net T+3 -1.576 (t_kume -1.6), T+5 -1.537 (t_kume -0.94)"
   },
   "EKLEME_ADAYI": {
    "sinif": "BILGI",
@@ -968,81 +968,81 @@
    "ilk": "2026-11-06",
    "son": "2026-12-29",
    "mutlak_T1": {
-    "n": 6,
-    "kume": 6,
-    "ort": 1.766,
-    "t_kume": 4.09,
-    "t_naif": 4.09,
-    "p": 0.0,
+    "n": 5,
+    "kume": 5,
+    "ort": 1.854,
+    "t_kume": 3.59,
+    "t_naif": 3.59,
+    "p": 0.0003,
     "isabet_pct": 100.0,
     "ga95_bootstrap": [
-     1.039,
-     2.565
+     0.977,
+     2.735
     ]
    },
    "rel_T1": {
-    "n": 6,
-    "kume": 6,
-    "ort": 1.078,
-    "t_kume": 4.31,
-    "t_naif": 4.31,
-    "p": 0.0,
+    "n": 5,
+    "kume": 5,
+    "ort": 1.1,
+    "t_kume": 3.61,
+    "t_naif": 3.61,
+    "p": 0.0003,
     "isabet_pct": 100.0,
     "ga95_bootstrap": [
-     0.618,
-     1.509
+     0.548,
+     1.56
     ]
    },
    "sek_rel_T1": {
-    "n": 6,
-    "kume": 6,
-    "ort": 0.773,
-    "t_kume": 1.29,
-    "t_naif": 1.29,
-    "p": 0.1977,
-    "isabet_pct": 66.7,
+    "n": 5,
+    "kume": 5,
+    "ort": 0.609,
+    "t_kume": 0.86,
+    "t_naif": 0.86,
+    "p": 0.3886,
+    "isabet_pct": 60.0,
     "ga95_bootstrap": [
-     -0.284,
-     1.847
+     -0.518,
+     1.901
     ]
    },
    "yon_T1": {
-    "n": 6,
-    "kume": 6,
-    "ort": 1.078,
-    "t_kume": 4.31,
-    "t_naif": 4.31,
-    "p": 0.0,
+    "n": 5,
+    "kume": 5,
+    "ort": 1.1,
+    "t_kume": 3.61,
+    "t_naif": 3.61,
+    "p": 0.0003,
     "isabet_pct": 100.0,
     "ga95_bootstrap": [
-     0.618,
-     1.509
+     0.548,
+     1.56
     ]
    },
    "net_T1": {
-    "n": 6,
-    "kume": 6,
-    "ort": 0.828,
-    "t_kume": 3.31,
-    "t_naif": 3.31,
-    "p": 0.0009,
-    "isabet_pct": 83.3,
+    "n": 5,
+    "kume": 5,
+    "ort": 0.85,
+    "t_kume": 2.79,
+    "t_naif": 2.79,
+    "p": 0.0053,
+    "isabet_pct": 80.0,
     "ga95_bootstrap": [
-     0.368,
-     1.259
+     0.298,
+     1.31
     ]
    },
    "af_net_T1": {
-    "n": 6,
-    "kume": 6,
-    "ort": 0.226,
-    "t_kume": 0.59,
-    "t_naif": 0.59,
-    "p": 0.5583,
-    "isabet_pct": 50.0,
+    "n": 5,
+    "kume": 5,
+    "ort": 0.14,
+    "t_kume": 0.3,
+    "t_naif": 0.3,
+    "p": 0.761,
+    "isabet_pct": 40.0,
     "ga95_bootstrap": [
-     -0.497,
-     0.962
+     -0.595,
+     1.046
     ]
    },
    "mutlak_T3": {
@@ -1344,320 +1344,320 @@
   "IC_STOP": {
    "sinif": "KRITIK",
    "yon": "ASAGI",
-   "olay": 295,
+   "olay": 274,
    "sembol_sayisi": 32,
    "ilk": "2026-11-10",
-   "son": "2026-12-30",
+   "son": "2026-12-29",
    "mutlak_T1": {
-    "n": 274,
-    "kume": 36,
-    "ort": 0.077,
-    "t_kume": 0.32,
-    "t_naif": 0.53,
-    "p": 0.7499,
-    "isabet_pct": 45.3,
+    "n": 260,
+    "kume": 35,
+    "ort": 0.052,
+    "t_kume": 0.2,
+    "t_naif": 0.34,
+    "p": 0.8377,
+    "isabet_pct": 44.6,
     "ga95_bootstrap": [
-     -0.404,
-     0.557
+     -0.451,
+     0.546
     ]
    },
    "rel_T1": {
-    "n": 274,
-    "kume": 36,
-    "ort": 0.015,
-    "t_kume": 0.13,
-    "t_naif": 0.12,
-    "p": 0.8982,
-    "isabet_pct": 45.3,
+    "n": 260,
+    "kume": 35,
+    "ort": 0.006,
+    "t_kume": 0.05,
+    "t_naif": 0.05,
+    "p": 0.9612,
+    "isabet_pct": 44.6,
     "ga95_bootstrap": [
-     -0.203,
-     0.254
+     -0.222,
+     0.257
     ]
    },
    "sek_rel_T1": {
-    "n": 260,
-    "kume": 36,
-    "ort": 0.083,
+    "n": 248,
+    "kume": 35,
+    "ort": 0.087,
     "t_kume": 0.71,
-    "t_naif": 0.57,
-    "p": 0.4777,
-    "isabet_pct": 52.3,
+    "t_naif": 0.58,
+    "p": 0.4774,
+    "isabet_pct": 52.8,
     "ga95_bootstrap": [
-     -0.136,
-     0.301
+     -0.148,
+     0.312
     ]
    },
    "yon_T1": {
-    "n": 274,
-    "kume": 36,
-    "ort": -0.015,
-    "t_kume": -0.13,
-    "t_naif": -0.12,
-    "p": 0.8982,
-    "isabet_pct": 54.4,
+    "n": 260,
+    "kume": 35,
+    "ort": -0.006,
+    "t_kume": -0.05,
+    "t_naif": -0.05,
+    "p": 0.9612,
+    "isabet_pct": 55.0,
     "ga95_bootstrap": [
-     -0.254,
-     0.203
+     -0.257,
+     0.222
     ]
    },
    "net_T1": {
-    "n": 274,
-    "kume": 36,
-    "ort": -0.14,
-    "t_kume": -1.18,
-    "t_naif": -1.13,
-    "p": 0.238,
-    "isabet_pct": 48.2,
+    "n": 260,
+    "kume": 35,
+    "ort": -0.131,
+    "t_kume": -1.05,
+    "t_naif": -1.02,
+    "p": 0.2934,
+    "isabet_pct": 48.5,
     "ga95_bootstrap": [
-     -0.379,
-     0.078
+     -0.382,
+     0.097
     ]
    },
    "af_net_T1": {
-    "n": 274,
-    "kume": 36,
-    "ort": 0.113,
-    "t_kume": 0.77,
-    "t_naif": 0.86,
-    "p": 0.4405,
-    "isabet_pct": 53.3,
+    "n": 260,
+    "kume": 35,
+    "ort": 0.2,
+    "t_kume": 1.61,
+    "t_naif": 1.51,
+    "p": 0.1073,
+    "isabet_pct": 55.4,
     "ga95_bootstrap": [
-     -0.177,
-     0.377
+     -0.035,
+     0.431
     ]
    },
    "mutlak_T3": {
-    "n": 253,
-    "kume": 34,
-    "ort": -0.633,
-    "t_kume": -1.52,
-    "t_naif": -2.64,
-    "p": 0.1286,
-    "isabet_pct": 38.7,
+    "n": 249,
+    "kume": 33,
+    "ort": -0.7,
+    "t_kume": -1.69,
+    "t_naif": -2.91,
+    "p": 0.092,
+    "isabet_pct": 37.8,
     "ga95_bootstrap": [
-     -1.421,
-     0.242
+     -1.443,
+     0.111
     ]
    },
    "rel_T3": {
-    "n": 253,
-    "kume": 34,
-    "ort": -0.21,
-    "t_kume": -1.02,
-    "t_naif": -1.03,
-    "p": 0.3092,
-    "isabet_pct": 43.9,
+    "n": 249,
+    "kume": 33,
+    "ort": -0.206,
+    "t_kume": -0.98,
+    "t_naif": -1.0,
+    "p": 0.3263,
+    "isabet_pct": 44.2,
     "ga95_bootstrap": [
-     -0.593,
-     0.214
+     -0.59,
+     0.183
     ]
    },
    "sek_rel_T3": {
-    "n": 241,
-    "kume": 34,
-    "ort": 0.343,
-    "t_kume": 2.14,
-    "t_naif": 1.53,
-    "p": 0.0326,
-    "isabet_pct": 53.1,
+    "n": 237,
+    "kume": 33,
+    "ort": 0.366,
+    "t_kume": 2.27,
+    "t_naif": 1.61,
+    "p": 0.0234,
+    "isabet_pct": 53.2,
     "ga95_bootstrap": [
-     0.04,
-     0.656
+     0.054,
+     0.674
     ]
    },
    "yon_T3": {
-    "n": 253,
-    "kume": 34,
-    "ort": 0.21,
-    "t_kume": 1.02,
-    "t_naif": 1.03,
-    "p": 0.3092,
-    "isabet_pct": 56.1,
+    "n": 249,
+    "kume": 33,
+    "ort": 0.206,
+    "t_kume": 0.98,
+    "t_naif": 1.0,
+    "p": 0.3263,
+    "isabet_pct": 55.8,
     "ga95_bootstrap": [
-     -0.214,
-     0.593
+     -0.183,
+     0.59
     ]
    },
    "net_T3": {
-    "n": 253,
-    "kume": 34,
-    "ort": 0.085,
-    "t_kume": 0.41,
-    "t_naif": 0.42,
-    "p": 0.6809,
-    "isabet_pct": 54.5,
+    "n": 249,
+    "kume": 33,
+    "ort": 0.081,
+    "t_kume": 0.39,
+    "t_naif": 0.39,
+    "p": 0.6996,
+    "isabet_pct": 54.2,
     "ga95_bootstrap": [
-     -0.339,
-     0.468
+     -0.308,
+     0.465
     ]
    },
    "af_net_T3": {
-    "n": 253,
-    "kume": 34,
-    "ort": 0.407,
-    "t_kume": 2.11,
-    "t_naif": 1.96,
-    "p": 0.035,
-    "isabet_pct": 60.5,
+    "n": 249,
+    "kume": 33,
+    "ort": 0.405,
+    "t_kume": 2.06,
+    "t_naif": 1.93,
+    "p": 0.0391,
+    "isabet_pct": 60.6,
     "ga95_bootstrap": [
-     0.023,
-     0.776
+     0.037,
+     0.771
     ]
    },
    "mutlak_T5": {
-    "n": 240,
+    "n": 232,
     "kume": 7,
-    "ort": -1.582,
-    "t_kume": -1.63,
-    "t_naif": -5.08,
-    "p": 0.1029,
-    "isabet_pct": 35.0,
+    "ort": -1.819,
+    "t_kume": -2.13,
+    "t_naif": -5.94,
+    "p": 0.0328,
+    "isabet_pct": 32.8,
     "ga95_bootstrap": [
-     -3.285,
-     0.316
+     -3.358,
+     -0.154
     ]
    },
    "rel_T5": {
-    "n": 240,
+    "n": 232,
     "kume": 7,
-    "ort": -0.422,
-    "t_kume": -1.44,
-    "t_naif": -1.62,
-    "p": 0.1493,
-    "isabet_pct": 41.2,
+    "ort": -0.44,
+    "t_kume": -1.49,
+    "t_naif": -1.67,
+    "p": 0.1368,
+    "isabet_pct": 41.4,
     "ga95_bootstrap": [
-     -0.926,
+     -0.948,
      0.119
     ]
    },
    "sek_rel_T5": {
-    "n": 228,
+    "n": 220,
     "kume": 7,
-    "ort": 0.429,
-    "t_kume": 2.5,
-    "t_naif": 1.6,
-    "p": 0.0124,
-    "isabet_pct": 53.1,
+    "ort": 0.444,
+    "t_kume": 2.53,
+    "t_naif": 1.62,
+    "p": 0.0114,
+    "isabet_pct": 53.6,
     "ga95_bootstrap": [
-     0.116,
-     0.731
+     0.118,
+     0.76
     ]
    },
    "yon_T5": {
-    "n": 240,
+    "n": 232,
     "kume": 7,
-    "ort": 0.422,
-    "t_kume": 1.44,
-    "t_naif": 1.62,
-    "p": 0.1493,
-    "isabet_pct": 58.8,
+    "ort": 0.44,
+    "t_kume": 1.49,
+    "t_naif": 1.67,
+    "p": 0.1368,
+    "isabet_pct": 58.6,
     "ga95_bootstrap": [
      -0.119,
-     0.926
+     0.948
     ]
    },
    "net_T5": {
-    "n": 240,
+    "n": 232,
     "kume": 7,
-    "ort": 0.297,
-    "t_kume": 1.01,
-    "t_naif": 1.14,
-    "p": 0.3104,
-    "isabet_pct": 57.9,
+    "ort": 0.315,
+    "t_kume": 1.07,
+    "t_naif": 1.2,
+    "p": 0.2869,
+    "isabet_pct": 57.8,
     "ga95_bootstrap": [
      -0.244,
-     0.801
+     0.823
     ]
    },
    "af_net_T5": {
-    "n": 240,
+    "n": 232,
     "kume": 7,
-    "ort": 0.633,
-    "t_kume": 3.02,
-    "t_naif": 2.42,
-    "p": 0.0026,
-    "isabet_pct": 60.0,
+    "ort": 0.646,
+    "t_kume": 3.03,
+    "t_naif": 2.44,
+    "p": 0.0025,
+    "isabet_pct": 59.9,
     "ga95_bootstrap": [
-     0.203,
-     0.984
+     0.201,
+     0.99
     ]
    },
    "mutlak_T10": {
-    "n": 179,
+    "n": 173,
     "kume": 6,
-    "ort": -3.877,
-    "t_kume": -1.91,
-    "t_naif": -8.06,
-    "p": 0.0565,
-    "isabet_pct": 25.1,
+    "ort": -4.162,
+    "t_kume": -2.16,
+    "t_naif": -8.65,
+    "p": 0.031,
+    "isabet_pct": 23.1,
     "ga95_bootstrap": [
-     -7.019,
-     -0.024
+     -7.072,
+     -0.451
     ]
    },
    "rel_T10": {
-    "n": 179,
+    "n": 173,
     "kume": 6,
-    "ort": -1.025,
-    "t_kume": -3.09,
-    "t_naif": -2.72,
-    "p": 0.002,
-    "isabet_pct": 40.8,
+    "ort": -0.948,
+    "t_kume": -3.14,
+    "t_naif": -2.46,
+    "p": 0.0017,
+    "isabet_pct": 41.6,
     "ga95_bootstrap": [
-     -1.711,
-     -0.387
+     -1.561,
+     -0.368
     ]
    },
    "sek_rel_T10": {
-    "n": 169,
+    "n": 163,
     "kume": 6,
-    "ort": 0.354,
-    "t_kume": 1.09,
-    "t_naif": 0.88,
-    "p": 0.2768,
-    "isabet_pct": 52.7,
+    "ort": 0.333,
+    "t_kume": 0.98,
+    "t_naif": 0.81,
+    "p": 0.325,
+    "isabet_pct": 51.5,
     "ga95_bootstrap": [
-     -0.077,
+     -0.13,
      1.131
     ]
    },
    "yon_T10": {
-    "n": 179,
+    "n": 173,
     "kume": 6,
-    "ort": 1.025,
-    "t_kume": 3.09,
-    "t_naif": 2.72,
-    "p": 0.002,
-    "isabet_pct": 59.2,
+    "ort": 0.948,
+    "t_kume": 3.14,
+    "t_naif": 2.46,
+    "p": 0.0017,
+    "isabet_pct": 58.4,
     "ga95_bootstrap": [
-     0.387,
-     1.711
+     0.368,
+     1.561
     ]
    },
    "net_T10": {
-    "n": 179,
+    "n": 173,
     "kume": 6,
-    "ort": 0.9,
-    "t_kume": 2.71,
-    "t_naif": 2.39,
-    "p": 0.0067,
-    "isabet_pct": 58.1,
+    "ort": 0.823,
+    "t_kume": 2.73,
+    "t_naif": 2.14,
+    "p": 0.0064,
+    "isabet_pct": 57.2,
     "ga95_bootstrap": [
-     0.262,
-     1.586
+     0.243,
+     1.436
     ]
    },
    "af_net_T10": {
-    "n": 179,
+    "n": 173,
     "kume": 6,
-    "ort": 1.267,
-    "t_kume": 3.5,
-    "t_naif": 3.37,
-    "p": 0.0005,
-    "isabet_pct": 60.9,
+    "ort": 1.153,
+    "t_kume": 3.42,
+    "t_naif": 3.01,
+    "p": 0.0006,
+    "isabet_pct": 59.5,
     "ga95_bootstrap": [
-     0.602,
-     1.941
+     0.567,
+     1.775
     ]
    },
    "rejim_donem": {
@@ -1671,29 +1671,29 @@
     },
     "KRIZ_SONRASI": {
      "net_T3": {
-      "n": 253,
-      "kume": 34,
-      "ort": 0.085,
-      "t_kume": 0.41,
-      "t_naif": 0.42,
-      "p": 0.6809,
-      "isabet_pct": 54.5,
+      "n": 249,
+      "kume": 33,
+      "ort": 0.081,
+      "t_kume": 0.39,
+      "t_naif": 0.39,
+      "p": 0.6996,
+      "isabet_pct": 54.2,
       "ga95_bootstrap": [
-       -0.339,
-       0.468
+       -0.308,
+       0.465
       ]
      },
      "net_T5": {
-      "n": 240,
+      "n": 232,
       "kume": 7,
-      "ort": 0.297,
-      "t_kume": 1.01,
-      "t_naif": 1.14,
-      "p": 0.3104,
-      "isabet_pct": 57.9,
+      "ort": 0.315,
+      "t_kume": 1.07,
+      "t_naif": 1.2,
+      "p": 0.2869,
+      "isabet_pct": 57.8,
       "ga95_bootstrap": [
        -0.244,
-       0.801
+       0.823
       ]
      }
     }
@@ -1726,16 +1726,16 @@
      ]
     },
     "2": {
-     "n": 72,
-     "kume": 26,
-     "ort": -0.196,
-     "t_kume": -0.61,
-     "t_naif": -0.56,
-     "p": 0.5446,
-     "isabet_pct": 54.2,
+     "n": 68,
+     "kume": 25,
+     "ort": -0.227,
+     "t_kume": -0.66,
+     "t_naif": -0.62,
+     "p": 0.5062,
+     "isabet_pct": 52.9,
      "ga95_bootstrap": [
-      -0.815,
-      0.407
+      -0.912,
+      0.437
      ]
     }
    },
@@ -1754,16 +1754,16 @@
      ]
     },
     "relvol<1": {
-     "n": 120,
-     "kume": 32,
-     "ort": 0.028,
-     "t_kume": 0.09,
-     "t_naif": 0.1,
-     "p": 0.927,
-     "isabet_pct": 58.3,
+     "n": 116,
+     "kume": 31,
+     "ort": 0.017,
+     "t_kume": 0.06,
+     "t_naif": 0.06,
+     "p": 0.9558,
+     "isabet_pct": 57.8,
      "ga95_bootstrap": [
-      -0.592,
-      0.584
+      -0.618,
+      0.58
      ]
     }
    },
@@ -1779,21 +1779,21 @@
      "ga95_bootstrap": null
     },
     "v163.2": {
-     "n": 245,
-     "kume": 33,
-     "ort": 0.026,
-     "t_kume": 0.13,
-     "t_naif": 0.12,
-     "p": 0.9,
-     "isabet_pct": 53.5,
+     "n": 241,
+     "kume": 32,
+     "ort": 0.021,
+     "t_kume": 0.1,
+     "t_naif": 0.1,
+     "p": 0.9207,
+     "isabet_pct": 53.1,
      "ga95_bootstrap": [
-      -0.384,
-      0.407
+      -0.381,
+      0.423
      ]
     }
    },
-   "giris_kaymasi_ort_pct": -0.22,
-   "zincir_orani_pct": 89.5,
+   "giris_kaymasi_ort_pct": -0.247,
+   "zincir_orani_pct": 89.4,
    "bh_anlamli": {
     "net_T3": false,
     "net_T5": false,
@@ -1801,169 +1801,169 @@
     "yon_T5": false
    },
    "hukum": "ADAY",
-   "hukum_gerekce": "net T+3 0.085, T+5 0.297; anlamli degil"
+   "hukum_gerekce": "net T+3 0.081, T+5 0.315; anlamli degil"
   },
   "P2_ADAY": {
    "sinif": "BILGI",
    "yon": "YUKARI",
-   "olay": 205,
+   "olay": 199,
    "sembol_sayisi": 32,
    "ilk": "2026-08-10",
-   "son": "2026-12-30",
+   "son": "2026-12-29",
    "mutlak_T1": {
-    "n": 199,
-    "kume": 67,
-    "ort": -0.167,
-    "t_kume": -0.71,
-    "t_naif": -0.94,
-    "p": 0.4791,
-    "isabet_pct": 45.7,
+    "n": 189,
+    "kume": 66,
+    "ort": -0.224,
+    "t_kume": -0.93,
+    "t_naif": -1.21,
+    "p": 0.3545,
+    "isabet_pct": 43.9,
     "ga95_bootstrap": [
-     -0.624,
-     0.314
+     -0.693,
+     0.251
     ]
    },
    "rel_T1": {
-    "n": 199,
-    "kume": 67,
-    "ort": -0.058,
-    "t_kume": -0.5,
-    "t_naif": -0.41,
-    "p": 0.6146,
-    "isabet_pct": 48.2,
+    "n": 189,
+    "kume": 66,
+    "ort": -0.091,
+    "t_kume": -0.77,
+    "t_naif": -0.61,
+    "p": 0.4403,
+    "isabet_pct": 46.6,
     "ga95_bootstrap": [
-     -0.3,
-     0.156
+     -0.33,
+     0.133
     ]
    },
    "sek_rel_T1": {
-    "n": 178,
-    "kume": 66,
-    "ort": -0.124,
-    "t_kume": -0.83,
-    "t_naif": -0.75,
-    "p": 0.4059,
-    "isabet_pct": 50.6,
+    "n": 169,
+    "kume": 65,
+    "ort": -0.139,
+    "t_kume": -0.89,
+    "t_naif": -0.8,
+    "p": 0.375,
+    "isabet_pct": 50.3,
     "ga95_bootstrap": [
-     -0.448,
-     0.144
+     -0.465,
+     0.162
     ]
    },
    "yon_T1": {
-    "n": 199,
-    "kume": 67,
-    "ort": -0.058,
-    "t_kume": -0.5,
-    "t_naif": -0.41,
-    "p": 0.6146,
-    "isabet_pct": 48.2,
+    "n": 189,
+    "kume": 66,
+    "ort": -0.091,
+    "t_kume": -0.77,
+    "t_naif": -0.61,
+    "p": 0.4403,
+    "isabet_pct": 46.6,
     "ga95_bootstrap": [
-     -0.3,
-     0.156
+     -0.33,
+     0.133
     ]
    },
    "net_T1": {
-    "n": 199,
-    "kume": 67,
-    "ort": -0.308,
-    "t_kume": -2.67,
-    "t_naif": -2.18,
-    "p": 0.0076,
-    "isabet_pct": 40.2,
+    "n": 189,
+    "kume": 66,
+    "ort": -0.341,
+    "t_kume": -2.9,
+    "t_naif": -2.3,
+    "p": 0.0037,
+    "isabet_pct": 39.2,
     "ga95_bootstrap": [
-     -0.55,
-     -0.094
+     -0.58,
+     -0.117
     ]
    },
    "af_net_T1": {
-    "n": 199,
-    "kume": 67,
-    "ort": -0.197,
-    "t_kume": -1.12,
-    "t_naif": -1.14,
-    "p": 0.2642,
-    "isabet_pct": 44.2,
+    "n": 189,
+    "kume": 66,
+    "ort": -0.259,
+    "t_kume": -1.47,
+    "t_naif": -1.45,
+    "p": 0.1409,
+    "isabet_pct": 42.3,
     "ga95_bootstrap": [
-     -0.588,
-     0.136
+     -0.622,
+     0.068
     ]
    },
    "mutlak_T3": {
-    "n": 188,
-    "kume": 65,
-    "ort": -0.364,
-    "t_kume": -0.76,
-    "t_naif": -1.02,
-    "p": 0.4498,
-    "isabet_pct": 44.7,
+    "n": 186,
+    "kume": 64,
+    "ort": -0.461,
+    "t_kume": -0.97,
+    "t_naif": -1.31,
+    "p": 0.3345,
+    "isabet_pct": 44.1,
     "ga95_bootstrap": [
-     -1.369,
-     0.541
+     -1.389,
+     0.463
     ]
    },
    "rel_T3": {
-    "n": 188,
-    "kume": 65,
-    "ort": 0.004,
-    "t_kume": 0.01,
-    "t_naif": 0.01,
-    "p": 0.9886,
-    "isabet_pct": 47.9,
+    "n": 186,
+    "kume": 64,
+    "ort": -0.046,
+    "t_kume": -0.15,
+    "t_naif": -0.16,
+    "p": 0.8799,
+    "isabet_pct": 47.3,
     "ga95_bootstrap": [
-     -0.619,
-     0.571
+     -0.638,
+     0.552
     ]
    },
    "sek_rel_T3": {
-    "n": 168,
-    "kume": 64,
-    "ort": -0.43,
-    "t_kume": -1.36,
-    "t_naif": -1.34,
-    "p": 0.1754,
-    "isabet_pct": 45.8,
+    "n": 166,
+    "kume": 63,
+    "ort": -0.507,
+    "t_kume": -1.62,
+    "t_naif": -1.6,
+    "p": 0.1044,
+    "isabet_pct": 45.2,
     "ga95_bootstrap": [
-     -1.128,
-     0.139
+     -1.136,
+     0.062
     ]
    },
    "yon_T3": {
-    "n": 188,
-    "kume": 65,
-    "ort": 0.004,
-    "t_kume": 0.01,
-    "t_naif": 0.01,
-    "p": 0.9886,
-    "isabet_pct": 47.9,
+    "n": 186,
+    "kume": 64,
+    "ort": -0.046,
+    "t_kume": -0.15,
+    "t_naif": -0.16,
+    "p": 0.8799,
+    "isabet_pct": 47.3,
     "ga95_bootstrap": [
-     -0.619,
-     0.571
+     -0.638,
+     0.552
     ]
    },
    "net_T3": {
-    "n": 188,
-    "kume": 65,
-    "ort": -0.246,
-    "t_kume": -0.81,
-    "t_naif": -0.84,
-    "p": 0.4162,
-    "isabet_pct": 44.7,
+    "n": 186,
+    "kume": 64,
+    "ort": -0.296,
+    "t_kume": -0.98,
+    "t_naif": -1.02,
+    "p": 0.3274,
+    "isabet_pct": 44.6,
     "ga95_bootstrap": [
-     -0.869,
-     0.321
+     -0.888,
+     0.302
     ]
    },
    "af_net_T3": {
-    "n": 188,
-    "kume": 65,
-    "ort": -0.153,
-    "t_kume": -0.45,
-    "t_naif": -0.48,
-    "p": 0.6542,
-    "isabet_pct": 44.7,
+    "n": 186,
+    "kume": 64,
+    "ort": -0.204,
+    "t_kume": -0.6,
+    "t_naif": -0.65,
+    "p": 0.5498,
+    "isabet_pct": 44.6,
     "ga95_bootstrap": [
-     -0.869,
-     0.471
+     -0.893,
+     0.448
     ]
    },
    "mutlak_T5": {
@@ -2045,81 +2045,81 @@
     ]
    },
    "mutlak_T10": {
-    "n": 164,
+    "n": 163,
     "kume": 18,
-    "ort": -2.217,
-    "t_kume": -1.85,
-    "t_naif": -3.66,
-    "p": 0.064,
-    "isabet_pct": 37.2,
+    "ort": -2.245,
+    "t_kume": -1.87,
+    "t_naif": -3.69,
+    "p": 0.061,
+    "isabet_pct": 36.8,
     "ga95_bootstrap": [
      -4.491,
-     -0.062
+     -0.08
     ]
    },
    "rel_T10": {
-    "n": 164,
+    "n": 163,
     "kume": 18,
-    "ort": -0.324,
-    "t_kume": -0.67,
-    "t_naif": -0.66,
-    "p": 0.5047,
-    "isabet_pct": 53.0,
+    "ort": -0.293,
+    "t_kume": -0.6,
+    "t_naif": -0.6,
+    "p": 0.5458,
+    "isabet_pct": 53.4,
     "ga95_bootstrap": [
-     -1.323,
-     0.533
+     -1.305,
+     0.563
     ]
    },
    "sek_rel_T10": {
-    "n": 147,
+    "n": 146,
     "kume": 18,
-    "ort": -0.768,
-    "t_kume": -1.2,
-    "t_naif": -1.39,
-    "p": 0.2306,
-    "isabet_pct": 52.4,
+    "ort": -0.757,
+    "t_kume": -1.17,
+    "t_naif": -1.36,
+    "p": 0.2421,
+    "isabet_pct": 52.7,
     "ga95_bootstrap": [
-     -2.174,
-     0.335
+     -2.172,
+     0.355
     ]
    },
    "yon_T10": {
-    "n": 164,
+    "n": 163,
     "kume": 18,
-    "ort": -0.324,
-    "t_kume": -0.67,
-    "t_naif": -0.66,
-    "p": 0.5047,
-    "isabet_pct": 53.0,
+    "ort": -0.293,
+    "t_kume": -0.6,
+    "t_naif": -0.6,
+    "p": 0.5458,
+    "isabet_pct": 53.4,
     "ga95_bootstrap": [
-     -1.323,
-     0.533
+     -1.305,
+     0.563
     ]
    },
    "net_T10": {
-    "n": 164,
+    "n": 163,
     "kume": 18,
-    "ort": -0.574,
-    "t_kume": -1.18,
-    "t_naif": -1.17,
-    "p": 0.2372,
-    "isabet_pct": 51.8,
+    "ort": -0.543,
+    "t_kume": -1.12,
+    "t_naif": -1.11,
+    "p": 0.2632,
+    "isabet_pct": 52.1,
     "ga95_bootstrap": [
-     -1.573,
-     0.283
+     -1.555,
+     0.313
     ]
    },
    "af_net_T10": {
-    "n": 164,
+    "n": 163,
     "kume": 18,
-    "ort": -0.497,
-    "t_kume": -0.9,
-    "t_naif": -0.98,
-    "p": 0.3697,
-    "isabet_pct": 48.8,
+    "ort": -0.457,
+    "t_kume": -0.82,
+    "t_naif": -0.9,
+    "p": 0.411,
+    "isabet_pct": 49.1,
     "ga95_bootstrap": [
-     -1.604,
-     0.464
+     -1.581,
+     0.506
     ]
    },
    "rejim_donem": {
@@ -2150,16 +2150,16 @@
     },
     "KRIZ_SONRASI": {
      "net_T3": {
-      "n": 160,
-      "kume": 49,
-      "ort": -0.123,
-      "t_kume": -0.41,
-      "t_naif": -0.41,
-      "p": 0.6846,
-      "isabet_pct": 43.8,
+      "n": 158,
+      "kume": 48,
+      "ort": -0.18,
+      "t_kume": -0.6,
+      "t_naif": -0.6,
+      "p": 0.5498,
+      "isabet_pct": 43.7,
       "ga95_bootstrap": [
-       -0.705,
-       0.494
+       -0.781,
+       0.453
       ]
      },
      "net_T5": {
@@ -2179,16 +2179,16 @@
    },
    "rejim_alani": {
     "0": {
-     "n": 49,
-     "kume": 33,
-     "ort": -0.114,
-     "t_kume": -0.14,
-     "t_naif": -0.16,
-     "p": 0.889,
-     "isabet_pct": 49.0,
+     "n": 47,
+     "kume": 32,
+     "ort": -0.306,
+     "t_kume": -0.37,
+     "t_naif": -0.44,
+     "p": 0.7125,
+     "isabet_pct": 48.9,
      "ga95_bootstrap": [
-      -1.531,
-      1.477
+      -1.729,
+      1.288
      ]
     },
     "1": {
@@ -2220,29 +2220,29 @@
    },
    "hacim_kirilimi": {
     "relvol>=1": {
-     "n": 89,
-     "kume": 40,
-     "ort": -0.405,
-     "t_kume": -0.97,
-     "t_naif": -0.97,
-     "p": 0.3301,
-     "isabet_pct": 41.6,
+     "n": 88,
+     "kume": 39,
+     "ort": -0.511,
+     "t_kume": -1.25,
+     "t_naif": -1.26,
+     "p": 0.2116,
+     "isabet_pct": 40.9,
      "ga95_bootstrap": [
-      -1.248,
-      0.386
+      -1.345,
+      0.239
      ]
     },
     "relvol<1": {
-     "n": 99,
-     "kume": 51,
-     "ort": -0.103,
+     "n": 98,
+     "kume": 50,
+     "ort": -0.102,
      "t_kume": -0.21,
      "t_naif": -0.25,
-     "p": 0.8321,
-     "isabet_pct": 47.5,
+     "p": 0.8345,
+     "isabet_pct": 48.0,
      "ga95_bootstrap": [
-      -1.001,
-      0.902
+      -0.975,
+      0.895
      ]
     }
    },
@@ -2274,21 +2274,21 @@
      ]
     },
     "v163.2": {
-     "n": 86,
-     "kume": 22,
-     "ort": -0.192,
-     "t_kume": -0.62,
-     "t_naif": -0.57,
-     "p": 0.5348,
-     "isabet_pct": 39.5,
+     "n": 84,
+     "kume": 21,
+     "ort": -0.301,
+     "t_kume": -1.01,
+     "t_naif": -0.93,
+     "p": 0.3149,
+     "isabet_pct": 39.3,
      "ga95_bootstrap": [
-      -0.819,
-      0.45
+      -0.916,
+      0.303
      ]
     }
    },
-   "giris_kaymasi_ort_pct": 0.098,
-   "zincir_orani_pct": 86.3,
+   "giris_kaymasi_ort_pct": 0.11,
+   "zincir_orani_pct": 85.9,
    "bh_anlamli": {
     "net_T3": false,
     "net_T5": false,
@@ -2296,7 +2296,7 @@
     "yon_T5": false
    },
    "hukum": "KENAR_YOK",
-   "hukum_gerekce": "net T+3 -0.246 (t_kume -0.81), T+5 -0.413 (t_kume -1.08)"
+   "hukum_gerekce": "net T+3 -0.296 (t_kume -0.98), T+5 -0.413 (t_kume -1.08)"
   },
   "P2_DIP_DONUS": {
    "sinif": "BILGI",
@@ -2384,159 +2384,159 @@
     ]
    },
    "mutlak_T3": {
-    "n": 35,
-    "kume": 25,
-    "ort": -0.173,
-    "t_kume": -0.15,
-    "t_naif": -0.14,
-    "p": 0.8816,
-    "isabet_pct": 28.6,
+    "n": 34,
+    "kume": 24,
+    "ort": -0.299,
+    "t_kume": -0.25,
+    "t_naif": -0.24,
+    "p": 0.8025,
+    "isabet_pct": 26.5,
     "ga95_bootstrap": [
-     -2.24,
-     2.242
+     -2.458,
+     2.207
     ]
    },
    "rel_T3": {
-    "n": 35,
-    "kume": 25,
-    "ort": 0.789,
-    "t_kume": 0.7,
+    "n": 34,
+    "kume": 24,
+    "ort": 0.809,
+    "t_kume": 0.69,
     "t_naif": 0.68,
-    "p": 0.4856,
-    "isabet_pct": 42.9,
+    "p": 0.4873,
+    "isabet_pct": 41.2,
     "ga95_bootstrap": [
-     -1.21,
-     3.006
+     -1.3,
+     3.202
     ]
    },
    "sek_rel_T3": {
-    "n": 33,
-    "kume": 24,
-    "ort": 0.493,
-    "t_kume": 0.47,
-    "t_naif": 0.42,
-    "p": 0.6401,
-    "isabet_pct": 45.5,
+    "n": 32,
+    "kume": 23,
+    "ort": 0.435,
+    "t_kume": 0.4,
+    "t_naif": 0.36,
+    "p": 0.6892,
+    "isabet_pct": 43.8,
     "ga95_bootstrap": [
-     -1.319,
-     2.534
+     -1.502,
+     2.569
     ]
    },
    "yon_T3": {
-    "n": 35,
-    "kume": 25,
-    "ort": 0.789,
-    "t_kume": 0.7,
+    "n": 34,
+    "kume": 24,
+    "ort": 0.809,
+    "t_kume": 0.69,
     "t_naif": 0.68,
-    "p": 0.4856,
-    "isabet_pct": 42.9,
+    "p": 0.4873,
+    "isabet_pct": 41.2,
     "ga95_bootstrap": [
-     -1.21,
-     3.006
+     -1.3,
+     3.202
     ]
    },
    "net_T3": {
-    "n": 35,
-    "kume": 25,
-    "ort": 0.539,
+    "n": 34,
+    "kume": 24,
+    "ort": 0.559,
     "t_kume": 0.48,
-    "t_naif": 0.46,
-    "p": 0.6338,
-    "isabet_pct": 34.3,
+    "t_naif": 0.47,
+    "p": 0.6312,
+    "isabet_pct": 35.3,
     "ga95_bootstrap": [
-     -1.46,
-     2.756
+     -1.55,
+     2.952
     ]
    },
    "af_net_T3": {
-    "n": 35,
-    "kume": 25,
-    "ort": 0.229,
-    "t_kume": 0.21,
-    "t_naif": 0.2,
-    "p": 0.8334,
-    "isabet_pct": 34.3,
+    "n": 34,
+    "kume": 24,
+    "ort": 0.21,
+    "t_kume": 0.19,
+    "t_naif": 0.17,
+    "p": 0.8522,
+    "isabet_pct": 32.4,
     "ga95_bootstrap": [
-     -1.727,
-     2.501
+     -1.872,
+     2.555
     ]
    },
    "mutlak_T5": {
-    "n": 34,
+    "n": 33,
     "kume": 14,
-    "ort": -1.212,
-    "t_kume": -0.94,
-    "t_naif": -1.1,
-    "p": 0.3477,
-    "isabet_pct": 35.3,
+    "ort": -1.375,
+    "t_kume": -1.06,
+    "t_naif": -1.23,
+    "p": 0.2872,
+    "isabet_pct": 33.3,
     "ga95_bootstrap": [
-     -3.82,
-     1.201
+     -3.903,
+     1.106
     ]
    },
    "rel_T5": {
-    "n": 34,
+    "n": 33,
     "kume": 14,
-    "ort": 0.762,
-    "t_kume": 0.7,
-    "t_naif": 0.77,
-    "p": 0.4821,
-    "isabet_pct": 52.9,
+    "ort": 0.817,
+    "t_kume": 0.74,
+    "t_naif": 0.8,
+    "p": 0.4585,
+    "isabet_pct": 54.5,
     "ga95_bootstrap": [
-     -1.353,
-     2.778
+     -1.354,
+     2.849
     ]
    },
    "sek_rel_T5": {
-    "n": 32,
+    "n": 31,
     "kume": 14,
-    "ort": 0.03,
-    "t_kume": 0.03,
-    "t_naif": 0.03,
-    "p": 0.9732,
-    "isabet_pct": 50.0,
+    "ort": 0.148,
+    "t_kume": 0.17,
+    "t_naif": 0.14,
+    "p": 0.8663,
+    "isabet_pct": 51.6,
     "ga95_bootstrap": [
-     -1.883,
-     1.58
+     -1.817,
+     1.653
     ]
    },
    "yon_T5": {
-    "n": 34,
+    "n": 33,
     "kume": 14,
-    "ort": 0.762,
-    "t_kume": 0.7,
-    "t_naif": 0.77,
-    "p": 0.4821,
-    "isabet_pct": 52.9,
+    "ort": 0.817,
+    "t_kume": 0.74,
+    "t_naif": 0.8,
+    "p": 0.4585,
+    "isabet_pct": 54.5,
     "ga95_bootstrap": [
-     -1.353,
-     2.778
+     -1.354,
+     2.849
     ]
    },
    "net_T5": {
-    "n": 34,
+    "n": 33,
     "kume": 14,
-    "ort": 0.512,
-    "t_kume": 0.47,
-    "t_naif": 0.51,
-    "p": 0.6367,
-    "isabet_pct": 50.0,
+    "ort": 0.567,
+    "t_kume": 0.51,
+    "t_naif": 0.55,
+    "p": 0.607,
+    "isabet_pct": 51.5,
     "ga95_bootstrap": [
-     -1.603,
-     2.528
+     -1.604,
+     2.599
     ]
    },
    "af_net_T5": {
-    "n": 34,
+    "n": 33,
     "kume": 14,
-    "ort": 0.15,
-    "t_kume": 0.14,
-    "t_naif": 0.16,
-    "p": 0.8852,
-    "isabet_pct": 38.2,
+    "ort": 0.202,
+    "t_kume": 0.19,
+    "t_naif": 0.2,
+    "p": 0.8481,
+    "isabet_pct": 39.4,
     "ga95_bootstrap": [
-     -2.004,
-     2.045
+     -2.039,
+     2.049
     ]
    },
    "mutlak_T10": {
@@ -2645,29 +2645,29 @@
     },
     "KRIZ_SONRASI": {
      "net_T3": {
-      "n": 23,
-      "kume": 17,
-      "ort": -1.411,
-      "t_kume": -2.39,
+      "n": 22,
+      "kume": 16,
+      "ort": -1.468,
+      "t_kume": -2.38,
       "t_naif": -2.53,
-      "p": 0.0169,
-      "isabet_pct": 17.4,
+      "p": 0.0172,
+      "isabet_pct": 18.2,
       "ga95_bootstrap": [
-       -2.562,
-       -0.294
+       -2.638,
+       -0.323
       ]
      },
      "net_T5": {
-      "n": 22,
+      "n": 21,
       "kume": 10,
-      "ort": -1.268,
-      "t_kume": -1.56,
-      "t_naif": -1.57,
-      "p": 0.1179,
-      "isabet_pct": 40.9,
+      "ort": -1.267,
+      "t_kume": -1.49,
+      "t_naif": -1.49,
+      "p": 0.1357,
+      "isabet_pct": 42.9,
       "ga95_bootstrap": [
-       -3.255,
-       0.278
+       -3.407,
+       0.291
       ]
      }
     }
@@ -2687,16 +2687,16 @@
      ]
     },
     "1": {
-     "n": 13,
-     "kume": 10,
-     "ort": -1.345,
-     "t_kume": -2.19,
+     "n": 12,
+     "kume": 9,
+     "ort": -1.445,
+     "t_kume": -2.18,
      "t_naif": -2.07,
-     "p": 0.0283,
-     "isabet_pct": 7.7,
+     "p": 0.0289,
+     "isabet_pct": 8.3,
      "ga95_bootstrap": [
-      -2.723,
-      -0.308
+      -2.823,
+      -0.349
      ]
     },
     "2": {
@@ -2712,16 +2712,16 @@
    },
    "hacim_kirilimi": {
     "relvol>=1": {
-     "n": 18,
-     "kume": 15,
-     "ort": 0.361,
+     "n": 17,
+     "kume": 14,
+     "ort": 0.391,
      "t_kume": 0.27,
      "t_naif": 0.28,
-     "p": 0.7892,
-     "isabet_pct": 38.9,
+     "p": 0.7849,
+     "isabet_pct": 41.2,
      "ga95_bootstrap": [
-      -1.95,
-      2.965
+      -2.125,
+      3.008
      ]
     },
     "relvol<1": {
@@ -2766,16 +2766,16 @@
      ]
     },
     "v163.2": {
-     "n": 13,
-     "kume": 8,
-     "ort": -1.112,
-     "t_kume": -1.52,
-     "t_naif": -1.61,
-     "p": 0.1289,
-     "isabet_pct": 15.4,
+     "n": 12,
+     "kume": 7,
+     "ort": -1.193,
+     "t_kume": -1.49,
+     "t_naif": -1.6,
+     "p": 0.1365,
+     "isabet_pct": 16.7,
      "ga95_bootstrap": [
-      -2.679,
-      0.067
+      -2.879,
+      0.243
      ]
     }
    },
@@ -2788,325 +2788,325 @@
     "yon_T5": false
    },
    "hukum": "ADAY",
-   "hukum_gerekce": "net T+3 0.539, T+5 0.512; anlamli degil"
+   "hukum_gerekce": "net T+3 0.559, T+5 0.567; anlamli degil"
   },
   "P3_HACIM_BEKLE": {
    "sinif": "BILGI",
    "yon": "YUKARI",
-   "olay": 539,
+   "olay": 519,
    "sembol_sayisi": 32,
    "ilk": "2026-11-10",
-   "son": "2026-12-30",
+   "son": "2026-12-29",
    "mutlak_T1": {
-    "n": 519,
-    "kume": 36,
-    "ort": -0.21,
-    "t_kume": -0.95,
-    "t_naif": -2.27,
-    "p": 0.344,
-    "isabet_pct": 44.7,
+    "n": 496,
+    "kume": 35,
+    "ort": -0.244,
+    "t_kume": -1.06,
+    "t_naif": -2.55,
+    "p": 0.2887,
+    "isabet_pct": 44.0,
     "ga95_bootstrap": [
-     -0.641,
-     0.223
+     -0.696,
+     0.182
     ]
    },
    "rel_T1": {
-    "n": 519,
-    "kume": 36,
-    "ort": -0.134,
-    "t_kume": -2.01,
-    "t_naif": -1.8,
-    "p": 0.0445,
-    "isabet_pct": 43.0,
+    "n": 496,
+    "kume": 35,
+    "ort": -0.148,
+    "t_kume": -2.16,
+    "t_naif": -1.93,
+    "p": 0.0311,
+    "isabet_pct": 42.1,
     "ga95_bootstrap": [
-     -0.266,
-     -0.004
+     -0.283,
+     -0.018
     ]
    },
    "sek_rel_T1": {
-    "n": 471,
-    "kume": 36,
-    "ort": 0.013,
-    "t_kume": 0.2,
-    "t_naif": 0.15,
-    "p": 0.8451,
-    "isabet_pct": 49.9,
+    "n": 450,
+    "kume": 35,
+    "ort": 0.016,
+    "t_kume": 0.23,
+    "t_naif": 0.19,
+    "p": 0.8143,
+    "isabet_pct": 50.2,
     "ga95_bootstrap": [
-     -0.102,
-     0.14
+     -0.11,
+     0.149
     ]
    },
    "yon_T1": {
-    "n": 519,
-    "kume": 36,
-    "ort": -0.134,
-    "t_kume": -2.01,
-    "t_naif": -1.8,
-    "p": 0.0445,
-    "isabet_pct": 43.0,
+    "n": 496,
+    "kume": 35,
+    "ort": -0.148,
+    "t_kume": -2.16,
+    "t_naif": -1.93,
+    "p": 0.0311,
+    "isabet_pct": 42.1,
     "ga95_bootstrap": [
-     -0.266,
-     -0.004
+     -0.283,
+     -0.018
     ]
    },
    "net_T1": {
-    "n": 519,
-    "kume": 36,
-    "ort": -0.384,
-    "t_kume": -5.75,
-    "t_naif": -5.17,
+    "n": 496,
+    "kume": 35,
+    "ort": -0.398,
+    "t_kume": -5.8,
+    "t_naif": -5.2,
     "p": 0.0,
-    "isabet_pct": 37.4,
+    "isabet_pct": 36.9,
     "ga95_bootstrap": [
-     -0.516,
-     -0.254
+     -0.533,
+     -0.268
     ]
    },
    "af_net_T1": {
-    "n": 519,
-    "kume": 36,
-    "ort": -0.613,
-    "t_kume": -4.14,
-    "t_naif": -6.33,
+    "n": 496,
+    "kume": 35,
+    "ort": -0.709,
+    "t_kume": -5.81,
+    "t_naif": -7.4,
     "p": 0.0,
-    "isabet_pct": 37.0,
+    "isabet_pct": 34.7,
     "ga95_bootstrap": [
-     -0.894,
-     -0.328
+     -0.949,
+     -0.483
     ]
    },
    "mutlak_T3": {
-    "n": 491,
-    "kume": 34,
-    "ort": -0.403,
-    "t_kume": -0.93,
-    "t_naif": -2.33,
-    "p": 0.3517,
-    "isabet_pct": 43.0,
+    "n": 477,
+    "kume": 33,
+    "ort": -0.529,
+    "t_kume": -1.24,
+    "t_naif": -3.05,
+    "p": 0.2162,
+    "isabet_pct": 41.3,
     "ga95_bootstrap": [
-     -1.279,
-     0.431
+     -1.381,
+     0.271
     ]
    },
    "rel_T3": {
-    "n": 491,
-    "kume": 34,
-    "ort": -0.258,
-    "t_kume": -1.93,
-    "t_naif": -1.88,
-    "p": 0.0537,
-    "isabet_pct": 40.3,
+    "n": 477,
+    "kume": 33,
+    "ort": -0.262,
+    "t_kume": -1.9,
+    "t_naif": -1.89,
+    "p": 0.0568,
+    "isabet_pct": 40.7,
     "ga95_bootstrap": [
-     -0.519,
-     -0.005
+     -0.528,
+     -0.004
     ]
    },
    "sek_rel_T3": {
-    "n": 445,
-    "kume": 34,
-    "ort": 0.138,
-    "t_kume": 1.18,
-    "t_naif": 0.92,
-    "p": 0.2384,
-    "isabet_pct": 49.0,
+    "n": 433,
+    "kume": 33,
+    "ort": 0.122,
+    "t_kume": 1.02,
+    "t_naif": 0.8,
+    "p": 0.3087,
+    "isabet_pct": 48.7,
     "ga95_bootstrap": [
-     -0.087,
+     -0.115,
      0.36
     ]
    },
    "yon_T3": {
-    "n": 491,
-    "kume": 34,
-    "ort": -0.258,
-    "t_kume": -1.93,
-    "t_naif": -1.88,
-    "p": 0.0537,
-    "isabet_pct": 40.3,
+    "n": 477,
+    "kume": 33,
+    "ort": -0.262,
+    "t_kume": -1.9,
+    "t_naif": -1.89,
+    "p": 0.0568,
+    "isabet_pct": 40.7,
     "ga95_bootstrap": [
-     -0.519,
-     -0.005
+     -0.528,
+     -0.004
     ]
    },
    "net_T3": {
-    "n": 491,
-    "kume": 34,
-    "ort": -0.508,
-    "t_kume": -3.8,
-    "t_naif": -3.71,
-    "p": 0.0001,
-    "isabet_pct": 37.1,
+    "n": 477,
+    "kume": 33,
+    "ort": -0.512,
+    "t_kume": -3.72,
+    "t_naif": -3.69,
+    "p": 0.0002,
+    "isabet_pct": 37.5,
     "ga95_bootstrap": [
-     -0.769,
-     -0.255
+     -0.778,
+     -0.254
     ]
    },
    "af_net_T3": {
-    "n": 491,
-    "kume": 34,
-    "ort": -0.815,
-    "t_kume": -5.08,
-    "t_naif": -5.51,
+    "n": 477,
+    "kume": 33,
+    "ort": -0.823,
+    "t_kume": -4.98,
+    "t_naif": -5.49,
     "p": 0.0,
-    "isabet_pct": 33.6,
+    "isabet_pct": 33.8,
     "ga95_bootstrap": [
-     -1.139,
-     -0.523
+     -1.155,
+     -0.514
     ]
    },
    "mutlak_T5": {
-    "n": 453,
+    "n": 437,
     "kume": 7,
-    "ort": -1.32,
-    "t_kume": -1.25,
-    "t_naif": -5.61,
-    "p": 0.2115,
-    "isabet_pct": 36.9,
+    "ort": -1.54,
+    "t_kume": -1.52,
+    "t_naif": -6.54,
+    "p": 0.1273,
+    "isabet_pct": 34.6,
     "ga95_bootstrap": [
-     -3.305,
-     0.531
+     -3.443,
+     0.232
     ]
    },
    "rel_T5": {
-    "n": 453,
+    "n": 437,
     "kume": 7,
-    "ort": -0.53,
-    "t_kume": -2.74,
-    "t_naif": -2.8,
-    "p": 0.0062,
-    "isabet_pct": 38.4,
+    "ort": -0.531,
+    "t_kume": -2.65,
+    "t_naif": -2.75,
+    "p": 0.0081,
+    "isabet_pct": 38.9,
     "ga95_bootstrap": [
-     -0.88,
-     -0.165
+     -0.888,
+     -0.139
     ]
    },
    "sek_rel_T5": {
-    "n": 411,
+    "n": 396,
     "kume": 7,
-    "ort": 0.236,
+    "ort": 0.247,
     "t_kume": 0.98,
-    "t_naif": 1.16,
+    "t_naif": 1.18,
     "p": 0.326,
-    "isabet_pct": 50.6,
+    "isabet_pct": 50.8,
     "ga95_bootstrap": [
      -0.274,
-     0.613
+     0.643
     ]
    },
    "yon_T5": {
-    "n": 453,
+    "n": 437,
     "kume": 7,
-    "ort": -0.53,
-    "t_kume": -2.74,
-    "t_naif": -2.8,
-    "p": 0.0062,
-    "isabet_pct": 38.4,
+    "ort": -0.531,
+    "t_kume": -2.65,
+    "t_naif": -2.75,
+    "p": 0.0081,
+    "isabet_pct": 38.9,
     "ga95_bootstrap": [
-     -0.88,
-     -0.165
+     -0.888,
+     -0.139
     ]
    },
    "net_T5": {
-    "n": 453,
+    "n": 437,
     "kume": 7,
-    "ort": -0.78,
-    "t_kume": -4.03,
-    "t_naif": -4.13,
+    "ort": -0.781,
+    "t_kume": -3.9,
+    "t_naif": -4.04,
     "p": 0.0001,
-    "isabet_pct": 35.3,
+    "isabet_pct": 35.7,
     "ga95_bootstrap": [
-     -1.13,
-     -0.415
+     -1.138,
+     -0.389
     ]
    },
    "af_net_T5": {
-    "n": 453,
+    "n": 437,
     "kume": 7,
-    "ort": -1.099,
-    "t_kume": -5.31,
-    "t_naif": -5.6,
+    "ort": -1.095,
+    "t_kume": -5.06,
+    "t_naif": -5.45,
     "p": 0.0,
-    "isabet_pct": 31.8,
+    "isabet_pct": 32.0,
     "ga95_bootstrap": [
-     -1.492,
-     -0.718
+     -1.496,
+     -0.677
     ]
    },
    "mutlak_T10": {
-    "n": 366,
+    "n": 354,
     "kume": 6,
-    "ort": -2.677,
-    "t_kume": -1.71,
-    "t_naif": -7.39,
-    "p": 0.087,
-    "isabet_pct": 33.1,
+    "ort": -2.955,
+    "t_kume": -2.05,
+    "t_naif": -8.15,
+    "p": 0.0407,
+    "isabet_pct": 31.1,
     "ga95_bootstrap": [
-     -5.598,
-     0.196
+     -5.643,
+     -0.363
     ]
    },
    "rel_T10": {
-    "n": 366,
+    "n": 354,
     "kume": 6,
-    "ort": -1.077,
-    "t_kume": -3.78,
-    "t_naif": -3.66,
-    "p": 0.0002,
-    "isabet_pct": 39.6,
+    "ort": -1.044,
+    "t_kume": -3.38,
+    "t_naif": -3.48,
+    "p": 0.0007,
+    "isabet_pct": 40.1,
     "ga95_bootstrap": [
-     -1.503,
-     -0.528
+     -1.489,
+     -0.451
     ]
    },
    "sek_rel_T10": {
-    "n": 329,
+    "n": 318,
     "kume": 6,
-    "ort": 0.342,
-    "t_kume": 1.11,
-    "t_naif": 1.06,
-    "p": 0.2677,
-    "isabet_pct": 50.5,
+    "ort": 0.328,
+    "t_kume": 1.05,
+    "t_naif": 1.0,
+    "p": 0.2939,
+    "isabet_pct": 50.3,
     "ga95_bootstrap": [
      -0.245,
-     0.848
+     0.853
     ]
    },
    "yon_T10": {
-    "n": 366,
+    "n": 354,
     "kume": 6,
-    "ort": -1.077,
-    "t_kume": -3.78,
-    "t_naif": -3.66,
-    "p": 0.0002,
-    "isabet_pct": 39.6,
+    "ort": -1.044,
+    "t_kume": -3.38,
+    "t_naif": -3.48,
+    "p": 0.0007,
+    "isabet_pct": 40.1,
     "ga95_bootstrap": [
-     -1.503,
-     -0.528
+     -1.489,
+     -0.451
     ]
    },
    "net_T10": {
-    "n": 366,
+    "n": 354,
     "kume": 6,
-    "ort": -1.327,
-    "t_kume": -4.66,
-    "t_naif": -4.51,
+    "ort": -1.294,
+    "t_kume": -4.19,
+    "t_naif": -4.31,
     "p": 0.0,
-    "isabet_pct": 37.2,
+    "isabet_pct": 37.6,
     "ga95_bootstrap": [
-     -1.753,
-     -0.778
+     -1.739,
+     -0.701
     ]
    },
    "af_net_T10": {
-    "n": 366,
+    "n": 354,
     "kume": 6,
-    "ort": -1.726,
-    "t_kume": -7.51,
-    "t_naif": -5.81,
+    "ort": -1.646,
+    "t_kume": -6.1,
+    "t_naif": -5.43,
     "p": 0.0,
-    "isabet_pct": 33.3,
+    "isabet_pct": 33.9,
     "ga95_bootstrap": [
-     -2.073,
-     -1.284
+     -2.068,
+     -1.071
     ]
    },
    "rejim_donem": {
@@ -3120,99 +3120,99 @@
     },
     "KRIZ_SONRASI": {
      "net_T3": {
-      "n": 491,
-      "kume": 34,
-      "ort": -0.508,
-      "t_kume": -3.8,
-      "t_naif": -3.71,
-      "p": 0.0001,
-      "isabet_pct": 37.1,
+      "n": 477,
+      "kume": 33,
+      "ort": -0.512,
+      "t_kume": -3.72,
+      "t_naif": -3.69,
+      "p": 0.0002,
+      "isabet_pct": 37.5,
       "ga95_bootstrap": [
-       -0.769,
-       -0.255
+       -0.778,
+       -0.254
       ]
      },
      "net_T5": {
-      "n": 453,
+      "n": 437,
       "kume": 7,
-      "ort": -0.78,
-      "t_kume": -4.03,
-      "t_naif": -4.13,
+      "ort": -0.781,
+      "t_kume": -3.9,
+      "t_naif": -4.04,
       "p": 0.0001,
-      "isabet_pct": 35.3,
+      "isabet_pct": 35.7,
       "ga95_bootstrap": [
-       -1.13,
-       -0.415
+       -1.138,
+       -0.389
       ]
      }
     }
    },
    "rejim_alani": {
     "0": {
-     "n": 178,
-     "kume": 28,
-     "ort": -0.318,
-     "t_kume": -1.41,
-     "t_naif": -1.33,
-     "p": 0.158,
-     "isabet_pct": 40.4,
+     "n": 173,
+     "kume": 27,
+     "ort": -0.275,
+     "t_kume": -1.21,
+     "t_naif": -1.13,
+     "p": 0.2257,
+     "isabet_pct": 41.6,
      "ga95_bootstrap": [
-      -0.753,
-      0.122
+      -0.729,
+      0.166
      ]
     },
     "1": {
-     "n": 214,
-     "kume": 27,
-     "ort": -0.627,
-     "t_kume": -2.95,
-     "t_naif": -2.99,
-     "p": 0.0032,
-     "isabet_pct": 35.0,
+     "n": 211,
+     "kume": 26,
+     "ort": -0.665,
+     "t_kume": -3.12,
+     "t_naif": -3.2,
+     "p": 0.0018,
+     "isabet_pct": 35.1,
      "ga95_bootstrap": [
-      -1.045,
-      -0.227
+      -1.086,
+      -0.248
      ]
     },
     "2": {
-     "n": 99,
-     "kume": 24,
-     "ort": -0.591,
-     "t_kume": -1.87,
-     "t_naif": -2.23,
-     "p": 0.061,
-     "isabet_pct": 35.4,
+     "n": 93,
+     "kume": 23,
+     "ort": -0.603,
+     "t_kume": -1.8,
+     "t_naif": -2.17,
+     "p": 0.0723,
+     "isabet_pct": 35.5,
      "ga95_bootstrap": [
-      -1.111,
-      0.041
+      -1.177,
+      0.094
      ]
     }
    },
    "hacim_kirilimi": {
     "relvol>=1": {
-     "n": 186,
-     "kume": 34,
-     "ort": -0.613,
-     "t_kume": -2.62,
-     "t_naif": -2.8,
-     "p": 0.0089,
-     "isabet_pct": 39.2,
+     "n": 184,
+     "kume": 33,
+     "ort": -0.609,
+     "t_kume": -2.57,
+     "t_naif": -2.76,
+     "p": 0.0101,
+     "isabet_pct": 39.7,
      "ga95_bootstrap": [
-      -1.069,
-      -0.148
+      -1.07,
+      -0.126
      ]
     },
     "relvol<1": {
-     "n": 305,
-     "kume": 34,
-     "ort": -0.443,
-     "t_kume": -2.7,
-     "t_naif": -2.53,
-     "p": 0.0069,
-     "isabet_pct": 35.7,
+     "n": 293,
+     "kume": 33,
+     "ort": -0.45,
+     "t_kume": -2.64,
+     "t_naif": -2.52,
+     "p": 0.0084,
+     "isabet_pct": 36.2,
      "ga95_bootstrap": [
-      -0.766,
-      -0.126
+      -0.788,
+      -0.139
      ]
     }
    },
@@ -3228,21 +3228,21 @@
      "ga95_bootstrap": null
     },
     "v163.2": {
-     "n": 478,
-     "kume": 33,
-     "ort": -0.507,
-     "t_kume": -3.68,
-     "t_naif": -3.63,
-     "p": 0.0002,
-     "isabet_pct": 36.8,
+     "n": 464,
+     "kume": 32,
+     "ort": -0.511,
+     "t_kume": -3.61,
+     "t_naif": -3.61,
+     "p": 0.0003,
+     "isabet_pct": 37.3,
      "ga95_bootstrap": [
-      -0.774,
-      -0.234
+      -0.802,
+      -0.22
      ]
     }
    },
-   "giris_kaymasi_ort_pct": -0.215,
-   "zincir_orani_pct": 98.0,
+   "giris_kaymasi_ort_pct": -0.23,
+   "zincir_orani_pct": 98.1,
    "bh_anlamli": {
     "net_T3": true,
     "net_T5": true,
@@ -3250,325 +3250,325 @@
     "yon_T5": false
    },
    "hukum": "KENAR_YOK",
-   "hukum_gerekce": "net T+3 -0.508 (t_kume -3.8), T+5 -0.78 (t_kume -4.03)"
+   "hukum_gerekce": "net T+3 -0.512 (t_kume -3.72), T+5 -0.781 (t_kume -3.9)"
   },
   "P3_RADAR": {
    "sinif": "BILGI",
    "yon": "YUKARI",
-   "olay": 391,
+   "olay": 379,
    "sembol_sayisi": 32,
    "ilk": "2026-08-10",
-   "son": "2026-12-30",
+   "son": "2026-12-29",
    "mutlak_T1": {
-    "n": 379,
-    "kume": 84,
-    "ort": -0.267,
-    "t_kume": -1.69,
-    "t_naif": -2.36,
-    "p": 0.0918,
-    "isabet_pct": 42.0,
+    "n": 364,
+    "kume": 83,
+    "ort": -0.291,
+    "t_kume": -1.79,
+    "t_naif": -2.49,
+    "p": 0.0742,
+    "isabet_pct": 40.9,
     "ga95_bootstrap": [
-     -0.58,
-     0.033
+     -0.614,
+     0.018
     ]
    },
    "rel_T1": {
-    "n": 379,
-    "kume": 84,
-    "ort": -0.16,
-    "t_kume": -1.74,
+    "n": 364,
+    "kume": 83,
+    "ort": -0.165,
+    "t_kume": -1.72,
     "t_naif": -1.64,
-    "p": 0.0827,
-    "isabet_pct": 44.1,
+    "p": 0.0852,
+    "isabet_pct": 43.1,
     "ga95_bootstrap": [
-     -0.342,
-     0.01
+     -0.354,
+     0.021
     ]
    },
    "sek_rel_T1": {
-    "n": 357,
-    "kume": 83,
-    "ort": -0.11,
-    "t_kume": -1.03,
-    "t_naif": -1.07,
-    "p": 0.3027,
-    "isabet_pct": 45.9,
+    "n": 345,
+    "kume": 82,
+    "ort": -0.106,
+    "t_kume": -0.96,
+    "t_naif": -1.01,
+    "p": 0.3351,
+    "isabet_pct": 46.1,
     "ga95_bootstrap": [
-     -0.324,
-     0.098
+     -0.318,
+     0.099
     ]
    },
    "yon_T1": {
-    "n": 379,
-    "kume": 84,
-    "ort": -0.16,
-    "t_kume": -1.74,
+    "n": 364,
+    "kume": 83,
+    "ort": -0.165,
+    "t_kume": -1.72,
     "t_naif": -1.64,
-    "p": 0.0827,
-    "isabet_pct": 44.1,
+    "p": 0.0852,
+    "isabet_pct": 43.1,
     "ga95_bootstrap": [
-     -0.342,
-     0.01
+     -0.354,
+     0.021
     ]
    },
    "net_T1": {
-    "n": 379,
-    "kume": 84,
-    "ort": -0.41,
-    "t_kume": -4.45,
-    "t_naif": -4.21,
+    "n": 364,
+    "kume": 83,
+    "ort": -0.415,
+    "t_kume": -4.33,
+    "t_naif": -4.12,
     "p": 0.0,
-    "isabet_pct": 39.1,
+    "isabet_pct": 38.5,
     "ga95_bootstrap": [
-     -0.592,
-     -0.24
+     -0.604,
+     -0.229
     ]
    },
    "af_net_T1": {
-    "n": 379,
-    "kume": 84,
-    "ort": -0.531,
-    "t_kume": -3.81,
-    "t_naif": -4.41,
-    "p": 0.0001,
-    "isabet_pct": 36.9,
+    "n": 364,
+    "kume": 83,
+    "ort": -0.595,
+    "t_kume": -4.56,
+    "t_naif": -4.88,
+    "p": 0.0,
+    "isabet_pct": 35.4,
     "ga95_bootstrap": [
-     -0.79,
-     -0.281
+     -0.851,
+     -0.36
     ]
    },
    "mutlak_T3": {
-    "n": 364,
-    "kume": 83,
-    "ort": -0.769,
-    "t_kume": -2.21,
-    "t_naif": -3.64,
-    "p": 0.027,
-    "isabet_pct": 38.2,
+    "n": 362,
+    "kume": 82,
+    "ort": -0.782,
+    "t_kume": -2.24,
+    "t_naif": -3.68,
+    "p": 0.0252,
+    "isabet_pct": 38.1,
     "ga95_bootstrap": [
-     -1.44,
+     -1.452,
      -0.103
     ]
    },
    "rel_T3": {
-    "n": 364,
-    "kume": 83,
-    "ort": -0.248,
-    "t_kume": -1.25,
-    "t_naif": -1.42,
-    "p": 0.2101,
-    "isabet_pct": 46.4,
+    "n": 362,
+    "kume": 82,
+    "ort": -0.236,
+    "t_kume": -1.19,
+    "t_naif": -1.35,
+    "p": 0.235,
+    "isabet_pct": 46.7,
     "ga95_bootstrap": [
-     -0.641,
-     0.143
+     -0.635,
+     0.155
     ]
    },
    "sek_rel_T3": {
-    "n": 345,
-    "kume": 82,
-    "ort": -0.109,
-    "t_kume": -0.59,
-    "t_naif": -0.6,
-    "p": 0.5521,
+    "n": 343,
+    "kume": 81,
+    "ort": -0.104,
+    "t_kume": -0.56,
+    "t_naif": -0.57,
+    "p": 0.5724,
     "isabet_pct": 47.2,
     "ga95_bootstrap": [
-     -0.47,
-     0.24
+     -0.465,
+     0.244
     ]
    },
    "yon_T3": {
-    "n": 364,
-    "kume": 83,
-    "ort": -0.248,
-    "t_kume": -1.25,
-    "t_naif": -1.42,
-    "p": 0.2101,
-    "isabet_pct": 46.4,
+    "n": 362,
+    "kume": 82,
+    "ort": -0.236,
+    "t_kume": -1.19,
+    "t_naif": -1.35,
+    "p": 0.235,
+    "isabet_pct": 46.7,
     "ga95_bootstrap": [
-     -0.641,
-     0.143
+     -0.635,
+     0.155
     ]
    },
    "net_T3": {
-    "n": 364,
-    "kume": 83,
-    "ort": -0.498,
-    "t_kume": -2.52,
-    "t_naif": -2.85,
-    "p": 0.0119,
-    "isabet_pct": 44.2,
+    "n": 362,
+    "kume": 82,
+    "ort": -0.486,
+    "t_kume": -2.44,
+    "t_naif": -2.77,
+    "p": 0.0145,
+    "isabet_pct": 44.5,
     "ga95_bootstrap": [
-     -0.891,
-     -0.107
+     -0.885,
+     -0.095
     ]
    },
    "af_net_T3": {
-    "n": 364,
-    "kume": 83,
-    "ort": -0.676,
-    "t_kume": -3.02,
-    "t_naif": -3.59,
-    "p": 0.0025,
-    "isabet_pct": 37.9,
+    "n": 362,
+    "kume": 82,
+    "ort": -0.662,
+    "t_kume": -2.95,
+    "t_naif": -3.5,
+    "p": 0.0032,
+    "isabet_pct": 38.1,
     "ga95_bootstrap": [
-     -1.106,
-     -0.248
+     -1.09,
+     -0.229
     ]
    },
    "mutlak_T5": {
-    "n": 350,
+    "n": 343,
     "kume": 19,
-    "ort": -1.208,
-    "t_kume": -1.61,
-    "t_naif": -4.46,
-    "p": 0.1066,
-    "isabet_pct": 36.3,
+    "ort": -1.291,
+    "t_kume": -1.75,
+    "t_naif": -4.72,
+    "p": 0.0809,
+    "isabet_pct": 35.0,
     "ga95_bootstrap": [
-     -2.5,
-     0.327
+     -2.539,
+     0.228
     ]
    },
    "rel_T5": {
-    "n": 350,
+    "n": 343,
     "kume": 19,
-    "ort": -0.122,
-    "t_kume": -0.42,
-    "t_naif": -0.58,
-    "p": 0.6725,
-    "isabet_pct": 44.0,
+    "ort": -0.077,
+    "t_kume": -0.25,
+    "t_naif": -0.36,
+    "p": 0.7992,
+    "isabet_pct": 44.6,
     "ga95_bootstrap": [
-     -0.658,
-     0.475
+     -0.646,
+     0.535
     ]
    },
    "sek_rel_T5": {
-    "n": 332,
+    "n": 325,
     "kume": 19,
-    "ort": 0.061,
-    "t_kume": 0.24,
-    "t_naif": 0.28,
-    "p": 0.8099,
-    "isabet_pct": 46.7,
+    "ort": 0.088,
+    "t_kume": 0.34,
+    "t_naif": 0.4,
+    "p": 0.7354,
+    "isabet_pct": 46.8,
     "ga95_bootstrap": [
-     -0.47,
-     0.525
+     -0.455,
+     0.563
     ]
    },
    "yon_T5": {
-    "n": 350,
+    "n": 343,
     "kume": 19,
-    "ort": -0.122,
-    "t_kume": -0.42,
-    "t_naif": -0.58,
-    "p": 0.6725,
-    "isabet_pct": 44.0,
+    "ort": -0.077,
+    "t_kume": -0.25,
+    "t_naif": -0.36,
+    "p": 0.7992,
+    "isabet_pct": 44.6,
     "ga95_bootstrap": [
-     -0.658,
-     0.475
+     -0.646,
+     0.535
     ]
    },
    "net_T5": {
-    "n": 350,
+    "n": 343,
     "kume": 19,
-    "ort": -0.372,
-    "t_kume": -1.29,
-    "t_naif": -1.77,
-    "p": 0.1975,
-    "isabet_pct": 40.9,
+    "ort": -0.327,
+    "t_kume": -1.08,
+    "t_naif": -1.54,
+    "p": 0.2817,
+    "isabet_pct": 41.4,
     "ga95_bootstrap": [
-     -0.908,
-     0.225
+     -0.896,
+     0.285
     ]
    },
    "af_net_T5": {
-    "n": 350,
+    "n": 343,
     "kume": 19,
-    "ort": -0.536,
-    "t_kume": -1.62,
-    "t_naif": -2.4,
-    "p": 0.1057,
-    "isabet_pct": 41.7,
+    "ort": -0.478,
+    "t_kume": -1.39,
+    "t_naif": -2.12,
+    "p": 0.1655,
+    "isabet_pct": 42.3,
     "ga95_bootstrap": [
-     -1.14,
-     0.147
+     -1.113,
+     0.249
     ]
    },
    "mutlak_T10": {
-    "n": 309,
+    "n": 308,
     "kume": 18,
-    "ort": -2.431,
-    "t_kume": -2.4,
-    "t_naif": -6.21,
-    "p": 0.0165,
-    "isabet_pct": 33.0,
+    "ort": -2.446,
+    "t_kume": -2.41,
+    "t_naif": -6.23,
+    "p": 0.0158,
+    "isabet_pct": 32.8,
     "ga95_bootstrap": [
-     -4.162,
-     -0.432
+     -4.186,
+     -0.446
     ]
    },
    "rel_T10": {
-    "n": 309,
+    "n": 308,
     "kume": 18,
-    "ort": 0.154,
-    "t_kume": 0.54,
-    "t_naif": 0.49,
-    "p": 0.5902,
-    "isabet_pct": 52.4,
+    "ort": 0.172,
+    "t_kume": 0.6,
+    "t_naif": 0.55,
+    "p": 0.5459,
+    "isabet_pct": 52.6,
     "ga95_bootstrap": [
-     -0.397,
-     0.686
+     -0.365,
+     0.688
     ]
    },
    "sek_rel_T10": {
-    "n": 294,
+    "n": 293,
     "kume": 18,
-    "ort": -0.255,
-    "t_kume": -0.56,
-    "t_naif": -0.76,
-    "p": 0.5757,
-    "isabet_pct": 50.7,
+    "ort": -0.248,
+    "t_kume": -0.54,
+    "t_naif": -0.74,
+    "p": 0.5878,
+    "isabet_pct": 50.9,
     "ga95_bootstrap": [
-     -1.289,
-     0.486
+     -1.284,
+     0.488
     ]
    },
    "yon_T10": {
-    "n": 309,
+    "n": 308,
     "kume": 18,
-    "ort": 0.154,
-    "t_kume": 0.54,
-    "t_naif": 0.49,
-    "p": 0.5902,
-    "isabet_pct": 52.4,
+    "ort": 0.172,
+    "t_kume": 0.6,
+    "t_naif": 0.55,
+    "p": 0.5459,
+    "isabet_pct": 52.6,
     "ga95_bootstrap": [
-     -0.397,
-     0.686
+     -0.365,
+     0.688
     ]
    },
    "net_T10": {
-    "n": 309,
+    "n": 308,
     "kume": 18,
-    "ort": -0.096,
-    "t_kume": -0.33,
-    "t_naif": -0.31,
-    "p": 0.7378,
-    "isabet_pct": 49.2,
+    "ort": -0.078,
+    "t_kume": -0.27,
+    "t_naif": -0.25,
+    "p": 0.784,
+    "isabet_pct": 49.4,
     "ga95_bootstrap": [
-     -0.647,
-     0.436
+     -0.615,
+     0.438
     ]
    },
    "af_net_T10": {
-    "n": 309,
+    "n": 308,
     "kume": 18,
-    "ort": -0.25,
-    "t_kume": -0.78,
-    "t_naif": -0.77,
-    "p": 0.4378,
-    "isabet_pct": 47.9,
+    "ort": -0.228,
+    "t_kume": -0.71,
+    "t_naif": -0.7,
+    "p": 0.4751,
+    "isabet_pct": 48.1,
     "ga95_bootstrap": [
-     -0.873,
-     0.332
+     -0.842,
+     0.342
     ]
    },
    "rejim_donem": {
@@ -3599,29 +3599,29 @@
     },
     "KRIZ_SONRASI": {
      "net_T3": {
-      "n": 320,
-      "kume": 66,
-      "ort": -0.477,
-      "t_kume": -2.31,
-      "t_naif": -2.66,
-      "p": 0.0211,
-      "isabet_pct": 43.4,
+      "n": 318,
+      "kume": 65,
+      "ort": -0.463,
+      "t_kume": -2.23,
+      "t_naif": -2.57,
+      "p": 0.0258,
+      "isabet_pct": 43.7,
       "ga95_bootstrap": [
-       -0.878,
-       -0.045
+       -0.87,
+       -0.041
       ]
      },
      "net_T5": {
-      "n": 306,
+      "n": 299,
       "kume": 15,
-      "ort": -0.396,
-      "t_kume": -1.2,
-      "t_naif": -1.79,
-      "p": 0.2289,
-      "isabet_pct": 38.9,
+      "ort": -0.345,
+      "t_kume": -0.99,
+      "t_naif": -1.54,
+      "p": 0.3216,
+      "isabet_pct": 39.5,
       "ga95_bootstrap": [
-       -0.992,
-       0.248
+       -0.965,
+       0.369
       ]
      }
     }
@@ -3641,57 +3641,57 @@
      ]
     },
     "1": {
-     "n": 165,
-     "kume": 52,
-     "ort": -0.749,
-     "t_kume": -3.09,
-     "t_naif": -3.09,
-     "p": 0.002,
-     "isabet_pct": 46.1,
+     "n": 164,
+     "kume": 51,
+     "ort": -0.727,
+     "t_kume": -3.0,
+     "t_naif": -3.0,
+     "p": 0.0027,
+     "isabet_pct": 46.3,
      "ga95_bootstrap": [
-      -1.259,
-      -0.302
+      -1.242,
+      -0.281
      ]
     },
     "2": {
-     "n": 78,
-     "kume": 41,
-     "ort": -0.719,
-     "t_kume": -1.64,
-     "t_naif": -1.95,
-     "p": 0.1008,
-     "isabet_pct": 37.2,
+     "n": 77,
+     "kume": 40,
+     "ort": -0.714,
+     "t_kume": -1.61,
+     "t_naif": -1.91,
+     "p": 0.1079,
+     "isabet_pct": 37.7,
      "ga95_bootstrap": [
-      -1.506,
-      0.17
+      -1.456,
+      0.166
      ]
     }
    },
    "hacim_kirilimi": {
     "relvol>=1": {
-     "n": 180,
-     "kume": 66,
-     "ort": -0.399,
-     "t_kume": -1.32,
-     "t_naif": -1.63,
-     "p": 0.188,
-     "isabet_pct": 45.0,
+     "n": 179,
+     "kume": 65,
+     "ort": -0.377,
+     "t_kume": -1.24,
+     "t_naif": -1.54,
+     "p": 0.2144,
+     "isabet_pct": 45.3,
      "ga95_bootstrap": [
-      -0.95,
-      0.206
+      -0.938,
+      0.231
      ]
     },
     "relvol<1": {
-     "n": 184,
-     "kume": 66,
-     "ort": -0.596,
-     "t_kume": -2.19,
-     "t_naif": -2.38,
-     "p": 0.0287,
-     "isabet_pct": 43.5,
+     "n": 183,
+     "kume": 65,
+     "ort": -0.593,
+     "t_kume": -2.17,
+     "t_naif": -2.36,
+     "p": 0.0304,
+     "isabet_pct": 43.7,
      "ga95_bootstrap": [
-      -1.123,
-      -0.062
+      -1.154,
+      -0.054
      ]
     }
    },
@@ -3733,21 +3733,21 @@
      "ga95_bootstrap": null
     },
     "v163.2": {
-     "n": 170,
-     "kume": 32,
-     "ort": -0.637,
-     "t_kume": -2.21,
-     "t_naif": -2.62,
-     "p": 0.027,
-     "isabet_pct": 37.6,
+     "n": 168,
+     "kume": 31,
+     "ort": -0.613,
+     "t_kume": -2.11,
+     "t_naif": -2.5,
+     "p": 0.0351,
+     "isabet_pct": 38.1,
      "ga95_bootstrap": [
-      -1.188,
-      -0.04
+      -1.148,
+      -0.014
      ]
     }
    },
-   "giris_kaymasi_ort_pct": -0.117,
-   "zincir_orani_pct": 81.8,
+   "giris_kaymasi_ort_pct": -0.122,
+   "zincir_orani_pct": 81.3,
    "bh_anlamli": {
     "net_T3": true,
     "net_T5": false,
@@ -3755,91 +3755,91 @@
     "yon_T5": false
    },
    "hukum": "KENAR_YOK",
-   "hukum_gerekce": "net T+3 -0.498 (t_kume -2.52), T+5 -0.372 (t_kume -1.29)"
+   "hukum_gerekce": "net T+3 -0.486 (t_kume -2.44), T+5 -0.327 (t_kume -1.08)"
   },
   "P3_SKOR_AL": {
    "sinif": "BILGI",
    "yon": "YUKARI",
-   "olay": 457,
+   "olay": 448,
    "sembol_sayisi": 32,
    "ilk": "2026-07-24",
-   "son": "2026-12-30",
+   "son": "2026-12-29",
    "mutlak_T1": {
-    "n": 448,
-    "kume": 68,
-    "ort": -0.097,
-    "t_kume": -0.51,
-    "t_naif": -0.82,
-    "p": 0.6134,
-    "isabet_pct": 44.0,
+    "n": 428,
+    "kume": 67,
+    "ort": -0.128,
+    "t_kume": -0.64,
+    "t_naif": -1.04,
+    "p": 0.5204,
+    "isabet_pct": 43.2,
     "ga95_bootstrap": [
-     -0.461,
-     0.304
+     -0.505,
+     0.255
     ]
    },
    "rel_T1": {
-    "n": 448,
-    "kume": 68,
-    "ort": -0.074,
-    "t_kume": -0.68,
-    "t_naif": -0.72,
-    "p": 0.4962,
-    "isabet_pct": 46.2,
+    "n": 428,
+    "kume": 67,
+    "ort": -0.087,
+    "t_kume": -0.77,
+    "t_naif": -0.82,
+    "p": 0.442,
+    "isabet_pct": 45.6,
     "ga95_bootstrap": [
-     -0.287,
-     0.134
+     -0.305,
+     0.129
     ]
    },
    "sek_rel_T1": {
-    "n": 420,
-    "kume": 68,
-    "ort": -0.123,
-    "t_kume": -1.62,
-    "t_naif": -1.18,
-    "p": 0.1052,
-    "isabet_pct": 44.3,
+    "n": 401,
+    "kume": 67,
+    "ort": -0.13,
+    "t_kume": -1.65,
+    "t_naif": -1.21,
+    "p": 0.099,
+    "isabet_pct": 44.4,
     "ga95_bootstrap": [
-     -0.265,
-     0.034
+     -0.273,
+     0.027
     ]
    },
    "yon_T1": {
-    "n": 448,
-    "kume": 68,
-    "ort": -0.074,
-    "t_kume": -0.68,
-    "t_naif": -0.72,
-    "p": 0.4962,
-    "isabet_pct": 46.2,
+    "n": 428,
+    "kume": 67,
+    "ort": -0.087,
+    "t_kume": -0.77,
+    "t_naif": -0.82,
+    "p": 0.442,
+    "isabet_pct": 45.6,
     "ga95_bootstrap": [
-     -0.287,
-     0.134
+     -0.305,
+     0.129
     ]
    },
    "net_T1": {
-    "n": 448,
-    "kume": 68,
-    "ort": -0.324,
+    "n": 428,
+    "kume": 67,
+    "ort": -0.337,
     "t_kume": -2.99,
-    "t_naif": -3.17,
+    "t_naif": -3.18,
     "p": 0.0028,
-    "isabet_pct": 40.0,
+    "isabet_pct": 39.7,
     "ga95_bootstrap": [
-     -0.537,
-     -0.116
+     -0.555,
+     -0.121
     ]
    },
    "af_net_T1": {
-    "n": 448,
-    "kume": 68,
-    "ort": -0.38,
-    "t_kume": -2.14,
-    "t_naif": -2.9,
-    "p": 0.0323,
-    "isabet_pct": 41.1,
+    "n": 428,
+    "kume": 67,
+    "ort": -0.454,
+    "t_kume": -2.66,
+    "t_naif": -3.42,
+    "p": 0.0079,
+    "isabet_pct": 39.5,
     "ga95_bootstrap": [
-     -0.719,
-     -0.045
+     -0.779,
+     -0.141
     ]
    },
    "mutlak_T3": {
@@ -3921,159 +3921,159 @@
     ]
    },
    "mutlak_T5": {
-    "n": 419,
+    "n": 417,
     "kume": 21,
-    "ort": -0.306,
-    "t_kume": -0.36,
-    "t_naif": -1.14,
-    "p": 0.7179,
-    "isabet_pct": 43.4,
+    "ort": -0.313,
+    "t_kume": -0.37,
+    "t_naif": -1.16,
+    "p": 0.7132,
+    "isabet_pct": 43.2,
     "ga95_bootstrap": [
-     -2.077,
+     -2.112,
      1.312
     ]
    },
    "rel_T5": {
-    "n": 419,
+    "n": 417,
     "kume": 21,
-    "ort": -0.283,
-    "t_kume": -0.59,
-    "t_naif": -1.24,
-    "p": 0.5544,
-    "isabet_pct": 43.0,
+    "ort": -0.265,
+    "t_kume": -0.55,
+    "t_naif": -1.16,
+    "p": 0.583,
+    "isabet_pct": 43.2,
     "ga95_bootstrap": [
-     -1.194,
-     0.628
+     -1.177,
+     0.651
     ]
    },
    "sek_rel_T5": {
-    "n": 393,
+    "n": 391,
     "kume": 21,
-    "ort": -0.31,
-    "t_kume": -1.7,
-    "t_naif": -1.28,
-    "p": 0.0892,
+    "ort": -0.311,
+    "t_kume": -1.69,
+    "t_naif": -1.27,
+    "p": 0.0901,
     "isabet_pct": 45.5,
     "ga95_bootstrap": [
-     -0.652,
-     0.07
+     -0.654,
+     0.076
     ]
    },
    "yon_T5": {
-    "n": 419,
+    "n": 417,
     "kume": 21,
-    "ort": -0.283,
-    "t_kume": -0.59,
-    "t_naif": -1.24,
-    "p": 0.5544,
-    "isabet_pct": 43.0,
+    "ort": -0.265,
+    "t_kume": -0.55,
+    "t_naif": -1.16,
+    "p": 0.583,
+    "isabet_pct": 43.2,
     "ga95_bootstrap": [
-     -1.194,
-     0.628
+     -1.177,
+     0.651
     ]
    },
    "net_T5": {
-    "n": 419,
+    "n": 417,
     "kume": 21,
-    "ort": -0.533,
-    "t_kume": -1.11,
-    "t_naif": -2.34,
-    "p": 0.2653,
-    "isabet_pct": 40.1,
+    "ort": -0.515,
+    "t_kume": -1.07,
+    "t_naif": -2.25,
+    "p": 0.2857,
+    "isabet_pct": 40.3,
     "ga95_bootstrap": [
-     -1.444,
-     0.378
+     -1.427,
+     0.401
     ]
    },
    "af_net_T5": {
-    "n": 419,
+    "n": 417,
     "kume": 21,
-    "ort": -0.644,
-    "t_kume": -1.35,
-    "t_naif": -2.71,
-    "p": 0.1762,
-    "isabet_pct": 40.1,
+    "ort": -0.623,
+    "t_kume": -1.3,
+    "t_naif": -2.61,
+    "p": 0.195,
+    "isabet_pct": 40.3,
     "ga95_bootstrap": [
-     -1.523,
-     0.303
+     -1.502,
+     0.334
     ]
    },
    "mutlak_T10": {
-    "n": 391,
+    "n": 389,
     "kume": 20,
-    "ort": 0.346,
-    "t_kume": 0.4,
-    "t_naif": 0.89,
-    "p": 0.6862,
-    "isabet_pct": 51.9,
+    "ort": 0.31,
+    "t_kume": 0.36,
+    "t_naif": 0.8,
+    "p": 0.7181,
+    "isabet_pct": 51.7,
     "ga95_bootstrap": [
-     -1.755,
-     1.785
+     -1.785,
+     1.724
     ]
    },
    "rel_T10": {
-    "n": 391,
+    "n": 389,
     "kume": 20,
-    "ort": 0.512,
+    "ort": 0.516,
     "t_kume": 0.84,
     "t_naif": 1.51,
-    "p": 0.4026,
+    "p": 0.4011,
     "isabet_pct": 52.7,
     "ga95_bootstrap": [
-     -0.689,
-     1.557
+     -0.691,
+     1.558
     ]
    },
    "sek_rel_T10": {
-    "n": 367,
+    "n": 365,
     "kume": 20,
-    "ort": -0.31,
-    "t_kume": -0.58,
-    "t_naif": -0.79,
-    "p": 0.5631,
+    "ort": -0.338,
+    "t_kume": -0.63,
+    "t_naif": -0.86,
+    "p": 0.5269,
     "isabet_pct": 49.3,
     "ga95_bootstrap": [
-     -1.322,
-     0.803
+     -1.35,
+     0.79
     ]
    },
    "yon_T10": {
-    "n": 391,
+    "n": 389,
     "kume": 20,
-    "ort": 0.512,
+    "ort": 0.516,
     "t_kume": 0.84,
     "t_naif": 1.51,
-    "p": 0.4026,
+    "p": 0.4011,
     "isabet_pct": 52.7,
     "ga95_bootstrap": [
-     -0.689,
-     1.557
+     -0.691,
+     1.558
     ]
    },
    "net_T10": {
-    "n": 391,
+    "n": 389,
     "kume": 20,
-    "ort": 0.262,
+    "ort": 0.266,
     "t_kume": 0.43,
-    "t_naif": 0.77,
-    "p": 0.6684,
+    "t_naif": 0.78,
+    "p": 0.6652,
     "isabet_pct": 49.9,
     "ga95_bootstrap": [
-     -0.939,
-     1.307
+     -0.941,
+     1.308
     ]
    },
    "af_net_T10": {
-    "n": 391,
+    "n": 389,
     "kume": 20,
-    "ort": 0.149,
-    "t_kume": 0.24,
-    "t_naif": 0.43,
-    "p": 0.8077,
+    "ort": 0.164,
+    "t_kume": 0.27,
+    "t_naif": 0.47,
+    "p": 0.7883,
     "isabet_pct": 49.6,
     "ga95_bootstrap": [
-     -1.059,
-     1.217
+     -1.044,
+     1.233
     ]
    },
    "rejim_donem": {
@@ -4120,16 +4120,16 @@
       ]
      },
      "net_T5": {
-      "n": 197,
+      "n": 195,
       "kume": 14,
-      "ort": -0.45,
-      "t_kume": -0.81,
-      "t_naif": -1.53,
-      "p": 0.4172,
-      "isabet_pct": 35.5,
+      "ort": -0.411,
+      "t_kume": -0.72,
+      "t_naif": -1.39,
+      "p": 0.4699,
+      "isabet_pct": 35.9,
       "ga95_bootstrap": [
-       -1.356,
-       0.713
+       -1.338,
+       0.789
       ]
      }
     }
@@ -4257,8 +4257,8 @@
      ]
     }
    },
-   "giris_kaymasi_ort_pct": -0.051,
-   "zincir_orani_pct": 56.7,
+   "giris_kaymasi_ort_pct": -0.059,
+   "zincir_orani_pct": 55.8,
    "bh_anlamli": {
     "net_T3": true,
     "net_T5": false,
@@ -4266,325 +4266,325 @@
     "yon_T5": false
    },
    "hukum": "KENAR_YOK",
-   "hukum_gerekce": "net T+3 -0.629 (t_kume -2.52), T+5 -0.533 (t_kume -1.11)"
+   "hukum_gerekce": "net T+3 -0.629 (t_kume -2.52), T+5 -0.515 (t_kume -1.07)"
   },
   "P4_HAZIRLIK": {
    "sinif": "BILGI",
    "yon": "YUKARI",
-   "olay": 956,
+   "olay": 933,
    "sembol_sayisi": 32,
    "ilk": "2026-09-21",
-   "son": "2026-12-30",
+   "son": "2026-12-29",
    "mutlak_T1": {
-    "n": 933,
-    "kume": 71,
-    "ort": -0.236,
-    "t_kume": -1.22,
-    "t_naif": -2.99,
-    "p": 0.2238,
-    "isabet_pct": 43.6,
+    "n": 908,
+    "kume": 70,
+    "ort": -0.262,
+    "t_kume": -1.32,
+    "t_naif": -3.24,
+    "p": 0.1865,
+    "isabet_pct": 43.1,
     "ga95_bootstrap": [
-     -0.61,
-     0.157
+     -0.655,
+     0.144
     ]
    },
    "rel_T1": {
-    "n": 933,
-    "kume": 71,
-    "ort": -0.091,
-    "t_kume": -1.53,
-    "t_naif": -1.48,
-    "p": 0.1272,
-    "isabet_pct": 45.1,
+    "n": 908,
+    "kume": 70,
+    "ort": -0.102,
+    "t_kume": -1.7,
+    "t_naif": -1.63,
+    "p": 0.0883,
+    "isabet_pct": 44.6,
     "ga95_bootstrap": [
-     -0.206,
-     0.031
+     -0.219,
+     0.025
     ]
    },
    "sek_rel_T1": {
-    "n": 816,
-    "kume": 71,
-    "ort": -0.044,
-    "t_kume": -0.76,
-    "t_naif": -0.63,
-    "p": 0.4501,
+    "n": 793,
+    "kume": 70,
+    "ort": -0.046,
+    "t_kume": -0.78,
+    "t_naif": -0.66,
+    "p": 0.4382,
     "isabet_pct": 48.5,
     "ga95_bootstrap": [
-     -0.161,
-     0.07
+     -0.165,
+     0.065
     ]
    },
    "yon_T1": {
-    "n": 933,
-    "kume": 71,
-    "ort": -0.091,
-    "t_kume": -1.53,
-    "t_naif": -1.48,
-    "p": 0.1272,
-    "isabet_pct": 45.1,
+    "n": 908,
+    "kume": 70,
+    "ort": -0.102,
+    "t_kume": -1.7,
+    "t_naif": -1.63,
+    "p": 0.0883,
+    "isabet_pct": 44.6,
     "ga95_bootstrap": [
-     -0.206,
-     0.031
+     -0.219,
+     0.025
     ]
    },
    "net_T1": {
-    "n": 933,
-    "kume": 71,
-    "ort": -0.341,
-    "t_kume": -5.73,
-    "t_naif": -5.54,
+    "n": 908,
+    "kume": 70,
+    "ort": -0.352,
+    "t_kume": -5.88,
+    "t_naif": -5.62,
     "p": 0.0,
-    "isabet_pct": 38.9,
+    "isabet_pct": 38.5,
     "ga95_bootstrap": [
-     -0.456,
-     -0.219
+     -0.469,
+     -0.225
     ]
    },
    "af_net_T1": {
-    "n": 933,
-    "kume": 71,
-    "ort": -0.468,
-    "t_kume": -3.44,
-    "t_naif": -5.86,
-    "p": 0.0006,
-    "isabet_pct": 39.7,
+    "n": 908,
+    "kume": 70,
+    "ort": -0.541,
+    "t_kume": -4.55,
+    "t_naif": -6.78,
+    "p": 0.0,
+    "isabet_pct": 38.0,
     "ga95_bootstrap": [
-     -0.728,
-     -0.2
+     -0.773,
+     -0.312
     ]
    },
    "mutlak_T3": {
-    "n": 900,
-    "kume": 69,
-    "ort": -0.711,
-    "t_kume": -2.0,
-    "t_naif": -4.98,
-    "p": 0.0458,
-    "isabet_pct": 40.8,
+    "n": 891,
+    "kume": 68,
+    "ort": -0.75,
+    "t_kume": -2.1,
+    "t_naif": -5.24,
+    "p": 0.0357,
+    "isabet_pct": 40.2,
     "ga95_bootstrap": [
-     -1.471,
-     -0.046
+     -1.495,
+     -0.069
     ]
    },
    "rel_T3": {
-    "n": 900,
-    "kume": 69,
-    "ort": -0.181,
-    "t_kume": -1.63,
-    "t_naif": -1.62,
-    "p": 0.1025,
-    "isabet_pct": 44.9,
+    "n": 891,
+    "kume": 68,
+    "ort": -0.175,
+    "t_kume": -1.56,
+    "t_naif": -1.56,
+    "p": 0.1181,
+    "isabet_pct": 45.0,
     "ga95_bootstrap": [
-     -0.395,
-     0.05
+     -0.386,
+     0.074
     ]
    },
    "sek_rel_T3": {
-    "n": 786,
-    "kume": 69,
-    "ort": -0.063,
-    "t_kume": -0.58,
-    "t_naif": -0.5,
-    "p": 0.562,
-    "isabet_pct": 47.5,
+    "n": 778,
+    "kume": 68,
+    "ort": -0.066,
+    "t_kume": -0.6,
+    "t_naif": -0.52,
+    "p": 0.5476,
+    "isabet_pct": 47.3,
     "ga95_bootstrap": [
-     -0.287,
-     0.162
+     -0.296,
+     0.168
     ]
    },
    "yon_T3": {
-    "n": 900,
-    "kume": 69,
-    "ort": -0.181,
-    "t_kume": -1.63,
-    "t_naif": -1.62,
-    "p": 0.1025,
-    "isabet_pct": 44.9,
+    "n": 891,
+    "kume": 68,
+    "ort": -0.175,
+    "t_kume": -1.56,
+    "t_naif": -1.56,
+    "p": 0.1181,
+    "isabet_pct": 45.0,
     "ga95_bootstrap": [
-     -0.395,
-     0.05
+     -0.386,
+     0.074
     ]
    },
    "net_T3": {
-    "n": 900,
-    "kume": 69,
-    "ort": -0.431,
-    "t_kume": -3.89,
-    "t_naif": -3.87,
+    "n": 891,
+    "kume": 68,
+    "ort": -0.425,
+    "t_kume": -3.8,
+    "t_naif": -3.79,
     "p": 0.0001,
-    "isabet_pct": 41.4,
+    "isabet_pct": 41.6,
     "ga95_bootstrap": [
-     -0.645,
-     -0.2
+     -0.636,
+     -0.176
     ]
    },
    "af_net_T3": {
-    "n": 900,
-    "kume": 69,
-    "ort": -0.617,
-    "t_kume": -4.45,
-    "t_naif": -5.14,
+    "n": 891,
+    "kume": 68,
+    "ort": -0.613,
+    "t_kume": -4.38,
+    "t_naif": -5.07,
     "p": 0.0,
-    "isabet_pct": 39.1,
+    "isabet_pct": 39.2,
     "ga95_bootstrap": [
-     -0.876,
-     -0.327
+     -0.892,
+     -0.312
     ]
    },
    "mutlak_T5": {
-    "n": 863,
+    "n": 838,
     "kume": 14,
-    "ort": -1.242,
-    "t_kume": -1.49,
-    "t_naif": -6.7,
-    "p": 0.1358,
-    "isabet_pct": 37.7,
+    "ort": -1.44,
+    "t_kume": -1.77,
+    "t_naif": -7.78,
+    "p": 0.076,
+    "isabet_pct": 35.8,
     "ga95_bootstrap": [
-     -2.912,
-     0.306
+     -3.085,
+     0.124
     ]
    },
    "rel_T5": {
-    "n": 863,
+    "n": 838,
     "kume": 14,
-    "ort": -0.302,
-    "t_kume": -2.47,
-    "t_naif": -2.12,
-    "p": 0.0136,
-    "isabet_pct": 44.3,
+    "ort": -0.316,
+    "t_kume": -2.56,
+    "t_naif": -2.2,
+    "p": 0.0103,
+    "isabet_pct": 44.5,
     "ga95_bootstrap": [
-     -0.501,
-     -0.036
+     -0.519,
+     -0.043
     ]
    },
    "sek_rel_T5": {
-    "n": 753,
+    "n": 729,
     "kume": 14,
-    "ort": -0.073,
-    "t_kume": -0.35,
-    "t_naif": -0.46,
-    "p": 0.7238,
-    "isabet_pct": 48.1,
+    "ort": -0.095,
+    "t_kume": -0.45,
+    "t_naif": -0.59,
+    "p": 0.6562,
+    "isabet_pct": 48.0,
     "ga95_bootstrap": [
-     -0.576,
-     0.255
+     -0.615,
+     0.242
     ]
    },
    "yon_T5": {
-    "n": 863,
+    "n": 838,
     "kume": 14,
-    "ort": -0.302,
-    "t_kume": -2.47,
-    "t_naif": -2.12,
-    "p": 0.0136,
-    "isabet_pct": 44.3,
+    "ort": -0.316,
+    "t_kume": -2.56,
+    "t_naif": -2.2,
+    "p": 0.0103,
+    "isabet_pct": 44.5,
     "ga95_bootstrap": [
-     -0.501,
-     -0.036
+     -0.519,
+     -0.043
     ]
    },
    "net_T5": {
-    "n": 863,
+    "n": 838,
     "kume": 14,
-    "ort": -0.552,
-    "t_kume": -4.51,
-    "t_naif": -3.88,
+    "ort": -0.566,
+    "t_kume": -4.59,
+    "t_naif": -3.93,
     "p": 0.0,
-    "isabet_pct": 41.0,
+    "isabet_pct": 41.3,
     "ga95_bootstrap": [
-     -0.751,
-     -0.286
+     -0.769,
+     -0.293
     ]
    },
    "af_net_T5": {
-    "n": 863,
+    "n": 838,
     "kume": 14,
-    "ort": -0.743,
-    "t_kume": -5.09,
-    "t_naif": -5.05,
+    "ort": -0.753,
+    "t_kume": -5.05,
+    "t_naif": -5.06,
     "p": 0.0,
-    "isabet_pct": 39.3,
+    "isabet_pct": 39.5,
     "ga95_bootstrap": [
-     -0.978,
+     -0.995,
      -0.427
     ]
    },
    "mutlak_T10": {
-    "n": 761,
+    "n": 746,
     "kume": 13,
-    "ort": -2.464,
-    "t_kume": -2.15,
-    "t_naif": -9.3,
-    "p": 0.0314,
-    "isabet_pct": 34.8,
+    "ort": -2.623,
+    "t_kume": -2.37,
+    "t_naif": -9.87,
+    "p": 0.0179,
+    "isabet_pct": 33.8,
     "ga95_bootstrap": [
-     -4.622,
-     -0.33
+     -4.739,
+     -0.564
     ]
    },
    "rel_T10": {
-    "n": 761,
+    "n": 746,
     "kume": 13,
-    "ort": -0.547,
-    "t_kume": -2.71,
-    "t_naif": -2.68,
-    "p": 0.0068,
-    "isabet_pct": 44.9,
+    "ort": -0.515,
+    "t_kume": -2.5,
+    "t_naif": -2.49,
+    "p": 0.0124,
+    "isabet_pct": 45.3,
     "ga95_bootstrap": [
-     -0.891,
-     -0.113
+     -0.859,
+     -0.065
     ]
    },
    "sek_rel_T10": {
-    "n": 658,
+    "n": 645,
     "kume": 13,
-    "ort": -0.032,
-    "t_kume": -0.11,
+    "ort": -0.031,
+    "t_kume": -0.1,
     "t_naif": -0.13,
-    "p": 0.9119,
+    "p": 0.9165,
     "isabet_pct": 47.6,
     "ga95_bootstrap": [
-     -0.728,
-     0.436
+     -0.736,
+     0.445
     ]
    },
    "yon_T10": {
-    "n": 761,
+    "n": 746,
     "kume": 13,
-    "ort": -0.547,
-    "t_kume": -2.71,
-    "t_naif": -2.68,
-    "p": 0.0068,
-    "isabet_pct": 44.9,
+    "ort": -0.515,
+    "t_kume": -2.5,
+    "t_naif": -2.49,
+    "p": 0.0124,
+    "isabet_pct": 45.3,
     "ga95_bootstrap": [
-     -0.891,
-     -0.113
+     -0.859,
+     -0.065
     ]
    },
    "net_T10": {
-    "n": 761,
+    "n": 746,
     "kume": 13,
-    "ort": -0.797,
-    "t_kume": -3.95,
-    "t_naif": -3.9,
-    "p": 0.0001,
-    "isabet_pct": 43.0,
+    "ort": -0.765,
+    "t_kume": -3.71,
+    "t_naif": -3.7,
+    "p": 0.0002,
+    "isabet_pct": 43.3,
     "ga95_bootstrap": [
-     -1.141,
-     -0.363
+     -1.109,
+     -0.315
     ]
    },
    "af_net_T10": {
-    "n": 761,
+    "n": 746,
     "kume": 13,
-    "ort": -1.031,
-    "t_kume": -5.36,
-    "t_naif": -5.0,
+    "ort": -0.97,
+    "t_kume": -5.07,
+    "t_naif": -4.67,
     "p": 0.0,
-    "isabet_pct": 40.5,
+    "isabet_pct": 40.8,
     "ga95_bootstrap": [
-     -1.336,
-     -0.594
+     -1.271,
+     -0.533
     ]
    },
    "rejim_donem": {
@@ -4598,99 +4598,99 @@
     },
     "KRIZ_SONRASI": {
      "net_T3": {
-      "n": 900,
-      "kume": 69,
-      "ort": -0.431,
-      "t_kume": -3.89,
-      "t_naif": -3.87,
+      "n": 891,
+      "kume": 68,
+      "ort": -0.425,
+      "t_kume": -3.8,
+      "t_naif": -3.79,
       "p": 0.0001,
-      "isabet_pct": 41.4,
+      "isabet_pct": 41.6,
       "ga95_bootstrap": [
-       -0.645,
-       -0.2
+       -0.636,
+       -0.176
       ]
      },
      "net_T5": {
-      "n": 863,
+      "n": 838,
       "kume": 14,
-      "ort": -0.552,
-      "t_kume": -4.51,
-      "t_naif": -3.88,
+      "ort": -0.566,
+      "t_kume": -4.59,
+      "t_naif": -3.93,
       "p": 0.0,
-      "isabet_pct": 41.0,
+      "isabet_pct": 41.3,
       "ga95_bootstrap": [
-       -0.751,
-       -0.286
+       -0.769,
+       -0.293
       ]
      }
     }
    },
    "rejim_alani": {
     "0": {
-     "n": 433,
-     "kume": 58,
-     "ort": -0.492,
-     "t_kume": -2.94,
-     "t_naif": -2.79,
-     "p": 0.0033,
-     "isabet_pct": 40.9,
+     "n": 429,
+     "kume": 57,
+     "ort": -0.483,
+     "t_kume": -2.86,
+     "t_naif": -2.72,
+     "p": 0.0042,
+     "isabet_pct": 41.3,
      "ga95_bootstrap": [
-      -0.818,
-      -0.162
+      -0.801,
+      -0.134
      ]
     },
     "1": {
-     "n": 342,
-     "kume": 48,
-     "ort": -0.484,
-     "t_kume": -3.19,
-     "t_naif": -2.94,
-     "p": 0.0014,
-     "isabet_pct": 40.6,
+     "n": 340,
+     "kume": 47,
+     "ort": -0.47,
+     "t_kume": -3.09,
+     "t_naif": -2.85,
+     "p": 0.002,
+     "isabet_pct": 40.9,
      "ga95_bootstrap": [
-      -0.767,
-      -0.156
+      -0.763,
+      -0.133
      ]
     },
     "2": {
-     "n": 125,
-     "kume": 46,
-     "ort": -0.075,
-     "t_kume": -0.27,
-     "t_naif": -0.29,
-     "p": 0.7862,
-     "isabet_pct": 45.6,
+     "n": 122,
+     "kume": 45,
+     "ort": -0.093,
+     "t_kume": -0.33,
+     "t_naif": -0.35,
+     "p": 0.741,
+     "isabet_pct": 45.1,
      "ga95_bootstrap": [
-      -0.561,
-      0.547
+      -0.571,
+      0.519
      ]
     }
    },
    "hacim_kirilimi": {
     "relvol>=1": {
-     "n": 487,
-     "kume": 64,
-     "ort": -0.451,
-     "t_kume": -2.56,
-     "t_naif": -2.89,
-     "p": 0.0103,
-     "isabet_pct": 42.9,
+     "n": 485,
+     "kume": 63,
+     "ort": -0.449,
+     "t_kume": -2.54,
+     "t_naif": -2.87,
+     "p": 0.011,
+     "isabet_pct": 43.1,
      "ga95_bootstrap": [
-      -0.794,
-      -0.094
+      -0.8,
+      -0.084
      ]
     },
     "relvol<1": {
-     "n": 413,
-     "kume": 68,
-     "ort": -0.407,
-     "t_kume": -2.74,
-     "t_naif": -2.57,
-     "p": 0.0061,
-     "isabet_pct": 39.7,
+     "n": 406,
+     "kume": 67,
+     "ort": -0.395,
+     "t_kume": -2.63,
+     "t_naif": -2.47,
+     "p": 0.0086,
+     "isabet_pct": 39.9,
      "ga95_bootstrap": [
-      -0.702,
-      -0.129
+      -0.683,
+      -0.101
      ]
     }
    },
@@ -4719,21 +4719,21 @@
      "ga95_bootstrap": null
     },
     "v163.2": {
-     "n": 623,
-     "kume": 33,
-     "ort": -0.517,
-     "t_kume": -4.43,
-     "t_naif": -4.33,
+     "n": 614,
+     "kume": 32,
+     "ort": -0.51,
+     "t_kume": -4.3,
+     "t_naif": -4.22,
      "p": 0.0,
-     "isabet_pct": 39.0,
+     "isabet_pct": 39.3,
      "ga95_bootstrap": [
-      -0.737,
-      -0.29
+      -0.734,
+      -0.278
      ]
     }
    },
-   "giris_kaymasi_ort_pct": -0.121,
-   "zincir_orani_pct": 77.7,
+   "giris_kaymasi_ort_pct": -0.127,
+   "zincir_orani_pct": 77.3,
    "bh_anlamli": {
     "net_T3": true,
     "net_T5": true,
@@ -4741,7 +4741,7 @@
     "yon_T5": false
    },
    "hukum": "KENAR_YOK",
-   "hukum_gerekce": "net T+3 -0.431 (t_kume -3.89), T+5 -0.552 (t_kume -4.51)"
+   "hukum_gerekce": "net T+3 -0.425 (t_kume -3.8), T+5 -0.566 (t_kume -4.59)"
   },
   "POZ_AZALT": {
    "sinif": "BILGI",
@@ -5322,237 +5322,237 @@
     ]
    },
    "mutlak_T3": {
-    "n": 721,
-    "kume": 64,
-    "ort": -0.52,
-    "t_kume": -1.2,
-    "t_naif": -3.33,
-    "p": 0.2286,
-    "isabet_pct": 42.2,
+    "n": 700,
+    "kume": 63,
+    "ort": -0.653,
+    "t_kume": -1.54,
+    "t_naif": -4.16,
+    "p": 0.1234,
+    "isabet_pct": 40.6,
     "ga95_bootstrap": [
-     -1.373,
-     0.303
+     -1.5,
+     0.162
     ]
    },
    "rel_T3": {
-    "n": 721,
-    "kume": 64,
-    "ort": -0.048,
-    "t_kume": -0.37,
-    "t_naif": -0.42,
-    "p": 0.7092,
-    "isabet_pct": 45.1,
+    "n": 700,
+    "kume": 63,
+    "ort": -0.046,
+    "t_kume": -0.35,
+    "t_naif": -0.39,
+    "p": 0.7276,
+    "isabet_pct": 45.6,
     "ga95_bootstrap": [
-     -0.294,
-     0.199
+     -0.305,
+     0.214
     ]
    },
    "sek_rel_T3": {
-    "n": 632,
-    "kume": 63,
-    "ort": -0.0,
-    "t_kume": -0.0,
-    "t_naif": -0.0,
-    "p": 0.9962,
-    "isabet_pct": 48.7,
+    "n": 613,
+    "kume": 62,
+    "ort": 0.015,
+    "t_kume": 0.16,
+    "t_naif": 0.12,
+    "p": 0.8704,
+    "isabet_pct": 48.8,
     "ga95_bootstrap": [
-     -0.175,
-     0.19
+     -0.166,
+     0.215
     ]
    },
    "yon_T3": {
-    "n": 721,
-    "kume": 64,
-    "ort": -0.048,
-    "t_kume": -0.37,
-    "t_naif": -0.42,
-    "p": 0.7092,
-    "isabet_pct": 45.1,
+    "n": 700,
+    "kume": 63,
+    "ort": -0.046,
+    "t_kume": -0.35,
+    "t_naif": -0.39,
+    "p": 0.7276,
+    "isabet_pct": 45.6,
     "ga95_bootstrap": [
-     -0.294,
-     0.199
+     -0.305,
+     0.214
     ]
    },
    "net_T3": {
-    "n": 721,
-    "kume": 64,
-    "ort": -0.298,
-    "t_kume": -2.32,
-    "t_naif": -2.59,
-    "p": 0.0206,
-    "isabet_pct": 42.3,
+    "n": 700,
+    "kume": 63,
+    "ort": -0.296,
+    "t_kume": -2.23,
+    "t_naif": -2.53,
+    "p": 0.0255,
+    "isabet_pct": 42.9,
     "ga95_bootstrap": [
-     -0.544,
-     -0.051
+     -0.555,
+     -0.036
     ]
    },
    "af_net_T3": {
-    "n": 721,
-    "kume": 64,
-    "ort": -0.568,
-    "t_kume": -3.37,
-    "t_naif": -4.43,
-    "p": 0.0007,
-    "isabet_pct": 37.4,
+    "n": 700,
+    "kume": 63,
+    "ort": -0.577,
+    "t_kume": -3.34,
+    "t_naif": -4.42,
+    "p": 0.0008,
+    "isabet_pct": 37.7,
     "ga95_bootstrap": [
-     -0.887,
-     -0.224
+     -0.898,
+     -0.205
     ]
    },
    "mutlak_T5": {
-    "n": 681,
+    "n": 658,
     "kume": 16,
-    "ort": -1.026,
-    "t_kume": -1.01,
-    "t_naif": -4.83,
-    "p": 0.314,
-    "isabet_pct": 41.0,
+    "ort": -1.218,
+    "t_kume": -1.23,
+    "t_naif": -5.68,
+    "p": 0.2201,
+    "isabet_pct": 39.1,
     "ga95_bootstrap": [
-     -2.957,
-     0.825
+     -3.047,
+     0.621
     ]
    },
    "rel_T5": {
-    "n": 681,
+    "n": 658,
     "kume": 16,
-    "ort": -0.151,
-    "t_kume": -0.61,
-    "t_naif": -0.96,
-    "p": 0.542,
-    "isabet_pct": 45.8,
+    "ort": -0.131,
+    "t_kume": -0.51,
+    "t_naif": -0.82,
+    "p": 0.6067,
+    "isabet_pct": 46.5,
     "ga95_bootstrap": [
-     -0.624,
-     0.368
+     -0.619,
+     0.415
     ]
    },
    "sek_rel_T5": {
-    "n": 596,
+    "n": 574,
     "kume": 16,
-    "ort": -0.007,
-    "t_kume": -0.05,
-    "t_naif": -0.04,
-    "p": 0.9632,
-    "isabet_pct": 47.5,
+    "ort": 0.027,
+    "t_kume": 0.17,
+    "t_naif": 0.15,
+    "p": 0.8659,
+    "isabet_pct": 47.7,
     "ga95_bootstrap": [
-     -0.311,
-     0.329
+     -0.279,
+     0.363
     ]
    },
    "yon_T5": {
-    "n": 681,
+    "n": 658,
     "kume": 16,
-    "ort": -0.151,
-    "t_kume": -0.61,
-    "t_naif": -0.96,
-    "p": 0.542,
-    "isabet_pct": 45.8,
+    "ort": -0.131,
+    "t_kume": -0.51,
+    "t_naif": -0.82,
+    "p": 0.6067,
+    "isabet_pct": 46.5,
     "ga95_bootstrap": [
-     -0.624,
-     0.368
+     -0.619,
+     0.415
     ]
    },
    "net_T5": {
-    "n": 681,
+    "n": 658,
     "kume": 16,
-    "ort": -0.401,
-    "t_kume": -1.62,
-    "t_naif": -2.56,
-    "p": 0.1054,
-    "isabet_pct": 43.3,
+    "ort": -0.381,
+    "t_kume": -1.49,
+    "t_naif": -2.38,
+    "p": 0.1351,
+    "isabet_pct": 44.1,
     "ga95_bootstrap": [
-     -0.874,
-     0.118
+     -0.869,
+     0.165
     ]
    },
    "af_net_T5": {
-    "n": 681,
+    "n": 658,
     "kume": 16,
-    "ort": -0.684,
-    "t_kume": -2.54,
-    "t_naif": -4.04,
-    "p": 0.0109,
-    "isabet_pct": 41.4,
+    "ort": -0.678,
+    "t_kume": -2.44,
+    "t_naif": -3.92,
+    "p": 0.0147,
+    "isabet_pct": 42.1,
     "ga95_bootstrap": [
-     -1.166,
-     -0.117
+     -1.179,
+     -0.08
     ]
    },
    "mutlak_T10": {
-    "n": 635,
+    "n": 611,
     "kume": 15,
-    "ort": -1.741,
-    "t_kume": -1.52,
-    "t_naif": -5.83,
-    "p": 0.1276,
-    "isabet_pct": 37.2,
+    "ort": -2.056,
+    "t_kume": -1.93,
+    "t_naif": -6.87,
+    "p": 0.0531,
+    "isabet_pct": 35.0,
     "ga95_bootstrap": [
-     -3.754,
-     0.747
+     -3.888,
+     0.323
     ]
    },
    "rel_T10": {
-    "n": 635,
+    "n": 611,
     "kume": 15,
-    "ort": -0.371,
-    "t_kume": -0.93,
-    "t_naif": -1.61,
-    "p": 0.3531,
-    "isabet_pct": 44.9,
+    "ort": -0.336,
+    "t_kume": -0.81,
+    "t_naif": -1.44,
+    "p": 0.4198,
+    "isabet_pct": 45.3,
     "ga95_bootstrap": [
-     -1.017,
-     0.616
+     -1.016,
+     0.695
     ]
    },
    "sek_rel_T10": {
-    "n": 553,
+    "n": 531,
     "kume": 15,
-    "ort": 0.141,
-    "t_kume": 0.55,
-    "t_naif": 0.54,
-    "p": 0.5812,
-    "isabet_pct": 50.5,
+    "ort": 0.164,
+    "t_kume": 0.61,
+    "t_naif": 0.62,
+    "p": 0.5398,
+    "isabet_pct": 50.7,
     "ga95_bootstrap": [
-     -0.288,
-     0.788
+     -0.283,
+     0.853
     ]
    },
    "yon_T10": {
-    "n": 635,
+    "n": 611,
     "kume": 15,
-    "ort": -0.371,
-    "t_kume": -0.93,
-    "t_naif": -1.61,
-    "p": 0.3531,
-    "isabet_pct": 44.9,
+    "ort": -0.336,
+    "t_kume": -0.81,
+    "t_naif": -1.44,
+    "p": 0.4198,
+    "isabet_pct": 45.3,
     "ga95_bootstrap": [
-     -1.017,
-     0.616
+     -1.016,
+     0.695
     ]
    },
    "net_T10": {
-    "n": 635,
+    "n": 611,
     "kume": 15,
-    "ort": -0.621,
-    "t_kume": -1.55,
-    "t_naif": -2.7,
-    "p": 0.1201,
-    "isabet_pct": 43.1,
+    "ort": -0.586,
+    "t_kume": -1.41,
+    "t_naif": -2.51,
+    "p": 0.1593,
+    "isabet_pct": 43.5,
     "ga95_bootstrap": [
-     -1.267,
-     0.366
+     -1.266,
+     0.445
     ]
    },
    "af_net_T10": {
-    "n": 635,
+    "n": 611,
     "kume": 15,
-    "ort": -0.904,
-    "t_kume": -2.07,
-    "t_naif": -3.77,
-    "p": 0.0388,
-    "isabet_pct": 39.8,
+    "ort": -0.825,
+    "t_kume": -1.8,
+    "t_naif": -3.38,
+    "p": 0.0721,
+    "isabet_pct": 40.4,
     "ga95_bootstrap": [
-     -1.573,
-     0.209
+     -1.526,
+     0.427
     ]
    },
    "rejim_donem": {
@@ -5580,99 +5580,99 @@
     },
     "KRIZ_SONRASI": {
      "net_T3": {
-      "n": 719,
-      "kume": 63,
-      "ort": -0.298,
-      "t_kume": -2.31,
-      "t_naif": -2.59,
-      "p": 0.0207,
-      "isabet_pct": 42.3,
+      "n": 698,
+      "kume": 62,
+      "ort": -0.297,
+      "t_kume": -2.23,
+      "t_naif": -2.53,
+      "p": 0.0257,
+      "isabet_pct": 42.8,
       "ga95_bootstrap": [
-       -0.548,
-       -0.041
+       -0.553,
+       -0.035
       ]
      },
      "net_T5": {
-      "n": 679,
+      "n": 656,
       "kume": 15,
-      "ort": -0.404,
-      "t_kume": -1.62,
-      "t_naif": -2.57,
-      "p": 0.1047,
-      "isabet_pct": 43.3,
+      "ort": -0.384,
+      "t_kume": -1.5,
+      "t_naif": -2.39,
+      "p": 0.1342,
+      "isabet_pct": 44.1,
       "ga95_bootstrap": [
-       -0.875,
-       0.104
+       -0.864,
+       0.131
       ]
      }
     }
    },
    "rejim_alani": {
     "0": {
-     "n": 426,
-     "kume": 53,
-     "ort": -0.118,
-     "t_kume": -0.76,
-     "t_naif": -0.79,
-     "p": 0.4455,
-     "isabet_pct": 46.7,
+     "n": 425,
+     "kume": 52,
+     "ort": -0.128,
+     "t_kume": -0.83,
+     "t_naif": -0.86,
+     "p": 0.4084,
+     "isabet_pct": 46.6,
      "ga95_bootstrap": [
-      -0.424,
-      0.193
+      -0.442,
+      0.188
      ]
     },
     "1": {
-     "n": 191,
-     "kume": 32,
-     "ort": -0.41,
-     "t_kume": -1.47,
-     "t_naif": -1.85,
-     "p": 0.1408,
-     "isabet_pct": 38.2,
+     "n": 176,
+     "kume": 31,
+     "ort": -0.411,
+     "t_kume": -1.36,
+     "t_naif": -1.79,
+     "p": 0.1733,
+     "isabet_pct": 39.8,
      "ga95_bootstrap": [
-      -0.997,
-      0.111
+      -1.016,
+      0.147
      ]
     },
     "2": {
-     "n": 104,
-     "kume": 33,
-     "ort": -0.829,
-     "t_kume": -2.29,
-     "t_naif": -2.69,
-     "p": 0.0222,
-     "isabet_pct": 31.7,
+     "n": 99,
+     "kume": 32,
+     "ort": -0.813,
+     "t_kume": -2.13,
+     "t_naif": -2.52,
+     "p": 0.0328,
+     "isabet_pct": 32.3,
      "ga95_bootstrap": [
-      -1.521,
-      -0.08
+      -1.518,
+      -0.007
      ]
     }
    },
    "hacim_kirilimi": {
     "relvol>=1": {
-     "n": 253,
-     "kume": 55,
-     "ort": -0.471,
-     "t_kume": -2.15,
-     "t_naif": -2.32,
-     "p": 0.0312,
-     "isabet_pct": 41.9,
+     "n": 250,
+     "kume": 54,
+     "ort": -0.448,
+     "t_kume": -2.04,
+     "t_naif": -2.19,
+     "p": 0.0417,
+     "isabet_pct": 42.4,
      "ga95_bootstrap": [
-      -0.907,
-      -0.044
+      -0.898,
+      -0.014
      ]
     },
     "relvol<1": {
-     "n": 468,
-     "kume": 59,
-     "ort": -0.204,
+     "n": 450,
+     "kume": 58,
+     "ort": -0.212,
      "t_kume": -1.3,
-     "t_naif": -1.47,
-     "p": 0.1928,
-     "isabet_pct": 42.5,
+     "t_naif": -1.49,
+     "p": 0.194,
+     "isabet_pct": 43.1,
      "ga95_bootstrap": [
-      -0.512,
-      0.095
+      -0.528,
+      0.101
      ]
     }
    },
@@ -5701,16 +5701,16 @@
      "ga95_bootstrap": null
     },
     "v163.2": {
-     "n": 518,
-     "kume": 30,
-     "ort": -0.412,
-     "t_kume": -2.95,
-     "t_naif": -3.14,
-     "p": 0.0032,
-     "isabet_pct": 40.3,
+     "n": 497,
+     "kume": 29,
+     "ort": -0.415,
+     "t_kume": -2.85,
+     "t_naif": -3.09,
+     "p": 0.0044,
+     "isabet_pct": 41.0,
      "ga95_bootstrap": [
-      -0.693,
-      -0.152
+      -0.71,
+      -0.141
      ]
     }
    },
@@ -5723,7 +5723,7 @@
     "yon_T5": false
    },
    "hukum": "KENAR_YOK",
-   "hukum_gerekce": "net T+3 -0.298 (t_kume -2.32), T+5 -0.401 (t_kume -1.62)"
+   "hukum_gerekce": "net T+3 -0.296 (t_kume -2.23), T+5 -0.381 (t_kume -1.49)"
   },
   "STOP_KIRILDI": {
    "sinif": "KRITIK",
@@ -6039,86 +6039,86 @@
   "TASIMA": {
    "sinif": "BILGI",
    "yon": "YUKARI",
-   "olay": 83,
-   "sembol_sayisi": 29,
+   "olay": 76,
+   "sembol_sayisi": 28,
    "ilk": "2026-11-11",
-   "son": "2026-12-30",
+   "son": "2026-12-29",
    "mutlak_T1": {
-    "n": 76,
-    "kume": 24,
-    "ort": -0.367,
-    "t_kume": -1.12,
-    "t_naif": -1.38,
-    "p": 0.2645,
-    "isabet_pct": 39.5,
+    "n": 70,
+    "kume": 23,
+    "ort": -0.511,
+    "t_kume": -1.6,
+    "t_naif": -1.85,
+    "p": 0.1101,
+    "isabet_pct": 37.1,
     "ga95_bootstrap": [
-     -0.996,
-     0.312
+     -1.138,
+     0.185
     ]
    },
    "rel_T1": {
-    "n": 76,
-    "kume": 24,
-    "ort": -0.085,
-    "t_kume": -0.32,
-    "t_naif": -0.38,
-    "p": 0.75,
-    "isabet_pct": 46.1,
+    "n": 70,
+    "kume": 23,
+    "ort": -0.174,
+    "t_kume": -0.63,
+    "t_naif": -0.75,
+    "p": 0.5293,
+    "isabet_pct": 44.3,
     "ga95_bootstrap": [
-     -0.611,
-     0.399
+     -0.726,
+     0.329
     ]
    },
    "sek_rel_T1": {
-    "n": 73,
-    "kume": 24,
-    "ort": 0.078,
-    "t_kume": 0.27,
-    "t_naif": 0.3,
-    "p": 0.7879,
-    "isabet_pct": 54.8,
+    "n": 68,
+    "kume": 23,
+    "ort": 0.046,
+    "t_kume": 0.15,
+    "t_naif": 0.17,
+    "p": 0.8817,
+    "isabet_pct": 54.4,
     "ga95_bootstrap": [
-     -0.498,
-     0.584
+     -0.59,
+     0.606
     ]
    },
    "yon_T1": {
-    "n": 76,
-    "kume": 24,
-    "ort": -0.085,
-    "t_kume": -0.32,
-    "t_naif": -0.38,
-    "p": 0.75,
-    "isabet_pct": 46.1,
+    "n": 70,
+    "kume": 23,
+    "ort": -0.174,
+    "t_kume": -0.63,
+    "t_naif": -0.75,
+    "p": 0.5293,
+    "isabet_pct": 44.3,
     "ga95_bootstrap": [
-     -0.611,
-     0.399
+     -0.726,
+     0.329
     ]
    },
    "net_T1": {
-    "n": 76,
-    "kume": 24,
-    "ort": -0.335,
-    "t_kume": -1.26,
-    "t_naif": -1.49,
-    "p": 0.2088,
-    "isabet_pct": 36.8,
+    "n": 70,
+    "kume": 23,
+    "ort": -0.424,
+    "t_kume": -1.54,
+    "t_naif": -1.82,
+    "p": 0.1248,
+    "isabet_pct": 34.3,
     "ga95_bootstrap": [
-     -0.861,
-     0.149
+     -0.976,
+     0.079
     ]
    },
    "af_net_T1": {
-    "n": 76,
-    "kume": 24,
-    "ort": -0.396,
-    "t_kume": -1.11,
-    "t_naif": -1.46,
-    "p": 0.2669,
-    "isabet_pct": 35.5,
+    "n": 70,
+    "kume": 23,
+    "ort": -0.66,
+    "t_kume": -2.48,
+    "t_naif": -2.59,
+    "p": 0.0132,
+    "isabet_pct": 31.4,
     "ga95_bootstrap": [
-     -1.044,
-     0.376
+     -1.192,
+     -0.113
     ]
    },
    "mutlak_T3": {
@@ -6200,158 +6200,158 @@
     ]
    },
    "mutlak_T5": {
-    "n": 67,
+    "n": 65,
     "kume": 7,
-    "ort": -1.333,
-    "t_kume": -1.2,
-    "t_naif": -2.21,
-    "p": 0.2295,
-    "isabet_pct": 35.8,
+    "ort": -1.635,
+    "t_kume": -1.69,
+    "t_naif": -2.85,
+    "p": 0.0912,
+    "isabet_pct": 33.8,
     "ga95_bootstrap": [
-     -3.348,
-     0.747
+     -3.394,
+     0.212
     ]
    },
    "rel_T5": {
-    "n": 67,
+    "n": 65,
     "kume": 7,
-    "ort": -0.051,
-    "t_kume": -0.13,
-    "t_naif": -0.11,
-    "p": 0.8985,
-    "isabet_pct": 47.8,
+    "ort": -0.154,
+    "t_kume": -0.44,
+    "t_naif": -0.33,
+    "p": 0.6614,
+    "isabet_pct": 47.7,
     "ga95_bootstrap": [
-     -0.69,
-     0.812
+     -0.702,
+     0.687
     ]
    },
    "sek_rel_T5": {
-    "n": 65,
+    "n": 63,
     "kume": 7,
-    "ort": 1.062,
-    "t_kume": 1.91,
-    "t_naif": 2.16,
-    "p": 0.0557,
-    "isabet_pct": 61.5,
+    "ort": 1.012,
+    "t_kume": 1.7,
+    "t_naif": 2.03,
+    "p": 0.0884,
+    "isabet_pct": 61.9,
     "ga95_bootstrap": [
-     0.153,
+     0.012,
      2.119
     ]
    },
    "yon_T5": {
-    "n": 67,
+    "n": 65,
     "kume": 7,
-    "ort": -0.051,
-    "t_kume": -0.13,
-    "t_naif": -0.11,
-    "p": 0.8985,
-    "isabet_pct": 47.8,
+    "ort": -0.154,
+    "t_kume": -0.44,
+    "t_naif": -0.33,
+    "p": 0.6614,
+    "isabet_pct": 47.7,
     "ga95_bootstrap": [
-     -0.69,
-     0.812
+     -0.702,
+     0.687
     ]
    },
    "net_T5": {
-    "n": 67,
+    "n": 65,
     "kume": 7,
-    "ort": -0.301,
-    "t_kume": -0.75,
-    "t_naif": -0.65,
-    "p": 0.4523,
-    "isabet_pct": 46.3,
+    "ort": -0.404,
+    "t_kume": -1.15,
+    "t_naif": -0.87,
+    "p": 0.2502,
+    "isabet_pct": 46.2,
     "ga95_bootstrap": [
-     -0.94,
-     0.562
+     -0.952,
+     0.437
     ]
    },
    "af_net_T5": {
-    "n": 67,
+    "n": 65,
     "kume": 7,
-    "ort": -0.545,
-    "t_kume": -1.35,
-    "t_naif": -1.16,
-    "p": 0.1764,
-    "isabet_pct": 35.8,
+    "ort": -0.653,
+    "t_kume": -1.69,
+    "t_naif": -1.41,
+    "p": 0.0901,
+    "isabet_pct": 35.4,
     "ga95_bootstrap": [
-     -1.208,
-     0.428
+     -1.252,
+     0.321
     ]
    },
    "mutlak_T10": {
-    "n": 46,
+    "n": 45,
     "kume": 6,
-    "ort": -3.18,
-    "t_kume": -1.79,
-    "t_naif": -3.62,
-    "p": 0.074,
-    "isabet_pct": 30.4,
+    "ort": -3.333,
+    "t_kume": -1.91,
+    "t_naif": -3.77,
+    "p": 0.0557,
+    "isabet_pct": 28.9,
     "ga95_bootstrap": [
-     -6.049,
-     0.744
+     -6.07,
+     0.612
     ]
    },
    "rel_T10": {
-    "n": 46,
+    "n": 45,
     "kume": 6,
-    "ort": -0.786,
-    "t_kume": -0.81,
-    "t_naif": -1.07,
-    "p": 0.4183,
-    "isabet_pct": 45.7,
+    "ort": -0.718,
+    "t_kume": -0.75,
+    "t_naif": -0.96,
+    "p": 0.4549,
+    "isabet_pct": 46.7,
     "ga95_bootstrap": [
-     -2.427,
+     -2.308,
      1.374
     ]
    },
    "sek_rel_T10": {
-    "n": 45,
+    "n": 44,
     "kume": 6,
-    "ort": 1.019,
-    "t_kume": 1.12,
-    "t_naif": 1.32,
-    "p": 0.2611,
-    "isabet_pct": 55.6,
+    "ort": 1.021,
+    "t_kume": 1.1,
+    "t_naif": 1.29,
+    "p": 0.2709,
+    "isabet_pct": 54.5,
     "ga95_bootstrap": [
-     -0.304,
-     3.202
+     -0.319,
+     3.237
     ]
    },
    "yon_T10": {
-    "n": 46,
+    "n": 45,
     "kume": 6,
-    "ort": -0.786,
-    "t_kume": -0.81,
-    "t_naif": -1.07,
-    "p": 0.4183,
-    "isabet_pct": 45.7,
+    "ort": -0.718,
+    "t_kume": -0.75,
+    "t_naif": -0.96,
+    "p": 0.4549,
+    "isabet_pct": 46.7,
     "ga95_bootstrap": [
-     -2.427,
+     -2.308,
      1.374
     ]
    },
    "net_T10": {
-    "n": 46,
+    "n": 45,
     "kume": 6,
-    "ort": -1.036,
-    "t_kume": -1.07,
-    "t_naif": -1.41,
-    "p": 0.2861,
-    "isabet_pct": 45.7,
+    "ort": -0.968,
+    "t_kume": -1.01,
+    "t_naif": -1.3,
+    "p": 0.3138,
+    "isabet_pct": 46.7,
     "ga95_bootstrap": [
-     -2.677,
+     -2.558,
      1.124
     ]
    },
    "af_net_T10": {
-    "n": 46,
+    "n": 45,
     "kume": 6,
-    "ort": -1.179,
-    "t_kume": -1.09,
-    "t_naif": -1.62,
-    "p": 0.2743,
-    "isabet_pct": 43.5,
+    "ort": -1.057,
+    "t_kume": -1.01,
+    "t_naif": -1.44,
+    "p": 0.3133,
+    "isabet_pct": 44.4,
     "ga95_bootstrap": [
-     -3.039,
+     -2.887,
      0.996
     ]
    },
@@ -6379,16 +6379,16 @@
       ]
      },
      "net_T5": {
-      "n": 67,
+      "n": 65,
       "kume": 7,
-      "ort": -0.301,
-      "t_kume": -0.75,
-      "t_naif": -0.65,
-      "p": 0.4523,
-      "isabet_pct": 46.3,
+      "ort": -0.404,
+      "t_kume": -1.15,
+      "t_naif": -0.87,
+      "p": 0.2502,
+      "isabet_pct": 46.2,
       "ga95_bootstrap": [
-       -0.94,
-       0.562
+       -0.952,
+       0.437
       ]
      }
     }
@@ -6477,8 +6477,8 @@
      ]
     }
    },
-   "giris_kaymasi_ort_pct": -0.06,
-   "zincir_orani_pct": 98.8,
+   "giris_kaymasi_ort_pct": -0.062,
+   "zincir_orani_pct": 100.0,
    "bh_anlamli": {
     "net_T3": false,
     "net_T5": false,
@@ -6486,7 +6486,7 @@
     "yon_T5": false
    },
    "hukum": "KENAR_YOK",
-   "hukum_gerekce": "net T+3 -0.074 (t_kume -0.21), T+5 -0.301 (t_kume -0.75)"
+   "hukum_gerekce": "net T+3 -0.074 (t_kume -0.21), T+5 -0.404 (t_kume -1.15)"
   }
  },
  "veri_butunlugu": {
@@ -6845,19 +6845,19 @@
    }
   },
   "IC_STOP": {
-   "olay_tum": 295,
-   "olay_tam_gun": 291,
+   "olay_tum": 274,
+   "olay_tam_gun": 270,
    "net_T3_tum": {
-    "n": 253,
-    "kume": 34,
-    "ort": 0.085,
-    "t_kume": 0.41,
-    "t_naif": 0.42,
-    "p": 0.6809,
-    "isabet_pct": 54.5,
+    "n": 249,
+    "kume": 33,
+    "ort": 0.081,
+    "t_kume": 0.39,
+    "t_naif": 0.39,
+    "p": 0.6996,
+    "isabet_pct": 54.2,
     "ga95_bootstrap": [
-     -0.339,
-     0.468
+     -0.308,
+     0.465
     ]
    },
    "net_T3_tam_gun": {
@@ -6888,19 +6888,19 @@
    }
   },
   "P2_ADAY": {
-   "olay_tum": 205,
-   "olay_tam_gun": 179,
+   "olay_tum": 199,
+   "olay_tam_gun": 173,
    "net_T3_tum": {
-    "n": 188,
-    "kume": 65,
-    "ort": -0.246,
-    "t_kume": -0.81,
-    "t_naif": -0.84,
-    "p": 0.4162,
-    "isabet_pct": 44.7,
+    "n": 186,
+    "kume": 64,
+    "ort": -0.296,
+    "t_kume": -0.98,
+    "t_naif": -1.02,
+    "p": 0.3274,
+    "isabet_pct": 44.6,
     "ga95_bootstrap": [
-     -0.869,
-     0.321
+     -0.888,
+     0.302
     ]
    },
    "net_T3_tam_gun": {
@@ -6934,16 +6934,16 @@
    "olay_tum": 35,
    "olay_tam_gun": 25,
    "net_T3_tum": {
-    "n": 35,
-    "kume": 25,
-    "ort": 0.539,
+    "n": 34,
+    "kume": 24,
+    "ort": 0.559,
     "t_kume": 0.48,
-    "t_naif": 0.46,
-    "p": 0.6338,
-    "isabet_pct": 34.3,
+    "t_naif": 0.47,
+    "p": 0.6312,
+    "isabet_pct": 35.3,
     "ga95_bootstrap": [
-     -1.46,
-     2.756
+     -1.55,
+     2.952
     ]
    },
    "net_T3_tam_gun": {
@@ -6974,19 +6974,19 @@
    }
   },
   "P3_HACIM_BEKLE": {
-   "olay_tum": 539,
-   "olay_tam_gun": 525,
+   "olay_tum": 519,
+   "olay_tam_gun": 505,
    "net_T3_tum": {
-    "n": 491,
-    "kume": 34,
-    "ort": -0.508,
-    "t_kume": -3.8,
-    "t_naif": -3.71,
-    "p": 0.0001,
-    "isabet_pct": 37.1,
+    "n": 477,
+    "kume": 33,
+    "ort": -0.512,
+    "t_kume": -3.72,
+    "t_naif": -3.69,
+    "p": 0.0002,
+    "isabet_pct": 37.5,
     "ga95_bootstrap": [
-     -0.769,
-     -0.255
+     -0.778,
+     -0.254
     ]
    },
    "net_T3_tam_gun": {
@@ -7017,19 +7017,19 @@
    }
   },
   "P3_RADAR": {
-   "olay_tum": 391,
-   "olay_tam_gun": 357,
+   "olay_tum": 379,
+   "olay_tam_gun": 345,
    "net_T3_tum": {
-    "n": 364,
-    "kume": 83,
-    "ort": -0.498,
-    "t_kume": -2.52,
-    "t_naif": -2.85,
-    "p": 0.0119,
-    "isabet_pct": 44.2,
+    "n": 362,
+    "kume": 82,
+    "ort": -0.486,
+    "t_kume": -2.44,
+    "t_naif": -2.77,
+    "p": 0.0145,
+    "isabet_pct": 44.5,
     "ga95_bootstrap": [
-     -0.891,
-     -0.107
+     -0.885,
+     -0.095
     ]
    },
    "net_T3_tam_gun": {
@@ -7060,8 +7060,8 @@
    }
   },
   "P3_SKOR_AL": {
-   "olay_tum": 457,
-   "olay_tam_gun": 391,
+   "olay_tum": 448,
+   "olay_tam_gun": 382,
    "net_T3_tum": {
     "n": 427,
     "kume": 66,
@@ -7103,19 +7103,19 @@
    }
   },
   "P4_HAZIRLIK": {
-   "olay_tum": 956,
-   "olay_tam_gun": 921,
+   "olay_tum": 933,
+   "olay_tam_gun": 898,
    "net_T3_tum": {
-    "n": 900,
-    "kume": 69,
-    "ort": -0.431,
-    "t_kume": -3.89,
-    "t_naif": -3.87,
+    "n": 891,
+    "kume": 68,
+    "ort": -0.425,
+    "t_kume": -3.8,
+    "t_naif": -3.79,
     "p": 0.0001,
-    "isabet_pct": 41.4,
+    "isabet_pct": 41.6,
     "ga95_bootstrap": [
-     -0.645,
-     -0.2
+     -0.636,
+     -0.176
     ]
    },
    "net_T3_tam_gun": {
@@ -7186,16 +7186,16 @@
    "olay_tum": 743,
    "olay_tam_gun": 700,
    "net_T3_tum": {
-    "n": 721,
-    "kume": 64,
-    "ort": -0.298,
-    "t_kume": -2.32,
-    "t_naif": -2.59,
-    "p": 0.0206,
-    "isabet_pct": 42.3,
+    "n": 700,
+    "kume": 63,
+    "ort": -0.296,
+    "t_kume": -2.23,
+    "t_naif": -2.53,
+    "p": 0.0255,
+    "isabet_pct": 42.9,
     "ga95_bootstrap": [
-     -0.544,
-     -0.051
+     -0.555,
+     -0.036
     ]
    },
    "net_T3_tam_gun": {
@@ -7246,8 +7246,8 @@
    }
   },
   "TASIMA": {
-   "olay_tum": 83,
-   "olay_tam_gun": 83,
+   "olay_tum": 76,
+   "olay_tam_gun": 76,
    "net_T3_tum": {
     "n": 70,
     "kume": 23,
@@ -7314,61 +7314,61 @@
    },
    "EKLEME_ADAYI": {
     "T1": {
-     "olay": 6,
-     "farkli_gun": 6,
-     "gercek_yon_ort": 1.078,
-     "plasebo_ort": -0.04,
-     "fark": 1.117,
-     "p_tek_yonlu": 0.083,
+     "olay": 5,
+     "farkli_gun": 5,
+     "gercek_yon_ort": 1.1,
+     "plasebo_ort": -0.078,
+     "fark": 1.177,
+     "p_tek_yonlu": 0.084,
      "durum": "HUKUM YOK (<20 gun)"
     },
     "T3": {
      "olay": 5,
      "farkli_gun": 5,
      "gercek_yon_ort": 1.208,
-     "plasebo_ort": -0.16,
-     "fark": 1.369,
-     "p_tek_yonlu": 0.131,
+     "plasebo_ort": -0.154,
+     "fark": 1.362,
+     "p_tek_yonlu": 0.128,
      "durum": "HUKUM YOK (<20 gun)"
     }
    },
    "IC_STOP": {
     "T1": {
-     "olay": 274,
-     "farkli_gun": 36,
-     "gercek_yon_ort": -0.015,
-     "plasebo_ort": 0.152,
-     "fark": -0.167,
-     "p_tek_yonlu": 0.943,
+     "olay": 260,
+     "farkli_gun": 35,
+     "gercek_yon_ort": -0.006,
+     "plasebo_ort": 0.181,
+     "fark": -0.187,
+     "p_tek_yonlu": 0.952,
      "durum": "OLCULEBILIR"
     },
     "T3": {
-     "olay": 253,
-     "farkli_gun": 34,
-     "gercek_yon_ort": 0.21,
-     "plasebo_ort": 0.439,
-     "fark": -0.229,
-     "p_tek_yonlu": 0.875,
+     "olay": 249,
+     "farkli_gun": 33,
+     "gercek_yon_ort": 0.206,
+     "plasebo_ort": 0.451,
+     "fark": -0.245,
+     "p_tek_yonlu": 0.887,
      "durum": "OLCULEBILIR"
     }
    },
    "P2_ADAY": {
     "T1": {
-     "olay": 199,
-     "farkli_gun": 67,
-     "gercek_yon_ort": -0.058,
-     "plasebo_ort": 0.03,
-     "fark": -0.088,
-     "p_tek_yonlu": 0.741,
+     "olay": 189,
+     "farkli_gun": 66,
+     "gercek_yon_ort": -0.091,
+     "plasebo_ort": 0.016,
+     "fark": -0.107,
+     "p_tek_yonlu": 0.785,
      "durum": "OLCULEBILIR"
     },
     "T3": {
-     "olay": 188,
-     "farkli_gun": 65,
-     "gercek_yon_ort": 0.004,
-     "plasebo_ort": 0.116,
-     "fark": -0.111,
-     "p_tek_yonlu": 0.682,
+     "olay": 186,
+     "farkli_gun": 64,
+     "gercek_yon_ort": -0.046,
+     "plasebo_ort": 0.122,
+     "fark": -0.168,
+     "p_tek_yonlu": 0.753,
      "durum": "OLCULEBILIR"
     }
    },
@@ -7377,98 +7377,98 @@
      "olay": 35,
      "farkli_gun": 25,
      "gercek_yon_ort": -0.158,
-     "plasebo_ort": 0.122,
-     "fark": -0.279,
-     "p_tek_yonlu": 0.805,
+     "plasebo_ort": 0.103,
+     "fark": -0.261,
+     "p_tek_yonlu": 0.781,
      "durum": "OLCULEBILIR"
     },
     "T3": {
-     "olay": 35,
-     "farkli_gun": 25,
-     "gercek_yon_ort": 0.789,
-     "plasebo_ort": 0.329,
-     "fark": 0.46,
-     "p_tek_yonlu": 0.205,
+     "olay": 34,
+     "farkli_gun": 24,
+     "gercek_yon_ort": 0.809,
+     "plasebo_ort": 0.35,
+     "fark": 0.459,
+     "p_tek_yonlu": 0.202,
      "durum": "OLCULEBILIR"
     }
    },
    "P3_HACIM_BEKLE": {
     "T1": {
-     "olay": 519,
-     "farkli_gun": 36,
-     "gercek_yon_ort": -0.134,
-     "plasebo_ort": -0.108,
-     "fark": -0.027,
-     "p_tek_yonlu": 0.637,
+     "olay": 496,
+     "farkli_gun": 35,
+     "gercek_yon_ort": -0.148,
+     "plasebo_ort": -0.129,
+     "fark": -0.019,
+     "p_tek_yonlu": 0.601,
      "durum": "OLCULEBILIR"
     },
     "T3": {
-     "olay": 491,
-     "farkli_gun": 34,
-     "gercek_yon_ort": -0.258,
-     "plasebo_ort": -0.389,
-     "fark": 0.131,
-     "p_tek_yonlu": 0.169,
+     "olay": 477,
+     "farkli_gun": 33,
+     "gercek_yon_ort": -0.262,
+     "plasebo_ort": -0.394,
+     "fark": 0.133,
+     "p_tek_yonlu": 0.17,
      "durum": "OLCULEBILIR"
     }
    },
    "P3_RADAR": {
     "T1": {
-     "olay": 379,
-     "farkli_gun": 84,
-     "gercek_yon_ort": -0.16,
-     "plasebo_ort": 0.022,
-     "fark": -0.182,
-     "p_tek_yonlu": 0.968,
+     "olay": 364,
+     "farkli_gun": 83,
+     "gercek_yon_ort": -0.165,
+     "plasebo_ort": 0.006,
+     "fark": -0.171,
+     "p_tek_yonlu": 0.958,
      "durum": "OLCULEBILIR"
     },
     "T3": {
-     "olay": 364,
-     "farkli_gun": 83,
-     "gercek_yon_ort": -0.248,
-     "plasebo_ort": 0.017,
-     "fark": -0.266,
-     "p_tek_yonlu": 0.941,
+     "olay": 362,
+     "farkli_gun": 82,
+     "gercek_yon_ort": -0.236,
+     "plasebo_ort": 0.02,
+     "fark": -0.256,
+     "p_tek_yonlu": 0.922,
      "durum": "OLCULEBILIR"
     }
    },
    "P3_SKOR_AL": {
     "T1": {
-     "olay": 448,
-     "farkli_gun": 68,
-     "gercek_yon_ort": -0.074,
-     "plasebo_ort": 0.013,
-     "fark": -0.087,
-     "p_tek_yonlu": 0.823,
+     "olay": 428,
+     "farkli_gun": 67,
+     "gercek_yon_ort": -0.087,
+     "plasebo_ort": -0.006,
+     "fark": -0.081,
+     "p_tek_yonlu": 0.793,
      "durum": "OLCULEBILIR"
     },
     "T3": {
      "olay": 427,
      "farkli_gun": 66,
      "gercek_yon_ort": -0.379,
-     "plasebo_ort": -0.084,
-     "fark": -0.295,
-     "p_tek_yonlu": 0.948,
+     "plasebo_ort": -0.083,
+     "fark": -0.296,
+     "p_tek_yonlu": 0.952,
      "durum": "OLCULEBILIR"
     }
    },
    "P4_HAZIRLIK": {
     "T1": {
-     "olay": 933,
-     "farkli_gun": 71,
-     "gercek_yon_ort": -0.091,
-     "plasebo_ort": -0.044,
-     "fark": -0.047,
-     "p_tek_yonlu": 0.774,
+     "olay": 908,
+     "farkli_gun": 70,
+     "gercek_yon_ort": -0.102,
+     "plasebo_ort": -0.052,
+     "fark": -0.051,
+     "p_tek_yonlu": 0.796,
      "durum": "OLCULEBILIR"
     },
     "T3": {
-     "olay": 900,
-     "farkli_gun": 69,
-     "gercek_yon_ort": -0.181,
-     "plasebo_ort": -0.15,
-     "fark": -0.031,
-     "p_tek_yonlu": 0.611,
+     "olay": 891,
+     "farkli_gun": 68,
+     "gercek_yon_ort": -0.175,
+     "plasebo_ort": -0.145,
+     "fark": -0.029,
+     "p_tek_yonlu": 0.604,
      "durum": "OLCULEBILIR"
     }
    },
@@ -7477,17 +7477,17 @@
      "olay": 39,
      "farkli_gun": 19,
      "gercek_yon_ort": -0.957,
-     "plasebo_ort": 0.11,
-     "fark": -1.066,
-     "p_tek_yonlu": 1.0,
+     "plasebo_ort": 0.091,
+     "fark": -1.048,
+     "p_tek_yonlu": 0.999,
      "durum": "HUKUM YOK (<20 gun)"
     },
     "T3": {
      "olay": 39,
      "farkli_gun": 19,
      "gercek_yon_ort": -1.931,
-     "plasebo_ort": 0.253,
-     "fark": -2.184,
+     "plasebo_ort": 0.24,
+     "fark": -2.171,
      "p_tek_yonlu": 1.0,
      "durum": "HUKUM YOK (<20 gun)"
     }
@@ -7497,38 +7497,38 @@
      "olay": 743,
      "farkli_gun": 65,
      "gercek_yon_ort": -0.037,
-     "plasebo_ort": -0.051,
-     "fark": 0.014,
-     "p_tek_yonlu": 0.416,
+     "plasebo_ort": -0.055,
+     "fark": 0.018,
+     "p_tek_yonlu": 0.389,
      "durum": "OLCULEBILIR"
     },
     "T3": {
-     "olay": 721,
-     "farkli_gun": 64,
-     "gercek_yon_ort": -0.048,
+     "olay": 700,
+     "farkli_gun": 63,
+     "gercek_yon_ort": -0.046,
      "plasebo_ort": -0.125,
-     "fark": 0.077,
-     "p_tek_yonlu": 0.254,
+     "fark": 0.079,
+     "p_tek_yonlu": 0.242,
      "durum": "OLCULEBILIR"
     }
    },
    "TASIMA": {
     "T1": {
-     "olay": 76,
-     "farkli_gun": 24,
-     "gercek_yon_ort": -0.085,
-     "plasebo_ort": -0.165,
-     "fark": 0.08,
-     "p_tek_yonlu": 0.351,
+     "olay": 70,
+     "farkli_gun": 23,
+     "gercek_yon_ort": -0.174,
+     "plasebo_ort": -0.202,
+     "fark": 0.028,
+     "p_tek_yonlu": 0.451,
      "durum": "OLCULEBILIR"
     },
     "T3": {
      "olay": 70,
      "farkli_gun": 23,
      "gercek_yon_ort": 0.176,
-     "plasebo_ort": -0.509,
-     "fark": 0.684,
-     "p_tek_yonlu": 0.037,
+     "plasebo_ort": -0.48,
+     "fark": 0.656,
+     "p_tek_yonlu": 0.043,
      "durum": "OLCULEBILIR"
     }
    }
@@ -7554,54 +7554,43 @@
      "durum": "HUKUM YOK (<20 gun)"
     }
    },
-   "EKLEME_ADAYI": {
-    "T1": {
-     "olay": 5,
-     "farkli_gun": 5,
-     "gercek_yon_ort": 1.024,
-     "plasebo_ort": -0.029,
-     "fark": 1.054,
-     "p_tek_yonlu": 0.091,
-     "durum": "HUKUM YOK (<20 gun)"
-    }
-   },
    "IC_STOP": {
     "T1": {
-     "olay": 274,
-     "farkli_gun": 36,
-     "gercek_yon_ort": -0.015,
-     "plasebo_ort": 0.155,
-     "fark": -0.17,
-     "p_tek_yonlu": 0.948,
+     "olay": 260,
+     "farkli_gun": 35,
+     "gercek_yon_ort": -0.006,
+     "plasebo_ort": 0.182,
+     "fark": -0.189,
+     "p_tek_yonlu": 0.954,
      "durum": "OLCULEBILIR"
     },
     "T3": {
-     "olay": 253,
-     "farkli_gun": 34,
-     "gercek_yon_ort": 0.21,
-     "plasebo_ort": 0.442,
-     "fark": -0.232,
-     "p_tek_yonlu": 0.89,
+     "olay": 249,
+     "farkli_gun": 33,
+     "gercek_yon_ort": 0.206,
+     "plasebo_ort": 0.44,
+     "fark": -0.234,
+     "p_tek_yonlu": 0.877,
      "durum": "OLCULEBILIR"
     }
    },
    "P2_ADAY": {
     "T1": {
-     "olay": 98,
-     "farkli_gun": 25,
-     "gercek_yon_ort": 0.004,
-     "plasebo_ort": -0.105,
-     "fark": 0.109,
-     "p_tek_yonlu": 0.285,
+     "olay": 88,
+     "farkli_gun": 24,
+     "gercek_yon_ort": -0.059,
+     "plasebo_ort": -0.152,
+     "fark": 0.094,
+     "p_tek_yonlu": 0.311,
      "durum": "OLCULEBILIR"
     },
     "T3": {
-     "olay": 87,
-     "farkli_gun": 23,
-     "gercek_yon_ort": 0.028,
-     "plasebo_ort": -0.414,
-     "fark": 0.442,
-     "p_tek_yonlu": 0.084,
+     "olay": 85,
+     "farkli_gun": 22,
+     "gercek_yon_ort": -0.081,
+     "plasebo_ort": -0.41,
+     "fark": 0.329,
+     "p_tek_yonlu": 0.165,
      "durum": "OLCULEBILIR"
     }
    },
@@ -7610,98 +7599,98 @@
      "olay": 13,
      "farkli_gun": 8,
      "gercek_yon_ort": -0.019,
-     "plasebo_ort": 0.012,
-     "fark": -0.032,
-     "p_tek_yonlu": 0.518,
+     "plasebo_ort": -0.009,
+     "fark": -0.01,
+     "p_tek_yonlu": 0.491,
      "durum": "HUKUM YOK (<20 gun)"
     },
     "T3": {
-     "olay": 13,
-     "farkli_gun": 8,
-     "gercek_yon_ort": -0.862,
-     "plasebo_ort": -0.07,
-     "fark": -0.792,
-     "p_tek_yonlu": 0.848,
+     "olay": 12,
+     "farkli_gun": 7,
+     "gercek_yon_ort": -0.943,
+     "plasebo_ort": -0.115,
+     "fark": -0.828,
+     "p_tek_yonlu": 0.849,
      "durum": "HUKUM YOK (<20 gun)"
     }
    },
    "P3_HACIM_BEKLE": {
     "T1": {
-     "olay": 519,
-     "farkli_gun": 36,
-     "gercek_yon_ort": -0.134,
-     "plasebo_ort": -0.106,
-     "fark": -0.028,
-     "p_tek_yonlu": 0.638,
+     "olay": 496,
+     "farkli_gun": 35,
+     "gercek_yon_ort": -0.148,
+     "plasebo_ort": -0.13,
+     "fark": -0.018,
+     "p_tek_yonlu": 0.596,
      "durum": "OLCULEBILIR"
     },
     "T3": {
-     "olay": 491,
-     "farkli_gun": 34,
-     "gercek_yon_ort": -0.258,
-     "plasebo_ort": -0.391,
-     "fark": 0.134,
-     "p_tek_yonlu": 0.157,
+     "olay": 477,
+     "farkli_gun": 33,
+     "gercek_yon_ort": -0.262,
+     "plasebo_ort": -0.392,
+     "fark": 0.131,
+     "p_tek_yonlu": 0.168,
      "durum": "OLCULEBILIR"
     }
    },
    "P3_RADAR": {
     "T1": {
-     "olay": 195,
-     "farkli_gun": 35,
-     "gercek_yon_ort": -0.122,
-     "plasebo_ort": -0.077,
-     "fark": -0.045,
-     "p_tek_yonlu": 0.643,
+     "olay": 180,
+     "farkli_gun": 34,
+     "gercek_yon_ort": -0.129,
+     "plasebo_ort": -0.105,
+     "fark": -0.024,
+     "p_tek_yonlu": 0.562,
      "durum": "OLCULEBILIR"
     },
     "T3": {
-     "olay": 180,
-     "farkli_gun": 34,
-     "gercek_yon_ort": -0.375,
-     "plasebo_ort": -0.399,
-     "fark": 0.024,
-     "p_tek_yonlu": 0.446,
+     "olay": 178,
+     "farkli_gun": 33,
+     "gercek_yon_ort": -0.352,
+     "plasebo_ort": -0.408,
+     "fark": 0.056,
+     "p_tek_yonlu": 0.407,
      "durum": "OLCULEBILIR"
     }
    },
    "P3_SKOR_AL": {
     "T1": {
-     "olay": 147,
-     "farkli_gun": 24,
-     "gercek_yon_ort": -0.006,
-     "plasebo_ort": -0.027,
-     "fark": 0.021,
-     "p_tek_yonlu": 0.437,
+     "olay": 127,
+     "farkli_gun": 23,
+     "gercek_yon_ort": -0.039,
+     "plasebo_ort": -0.078,
+     "fark": 0.039,
+     "p_tek_yonlu": 0.405,
      "durum": "OLCULEBILIR"
     },
     "T3": {
      "olay": 126,
      "farkli_gun": 22,
      "gercek_yon_ort": -0.511,
-     "plasebo_ort": -0.407,
-     "fark": -0.104,
-     "p_tek_yonlu": 0.641,
+     "plasebo_ort": -0.414,
+     "fark": -0.097,
+     "p_tek_yonlu": 0.636,
      "durum": "OLCULEBILIR"
     }
    },
    "P4_HAZIRLIK": {
     "T1": {
-     "olay": 674,
-     "farkli_gun": 37,
-     "gercek_yon_ort": -0.128,
-     "plasebo_ort": -0.119,
-     "fark": -0.009,
-     "p_tek_yonlu": 0.558,
+     "olay": 649,
+     "farkli_gun": 36,
+     "gercek_yon_ort": -0.146,
+     "plasebo_ort": -0.132,
+     "fark": -0.014,
+     "p_tek_yonlu": 0.574,
      "durum": "OLCULEBILIR"
     },
     "T3": {
-     "olay": 641,
-     "farkli_gun": 35,
-     "gercek_yon_ort": -0.27,
-     "plasebo_ort": -0.372,
-     "fark": 0.102,
-     "p_tek_yonlu": 0.201,
+     "olay": 632,
+     "farkli_gun": 34,
+     "gercek_yon_ort": -0.263,
+     "plasebo_ort": -0.374,
+     "fark": 0.111,
+     "p_tek_yonlu": 0.19,
      "durum": "OLCULEBILIR"
     }
    },
@@ -7710,18 +7699,18 @@
      "olay": 7,
      "farkli_gun": 2,
      "gercek_yon_ort": 0.701,
-     "plasebo_ort": 0.309,
-     "fark": 0.392,
-     "p_tek_yonlu": 0.32,
+     "plasebo_ort": 0.254,
+     "fark": 0.448,
+     "p_tek_yonlu": 0.283,
      "durum": "HUKUM YOK (<20 gun)"
     },
     "T3": {
      "olay": 7,
      "farkli_gun": 2,
      "gercek_yon_ort": 2.236,
-     "plasebo_ort": 0.71,
-     "fark": 1.525,
-     "p_tek_yonlu": 0.108,
+     "plasebo_ort": 0.737,
+     "fark": 1.499,
+     "p_tek_yonlu": 0.101,
      "durum": "HUKUM YOK (<20 gun)"
     }
    },
@@ -7730,38 +7719,38 @@
      "olay": 561,
      "farkli_gun": 32,
      "gercek_yon_ort": -0.092,
-     "plasebo_ort": -0.129,
-     "fark": 0.037,
-     "p_tek_yonlu": 0.318,
+     "plasebo_ort": -0.13,
+     "fark": 0.038,
+     "p_tek_yonlu": 0.305,
      "durum": "OLCULEBILIR"
     },
     "T3": {
-     "olay": 539,
-     "farkli_gun": 31,
-     "gercek_yon_ort": -0.194,
-     "plasebo_ort": -0.319,
+     "olay": 518,
+     "farkli_gun": 30,
+     "gercek_yon_ort": -0.197,
+     "plasebo_ort": -0.323,
      "fark": 0.125,
-     "p_tek_yonlu": 0.165,
+     "p_tek_yonlu": 0.172,
      "durum": "OLCULEBILIR"
     }
    },
    "TASIMA": {
     "T1": {
-     "olay": 76,
-     "farkli_gun": 24,
-     "gercek_yon_ort": -0.085,
-     "plasebo_ort": -0.164,
-     "fark": 0.079,
-     "p_tek_yonlu": 0.33,
+     "olay": 70,
+     "farkli_gun": 23,
+     "gercek_yon_ort": -0.174,
+     "plasebo_ort": -0.199,
+     "fark": 0.026,
+     "p_tek_yonlu": 0.453,
      "durum": "OLCULEBILIR"
     },
     "T3": {
      "olay": 70,
      "farkli_gun": 23,
      "gercek_yon_ort": 0.176,
-     "plasebo_ort": -0.484,
-     "fark": 0.659,
-     "p_tek_yonlu": 0.035,
+     "plasebo_ort": -0.465,
+     "fark": 0.64,
+     "p_tek_yonlu": 0.044,
      "durum": "OLCULEBILIR"
     }
    }
@@ -7771,26 +7760,26 @@
  "h14_ara_bakis": {
   "sonuc": {
    "H14a_giris_netT3": {
-    "olay": 222,
-    "farkli_gun": 28,
-    "ort": -0.587,
-    "t_kume": -2.68,
-    "plasebo_ort": -0.402,
-    "plasebo_p": 0.366,
+    "olay": 219,
+    "farkli_gun": 27,
+    "ort": -0.635,
+    "t_kume": -2.9,
+    "plasebo_ort": -0.399,
+    "plasebo_p": 0.468,
     "durum": "DEVAM",
-    "G": 28,
-    "p_t_G1_tek_yonlu": 0.0062
+    "G": 27,
+    "p_t_G1_tek_yonlu": 0.0037
    },
    "H14c_cikis_yonT3": {
-    "olay": 274,
-    "farkli_gun": 35,
-    "ort": 0.187,
-    "t_kume": 0.84,
-    "plasebo_ort": 0.443,
-    "plasebo_p": 0.907,
+    "olay": 270,
+    "farkli_gun": 34,
+    "ort": 0.183,
+    "t_kume": 0.81,
+    "plasebo_ort": 0.445,
+    "plasebo_p": 0.923,
     "durum": "DEVAM",
-    "G": 35,
-    "p_t_G1_tek_yonlu": 0.2029
+    "G": 34,
+    "p_t_G1_tek_yonlu": 0.2115
    },
    "H14b_hacim_tetigi": {
     "olay": 487,
@@ -7804,67 +7793,67 @@
  },
  "seans_kirilimi": {
   "ACILIS (<10:15)": {
-   "olay": 169,
-   "sembol": 32,
+   "olay": 165,
+   "sembol": 31,
    "net_T3": {
-    "n": 162,
-    "kume": 55,
-    "ort": -0.064,
-    "t_kume": -0.21,
-    "t_naif": -0.22,
-    "p": 0.8365,
-    "isabet_pct": 43.8,
+    "n": 159,
+    "kume": 54,
+    "ort": -0.1,
+    "t_kume": -0.32,
+    "t_naif": -0.35,
+    "p": 0.7503,
+    "isabet_pct": 44.0,
     "ga95_bootstrap": [
-     -0.71,
-     0.546
+     -0.767,
+     0.509
     ]
    },
    "net_T5": {
-    "n": 148,
+    "n": 147,
     "kume": 20,
-    "ort": 0.291,
-    "t_kume": 0.64,
-    "t_naif": 0.72,
-    "p": 0.5241,
-    "isabet_pct": 45.3,
+    "ort": 0.243,
+    "t_kume": 0.54,
+    "t_naif": 0.6,
+    "p": 0.5859,
+    "isabet_pct": 44.9,
     "ga95_bootstrap": [
-     -0.557,
-     1.236
+     -0.577,
+     1.178
     ]
    }
   },
   "ANA (10:15-12:30)": {
-   "olay": 1002,
+   "olay": 966,
    "sembol": 32,
    "net_T3": {
-    "n": 915,
-    "kume": 88,
-    "ort": -0.591,
-    "t_kume": -3.87,
-    "t_naif": -5.49,
-    "p": 0.0001,
-    "isabet_pct": 42.4,
+    "n": 902,
+    "kume": 87,
+    "ort": -0.577,
+    "t_kume": -3.74,
+    "t_naif": -5.29,
+    "p": 0.0002,
+    "isabet_pct": 42.8,
     "ga95_bootstrap": [
      -0.878,
-     -0.304
+     -0.276
     ]
    },
    "net_T5": {
-    "n": 863,
+    "n": 845,
     "kume": 21,
-    "ort": -0.617,
-    "t_kume": -4.1,
-    "t_naif": -4.35,
-    "p": 0.0,
-    "isabet_pct": 39.7,
+    "ort": -0.619,
+    "t_kume": -4.03,
+    "t_naif": -4.3,
+    "p": 0.0001,
+    "isabet_pct": 40.0,
     "ga95_bootstrap": [
-     -0.891,
-     -0.295
+     -0.894,
+     -0.294
     ]
    }
   },
   "KAPANIS (>=15:45)": {
-   "olay": 587,
+   "olay": 577,
    "sembol": 32,
    "net_T3": {
     "n": 555,
@@ -7880,198 +7869,198 @@
     ]
    },
    "net_T5": {
-    "n": 544,
+    "n": 533,
     "kume": 21,
-    "ort": -0.594,
-    "t_kume": -2.72,
-    "t_naif": -3.21,
-    "p": 0.0066,
-    "isabet_pct": 41.4,
+    "ort": -0.571,
+    "t_kume": -2.54,
+    "t_naif": -3.04,
+    "p": 0.011,
+    "isabet_pct": 41.8,
     "ga95_bootstrap": [
-     -0.978,
-     -0.123
+     -0.963,
+     -0.078
     ]
    }
   },
   "OGLE (12:30-15:45)": {
-   "olay": 825,
+   "olay": 805,
    "sembol": 32,
    "net_T3": {
-    "n": 773,
-    "kume": 87,
-    "ort": -0.307,
-    "t_kume": -1.76,
-    "t_naif": -2.31,
-    "p": 0.0787,
-    "isabet_pct": 39.6,
+    "n": 761,
+    "kume": 86,
+    "ort": -0.316,
+    "t_kume": -1.79,
+    "t_naif": -2.36,
+    "p": 0.0734,
+    "isabet_pct": 39.8,
     "ga95_bootstrap": [
-     -0.62,
-     0.063
+     -0.641,
+     0.055
     ]
    },
    "net_T5": {
-    "n": 746,
+    "n": 725,
     "kume": 20,
-    "ort": -0.573,
-    "t_kume": -1.94,
-    "t_naif": -3.77,
-    "p": 0.0525,
-    "isabet_pct": 37.8,
+    "ort": -0.563,
+    "t_kume": -1.84,
+    "t_naif": -3.64,
+    "p": 0.0659,
+    "isabet_pct": 38.2,
     "ga95_bootstrap": [
-     -1.09,
-     0.032
+     -1.094,
+     0.066
     ]
    }
   }
  },
  "faktor_kirilimi": {
   "FLOW": {
-   "olay": 857,
+   "olay": 839,
    "sembol": 32,
    "net_T3": {
-    "n": 781,
-    "kume": 34,
-    "ort": -0.79,
-    "t_kume": -4.62,
-    "t_naif": -7.4,
+    "n": 768,
+    "kume": 33,
+    "ort": -0.774,
+    "t_kume": -4.47,
+    "t_naif": -7.14,
     "p": 0.0,
-    "isabet_pct": 32.8,
+    "isabet_pct": 33.3,
     "ga95_bootstrap": [
-     -1.117,
-     -0.469
+     -1.101,
+     -0.443
     ]
    },
    "net_T5": {
-    "n": 738,
+    "n": 706,
     "kume": 7,
-    "ort": -0.984,
-    "t_kume": -4.16,
-    "t_naif": -6.52,
-    "p": 0.0,
-    "isabet_pct": 34.7,
+    "ort": -0.94,
+    "t_kume": -3.59,
+    "t_naif": -6.04,
+    "p": 0.0003,
+    "isabet_pct": 35.7,
     "ga95_bootstrap": [
-     -1.459,
-     -0.583
+     -1.452,
+     -0.419
     ]
    }
   },
   "OBV": {
-   "olay": 177,
+   "olay": 175,
    "sembol": 32,
    "net_T3": {
-    "n": 167,
-    "kume": 33,
-    "ort": -0.203,
-    "t_kume": -0.66,
-    "t_naif": -0.86,
-    "p": 0.5071,
-    "isabet_pct": 43.1,
+    "n": 163,
+    "kume": 32,
+    "ort": -0.235,
+    "t_kume": -0.76,
+    "t_naif": -1.0,
+    "p": 0.45,
+    "isabet_pct": 43.6,
     "ga95_bootstrap": [
-     -0.807,
-     0.384
+     -0.836,
+     0.38
     ]
    },
    "net_T5": {
-    "n": 156,
+    "n": 155,
     "kume": 7,
-    "ort": -0.559,
-    "t_kume": -1.1,
-    "t_naif": -1.64,
-    "p": 0.2734,
-    "isabet_pct": 41.0,
+    "ort": -0.583,
+    "t_kume": -1.13,
+    "t_naif": -1.7,
+    "p": 0.2583,
+    "isabet_pct": 40.6,
     "ga95_bootstrap": [
-     -1.532,
-     0.165
+     -1.584,
+     0.151
     ]
    }
   },
   "RS": {
-   "olay": 75,
+   "olay": 73,
    "sembol": 29,
    "net_T3": {
-    "n": 70,
-    "kume": 25,
-    "ort": 0.4,
-    "t_kume": 0.57,
-    "t_naif": 0.92,
-    "p": 0.5702,
-    "isabet_pct": 50.0,
+    "n": 69,
+    "kume": 24,
+    "ort": 0.417,
+    "t_kume": 0.58,
+    "t_naif": 0.95,
+    "p": 0.5601,
+    "isabet_pct": 50.7,
     "ga95_bootstrap": [
-     -0.863,
-     1.808
+     -0.835,
+     1.916
     ]
    },
    "net_T5": {
-    "n": 65,
+    "n": 61,
     "kume": 6,
-    "ort": 0.02,
-    "t_kume": 0.02,
-    "t_naif": 0.03,
-    "p": 0.9842,
-    "isabet_pct": 33.8,
+    "ort": -0.335,
+    "t_kume": -0.4,
+    "t_naif": -0.58,
+    "p": 0.6858,
+    "isabet_pct": 31.1,
     "ga95_bootstrap": [
-     -1.875,
-     2.137
+     -1.996,
+     1.294
     ]
    }
   },
   "SECTOR": {
-   "olay": 27,
-   "sembol": 18,
+   "olay": 24,
+   "sembol": 15,
    "net_T3": {
-    "n": 24,
-    "kume": 14,
-    "ort": -0.102,
-    "t_kume": -0.16,
-    "t_naif": -0.16,
-    "p": 0.8701,
-    "isabet_pct": 45.8,
+    "n": 22,
+    "kume": 13,
+    "ort": -0.511,
+    "t_kume": -1.0,
+    "t_naif": -0.9,
+    "p": 0.3166,
+    "isabet_pct": 45.5,
     "ga95_bootstrap": [
-     -1.227,
-     1.163
+     -1.455,
+     0.522
     ]
    },
    "net_T5": {
-    "n": 22,
+    "n": 20,
     "kume": 6,
-    "ort": -0.935,
-    "t_kume": -1.22,
-    "t_naif": -1.1,
-    "p": 0.2211,
-    "isabet_pct": 36.4,
+    "ort": -0.796,
+    "t_kume": -0.97,
+    "t_naif": -0.86,
+    "p": 0.3344,
+    "isabet_pct": 40.0,
     "ga95_bootstrap": [
-     -1.978,
-     0.935
+     -1.947,
+     1.279
     ]
    }
   },
   "TREND": {
-   "olay": 557,
+   "olay": 512,
    "sembol": 32,
    "net_T3": {
-    "n": 473,
-    "kume": 32,
-    "ort": -0.392,
-    "t_kume": -2.08,
+    "n": 465,
+    "kume": 31,
+    "ort": -0.397,
+    "t_kume": -2.07,
     "t_naif": -2.96,
-    "p": 0.0378,
-    "isabet_pct": 41.9,
+    "p": 0.0384,
+    "isabet_pct": 41.7,
     "ga95_bootstrap": [
-     -0.755,
-     0.026
+     -0.742,
+     -0.009
     ]
    },
    "net_T5": {
-    "n": 430,
+    "n": 418,
     "kume": 7,
-    "ort": -0.643,
-    "t_kume": -1.54,
-    "t_naif": -3.54,
-    "p": 0.1244,
-    "isabet_pct": 33.5,
+    "ort": -0.664,
+    "t_kume": -1.55,
+    "t_naif": -3.61,
+    "p": 0.1219,
+    "isabet_pct": 33.3,
     "ga95_bootstrap": [
-     -1.458,
-     -0.027
+     -1.491,
+     -0.029
     ]
    }
   }
@@ -8079,7 +8068,9 @@
  "fiyat_uyusmazligi": [],
  "fiyat_hatalari": {},
  "bolunme_olaylari": {},
- "taban_fiyati_olmayan_gun_alarmlari": {},
+ "taban_fiyati_olmayan_gun_alarmlari": {
+  "2026-12-30": 192
+ },
  "notlar": [
   "P2_ADAY CHANGELOG'da ISLEM, sinyal_arsiv_gunluk.py'de IZLEME siniflanmis; burada ISLEM.",
   "P4_HAZIRLIK ve SEKTOR_ROTASYONU icin yon YUKARI varsayimdir.",
