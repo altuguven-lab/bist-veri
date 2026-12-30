@@ -76,6 +76,8 @@ Sorun çalışmanın azlığı değil, sorulan sorudur: "Hangi teknik kalıp 3 g
 
 **Ek 30.12 (ONAYLANDI 30.12.2026; bu dosyanın ve `ON_KAYIT_DIP_SWING.md`'nin commit'iyle yürürlüğe girer):** Yuva 7 — **Aşırı satımdan al, aşırı alımda sat (DIP_SWING)**. Tarihsel, bir kez; sinyal, alarm, Telegram, AKSIYON, Pine ve portföy ağırlığı üretmez, brifinge girmez. Kural 1'in yuva sınırına bu ek ile istisna yapılır. Hüküm TARIHSEL_TEYIT değilse yuva hemen kapanır ve yeniden açılmaz.
 
+**Ek 30.12-T (ONAYLANDI 30.12.2026; bu dosyanın ve `ON_KAYIT_TREND_BILANCO.md`'nin commit'iyle yürürlüğe girer):** Yuva 8 — **Trendi yukarı ve bilançosu güçlü hisseyi al, trend bozulana kadar tut (TREND_BILANCO)**. Tarihsel, bir kez; sinyal, alarm, AKSIYON, Pine ve portföy ağırlığı üretmez, brifinge girmez. Yuva 7 (DIP_SWING) KENAR_YOK hükmüyle 30.12'de kapandı. Kural 1'in yuva sınırına bu ek ile istisna yapılır. Hüküm TARIHSEL_TEYIT değilse yuva hemen kapanır ve yeniden açılmaz.
+
 ## Sıradaki aday sorular (sırayla; açık soru kapanınca biri açılır)
 
 0. **(04.12, paket80; sıranın başına) Satış/çıkış ailesi — portföy modellerinde tez bozulması ve risk çıkışı.**
