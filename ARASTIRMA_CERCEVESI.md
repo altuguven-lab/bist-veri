@@ -74,6 +74,8 @@ Sorun çalışmanın azlığı değil, sorulan sorudur: "Hangi teknik kalıp 3 g
 
 **Ek 24.12 (ONAYLANDI 24.12.2026; bu dosyanın ve `ON_KAYIT_FED_DOLAR.md`'nin commit'iyle yürürlüğe girer):** Yuva 6 — **Fed net likiditesi + dolar → Nasdaq-100 sonraki 3 ay (FD1)**. Yalnız ölçüm; sinyal, alarm, Telegram, AKSIYON, Pine ve portföy ağırlığı üretmez, brifinge girmez. Kural 1'in yuva sınırına bu ek ile istisna yapılır. Aşama A (2003–2014) teyit etmezse yuva hemen kapanır ve yeniden açılmaz.
 
+**Ek 30.12 (ONAYLANDI 30.12.2026; bu dosyanın ve `ON_KAYIT_DIP_SWING.md`'nin commit'iyle yürürlüğe girer):** Yuva 7 — **Aşırı satımdan al, aşırı alımda sat (DIP_SWING)**. Tarihsel, bir kez; sinyal, alarm, Telegram, AKSIYON, Pine ve portföy ağırlığı üretmez, brifinge girmez. Kural 1'in yuva sınırına bu ek ile istisna yapılır. Hüküm TARIHSEL_TEYIT değilse yuva hemen kapanır ve yeniden açılmaz.
+
 ## Sıradaki aday sorular (sırayla; açık soru kapanınca biri açılır)
 
 0. **(04.12, paket80; sıranın başına) Satış/çıkış ailesi — portföy modellerinde tez bozulması ve risk çıkışı.**
