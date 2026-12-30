@@ -1,6 +1,6 @@
 # Resmi Gazete - piyasa ile ilgili basliklar (son 7 gun; salt veri, tavsiye degildir)
 
-Uretim 2026-12-30T05:23 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+Uretim 2026-12-30T07:23 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
 
 ## 2026-12-30 - sayi 33476 (22 baslik, 9 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261230.htm)
 - [–– Ticari İthalat Maksadı Dışında Yurt Dışından Getirilecek Televizyon, Radyo, Video ve Birleşik Cihazlar ile Görsel ve/veya İşitsel Yayınları Alabilen Diğer Cihazlardan 2027 Yılında Alınacak Maktu Üc](https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-16.pdf)
