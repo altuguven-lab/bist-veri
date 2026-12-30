@@ -1,0 +1,378 @@
+{
+ "uretim_utc": "2026-12-30T13:22",
+ "on_kayit_sha256": "e54f3f83404a369c46baebac8b83136fd6780a47c2f59f031503968a12112128",
+ "veri_son": "2026-12-30",
+ "hukum": "KENAR_YOK",
+ "birlesik": {
+  "ay": 126,
+  "secim_aylik_ort_puan": 0.5997,
+  "secim_t": 1.47,
+  "secim_donem_ort": [
+   0.427,
+   0.757
+  ],
+  "nakit_aylik_ort_puan": 1.43,
+  "nakit_t": 1.31,
+  "nakit_donem_ort": [
+   1.568,
+   1.305
+  ],
+  "sharpe": 0.486,
+  "sharpe_xu030": 0.231,
+  "sharpe_p5": 0.467,
+  "plasebo_p": 0.1349,
+  "plasebo_n": 1000,
+  "plasebo_medyan_kat": 25.06,
+  "gercek_kat": 37.79,
+  "bilgi": {
+   "TB - P5_tam": {
+    "t_ort": {
+     "n": 126,
+     "ort": -0.0031,
+     "t": -0.01
+    },
+    "donem_ort": [
+     -0.461,
+     0.413
+    ]
+   },
+   "TB - TB_tutmadan": {
+    "t_ort": {
+     "n": 126,
+     "ort": 0.1088,
+     "t": 0.47
+    },
+    "donem_ort": [
+     0.015,
+     0.195
+    ]
+   },
+   "Trend_evren - Evren_esit": {
+    "t_ort": {
+     "n": 126,
+     "ort": 0.1323,
+     "t": 0.32
+    },
+    "donem_ort": [
+     -0.298,
+     0.524
+    ]
+   },
+   "TB - XU030": {
+    "t_ort": {
+     "n": 126,
+     "ort": 0.8666,
+     "t": 1.44
+    },
+    "donem_ort": [
+     1.829,
+     -0.009
+    ]
+   }
+  }
+ },
+ "donemler": {
+  "2016": {
+   "ay": 60,
+   "olcu": {
+    "TB": {
+     "gun": 1242,
+     "toplam_pct": 313.95,
+     "yillik_pct": 33.41,
+     "yillik_vol_pct": 25.8,
+     "maks_dusus_pct": -38.36,
+     "cvar5_pct": -3.955,
+     "getiri_vol": 1.25,
+     "nakit_yillik_pct": 16.07,
+     "fark_nakit_puan": 17.34,
+     "hedef_puan_tuttu": false,
+     "hedef_nispi_tuttu": true,
+     "negatif_12ay_pay_pct": 28.6,
+     "nakitten_kotu_12ay_pay_pct": 34.7,
+     "en_kotu_12ay_pct": -29.11,
+     "negatif_ay_pay_pct": 36.7
+    },
+    "Evren_ayni_oran": {
+     "gun": 1242,
+     "toplam_pct": 246.89,
+     "yillik_pct": 28.71,
+     "yillik_vol_pct": 22.09,
+     "maks_dusus_pct": -33.56,
+     "cvar5_pct": -3.685,
+     "getiri_vol": 1.25,
+     "nakit_yillik_pct": 16.07,
+     "fark_nakit_puan": 12.64,
+     "hedef_puan_tuttu": false,
+     "hedef_nispi_tuttu": true,
+     "negatif_12ay_pay_pct": 22.4,
+     "nakitten_kotu_12ay_pay_pct": 34.7,
+     "en_kotu_12ay_pct": -17.96,
+     "negatif_ay_pay_pct": 36.7
+    },
+    "Nakit": {
+     "gun": 1242,
+     "toplam_pct": 108.55,
+     "yillik_pct": 16.08,
+     "yillik_vol_pct": 0.72,
+     "maks_dusus_pct": 0.0,
+     "cvar5_pct": 0.021,
+     "getiri_vol": 20.77,
+     "nakit_yillik_pct": 16.07,
+     "fark_nakit_puan": 0.01,
+     "hedef_puan_tuttu": false,
+     "hedef_nispi_tuttu": false,
+     "negatif_12ay_pay_pct": 0.0,
+     "nakitten_kotu_12ay_pay_pct": 0.0,
+     "en_kotu_12ay_pct": 9.88,
+     "negatif_ay_pay_pct": 0.0
+    },
+    "XU030": {
+     "gun": 1242,
+     "toplam_pct": 54.75,
+     "yillik_pct": 9.26,
+     "yillik_vol_pct": 22.45,
+     "maks_dusus_pct": -32.25,
+     "cvar5_pct": -3.379,
+     "getiri_vol": 0.51,
+     "nakit_yillik_pct": 16.07,
+     "fark_nakit_puan": -6.81,
+     "hedef_puan_tuttu": false,
+     "hedef_nispi_tuttu": false,
+     "negatif_12ay_pay_pct": 34.7,
+     "nakitten_kotu_12ay_pay_pct": 69.4,
+     "en_kotu_12ay_pct": -19.54,
+     "negatif_ay_pay_pct": 40.0
+    },
+    "P5_tam": {
+     "gun": 1242,
+     "toplam_pct": 416.08,
+     "yillik_pct": 39.51,
+     "yillik_vol_pct": 27.08,
+     "maks_dusus_pct": -36.97,
+     "cvar5_pct": -4.23,
+     "getiri_vol": 1.37,
+     "nakit_yillik_pct": 16.07,
+     "fark_nakit_puan": 23.44,
+     "hedef_puan_tuttu": true,
+     "hedef_nispi_tuttu": true,
+     "negatif_12ay_pay_pct": 24.5,
+     "nakitten_kotu_12ay_pay_pct": 30.6,
+     "en_kotu_12ay_pct": -27.3,
+     "negatif_ay_pay_pct": 36.7
+    },
+    "TB_tutmadan": {
+     "gun": 1242,
+     "toplam_pct": 295.68,
+     "yillik_pct": 32.19,
+     "yillik_vol_pct": 26.05,
+     "maks_dusus_pct": -38.63,
+     "cvar5_pct": -4.003,
+     "getiri_vol": 1.2,
+     "nakit_yillik_pct": 16.07,
+     "fark_nakit_puan": 16.12,
+     "hedef_puan_tuttu": false,
+     "hedef_nispi_tuttu": true,
+     "negatif_12ay_pay_pct": 26.5,
+     "nakitten_kotu_12ay_pay_pct": 32.7,
+     "en_kotu_12ay_pct": -27.04,
+     "negatif_ay_pay_pct": 35.0
+    },
+    "Trend_evren": {
+     "gun": 1242,
+     "toplam_pct": 214.65,
+     "yillik_pct": 26.18,
+     "yillik_vol_pct": 15.73,
+     "maks_dusus_pct": -28.82,
+     "cvar5_pct": -2.634,
+     "getiri_vol": 1.56,
+     "nakit_yillik_pct": 16.07,
+     "fark_nakit_puan": 10.11,
+     "hedef_puan_tuttu": false,
+     "hedef_nispi_tuttu": true,
+     "negatif_12ay_pay_pct": 0.0,
+     "nakitten_kotu_12ay_pay_pct": 34.7,
+     "en_kotu_12ay_pct": 2.32,
+     "negatif_ay_pay_pct": 33.3
+    },
+    "Evren_esit": {
+     "gun": 1242,
+     "toplam_pct": 241.9,
+     "yillik_pct": 28.33,
+     "yillik_vol_pct": 22.41,
+     "maks_dusus_pct": -33.56,
+     "cvar5_pct": -3.746,
+     "getiri_vol": 1.23,
+     "nakit_yillik_pct": 16.07,
+     "fark_nakit_puan": 12.26,
+     "hedef_puan_tuttu": false,
+     "hedef_nispi_tuttu": true,
+     "negatif_12ay_pay_pct": 22.4,
+     "nakitten_kotu_12ay_pay_pct": 34.7,
+     "en_kotu_12ay_pct": -19.14,
+     "negatif_ay_pay_pct": 36.7
+    }
+   },
+   "yillik_devir": {
+    "TB": 4.95,
+    "P5_tam": 5.31,
+    "TB_tutmadan": 7.82
+   },
+   "ort_hisse_orani_pct": 98.7,
+   "ort_tutma_ay": 5.3,
+   "en_uzun_tutma_ay": 22,
+   "trend_yukari_pay_pct": 62.9,
+   "fiyat_hatasi": "9/162"
+  },
+  "2021": {
+   "ay": 66,
+   "olcu": {
+    "TB": {
+     "gun": 1370,
+     "toplam_pct": 812.98,
+     "yillik_pct": 50.2,
+     "yillik_vol_pct": 29.83,
+     "maks_dusus_pct": -36.97,
+     "cvar5_pct": -4.24,
+     "getiri_vol": 1.51,
+     "nakit_yillik_pct": 36.7,
+     "fark_nakit_puan": 13.5,
+     "hedef_puan_tuttu": false,
+     "hedef_nispi_tuttu": true,
+     "negatif_12ay_pay_pct": 10.9,
+     "nakitten_kotu_12ay_pay_pct": 47.3,
+     "en_kotu_12ay_pct": -18.16,
+     "negatif_ay_pay_pct": 39.4
+    },
+    "Evren_ayni_oran": {
+     "gun": 1370,
+     "toplam_pct": 500.72,
+     "yillik_pct": 39.07,
+     "yillik_vol_pct": 27.75,
+     "maks_dusus_pct": -31.52,
+     "cvar5_pct": -4.116,
+     "getiri_vol": 1.33,
+     "nakit_yillik_pct": 36.7,
+     "fark_nakit_puan": 2.37,
+     "hedef_puan_tuttu": false,
+     "hedef_nispi_tuttu": false,
+     "negatif_12ay_pay_pct": 16.4,
+     "nakitten_kotu_12ay_pay_pct": 54.5,
+     "en_kotu_12ay_pct": -16.16,
+     "negatif_ay_pay_pct": 42.4
+    },
+    "Nakit": {
+     "gun": 1370,
+     "toplam_pct": 447.84,
+     "yillik_pct": 36.73,
+     "yillik_vol_pct": 1.65,
+     "maks_dusus_pct": 0.0,
+     "cvar5_pct": 0.024,
+     "getiri_vol": 18.93,
+     "nakit_yillik_pct": 36.7,
+     "fark_nakit_puan": 0.03,
+     "hedef_puan_tuttu": false,
+     "hedef_nispi_tuttu": false,
+     "negatif_12ay_pay_pct": 0.0,
+     "nakitten_kotu_12ay_pay_pct": 0.0,
+     "en_kotu_12ay_pct": 10.89,
+     "negatif_ay_pay_pct": 0.0
+    },
+    "XU030": {
+     "gun": 1370,
+     "toplam_pct": 897.44,
+     "yillik_pct": 52.66,
+     "yillik_vol_pct": 29.95,
+     "maks_dusus_pct": -22.63,
+     "cvar5_pct": -4.122,
+     "getiri_vol": 1.56,
+     "nakit_yillik_pct": 36.7,
+     "fark_nakit_puan": 15.96,
+     "hedef_puan_tuttu": false,
+     "hedef_nispi_tuttu": true,
+     "negatif_12ay_pay_pct": 5.5,
+     "nakitten_kotu_12ay_pay_pct": 50.9,
+     "en_kotu_12ay_pct": -12.88,
+     "negatif_ay_pay_pct": 33.3
+    },
+    "P5_tam": {
+     "gun": 1370,
+     "toplam_pct": 605.42,
+     "yillik_pct": 43.24,
+     "yillik_vol_pct": 31.07,
+     "maks_dusus_pct": -45.87,
+     "cvar5_pct": -4.4,
+     "getiri_vol": 1.31,
+     "nakit_yillik_pct": 36.7,
+     "fark_nakit_puan": 6.54,
+     "hedef_puan_tuttu": false,
+     "hedef_nispi_tuttu": false,
+     "negatif_12ay_pay_pct": 18.2,
+     "nakitten_kotu_12ay_pay_pct": 50.9,
+     "en_kotu_12ay_pct": -25.3,
+     "negatif_ay_pay_pct": 39.4
+    },
+    "TB_tutmadan": {
+     "gun": 1370,
+     "toplam_pct": 743.46,
+     "yillik_pct": 48.03,
+     "yillik_vol_pct": 29.84,
+     "maks_dusus_pct": -33.47,
+     "cvar5_pct": -4.294,
+     "getiri_vol": 1.46,
+     "nakit_yillik_pct": 36.7,
+     "fark_nakit_puan": 11.33,
+     "hedef_puan_tuttu": false,
+     "hedef_nispi_tuttu": true,
+     "negatif_12ay_pay_pct": 10.9,
+     "nakitten_kotu_12ay_pay_pct": 54.5,
+     "en_kotu_12ay_pct": -18.51,
+     "negatif_ay_pay_pct": 36.4
+    },
+    "Trend_evren": {
+     "gun": 1370,
+     "toplam_pct": 743.59,
+     "yillik_pct": 48.03,
+     "yillik_vol_pct": 20.45,
+     "maks_dusus_pct": -28.63,
+     "cvar5_pct": -3.17,
+     "getiri_vol": 2.02,
+     "nakit_yillik_pct": 36.7,
+     "fark_nakit_puan": 11.33,
+     "hedef_puan_tuttu": false,
+     "hedef_nispi_tuttu": true,
+     "negatif_12ay_pay_pct": 0.0,
+     "nakitten_kotu_12ay_pay_pct": 56.4,
+     "en_kotu_12ay_pct": 13.9,
+     "negatif_ay_pay_pct": 27.3
+    },
+    "Evren_esit": {
+     "gun": 1370,
+     "toplam_pct": 425.3,
+     "yillik_pct": 35.68,
+     "yillik_vol_pct": 28.26,
+     "maks_dusus_pct": -41.29,
+     "cvar5_pct": -4.161,
+     "getiri_vol": 1.22,
+     "nakit_yillik_pct": 36.7,
+     "fark_nakit_puan": -1.02,
+     "hedef_puan_tuttu": false,
+     "hedef_nispi_tuttu": false,
+     "negatif_12ay_pay_pct": 16.4,
+     "nakitten_kotu_12ay_pay_pct": 54.5,
+     "en_kotu_12ay_pct": -25.27,
+     "negatif_ay_pay_pct": 42.4
+    }
+   },
+   "yillik_devir": {
+    "TB": 5.29,
+    "P5_tam": 7.27,
+    "TB_tutmadan": 9.56
+   },
+   "ort_hisse_orani_pct": 97.7,
+   "ort_tutma_ay": 5.0,
+   "en_uzun_tutma_ay": 29,
+   "trend_yukari_pay_pct": 60.6,
+   "fiyat_hatasi": "3/215"
+  }
+ }
+}
