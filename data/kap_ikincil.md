@@ -1,8 +1,8 @@
 # KAP ikincil baslik takibi (ikincil - KAP'tan teyit edilmeli; tavsiye degildir)
 
-Uretim 2026-12-29 21:56 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 11.
+Uretim 2026-12-30 05:43 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 23.
 
-**Tazelik: TAZE** — en yeni baslik 2026-12-29T23:31 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
+**Tazelik: TAZE** — en yeni baslik 2026-12-30T08:34 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
 
 | Kaynak | robots | Sayfa | Baslik | En yeni | Tazelik |
 |---|---|---|---|---|---|
@@ -10,13 +10,14 @@ Uretim 2026-12-29 21:56 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni 
 | Google Haberler - KAP bildirimi | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
 | Google Haberler - KAP özel durum | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
 | CNN Türk Finans KAP haberleri | IZINLI | OK | 18 | - | TARIH_YOK |
-| Borsatek KAP haberleri | IZINLI | OK | 200 | 2026-12-29T23:31 | TAZE |
+| Borsatek KAP haberleri | IZINLI | OK | 205 | 2026-12-30T08:34 | TAZE |
 | Rota Borsa sirket haberleri | IZINLI | OK | 19 | 2026-12-29T22:41 | TAZE |
 
 Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP haberleri); json'da 'taze': false.
 
 | Izlenen | Onemli | Kodlar | Tarih | Kaynak | Baslik |
 |---|---|---|---|---|---|
+| EKGYO (takip seti) | ● | EKGYO | 2026-12-30T08:34 | Borsatek KAP haberleri | [Emlak Konut’un Turgutreis ihalesinde en yüksek teklif 3,68 milyar TL oldu](https://www.borsatek.com/ekgyo-bodrum-turgutreis-ihalesinde-teklifler/) |
 | PEKGY (fon krizi) | ● | PEKGY | 2026-12-29T22:41 | Rota Borsa sirket haberleri | [SPK Peker GYO’nun (PEKGY) başvurusuna onay verdi](https://rotaborsa.com/spk-peker-gyonun-pekgy-basvurusuna-onay-verdi-3/) |
 | PGSUS (aday IZLE) | ● | PGSUS | 2026-12-29T19:36 | Rota Borsa sirket haberleri | [Pegasus’tan (PGSUS) geri alım açıklaması](https://rotaborsa.com/pegasustan-pgsus-geri-alim-aciklamasi-7/) |
 | PGSUS (aday IZLE) | ● | PGSUS | 2026-12-29T19:31 | Borsatek KAP haberleri | [Pegasus Hava Taşımacılığı 29 Aralık’ta 25.000 TL nominal pay geri aldı](https://www.borsatek.com/pgsus-pay-geri-alim-29-aralik/) |
@@ -76,11 +77,10 @@ Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP habe
 | - | ● | DMRGD | 2026-12-28T23:30 | Borsatek KAP haberleri | [DMR Unlu Mamuller, Alta Gıda’yı 102 milyon TL’ye satın aldı](https://www.borsatek.com/dmrgd-alta-gida-devri/) |
 | - | ● | SANKO | 2026-12-28T22:08 | Borsatek KAP haberleri | [Sanko Pazarlama, pay geri alımında 2.519.387 adede ulaştı](https://www.borsatek.com/sanko-pay-geri-alim-28-aralik/) |
 | - | ● | MERKO | 2026-12-28T21:59 | Borsatek KAP haberleri | [Merko Gida, pay geri alım programı kapsamında 200 bin pay aldı](https://www.borsatek.com/merko-pay-geri-alim-28-aralik/) |
-| - | ● | SARAE | 2026-12-28T21:02 | Borsatek KAP haberleri | [Şa-ra Enerji gaz izoleli yüksek gerilim trafo merkezi yapım sözleşmesi imzaladı](https://www.borsatek.com/sarae-trafo-merkezi-sozlesmesi/) |
 
 ## Hak kullanimi gunleri (temettu, bedelsiz) - Yahoo, ikincil
 
-Uretim 2026-12-29T21:55 UTC; 112/112 hisse okundu (OK). Gecmiste KAP gunlerinin %96.4 kadarini yakaladi. Bedelli artirim cogu zaman gorunmez. O gun hissedeki dusus ve cikis alarmi 'fiyat duzeltmesi kaynakli olabilir' notuyla okunur.
+Uretim 2026-12-30T05:43 UTC; 112/112 hisse okundu (OK). Gecmiste KAP gunlerinin %96.4 kadarini yakaladi. Bedelli artirim cogu zaman gorunmez. O gun hissedeki dusus ve cikis alarmi 'fiyat duzeltmesi kaynakli olabilir' notuyla okunur.
 
 - Yaklasan: 2027-01-06 ENKAI (takip seti)
 - Son 7 gun: 2026-12-25 GWIND temettu 0.7407 TL/pay
