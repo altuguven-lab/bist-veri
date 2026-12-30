@@ -1,6 +1,6 @@
 # Kurum notları (birincil sayfa özeti; salt veri, tavsiye değildir)
 
-Üretim 2026-12-30T05:23 UTC. Kaynak: kurumların kendi sayfaları, GitHub Actions okuması (robots.txt'e uyulur). Yalnız sayfanın tarihi, kurumun kendi kısa özeti ve rakamlı kısa cümleler; not metni kopyalanmaz.
+Üretim 2026-12-30T09:52 UTC. Kaynak: kurumların kendi sayfaları, GitHub Actions okuması (robots.txt'e uyulur). Yalnız sayfanın tarihi, kurumun kendi kısa özeti ve rakamlı kısa cümleler; not metni kopyalanmaz.
 
 (son 7 günde makro ile ilgili birincil kurum notu yok)
 
