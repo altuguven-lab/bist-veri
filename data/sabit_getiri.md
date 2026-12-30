@@ -1,6 +1,6 @@
 # Sabit getiri karşılaştırması (stopaj sonrası; bilgi katmanı)
 
-Üretim 2026-12-29T20:49 UTC. Tam mükellef gerçek kişi varsayımı. Ölçüm ve sıralamadır; kişisel yatırım tavsiyesi değildir.
+Üretim 2026-12-30T13:20 UTC. Tam mükellef gerçek kişi varsayımı. Ölçüm ve sıralamadır; kişisel yatırım tavsiyesi değildir.
 Mevduat faizleri TCMB'nin haftalık yeni açılan hesap ortalamasıdır (✅ EVDS); bankadan bankaya ve tutara göre değişir.
 
 ⚠ Stopaj kuralı 'Devlet tahvili / hazine bonosu (TL), 22.12.2021-31.12.2026 arasi edinilen' 2026-12-31 tarihinde bitiyor; sonrası için Resmî Gazete'yi izle.
@@ -8,20 +8,20 @@ Mevduat faizleri TCMB'nin haftalık yeni açılan hesap ortalamasıdır (✅ EVD
 ⚠ Stopaj kuralı 'TL mevduat, 1 yildan uzun' 2026-12-31 tarihinde bitiyor; sonrası için Resmî Gazete'yi izle.
 ⚠ Stopaj kuralı 'TL mevduat, vadesiz ve 6 aya kadar' 2026-12-31 tarihinde bitiyor; sonrası için Resmî Gazete'yi izle.
 
-Kur senaryoları: anket: TL yılda %19.82 değer kaybı (PKA 12 ay USD/TRY (2026-12) / spot); vadeli: TL yılda %33.31 değer kaybı (VIOP 2026-12-28 likit vade 2027-03-31). Enflasyon beklentisi (PKA 12 ay): %24.11 (2026-12).
+Kur senaryoları: anket: TL yılda %19.81 değer kaybı (PKA 12 ay USD/TRY (2026-12) / spot); vadeli: TL yılda %33.34 değer kaybı (VIOP 2026-12-29 likit vade 2027-03-31). Enflasyon beklentisi (PKA 12 ay): %24.11 (2026-12).
 
 | Araç | Son veri | Brüt % | Stopaj % | Net yıllık % | TL (anket) % | TL reel (anket) % | USD (anket) % | TL (vadeli) % | TL reel (vadeli) % | USD (vadeli) % | Başabaş değer kaybı % | Fiyat türü |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| TL DİBS 2 yıl (gösterge) | 2026-12-29 | 38.02 | 0 (bitiş 2026-12-31; sonrası %10 → net %37.15) | 41.63 | 41.63 | 14.12 | 18.2 | 41.63 | 14.12 | 6.24 | - | gosterge |
-| TL DİBS 5 yıl (gösterge) | 2026-12-29 | 36.26 | 0 (bitiş 2026-12-31; sonrası %10 → net %35.3) | 39.55 | 39.55 | 12.44 | 16.47 | 39.55 | 12.44 | 4.68 | - | gosterge |
-| TL DİBS 10 yıl (gösterge) | 2026-12-29 | 34.64 | 0 (bitiş 2026-12-31; sonrası %10 → net %33.61) | 37.64 | 37.64 | 10.9 | 14.87 | 37.64 | 10.9 | 3.25 | - | gosterge |
-| TL mevduat 3 aya kadar | 18-12-2026 | 44.97 | 17.5 (bitiş 2026-12-31; sonrası belirsiz) | 42.59 | 42.59 | 14.89 | 19.0 | 42.59 | 14.89 | 6.96 | - | ortalama |
-| TL mevduat 1 yıla kadar | 18-12-2026 | 40.58 | 15 (bitiş 2026-12-31; sonrası belirsiz) | 34.49 | 34.49 | 8.36 | 12.24 | 34.49 | 8.36 | 0.89 | - | ortalama |
-| TL mevduat 1 yıldan uzun | 18-12-2026 | 41.0 | 10 (bitiş 2026-12-31; sonrası belirsiz) | 36.33 | 36.33 | 9.85 | 13.78 | 36.33 | 9.85 | 2.27 | - | ortalama |
-| Para piyasası fonu (TLREF − %1,5 ücret varsayımı) | 28-12-2026 | 38.991 | 17.5 | 35.87 | 35.87 | 9.48 | 13.4 | 35.87 | 9.48 | 1.92 | - | varsayim |
-| USD mevduat 3 aya kadar | 18-12-2026 | 2.9 | 25 | 2.19 | 22.44 | -1.34 | 2.19 | 36.23 | 9.77 | 2.19 | 39.53 | ortalama |
-| USD mevduat 1 yıldan uzun | 18-12-2026 | 2.89 | 25 | 2.17 | 22.42 | -1.36 | 2.17 | 36.2 | 9.74 | 2.17 | 39.56 | ortalama |
-| EUR mevduat 3 aya kadar | 18-12-2026 | 2.25 | 25 | 1.7 | 21.86 | -1.82 | 1.7 | 35.58 | 9.24 | 1.7 | 40.21 | ortalama |
+| TL DİBS 2 yıl (gösterge) | 2026-12-29 | 38.02 | 0 (bitiş 2026-12-31; sonrası %10 → net %37.15) | 41.63 | 41.63 | 14.12 | 18.21 | 41.63 | 14.12 | 6.22 | - | gosterge |
+| TL DİBS 5 yıl (gösterge) | 2026-12-29 | 36.26 | 0 (bitiş 2026-12-31; sonrası %10 → net %35.3) | 39.55 | 39.55 | 12.44 | 16.48 | 39.55 | 12.44 | 4.66 | - | gosterge |
+| TL DİBS 10 yıl (gösterge) | 2026-12-29 | 34.64 | 0 (bitiş 2026-12-31; sonrası %10 → net %33.61) | 37.64 | 37.64 | 10.9 | 14.88 | 37.64 | 10.9 | 3.22 | - | gosterge |
+| TL mevduat 3 aya kadar | 18-12-2026 | 44.97 | 17.5 (bitiş 2026-12-31; sonrası belirsiz) | 42.59 | 42.59 | 14.89 | 19.01 | 42.59 | 14.89 | 6.94 | - | ortalama |
+| TL mevduat 1 yıla kadar | 18-12-2026 | 40.58 | 15 (bitiş 2026-12-31; sonrası belirsiz) | 34.49 | 34.49 | 8.36 | 12.25 | 34.49 | 8.36 | 0.86 | - | ortalama |
+| TL mevduat 1 yıldan uzun | 18-12-2026 | 41.0 | 10 (bitiş 2026-12-31; sonrası belirsiz) | 36.33 | 36.33 | 9.85 | 13.79 | 36.33 | 9.85 | 2.24 | - | ortalama |
+| Para piyasası fonu (TLREF − %1,5 ücret varsayımı) | 29-12-2026 | 38.9909 | 17.5 | 35.87 | 35.87 | 9.48 | 13.4 | 35.87 | 9.48 | 1.9 | - | varsayim |
+| USD mevduat 3 aya kadar | 18-12-2026 | 2.9 | 25 | 2.19 | 22.43 | -1.35 | 2.19 | 36.26 | 9.79 | 2.19 | 39.53 | ortalama |
+| USD mevduat 1 yıldan uzun | 18-12-2026 | 2.89 | 25 | 2.17 | 22.41 | -1.37 | 2.17 | 36.23 | 9.77 | 2.17 | 39.56 | ortalama |
+| EUR mevduat 3 aya kadar | 18-12-2026 | 2.25 | 25 | 1.7 | 21.85 | -1.82 | 1.7 | 35.61 | 9.26 | 1.7 | 40.21 | ortalama |
 
 Sıralama (TL nominal net, senaryoya göre): anket: TL mevduat 3 aya kadar > TL DİBS 2 yıl (gösterge) > TL DİBS 5 yıl (gösterge) > TL DİBS 10 yıl (gösterge) · vadeli: TL mevduat 3 aya kadar > TL DİBS 2 yıl (gösterge) > TL DİBS 5 yıl (gösterge) > TL DİBS 10 yıl (gösterge)
 
