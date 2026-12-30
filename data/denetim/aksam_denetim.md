@@ -1,4 +1,4 @@
-# Akşam denetimi — 2026-12-29 (üretim 2026-12-30 01:28 TR)
+# Akşam denetimi — 2026-12-29 (üretim 2026-12-30 15:03 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
@@ -30,7 +30,11 @@ Bilgi: schedule / workflow_run çalışmaları: Aday tablosu (schedule) 1, Aksam
 - Erişilemeyen: arastirma/haber: ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi
 - Erişilemeyen: arastirma/kurum_yayin_sayfalari: BOS
 - Erişilemeyen: arastirma/kuresel_gorunum: ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi
-- Hedef/fiyat oranı tuhaf: SAHOL Tacirler Yatırım 2026-12-22 (oran 2.3)
-- Hedef/fiyat oranı tuhaf: ASTOR Tacirler Yatırım 2026-12-22 (oran 2.26)
+- Hedef/fiyat oranı tuhaf: MAVI Yatırım Finansman 2026-12-30 (oran 2.27)
+- Hedef/fiyat oranı tuhaf: MGROS Yatırım Finansman 2026-12-30 (oran 2.35)
+- Hedef/fiyat oranı tuhaf: OZKGY Yatırım Finansman 2026-12-30 (oran 2.24)
+- Hedef/fiyat oranı tuhaf: ARCLK Yatırım Finansman 2026-12-30 (oran 2.31)
+- Hedef/fiyat oranı tuhaf: YATAS Yatırım Finansman 2026-12-30 (oran 2.27)
+- Hedef/fiyat oranı tuhaf: TRCAS Yatırım Finansman 2026-12-30 (oran 2.63)
 
 Gözlem amaçlıdır, tavsiye değildir.
