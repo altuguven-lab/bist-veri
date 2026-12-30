@@ -1,6 +1,6 @@
 # Aday tablosu - bilgi katmani: son 5 gun KAP / Resmi Gazete (olcume girmez; tavsiye degildir)
 
-Uretim 2026-12-30T17:37 UTC | aday gunu 2026-12-30 | pencere 2026-12-26 → bugun | KAP listesi son kayit -
+Uretim 2026-12-30T22:53 UTC | aday gunu 2026-12-30 | pencere 2026-12-27 → bugun | KAP listesi son kayit -
 
 KANIT YOK: aday listesi dogrulanmadi. Bu katman yalniz 'bu hisseyle ilgili bilinmesi gereken bir gelisme var mi' kontrolu icindir.
 
@@ -17,7 +17,8 @@ KANIT YOK: aday listesi dogrulanmadi. Bu katman yalniz 'bu hisseyle ilgili bilin
 - 2026-12-28 · RG (Banka): [T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri](http://www.resmigazete.gov.tr/main.aspx?home=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228.htm&main=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228-5.htm) (✅ Resmi Gazete (baslik) · sektor eslesmesi kaba ◐)
 - 2026-12-27 · RG (Banka): [T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri](http://www.resmigazete.gov.tr/main.aspx?home=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261227.htm&main=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261227-5.htm) (✅ Resmi Gazete (baslik) · sektor eslesmesi kaba ◐)
 
-## ASELS (IZLE, Teknoloji (alt sektor yok)) — 3 kayit
+## ASELS (IZLE, Teknoloji (alt sektor yok)) — 4 kayit
+- 2026-12-30T22:07 · [Aselsan (ASELS) hisselerinde Global Menkul üzerinden yüklü alım](https://rotaborsa.com/aselsan-asels-hisselerinde-global-menkul-uzerinden-yuklu-alim/) (◐ ikincil (KAP'tan teyit edilmeli))
 - 2026-12-30T09:26 · [Aselsan (ASELS) hisselerinde 3 kurum üzerinden yüklü alım](https://rotaborsa.com/aselsan-asels-hisselerinde-3-kurum-uzerinden-yuklu-alim-8/) (◐ ikincil (KAP'tan teyit edilmeli))
 - 2026-12-30T09:05 · [Aselsan (ASELS) yeni sözleşmeyi duyurdu](https://rotaborsa.com/aselsan-asels-yeni-sozlesmeyi-duyurdu-11/) (◐ ikincil (KAP'tan teyit edilmeli))
 - 2026-12-30T09:01 · [Aselsan, 274,39 milyon dolarlık güdümlü mühimmat sözleşmesi imzaladı](https://www.borsatek.com/asels-gudumlu-muhimmat-sozlesmesi/) (◐ ikincil (KAP'tan teyit edilmeli))

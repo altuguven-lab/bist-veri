@@ -3,7 +3,7 @@
 KANIT YOK: aday listesi dogrulanmadi. Kart, karar aninda bilinenleri ve islemin gercekte nasil gerceklesebilecegini gosterir; alim-satim onerisi degildir. Kayma ve tez iptal kurali VARSAYIMDIR (gozlenmedi/olculmedi).
 
 ## 2026-12-30 · TOASO (F+T; skor 2)
-- Karar: kesim 2026-12-30 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit - UTC) · veri kesimi 2026-12-30
+- Karar: kesim 2026-12-30 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit 2026-12-30T17:37 UTC) · veri kesimi 2026-12-30
 - RS20 22.48 (evrende 3/100) · sektor Metal Esya Makina medyani -7.32 → fark 29.8
 - Likidite 20g ort. 1111.4 mn TL (yuksek) · gun ici aralik medyani %3.58 · kayma varsayimi tek yon %0.05
 - Karar fiyati (d kapanis) 302.5 · tez iptal seviyesi 241.7 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
@@ -11,7 +11,7 @@ KANIT YOK: aday listesi dogrulanmadi. Kart, karar aninda bilinenleri ve islemin 
 - Masa: d+1 acilis seansi (09:40-10:00 TR emir toplama) · durum d+1 verisi bekleniyor
 
 ## 2026-12-30 · ISCTR (F+A; skor 2)
-- Karar: kesim 2026-12-30 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit - UTC) · veri kesimi 2026-12-30
+- Karar: kesim 2026-12-30 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit 2026-12-30T17:37 UTC) · veri kesimi 2026-12-30
 - RS20 14.88 (evrende 7/100) · sektor Banka medyani -0.23 → fark 15.11
 - Likidite 20g ort. 7111.2 mn TL (yuksek) · gun ici aralik medyani %2.55 · kayma varsayimi tek yon %0.05
 - Karar fiyati (d kapanis) 13.77 · tez iptal seviyesi 11.01 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
@@ -19,7 +19,7 @@ KANIT YOK: aday listesi dogrulanmadi. Kart, karar aninda bilinenleri ve islemin 
 - Masa: d+1 acilis seansi (09:40-10:00 TR emir toplama) · durum d+1 verisi bekleniyor
 
 ## 2026-12-30 · DOHOL (F+T; skor 2)
-- Karar: kesim 2026-12-30 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit - UTC) · veri kesimi 2026-12-30
+- Karar: kesim 2026-12-30 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit 2026-12-30T17:37 UTC) · veri kesimi 2026-12-30
 - RS20 25.12 (evrende 2/100) · sektor Holding ve Yatirim medyani -2.31 → fark 27.43
 - Likidite 20g ort. 356.7 mn TL (orta) · gun ici aralik medyani %2.84 · kayma varsayimi tek yon %0.1
 - Karar fiyati (d kapanis) 19.24 · tez iptal seviyesi 14.34 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
