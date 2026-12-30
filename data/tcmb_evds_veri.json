@@ -1,5 +1,5 @@
 {
-  "cekim_zamani_utc": "2026-12-30T07:01:20.211255+00:00",
+  "cekim_zamani_utc": "2026-12-30T13:20:52.805763+00:00",
   "kaynak": "TCMB EVDS - resmi Merkez Bankasi veri sistemi",
   "baslangic_tarihi": "2026-11-30",
   "bitis_tarihi_sorgu": "2999-01-01",
@@ -222,6 +222,13 @@
       "UNIXTIME": {
         "$numberLong": "1798578000"
       }
+    },
+    {
+      "Tarih": "31-12-2026",
+      "TP_DK_USD_A_YTL": "51.60800000",
+      "UNIXTIME": {
+        "$numberLong": "1798664400"
+      }
     }
   ],
   "politika_faiz_seri_kodu": "TP.BISPOLFAIZ.TUR",
@@ -429,6 +436,13 @@
       "USD_satis": 51.6761,
       "EUR_alis": 55.0504,
       "EUR_satis": 55.1496
+    },
+    {
+      "Tarih": "31-12-2026",
+      "USD_alis": 51.608,
+      "USD_satis": 51.701,
+      "EUR_alis": 54.7771,
+      "EUR_satis": 54.8758
     }
   ],
   "doviz_not": "TCMB gosterge (doviz) kurlari, alis ve satis ayri. 'Tarih' EVDS kayit tarihidir; brifingde hangi serinin (alis/satis) verildigi yazilmalidir.",
@@ -648,6 +662,13 @@
       "TP_DK_USD_A_YTL": "51.58310000",
       "UNIXTIME": {
         "$numberLong": "1798578000"
+      }
+    },
+    {
+      "Tarih": "31-12-2026",
+      "TP_DK_USD_A_YTL": "51.60800000",
+      "UNIXTIME": {
+        "$numberLong": "1798664400"
       }
     }
   ]
