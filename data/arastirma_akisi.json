@@ -1,13 +1,13 @@
 {
- "uretim_utc": "2026-12-30T17:20:54.633791+00:00",
+ "uretim_utc": "2026-12-30T21:45:27.189077+00:00",
  "kaynak_durumu": {
   "is_yatirim_rss": {
    "durum": "OK",
    "adet": 10
   },
   "hedeffiyat": {
-   "durum": "ERISILEMEDI",
-   "hata": "ROBOTS hedeffiyat.com.tr OKUNAMADI: URLError: <urlopen error _ssl.c:1001: The handshake operation timed out> - istek atilmadi"
+   "durum": "OK",
+   "adet": 30
   },
   "haber": {
    "durum": "ERISILEMEDI",
@@ -24,11 +24,11 @@
  },
  "robots": {
   "arastirma.isyatirim.com.tr": "IZINLI: robots.txt izin veriyor",
-  "hedeffiyat.com.tr": "OKUNAMADI: URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>",
+  "hedeffiyat.com.tr": "IZINLI: robots.txt izin veriyor",
   "news.google.com": "YASAK: robots.txt bu yolu yasakliyor",
   "think.ing.com": "IZINLI: robots.txt izin veriyor"
  },
- "yeni_kayit": 1,
+ "yeni_kayit": 0,
  "kayitlar_7gun": [
   {
    "kaynak": "İş Yatırım RSS",
