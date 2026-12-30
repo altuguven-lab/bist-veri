@@ -168,10 +168,15 @@ def hukum(A, B, p):
 
 
 def nakit_serisi(idx, fon):
-    """fon: {(yil, ay): yillik %}. Bir ONCEKI ayin son degeri kullanilir (ileriye bakmaz). Eksik ay -> hata."""
+    """fon: {(yil, ay): yillik %}. Bir ONCEKI ayin son degeri kullanilir (ileriye bakmaz). Eksik ay -> KeyError.
+    30.12 (paket213): donem A'dan onceki gunler (RSI isinmasi) olcume girmez; 0 yazilir. Ilk calisma 2015-05 faizini arayip
+    sonuc uretmeden durmustu; kural ve olcut degismedi."""
     gun = np.append(np.diff(idx.values).astype("timedelta64[D]").astype(int), 1)
     out = []
     for t, g in zip(idx, gun):
+        if t < pd.Timestamp(DONEM["A"][0]):
+            out.append(0.0)
+            continue
         o = (t.year, t.month - 1) if t.month > 1 else (t.year - 1, 12)
         out.append(fon[o] / 100 * g / 365)
     return np.array(out)
@@ -243,7 +248,12 @@ def main():
     if kaps < KAPSAMA:
         print(f"::error::fiyat kapsamasi %{kaps * 100:.1f} < %{KAPSAMA * 100:.0f}; olcum YAPILMADI, hak harcanmadi")
         return 1
-    s, I = hesapla(O, H, C, uye, nakit_serisi(C.index, fon))
+    try:
+        nakit = nakit_serisi(C.index, fon)
+    except KeyError as e:
+        print(f"::error::fonlama serisinde eksik ay {e}; olcum YAPILMADI, hak harcanmadi")
+        return 1
+    s, I = hesapla(O, H, C, uye, nakit)
     s = {"uretim_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M"),
          "on_kayit_sha256": hashlib.sha256(open(ON_KAYIT, "rb").read()).hexdigest(), "donem": DONEM, "fiyat_kapsama_pct": round(kaps * 100, 1),
          "fiyatsiz_kod": sorted(kodlar - set(C.columns)), **s}

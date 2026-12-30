@@ -121,7 +121,7 @@ def test_bastan_sona_ve_bir_kez(tmp_path, monkeypatch):
     O["AKBNK"] = O["AKBNK"].where(O.index < "2020-01-01")                       # listeden cikan hisse
     H["AKBNK"], C["AKBNK"] = H["AKBNK"].where(H.index < "2020-01-01"), C["AKBNK"].where(C.index < "2020-01-01")
     monkeypatch.setattr(d, "ohlc", lambda *a, **k: (O, H, C))
-    monkeypatch.setattr(geriye_p3, "fonlama_aylik", lambda bas: {(y, m): 15.0 for y in range(2015, 2027) for m in range(1, 13)})
+    monkeypatch.setattr(geriye_p3, "fonlama_aylik", lambda bas: {(y, m): 15.0 for y in range(2015, 2027) for m in range(1, 13) if (y, m) >= (bas.year, bas.month)})
     monkeypatch.setattr(d.plasebo_p, "__defaults__", (10, 212))
     monkeypatch.chdir(tmp_path)
     for y in (d.ON_KAYIT, d.UYELIK):
