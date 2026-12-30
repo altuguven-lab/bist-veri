@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-30 11:46
+# Kurum taramasi - 2026-12-30 13:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -7,7 +7,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | Kaynak | Durum | En son kayit | Son 7 gun |
 |---|---|---|---|
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-29 | 1 |
-| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-29 | 9 |
+| [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-30 | 10 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **ERISILEMEDI** | - | 0 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-29 | 4 |
 | KAP arsivi | **BAYAT_YA_DA_YOK** | - | 0 kurum bildirimi |
@@ -19,6 +19,9 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## takasbank (son 7 gun)
 
+- 2026-12-30 [2027 Yılında Pay Piyasası, Borçlanma Araçları Piyasası, BİAŞ Para Piyasası, SWAP Piyasası, Vadeli...](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2195-802521c9-2f2c-4931-aa5a-1fd12d05385d.pdf)
+  - PDF konu: 2027 Yılında Pay Piyasası, Borçlanma Araçları Piyasası, BİAŞ Para Piyasası, SWAP Piyasası, Vadeli İşlem ve Opsiyon Piyasası ve Tezgah Üstü Türev Araçlar Piyasası Temerrüt İşlemlerinde Uygulanacak Asgari Temerrüt Faizi Hk
+  - PDF yururluk: Aşağıdaki tabloda yer alan sınırlar 1 Ocak 2027 tarihinden itibaren uygulanmaya başlanacaktır.
 - 2026-12-29 [2027 Yılı Çek Takas Sistemi Ücret Tarifesi Değişiklikleri Hk.](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2194-e6551aa1-5973-45fb-8a0a-86e7937f084f.pdf)
   - PDF konu: 2027 Yılı Çek Takas Sistemi Ücret Tarifesi Değişiklikleri Hk.
   - PDF yururluk: 01/01/2027 tarihinden itibaren geçerli olacak şekilde güncellenen Çek Takas Sistemi Ücret Tarifesi ekte tarafınıza gönderilmektedir.
