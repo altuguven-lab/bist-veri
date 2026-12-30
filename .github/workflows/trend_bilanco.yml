@@ -1,0 +1,44 @@
+# TREND + BILANCO, TREND BOZULANA KADAR TUT (30.12.2026, paket214) - yalniz elle, BIR KEZ. ON_KAYIT_TREND_BILANCO.md ONAYLANDI degilse calismaz.
+name: Trend Bilanco
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: trend-bilanco
+  cancel-in-progress: false
+jobs:
+  olc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install yfinance==0.2.66 pandas numpy PyYAML==6.0.2
+      - name: Nokta-zaman uyelerin mali tablolari (data/temel_genis; commit EDILMEZ)
+        run: |
+          python - <<'PY'
+          import json
+          u = json.load(open("data/endeks_uyelik/donemsel.json", encoding="utf-8"))["uyelik"]
+          tum = {s for v in u.values() for e in ("XU100", "XU030") for s in v.get(e, [])}
+          tum |= {l.split("#")[0].strip().upper() for l in open("config/bist100_uyeler.txt", encoding="utf-8") if l.split("#")[0].strip()}
+          open("/tmp/semboller.txt", "w").write("\n".join(sorted(tum)) + "\n")
+          print(len(tum), "sembol")
+          PY
+          EVREN=LISTE SEMBOL_DOSYA=/tmp/semboller.txt KESIF=0 BASLANGIC_YIL=2012 TUM_KALEM=1 TEMEL_CIKTI=data/temel_genis \
+            python temel_veri_topla.py | tail -3 || true
+          ls data/temel_genis | wc -l
+      - name: Olc
+        env:
+          TCMB_EVDS_API_KEY: ${{ secrets.TCMB_EVDS_API_KEY }}
+          TEMEL_DIZIN: data/temel_genis
+          PLASEBO_N: "1000"
+        run: python trend_bilanco.py
+      - name: Yayinla
+        env:
+          YAYIN_AD: trend-bilanco-bot
+        run: bash yayinla.sh "Trend bilanco $(date -u +%Y-%m-%dT%H:%M:%SZ) [skip ci]" data/trend_bilanco/sonuc.json data/trend_bilanco/sonuc.md data/trend_bilanco/nav.csv data/trend_bilanco/secimler.json data/trend_bilanco/deneme_kaydi.json
