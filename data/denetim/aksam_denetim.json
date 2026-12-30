@@ -1,9 +1,9 @@
 {
- "uretim_utc": "2026-12-30T16:57:26.993937+00:00",
- "uretim_tr": "2026-12-30 19:57",
+ "uretim_utc": "2026-12-30T22:33:02.281549+00:00",
+ "uretim_tr": "2026-12-31 01:33",
  "denetlenen_gun": "2026-12-30",
  "not": "Yalniz okur. Salt veri, tavsiye degildir.",
- "calisma_sayisi": 168,
+ "calisma_sayisi": 189,
  "cf_slotlari": [
   {
    "slot_utc": "05:00",
@@ -553,8 +553,8 @@
     "Aksam Denetimi"
    ],
    "baslangic_tr": "19:57",
-   "sonuc": "in_progress",
-   "durum": "CALISIYOR",
+   "sonuc": "success",
+   "durum": "OK",
    "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/52796939577"
   },
   {
@@ -564,7 +564,10 @@
    "workflow": [
     "H5 Alarm Filtresi"
    ],
-   "durum": "BEKLIYOR"
+   "baslangic_tr": "20:11",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/52799501395"
   },
   {
    "slot_utc": "17:30",
@@ -573,7 +576,10 @@
    "workflow": [
     "Konsensus Topla"
    ],
-   "durum": "BEKLIYOR"
+   "baslangic_tr": "20:31",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/52803054148"
   },
   {
    "slot_utc": "17:36",
@@ -582,13 +588,14 @@
    "workflow": [
     "Aday tablosu"
    ],
-   "durum": "BEKLIYOR"
+   "baslangic_tr": "20:37",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/52804125170"
   }
  ],
  "cf_ozet": {
-  "BEKLIYOR": 3,
-  "CALISIYOR": 1,
-  "OK": 45
+  "OK": 49
  },
  "basarisiz": [
   {
@@ -603,7 +610,7 @@
   "Aday tablosu (schedule)": 1,
   "Aksam Denetimi (schedule)": 2,
   "Alarm Karnesi (schedule)": 1,
-  "Arastirma Akisi (schedule)": 2,
+  "Arastirma Akisi (schedule)": 3,
   "Açığa Satış Topla (schedule)": 2,
   "BIST Resmi Veri (schedule)": 1,
   "BIST Veri Guncelleme (schedule)": 1,
@@ -614,19 +621,20 @@
   "H16 Alarm Rejim (schedule)": 1,
   "H5 Alarm Filtresi (schedule)": 1,
   "H6 Golge Izleme (schedule)": 1,
-  "Haber Akisi Guncelle (schedule)": 3,
+  "Haber Akisi Guncelle (schedule)": 4,
   "IP8 gunluk sinyal arsivi (schedule)": 1,
   "KAP Bildirim Guncelle (schedule)": 1,
   "KAP Finansal Rapor Tarihleri (schedule)": 2,
   "KAP PDF Ozet (schedule)": 1,
-  "KAP ikincil (schedule)": 2,
+  "KAP ikincil (schedule)": 3,
   "Konsensus Topla (schedule)": 1,
   "Kopru Nabiz (schedule)": 1,
   "Kopru Sessizlik Izleyici (schedule)": 3,
   "Kopru oz testi (schedule)": 1,
-  "Kuresel Gosterge (schedule)": 2,
+  "Kuresel Gosterge (schedule)": 3,
   "Kurum Taramasi (schedule)": 3,
-  "Makro Guncel Durum (workflow_run)": 3,
+  "Makro Akim Reel (schedule)": 1,
+  "Makro Guncel Durum (workflow_run)": 4,
   "Paket83 Olcum (schedule)": 1,
   "Paket83 Olcum (workflow_run)": 2,
   "Risk ve Saglik Paketi (schedule)": 1,
@@ -635,12 +643,12 @@
   "Seans Kapanisi Paketi (schedule)": 1,
   "Senaryo Esik Kontrolu (schedule)": 1,
   "TCMB EVDS Veri (schedule)": 1,
-  "TCMB EVDS Veri (workflow_run)": 1,
-  "TCMB Yayin Takibi (schedule)": 2,
-  "TV Arsiv Birlestir (schedule)": 1,
+  "TCMB EVDS Veri (workflow_run)": 2,
+  "TCMB Yayin Takibi (schedule)": 4,
+  "TV Arsiv Birlestir (schedule)": 2,
   "VIOP Hisse Vadeli Özet (schedule)": 2,
   "Veri Arsivi Gunluk (schedule)": 1,
-  "Veri Arsivi Haber (schedule)": 5,
+  "Veri Arsivi Haber (schedule)": 7,
   "Yabanci Oran Arsiv (schedule)": 1,
   "Yakalama orani (schedule)": 1,
   "Yatirilabilir referans (schedule)": 1
@@ -650,7 +658,7 @@
   "cloudflare_tv_sinyal": 36,
   "cloudflare_kayit": 224,
   "piyasa_gunluk_cf": 1,
-  "toplam_commit": 229
+  "toplam_commit": 250
  },
  "gunluk_ozet_kapsama": {
   "durum": "TAM",
@@ -711,7 +719,7 @@
     "dosya": "data/kap_pdf_ozet.json",
     "ad": "KAP PDF ozetleri",
     "uretim_tr": "2026-12-17 12:57",
-    "yas_saat": 319.0,
+    "yas_saat": 324.6,
     "izin_saat": 122,
     "durum": "BAYAT"
    },
@@ -719,7 +727,7 @@
     "dosya": "data/takvim.json",
     "ad": "Takvim (takvim.json)",
     "uretim_tr": "2026-12-21 00:00",
-    "yas_saat": 236.0,
+    "yas_saat": 241.6,
     "izin_saat": 216,
     "durum": "BAYAT"
    }
@@ -733,6 +741,10 @@
    {
     "kaynak": "kurum_taramasi/kontrol_edilemeyen",
     "neden": "takvim: 2026-12-31 Stopaj kurallarinin bitisi (Resmi Gazete karari bekleniyor) - birincil kaynakla teyit edilmedi"
+   },
+   {
+    "kaynak": "kurum_taramasi/kontrol_edilemeyen",
+    "neden": "takvim: 2027-01-01 Pay Senedi Repo Pazari'nda yalniz BIST 30 paylari - birincil kaynakla teyit edilmedi"
    },
    {
     "kaynak": "kurum_taramasi/kontrol_edilemeyen",
