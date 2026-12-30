@@ -1,20 +1,20 @@
 {
- "uretim_utc": "2026-12-29T22:48",
- "gun_sayisi": 44,
+ "uretim_utc": "2026-12-30T17:37",
+ "gun_sayisi": 45,
  "pine_evreni_boyu": 32,
  "esik_pct": 3.0,
  "ozet": {
-  "bosluk": 112,
-  "yukari": 69,
-  "asagi": 43,
+  "bosluk": 114,
+  "yukari": 70,
+  "asagi": 44,
   "yukari_pine_evreninde": 13,
-  "yukari_pine_disinda": 56,
+  "yukari_pine_disinda": 57,
   "yukari_evrende_ayni_gun_giris_alarmi": 0,
   "yukari_evrende_1030_oncesi_alarm": 0,
   "yukari_onceki_gun_arastir": 1,
   "yukari_onceki_gun_izle": 0,
-  "yukari_ort_bosluk": 5.08,
-  "yukari_ort_gun_ici": -1.25
+  "yukari_ort_bosluk": 5.07,
+  "yukari_ort_gun_ici": -1.2
  },
  "gunluk": [
   {
@@ -236,6 +236,11 @@
    "gun": "2026-12-29",
    "bosluk_sayisi": 0,
    "alarm_kaydi": 218
+  },
+  {
+   "gun": "2026-12-30",
+   "bosluk_sayisi": 2,
+   "alarm_kaydi": 224
   }
  ],
  "satirlar": [
@@ -1465,6 +1470,28 @@
    "kod": "KCAER",
    "bosluk_pct": 4.15,
    "gun_ici_pct": -1.95,
+   "pine_evreni": false,
+   "ilk_giris_alarmi": null,
+   "alarm_1030_oncesi": false,
+   "onceki_gun_aday_durumu": "ELENDI",
+   "olasi_sermaye_islemi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "kod": "ALTNY",
+   "bosluk_pct": 4.21,
+   "gun_ici_pct": 1.87,
+   "pine_evreni": false,
+   "ilk_giris_alarmi": null,
+   "alarm_1030_oncesi": false,
+   "onceki_gun_aday_durumu": "ELENDI",
+   "olasi_sermaye_islemi": false
+  },
+  {
+   "gun": "2026-12-30",
+   "kod": "TABGD",
+   "bosluk_pct": -3.2,
+   "gun_ici_pct": -2.69,
    "pine_evreni": false,
    "ilk_giris_alarmi": null,
    "alarm_1030_oncesi": false,

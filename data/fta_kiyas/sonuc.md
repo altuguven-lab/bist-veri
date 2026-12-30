@@ -1,10 +1,10 @@
 # F+T ve F+T+A sepet karsilastirmasi (bilgi; tavsiye degildir)
 
-Uretim 2026-12-29T22:48 UTC | olculen gun 2/60 | ort. fark (FTA - FT) 2.295 puan | NW t None | plasebo p None | **BEKLIYOR**
+Uretim 2026-12-30T17:37 UTC | olculen gun 2/60 | ort. fark (FTA - FT) 2.295 puan | NW t None | plasebo p None | **BEKLIYOR**
 
 Kural surumu: ON_KAYIT_FTA + EK1 (18.12.2026, paket182). On kayit 2026-12-17, EK1 2026-12-18. Baslangic (aday tablosu on kaydi onayi): 2026-12-11; FTA onayindan once olculen gun: 2.
 
-Gun sayaci: FTA yok 6, FT yok 0, gec yayin 0, T+10 bekleyen 4, fiyat eksik (iki kol birlikte dislandi) 0.
+Gun sayaci: FTA yok 7, FT yok 0, gec yayin 0, T+10 bekleyen 4, fiyat eksik (iki kol birlikte dislandi) 0.
 
 Ayni gun, ayni aday sayisi (k = en fazla 3), RS20 sirasi (esitlikte kod); d+1 acilis -> d+10 kapanis, maliyet %0,25. Plasebo: yalniz A etiketi yeniden dagitilir, secim kurali ayni (EK1).
 Az gunle sonuc cok oynaktir; hukum yalniz ilk 60 olculen gunde bir kez verilir.
