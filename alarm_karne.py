@@ -409,6 +409,53 @@ def kirilim(olaylar, alan):
     return out
 
 
+SKOR_BANT = (0, 20, 30, 40, 50, 60, 70, 101)
+
+
+def skor_kalibrasyonu(olaylar):
+    """31.12 (paket216): skor yukseldikce sonraki getiri artiyor mu? Hisse-gun basina ILK giris alarmi; XU100'e gore BRUT getiri.
+    Bantlar sabittir, sonuca gore degistirilmez. Betimleyicidir: hukum vermez, esik secmek icin kullanilmaz."""
+    from h_testleri import newey_west
+    ilk, skorsuz = {}, 0
+    for o in sorted((o for o in olaylar if o["sinyal"] in GIRIS_TURLERI), key=lambda o: str(o.get("zaman_utc"))):
+        try:
+            s = float(o.get("skor"))
+        except (TypeError, ValueError):
+            s = float("nan")
+        if not math.isfinite(s):
+            skorsuz += 1
+            continue
+        ilk.setdefault((o["sembol"], o["taban_gun"]), {**o, "skor": s})
+    L, bant, iliski = list(ilk.values()), {}, {}
+    for a, b in zip(SKOR_BANT, SKOR_BANT[1:]):
+        g = [o for o in L if a <= o["skor"] < b]
+        r = {"olay": len(g), "gun": len({o["taban_gun"] for o in g})}
+        for h in (5, 10):
+            v = [o[f"rel_T{h}"] for o in g if o.get(f"rel_T{h}") is not None]
+            r[f"T{h}"] = {"n": len(v)} if not v else {"n": len(v), "ort": round(sum(v) / len(v), 2), "medyan": round(statistics.median(v), 2),
+                                                     "isabet_pct": round(100 * sum(x > 0 for x in v) / len(v))}
+        bant[f"{a}-{b}" if b <= 100 else f"{a}+"] = r
+    for h in (5, 10):
+        gunluk = []
+        for gun in sorted({o["taban_gun"] for o in L}):
+            v = [(o["skor"], o[f"rel_T{h}"]) for o in L if o["taban_gun"] == gun and o.get(f"rel_T{h}") is not None]
+            if len(v) >= 5:
+                k = pd.DataFrame(v).rank().corr().iat[0, 1]                 # Spearman (scipy gerektirmez)
+                if k == k:
+                    gunluk.append(k)
+        iliski[f"T{h}"] = {"gun": len(gunluk), **(newey_west(gunluk, h) or {})}
+    return {"olay": len(L), "skorsuz_alarm": skorsuz, "bant": bant, "gunluk_sira_iliskisi": iliski}
+
+
+def skor_guvenli(olaylar):
+    """Bilgi tablosundaki bir hata karneyi ve H14 resmi kaydini durdurmasin."""
+    try:
+        return skor_kalibrasyonu(olaylar)
+    except Exception as e:                                             # noqa: BLE001
+        print(f"::warning::skor kalibrasyonu hesaplanamadi: {type(e).__name__}: {e}")
+        return None
+
+
 def karne(olaylar):
     turler = sorted({o["sinyal"] for o in olaylar})
     sonuc = {}
@@ -769,6 +816,16 @@ def md_rapor(out):
         for k, r in out.get(anahtar, {}).items():
             a, b = r["net_T3"], r["net_T5"]
             L.append(f"| {k} | {r['olay']} | {r['sembol']} | {a.get('ort')} ({a.get('t_kume')}) | {a.get('isabet_pct')} | {b.get('ort')} ({b.get('t_kume')}) |")
+    sk = out.get("skor_kalibrasyonu")
+    if sk:
+        L += ["", "## Skor kalibrasyonu (hisse-gun basina ilk giris alarmi, XU100'e gore, maliyet oncesi %)", "",
+              "Skor yukseldikce sonuc iyilesmiyorsa skor yalniz gorsel bir puandir. Betimleyicidir, hukum vermez; esik secmek icin kullanilmaz.", "",
+              "| Skor | Alarm | Gun | T+5 ort | T+5 medyan | T+5 isabet % | T+10 ort | T+10 medyan | T+10 isabet % |", "|---|---|---|---|---|---|---|---|---|"]
+        for k, r in sk["bant"].items():
+            a, b = r["T5"], r["T10"]
+            L.append(f"| {k} | {r['olay']} | {r['gun']} | {a.get('ort')} | {a.get('medyan')} | {a.get('isabet_pct')} | {b.get('ort')} | {b.get('medyan')} | {b.get('isabet_pct')} |")
+        for h, v in sk["gunluk_sira_iliskisi"].items():
+            L.append(f"{chr(10) if h == 'T5' else ''}- Gun ici skor-getiri sira iliskisi {h}: {v.get('ort')} (t {v.get('t')}, {v['gun']} gun; 0 = iliski yok, 1 = tam)")
     hko = out.get("hak_kullanimi")
     if hko:
         L += ["", "## Hak kullanimi bayragi (temettu/bedelsiz gunu; kurul W50 K3)", "",
@@ -877,6 +934,7 @@ def main():
                        "tum_donem": plasebo_tum, "v163_sonrasi": plasebo_v163, "v163_baslangic": V163_BASLANGIC},
            "h14_ara_bakis": {"sonuc": h14, "resmi_kayit_haftasi": h14_hafta},
            "seans_kirilimi": kirilim(olaylar, "seans"), "faktor_kirilimi": kirilim(olaylar, "faktor"),
+           "skor_kalibrasyonu": skor_guvenli(olaylar),
            "fiyat_uyusmazligi": uyusmazlik, "fiyat_hatalari": hatalar, "bolunme_olaylari": bolunme,
            "taban_fiyati_olmayan_gun_alarmlari": ATLANAN_TABAN,
            "notlar": ["P2_ADAY CHANGELOG'da ISLEM, sinyal_arsiv_gunluk.py'de IZLEME siniflanmis; burada ISLEM.",

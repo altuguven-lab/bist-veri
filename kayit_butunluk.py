@@ -117,6 +117,37 @@ def kume_kontrol(yol, alan, yururluk=KUME_YURURLUK):
     return len(satirlar), hatalar
 
 
+# 31.12 (paket216): sinyalin KENDISI de degisemez (fiyat, skor, karar...). Kume kontrolu yalniz silineni yakaliyordu. Kasim ve Aralik
+# arsivlerinin butun surumleri 31.12'de tarandi, degisen kayit yok; Ekim'deki GUNLUK_OZET farklari yururlukten oncedir.
+ICERIK_YURURLUK = "2026-12-31"
+
+
+def icerikler(L):
+    """{anahtar: {icerik, ...}}; ayni kimlikle iki farkli kayit varsa ikisi de tutulur."""
+    out = {}
+    for s in L or []:
+        out.setdefault(_sinyal_anahtar(s), set()).add(json.dumps(s, sort_keys=True))
+    return out
+
+
+def icerik_kontrol(yol, alan, yururluk=ICERIK_YURURLUK):
+    satirlar = [x.split(" ", 1) for x in git("log", "--format=%H %cI", "--reverse", "--", yol).splitlines() if x.strip()]
+    # yururlukten onceki son surum baslangic noktasidir; daha eskileri okumaya gerek yok
+    ilk = max([i for i, (_, t) in enumerate(satirlar) if t[:10] <= yururluk], default=0)
+    hatalar, onceki = [], None
+    for h, _ in satirlar[ilk:]:
+        L = liste(surum(h, yol), alan)
+        if L is None:
+            continue                                                   # silinme/bozulma kume_kontrol'de raporlanir
+        yeni = icerikler(L)
+        if onceki is not None:
+            deg = sorted(k for k, v in onceki.items() if k in yeni and not v <= yeni[k])
+            if deg:
+                hatalar.append(f"{yol}: {h[:8]} commit'inde {len(deg)} sinyalin icerigi degisti (orn. {deg[0]})")
+        onceki = yeni
+    return len(satirlar) - ilk, hatalar
+
+
 # 15.12 (paket135): nokta-zaman uyelik gecmisi; bir ceyrek (donemler anahtari) sonraki surumde kaybolamaz.
 KAPSAM_ANAHTAR = [("data/arsiv/endeks_uyelik_geri/bist100.json", "donemler")]
 ANAHTAR_YURURLUK = "2026-12-15"
@@ -166,6 +197,7 @@ def denetle():
             n, h = kume_kontrol(yol, alan)
             toplam += n
             hatalar += h
+            hatalar += icerik_kontrol(yol, alan)[1]
     for yol, alan in KAPSAM_ANAHTAR:
         n, h = anahtar_kontrol(yol, alan)
         toplam += n
