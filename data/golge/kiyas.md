@@ -2,7 +2,7 @@
 
 Durum: ORTAK_SEANS_YOK. Henuz ortak tam seans yok (kurulum gunu sayilmaz; ilk tam seans kurulumun ertesi islem gunu).
 
-- Son tamamlanmis seans: 2026-12-30
+- Son tamamlanmis seans: 2026-12-31
 - Kurulu (32): AEFES, AKBNK, ALARK, ASELS, ASTOR, BIMAS, EKGYO, ENJSA, ENKAI, EREGL, FROTO, GARAN, HALKB, ISCTR, KCHOL, MGROS, OTKAR, PETKM, PGSUS, SAHOL, SISE, TAVHL, TCELL, THYAO, TOASO, TRALT, TRMET, TTKOM, TUPRS, ULKER, VAKBN, YKBNK
 - Kurulmayan (0): -
 
