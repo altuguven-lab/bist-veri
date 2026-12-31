@@ -2,7 +2,8 @@
 
 ## Takvim
 
-- 2026-12-31 (0 gun): Kredili islemlerde ozkaynak oraninin esnek uygulanmasi seans sonunda sona erer (yeni karar yoksa) - etki: Uzatilmazsa Ocak basinda teminat tamamlama satislari; kaldiracli alimin yogun oldugu kucuk hisseler [teyit: birincil]
+- 2027-01-25 (25 gun): Dolayli pay sahipliginin hesaplanmasina iliskin i-SPK 15.2.a ilke karari uygulanmaya baslar - etki: Ortaklik yapisi aciklamalarinin kapsami degisir; KAP pay sahipligi tablolarinda bicim farki beklenir [teyit: birincil]
+- 2027-01-29 (29 gun): Kredili islemlerde ozkaynak oraninin esnek uygulanmasi seans sonunda sona erer (yeni karar yoksa) - etki: Uzatilmazsa Subat basinda teminat tamamlama satislari; kaldiracli alimin yogun oldugu kucuk hisseler [teyit: birincil]
 - 2027-01-31 (31 gun): Yatirim fonlarinda portfoy ve yatirim sinirlamalarina nihai ve tam uyum (kademeli uyum yok) - etki: Fonlarin yogunlastigi hisselerde Ocak sonuna kadar satis baskisi olasiligi [teyit: birincil]
 
 ## SPK yaptirim bolumlerinde gecen (90 gun ya da tedbir suresi)
