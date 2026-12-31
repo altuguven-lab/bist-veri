@@ -1,6 +1,20 @@
 # Resmi Gazete - piyasa ile ilgili basliklar (son 7 gun; salt veri, tavsiye degildir)
 
-Uretim 2026-12-31T11:54 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+Uretim 2026-12-31T14:23 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+
+## 2026-12-31M3 - sayi 33477 (32 baslik, 2 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3.htm)
+- [–– İthalat Rejimi Kararında Değişiklik Yapılmasına İlişkin Karar (Karar Sayısı: 12203)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-1.pdf)
+  - Yururluk: MADDE 2- Bu Karar 1/1/2027 tarihinde yürürlüğe girer.
+  - 31 Aralık 2026 PERŞEMBE Resmi Gazete Sayı : 33477 (3.
+  - …nci, 3283 sayılı Kanunun 2 nci, 4458 sayılı Kanunun 16 ncı, 22 nci ve 55 inci maddeleri ile 2976 sayılı Kanun hükümleri gereğince karar verilmiştir. 31 Aralık 2026 Recep Tayyip ERDOĞAN CUMHURBAŞKANI Yönetmelik Adı — | Sayfa :2 RESMİ GAZETE 31 Aralık 2026 — Sayı : 33477 (3.
+  - MADDE 1- Bu Karar kapsamında, 1/1/2027 tarihi itibarıyla ek mali yükümlülük ihdas edilen ya da gümrük vergisi ve/veya ek mali yükümlülüğü artırılan eşyanın ithalatına ilişkin gümrük beyann…
+  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
+- [–– İthalatta İlave Gümrük Vergisi Uygulanmasına İlişkin Kararda Değişiklik Yapılmasına Dair Karar (Karar Sayısı: 12204)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-2.pdf)
+  - Yururluk: MADDE 2- Bu Karar 1/1/2027 tarihinde yürürlüğe girer.
+  - 31 Aralık 2026 PERŞEMBE Resmi Gazete Sayı : 33477 (3.
+  - …nci, 3283 sayılı Kanunun 2 nci, 4458 sayılı Kanunun 16 ncı, 22 nci ve 55 inci maddeleri ile 2976 sayılı Kanun hükümleri gereğince karar verilmiştir. 31 Aralık 2026 Recep Tayyip ERDOĞAN CUMHURBAŞKANI Yönetmelik Adı — | Sayfa : 592 RESMİ GAZETE 31 Aralık 2026 — Sayı : 33477 (3.
+  - MADDE 1- Bu Karar kapsamında, 1/1/2027 tarihi itibarıyla ilave gümrük vergisi ve/veya ek mali yükümlülük ihdas edilen ya da ilave gümrük vergisi ve/veya ek mali yükümlülüğü artırılan eşyan…
+  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
 
 ## 2026-12-31M2 - sayi 33477 (1 baslik, 0 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M2.htm)
 - (ilgili baslik yok)
