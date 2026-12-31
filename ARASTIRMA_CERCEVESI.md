@@ -80,6 +80,8 @@ Sorun çalışmanın azlığı değil, sorulan sorudur: "Hangi teknik kalıp 3 g
 
 **Ek 31.12 (ONAYLANDI 31.12.2026; bu dosyanın commit'iyle yürürlüğe girer):** Yuva 8 (TREND_BILANCO) 30.12'de KENAR_YOK hükmüyle kapandı ve yeniden açılmaz. Kural 12'nin meta verisi şartı denetlenir hâle gelir: 31.12.2026'dan sonra eklenen ve deneme kaydı yazan her betik `sonuc_meta.py` kullanır; kullanmazsa CI testi kırmızı olur (`tests/test_paket215.py`; önceki betikler adıyla istisnadır). Bilanço tarihi duyarlılığı (`ON_KAYIT_TARIH_DUYARLILIK.md`) yeni soru değildir, yuva açmaz ve hüküm değiştirmez.
 
+**Ek 31.12-E (ONAYLANDI 31.12.2026; bu dosyanın ve `ON_KAYIT_ETIKET.md`'nin commit'iyle yürürlüğe girer):** Yuva 9 — **Grafik etiketlerinin değeri (ETIKET)**: ELITE/REAL/LIDER'de almak, TP2'de satmak. Yalnız ileri dönem, yalnız gölge akış, tek bakış. Alarm, Telegram, AKSIYON ve portföy ağırlığı üretmez, brifinge girmez. V163.4 gölge kodundaki etiket kaydı telemetridir (kural 7). Kural 1'in yuva sınırına bu ek ile istisna yapılır.
+
 ## Sıradaki aday sorular (sırayla; açık soru kapanınca biri açılır)
 
 0. **(04.12, paket80; sıranın başına) Satış/çıkış ailesi — portföy modellerinde tez bozulması ve risk çıkışı.**

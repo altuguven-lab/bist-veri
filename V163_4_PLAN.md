@@ -46,3 +46,6 @@ Grafikte görünen ama alarmı olmayan etiketler, bar kapanışında gölge akı
 | TP1, TP2, TR, RD, EX | Etikette **satmak**, tutmaktan iyi mi? | Aynı hisseyi tutmaya devam etmek; ayrıca satıp nakitte beklemek |
 
 Etiketler geçmişe bakılarak değil, yalnız kurulumdan sonraki kayıtlarla ölçülür. Aynı günün etiketleri tek gözlem kümesi sayılır.
+
+## Durum (31.12.2026, paket218)
+L1, G6c, G6d yazıldı; ek olarak G7b (gerçek pozisyonda POZ_AZALT ortak beklemeye takılmaz). PN1 ve G8 sonraya kaldı. Kod: `V163.4_BIST_IRE_FOCUS_ADAY_GOLGE.txt`, kurulum: `GECIS_V163_4.md`, ölçüm: `ON_KAYIT_ETIKET.md`.

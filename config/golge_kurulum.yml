@@ -23,3 +23,6 @@ manuel_poz_test:
 # 11.12.2026: bilinen olaylar (bilgi). T1 acigini kapatan istisnalar yukaridaki 'istisnalar' listesidir.
 bilinen_olaylar:
   - {sembol: PGSUS, gunler: ["2026-12-10", "2026-12-11"], neden: "TradingView'da PGSUS golge alarmi durmustu (son kayit 09.12 15:10 UTC GUNLUK_OZET); Altug 11.12 ~15:55 TSI yeniden baslatti", kaynak: "Altug, TradingView alarm paneli"}
+# 31.12.2026 (paket218): golge surumu V163.4 (GECIS_V163_4.md). Sembol listesi AYNI; golge_kiyas.py en yeni surumu olcer, sayim V163.4'un ilk
+# kaydiyla bastan baslar. V163.3 donemi 09-31.12.2026: T1 ve T4a saglanmadi (GECIS_V163_3.md 31.12 karari). Kurulumda AKBNK unutulmamali
+# (V163.3 golge alarmi 28.12'den beri kayit gondermiyordu).

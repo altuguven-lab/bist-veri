@@ -57,6 +57,17 @@ def kayitlar(yollar, desen, golge):
     return cikti
 
 
+def son_surum(golge):
+    """31.12 (paket218): kiyas yalniz EN YENI golge surumuyle yapilir. V163.4 kurulunca sayim bastan baslar; V163.3 kayitlari arsivde kalir."""
+    v = max((str(k.get("schemaVersion")) for k in golge), default=None)
+    return v, [k for k in golge if str(k.get("schemaVersion")) == v]
+
+
+def etiket_mi(k):
+    """L1: ETK_* yalniz grafik etiketi kaydidir; alarm kiyasina girmez."""
+    return str(k.get("sinyal", "")).startswith("ETK_")
+
+
 def bar_anahtari(k):
     ev = str(k.get("eventId", ""))
     p = ev.split("|")
@@ -250,6 +261,13 @@ def kiyasla(canli, golge, ilk_commit=None, semboller=None, tatiller=(), son_gun=
     """Kapsam: kapsama() - kurulum listesi, sembol basina ilk tam seans, iki tarafin da GUNLUK_OZET gonderdigi seanslar."""
     if not golge:
         return {"durum": "GOLGE_VERISI_YOK", "canli_kayit": len(canli), "golge_kayit": 0}
+    surum, golge = son_surum(golge)
+    etiket = {}
+    for k in golge:
+        if etiket_mi(k):
+            etiket[k["sinyal"]] = etiket.get(k["sinyal"], 0) + 1
+    ek = {"golge_surum": surum, "etiket_sayisi": dict(sorted(etiket.items()))}
+    golge = [k for k in golge if not etiket_mi(k)]
     Sc = seanslar(canli)
     if semboller is None:                      # yedek: kurulum listesi verilmezse canlinin GUNLUK_OZET sembolleri
         semboller = sorted({sm for sm, _ in Sc})
@@ -257,7 +275,7 @@ def kiyasla(canli, golge, ilk_commit=None, semboller=None, tatiller=(), son_gun=
     ortak = KP["ortak"]
     if not ortak:
         T0 = KP["semboller"]
-        return {"durum": "ORTAK_SEANS_YOK", "canli_kayit": len(canli), "golge_kayit": len(golge),
+        return {"durum": "ORTAK_SEANS_YOK", **ek, "canli_kayit": len(canli), "golge_kayit": len(golge),
                 "kapsama_son_gun": KP["son_gun"], "kapsama_sembol": T0,
                 "kurulu": sorted(sm for sm, v in T0.items() if v["durum"] != "KURULMADI"),
                 "kurulmayan": sorted(sm for sm, v in T0.items() if v["durum"] == "KURULMADI"),
@@ -326,7 +344,7 @@ def kiyasla(canli, golge, ilk_commit=None, semboller=None, tatiller=(), son_gun=
             kalici.append((c - z).total_seconds())
     med = lambda v: round(statistics.median(v), 1) if v else None  # noqa: E731
     return {
-        "durum": "OLCULDU",
+        "durum": "OLCULDU", **ek,
         "golge_ilk_gun": ilk_gun, "son_ortak_seans": son_ortak,
         "kapsama_son_gun": KP["son_gun"],
         "beklenen_sembol": len(semboller), "kurulmayan": [sm for sm, v in T.items() if v["durum"] == "KURULMADI"],
@@ -413,7 +431,7 @@ def ilk_commitler(yol=GOLGE[0]):
 
 def md(s):
     if s["durum"] != "OLCULDU":
-        r = [f"# V163.2 - V163.3 golge kiyasi", "", f"Durum: {s['durum']}. {s.get('not', '')}"]
+        r = [f"# V163.2 - golge kiyasi ({s.get('golge_surum')})", "", f"Durum: {s['durum']}. {s.get('not', '')}"]
         if s.get("kapsama_sembol") is not None:
             r += ["", f"- Son tamamlanmis seans: {s.get('kapsama_son_gun')}",
                   f"- Kurulu ({len(s['kurulu'])}): {', '.join(s['kurulu']) or '-'}",
@@ -424,8 +442,8 @@ def md(s):
                     r.append(f"| {sm} | {v.get('ilk_kayit_gunu')} | {v['ilk_tam_seans']} |")
         return "\n".join(r) + "\n"
     t = s["telemetri"]
-    r = ["# V163.2 - V163.3 golge kiyasi", "",
-         "Teknik tutarlilik; getiri ya da hukum degildir. Olcutler: GECIS_V163_3.md.",
+    r = [f"# V163.2 - golge kiyasi ({s.get('golge_surum')})", "",
+         "Teknik tutarlilik; getiri ya da hukum degildir. Olcutler: GECIS_V163_3.md (V163.4 icin GECIS_V163_4.md ayni olcutleri kullanir).",
          "Kapsam: iki surumun da GUNLUK_OZET gonderdigi (sembol, seans) ciftleri.", "",
          f"- Golge ilk gun {s['golge_ilk_gun']}, son ortak seans {s['son_ortak_seans']}",
          f"- Kurulum listesi {s['beklenen_sembol']} sembol (config/golge_kurulum.yml); kurulmayan: {', '.join(s['kurulmayan']) or '-'}",
@@ -433,6 +451,7 @@ def md(s):
          f"- Bilinen olaylar: {'; '.join(x['sembol'] + ' ' + ','.join(x.get('gunler', [])) + ': ' + x.get('neden', '') for x in kurulum_notlari()[1]) or '-'}",
          f"- Ilk tam seanstan son tamamlanmis seans {s['kapsama_son_gun']} gunune: {s['kapsama_toplam']}; sembol basina en az {s['sembol_basina_ortak_seans_min']} ortak tam seans (T1)",
          f"- Bar: canli {s['bar_canli']}, golge {s['bar_golge']}, ortak {s['bar_ortak']}; ayni sinyal seti orani {s['ortak_ayni_set_orani']} (T6, bilgi)",
+         f"- Grafik etiketi kaydi (L1; bilgi): {s.get('etiket_sayisi') or 'yok'}",
          f"- Ek alan eksik: {s['ek_alan_eksik']} (T3)",
          f"- Risk telemetrisi: ACIL ham {t['acil_ham']} / gonderilen {t['acil_gon']} / gonderilmeden sonen {t['acil_sonen']}; "
          f"POZ ham {t['poz_ham']} / {t['poz_gon']} / {t['poz_sonen']}; seans sonunda bekleyen ACIL {t['acil_bekleyen']}, POZ {t['poz_bekleyen']}; "
