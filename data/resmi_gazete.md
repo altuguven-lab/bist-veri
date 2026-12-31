@@ -1,6 +1,42 @@
 # Resmi Gazete - piyasa ile ilgili basliklar (son 7 gun; salt veri, tavsiye degildir)
 
-Uretim 2026-12-30T20:51 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+Uretim 2026-12-31T05:23 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+
+## 2026-12-31 - sayi 33477 (30 baslik, 9 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231.htm)
+- [–– 4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı Listenin (B) Cetvelinde Yer Alan Bazı Mallara Uygulanan Özel Tüketim Vergisi Oranları ve Maktu Vergi Tutarlarının Yeniden Belirlenmesi Ha](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-3.pdf)
+  - Yururluk: MADDE 2- (1) Bu Karar 4/1/2027 tarihinde yürürlüğe girer.
+  - 31 Aralık 2026 PERŞEMBE Resmi Gazete Sayı : 33477 CUMHURBAŞKANI KARARI Karar Sayısı: 12185 4760 sayılı Özel Tüketim Vergisi Kanununa ekli (111) sayılı listenin (B)…
+  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
+- [–– 4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (I) Sayılı Listede Yer Alan Mallar İçin Belirlenen Maktu Vergi Tutarları Hakkında Aynı Kanunun 12 nci Maddesinin (5) Numaralı Fıkrası Hükmünün 2027 Yı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-4.pdf)
+  - Yururluk: MADDE 2- (1) Bu Karar 4/1/2027 tarihinde yürürlüğe girer.
+  - 31 Aralık 2026 PERŞEMBE Resmi Gazete Sayı : 33477 CUMHURBAŞKANI KARARI Karar Sayısı: 12186 4760 sayılı Özel Tüketim Vergisi Kanununa ekli (0) sayılı listede yer ala…
+  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
+- [–– 193 Sayılı Gelir Vergisi Kanununun Geçici 67 nci Maddesinde Yer Alan Tevkifat Oranları Hakkında Karar (Karar Sayısı: 12187)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-5.pdf)
+  - 31 Aralık 2026 PERŞEMBE Resmi Gazete Sayı : 33477 CUMHURBAŞKANI KARARI Karar Sayısı: 12187 193 sayılı Gelir Vergisi Kanununun geçici 67 nci maddesinde yer alan tevk…
+  - MADDE 1- 22/7/2006 tarihli ve 2006/10731 sayılı Bakanlar Kurulu Kararının eki Kararın geçici 4 üncü maddesinde yer alan “31/12/2026” ibaresi “31/12/2027” şeklinde değiştirilmiştir.
+  - MADDE 2- Bu Karar 1/1/2027 tarihinden itibaren iktisap edilen;
+  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
+- [–– 5520 Sayılı Kurumlar Vergisi Kanununun 5 inci Maddesinin Birinci Fıkrasının (e) Bendinde Yer Alan İstisna Oranının Değiştirilmesi Hakkında Karar (Karar Sayısı: 12188)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-6.pdf)
+  - Yururluk: MADDE 2- (1) Bu Karar yayımı tarihinde yürürlüğe girer.
+  - 31 Aralık 2026 PERŞEMBE Resmi Gazete Sayı : 33477 CUMHURBAŞKANI KARARI Karar Sayısı: 12188 5520 sayılı Kurumlar Vergisi Kanununun 5 inci maddesinin birinci fıkrasın…
+  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
+- [–– Teknoloji Geliştirme Bölgeleri ile Ar-Ge veya Tasarım Merkezlerinde Çalışan Personelin Gelir Vergisi Stopajı Teşvikine Konu Edilmek Üzere Söz Konusu Bölge ve Merkezler Dışında Geçirebilecekleri Sür](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-7.pdf)
+  - Yururluk: MADDE 2- (1) Bu Karar 1/1/2027 tarihinde yürürlüğe girer.
+  - 31 Aralık 2026 PERŞEMBE Resmi Gazete Sayı : 33477 CUMHURBAŞKANI KARARI Karar Sayısı: 12189 Teknoloji geliştirme bölgeleri ile Ar-Ge veya tasarım merkezlerinde çalış…
+  - …vike konu edilen toplam çalışma sürelerine uygulanmak üzere söz konusu bölge ve merkezler dışında geçirilen süreler bakımından belirlenmiş olan oran, 31/3/2027 tarihine kadar mahiyeti Sanayi ve Teknoloji Bakanlığınca belirlenen bilişim personeline yüzde yüz, bunlar dışındaki personele yüzde yetmiş 
+  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
+- [–– T.C. Ziraat Bankası A.Ş. ve Tarım Kredi Kooperatiflerince Tarımsal Üretime Dair Hazine Faiz Destekli Yatırım ve İşletme Kredisi Kullandırılmasına İlişkin Karar (Karar Sayısı: 12190)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-8.pdf)
+  - 31 Aralık 2026 PERŞEMBE Resmi Gazete Sayı : 33477 CUMHURBAŞKANI KARARI Karar Sayısı: 12190 Ekli “T.C.
+  - …andırılmasına İlişkin Karar”ın yürürlüğe konulmasına, 4603 sayılı Kanunun 3 üncü ve 5570 sayılı Kanunun 1 inci maddeleri gereğince karar verilmiştir. 30 Aralık 2026 Recep Tayyip ERDOĞAN CUMHURBAŞKANI T.C. ZİRAAT BANKASI A.Ş. VE TARIM KREDİ KOOPERATİFLERİNCE TARIMSAL ÜRETİME DAİR HAZİNE FAİZ DESTEKL
+  - …n cari faiz oranlarından, kredi konuları itibarıyla EK-1?de belirtilen oranlarda indirim yapılmak ve kredi üst limitleri aşılmamak suretiyle, 1/12027-31/12/2029 tarihleri arasında (bu tarihler dâhil) Hazine faiz destekli tarım kredisi kullandırılabilir.
+  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
+- [–– Ziraat Katılım Bankası A.Ş. Tarafından Tarımsal Üretime Dair Hazine Kâr Payı Destekli Yatırım ve İşletme Finansmanı Kullandırılmasına İlişkin Karar (Karar Sayısı: 12191)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-9.pdf)
+  - CUMHURBAŞKANI KARARI Karar Sayısı: 12191 30 Aralık 2026 Recep Tayyip ERDOĞAN CUMHURBAŞKANI 31 Aralık 2026 PERŞEMBE Resmî Gazete Sayı : 33477
+- [–– Türkiye Halk Bankası Anonim Şirketince Esnaf ve Sanatkârlara Hazine Faiz Destekli Yatırım ve İşletme Kredisi Kullandırılmasına İlişkin Kararda Değişiklik Yapılmasına Dair Karar (Karar Sayısı: 12192](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-10.pdf)
+  - CUMHURBAŞKANI KARARI Karar Sayısı: 12192 30 Aralık 2026 Recep Tayyip ERDOĞAN CUMHURBAŞKANI 31 Aralık 2026 PERŞEMBE Resmî Gazete Sayı : 33477
+- [–– İthalatta Haksız Rekabetin Önlenmesine İlişkin Tebliğ (Tebliğ No: 2026/17)'de Değişiklik Yapılmasına Dair Tebliğ](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-22.htm) — Ticaret Bakanlığından
+  - Yururluk: MADDE 4- Bu Tebliğin; a) 1 inci maddesi yayımı tarihini takip eden otuzuncu gün, b) Diğer hükümleri yayımı tarihinde yürürlüğe girer.
+  - (6) Gümrük idareleri, 7225.99.00.00.29 ve 7226.99.70.00.29 GTİP’leri altında sınıflandırılan ve önlemden muaf olan “kaplama oranının %90’dan daha az çinko içerdiği boyanmamış ürünlerin” ithalatında Gümrük Genel Tebliği (Serbest Dolaşıma Giriş) (Seri No:18)’nin 5 inci maddesi hükümlerini uygular.”
 
 ## 2026-12-30M1 - sayi 33476 (1 baslik, 0 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261230M1.htm)
 - (ilgili baslik yok)
@@ -77,29 +113,5 @@ Uretim 2026-12-30T20:51 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil
 - [–– Tehlikeli Maddeler İçin Yaptırılacak Zorunlu Sorumluluk Sigortalarına İlişkin Tarife ve Talimatta Değişiklik Yapılmasına Dair Tarife ve Talimat](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-15.htm) — Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumundan
   - Yururluk: MADDE 5- Bu Tarife ve Talimat 1/1/2027 tarihinde yürürlüğe girer.
   - Hesaplamalar sonucunda bulunacak tutarlar 1.000 TL katlarına iblağ edilir.”
-
-## 2026-12-24 - sayi 33470 (22 baslik, 8 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261224.htm)
-- [–– 23/11/2021 Tarihli ve 4858 Sayılı Cumhurbaşkanı Kararıyla Onaylanan Ekonomik İşbirliği Teşkilatı (EİT) Kültür Enstitüsü Şartının Türkiye Cumhuriyeti Bakımından Sona Erdirilmesi Hakkında Karar (Kara](https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-12.pdf)
-  - 24 Aralık 2026 PERŞEMBE Resmi Gazete Sayı : 33470 CUMHURBAŞKANI KARARI Karar Sayısı: 12140 23/11/2021 tarihli ve 4858 sayılı Cumhurbaşkanı Kararıyla onaylanan “Ekon…
-  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
-- [–– Hasılat Esaslı Vergilendirme Usulü Uygulanacak Sektör ve Vergi Oranı Hakkında Karar (Karar Sayısı: 12144)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-16.pdf)
-  - Yururluk: MADDE 2- Bu Karar 1/1/2027 tarihinde yürürlüğe girer.
-  - 24 Aralık 2026 PERŞEMBE Resmi Gazete Sayı : 33470 CUMHURBAŞKANI KARARI Karar Sayısı: 12144 Hasılat esaslı vergilendirme usulü uygulanacak sektör ve vergi oranı hakk…
-  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
-- [–– 5510 Sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun Geçici 108 inci Maddesinin Uygulanma Süresinin 31/12/2027 Tarihine Kadar Uzatılması Hakkında Karar (Karar Sayısı: 12145)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-17.pdf)
-  - 24 Aralık 2026 PERŞEMBE Resmi Gazete Sayı : 33470 CUMHURBAŞKANI KARARI Karar Sayısı: 12145 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun geçici…
-  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
-- [–– Elektrik, Su ve Gaz Sayaçları Muayene Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-4.htm) — Sanayi ve Teknoloji Bakanlığından
-  - Yururluk: MADDE 2- Bu Yönetmelik yayımı tarihinde yürürlüğe girer.
-  - MADDE 3- (1) Bu maddenin yayımı tarihi itibarıyla kullanımda olan elektrik sayaçlarından 1/1/2016 -31/12/2016 tarihleri arasında piyasaya arz edilmiş veya son muayenesi bu tarihler arasında gerçekleştirilmiş olanların 31/12/2027 tarihine kadar mua…
-- [–– Ölçü ve Ölçü Aletlerinden Alınacak Muayene ve Damgalama Ücret Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-5.htm) — Sanayi ve Teknoloji Bakanlığından
-  - Yururluk: MADDE 2- Bu Yönetmelik 1/1/2027 tarihinde yürürlüğe girer.
-- [–– Türkiye Ürün İhtisas Borsasında Aracılık Faaliyetleri ile Aracıların Gözetimi ve Denetimi Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-6.htm) — Ticaret Bakanlığından
-  - Yururluk: MADDE 2- Ticaret Bakanlığı ile Sermaye Piyasası Kurulunca birlikte hazırlanan bu Yönetmelik yayımı tarihinde yürürlüğe girer.
-  - MADDE 1- 20/4/2019 tarihli ve 30751 sayılı Resmî Gazete’de yayımlanan Türkiye Ürün İhtisas Borsasında Aracılık Faaliyetleri ile Aracıların Gözetimi ve Denetimi Hakkında Yönetmeliğin geçici 1 inci maddesinde yer alan “31/12/2026” ibaresi “31/12/2028” şeklinde değiştirilmiştir.
-- [–– Türkiye Odalar ve Borsalar Birliği ile Odalar ve Borsalar Bütçe ve Muhasebe Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-7.htm) — Türkiye Odalar ve Borsalar Birliğinden
-  - Yururluk: MADDE 10- Bu Yönetmeliğin; a) 5 inci, 6 ncı , 7 nci , 8 inci ve 9 uncu maddeleri 1/1/2027 tarihinde, b) Diğer maddeleri yayımı tarihinde, yürürlüğe girer.
-- [–– Su, Elektrik ve Gaz Sayaçları Tamir ve Ayar Ücret Tarifesi Hakkında Tebliğ (No: MSÜGGM – 2026/1)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-8.htm) — Sanayi ve Teknoloji Bakanlığından
-  - Yururluk: MADDE 6- (1) Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.
 
 Gozlem amaclidir, tavsiye degildir.
