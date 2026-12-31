@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-31 09:45
+# Kurum taramasi - 2026-12-31 11:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -9,7 +9,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-29 | 1 |
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-30 | 10 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 0 |
-| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-29 | 3 |
+| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-31 | 4 |
 | KAP arsivi | **BAYAT_YA_DA_YOK** | - | 0 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
@@ -46,11 +46,13 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
   - PDF konu: Takasbank Elektronik Referans Mektubu Yönetim Hizmeti Ücreti Tarife Değişikliği Hk.
   - PDF yururluk: Söz konusu değişiklikler, 01 Ocak 2027 tarihinden itibaren uygulamaya alınacak olup Ücret ve Komisyon Tarifesine, Takasbank internet sitesi (www.takasbank.com.tr) Mevzuat/ Ücret Tarifeleri bölümünden ulaşılabilecektir.
 - 2026-12-28 [Takasbank Para Piyasası (TPP) Üyelik Aidatı, İşlem Düzeltme Ücreti ve Temerrüt Üst Sınırında Yapı...](https://www.takasbank.com.tr/documents/file/Takasbank_Announcement/2189-13015876-b942-4cbb-b800-bb27c7140a3e.pdf)
-  - PDF okunamadi: bu calismada PDF sinirina ulasildi; sonraki calismada okunacak
+  - PDF konu: Takasbank Para Piyasası (TPP) Üyelik Aidatı, İşlem Düzeltme Ücreti ve Temerrüt Üst Sınırında Yapılacak Değişiklikler Hk.
+  - PDF yururluk: Ücret/Oran (Eski) Ücret/Oran (Yeni) Üyelik Aidatı 6,354 TL + BSMV 8,122 TL + BSMV İşlem Düzeltme Ücreti (Takasbank Para Piyasası'nda gerçekleşen işlemlerin müşteri tipinin düzeltilmesi halinde alınan ücret) Düzeltilen iş
 - 2026-12-25 [26 Aralık 2026 Planlı Çalışması Hk.](https://www.takasbank.com.tr/tr/duyurular/duyuru-detay/26-aralik-2026-planli-calismasi-hk)
 
 ## bist (son 7 gun)
 
+- 2026-12-31 [31 Aralık 2026 Borçlanma Araçları Piyasası Prosedürü Değişikliği Hk. Duyuru](https://www.borsaistanbul.com/duyuru/15672/borclanma-araclari-piyasasi-proseduru-degisikligi-hk-duyuru)
 - 2026-12-29 [29 Aralık 2026 BIST Fon Endeksleri Dönemsel Değişiklikleri](https://www.borsaistanbul.com/duyuru/15671/bist-fon-endeksleri-donemsel-degisiklikleri)
 - 2026-12-29 [29 Aralık 2026 BIST Özel Sektör Eurobond Endeksleri Dönemsel Değişiklikleri](https://www.borsaistanbul.com/duyuru/15670/bist-ozel-sektor-eurobond-endeksleri-donemsel-degisiklikleri)
 - 2026-12-25 [25 Aralık 2026 ASTOR ve VESTL Pay Vadeli İşlem Sözleşmelerinde Yeni Vade Aylarının İşleme Açılmaması Hk. Duyuru](https://www.borsaistanbul.com/duyuru/15669/astor-ve-vestl-pay-vadeli-islem-sozlesmelerinde-yeni-vade-aylarinin-isleme-acilmamasi-hk-duyuru)
