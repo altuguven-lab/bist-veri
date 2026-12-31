@@ -227,7 +227,7 @@ def main():
                 g[alan] = round((gunluk_liste[idx + n]["fiyat"] / g["fiyat"] - 1) * 100, 3)
                 dolduruldu += 1
 
-    defter["son_calisma_utc"] = datetime.datetime.utcnow().isoformat() + "Z"
+    defter["son_calisma_utc"] = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None).isoformat() + "Z"
     defter["toplam_gozlem_kaydi"] = len(defter["gozlem_kayitlari"])
     defter["toplam_elenen_kayit"] = len(defter["elenen_kayitlar"])
 

@@ -105,7 +105,7 @@ def aday_ek_semboller(evren, kok="data/aday_tablosu/gunluk"):
 
 
 def main():
-    bugun = datetime.datetime.utcnow().strftime("%Y-%m-%d")
+    bugun = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None).strftime("%Y-%m-%d")
     if bugun in TATIL_GUNLERI:
         print(f"BIST tatili ({bugun}) - cekim atlandi, dosyalara dokunulmadi.")
         return
@@ -134,7 +134,7 @@ def main():
         sys.exit(1)
 
     cikti = {
-        "guncelleme_zamani_utc": datetime.datetime.utcnow().isoformat() + "Z",
+        "guncelleme_zamani_utc": datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None).isoformat() + "Z",
         "kaynak": "Yahoo Finance (yfinance) - birkac dakika gecikmeli, ANLIK DEGIL",
         "toplam_sembol": len(BIST_SEMBOLLER),
         "basarili_cekim": len(sonuclar),

@@ -363,7 +363,7 @@ def main():
     defter, yeni = kap_defteri_guncelle()
     h2 = h2_hesapla(defter, fiyat)
     viop = viop_teyit(h1)
-    json_yaz(CIKTI_JSON, {"olusturma_utc": datetime.datetime.utcnow().isoformat() + "Z",
+    json_yaz(CIKTI_JSON, {"olusturma_utc": datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None).isoformat() + "Z",
                           "on_kayit_surumu": ON_KAYIT_SURUMU, "on_kayit_tarihi": ON_KAYIT_TARIHI,
                           "h1": h1, "h2": h2, "viop_teyit": viop, "kap_yeni_kayit": yeni})
     with open(CIKTI_MD, "w", encoding="utf-8") as f:

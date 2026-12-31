@@ -18,8 +18,25 @@ KAPSAM = [("data/faktor_portfoy/secim_gecmisi*.json", "kayitlar"), ("data/test_p
           ("data/aday_tablosu/gunluk/*.json", None)]              # 11.12 (paket126): gunluk aday kaydi ilk committen sonra degismez, silinmez
 
 
+class KayitOkunamadi(RuntimeError):
+    """31.12 (paket215): git gecmisi okunamadi (sig/kismi klon, eksik nesne). Denetim YAPILAMADI demektir; 'ihlal yok' DEGILDIR."""
+
+
 def git(*a):
-    return subprocess.run(["git", *a], capture_output=True, text=True, timeout=120).stdout
+    r = subprocess.run(["git", *a], capture_output=True, text=True, timeout=120)
+    if r.returncode:
+        raise KayitOkunamadi(f"git {' '.join(a)[:120]}: {(r.stderr or '').strip()[:200]}")
+    return r.stdout
+
+
+def surum(h, yol):
+    """h commit'indeki dosya metni. Dosya o commit'te yoksa '' (silinmis); varsa ama okunamiyorsa KayitOkunamadi."""
+    r = subprocess.run(["git", "show", f"{h}:{yol}"], capture_output=True, text=True, timeout=120)
+    if r.returncode == 0:
+        return r.stdout
+    if git("ls-tree", h, "--", yol).strip():
+        raise KayitOkunamadi(f"{yol}: {h[:8]} surumu gecmiste var ama icerigi okunamiyor (eksik nesne)")
+    return ""
 
 
 def liste(metin, alan):
@@ -60,7 +77,7 @@ def dosya_kontrol(yol, alan):
     hashler = git("log", "--format=%H", "--reverse", "--follow", "--", yol).split()
     hatalar, onceki = [], None
     for h in hashler:
-        L = liste(git("show", f"{h}:{yol}"), alan)
+        L = liste(surum(h, yol), alan)
         if L is None:
             if onceki is not None:
                 hatalar.append(f"{yol}: {h[:8]} commit'inde dosya silinmis ya da okunamaz (bozuk JSON / alan yok)")
@@ -89,7 +106,7 @@ def kume_kontrol(yol, alan, yururluk=KUME_YURURLUK):
     satirlar = [x.split(" ", 1) for x in git("log", "--format=%H %cI", "--reverse", "--", yol).splitlines() if x.strip()]
     hatalar, onceki = [], None
     for h, tarih in satirlar:
-        L = liste(git("show", f"{h}:{yol}"), alan)
+        L = liste(surum(h, yol), alan)
         k = None if L is None else {_sinyal_anahtar(s) for s in L}
         if tarih[:10] > yururluk and onceki is not None:
             if k is None:
@@ -110,7 +127,7 @@ def anahtar_kontrol(yol, alan, yururluk=ANAHTAR_YURURLUK):
     hatalar, onceki = [], None
     for h, tarih in satirlar:
         try:
-            d = json.loads(git("show", f"{h}:{yol}")).get(alan)
+            d = json.loads(surum(h, yol)).get(alan)
             k = set(d) if isinstance(d, dict) else None
         except Exception:                                              # noqa: BLE001
             k = None
@@ -124,6 +141,14 @@ def anahtar_kontrol(yol, alan, yururluk=ANAHTAR_YURURLUK):
 
 
 def main():
+    try:
+        return denetle()
+    except KayitOkunamadi as e:
+        print(f"HATA: denetim yapilamadi (ihlal yok demek DEGILDIR): {e}")
+        return 1
+
+
+def denetle():
     if git("rev-parse", "--is-shallow-repository").strip() == "true":
         print("UYARI: sig klon; tam gecmis icin fetch-depth: 0 gerekir")
         return 1
@@ -145,6 +170,9 @@ def main():
         n, h = anahtar_kontrol(yol, alan)
         toplam += n
         hatalar += h
+    if not toplam:
+        print("HATA: hic surum incelenmedi; denetim yapilamadi")
+        return 1
     print(f"Kayit butunlugu: {toplam} surum incelendi; ihlal: {len(hatalar)} | bilinen istisna (config/kayit_butunluk_istisna.json): {len(ISTISNA)}")
     for x in hatalar:
         print(" -", x)

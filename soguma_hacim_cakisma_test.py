@@ -248,7 +248,7 @@ def main():
                      and r.get("senaryo_a_gercek_sistem") == "GIRIS_YOK (soguma sonrasi 40 bar icinde hacim esigi gelmedi)"]
 
     cikti = {
-        "olusturma_utc": dt.datetime.utcnow().isoformat() + "Z",
+        "olusturma_utc": dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).isoformat() + "Z",
         "parametreler": {"SOGUMA_BAR": SOGUMA_BAR, "HACIM_ESIGI": HACIM_ESIGI,
                           "FIYAT_TOLERANS_PCT": FIYAT_TOLERANS_PCT},
         "toplam_acil_cik_kaydi": len(olaylar),

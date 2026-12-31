@@ -76,3 +76,5 @@ aileler:
   - {id: DIP_SWING, on_kayit: ON_KAYIT_DIP_SWING.md, bekleyen: 0, not: "30.12 paket212 (yuva 7). RSI14 30 yukari kesisim al, 70 ustu / 30 alti / 90 gun sat; nokta-zaman BIST 100; hukum 2016-01..2021-07, bir kez. Deneme sayisi data/dip_swing/deneme_kaydi.json dan."}
   # --- 30.12.2026 (paket214) ---
   - {id: TREND_BILANCO, on_kayit: ON_KAYIT_TREND_BILANCO.md, bekleyen: 0, not: "30.12 paket214 (yuva 8). Kar ivmesi ilk %30 + 200 gun ortalama ustu al, trend ya da siralama bozulana kadar tut; nokta-zaman BIST 100; 2016-06..2021-05 ve 2021-06..2026-11 birlikte, bir kez. 3 deneme (kural, tutmadan, yalniz trend); sayi data/trend_bilanco/deneme_kaydi.json dan. Bilesenler ayni donemlerde onceden goruldu."}
+  # --- 31.12.2026 (paket215) ---
+  - {id: TARIH_DUYARLILIK, on_kayit: ON_KAYIT_TARIH_DUYARLILIK.md, deneme: 0, bekleyen: 0, not: "31.12 paket215. Yeni soru degil: P5/P6 gecmis sonuclarinin, KAP tarihi bilinmeyen bilancolardaki sabit gecikme varsayimina duyarliligi. Hukum degistirmez."}

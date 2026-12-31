@@ -71,7 +71,7 @@ def test_hukum_kapilari():
 
 
 # ---------------------------------------------------------------- gercek aylik_tablo / p3 ile uctan uca
-def _sahte(monkeypatch, tmp_path, etki, tohum=3, K=60):
+def _sahte(monkeypatch, tmp_path, etki, tohum=3, K=36):
     """Her hissenin 2012-2026 ceyreklik mali tablosu + fiyati. etki: S'nin gelecek gunluk getiriye katkisi."""
     rng = np.random.default_rng(tohum)
     tk = pd.bdate_range("2015-09-01", "2027-01-15")
@@ -109,7 +109,7 @@ def _sahte(monkeypatch, tmp_path, etki, tohum=3, K=60):
         ay = [x for x in pd.Series(tk, index=tk).groupby(tk.to_period("M")).max() if bas <= x <= son[a]]
         ay = ay[:-1] if a == 1 else ay
         fz = pd.Series(np.where(tk < pd.Timestamp("2015-12-01"), np.nan, 0.0004), index=tk)   # gercekteki gibi faiz seridi daha gec baslar
-        return {"asama": a, "kapt": {}, "uyelik": {"ONCESI_2016-07-01": {"XU030": H[:30], "XU100": H}, "2016-07-01": {"XU030": H[:30], "XU100": H}},
+        return {"asama": a, "kapt": {}, "uyelik": {"ONCESI_2016-07-01": {"XU030": H[:20], "XU100": H}, "2016-07-01": {"XU030": H[:20], "XU100": H}},
                 "xu": xu, "takvim": tk, "usd": pd.Series(30.0, index=tk), "gf": fz, "ay_sonlari": ay, "tum": H, "C": C, "O": O, "fiyat_hatasi": 2,
                 "tufe": {(y, m): 20.0 for y in range(2015, 2028) for m in range(1, 13)}, "pf": {(y, m): 25.0 for y in range(2015, 2028) for m in range(1, 13)},
                 "reel_kaynak": "test", "sig": pd.Series(0.2, index=tk), "hedef_sig": 0.2, "sek3": {}, "sek6": {}}

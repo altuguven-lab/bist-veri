@@ -282,7 +282,7 @@ def main():
     hisseler.sort(key=lambda h: (-h["senaryo_duyarlilik"], -(h.get("goreli_3a_pct") if h.get("goreli_3a_pct") is not None else -999)))
 
     sonuc = {
-        "olusturma_utc": datetime.datetime.utcnow().isoformat() + "Z",
+        "olusturma_utc": datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None).isoformat() + "Z",
         "senaryo": "fon krizi cozumu + TCMB faiz indirimi (Ekim) + Iran anlasmasi (Kasim, petrol dususu)",
         "kriz_oncesi_referans_tarih": KRIZ_ONCESI_TARIH,
         "ayak_agirliklari": list(AYAK_AGIRLIK),

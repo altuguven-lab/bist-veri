@@ -145,7 +145,7 @@ def cek(ad, kod, yedek):
             onceki, onceki_tarih, onceki_kaynak, uyari = None, None, None, None
             if len(g) >= 2:
                 # gunluk serinin son satiri bugun ise bir onceki kapanis, degilse son satir
-                bugun = datetime.datetime.utcnow().date()
+                bugun = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None).date()
                 son_gun = g.index[-1].date()
                 i = -2 if son_gun >= bugun else -1
                 onceki, onceki_tarih, onceki_kaynak = float(g["Close"].iloc[i]), g.index[i].date(), "gunluk_seri"
@@ -170,7 +170,7 @@ def cek(ad, kod, yedek):
                 onceki, onceki_kaynak = pc, "yahoo_previous_close"
             elif onceki_tarih:
                 import numpy as np
-                if np.busday_count(onceki_tarih, datetime.datetime.utcnow().date()) > 1:
+                if np.busday_count(onceki_tarih, datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None).date()) > 1:
                     uyari = f"onceki kapanis {onceki_tarih}: aradaki is gunu eksik olabilir (bayat)"
             return {
                 "kod": k,
@@ -208,7 +208,7 @@ def main():
         print("HATA: hicbir gosterge cekilemedi - mevcut dosya korundu.", file=sys.stderr)
         sys.exit(1)
     atomik_json_yaz("data/endeks_intraday.json", {
-        "guncelleme_zamani_utc": datetime.datetime.utcnow().isoformat() + "Z",
+        "guncelleme_zamani_utc": datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None).isoformat() + "Z",
         "kaynak": "Yahoo Finance (yfinance) - birkac dakika gecikmeli, ANLIK DEGIL. Resmi kapanis icin borsaistanbul.com/TCMB esastir.",
         "eksik": [a for a in GOSTERGELER if a not in sonuc],
         "gostergeler": sonuc,
