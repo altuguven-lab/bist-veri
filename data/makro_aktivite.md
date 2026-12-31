@@ -1,6 +1,6 @@
 # Makro ruzgar (gerceklesen faaliyet; bilgi katmani)
 
-Uretim 2026-12-31T13:18 UTC. Kaynak TCMB EVDS (birincil). Haftalik veriler Cuma tarihlidir, TCMB'nin Persembe 14:30 yayiniyla gelir. Gozlem amaclidir, tavsiye degildir; hicbir satir hisse sinyali degildir.
+Uretim 2026-12-31T20:33 UTC. Kaynak TCMB EVDS (birincil). Haftalik veriler Cuma tarihlidir, TCMB'nin Persembe 14:30 yayiniyla gelir. Gozlem amaclidir, tavsiye degildir; hicbir satir hisse sinyali degildir.
 
 Yillik: ayni haftanin bir yil oncesine gore (akim) ya da 52 hafta onceki bakiyeye gore (stok). 4 haftalik ortalama gurultuyu azaltir. Ivme: son 4 haftanin ortalamasi eksi onceki 4 haftanin (puan). Reel: 4 haftalik nominal / yayimlanmis son TUFE yillik.
 
@@ -24,4 +24,4 @@ Yillik: ayni haftanin bir yil oncesine gore (akim) ya da 52 hafta onceki bakiyey
 | YP mevduat, yurt ici gercek kisiler (milyon USD) | 2026-12-25 | -7.2 (13 hafta yilliklandirilmis -28.7) | -4.2 | -5.2 | None |  |
 | YP mevduat, yurt ici tuzel kisiler (milyon USD) | 2026-12-25 | 16.3 (13 hafta yilliklandirilmis 28.7) | 17.9 | 2.0 | None |  |
 
-Ilk yayin arsivi: bu calismada 23 yeni gozlem, 20 revizyon (data/arsiv/makro_vintage).
+Ilk yayin arsivi: bu calismada 0 yeni gozlem, 0 revizyon (data/arsiv/makro_vintage).
