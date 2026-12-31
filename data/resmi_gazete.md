@@ -1,6 +1,6 @@
 # Resmi Gazete - piyasa ile ilgili basliklar (son 7 gun; salt veri, tavsiye degildir)
 
-Uretim 2026-12-31T19:03 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+Uretim 2026-12-31T20:59 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
 
 ## 2026-12-31M3 - sayi 33477 (32 baslik, 2 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3.htm)
 - [–– İthalat Rejimi Kararında Değişiklik Yapılmasına İlişkin Karar (Karar Sayısı: 12203)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-1.pdf)
