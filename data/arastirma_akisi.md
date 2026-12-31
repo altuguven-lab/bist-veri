@@ -85,6 +85,13 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-31 [FX Teknik Analiz Raporu 31/12/2026](https://arastirma.isyatirim.com.tr/2026/12/31/fx-teknik-analiz-raporu-31-12-2026/) (diger)
+- 2026-12-31 [ELÜS Günlük Bülteni 31/12/2026](https://arastirma.isyatirim.com.tr/2026/12/31/elus-gunluk-bulteni-31-12-2026/) (diger)
+- 2026-12-31 [İş Varant | İtfalar 31.12.2026](https://arastirma.isyatirim.com.tr/2026/12/31/is-varant-itfalar-31-12-2026/) (diger)
+- 2026-12-31 [Piyasalarda Bugün 31/12/2026](https://arastirma.isyatirim.com.tr/2026/12/31/piyasalarda-bugun-31-12-2026/) (diger)
+- 2026-12-31 [Pay Geri Alımları 31/12/2026](https://arastirma.isyatirim.com.tr/2026/12/31/pay-geri-alimlari-31-12-2026/) (diger)
+- 2026-12-31 [Günlük Yabancı Oranları 31/12/2026](https://arastirma.isyatirim.com.tr/2026/12/31/gunluk-yabanci-oranlari-31-12-2026/) (diger)
+- 2026-12-31 [Teknik Bülten 31/12/2026](https://arastirma.isyatirim.com.tr/2026/12/31/teknik-bulten-31-12-2026/) (diger)
 - 2026-12-31 [Günlük Açığa Satış Bilgileri 31/12/2026](https://arastirma.isyatirim.com.tr/2026/12/31/gunluk-aciga-satis-bilgileri-31-12-2026/) (diger)
 - 2026-12-30 [İş Varant Raporu: İş Varant 30/12/2026](https://arastirma.isyatirim.com.tr/2026/12/30/is-varant-raporu-is-varant-30-12-2026/) (diger)
 - 2026-12-30 [FX Teknik Analiz Raporu 30/12/2026](https://arastirma.isyatirim.com.tr/2026/12/30/fx-teknik-analiz-raporu-30-12-2026/) (diger)
