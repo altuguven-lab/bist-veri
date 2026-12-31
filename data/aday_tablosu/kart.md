@@ -3,23 +3,23 @@
 KANIT YOK: aday listesi dogrulanmadi. Kart, karar aninda bilinenleri ve islemin gercekte nasil gerceklesebilecegini gosterir; alim-satim onerisi degildir. Kayma ve tez iptal kurali VARSAYIMDIR (gozlenmedi/olculmedi).
 
 ## 2026-12-31 · DOHOL (F+T; skor 2)
-- Karar: kesim 2026-12-31 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit - UTC) · veri kesimi 2026-12-31
+- Karar: kesim 2026-12-31 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit 2026-12-31T17:37 UTC) · veri kesimi 2026-12-31
 - RS20 23.0 (evrende 5/100) · sektor Holding ve Yatirim medyani -3.15 → fark 26.15
 - Likidite 20g ort. 358.3 mn TL (orta) · gun ici aralik medyani %2.69 · kayma varsayimi tek yon %0.1
 - Karar fiyati (d kapanis) 19.22 · tez iptal seviyesi 14.34 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
-- KAP birincil ✅: son 5 gunde yok · ikincil ◐: 2026-12-30T18:29 Doğan Holding’in bağlı ortaklığından Karel’e 3,66 milyar TL’lik katılım
+- KAP birincil ✅: son 5 gunde yok · ikincil ◐: -
 - Masa: d+1 acilis seansi (09:40-10:00 TR emir toplama) · durum d+1 verisi bekleniyor
 
 ## 2026-12-31 · ANSGR (F+T; skor 2)
-- Karar: kesim 2026-12-31 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit - UTC) · veri kesimi 2026-12-31
+- Karar: kesim 2026-12-31 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit 2026-12-31T17:37 UTC) · veri kesimi 2026-12-31
 - RS20 10.01 (evrende 16/100) · sektor Sigorta medyani -0.68 → fark 10.69
 - Likidite 20g ort. 81.8 mn TL (dusuk) · gun ici aralik medyani %3.08 · kayma varsayimi tek yon %0.25
 - Karar fiyati (d kapanis) 23.06 · tez iptal seviyesi 19.94 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
-- KAP birincil ✅: son 5 gunde yok · ikincil ◐: 2026-12-30T18:25 Anadolu Sigorta yönetim kurulunda Kurtuluş’un yerine Feyzioğlu seçildi
+- KAP birincil ✅: son 5 gunde yok · ikincil ◐: -
 - Masa: d+1 acilis seansi (09:40-10:00 TR emir toplama) · durum d+1 verisi bekleniyor
 
 ## 2026-12-31 · AKBNK (T+A; skor 2)
-- Karar: kesim 2026-12-31 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit - UTC) · veri kesimi 2026-12-31
+- Karar: kesim 2026-12-31 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit 2026-12-31T17:37 UTC) · veri kesimi 2026-12-31
 - RS20 -0.24 (evrende 41/100) · sektor Banka medyani -1.94 → fark 1.7
 - Likidite 20g ort. 6630.7 mn TL (yuksek) · gun ici aralik medyani %2.59 · kayma varsayimi tek yon %0.05
 - Karar fiyati (d kapanis) 61.05 · tez iptal seviyesi 55.2 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))

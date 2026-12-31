@@ -1,11 +1,11 @@
 # Gunluk aday tablosu (golge olcum; tavsiye degildir)
 
-Uretim 2026-12-31T17:37 UTC | ileri kayit 15 gun (veri eksik 1, temiz bos liste 0) | olculen 5/60 | ort. fark 1.97 | NW t None | bootstrap None | plasebo p None | **BEKLIYOR**
+Uretim 2026-12-31T22:48 UTC | ileri kayit 15 gun (veri eksik 1, temiz bos liste 0) | olculen 5/60 | ort. fark 1.97 | NW t None | bootstrap None | plasebo p None | **BEKLIYOR**
 
 Takvim zamanli olcum (Ek 3 adayi, bilgi): aktif gun 5, gunluk ort. -0.2822 puan, NW t (gecikme 5) None, plasebo p None, kesinlesmemis (giris gruplari olgunlasmamis) gun 9 | HUKUM OLCUMU (Ek 3): VERI_YOK n 5/250, esik 3.697; DUSUK GUC (1 puanda ~%22; KENAR_YOK = olculemedi).
 
 Bagliyici olcum: gerceklesebilir (d+1 acilis -> d+10 kapanis). Bilgi: kapanistan kapanisa 2.427; kombinasyon kirilimi {'F+T': {'ort': 1.037, 'aday': 12}, 'F+T+A': {'ort': 5.705, 'aday': 3}}; tekrar orani 0.467; T+10 fiyati olmadigi icin dislanan 0.
-Gun sayaci: adayli 14, olgun (T+10 doldu) 5, olculemeyen (tum adaylar dislandi) 0, gec yayin (d+1 acilisindan sonra yayimlandi; olcume girmez) 0. Yayin zamani kaynagi: depoya ilk commit 13 gun, uretim zamani (commit bulunamadi) 1 gun.
+Gun sayaci: adayli 14, olgun (T+10 doldu) 5, olculemeyen (tum adaylar dislandi) 0, gec yayin (d+1 acilisindan sonra yayimlandi; olcume girmez) 0. Yayin zamani kaynagi: depoya ilk commit 14 gun, uretim zamani (commit bulunamadi) 0 gun.
 Grup-ardisik (ONAYLI): durum VERI_YOK, sonraki resmi bakis 15. olculen gunde z >= 7.626, kosullu guc None.
 Kural surumu: ON_KAYIT_ARDISIK + EK2 (esik carpani 1.701); resmi bakis esikleri 7.626, 6.375, 5.613, 5.13, 4.739, 4.368, 4.127, 3.924, 3.727, 3.576.
 
