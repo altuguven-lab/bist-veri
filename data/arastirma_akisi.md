@@ -114,7 +114,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Küresel kurum görünümleri ve yayınları (son 14 gün; haber ◐, kurum sayfası ✅)
 
-- (yok)
+- 2026-12-31 **ING**: [Commodities, Food & Agri 31 December US copper tariffs deepen global supply divide Copper surges as US confirms tariffs](https://think.ing.com/articles/us-copper-tariffs-deepen-global-supply-divide/)
 
 ## Yabancı aracı kurum takas haberleri (son 7 gün, ◐; araştırma değil, işlem akışı)
 
