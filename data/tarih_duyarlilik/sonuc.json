@@ -1,0 +1,171 @@
+{
+ "uretim_utc": "2026-12-31T10:25",
+ "on_kayit_sha256": "cc8557808d04540059a84ce575a8355c85bff38e7a3c3d53a361f002ddfd4714",
+ "cekim": 60,
+ "donemler": {
+  "2016": {
+   "ay": 60,
+   "bagisci": 97,
+   "kap_tarihli_pay_pct": 4.2,
+   "onceki_secimle_eslesme_pct": 99.4,
+   "nakit": 16.08,
+   "senaryo": {
+    "MEVCUT": {
+     "Evren_esit": 28.33,
+     "P5": 39.51,
+     "P6": 33.59,
+     "P5_fark": 11.18,
+     "P6_fark": 5.26
+    },
+    "KOTUMSER": {
+     "Evren_esit": 28.34,
+     "P5": 37.88,
+     "P6": 31.66,
+     "P5_fark": 9.54,
+     "P6_fark": 3.32
+    },
+    "GERCEKCI": {
+     "Evren_esit": {
+      "medyan": 28.28,
+      "p5": 28.23,
+      "p95": 28.37
+     },
+     "P5": {
+      "medyan": 41.06,
+      "p5": 37.68,
+      "p95": 45.4
+     },
+     "P6": {
+      "medyan": 36.49,
+      "p5": 33.03,
+      "p95": 39.8
+     },
+     "P5_fark": {
+      "medyan": 12.7,
+      "p5": 9.34,
+      "p95": 17.15
+     },
+     "P6_fark": {
+      "medyan": 8.19,
+      "p5": 4.74,
+      "p95": 11.57
+     }
+    }
+   },
+   "etiket": {
+    "P5": "DAYANIKLI",
+    "P6": "DAYANIKLI"
+   }
+  },
+  "2021": {
+   "ay": 66,
+   "bagisci": 97,
+   "kap_tarihli_pay_pct": 70.5,
+   "onceki_secimle_eslesme_pct": 97.0,
+   "nakit": 36.73,
+   "senaryo": {
+    "MEVCUT": {
+     "Evren_esit": 35.9,
+     "P5": 43.48,
+     "P6": 49.96,
+     "P5_fark": 7.57,
+     "P6_fark": 14.06
+    },
+    "KOTUMSER": {
+     "Evren_esit": 35.89,
+     "P5": 44.01,
+     "P6": 53.49,
+     "P5_fark": 8.13,
+     "P6_fark": 17.61
+    },
+    "KAP_YOK": {
+     "Evren_esit": 35.85,
+     "P5": 32.62,
+     "P6": 46.58,
+     "P5_fark": -3.24,
+     "P6_fark": 10.72
+    },
+    "GERCEKCI": {
+     "Evren_esit": {
+      "medyan": 35.89,
+      "p5": 35.85,
+      "p95": 35.89
+     },
+     "P5": {
+      "medyan": 48.19,
+      "p5": 44.49,
+      "p95": 51.68
+     },
+     "P6": {
+      "medyan": 55.35,
+      "p5": 52.5,
+      "p95": 58.1
+     },
+     "P5_fark": {
+      "medyan": 12.3,
+      "p5": 8.61,
+      "p95": 15.8
+     },
+     "P6_fark": {
+      "medyan": 19.46,
+      "p5": 16.65,
+      "p95": 22.22
+     }
+    }
+   },
+   "etiket": {
+    "P5": "DAYANIKLI",
+    "P6": "DAYANIKLI"
+   }
+  }
+ },
+ "meta": {
+  "data_asof": "2026-12-31",
+  "price_provider": "yfinance",
+  "adjustment": "ham_kapanis+bedelsiz_duzeltme (h_testleri.panel_kur adj=False)",
+  "universe_asof": "nokta_zaman",
+  "fundamental_asof": "nokta_zaman (KAP tarihi; yoksa donem sonu + yasal gecikme)",
+  "missing_rate": null,
+  "source_hash": "a232e1eb47945f40",
+  "veri_hashleri": {
+   "mali_tablolar": {
+    "hash": "bb7d3ca7116cb3d3",
+    "dosya": 105
+   },
+   "kap_tarihleri": {
+    "hash": "a98c81fb48b4fd90",
+    "dosya": 1
+   },
+   "endeks_uyelik": {
+    "hash": "c905fda385c1b856",
+    "dosya": 1
+   },
+   "sektor_haritasi": {
+    "hash": "2d413e89950b16b1",
+    "dosya": 2
+   },
+   "faiz_makro": {
+    "hash": "765e753bdc019f2a",
+    "dosya": 2
+   },
+   "kap_haber": {
+    "hash": "56e85ca91ded012f",
+    "dosya": 1
+   }
+  },
+  "execution_model": "kayit gununden sonraki ilk islem gunu acilisi",
+  "transaction_cost_model": "tek yon %0,125 (portfoy_kiyas.YON_MALIYET)",
+  "research_family": "TARIH_DUYARLILIK",
+  "trial_count": {
+   "alt": 394,
+   "merkez": 440,
+   "ust": 880
+  },
+  "code_commit": "46e433f6f10af4985fe8844b419a8852956257ff",
+  "paketler": {
+   "pandas": "3.1.2",
+   "numpy": "2.4.6",
+   "yfinance": "0.2.66"
+  }
+ }
+}
