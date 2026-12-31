@@ -85,6 +85,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## İş Yatırım yayınları (son 24 saat, birincil)
 
+- 2026-12-31 [Günlük Açığa Satış Bilgileri 31/12/2026](https://arastirma.isyatirim.com.tr/2026/12/31/gunluk-aciga-satis-bilgileri-31-12-2026/) (diger)
 - 2026-12-30 [İş Varant Raporu: İş Varant 30/12/2026](https://arastirma.isyatirim.com.tr/2026/12/30/is-varant-raporu-is-varant-30-12-2026/) (diger)
 - 2026-12-30 [FX Teknik Analiz Raporu 30/12/2026](https://arastirma.isyatirim.com.tr/2026/12/30/fx-teknik-analiz-raporu-30-12-2026/) (diger)
 - 2026-12-30 [ELÜS Günlük Bülteni 30/12/2026](https://arastirma.isyatirim.com.tr/2026/12/30/elus-gunluk-bulteni-30-12-2026/) (diger)
@@ -95,15 +96,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-30 [Günlük Yabancı Oranları 30/12/2026](https://arastirma.isyatirim.com.tr/2026/12/30/gunluk-yabanci-oranlari-30-12-2026/) (diger)
 - 2026-12-30 [Teknik Bülten 30/12/2026](https://arastirma.isyatirim.com.tr/2026/12/30/teknik-bulten-30-12-2026/) (diger)
 - 2026-12-30 [Günlük Açığa Satış Bilgileri 30/12/2026](https://arastirma.isyatirim.com.tr/2026/12/30/gunluk-aciga-satis-bilgileri-30-12-2026/) (diger)
-- 2026-12-29 [Uluslararası Piyasalar Kapanış Raporu – 29.12.2026](https://arastirma.isyatirim.com.tr/2026/12/30/uluslararasi-piyasalar-kapanis-raporu-29-12-2026/) (diger)
-- 2026-12-29 [İş Varant Raporu: İş Varant 29/12/2026](https://arastirma.isyatirim.com.tr/2026/12/29/is-varant-raporu-is-varant-29-12-2026/) (diger)
-- 2026-12-29 [FX Teknik Analiz Raporu 29/12/2026](https://arastirma.isyatirim.com.tr/2026/12/29/fx-teknik-analiz-raporu-29-12-2026/) (diger)
-- 2026-12-29 [ELÜS Günlük Bülteni 29/12/2026](https://arastirma.isyatirim.com.tr/2026/12/29/elus-gunluk-bulteni-29-12-2026/) (diger)
-- 2026-12-29 [Piyasalarda Bugün 29/12/2026](https://arastirma.isyatirim.com.tr/2026/12/29/piyasalarda-bugun-29-12-2026/) (diger)
-- 2026-12-29 [Pay Geri Alımları 29/12/2026](https://arastirma.isyatirim.com.tr/2026/12/29/pay-geri-alimlari-29-12-2026/) (diger)
-- 2026-12-29 [Günlük Yabancı Oranları 29/12/2026](https://arastirma.isyatirim.com.tr/2026/12/29/gunluk-yabanci-oranlari-29-12-2026/) (diger)
-- 2026-12-29 [Teknik Bülten 29/12/2026](https://arastirma.isyatirim.com.tr/2026/12/29/teknik-bulten-29-12-2026/) (diger)
-- 2026-12-29 [Günlük Açığa Satış Bilgileri 29/12/2026](https://arastirma.isyatirim.com.tr/2026/12/29/gunluk-aciga-satis-bilgileri-29-12-2026/) (diger)
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
@@ -115,8 +107,7 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 
 ## Küresel kurum görünümleri ve yayınları (son 14 gün; haber ◐, kurum sayfası ✅)
 
-- 2026-12-23 **ING**: [Manufacturing and Retail 23 December Bio-energie in 2027: groei in Europa, stagnatie in VS Vooruitzichten voor bio-energie zoals biomethaan groen gas en biobrandstoffen](https://think.ing.com/articles/bio-energie-in-2027-groei-in-europa-stagnatie-in-vs/)
-- 2026-12-23 **ING**: [Report 23 December Wrapping up Europe’s Pitch Book with fun facts for the festive season Europe’s Pitch Book, all wrapped up in one festive package](https://think.ing.com/reports/wrapping-up-europes-pitch-book-with-fun-facts-for-the-festive-season-report/)
+- (yok)
 
 ## Yabancı aracı kurum takas haberleri (son 7 gün, ◐; araştırma değil, işlem akışı)
 
