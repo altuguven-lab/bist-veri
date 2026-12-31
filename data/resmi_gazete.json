@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-12-31T05:23",
+ "uretim_utc": "2026-12-31T07:24",
  "kaynak": "resmigazete.gov.tr gunluk fihrist (birincil, Actions okumasi)",
  "durum": [
   {
@@ -8,13 +8,22 @@
    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231.htm",
    "durum": 200,
    "sayi": null,
-   "baslik": 30,
+   "baslik": 31,
    "onemli": 9
   },
   {
    "gun": "2026-12-31",
    "ek": "M1",
    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M1.htm",
+   "durum": 200,
+   "sayi": null,
+   "baslik": 1,
+   "onemli": 0
+  },
+  {
+   "gun": "2026-12-31",
+   "ek": "M2",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M2.htm",
    "durum": 404
   },
   {
@@ -55,6 +64,24 @@
   }
  ],
  "gunler": [
+  {
+   "gun": "2026-12-31",
+   "ek": "M1",
+   "sayi": "33477",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M1.htm",
+   "ogeler": [
+    {
+     "baslik": "7600 2027 Yılı Merkezi Yönetim Bütçe Kanunu",
+     "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M1-1.htm",
+     "bolum": "YASAMA BÖLÜMÜ",
+     "onemli": false,
+     "kurum": null,
+     "icerik": null
+    }
+   ],
+   "okuma_utc": "2026-12-31T07:24",
+   "sayi_kaynagi": "teblig sayfasi"
+  },
   {
    "gun": "2026-12-31",
    "ek": "",
@@ -247,31 +274,48 @@
      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-16.htm",
      "bolum": "VE İDARE BÖLÜMÜ",
      "onemli": false,
-     "kurum": null,
+     "kurum": "Çalışma ve Sosyal Güvenlik Bakanlığından",
      "icerik": null
     },
     {
      "baslik": "–– Otomotiv Ürünlerine İlişkin Piyasa Gözetimi ve Denetimi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-17.htm",
      "bolum": "VE İDARE BÖLÜMÜ",
-     "onemli": false,
-     "kurum": null,
-     "icerik": null
+     "onemli": true,
+     "kurum": "Sanayi ve Teknoloji Bakanlığından",
+     "icerik": {
+      "yururluk": "MADDE 10- Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+      "alinti": [],
+      "durum": 200,
+      "ocr": null
+     }
     },
     {
      "baslik": "–– Elektrik Dağıtım Şirketlerinin Satın Alma ve Satış İşlemleri Uygulama Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-18.htm",
      "bolum": "VE İDARE BÖLÜMÜ",
-     "onemli": false,
-     "kurum": null,
-     "icerik": null
+     "onemli": true,
+     "kurum": "Enerji Piyasası Düzenleme Kurumundan",
+     "icerik": {
+      "yururluk": "MADDE 15- Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+      "alinti": [
+       "c) İktisadî ve teknik bütünlük dikkate alınarak 300.000 TL’nin altında maliyeti olan yapım, mal ve hizmet alımı işlerini.",
+       "…lanacak olan işlerin üst limit tutarı, her bir sözleşme yılı için uygulama dönemine ait ilk onaylı yatırım planında yer alan yıllık yatırım tavanının %10’unu aşamaz.",
+       "…e) Sözleşmesine ve ilgili mevzuata uygun şekilde; herhangi bir sebeple yüklenicinin namı hesabına yaptırılması gereken işler ile fiziki gerçekleşmesi %75 veya üzerinde olan; fesih veya tasfiye edilen işlerin tamamlatılmasına yönelik işler, f) Kurum tarafından kabul edilen Ar-Ge projelerinden, sonuç r",
+       "…ülkede kamu görevlilerine rüşvet verme suçundan dolayı hükümlü bulunan gerçek kişiler ve bu suçlardan hükümlü bulunan gerçek kişilerin yetkilisi veya %10’dan fazla doğrudan ya da dolaylı ortak olduğu tüzel kişiler.",
+       "İstenecek iş deneyim belgesi tutarları, isteklinin, her bir sözleşme için yıllık toplam teklif bedeli tutarının %150’sinden fazla %25’inden az olamaz.",
+       "Malzeme ihalelerinde, malzeme tedarikinin ve garanti şartlarının belgelendirilmesi halinde söz konusu belgeler iş deneyim belgesi olarak kabul edilebilir ve %25 asgari iş deneyim belgesi şartı aranmayabilir."
+      ],
+      "durum": 200,
+      "ocr": null
+     }
     },
     {
      "baslik": "–– Hukuk Muhakemeleri Kanunu Hakem Ücret Tarifesi",
      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-19.htm",
      "bolum": "VE İDARE BÖLÜMÜ",
      "onemli": false,
-     "kurum": null,
+     "kurum": "Adalet Bakanlığından",
      "icerik": null
     },
     {
@@ -279,7 +323,7 @@
      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-20.htm",
      "bolum": "VE İDARE BÖLÜMÜ",
      "onemli": false,
-     "kurum": null,
+     "kurum": "Ticaret Bakanlığından",
      "icerik": null
     },
     {
@@ -287,7 +331,7 @@
      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-21.htm",
      "bolum": "VE İDARE BÖLÜMÜ",
      "onemli": false,
-     "kurum": null,
+     "kurum": "Ticaret Bakanlığından",
      "icerik": null
     },
     {
@@ -1325,6 +1369,6 @@
    "sayi_kaynagi": "teblig sayfasi"
   }
  ],
- "icerik_okunan": 16,
+ "icerik_okunan": 8,
  "not": "Baslik + yayimlayan kurum + metinden kisa alinti (oran/tutar/tarih ve yururluk cumlesi); tam metin saklanmaz. 'onemli' = baslik ya da kurum eslesmesi. Salt veri, tavsiye degildir."
 }

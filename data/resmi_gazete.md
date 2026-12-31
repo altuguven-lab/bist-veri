@@ -1,8 +1,11 @@
 # Resmi Gazete - piyasa ile ilgili basliklar (son 7 gun; salt veri, tavsiye degildir)
 
-Uretim 2026-12-31T05:23 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+Uretim 2026-12-31T07:24 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
 
-## 2026-12-31 - sayi 33477 (30 baslik, 9 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231.htm)
+## 2026-12-31M1 - sayi 33477 (1 baslik, 0 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M1.htm)
+- (ilgili baslik yok)
+
+## 2026-12-31 - sayi 33477 (30 baslik, 11 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231.htm)
 - [–– 4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı Listenin (B) Cetvelinde Yer Alan Bazı Mallara Uygulanan Özel Tüketim Vergisi Oranları ve Maktu Vergi Tutarlarının Yeniden Belirlenmesi Ha](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-3.pdf)
   - Yururluk: MADDE 2- (1) Bu Karar 4/1/2027 tarihinde yürürlüğe girer.
   - 31 Aralık 2026 PERŞEMBE Resmi Gazete Sayı : 33477 CUMHURBAŞKANI KARARI Karar Sayısı: 12185 4760 sayılı Özel Tüketim Vergisi Kanununa ekli (111) sayılı listenin (B)…
@@ -34,6 +37,14 @@ Uretim 2026-12-31T05:23 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil
   - CUMHURBAŞKANI KARARI Karar Sayısı: 12191 30 Aralık 2026 Recep Tayyip ERDOĞAN CUMHURBAŞKANI 31 Aralık 2026 PERŞEMBE Resmî Gazete Sayı : 33477
 - [–– Türkiye Halk Bankası Anonim Şirketince Esnaf ve Sanatkârlara Hazine Faiz Destekli Yatırım ve İşletme Kredisi Kullandırılmasına İlişkin Kararda Değişiklik Yapılmasına Dair Karar (Karar Sayısı: 12192](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-10.pdf)
   - CUMHURBAŞKANI KARARI Karar Sayısı: 12192 30 Aralık 2026 Recep Tayyip ERDOĞAN CUMHURBAŞKANI 31 Aralık 2026 PERŞEMBE Resmî Gazete Sayı : 33477
+- [–– Otomotiv Ürünlerine İlişkin Piyasa Gözetimi ve Denetimi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-17.htm) — Sanayi ve Teknoloji Bakanlığından
+  - Yururluk: MADDE 10- Bu Yönetmelik yayımı tarihinde yürürlüğe girer.
+- [–– Elektrik Dağıtım Şirketlerinin Satın Alma ve Satış İşlemleri Uygulama Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-18.htm) — Enerji Piyasası Düzenleme Kurumundan
+  - Yururluk: MADDE 15- Bu Yönetmelik yayımı tarihinde yürürlüğe girer.
+  - c) İktisadî ve teknik bütünlük dikkate alınarak 300.000 TL’nin altında maliyeti olan yapım, mal ve hizmet alımı işlerini.
+  - …lanacak olan işlerin üst limit tutarı, her bir sözleşme yılı için uygulama dönemine ait ilk onaylı yatırım planında yer alan yıllık yatırım tavanının %10’unu aşamaz.
+  - …e) Sözleşmesine ve ilgili mevzuata uygun şekilde; herhangi bir sebeple yüklenicinin namı hesabına yaptırılması gereken işler ile fiziki gerçekleşmesi %75 veya üzerinde olan; fesih veya tasfiye edilen işlerin tamamlatılmasına yönelik işler, f) Kurum tarafından kabul edilen Ar-Ge projelerinden, sonuç
+  - …ülkede kamu görevlilerine rüşvet verme suçundan dolayı hükümlü bulunan gerçek kişiler ve bu suçlardan hükümlü bulunan gerçek kişilerin yetkilisi veya %10’dan fazla doğrudan ya da dolaylı ortak olduğu tüzel kişiler.
 - [–– İthalatta Haksız Rekabetin Önlenmesine İlişkin Tebliğ (Tebliğ No: 2026/17)'de Değişiklik Yapılmasına Dair Tebliğ](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-22.htm) — Ticaret Bakanlığından
   - Yururluk: MADDE 4- Bu Tebliğin; a) 1 inci maddesi yayımı tarihini takip eden otuzuncu gün, b) Diğer hükümleri yayımı tarihinde yürürlüğe girer.
   - (6) Gümrük idareleri, 7225.99.00.00.29 ve 7226.99.70.00.29 GTİP’leri altında sınıflandırılan ve önlemden muaf olan “kaplama oranının %90’dan daha az çinko içerdiği boyanmamış ürünlerin” ithalatında Gümrük Genel Tebliği (Serbest Dolaşıma Giriş) (Seri No:18)’nin 5 inci maddesi hükümlerini uygular.”
