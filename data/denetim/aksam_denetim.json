@@ -1,9 +1,9 @@
 {
- "uretim_utc": "2026-12-31T16:57:18.276585+00:00",
- "uretim_tr": "2026-12-31 19:57",
+ "uretim_utc": "2026-12-31T22:20:22.418427+00:00",
+ "uretim_tr": "2027-01-01 01:20",
  "denetlenen_gun": "2026-12-31",
  "not": "Yalniz okur. Salt veri, tavsiye degildir.",
- "calisma_sayisi": 171,
+ "calisma_sayisi": 189,
  "cf_slotlari": [
   {
    "slot_utc": "05:00",
@@ -553,8 +553,8 @@
     "Aksam Denetimi"
    ],
    "baslangic_tr": "19:57",
-   "sonuc": "in_progress",
-   "durum": "CALISIYOR",
+   "sonuc": "success",
+   "durum": "OK",
    "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/53003871451"
   },
   {
@@ -564,7 +564,10 @@
    "workflow": [
     "H5 Alarm Filtresi"
    ],
-   "durum": "BEKLIYOR"
+   "baslangic_tr": "20:11",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/53005935643"
   },
   {
    "slot_utc": "17:30",
@@ -573,7 +576,10 @@
    "workflow": [
     "Konsensus Topla"
    ],
-   "durum": "BEKLIYOR"
+   "baslangic_tr": "20:31",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/53008875914"
   },
   {
    "slot_utc": "17:36",
@@ -582,20 +588,21 @@
    "workflow": [
     "Aday tablosu"
    ],
-   "durum": "BEKLIYOR"
+   "baslangic_tr": "20:37",
+   "sonuc": "success",
+   "durum": "OK",
+   "link": "https://github.com/altuguven-lab/bist-veri/actions/runs/53009755985"
   }
  ],
  "cf_ozet": {
-  "BEKLIYOR": 3,
-  "CALISIYOR": 1,
-  "OK": 45
+  "OK": 49
  },
  "basarisiz": [],
  "schedule_ve_workflow_run": {
   "Aday tablosu (schedule)": 1,
   "Aksam Denetimi (schedule)": 2,
   "Alarm Karnesi (schedule)": 1,
-  "Arastirma Akisi (schedule)": 2,
+  "Arastirma Akisi (schedule)": 3,
   "Açığa Satış Topla (schedule)": 2,
   "BIST Resmi Veri (schedule)": 1,
   "BIST Veri Guncelleme (schedule)": 2,
@@ -611,14 +618,15 @@
   "KAP Bildirim Guncelle (schedule)": 1,
   "KAP Finansal Rapor Tarihleri (schedule)": 2,
   "KAP PDF Ozet (schedule)": 1,
-  "KAP ikincil (schedule)": 2,
+  "KAP ikincil (schedule)": 3,
   "Konsensus Topla (schedule)": 1,
   "Kopru Nabiz (schedule)": 2,
   "Kopru Sessizlik Izleyici (schedule)": 3,
   "Kopru oz testi (schedule)": 1,
-  "Kuresel Gosterge (schedule)": 2,
+  "Kuresel Gosterge (schedule)": 3,
   "Kurum Taramasi (schedule)": 3,
-  "Makro Guncel Durum (workflow_run)": 3,
+  "Makro Akim Reel (schedule)": 1,
+  "Makro Guncel Durum (workflow_run)": 4,
   "Paket83 Olcum (schedule)": 1,
   "Paket83 Olcum (workflow_run)": 3,
   "Risk ve Saglik Paketi (schedule)": 1,
@@ -627,9 +635,9 @@
   "Seans Kapanisi Paketi (schedule)": 1,
   "Senaryo Esik Kontrolu (schedule)": 1,
   "TCMB EVDS Veri (schedule)": 1,
-  "TCMB EVDS Veri (workflow_run)": 1,
-  "TCMB Yayin Takibi (schedule)": 1,
-  "TV Arsiv Birlestir (schedule)": 1,
+  "TCMB EVDS Veri (workflow_run)": 2,
+  "TCMB Yayin Takibi (schedule)": 3,
+  "TV Arsiv Birlestir (schedule)": 2,
   "VIOP Hisse Vadeli Özet (schedule)": 2,
   "Veri Arsivi Gunluk (schedule)": 1,
   "Veri Arsivi Haber (schedule)": 4,
@@ -642,7 +650,7 @@
   "cloudflare_tv_sinyal": 31,
   "cloudflare_kayit": 210,
   "piyasa_gunluk_cf": 1,
-  "toplam_commit": 224
+  "toplam_commit": 241
  },
  "gunluk_ozet_kapsama": {
   "durum": "TAM",
@@ -709,8 +717,8 @@
     "dosya": "data/kap_pdf_ozet.json",
     "ad": "KAP PDF ozetleri",
     "uretim_tr": "2026-12-17 12:57",
-    "yas_saat": 343.0,
-    "izin_saat": 122,
+    "yas_saat": 348.4,
+    "izin_saat": 146,
     "durum": "BAYAT"
    }
   ],
@@ -727,6 +735,10 @@
    {
     "kaynak": "arastirma/haber",
     "neden": "ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi"
+   },
+   {
+    "kaynak": "arastirma/kurum_yayin_sayfalari",
+    "neden": "BOS"
    },
    {
     "kaynak": "arastirma/kuresel_gorunum",
