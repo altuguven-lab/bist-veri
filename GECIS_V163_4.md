@@ -12,6 +12,8 @@ Canlı sürüm **V163.2**'dir ve değişmez. V163.4 yalnız gölgede çalışır
 
 `V163_4_PLAN.md`'deki PN1 (WTI/Brent) ve G8 (gönderim sayacı) bu sürümde **yoktur**. PN1 skoru değiştirebilir, G8 köprü değişikliği ister; ikisi sonraya kalır.
 
+**Derleme (31.12):** İlk sürüm TradingView'de 80.086 token verdi (sınır 80.000). paket219 yalnız görsel parçaları çıkardı: panelde hep "BAĞLI DEĞİL" yazan PORTFOY ve RADAR/FOCUS satırları ile NORMAL/DEBUG modunda görünen üç etiket. Skor, karar ve alarmlar aynı.
+
 ## Kurulum (Altuğ; seans dışında, ilk işlem gününden önce)
 1. TradingView → Pine Editor → yeni gösterge. `V163.4_BIST_IRE_FOCUS_ADAY_GOLGE.txt` içeriğinin tamamını yapıştırıp kaydedin, grafiğe ekleyin.
 2. **Derleme hatası çıkarsa durun**, V163.3 gölge alarmlarını silmeyin; hata metnini Claude'a iletin.

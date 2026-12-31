@@ -10,6 +10,9 @@
 //  [G6d] risk_tel sonuna poz_neden: son bekleyen POZ_AZALT'in gonderilmeme nedeni. C = ortak bekleme, D = REDUCE araligi,
 //        P = pozisyon yonetimi kapali, - = bu seansta bekleyen olmadi.
 //  Token: kopru tarafinda okunmayan tel_bas_utc alani cikarildi (G6c sayim kurali aynen surer).
+//  Token (paket219): ilk derleme 80.086 cikti (sinir 80.000). Yalniz GORSEL parcalar cikarildi: panelin sag yarisindaki PORTFOY ve
+//        RADAR/FOCUS satirlari (kopru girisleri bagli olmadigi icin hep "BAGLI DEGIL" yaziyordu) ve yalniz NORMAL/DEBUG isaret modunda
+//        gorunen EARLY / RELOAD / LC etiketleri. Skor, karar, alarm, lot ve ETK kayitlari DEGISMEDI.
 // ==========================================================================================================
 // V163.3 ADAY GOLGE (08.12.2026, paket91) - YALNIZ HATA DUZELTMELERI, canli V163.2 DEGISMEZ.
 // Gölge düzende çalışır; webhook schemaVersion "v163.3-golge" -> köprü ayrı dosyaya yazar (data/tv_alerts_golge.json),
@@ -3090,7 +3093,6 @@ plot(_showPlan and not (portfolioPosition or _v112Open) and not _planPasif ? f_b
 plot(_showPlan and (portfolioPosition or _v112Open) ? f_bistRound(_tp1Level) : _showPlan and not _planPasif ? f_bistRound(_planTp1) : na, "TP1 / AZALT", color=color.new(YLW_g, 0), linewidth=3, style=plot.style_stepline)
 plot(_showPlan and (portfolioPosition or _v112Open) ? f_bistRound(_tp2Level) : _showPlan and not _planPasif ? f_bistRound(_planTp2) : na, "TP2 / KAR KORU", color=color.new(BLU_g, 0), linewidth=3, style=plot.style_stepline)
 _labelCore = _showClassicMarks and markerMode != "OFF" and _recentMarker
-_labelLcReload = _showClassicMarks and (markerMode == "NORMAL" or markerMode == "DEBUG") and _recentMarker
 _reducePulse = _exitWatchRaw and not _exitWatchRaw[1]
 _trimPulse = _pozAzaltRaw and not _pozAzaltRaw[1]
 _exitPulse = _urgentExitRaw and not _urgentExitRaw[1]
@@ -3109,9 +3111,6 @@ plotshape(realBuy          and _labelCore, "REAL",       shape.labelup,      loc
 // hepsi salt gorsel/debug amacliydi (_labelDebug ile gated), karar
 // mantigina etkisi yok, ilgili degiskenler (cvdBullDiv vb.) hala normal
 // sekilde kullaniliyor.
-plotshape(_xbankEarlyLeader and not _xbankEarlyLeader[1] and _labelLcReload, "XBANK_EARLY_LEADER", shape.labelup, location.belowbar, color=color.rgb(0,255,110), textcolor=color.black, text="EARLY", size=size.normal)
-plotshape(_reloadSignal and not _reloadSignal[1] and _labelLcReload, "RELOAD", shape.labelup, location.belowbar, color=color.rgb(80,190,255), textcolor=color.black, text="RELOAD", size=size.small)
-plotshape(_leaderCandidate and _labelLcReload, "LEADER_CANDIDATE", shape.labelup, location.belowbar, color=color.rgb(0,210,140), textcolor=color.black, text="LC", size=size.small)
 plotshape(partialTPZone  and _showClassicMarks, "PTP",  shape.triangleup, location.abovebar, color=color.rgb(0,200,100), textcolor=color.white, text="TP1", size=size.tiny)
 plotshape(partialTP2Zone and _showClassicMarks, "PTP2", shape.triangleup, location.abovebar, color=color.rgb(0,255,120), textcolor=color.black, text="TP2", size=size.small)
 plotshape(_reduceMark, "RD", shape.labeldown, location.abovebar, color=color.rgb(255,200,0), textcolor=color.black, text="RD", size=size.tiny)
@@ -3385,18 +3384,12 @@ f_dashCompact() =>
         f_cell(6, 3, "OOS", HC, T)
         f_cell(6, 4, "N" + str.tostring(_oosN) + " WR" + str.tostring(math.round(_oosWr)) + "%", f_perfClr(_oosN, _oosWr), T)
         f_cell(6, 5, "PF" + (_oosPf >= 999 ? " N/A" : str.tostring(_oosPf, "#.#")), f_perfClr(_oosN, _oosWr), T)
-        f_cell(7, 3, "PORTFOY", HC, T)
-        f_cell(7, 4, not sectorBridgeConnected ? "BAGLI DEGIL" : portfolioRiskWarn ? "SEKTOR YOGUN" : "OK", not sectorBridgeConnected ? GRY : portfolioRiskWarn ? ORG : GRN, T)
-        f_cell(7, 5, not dirAlignBridgeConnected ? "BAGLI DEGIL" : dirAlignRiskWarn ? "YON TEK" : "OK", not dirAlignBridgeConnected ? GRY : dirAlignRiskWarn ? ORG : GRN, T)
         f_cell(8, 3, "BOYUT KESIM", HC, T)
         f_cell(8, 4, portfolioRiskMult < 1.0 ? str.tostring(math.round((1.0 - portfolioRiskMult) * 100)) + "% KESILDI" : "KESINTI YOK", portfolioRiskMult < 1.0 ? RED : GRN, T)
         f_cell(8, 5, "N" + str.tostring(_kgsLotSize) + (symWhipsawMult < 1.0 ? " SAL" + str.tostring(symWhipsawCount) : ""), symWhipsawMult < 1.0 ? RED : portfolioRiskMult < 1.0 ? RED : GRN, T)
         f_cell(9, 3, "RISK (R1)", HC, T)
         f_cell(9, 4, "VOL %" + str.tostring(_dVolPct, "#.0") + " LOT x" + str.tostring(_lotCarpan, "#.00"), GRY, T)
         f_cell(9, 5, "FEL " + str.tostring(f_bistRound(_felRef * 0.95)) + " / " + str.tostring(f_bistRound(_felRef * 0.92)), GRY, T)
-        f_cell(11, 3, "RADAR/FOCUS", HC, T)
-        f_cell(11, 4, radarDecTxt, radarDecTxt == "BUY" ? GRN : radarDecTxt == "AVOID" ? RED : radarDecTxt == "BAGLI DEGIL" ? GRY : ORG, T)
-        f_cell(11, 5, crossSystemTxt, crossSystemTxt == "RADAR + FOCUS UYUMLU" ? GRN : crossSystemTxt == "CELISKI / MANUEL KONTROL" ? RED : crossSystemTxt == "RADAR GUCLU / SETUP BEKLE" ? ORG : GRY, T)
         // KABUL KRITERI (kurumsal ek panel gorunumu, 6 yeni satir 18-24, tablo tasmadi
         // cunku onceden 28 satirin sadece 18'i kullaniliyordu) KARSILANDI: evet
 f_dash1() => 0

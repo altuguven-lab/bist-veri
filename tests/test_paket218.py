@@ -41,7 +41,9 @@ def test_sinyal_listeleri_hizali():
 def test_yalniz_beklenen_satirlar_degisti():
     a, b = set(_kod(A).splitlines()), set(_kod(B).splitlines())
     eksilen = [x for x in _kod(A).splitlines() if x not in b]
-    assert len(eksilen) <= 14, eksilen
+    assert len(eksilen) <= 24, eksilen
+    gorsel = ("plotshape(", "        f_cell(", "_labelLcReload")
+    assert len([x for x in eksilen if not x.startswith(gorsel)]) <= 14          # gorsel disi degisiklik artmadi (paket219)
     for ad in ("eliteBuy =", "realBuy =", "canAlert =", "_urgentExitAlert =", "if ((_p1Alert"):
         assert next(x for x in a if x.startswith(ad)) in b
     assert "_telBasT" not in _kod(B) and "tel_bas_utc" not in _kod(B)
@@ -49,10 +51,17 @@ def test_yalniz_beklenen_satirlar_degisti():
 
 def test_sayilar_ve_surum():
     assert _kod(A).count("request.security(") == _kod(B).count("request.security(")
-    assert _kod(A).count("plotshape(") == _kod(B).count("plotshape(") and _kod(B).count("alert('") == 1
+    assert _kod(A).count("plotshape(") - 3 == _kod(B).count("plotshape(") and _kod(B).count("alert('") == 1
     assert '"schemaVersion": "v163.4-golge"' in B and "v163.3-golge\", \"carrier" not in B
     for q in (_kod(B),):
         assert q.count("(") == q.count(")") and q.count("[") == q.count("]")
+
+
+def test_cikarilan_parcalar_baska_yerde_kullanilmiyor():
+    b = _kod(B)
+    assert "_labelLcReload" not in b and "RADAR/FOCUS" not in b
+    for ad in ('"ETK_TP2"', "ELITE", '"TP2"', '"REAL"', 'f_cell(8, 1,', 'f_cell(6, 3, "OOS"'):
+        assert ad in b
 
 
 def _k(sinyal, bar, sv, **ek):
