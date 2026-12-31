@@ -1,6 +1,6 @@
 # Yakalama orani ve getiri ayristirmasi (bilgi katmani; tavsiye degildir)
 
-Uretim 2026-12-30T23:48 UTC | on kayit: 2026-12-16
+Uretim 2026-12-31T23:44 UTC | on kayit: 2026-12-16
 
 R = P (piyasa, BIST 100 esit agirlik) + S (secim: ayni hissenin yakin pencerelerdeki ortalamasi - piyasa) + Z (zamanlama: secilen giris aninin yakin girislere ustunlugu). Yakalama = R / pencere icindeki en iyi tek alis-satis. Birim: olay basina %, maliyet sonrasi.
 
@@ -8,8 +8,8 @@ Olay, kaydirilmis 20 pencerenin hepsi (giris -10..+10 islem gunu) fiyatlanabildi
 
 | Grup | Olay (gun) / bekleyen / olculemez | R | P | S | Z | Z gun-t | Z plasebo p | Yakalama medyan | Tavan ort. | Hukum |
 |---|---|---|---|---|---|---|---|---|---|---|
-| ADAY | 0 / 39 / 0 | - | - | - | - | - | - | - | - | VERI_YOK |
-| P2a | 5 (4) / 11 / 0 | 0.802 | -0.555 | 0.632 | 0.726 | 1.01 | 0.29 | 0.427 | 3.109 | BEKLIYOR (gereken 40) |
+| ADAY | 0 / 42 / 0 | - | - | - | - | - | - | - | - | VERI_YOK |
+| P2a | 6 (5) / 10 / 0 | 0.22 | -0.461 | 0.451 | 0.23 | 0.41 | 0.4112 | -0.717 | 2.832 | BEKLIYOR (gereken 40) |
 | P2b | 3 (2) / 8 / 0 | -0.036 | -0.443 | 0.384 | 0.023 | None | 0.4704 | 0.427 | 2.476 | BEKLIYOR (gereken 40) |
 
 Kural surumu: YAKALAMA + EK1 (16.12.2026, 17.12 eki): ayni fiyat kaynagi/maliyet, ortak yayin kaydi, gun bloklu plasebo, ilk N olay; kalici kimlik, OLCULEMEZ kurali (bekleme 5 islem gunu). Aday gunleri: gec yayin 0, yayin kaniti yok 0 (ikisi de olcume girmez).
