@@ -1,8 +1,8 @@
 {
- "uretim_utc": "2026-12-31T11:53",
+ "uretim_utc": "2026-12-31T16:44",
  "on_kayit_sha": "0529bca3f6bf2195d71d9bfa9b3b4fb0bfc3b52ed03ae164875799076664a84f",
  "baslangic": "2026-12-10",
- "gecen_gun": 15,
+ "gecen_gun": 16,
  "alarmlar": {
   "ACIL_CIK": {
    "hukum": "ARA_RAPOR",
@@ -82,75 +82,75 @@
   },
   "IC_STOP": {
    "hukum": "ARA_RAPOR",
-   "olay": 42,
-   "olgun": 16,
-   "farkli_seans": 5,
+   "olay": 48,
+   "olgun": 18,
+   "farkli_seans": 6,
    "bayrakli_oran": 0.0,
-   "ort_d10": -0.159,
-   "t_gun_kumeli": -0.32,
-   "G_kume": 5,
-   "plasebo_p": 0.9757,
+   "ort_d10": -0.961,
+   "t_gun_kumeli": -1.03,
+   "G_kume": 6,
+   "plasebo_p": 0.9936,
    "hafta_bootstrap_ga95": [
-    -0.1684,
-    -0.1465
+    -1.7542,
+    -0.1684
    ],
-   "carpiklik": 0.583,
-   "kumulatif_azami_dusus_puan": -19.004,
+   "carpiklik": 0.619,
+   "kumulatif_azami_dusus_puan": -27.338,
    "en_kotu": -8.659,
    "ikincil": {
     "d3": {
-     "n": 16,
-     "ort": 0.237,
-     "medyan": 0.607
+     "n": 18,
+     "ort": 0.284,
+     "medyan": 0.639
     },
     "d20": null,
     "d10_iyimser": {
-     "n": 16,
-     "ort": -0.131,
-     "medyan": -2.017
+     "n": 18,
+     "ort": -0.965,
+     "medyan": -2.146
     },
     "d10_muhafazakar": {
-     "n": 16,
-     "ort": -0.152,
-     "medyan": -2.025
+     "n": 18,
+     "ort": -0.954,
+     "medyan": -2.328
     },
     "d10_cift_yon": {
-     "n": 16,
-     "ort": -0.284,
-     "medyan": -2.315
+     "n": 18,
+     "ort": -1.086,
+     "medyan": -2.514
     },
     "d10_stres": {
-     "n": 16,
-     "ort": -0.284,
-     "medyan": -2.315
+     "n": 18,
+     "ort": -1.086,
+     "medyan": -2.514
     },
     "d10_cift_yon_stres": {
-     "n": 16,
-     "ort": -0.534,
-     "medyan": -2.565
+     "n": 18,
+     "ort": -1.336,
+     "medyan": -2.764
     },
     "d10_ertesi_acilis": {
-     "n": 15,
-     "ort": 0.04,
-     "medyan": -0.501
+     "n": 16,
+     "ort": -0.184,
+     "medyan": -0.879
     },
     "seans_ici": {
-     "n": 16,
-     "ort": 0.138,
-     "medyan": -0.03
+     "n": 18,
+     "ort": 0.105,
+     "medyan": -0.072
     },
     "d10_xu100": {
-     "n": 16,
-     "ort": 2.109,
-     "medyan": 1.008
+     "n": 18,
+     "ort": 1.79,
+     "medyan": 0.143
     },
     "d10_sektor": {
-     "n": 13,
-     "ort": -1.238,
-     "medyan": -0.485
+     "n": 15,
+     "ort": -1.717,
+     "medyan": -3.452
     }
    },
-   "plasebo_ort_d10": 3.875,
+   "plasebo_ort_d10": 3.76,
    "G_kohortu": {
     "olay": 0,
     "ort_d10": null,
@@ -158,13 +158,13 @@
     "etiket_sarti_10_olay": false
    },
    "poz_kaynak": {
-    "NONE": 23,
-    "RESEARCH": 19
+    "NONE": 26,
+    "RESEARCH": 22
    },
    "surum_kirilimi": {
     "v163.2": {
-     "n": 16,
-     "ort": -0.159
+     "n": 18,
+     "ort": -0.961
     }
    }
   }

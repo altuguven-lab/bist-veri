@@ -7,15 +7,15 @@ Guncel durum (HUKUM DEGILDIR): 17 seans · sonraki bakis 120. seans
 
 | Portfoy | Toplam % | Maks dusus % |
 |---|---|---|
-| ORAN | 4.842 | -0.66 |
-| SABIT | 5.819 | -0.961 |
-| XU030 | 9.278 | -1.906 |
+| ORAN | 5.458 | -0.66 |
+| SABIT | 6.681 | -0.961 |
+| XU030 | 10.92 | -1.906 |
 | NAKIT | 2.393 | 0.0 |
 
 | Fark | Toplam fark (puan) | t (gunluk) |
 |---|---|---|
-| ORAN-NAKIT | 2.449 | 1.07 |
-| ORAN-SABIT | -0.977 | -1.08 |
-| ORAN-XU030 | -4.436 | -1.19 |
+| ORAN-NAKIT | 3.065 | 1.28 |
+| ORAN-SABIT | -1.223 | -1.28 |
+| ORAN-XU030 | -5.462 | -1.39 |
 
 Salt olcum; emir uretmez. Gozlem amaclidir, tavsiye degildir.
