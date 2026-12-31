@@ -1,17 +1,16 @@
 # Makro akim ve reel faiz
 
-Kaynak: TCMB EVDS. Son gozlemler - yabanci_hisse_net_mn_usd: 18-12-2026, yabanci_dibs_net_mn_usd: 18-12-2026, yabanci_hisse_stok_mn_usd: 18-12-2026, tufe_beklenti_12ay_pct: 2026-12, tufe_beklenti_gelecek_yil_sonu_pct: 2026-12, politika_faizi_beklenti_12ay_pct: 2026-12, fonlama_maliyeti_pct: 30-12-2026, tlref_pct: 29-12-2026, politika_faizi_bis_pct: 2026-11, tcmb_brut_rezerv_mn_usd: 18-12-2026, reel_efektif_kur_tufe: 2026-11, reel_kesim_guven_MA: 2026-12, rkge_toplam_siparis_MA: 2026-12, rkge_ihracat_siparis_3ay_MA: 2026-12, rkge_yatirim_harcamasi_MA: 2026-12, rkge_genel_gidisat_MA: 2026-12, kko_imalat_MA: 2026-12, tuketici_guven: 2026-12, oncu_gosterge_12ay_degisim: 2026-11, enf_bek_12ay_reel_sektor: 2026-12, enf_bek_12ay_hanehalki: 2026-12, uyp_net_mn_usd: 2026-Q3, uyp_yabanci_hisse_yukumluluk_mn_usd: 2026-Q3, kredi_standartlari_isletme_gecen3ay: 2026-Q3, kredi_talebi_isletme_gecen3ay: 2026-Q3, kredi_standartlari_isletme_gelecek3ay: 2026-Q3.
+Kaynak: TCMB EVDS. Son gozlemler - yabanci_hisse_net_mn_usd: 25-12-2026, yabanci_dibs_net_mn_usd: 25-12-2026, yabanci_hisse_stok_mn_usd: 25-12-2026, tufe_beklenti_12ay_pct: 2026-12, tufe_beklenti_gelecek_yil_sonu_pct: 2026-12, politika_faizi_beklenti_12ay_pct: 2026-12, fonlama_maliyeti_pct: 30-12-2026, tlref_pct: 30-12-2026, politika_faizi_bis_pct: 2026-11, tcmb_brut_rezerv_mn_usd: 25-12-2026, reel_efektif_kur_tufe: 2026-11, reel_kesim_guven_MA: 2026-12, rkge_toplam_siparis_MA: 2026-12, rkge_ihracat_siparis_3ay_MA: 2026-12, rkge_yatirim_harcamasi_MA: 2026-12, rkge_genel_gidisat_MA: 2026-12, kko_imalat_MA: 2026-12, tuketici_guven: 2026-12, oncu_gosterge_12ay_degisim: 2026-11, enf_bek_12ay_reel_sektor: 2026-12, enf_bek_12ay_hanehalki: 2026-12, uyp_net_mn_usd: 2026-Q3, uyp_yabanci_hisse_yukumluluk_mn_usd: 2026-Q3, kredi_standartlari_isletme_gecen3ay: 2026-Q3, kredi_talebi_isletme_gecen3ay: 2026-Q3, kredi_standartlari_isletme_gelecek3ay: 2026-Q3.
 Salt olcum, tavsiye degildir.
 
 ## Yurt disi yerlesikler - hisse senedi (net, milyon USD)
 
-- Son hafta (18-12-2026): 68.02
-- Son 4 hafta: -421.5 | son 13 hafta: -190.4 | yilbasindan: 1387.2
-- Ardisik: 2 hafta giris
+- Son hafta (25-12-2026): 246.79
+- Son 4 hafta: 156.7 | son 13 hafta: -302.2 | yilbasindan: 1634.0
+- Ardisik: 3 hafta giris
 
 | Hafta | Hisse net | DIBS net |
 |---|---|---|
-| 30-10-2026 | -66.27 | -750.39 |
 | 06-11-2026 | 367.18 | 36.93 |
 | 13-11-2026 | 246.75 | 97.58 |
 | 20-11-2026 | -48.37 | -463.73 |
@@ -19,19 +18,20 @@ Salt olcum, tavsiye degildir.
 | 04-12-2026 | -456.55 | -634.55 |
 | 11-12-2026 | 298.41 | -235.46 |
 | 18-12-2026 | 68.02 | -16.13 |
+| 25-12-2026 | 246.79 | 45.81 |
 
 ## Reel faiz
 
 - TCMB agirlikli ortalama fonlama maliyeti: %39.0 (30-12-2026)
 - Politika faizi (PPK 2026-12-10): %36.0
-- BIST TLREF: %38.9909 (29-12-2026)
+- BIST TLREF: %38.9912 (30-12-2026)
 - 12 ay sonrasi TUFE beklentisi: %24.11 (2026-12)
 - Ex-ante reel faiz: **14.89 puan**
 - 12 ay sonrasi politika faizi beklentisi: %29.23 (ima edilen degisim -6.77 puan; taban: PPK politika faizi)
 
 ## TCMB brut rezervleri (milyon USD)
 
-- 18-12-2026: 143260 | haftalik degisim -1040.9 | 4 hafta 1287.5
+- 25-12-2026: 146442 | haftalik degisim 3182.2 | 4 hafta 9784.7
 
 ## Reel efektif kur (TUFE bazli, 2025=100)
 
