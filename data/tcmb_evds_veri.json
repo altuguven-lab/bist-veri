@@ -1,5 +1,5 @@
 {
-  "cekim_zamani_utc": "2026-12-31T07:01:18.044950+00:00",
+  "cekim_zamani_utc": "2026-12-31T13:22:01.288947+00:00",
   "kaynak": "TCMB EVDS - resmi Merkez Bankasi veri sistemi",
   "baslangic_tarihi": "2026-12-01",
   "bitis_tarihi_sorgu": "2999-01-01",
@@ -222,6 +222,34 @@
       "UNIXTIME": {
         "$numberLong": "1798664400"
       }
+    },
+    {
+      "Tarih": "01-01-2027",
+      "TP_DK_USD_A_YTL": null,
+      "UNIXTIME": {
+        "$numberLong": "1798750800"
+      }
+    },
+    {
+      "Tarih": "02-01-2027",
+      "TP_DK_USD_A_YTL": null,
+      "UNIXTIME": {
+        "$numberLong": "1798837200"
+      }
+    },
+    {
+      "Tarih": "03-01-2027",
+      "TP_DK_USD_A_YTL": null,
+      "UNIXTIME": {
+        "$numberLong": "1798923600"
+      }
+    },
+    {
+      "Tarih": "04-01-2027",
+      "TP_DK_USD_A_YTL": "51.59930000",
+      "UNIXTIME": {
+        "$numberLong": "1799010000"
+      }
     }
   ],
   "politika_faiz_seri_kodu": "TP.BISPOLFAIZ.TUR",
@@ -429,6 +457,13 @@
       "USD_satis": 51.701,
       "EUR_alis": 54.7771,
       "EUR_satis": 54.8758
+    },
+    {
+      "Tarih": "04-01-2027",
+      "USD_alis": 51.5993,
+      "USD_satis": 51.6922,
+      "EUR_alis": 54.6376,
+      "EUR_satis": 54.7361
     }
   ],
   "doviz_not": "TCMB gosterge (doviz) kurlari, alis ve satis ayri. 'Tarih' EVDS kayit tarihidir; brifingde hangi serinin (alis/satis) verildigi yazilmalidir.",
@@ -648,6 +683,34 @@
       "TP_DK_USD_A_YTL": "51.60800000",
       "UNIXTIME": {
         "$numberLong": "1798664400"
+      }
+    },
+    {
+      "Tarih": "01-01-2027",
+      "TP_DK_USD_A_YTL": null,
+      "UNIXTIME": {
+        "$numberLong": "1798750800"
+      }
+    },
+    {
+      "Tarih": "02-01-2027",
+      "TP_DK_USD_A_YTL": null,
+      "UNIXTIME": {
+        "$numberLong": "1798837200"
+      }
+    },
+    {
+      "Tarih": "03-01-2027",
+      "TP_DK_USD_A_YTL": null,
+      "UNIXTIME": {
+        "$numberLong": "1798923600"
+      }
+    },
+    {
+      "Tarih": "04-01-2027",
+      "TP_DK_USD_A_YTL": "51.59930000",
+      "UNIXTIME": {
+        "$numberLong": "1799010000"
       }
     }
   ]
