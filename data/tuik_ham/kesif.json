@@ -1,15 +1,15 @@
 {
- "tarih": "2026-12-31T07:21:45.973811+00:00",
+ "tarih": "2026-12-31T11:51:46.673793+00:00",
  "kesif": [
   {
    "url": "https://www.tuik.gov.tr/Kurumsal/GetYillikHaberBulteniListesi?yil=2026",
    "yontem": "json",
    "durum": 200,
    "listeler": {
-    "yayindaOlanlarList": 4047,
-    "yayindaOlmayanlarList": 42
+    "yayindaOlanlarList": 4061,
+    "yayindaOlmayanlarList": 27
    },
-   "olay": 4089,
+   "olay": 4088,
    "gelecek": 45
   },
   {
@@ -18,18 +18,15 @@
    "durum": 200,
    "listeler": {
     "yayindaOlanlarList": 0,
-    "yayindaOlmayanlarList": 1
+    "yayindaOlmayanlarList": 4275
    },
-   "olay": 1,
-   "gelecek": 1
+   "olay": 4275,
+   "gelecek": 4275
   },
   {
    "url": "https://veriportali.tuik.gov.tr/",
-   "durum": 200,
-   "son_url": "https://veriportali.tuik.gov.tr/",
-   "tur": "text/html",
-   "boyut": 3946,
-   "baglantilar": []
+   "durum": "HATA",
+   "hata": "The read operation timed out"
   },
   {
    "url": "https://data.tuik.gov.tr/",
@@ -38,13 +35,40 @@
   },
   {
    "url": "https://www.tuik.gov.tr/",
-   "durum": "HATA",
-   "hata": "The read operation timed out"
+   "durum": 200,
+   "son_url": "https://www.tuik.gov.tr/",
+   "tur": "text/html",
+   "boyut": 441518,
+   "baglantilar": [
+    {
+     "url": "https://www.tuik.gov.tr/Kurumsal/Haber_Bulteni_Hazirlama_El_Kitabi",
+     "yazi": "Haber B&#xFC;lteni Haz&#x131;rlama El Kitab&#x131;"
+    },
+    {
+     "url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
+     "yazi": "VER&#x130; YAYIMLAMA TAKV&#x130;M&#x130;"
+    },
+    {
+     "url": "https://www.tuik.gov.tr/Kurumsal/Haber_Bulteni_Hazirlama_El_Kitabi",
+     "yazi": "Haber B&#xFC;lteni Haz&#x131;rlama El Kitab&#x131;"
+    },
+    {
+     "url": "https://biruni.tuik.gov.tr/yayin/views/visitorPages/index.zul",
+     "yazi": "T&#xDC;&#x130;K Yay&#x131;nlar"
+    },
+    {
+     "url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
+     "yazi": "VER&#x130; YAYIMLAMA TAKV&#x130;M&#x130;"
+    }
+   ]
   },
   {
    "url": "https://data.tuik.gov.tr/Takvim",
-   "durum": "HATA",
-   "hata": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+   "durum": 200,
+   "son_url": "https://veriportali.tuik.gov.tr/Takvim",
+   "tur": "text/html",
+   "boyut": 3946,
+   "baglantilar": []
   },
   {
    "url": "https://data.tuik.gov.tr/Takvim/Index",
@@ -60,6 +84,14 @@
    "son_url": "https://veriportali.tuik.gov.tr/Bulten/Takvim",
    "tur": "text/html",
    "boyut": 3946,
+   "baglantilar": []
+  },
+  {
+   "url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
+   "durum": 200,
+   "son_url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi",
+   "tur": "text/html",
+   "boyut": 2897,
    "baglantilar": []
   }
  ]

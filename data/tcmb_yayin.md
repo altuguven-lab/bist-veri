@@ -9,7 +9,7 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 | Basin Duyurulari | OK | 20 |
 | PPK Kararlari | OK | 21 |
 | Baskanin Konusmalari | OK | 30 |
-| Veri Yayimlama Takvimi | OK | 18 |
+| Veri Yayimlama Takvimi | OK | 38 |
 | Duyuru metinleri | OK | 39 |
 
 ## Son 7 gün yayımlananlar
@@ -42,5 +42,22 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 - 2026-12-31 17:00 Kredi Faiz Oranları (Haftalık Akım, Ağırlıklı Ortalama) (52. Hafta 2026) (RİP)
 - 2026-12-31 17:00 Kredi Kâr Oranları (Haftalık Akım, Ağırlıklı Ortalama) (52. Hafta 2026) (RİP)
 - 2026-12-31 17:00 Mevduat Faiz Oranları (Haftalık Akım, Ağırlıklı Ortalama) (52. Hafta 2026) (RİP)
+- 2027-01-05 14:30 Reel Efektif Döviz Kuru (Aralık 2026) (RİP)
+- 2027-01-07 14:30 Banka ve Kredi Kartı Sektörel Harcama İstatistikleri (53. Hafta 2026) (RİP)
+- 2027-01-07 14:30 Haftalık Para ve Banka İstatistikleri (53. Hafta 2026) (RİP)
+- 2027-01-07 14:30 Menkul Kıymet İstatistikleri (53. Hafta 2026) (RİP)
+- 2027-01-07 14:30 Uluslararası Rezervler ve Döviz Likiditesi (Haftalık) (53. Hafta 2026) (RİP)
+- 2027-01-07 17:00 Haftalık Akım Faiz ve Kar Payı İstatistikleri (53. Hafta 2026) (RİP)
+- 2027-01-08 10:00 Banka Kredileri Eğilim Anketi (Ekim - Aralık 2026) (RİP)
+- 2027-01-08 15:30 Zorunlu Karşılığa Tabi Katılım Fonları (52. Hafta 2026) (RİP)
+- 2027-01-08 15:30 Zorunlu Karşılığa Tabi Mevduatlar (52. Hafta 2026) (RİP)
+- 2027-01-14 14:30 Banka ve Kredi Kartı Sektörel Harcama İstatistikleri (1. Hafta 2027) (RİP)
+- 2027-01-14 14:30 Haftalık Para ve Banka İstatistikleri (1. Hafta 2027) (RİP)
+- 2027-01-14 14:30 Menkul Kıymet İstatistikleri (1. Hafta 2027) (RİP)
+- 2027-01-14 14:30 Uluslararası Rezervler ve Döviz Likiditesi (Aylık) (Aralık 2026) (RİP)
+- 2027-01-14 14:30 Uluslararası Rezervler ve Döviz Likiditesi (Haftalık) (1. Hafta 2027) (RİP)
+- 2027-01-14 15:30 Zorunlu Karşılığa Tabi Katılım Fonları (53. Hafta 2026) (RİP)
+- 2027-01-14 15:30 Zorunlu Karşılığa Tabi Mevduatlar (53. Hafta 2026) (RİP)
+- 2027-01-14 17:00 Haftalık Akım Faiz ve Kar Payı İstatistikleri (1. Hafta 2027) (RİP)
 
 Gözlem amaçlıdır, tavsiye değildir.

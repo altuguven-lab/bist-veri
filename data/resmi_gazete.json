@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-12-31T07:24",
+ "uretim_utc": "2026-12-31T11:54",
  "kaynak": "resmigazete.gov.tr gunluk fihrist (birincil, Actions okumasi)",
  "durum": [
   {
@@ -8,7 +8,7 @@
    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231.htm",
    "durum": 200,
    "sayi": null,
-   "baslik": 31,
+   "baslik": 32,
    "onemli": 9
   },
   {
@@ -24,6 +24,15 @@
    "gun": "2026-12-31",
    "ek": "M2",
    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M2.htm",
+   "durum": 200,
+   "sayi": null,
+   "baslik": 1,
+   "onemli": 0
+  },
+  {
+   "gun": "2026-12-31",
+   "ek": "M3",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3.htm",
    "durum": 404
   },
   {
@@ -64,6 +73,24 @@
   }
  ],
  "gunler": [
+  {
+   "gun": "2026-12-31",
+   "ek": "M2",
+   "sayi": "33477",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M2.htm",
+   "ogeler": [
+    {
+     "baslik": "7601 2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu",
+     "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M2-1.htm",
+     "bolum": "YASAMA BÖLÜMÜ",
+     "onemli": false,
+     "kurum": null,
+     "icerik": null
+    }
+   ],
+   "okuma_utc": "2026-12-31T11:54",
+   "sayi_kaynagi": "teblig sayfasi"
+  },
   {
    "gun": "2026-12-31",
    "ek": "M1",
@@ -1369,6 +1396,6 @@
    "sayi_kaynagi": "teblig sayfasi"
   }
  ],
- "icerik_okunan": 8,
+ "icerik_okunan": 4,
  "not": "Baslik + yayimlayan kurum + metinden kisa alinti (oran/tutar/tarih ve yururluk cumlesi); tam metin saklanmaz. 'onemli' = baslik ya da kurum eslesmesi. Salt veri, tavsiye degildir."
 }
