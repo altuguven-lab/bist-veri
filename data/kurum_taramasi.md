@@ -1,4 +1,4 @@
-# Kurum taramasi - 2026-12-31 23:45
+# Kurum taramasi - 2027-01-01 01:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -6,7 +6,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 | Kaynak | Durum | En son kayit | Son 7 gun |
 |---|---|---|---|
-| [spk_bulten](https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri) | **OK** | 2026-12-31 | 2 |
+| [spk_bulten](https://spk.gov.tr/spk-bultenleri/2027-yili-spk-bultenleri) | **OK** | 2026-12-31 | 2 |
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-31 | 10 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 0 |
 | [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-31 | 4 |
@@ -66,7 +66,6 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 
 ## Takvim (bugun-1 .. +14 gun)
 
-- 2026-12-30 10:00 TUIK isgucu istatistikleri (Kasim) (teyitli)
 - 2026-12-31 10:00 TUIK dis ticaret istatistikleri (Kasim) (teyitli)
 - 2026-12-31 16:30 ABD haftalik issizlik basvurulari (kurala gore)
 - 2026-12-31 saat ? SPK kredili islem tedbirinin bitisi (teyitli)
@@ -87,6 +86,8 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 2027-01-13 16:30 ABD TUFE (Aralik) (teyitli)
 - 2027-01-14 16:30 ABD UFE (Aralik) (teyitli)
 - 2027-01-14 16:30 ABD haftalik issizlik basvurulari (kurala gore)
+- 2027-01-15 10:00 TCMB odemeler dengesi (Kasim) ve Piyasa Katilimcilari Anketi (Ocak) (teyitli)
+- 2027-01-15 11:00 HMB merkezi yonetim butcesi (Aralik) (teyitli)
 
 ## Kontrol edilemeyenler
 

@@ -1,16 +1,16 @@
 {
- "uretim_utc": "2026-12-31T20:45:50.427175+00:00",
- "uretim_tr": "2026-12-31 23:45",
+ "uretim_utc": "2026-12-31T22:45:57.530408+00:00",
+ "uretim_tr": "2027-01-01 01:45",
  "pencere_gun": 7,
  "not": "Salt veri toplama; tavsiye degildir. Brifing bu dosyayi kurum_kumesi.json ile birlikte okur. Durumu OK olmayan kaynak icin 'yok' denmez.",
  "kaynaklar": [
   {
    "kaynak": "spk_bulten",
-   "url": "https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri",
+   "url": "https://spk.gov.tr/spk-bultenleri/2027-yili-spk-bultenleri",
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-31",
-   "kontrol_tr": "2026-12-31 23:45",
+   "kontrol_tr": "2027-01-01 01:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-31",
@@ -97,7 +97,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-31",
-   "kontrol_tr": "2026-12-31 23:45",
+   "kontrol_tr": "2027-01-01 01:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-31",
@@ -331,7 +331,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-07",
-   "kontrol_tr": "2026-12-31 23:45",
+   "kontrol_tr": "2027-01-01 01:45",
    "son_7_gun": []
   },
   {
@@ -340,7 +340,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-31",
-   "kontrol_tr": "2026-12-31 23:45",
+   "kontrol_tr": "2027-01-01 01:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-31",
@@ -384,14 +384,6 @@
   "durum": "OK",
   "dosya_guncelleme": "2026-12-31",
   "olaylar": [
-   {
-    "tarih": "2026-12-30",
-    "saat_tr": "10:00",
-    "olay": "TUIK isgucu istatistikleri (Kasim)",
-    "teyit": "birincil",
-    "kaynak": "data/tuik_takvim.json",
-    "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit"
-   },
    {
     "tarih": "2026-12-31",
     "saat_tr": "10:00",
@@ -551,6 +543,22 @@
     "teyit": "kural",
     "kaynak": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261561.pdf",
     "aciklama": "DOL bulteni: 'EMBARGOED UNTIL 8:30 A.M. (Eastern) Thursday' (19.11 goruldu). Resmi tatil haftalarinda gun kayabilir."
+   },
+   {
+    "tarih": "2027-01-15",
+    "saat_tr": "10:00",
+    "olay": "TCMB odemeler dengesi (Kasim) ve Piyasa Katilimcilari Anketi (Ocak)",
+    "teyit": "birincil",
+    "kaynak": "data/tcmb_yayin.json",
+    "aciklama": "31.12.2026 (paket220)"
+   },
+   {
+    "tarih": "2027-01-15",
+    "saat_tr": "11:00",
+    "olay": "HMB merkezi yonetim butcesi (Aralik)",
+    "teyit": "birincil",
+    "kaynak": "data/tuik_takvim.json",
+    "aciklama": "31.12.2026 (paket220)"
    }
   ],
   "teyitsiz": [
