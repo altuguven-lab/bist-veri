@@ -5,34 +5,34 @@
 # oran: yuzde. bitis: o oranin gecerli oldugu SON tarih (yoksa null). sonra: bitisten sonra varsayilan oran (bilinmiyorsa null).
 kurallar:
   dibs_tl:
-    ad: "Devlet tahvili / hazine bonosu (TL), 22.12.2021-31.12.2026 arasi edinilen"
+    ad: "Devlet tahvili / hazine bonosu (TL), 22.12.2021-31.12.2027 arasi edinilen"
     oran: 0
-    bitis: "2026-12-31"
+    bitis: "2027-12-31"
     sonra: 10
-    teyit: "◐ Yapi Kredi tablosu (10.09.2026); suresi 20.06.2026 kararla 31.12.2026'ya uzatildi (haber ◐). 29.12.2026: Resmi Gazete 12-29.12 fihristlerinde yeni uzatma karari yok (✅ data/resmi_gazete)"
+    teyit: "✅ 12187 sayili Cumhurbaskani Karari (Resmi Gazete 31.12.2026, 33477): 2006/10731 eki Karar gecici m.4'teki 31/12/2026 -> 31/12/2027 (data/resmi_gazete_icerik.json)"
     not: "Bitisten sonra edinilenlere varsayilan %10 uygulanir; uzatma karari cikarsa burasi guncellenir."
   kira_sertifikasi_kamu_tl:
     ad: "Hazine (4749) kira sertifikasi (TL)"
     oran: 0
-    bitis: "2026-12-31"
+    bitis: "2027-12-31"
     sonra: 10
-    teyit: "◐ Yapi Kredi tablosu (10.09.2026)"
+    teyit: "◐ 12187 sayili Karar (RG 31.12.2026) ayni gecici maddeyi uzatti; kira sertifikasi kapsami haberlerden (31.12.2026)"
   mevduat_tl_6ay:
     ad: "TL mevduat, vadesiz ve 6 aya kadar"
     oran: 17.5
-    bitis: "2026-12-31"
+    bitis: null        # 31.12.2026 (paket220): kararda bitis tarihi yok, 12187 sayili karar mevduati degistirmedi (haber ◐)
     sonra: null
     teyit: "◐ Yapi Kredi tablosu; 09.07.2025'ten beri. %15'e indirim ihtimali haberlerde (◐), karar yok"
   mevduat_tl_1yil:
     ad: "TL mevduat, 1 yila kadar"
     oran: 15
-    bitis: "2026-12-31"
+    bitis: null        # 31.12.2026 (paket220): kararda bitis tarihi yok, 12187 sayili karar mevduati degistirmedi (haber ◐)
     sonra: null
     teyit: "◐ Yapi Kredi tablosu"
   mevduat_tl_1yil_ustu:
     ad: "TL mevduat, 1 yildan uzun"
     oran: 10
-    bitis: "2026-12-31"
+    bitis: null        # 31.12.2026 (paket220): kararda bitis tarihi yok, 12187 sayili karar mevduati degistirmedi (haber ◐)
     sonra: null
     teyit: "◐ Yapi Kredi tablosu"
   mevduat_doviz:

@@ -21,12 +21,13 @@ import sys
 # uretmemek icin), (b) BOS SONUC KORUMASI - hic sembol cekilemezse mevcut
 # dosyalarin UZERINE YAZILMAZ (15.07 vakasi: tatil kosusu 0/30 donup
 # Pazartesi kapanis setini sildi). Liste saglik_kontrol.py ile es tutulur.
-TATIL_GUNLERI = {
-    "2026-07-15",  # Demokrasi ve Milli Birlik Gunu
-    "2026-08-30",  # Zafer Bayrami
-    "2026-10-29",  # Cumhuriyet Bayrami
-    "2027-01-01",  # Yilbasi
-}
+# 31.12 (paket220): sabit liste 2027'de yalniz 1 Ocak'i biliyordu; merkezi takvim (config/market_calendar.yml) kullanilir.
+try:
+    from piyasa_takvimi import tatil_gunleri_yukle
+    TATIL_GUNLERI = {t.isoformat() for t in tatil_gunleri_yukle()}
+except Exception as e:                                                 # noqa: BLE001
+    print(f"UYARI: merkezi takvim okunamadi ({e}); tatil denetimi yapilmiyor", file=sys.stderr)
+    TATIL_GUNLERI = set()
 
 # 20.08 DUZELTME (C3, mimari inceleme): evren ARTIK BURADA TASINMIYOR.
 # config/universe.yml TEK OTORITE - fetch_news.py da AYNI dosyayi okur.

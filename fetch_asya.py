@@ -20,11 +20,29 @@ ENDEKSLER = [
     ("Brent Petrol",    "BZ=F",   "Emtia"),
 ]
 
+VADELI = {"ES=F": "SP500_VADELI", "BZ=F": "BRENT"}
+
+
+def yedekler(ad):
+    try:
+        from fetch_endeks import vadeli_yedekler
+        return vadeli_yedekler(ad, datetime.datetime.now(datetime.timezone.utc).date())
+    except Exception as e:                                             # noqa: BLE001
+        print(f"UYARI: vadeli yedek kodu uretilemedi: {e}", file=sys.stderr)
+        return []
+
+
 def main():
     sonuc = []
     for isim, kod, bolge in ENDEKSLER:
         try:
             df = yf.Ticker(kod).history(period="5d")
+            if len(df) < 2 and kod in VADELI:                  # 31.12 (paket220): surekli kod bossa vadesi belli kontrat
+                for k in yedekler(VADELI[kod]):
+                    df = yf.Ticker(k).history(period="5d")
+                    if len(df) >= 2:
+                        kod = k
+                        break
             if len(df) < 2:
                 sonuc.append({"isim": isim, "kod": kod, "bolge": bolge,
                               "hata": "yetersiz veri"})

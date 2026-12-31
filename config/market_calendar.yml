@@ -43,5 +43,36 @@ full_day_holidays:
     name: Zafer Bayrami
   - date: "2026-10-29"
     name: Cumhuriyet Bayrami
+  # 2027: Borsa Istanbul resmi tatil tablosu (borsaistanbul.com/resmi-tatil-gunleri, 31.12.2026'da okundu, paket220)
   - date: "2027-01-01"
     name: Yilbasi
+  - date: "2027-03-09"
+    name: Ramazan Bayrami 1. Gun
+  - date: "2027-03-10"
+    name: Ramazan Bayrami 2. Gun
+  - date: "2027-03-11"
+    name: Ramazan Bayrami 3. Gun
+  - date: "2027-04-23"
+    name: Ulusal Egemenlik ve Cocuk Bayrami
+  - date: "2027-05-01"
+    name: Emek ve Dayanisma Gunu
+  - date: "2027-05-16"
+    name: Kurban Bayrami 1. Gun
+  - date: "2027-05-17"
+    name: Kurban Bayrami 2. Gun
+  - date: "2027-05-18"
+    name: Kurban Bayrami 3. Gun
+  - date: "2027-05-19"
+    name: Kurban Bayrami 4. Gun / Ataturk'u Anma Genclik ve Spor Bayrami
+  - date: "2027-07-15"
+    name: Demokrasi ve Milli Birlik Gunu
+  - date: "2027-08-30"
+    name: Zafer Bayrami
+  - date: "2027-10-29"
+    name: Cumhuriyet Bayrami
+# 31.12 (paket220): yarim gunler (islem ogleye kadar). Alan adi bilerek "gun": "date:" desenini arayan okuyucular bunlari tam tatil saymasin.
+half_days:
+  - gun: "2027-03-08"
+    name: Ramazan Bayrami arifesi
+  - gun: "2027-10-28"
+    name: Cumhuriyet Bayrami arifesi

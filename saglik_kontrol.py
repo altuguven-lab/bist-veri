@@ -61,6 +61,40 @@ except Exception as e:
     }
 
 
+try:                                                                   # 31.12 (paket220): yarim gunde ogleden sonra sessizlik ariza degildir
+    from piyasa_takvimi import yarim_gunler
+    YARIM_GUNLER = {t.isoformat() for t in yarim_gunler()}
+except Exception:                                                      # noqa: BLE001
+    YARIM_GUNLER = set()
+YARIM_GUN_SON = 9            # UTC; 12:00 TR. Pay seansi 12:40 civarinda bitiyor, guvenli tarafta kalinir
+
+
+def seans_son(gun):
+    return YARIM_GUN_SON if gun in YARIM_GUNLER else SEANS_SON
+
+
+GEREKLI_GOSTERGE = ("XU100", "USDTRY", "BRENT", "ONS_ALTIN", "SP500_VADELI", "ABD_10Y", "DOLAR_ENDEKSI")
+
+
+def gosterge_arizasi(d, bugun, azami_is_gunu=2):
+    """31.12 (paket220): Yahoo 30.12 aksamindan itibaren butun vadeli kodlarini (=F) bos dondurdu; petrol ve altin esikleri
+    sessizce 'veri yok' oldu. Gerekli bir gostergenin son degeri azami_is_gunu'nden eskiyse ariza."""
+    eski = []
+    for ad in GEREKLI_GOSTERGE:
+        gs = ((d.get("gostergeler") or {}).get(ad) or {}).get("gun_sonlari") or (d.get("gun_sonlari_yedek") or {}).get(ad) or {}
+        son = max(gs, default=None)
+        g, n = bugun, 0
+        while son and g.isoformat() > son:
+            n += g.weekday() < 5 and g.isoformat() not in TATIL_GUNLERI
+            g -= datetime.timedelta(days=1)
+        if not son or n > azami_is_gunu:
+            eski.append(f"{ad} (son {son or 'yok'})")
+    if not eski:
+        return None
+    return ("SAGLIK: KURESEL GOSTERGE", "Guncellenmeyen gosterge: " + ", ".join(eski) +
+            ". data/endeks_intraday.json 'eksik' alanina ve update.yml gunlugune bakin; senaryo esikleri bu serilerle korlesir.")
+
+
 def beklenen_tarih(simdi, saat_utc, tatiller):
     """08.12 (paket89): gunluk kaydin bu an itibariyla OLMASI GEREKEN en son tarihi (islem gunu takvimi).
     Bugun islem gunu ve saat_utc gecildiyse bugun; degilse bir onceki islem gunu."""
@@ -86,7 +120,7 @@ def sessizlik_dk(simdi, son_iso):
     g = simdi.replace(second=0, microsecond=0)
     if simdi.weekday() >= 5 or simdi.strftime("%Y-%m-%d") in TATIL_GUNLERI:
         return None
-    acilis, kapanis = g.replace(hour=SEANS_BAS, minute=0), g.replace(hour=SEANS_SON, minute=0)
+    acilis, kapanis = g.replace(hour=SEANS_BAS, minute=0), g.replace(hour=seans_son(simdi.strftime("%Y-%m-%d")), minute=0)
     if simdi < acilis:
         return None
     try:
@@ -118,7 +152,7 @@ def seans_acik_mi():
     s = simdi_utc()
     if s.strftime("%Y-%m-%d") in TATIL_GUNLERI:
         return False
-    return s.weekday() < 5 and SEANS_BAS <= s.hour < SEANS_SON
+    return s.weekday() < 5 and SEANS_BAS <= s.hour < seans_son(s.strftime("%Y-%m-%d"))
 
 
 def github_api(yol, method="GET", veri=None):
@@ -203,6 +237,20 @@ def main():
                              f"bist_quotes.json seans icinde {yas and round(yas)} dk'dir guncellenmiyor (esik {QUOTES_ESIK_DK} dk)."))
         if q.get("basarili_cekim", 30) < 25:
             bilgiler.append(f"Fiyat: {q.get('basarili_cekim')}/30 sembol cekilebildi - dusuk.")
+
+    # 1b) 31.12 (paket220): kuresel gostergeler ve gelecek yilin tatil takvimi
+    e = oku("data/endeks_intraday.json")
+    ga = None if "_okuma_hatasi" in e else gosterge_arizasi(e, simdi_utc().date())
+    if ga:
+        arizalar.append(ga)
+    try:
+        from piyasa_takvimi import takvim_eksik_mi, tatil_gunleri_yukle as _tgy
+        eksik_yil = takvim_eksik_mi(simdi_utc().date(), _tgy())
+        if eksik_yil:
+            arizalar.append(("SAGLIK: TATIL TAKVIMI", f"config/market_calendar.yml {eksik_yil} yilinin tatillerini icermiyor. "
+                             "Kaynak: borsaistanbul.com/resmi-tatil-gunleri"))
+    except Exception as ex:                                            # noqa: BLE001
+        bilgiler.append(f"Tatil takvimi okunamadi: {ex}")
 
     # 2) Haber kanali
     h = oku("data/haber_akisi.json")

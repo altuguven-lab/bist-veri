@@ -245,12 +245,24 @@ def kaydet_ham(ad, s):
     except Exception as e:
         print("ham sayfa yazilamadi:", ad, e, file=sys.stderr)
 def spk_bulten(bugun):
-    url = f"https://spk.gov.tr/spk-bultenleri/{bugun.year}-yili-spk-bultenleri"
+    adres = "https://spk.gov.tr/spk-bultenleri/{}-yili-spk-bultenleri"
+    url = adres.format(bugun.year)
     try:
-        s = getir(url).decode("utf-8", errors="replace")
-        kaydet_ham("spk_bulten", s)
-        kay = baglanti_kayitlari(s, url, lambda u, t: re.search(r"\d{4}\s*/\s*\d+", t) or u.lower().endswith(".pdf"),
-                                 bugun=bugun, baslik_tarihi_once=True)
+        # 31.12 (paket220): Ocak'ta yeni yil sayfasi henuz acilmamis olabilir ve 31 Aralik aksami cikan bulten eski yil
+        # sayfasindadir; iki sayfa birlikte okunur. Hicbiri okunamazsa ERISILEMEDI.
+        kay, hata = [], None
+        for yil in [bugun.year] + ([bugun.year - 1] if bugun.month == 1 else []):
+            try:
+                s = getir(adres.format(yil)).decode("utf-8", errors="replace")
+            except Exception as e:                                     # noqa: BLE001
+                hata = hata or e
+                continue
+            if yil == bugun.year or not kay:
+                kaydet_ham("spk_bulten", s)
+            kay += baglanti_kayitlari(s, adres.format(yil), lambda u, t: re.search(r"\d{4}\s*/\s*\d+", t) or u.lower().endswith(".pdf"),
+                                      bugun=bugun, baslik_tarihi_once=True)
+        if hata and not kay:
+            raise hata
         # ayni bultene giden birden cok baglantidan numarali olani tut
         tek = {}
         for k in kay:
@@ -259,7 +271,7 @@ def spk_bulten(bugun):
                 anahtar = f"{no.group(1)}/{int(no.group(2))}"
                 k["bulten_no"] = anahtar
                 tek.setdefault(anahtar, k)
-        kay = sorted(tek.values(), key=lambda x: (x["tarih"], int(x["bulten_no"].split("/")[1])), reverse=True)
+        kay = sorted(tek.values(), key=lambda x: (x["tarih"], [int(n) for n in x["bulten_no"].split("/")]), reverse=True)
         ek = {}
         if kay:
             # 01.12 (paket64): ayni hafta iki bulten cikinca (2026/84 + 2026/85) yalniz sonuncusu ozetleniyordu.

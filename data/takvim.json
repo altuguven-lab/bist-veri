@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-21 (paket189; kurul 19.12 takvim eklemeleri, Claude depo verisiyle teyit etti)",
+  "guncelleme": "2026-12-31",
   "not": "Brifing takvimi bu dosyadan (ve data/makro_takvim.json'dan) verir; hafizadan tarih/saat yazilmaz. teyit: 'birincil' = tarih ve saat kurumun kendi sayfasinda goruldu; 'kural' = duzenli yayin, kurali birincil kaynakta goruldu (kurallar bolumu, saat yerel saat diliminden TR'ye otomatik cevrilir); 'kismi' = tarih belli, saat teyitsiz; 'bekliyor' = birincil teyit yok. 'birincil' ve 'kural' disindakiler brifingde TEYITSIZ yazilir. Her Cuma gelecek haftanin olaylari eklenir.",
   "olaylar": [
     {
@@ -388,13 +388,14 @@
       "saat_tr": null,
       "olay": "SPK kredili islem tedbirinin bitisi",
       "teyit": "birincil",
-      "kaynak": "https://spk.gov.tr/data/6af772b98f95db208cf81cc3/2026-80.pdf"
+      "kaynak": "https://spk.gov.tr/data/6af772b98f95db208cf81cc3/2026-80.pdf",
+      "aciklama": "31.12 (paket220): 29.12.2026 tarih 97/2283 sayili kararla 29.01.2027 seans sonuna uzatildi (SPK Bulteni 2026/93)"
     },
     {
       "tarih": "2026-12-31",
       "saat_tr": null,
-      "olay": "Stopaj kurallarinin bitisi (Resmi Gazete karari bekleniyor)",
-      "teyit": "bekliyor",
+      "olay": "Stopaj: DIBS %0 istisnasi 31.12.2027 sonuna uzatildi (12187 sayili Karar, RG 31.12.2026)",
+      "teyit": "birincil",
       "kaynak": "config/stopaj_kurallari.yml",
       "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit"
     },
@@ -423,12 +424,172 @@
       "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit"
     },
     {
-      "tarih": "2027-01-02",
+      "tarih": "2027-01-04",
       "saat_tr": null,
       "olay": "BIST 100 2027Q1 donem degisikligi ilk islem gunu (9 giren / 9 cikan)",
       "teyit": "birincil",
       "kaynak": "borsaistanbul.com duyuru 15665 (data/arsiv/bist_duyuru/ham)",
-      "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit"
+      "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit | 31.12 (paket220): donem 02.01'de (Cumartesi) baslar; ilk islem gunu 04.01 Pazartesi"
+    },
+    {
+      "tarih": "2027-01-04",
+      "saat_tr": "10:00",
+      "olay": "TUIK TUFE ve Yi-UFE (Aralik)",
+      "teyit": "birincil",
+      "kaynak": "data/tuik_takvim.json",
+      "aciklama": "31.12.2026 (paket220)"
+    },
+    {
+      "tarih": "2027-01-04",
+      "saat_tr": null,
+      "olay": "HMB ihalesi: 2 yil sabit kuponlu tahvil (yeniden ihrac)",
+      "teyit": "bekliyor",
+      "kaynak": "https://www.foreks.com/haber/detay/6b0d834e95131d72027e6036/PICNEWS/tr/hazine-nin-uc-aylik-ihrac-takvimi-belli-oldu-15-ihale-ve-6-dogrudan-satis-yapilacak-30-11-26/",
+      "aciklama": "Haber; HMB Aralik-Subat stratejisi (30.11). HMB sayfasindan teyit edilmedi. 31.12.2026 (paket220)"
+    },
+    {
+      "tarih": "2027-01-05",
+      "saat_tr": null,
+      "olay": "HMB ihaleleri: 9 ay bono ve 3 yil TUFE'ye endeksli tahvil (yeniden ihrac)",
+      "teyit": "bekliyor",
+      "kaynak": "https://www.foreks.com/haber/detay/6b0d834e95131d72027e6036/PICNEWS/tr/hazine-nin-uc-aylik-ihrac-takvimi-belli-oldu-15-ihale-ve-6-dogrudan-satis-yapilacak-30-11-26/",
+      "aciklama": "Haber; HMB sayfasindan teyit edilmedi. 31.12.2026 (paket220)"
+    },
+    {
+      "tarih": "2027-01-05",
+      "saat_tr": "14:30",
+      "olay": "TCMB reel efektif doviz kuru (Aralik)",
+      "teyit": "birincil",
+      "kaynak": "data/tcmb_yayin.json",
+      "aciklama": "31.12.2026 (paket220)"
+    },
+    {
+      "tarih": "2027-01-08",
+      "saat_tr": "10:00",
+      "olay": "TUIK sanayi uretimi (Kasim); TCMB banka kredileri egilim anketi (4C26)",
+      "teyit": "birincil",
+      "kaynak": "data/tuik_takvim.json ; data/tcmb_yayin.json",
+      "aciklama": "31.12.2026 (paket220)"
+    },
+    {
+      "tarih": "2027-01-08",
+      "saat_tr": "16:30",
+      "olay": "ABD tarim disi istihdam (Aralik)",
+      "teyit": "birincil",
+      "kaynak": "https://www.bls.gov/schedule/2027/home.htm",
+      "aciklama": "08:30 ET. 31.12.2026 (paket220)"
+    },
+    {
+      "tarih": "2027-01-11",
+      "saat_tr": null,
+      "olay": "HMB ihalesi: 4 yil TLREF'e endeksli tahvil (yeniden ihrac)",
+      "teyit": "bekliyor",
+      "kaynak": "https://www.foreks.com/haber/detay/6b0d834e95131d72027e6036/PICNEWS/tr/hazine-nin-uc-aylik-ihrac-takvimi-belli-oldu-15-ihale-ve-6-dogrudan-satis-yapilacak-30-11-26/",
+      "aciklama": "Haber; HMB sayfasindan teyit edilmedi. 31.12.2026 (paket220)"
+    },
+    {
+      "tarih": "2027-01-12",
+      "saat_tr": null,
+      "olay": "HMB: 4 yil sabit kuponlu tahvil ihalesi ve TLREFK endeksli kira sertifikasi dogrudan satisi",
+      "teyit": "bekliyor",
+      "kaynak": "https://www.foreks.com/haber/detay/6b0d834e95131d72027e6036/PICNEWS/tr/hazine-nin-uc-aylik-ihrac-takvimi-belli-oldu-15-ihale-ve-6-dogrudan-satis-yapilacak-30-11-26/",
+      "aciklama": "Haber; HMB sayfasindan teyit edilmedi. 31.12.2026 (paket220)"
+    },
+    {
+      "tarih": "2027-01-13",
+      "saat_tr": "16:30",
+      "olay": "ABD TUFE (Aralik)",
+      "teyit": "birincil",
+      "kaynak": "https://www.bls.gov/schedule/2027/home.htm",
+      "aciklama": "08:30 ET. 31.12.2026 (paket220)"
+    },
+    {
+      "tarih": "2027-01-14",
+      "saat_tr": "16:30",
+      "olay": "ABD UFE (Aralik)",
+      "teyit": "birincil",
+      "kaynak": "https://www.bls.gov/schedule/2027/home.htm",
+      "aciklama": "08:30 ET. 31.12.2026 (paket220)"
+    },
+    {
+      "tarih": "2027-01-15",
+      "saat_tr": "10:00",
+      "olay": "TCMB odemeler dengesi (Kasim) ve Piyasa Katilimcilari Anketi (Ocak)",
+      "teyit": "birincil",
+      "kaynak": "data/tcmb_yayin.json",
+      "aciklama": "31.12.2026 (paket220)"
+    },
+    {
+      "tarih": "2027-01-15",
+      "saat_tr": "11:00",
+      "olay": "HMB merkezi yonetim butcesi (Aralik)",
+      "teyit": "birincil",
+      "kaynak": "data/tuik_takvim.json",
+      "aciklama": "31.12.2026 (paket220)"
+    },
+    {
+      "tarih": "2027-01-21",
+      "saat_tr": "10:00",
+      "olay": "TUIK tuketici guven endeksi (Ocak)",
+      "teyit": "birincil",
+      "kaynak": "data/tuik_takvim.json",
+      "aciklama": "31.12.2026 (paket220)"
+    },
+    {
+      "tarih": "2027-01-21",
+      "saat_tr": "14:00",
+      "olay": "TCMB PPK faiz karari",
+      "teyit": "birincil",
+      "kaynak": "https://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/takvim",
+      "aciklama": "Tarih birincil; 14:00 olagan karar saati. 31.12.2026 (paket220)"
+    },
+    {
+      "tarih": "2027-01-25",
+      "saat_tr": null,
+      "olay": "SPK dolayli pay sahipligi ilke kararinin (97/2309) yururlugu",
+      "teyit": "birincil",
+      "kaynak": "https://spk.gov.tr/data/6b3409828f95db22bc39dd16/2026-93.pdf",
+      "aciklama": "31.12.2026 (paket220)"
+    },
+    {
+      "tarih": "2027-01-27",
+      "saat_tr": "22:00",
+      "olay": "Fed FOMC karari (toplanti 26-27.01)",
+      "teyit": "birincil",
+      "kaynak": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "aciklama": "14:00 ET = 22:00 TR (kis saati). 31.12.2026 (paket220)"
+    },
+    {
+      "tarih": "2027-01-28",
+      "saat_tr": null,
+      "olay": "TCMB PPK toplanti ozeti",
+      "teyit": "birincil",
+      "kaynak": "https://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/takvim",
+      "aciklama": "31.12.2026 (paket220)"
+    },
+    {
+      "tarih": "2027-01-29",
+      "saat_tr": null,
+      "olay": "SPK kredili islem ozkaynak esnekliginin bitisi (yeni karar yoksa)",
+      "teyit": "birincil",
+      "kaynak": "https://spk.gov.tr/data/6b3409828f95db22bc39dd16/2026-93.pdf",
+      "aciklama": "97/2283 sayili karar. 31.12.2026 (paket220)"
+    },
+    {
+      "tarih": "2027-02-11",
+      "saat_tr": null,
+      "olay": "TCMB Enflasyon Raporu (2027-I)",
+      "teyit": "birincil",
+      "kaynak": "https://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/takvim",
+      "aciklama": "31.12.2026 (paket220)"
+    },
+    {
+      "tarih": "2027-03-08",
+      "saat_tr": null,
+      "olay": "Borsa Istanbul yarim gun (Ramazan Bayrami arifesi); 9-11.03 kapali",
+      "teyit": "birincil",
+      "kaynak": "https://www.borsaistanbul.com/resmi-tatil-gunleri",
+      "aciklama": "31.12.2026 (paket220)"
     },
     {
       "tarih": "2027-06-01",

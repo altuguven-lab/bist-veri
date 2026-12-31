@@ -44,12 +44,21 @@ def _oku(yol):
         return None
 
 
+def _bugun():
+    return dt.datetime.now(dt.timezone.utc).date()
+
+
 def deger_bul(esik, endeks, evds):
     """(deger, tarih, ek_bilgi) dondurur; veri yoksa (None, None, neden)."""
     k, seri = esik["kaynak"], esik["seri"]
     if k == "endeks":
         g = ((endeks or {}).get("gostergeler") or {}).get(seri) or {}
         if g.get("son") is None:
+            # 31.12 (paket220): seri bu okumada yoksa son bilinen gun sonu degeri TARIHIYLE kullanilir (en fazla 5 gun eski)
+            gs = ((endeks or {}).get("gun_sonlari_yedek") or {}).get(seri) or {}
+            t = max(gs, default=None)
+            if t and (_bugun() - dt.date.fromisoformat(t)).days <= 5:
+                return float(gs[t]), t, "son bilinen deger; seri guncellenmiyor"
             return None, None, "endeks serisi yok"
         return float(g["son"]), g.get("onceki_kapanis_tarihi") or g.get("bar_zamani"), None
     s = (((evds or {}).get("seriler") or {}).get(seri) or {}).get("gozlem") or []

@@ -46,6 +46,27 @@ GOSTERGELER = {
 }
 
 
+AY_KODU = "FGHJKMNQUVXZ"
+
+
+def vadeli_yedekler(ad, bugun):
+    """31.12 (paket220): 30.12 aksamindan itibaren Yahoo surekli kodlari (BZ=F, ES=F, NQ=F, GC=F) bos donduruyor. Yedek: vadesi belli
+    kontratlar (en yakin likit iki vade). Duzey surekli koddan biraz farkli olabilir; bu yuzden 'uyari' yazilir."""
+    kok, borsa, aylar, ileri = {"BRENT": ("BZ", "NYM", range(1, 13), 2), "SP500_VADELI": ("ES", "CME", (3, 6, 9, 12), 0),
+                                "NASDAQ_VADELI": ("NQ", "CME", (3, 6, 9, 12), 0), "ONS_ALTIN": ("GC", "CMX", (2, 4, 6, 8, 12), 1)}.get(ad, (None,) * 4)
+    if not kok:
+        return []
+    out, n = [], bugun.year * 12 + bugun.month - 1 + ileri
+    if ileri == 0 and bugun.day > 14:                       # ceyrek vade ayinin ucuncu cumasi yaklasti: sonraki vadeye gec
+        n += 1
+    while len(out) < 2:
+        y, m = divmod(n, 12)
+        if m + 1 in aylar:
+            out.append(f"{kok}{AY_KODU[m]}{y % 100:02d}.{borsa}")
+        n += 1
+    return out
+
+
 def arsiv_onceki(yahoo_kod, son_bar_tarihi):
     """data/arsiv/gunluk/YYYY/MM/DD.json.gz icinde SON BARIN tarihinden onceki en son kapanis. (deger, tarih, kaynak)
     Bugun yerine son bar tarihi kullanilir: hafta sonu/tatil calismasinda son bar Cuma ise onceki kapanis Persembe olur
@@ -133,7 +154,7 @@ def gun_sonu_kontrol(ad, v, eski):
 
 
 def cek(ad, kod, yedek):
-    for k in [kod] + ([yedek] if yedek else []):
+    for k in [kod] + ([yedek] if yedek else []) + vadeli_yedekler(ad, datetime.datetime.now(datetime.timezone.utc).date()):
         try:
             t = yf.Ticker(k)
             h = t.history(period="1d", interval="15m")
@@ -172,6 +193,9 @@ def cek(ad, kod, yedek):
                 import numpy as np
                 if np.busday_count(onceki_tarih, datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None).date()) > 1:
                     uyari = f"onceki kapanis {onceki_tarih}: aradaki is gunu eksik olabilir (bayat)"
+            if k != kod and k.endswith((".NYM", ".CME", ".CMX")):
+                ek = f"surekli kod {kod} bos; vadeli kontrat {k} kullanildi, duzey biraz farkli olabilir"
+                uyari = f"{uyari} | {ek}" if uyari else ek
             return {
                 "kod": k,
                 "son": round(son, 4),

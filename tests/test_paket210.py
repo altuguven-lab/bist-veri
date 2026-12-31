@@ -1,4 +1,5 @@
 """paket210: DIBS gosterge getirisi basit (yilda iki kupon); net yillik bilesige cevrilir."""
+import copy
 import datetime as dt
 
 import yaml
@@ -16,6 +17,9 @@ def test_cevrim_tahvil_tablosuyla_uyusur():
 
 
 def test_dibs_satiri_ve_bitis_sonrasi():
+    # 31.12 (paket220): istisna 12187 sayili kararla 31.12.2027'ye uzadi; hesap mantigi eski bitis tarihiyle sinanir
+    K = copy.deepcopy(globals()["K"])
+    K["dibs_tl"]["bitis"] = "2026-12-31"
     r = s.arac_hesapla(C["TR02Y"], 38.0, "2026-12-28", K, dt.date(2026, 12, 29))
     assert r["net_basit_pct"] == 38.0 and r["net_yillik_pct"] == 41.61 and r["bitis_sonrasi_net_yillik_pct"] == 37.12
     r = s.arac_hesapla(C["TR02Y"], 38.0, "2027-01-04", K, dt.date(2027, 1, 4))
