@@ -1,13 +1,13 @@
 {
- "uretim_utc": "2026-12-30T22:53",
- "gun_sayisi": 45,
+ "uretim_utc": "2026-12-31T17:37",
+ "gun_sayisi": 46,
  "pine_evreni_boyu": 32,
  "esik_pct": 3.0,
  "ozet": {
-  "bosluk": 114,
-  "yukari": 70,
+  "bosluk": 115,
+  "yukari": 71,
   "asagi": 44,
-  "yukari_pine_evreninde": 13,
+  "yukari_pine_evreninde": 14,
   "yukari_pine_disinda": 57,
   "yukari_evrende_ayni_gun_giris_alarmi": 0,
   "yukari_evrende_1030_oncesi_alarm": 0,
@@ -241,6 +241,11 @@
    "gun": "2026-12-30",
    "bosluk_sayisi": 2,
    "alarm_kaydi": 224
+  },
+  {
+   "gun": "2026-12-31",
+   "bosluk_sayisi": 1,
+   "alarm_kaydi": 210
   }
  ],
  "satirlar": [
@@ -1493,6 +1498,17 @@
    "bosluk_pct": -3.2,
    "gun_ici_pct": -2.69,
    "pine_evreni": false,
+   "ilk_giris_alarmi": null,
+   "alarm_1030_oncesi": false,
+   "onceki_gun_aday_durumu": "ELENDI",
+   "olasi_sermaye_islemi": false
+  },
+  {
+   "gun": "2026-12-31",
+   "kod": "OTKAR",
+   "bosluk_pct": 5.1,
+   "gun_ici_pct": -1.23,
+   "pine_evreni": true,
    "ilk_giris_alarmi": null,
    "alarm_1030_oncesi": false,
    "onceki_gun_aday_durumu": "ELENDI",

@@ -2,29 +2,53 @@
 
 KANIT YOK: aday listesi dogrulanmadi. Kart, karar aninda bilinenleri ve islemin gercekte nasil gerceklesebilecegini gosterir; alim-satim onerisi degildir. Kayma ve tez iptal kurali VARSAYIMDIR (gozlenmedi/olculmedi).
 
+## 2026-12-31 · DOHOL (F+T; skor 2)
+- Karar: kesim 2026-12-31 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit - UTC) · veri kesimi 2026-12-31
+- RS20 23.0 (evrende 5/100) · sektor Holding ve Yatirim medyani -3.15 → fark 26.15
+- Likidite 20g ort. 358.3 mn TL (orta) · gun ici aralik medyani %2.69 · kayma varsayimi tek yon %0.1
+- Karar fiyati (d kapanis) 19.22 · tez iptal seviyesi 14.34 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
+- KAP birincil ✅: son 5 gunde yok · ikincil ◐: 2026-12-30T18:29 Doğan Holding’in bağlı ortaklığından Karel’e 3,66 milyar TL’lik katılım
+- Masa: d+1 acilis seansi (09:40-10:00 TR emir toplama) · durum d+1 verisi bekleniyor
+
+## 2026-12-31 · ANSGR (F+T; skor 2)
+- Karar: kesim 2026-12-31 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit - UTC) · veri kesimi 2026-12-31
+- RS20 10.01 (evrende 16/100) · sektor Sigorta medyani -0.68 → fark 10.69
+- Likidite 20g ort. 81.8 mn TL (dusuk) · gun ici aralik medyani %3.08 · kayma varsayimi tek yon %0.25
+- Karar fiyati (d kapanis) 23.06 · tez iptal seviyesi 19.94 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
+- KAP birincil ✅: son 5 gunde yok · ikincil ◐: 2026-12-30T18:25 Anadolu Sigorta yönetim kurulunda Kurtuluş’un yerine Feyzioğlu seçildi
+- Masa: d+1 acilis seansi (09:40-10:00 TR emir toplama) · durum d+1 verisi bekleniyor
+
+## 2026-12-31 · AKBNK (T+A; skor 2)
+- Karar: kesim 2026-12-31 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit - UTC) · veri kesimi 2026-12-31
+- RS20 -0.24 (evrende 41/100) · sektor Banka medyani -1.94 → fark 1.7
+- Likidite 20g ort. 6630.7 mn TL (yuksek) · gun ici aralik medyani %2.59 · kayma varsayimi tek yon %0.05
+- Karar fiyati (d kapanis) 61.05 · tez iptal seviyesi 55.2 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
+- KAP birincil ✅: son 5 gunde yok · ikincil ◐: -
+- Masa: d+1 acilis seansi (09:40-10:00 TR emir toplama) · durum d+1 verisi bekleniyor
+
 ## 2026-12-30 · TOASO (F+T; skor 2)
 - Karar: kesim 2026-12-30 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit 2026-12-30T17:37 UTC) · veri kesimi 2026-12-30
 - RS20 22.48 (evrende 3/100) · sektor Metal Esya Makina medyani -7.32 → fark 29.8
 - Likidite 20g ort. 1111.4 mn TL (yuksek) · gun ici aralik medyani %3.58 · kayma varsayimi tek yon %0.05
 - Karar fiyati (d kapanis) 302.5 · tez iptal seviyesi 241.7 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
 - KAP birincil ✅: son 5 gunde yok · ikincil ◐: -
-- Masa: d+1 acilis seansi (09:40-10:00 TR emir toplama) · durum d+1 verisi bekleniyor
+- Masa: d+1 acilis seansi (09:40-10:00 TR emir toplama) · durum T+10 bekleniyor (tarih yok) · d+1 acilis 301.25 (bosluk %-0.41)
 
 ## 2026-12-30 · ISCTR (F+A; skor 2)
 - Karar: kesim 2026-12-30 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit 2026-12-30T17:37 UTC) · veri kesimi 2026-12-30
 - RS20 14.88 (evrende 7/100) · sektor Banka medyani -0.23 → fark 15.11
-- Likidite 20g ort. 7111.2 mn TL (yuksek) · gun ici aralik medyani %2.55 · kayma varsayimi tek yon %0.05
+- Likidite 20g ort. 6372.0 mn TL (yuksek) · gun ici aralik medyani %2.55 · kayma varsayimi tek yon %0.05
 - Karar fiyati (d kapanis) 13.77 · tez iptal seviyesi 11.01 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
-- KAP birincil ✅: son 5 gunde yok · ikincil ◐: 2026-12-30T18:47 İş Bankası 1,49 milyar TL’lik pay geri aldı; 2026-12-30T18:16 İş Bankası’nın 120 milyar TL’ye varan arzında özete SPK onayı; 2026-12-30T18:16 İş Bankası’nın 120 milyar TL’lik halka arz notuna SPK onayı; 2026-12-30T18:16 İş Bankası’nın 120 milyar TL’lik ihraç belgesine SPK onayı; 2026-12-30T18:15 İş Bankası’nın 15 milyar TL’lik borçlanma aracı ihracına SPK onayı
-- Masa: d+1 acilis seansi (09:40-10:00 TR emir toplama) · durum d+1 verisi bekleniyor
+- KAP birincil ✅: son 5 gunde yok · ikincil ◐: -
+- Masa: d+1 acilis seansi (09:40-10:00 TR emir toplama) · durum T+10 bekleniyor (tarih yok) · d+1 acilis 13.8 (bosluk %0.22)
 
 ## 2026-12-30 · DOHOL (F+T; skor 2)
 - Karar: kesim 2026-12-30 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit 2026-12-30T17:37 UTC) · veri kesimi 2026-12-30
 - RS20 25.12 (evrende 2/100) · sektor Holding ve Yatirim medyani -2.31 → fark 27.43
 - Likidite 20g ort. 356.7 mn TL (orta) · gun ici aralik medyani %2.84 · kayma varsayimi tek yon %0.1
 - Karar fiyati (d kapanis) 19.24 · tez iptal seviyesi 14.34 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
-- KAP birincil ✅: son 5 gunde yok · ikincil ◐: 2026-12-30T18:29 Doğan Holding’in bağlı ortaklığından Karel’e 3,66 milyar TL’lik katılım
-- Masa: d+1 acilis seansi (09:40-10:00 TR emir toplama) · durum d+1 verisi bekleniyor
+- KAP birincil ✅: son 5 gunde yok · ikincil ◐: -
+- Masa: d+1 acilis seansi (09:40-10:00 TR emir toplama) · durum T+10 bekleniyor (tarih yok) · d+1 acilis 19.24 (bosluk %0.0)
 
 ## 2026-12-29 · THYAO (F+T+A; skor 3)
 - Karar: kesim 2026-12-29 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit 2026-12-29T17:37 UTC) · veri kesimi 2026-12-29
@@ -193,29 +217,5 @@ KANIT YOK: aday listesi dogrulanmadi. Kart, karar aninda bilinenleri ve islemin 
 - Karar fiyati (d kapanis) 107.2 · tez iptal seviyesi 99.3 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
 - KAP birincil ✅: son 5 gunde yok · ikincil ◐: -
 - Masa: d+1 acilis seansi (09:40-10:00 TR emir toplama) · durum T+10 bekleniyor (tarih yok) · d+1 acilis 107.5 (bosluk %0.28)
-
-## 2026-12-17 · DOHOL (F+T; skor 2)
-- Karar: kesim 2026-12-17 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit 2026-12-17T17:37 UTC) · veri kesimi 2026-12-17
-- RS20 16.4 (evrende 4/100) · sektor Holding ve Yatirim medyani -0.41 → fark 16.81
-- Likidite 20g ort. 279.5 mn TL (orta) · gun ici aralik medyani %3.0 · kayma varsayimi tek yon %0.1
-- Karar fiyati (d kapanis) 17.87 · tez iptal seviyesi 14.34 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
-- KAP birincil ✅: son 5 gunde yok · ikincil ◐: -
-- Masa: d+1 acilis seansi (09:40-10:00 TR emir toplama) · durum T+10 bekleniyor (tarih yok) · d+1 acilis 17.94 (bosluk %0.39)
-
-## 2026-12-17 · CCOLA (F+T; skor 2)
-- Karar: kesim 2026-12-17 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit 2026-12-17T17:37 UTC) · veri kesimi 2026-12-17
-- RS20 8.77 (evrende 18/100) · sektor Gida Icecek medyani -2.78 → fark 11.55
-- Likidite 20g ort. 275.0 mn TL (orta) · gun ici aralik medyani %2.99 · kayma varsayimi tek yon %0.1
-- Karar fiyati (d kapanis) 80.2 · tez iptal seviyesi 73.6 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
-- KAP birincil ✅: son 5 gunde yok · ikincil ◐: -
-- Masa: d+1 acilis seansi (09:40-10:00 TR emir toplama) · durum T+10 bekleniyor (tarih yok) · d+1 acilis 80.0 (bosluk %-0.25)
-
-## 2026-12-17 · ALARK (F+T+A; skor 3)
-- Karar: kesim 2026-12-17 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit 2026-12-17T17:37 UTC) · veri kesimi 2026-12-17
-- RS20 9.93 (evrende 12/100) · sektor Holding ve Yatirim medyani -0.41 → fark 10.34
-- Likidite 20g ort. 314.1 mn TL (orta) · gun ici aralik medyani %3.17 · kayma varsayimi tek yon %0.1
-- Karar fiyati (d kapanis) 105.6 · tez iptal seviyesi 99.3 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
-- KAP birincil ✅: son 5 gunde yok · ikincil ◐: -
-- Masa: d+1 acilis seansi (09:40-10:00 TR emir toplama) · durum T+10 bekleniyor (tarih yok) · d+1 acilis 106.7 (bosluk %1.04)
 
 Gozlem amaclidir, tavsiye degildir.

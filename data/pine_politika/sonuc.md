@@ -1,6 +1,6 @@
 # Pine politikasi golge defteri: Z (Pine zorunlu) - S (Pine siralama destegi) (bilgi; tavsiye degildir)
 
-Uretim 2026-12-30T22:53 UTC | on kayit 2026-12-21 | baslangic 2026-12-21 | aktif gun 0/120 | ort. S-Z None puan/gun | NW t None | **BEKLIYOR**
+Uretim 2026-12-31T17:37 UTC | on kayit 2026-12-21 | baslangic 2026-12-21 | aktif gun 0/120 | ort. S-Z None puan/gun | NW t None | **BEKLIYOR**
 
 Karar gunu 7: Z nakitte 4 gun (bunlarin 4'inde S yatirim yapti = kacirilan firsat gunu); ayni secim 0 gun. Islem (kohort-hisse): Z 3, S 21. Nakit: TCMB 1 hafta repo %36.0 (2026-10-23). Eksik fiyat 0, gec yayin 0.
 
