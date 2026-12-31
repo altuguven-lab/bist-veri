@@ -471,7 +471,36 @@ def md(s):
     return "\n".join(r) + "\n"
 
 
+def arsivle(yol=GOLGE[0], desen=GOLGE_DESEN):
+    """31.12 (paket217): kopru golge dosyasinda yalniz SON 400 kaydi tutuyor; ay ortasinda daha eskiler dusuyordu ve T1 (>= 8 seans)
+    hicbir zaman olculemiyordu. Canlidaki TV Arsiv Birlestir gibi, her calismada kayitlar aylik golge arsivine EKLENIR.
+    Var olan kayit degistirilmez ve silinmez. Bicim koprunun ay donumundeki arsiviyle ayni."""
+    aylar = {}
+    for k in (_oku(yol) or {}).get("sinyal_gecmisi", []):
+        if k.get("zaman_utc") and "golge" in str(k.get("schemaVersion", "")).lower():
+            aylar.setdefault(k["zaman_utc"][:7], []).append(k)
+    eklenen = 0
+    for ay, L in aylar.items():
+        hedef = desen.replace("*", ay.replace("-", "_"))
+        if os.path.exists(hedef) and _oku(hedef) is None:
+            raise RuntimeError(f"{hedef} okunamiyor; uzerine yazilmadi")
+        eski = (_oku(hedef) or {}).get("sinyaller", [])
+        var = {(k.get("eventId"), k.get("zaman_utc")) for k in eski}
+        yeni = [k for k in L if (k.get("eventId"), k.get("zaman_utc")) not in var]
+        if not yeni:
+            continue
+        T = sorted(eski + yeni, key=lambda k: str(k.get("zaman_utc")), reverse=True)
+        os.makedirs(os.path.dirname(hedef), exist_ok=True)
+        with open(hedef + ".tmp", "w", encoding="utf-8") as f:
+            json.dump({"ay": ay, "sinyal_sayisi": len(T), "sinyaller": T}, f, ensure_ascii=False)
+        os.replace(hedef + ".tmp", hedef)
+        eklenen += len(yeni)
+    return eklenen
+
+
 def main(yaz=True):
+    if yaz:
+        arsivle()
     tat = tatil_kumesi()
     s = kiyasla(kayitlar(CANLI, CANLI_DESEN, False), kayitlar(GOLGE, GOLGE_DESEN, True), ilk_commitler(),
                 kurulum_listesi(), tat, son_tamamlanmis_seans(datetime.now(timezone.utc), tat), istisnalar())

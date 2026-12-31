@@ -86,3 +86,19 @@ PGSUS gölge alarmı 10.12'de durdu, 11.12 15:55 TSI'de yeniden kuruldu. Altuğ'
 - 16.12 itibarıyla tek olay: **TRALT, 15.12**, POZ_AZALT. İlk teyitli bar 08:15 UTC; aynı barda ACIL_CIK de başladı ve **gönderildi**. POZ_AZALT 08:15'te bekleyen göründü, 13:30 UTC kaydında gönderilmeden sönmüş (kayıp) göründü; arada bu sembolden kayıt yok. Pozisyon kaynağı MANUAL; TRALT test amaçlı manuel pozisyon sembolüdür. Seans devri yok, seans içi yeniden kurulum yok.
 - **Gönderilmeme nedeni kayıtta yok.** Pine telemetrisi nedeni yazmıyor; bekleme süresi (`canAlert`), azaltma aralığı (`reduceAlertGapBars`) ya da `_positionManaged` ayrımı veriden yapılamaz. T4a ölçütü bu olayla sağlanmıyor; 31.12'ye kadar başka açıklama gelmezse kural gereği V163.2 sürer.
 - **Öneri (geçişte, Altuğ onayıyla; şimdi Pine'a dokunulmaz):** G6d — `risk_tel`'e son sönmenin neden kodu eklenir (`poz_neden:C|D|P|-`: C = bekleme süresi, D = azaltma aralığı, P = pozisyon yönetimi kapalı). Bu, sonraki kayıpları veriden açıklar. Kriterler veya istisna listesi bu olaya göre geriye dönük değiştirilmez.
+
+## Karar (31.12.2026, paket217) — V163.2 canlıda sürer
+Bu not, dosya `main`'e yüklenince yürürlüğe girer.
+
+**Veri düzeltmesi:** Köprü gölge dosyasında yalnız son 400 kaydı tutuyordu; `golge_kiyas.py` bu yüzden son 1–2 seansı görüyordu (30.12'de "sembol başına en az 0 seans"). 08–31.12 arasındaki bütün gölge kayıtları git geçmişinden geri getirildi: 2.647 kayıt, köprünün aylık sayacıyla (2.647) birebir. Bundan sonra kayıtlar her çalışmada `data/golge/arsiv/` altına eklenir. Ölçütler değişmedi.
+
+| Ölçüt | Tam veriyle sonuç (30.12) | |
+|---|---|---|
+| T1 kapsama | Her sembolde en az 12 tam seans; ama AKBNK'da 3 açıklanmamış gölge eksiği ve 25.12'de 32 sembolün ikisinde birden eksik seans | **Sağlanmadı** |
+| T3 ek alanlar | Eksik 0 | Sağlandı |
+| T4a gerçek pozisyonda kayıp | 2 olay: TRALT 15.12, ASTOR 21.12 (ikisi de test amaçlı pozisyon, POZ_AZALT) | **Sağlanmadı** |
+| T4b teslim | Eksik 0, fazla 0 | Sağlandı |
+| T5a / T5b gecikme | 14,6 sn / 96,8 sn; eşleşme 1.901 / 1.901 | Sağlandı |
+| T6 (bilgi) | 0,876 | — |
+
+T2 (TradingView senaryo denetimi) burada değerlendirilmedi. "Biri sağlanmazsa V163.2 sürer" kuralı gereği V163.3 canlıya geçmez. 25.12 eksiği TradingView veri aboneliğinin bitmesiyle uyumludur; istisna yazılsa bile T4a sonucu değiştirmez. Düzeltmeler V163.4 gölge sürümüne taşınır (`V163_4_PLAN.md`).

@@ -93,7 +93,8 @@ def dosya_kontrol(yol, alan):
 # 11.12 (paket128): aylik TV sinyal arsivi zamana gore sirali tutulur (araya ekleme olur) -> "yalniz ekleme" yerine ANAHTAR
 # KUMESI kontrolu: bir surumde var olan hicbir sinyal sonraki surumde kaybolamaz. 02.11 (409f2ed9) yeniden yazimi bu kural
 # yururluge girmeden once oldu ve tv_arsiv_kurtar.py ile geri alindi; kontrol YURURLUK tarihinden sonraki commit'lere uygulanir.
-KAPSAM_KUME = [("data/arsiv/tv_alerts_*.json", "sinyaller")]
+KAPSAM_KUME = [("data/arsiv/tv_alerts_*.json", "sinyaller"),
+               ("data/golge/arsiv/tvgolge_*.json", "sinyaller")]     # 31.12 (paket217): golge arsivi
 KUME_YURURLUK = "2026-12-11"
 
 
