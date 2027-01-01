@@ -1,5 +1,5 @@
 {
- "tarih": "2027-01-01T15:52:49.887380+00:00",
+ "tarih": "2027-01-01T19:04:25.979199+00:00",
  "kesif": [
   {
    "url": "https://www.tuik.gov.tr/Kurumsal/GetYillikHaberBulteniListesi?yil=2027",
@@ -14,8 +14,11 @@
   },
   {
    "url": "https://veriportali.tuik.gov.tr/",
-   "durum": "HATA",
-   "hata": "The read operation timed out"
+   "durum": 200,
+   "son_url": "https://veriportali.tuik.gov.tr/",
+   "tur": "text/html",
+   "boyut": 3946,
+   "baglantilar": []
   },
   {
    "url": "https://data.tuik.gov.tr/",
@@ -27,7 +30,7 @@
    "durum": 200,
    "son_url": "https://www.tuik.gov.tr/",
    "tur": "text/html",
-   "boyut": 441518,
+   "boyut": 441474,
    "baglantilar": [
     {
      "url": "https://www.tuik.gov.tr/Kurumsal/Haber_Bulteni_Hazirlama_El_Kitabi",
