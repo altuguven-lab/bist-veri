@@ -1,4 +1,4 @@
-# Kurum taramasi - 2027-01-01 23:45
+# Kurum taramasi - 2027-01-02 01:45
 
 Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** olan kaynak icin brifing "yok" demez, "kontrol edilemedi" der.
 
@@ -9,7 +9,7 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 | [spk_bulten](https://spk.gov.tr/spk-bultenleri/2027-yili-spk-bultenleri) | **OK** | 2026-12-31 | 2 |
 | [takasbank](https://www.takasbank.com.tr/tr/duyurular) | **OK** | 2026-12-31 | 10 |
 | [tspb](https://www.tspb.org.tr/duyurular/) | **OK** | 2026-12-07 | 0 |
-| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-31 | 4 |
+| [bist](https://www.borsaistanbul.com/duyurular) | **OK** | 2026-12-31 | 3 |
 | KAP arsivi | **BAYAT_YA_DA_YOK** | - | 0 kurum bildirimi |
 
 ## spk_bulten (son 7 gun)
@@ -59,17 +59,12 @@ Salt veri toplama; tavsiye degildir. **ERISILEMEDI / BAYAT / KAYIT_BULUNAMADI** 
 - 2026-12-31 [31 Aralık 2026 Borçlanma Araçları Piyasası Prosedürü Değişikliği Hk. Duyuru](https://www.borsaistanbul.com/duyuru/15672/borclanma-araclari-piyasasi-proseduru-degisikligi-hk-duyuru)
 - 2026-12-29 [29 Aralık 2026 BIST Fon Endeksleri Dönemsel Değişiklikleri](https://www.borsaistanbul.com/duyuru/15671/bist-fon-endeksleri-donemsel-degisiklikleri)
 - 2026-12-29 [29 Aralık 2026 BIST Özel Sektör Eurobond Endeksleri Dönemsel Değişiklikleri](https://www.borsaistanbul.com/duyuru/15670/bist-ozel-sektor-eurobond-endeksleri-donemsel-degisiklikleri)
-- 2026-12-25 [25 Aralık 2026 ASTOR ve VESTL Pay Vadeli İşlem Sözleşmelerinde Yeni Vade Aylarının İşleme Açılmaması Hk. Duyuru](https://www.borsaistanbul.com/duyuru/15669/astor-ve-vestl-pay-vadeli-islem-sozlesmelerinde-yeni-vade-aylarinin-isleme-acilmamasi-hk-duyuru)
 
 ## KAP: kurum bildirimleri (SPK, BIST, Takasbank, MKK, KAP)
 
 
 ## Takvim (bugun-1 .. +14 gun)
 
-- 2026-12-31 10:00 TUIK dis ticaret istatistikleri (Kasim) (teyitli)
-- 2026-12-31 16:30 ABD haftalik issizlik basvurulari (kurala gore)
-- 2026-12-31 saat ? SPK kredili islem tedbirinin bitisi (teyitli)
-- 2026-12-31 saat ? Stopaj: DIBS %0 istisnasi 31.12.2027 sonuna uzatildi (12187 sayili Karar, RG 31.12.2026) (teyitli)
 - 2027-01-01 saat ? Kredi karti azami faiz tebligi 1. madde yururlugu (teyitli)
 - 2027-01-01 saat ? Takasbank repo/ters repo genel mektubu yururlugu (teyitli)
 - 2027-01-01 saat ? Pay Senedi Repo Pazari'nda yalniz BIST 30 paylari (TEYITSIZ)

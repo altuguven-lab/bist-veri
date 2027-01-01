@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2027-01-01T20:45:31.595271+00:00",
- "uretim_tr": "2027-01-01 23:45",
+ "uretim_utc": "2027-01-01T22:45:41.406329+00:00",
+ "uretim_tr": "2027-01-02 01:45",
  "pencere_gun": 7,
  "not": "Salt veri toplama; tavsiye degildir. Brifing bu dosyayi kurum_kumesi.json ile birlikte okur. Durumu OK olmayan kaynak icin 'yok' denmez.",
  "kaynaklar": [
@@ -10,7 +10,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-31",
-   "kontrol_tr": "2027-01-01 23:45",
+   "kontrol_tr": "2027-01-02 01:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-31",
@@ -97,7 +97,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-31",
-   "kontrol_tr": "2027-01-01 23:45",
+   "kontrol_tr": "2027-01-02 01:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-31",
@@ -331,7 +331,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-07",
-   "kontrol_tr": "2027-01-01 23:45",
+   "kontrol_tr": "2027-01-02 01:45",
    "son_7_gun": []
   },
   {
@@ -340,7 +340,7 @@
    "durum": "OK",
    "hata": null,
    "en_son_kayit": "2026-12-31",
-   "kontrol_tr": "2027-01-01 23:45",
+   "kontrol_tr": "2027-01-02 01:45",
    "son_7_gun": [
     {
      "tarih": "2026-12-31",
@@ -356,11 +356,6 @@
      "tarih": "2026-12-29",
      "baslik": "29 Aralık 2026 BIST Özel Sektör Eurobond Endeksleri Dönemsel Değişiklikleri",
      "url": "https://www.borsaistanbul.com/duyuru/15670/bist-ozel-sektor-eurobond-endeksleri-donemsel-degisiklikleri"
-    },
-    {
-     "tarih": "2026-12-25",
-     "baslik": "25 Aralık 2026 ASTOR ve VESTL Pay Vadeli İşlem Sözleşmelerinde Yeni Vade Aylarının İşleme Açılmaması Hk. Duyuru",
-     "url": "https://www.borsaistanbul.com/duyuru/15669/astor-ve-vestl-pay-vadeli-islem-sozlesmelerinde-yeni-vade-aylarinin-isleme-acilmamasi-hk-duyuru"
     }
    ]
   }
@@ -384,38 +379,6 @@
   "durum": "OK",
   "dosya_guncelleme": "2026-12-31",
   "olaylar": [
-   {
-    "tarih": "2026-12-31",
-    "saat_tr": "10:00",
-    "olay": "TUIK dis ticaret istatistikleri (Kasim)",
-    "teyit": "birincil",
-    "kaynak": "data/tuik_takvim.json",
-    "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit"
-   },
-   {
-    "tarih": "2026-12-31",
-    "saat_tr": "16:30",
-    "olay": "ABD haftalik issizlik basvurulari",
-    "teyit": "kural",
-    "kaynak": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261561.pdf",
-    "aciklama": "DOL bulteni: 'EMBARGOED UNTIL 8:30 A.M. (Eastern) Thursday' (19.11 goruldu). Resmi tatil haftalarinda gun kayabilir."
-   },
-   {
-    "tarih": "2026-12-31",
-    "saat_tr": null,
-    "olay": "SPK kredili islem tedbirinin bitisi",
-    "teyit": "birincil",
-    "kaynak": "https://spk.gov.tr/data/6af772b98f95db208cf81cc3/2026-80.pdf",
-    "aciklama": "31.12 (paket220): 29.12.2026 tarih 97/2283 sayili kararla 29.01.2027 seans sonuna uzatildi (SPK Bulteni 2026/93)"
-   },
-   {
-    "tarih": "2026-12-31",
-    "saat_tr": null,
-    "olay": "Stopaj: DIBS %0 istisnasi 31.12.2027 sonuna uzatildi (12187 sayili Karar, RG 31.12.2026)",
-    "teyit": "birincil",
-    "kaynak": "config/stopaj_kurallari.yml",
-    "aciklama": "kurul 19.12 (raporlar/kurul_2026-12-19.md), 21.12'de depo verisiyle teyit"
-   },
    {
     "tarih": "2027-01-01",
     "saat_tr": null,
