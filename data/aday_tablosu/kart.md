@@ -21,7 +21,7 @@ KANIT YOK: aday listesi dogrulanmadi. Kart, karar aninda bilinenleri ve islemin 
 ## 2026-12-31 · AKBNK (T+A; skor 2)
 - Karar: kesim 2026-12-31 18:10 (seans kapanisi; kaynaklar bu ana kadar bilinenle sinirli) · yayin ZAMANINDA (ilk commit 2026-12-31T17:37 UTC) · veri kesimi 2026-12-31
 - RS20 -0.24 (evrende 41/100) · sektor Banka medyani -1.94 → fark 1.7
-- Likidite 20g ort. 6630.7 mn TL (yuksek) · gun ici aralik medyani %2.59 · kayma varsayimi tek yon %0.05
+- Likidite 20g ort. 6633.9 mn TL (yuksek) · gun ici aralik medyani %2.59 · kayma varsayimi tek yon %0.05
 - Karar fiyati (d kapanis) 61.05 · tez iptal seviyesi 55.2 (kapanis son 20 islem gunu en dusuk kapanisin altina iner (KURAL ONERISI; olculmedi))
 - KAP birincil ✅: son 5 gunde yok · ikincil ◐: -
 - Masa: d+1 acilis seansi (09:40-10:00 TR emir toplama) · durum d+1 verisi bekleniyor
