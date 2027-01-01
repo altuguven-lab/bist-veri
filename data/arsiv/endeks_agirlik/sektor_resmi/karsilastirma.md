@@ -1,6 +1,6 @@
 # Resmi sektor haritasi ve on kayitli harita (SEKTOR100) karsilastirmasi
 
-Kaynak: Borsa Istanbul endeks agirlik dosyasi, veri tarihi 30/09/2026 (2026-11-04.csv.gz). 592 pay.
+Kaynak: Borsa Istanbul endeks agirlik dosyasi, veri tarihi 31/12/2026 (2027-01-01.csv.gz). 583 pay.
 
 Sayim: {'uyumlu': 87, 'resmi_farkli': 5, 'resmi_kayit_yok': 1, 'resmi_alt_sektor_yok': 5, 'holding_yapisi': 3}
 
