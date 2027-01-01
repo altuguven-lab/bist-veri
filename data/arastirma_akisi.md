@@ -9,12 +9,12 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | is_yatirim_rss | OK | 10 |
 | hedeffiyat | OK | 30 |
 | haber | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
-| kurum_yayin_sayfalari | BOS | 0 |
+| kurum_yayin_sayfalari | OK | 33 |
 | kuresel_gorunum | ERISILEMEDI | ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi |
 | robots.txt arastirma.isyatirim.com.tr | IZINLI: robots.txt izin veriyor | - |
 | robots.txt hedeffiyat.com.tr | IZINLI: robots.txt izin veriyor | - |
 | robots.txt news.google.com | YASAK: robots.txt bu yolu yasakliyor | - |
-| robots.txt think.ing.com | OKUNAMADI: URLError: <urlopen error timed out> | - |
+| robots.txt think.ing.com | IZINLI: robots.txt izin veriyor | - |
 | Garanti BBVA Yatırım raporları | ⛔ üye girişi | - |
 | YKY / Ziraat PDF | ⛔ robots.txt | - |
 | Yabancı banka raporları | ⛔ müşteriye özel; yalnız haber ◐ | - |
@@ -52,8 +52,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 | 2026-12-28 | YKBNK | Phillip Capital (B) | 58.3 | Endeks Üstü Getiri | YUKARI (51.1 → 14.1%) | ✅ (toplayıcı) |
 | 2026-12-28 | ASELS | Phillip Capital (B) | 552.0 | Endeks Üstü Getiri | ASAGI (565.0 → -2.3%) | ✅ (toplayıcı) |
 | 2026-12-28 | MGROS | Phillip Capital (B) | 728.9 | Endeks Üstü Getiri | ASAGI (731.0 → -0.3%) | ✅ (toplayıcı) |
-| 2026-12-24 | ASELS | KuveytTürk Yatırım (-) | 540.0 | AL | AYNI | ✅ (toplayıcı) |
-| 2026-12-24 | YKBNK | İş Yatırım (A) | 48.0 | - | AYNI | ✅ |
 
 ## Diğer BIST100 hedef/tavsiye (son 7 gün)
 
@@ -94,16 +92,6 @@ Salt veri, tavsiye değildir. Rapor metni kopyalanmaz; yalnız kurum, sembol, he
 - 2026-12-31 [Günlük Yabancı Oranları 31/12/2026](https://arastirma.isyatirim.com.tr/2026/12/31/gunluk-yabanci-oranlari-31-12-2026/) (diger)
 - 2026-12-31 [Teknik Bülten 31/12/2026](https://arastirma.isyatirim.com.tr/2026/12/31/teknik-bulten-31-12-2026/) (diger)
 - 2026-12-31 [Günlük Açığa Satış Bilgileri 31/12/2026](https://arastirma.isyatirim.com.tr/2026/12/31/gunluk-aciga-satis-bilgileri-31-12-2026/) (diger)
-- 2026-12-30 [İş Varant Raporu: İş Varant 30/12/2026](https://arastirma.isyatirim.com.tr/2026/12/30/is-varant-raporu-is-varant-30-12-2026/) (diger)
-- 2026-12-30 [FX Teknik Analiz Raporu 30/12/2026](https://arastirma.isyatirim.com.tr/2026/12/30/fx-teknik-analiz-raporu-30-12-2026/) (diger)
-- 2026-12-30 [ELÜS Günlük Bülteni 30/12/2026](https://arastirma.isyatirim.com.tr/2026/12/30/elus-gunluk-bulteni-30-12-2026/) (diger)
-- 2026-12-30 [İş Varant | Duyuru 30/12/2026](https://arastirma.isyatirim.com.tr/2026/12/30/is-varant-duyuru-30-12-2026/) (diger)
-- 2026-12-30 [Bankacılık Sektör Verisi – Kasım 2026](https://arastirma.isyatirim.com.tr/2026/12/30/bankacilik-sektor-verisi-kasim-2026/) (diger)
-- 2026-12-30 [Piyasalarda Bugün 30/12/2026](https://arastirma.isyatirim.com.tr/2026/12/30/piyasalarda-bugun-30-12-2026/) (diger)
-- 2026-12-30 [Pay Geri Alımları 30/12/2026](https://arastirma.isyatirim.com.tr/2026/12/30/pay-geri-alimlari-30-12-2026/) (diger)
-- 2026-12-30 [Günlük Yabancı Oranları 30/12/2026](https://arastirma.isyatirim.com.tr/2026/12/30/gunluk-yabanci-oranlari-30-12-2026/) (diger)
-- 2026-12-30 [Teknik Bülten 30/12/2026](https://arastirma.isyatirim.com.tr/2026/12/30/teknik-bulten-30-12-2026/) (diger)
-- 2026-12-30 [Günlük Açığa Satış Bilgileri 30/12/2026](https://arastirma.isyatirim.com.tr/2026/12/30/gunluk-aciga-satis-bilgileri-30-12-2026/) (diger)
 
 ## Yabancı kurum ve kredi notu haberleri (son 7 gün, ◐)
 
