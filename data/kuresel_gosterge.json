@@ -1,6 +1,6 @@
 {
   "asya": {
-    "guncelleme_zamani_utc": "2026-12-31T14:53:27.752718+00:00",
+    "guncelleme_zamani_utc": "2027-01-01T05:21:24.558185+00:00",
     "seans_tarihleri": [
       "2026-12-30",
       "2026-12-31"
@@ -31,6 +31,7 @@
         "bolge": "Cin",
         "seans_tarihi": "2026-12-31",
         "onceki_seans_tarihi": "2026-12-30",
+        "uyari": "bugun_degil: son kapanis 31.12 (tatil ya da veri gecikmesi)",
         "degisim_yuzde": 0.76
       },
       {
@@ -39,6 +40,7 @@
         "bolge": "H.Kong",
         "seans_tarihi": "2026-12-31",
         "onceki_seans_tarihi": "2026-12-30",
+        "uyari": "bugun_degil: son kapanis 31.12 (tatil ya da veri gecikmesi)",
         "degisim_yuzde": 0.22
       }
     ],
@@ -83,7 +85,8 @@
       }
     ],
     "ozet_yon": "NOTR",
-    "ozet_ortalama_yuzde": 0.04
+    "ozet_ortalama_yuzde": 0.04,
+    "onceki_gun": true
   },
   "amerika": {
     "guncelleme_zamani_utc": "2026-12-31T20:40:17.609269+00:00",
@@ -127,6 +130,7 @@
       }
     ],
     "ozet_yon": "RISK-OFF",
-    "ozet_ortalama_yuzde": -0.47
+    "ozet_ortalama_yuzde": -0.47,
+    "onceki_gun": true
   }
 }
