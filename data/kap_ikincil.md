@@ -1,6 +1,6 @@
 # KAP ikincil baslik takibi (ikincil - KAP'tan teyit edilmeli; tavsiye degildir)
 
-Uretim 2027-01-01 05:43 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 32.
+Uretim 2027-01-01 09:43 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 18.
 
 **Tazelik: TAZE** — en yeni baslik 2026-12-31T23:00 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
 
@@ -10,8 +10,8 @@ Uretim 2027-01-01 05:43 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni 
 | Google Haberler - KAP bildirimi | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
 | Google Haberler - KAP özel durum | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
 | CNN Türk Finans KAP haberleri | IZINLI | OK | 18 | - | TARIH_YOK |
-| Borsatek KAP haberleri | IZINLI | OK | 330 | 2026-12-31T23:00 | TAZE |
-| Rota Borsa sirket haberleri | IZINLI | OK | 19 | 2026-12-31T19:11 | TAZE |
+| Borsatek KAP haberleri | IZINLI | OK | 313 | 2026-12-31T23:00 | TAZE |
+| Rota Borsa sirket haberleri | IZINLI | OK | 18 | 2026-12-31T19:11 | TAZE |
 
 Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP haberleri); json'da 'taze': false.
 
@@ -33,7 +33,6 @@ Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP habe
 | ISCTR (takip seti) | ● | ISCTR | 2026-12-30T18:16 | Borsatek KAP haberleri | [İş Bankası’nın 120 milyar TL’lik halka arz notuna SPK onayı](https://www.borsatek.com/isatr-120-milyar-tl-borclanma-araci-spk-onayi-2/) |
 | ISCTR (takip seti) | ● | ISCTR | 2026-12-30T18:16 | Borsatek KAP haberleri | [İş Bankası’nın 120 milyar TL’lik ihraç belgesine SPK onayı](https://www.borsatek.com/isatr-120-milyar-tl-borclanma-araci-spk-onayi/) |
 | ISCTR (takip seti) | ● | ISCTR | 2026-12-30T18:15 | Borsatek KAP haberleri | [İş Bankası’nın 15 milyar TL’lik borçlanma aracı ihracına SPK onayı](https://www.borsatek.com/isatr-15-milyar-tl-ihrac-limiti-spk-onayi/) |
-| ASELS (takip seti) | ● | ASELS | 2026-12-30T09:01 | Borsatek KAP haberleri | [Aselsan, 274,39 milyon dolarlık güdümlü mühimmat sözleşmesi imzaladı](https://www.borsatek.com/asels-gudumlu-muhimmat-sozlesmesi/) |
 | ASELS (takip seti) |  | ASELS | 2026-12-31T18:36 | Rota Borsa sirket haberleri | [Aselsan’da (ASELS) organizasyon değişikliği](https://rotaborsa.com/aselsanda-asels-organizasyon-degisikligi/) |
 | THYAO (takip seti) |  | THYAO | 2026-12-31T17:55 | Rota Borsa sirket haberleri | [Türk Hava Yolları’nın (THYAO) dev yatırımında yeni gelişme](https://rotaborsa.com/turk-hava-yollarinin-thyao-dev-yatiriminda-yeni-gelisme/) |
 | THYAO (takip seti) |  | THYAO | 2026-12-31T17:52 | Borsatek KAP haberleri | [Türk Hava Yolları’nın Air Europa hisse alımı 2027’ye ertelendi](https://www.borsatek.com/thyao-air-europa-yatirimi-2027-ye-ertelendi/) |
@@ -47,8 +46,6 @@ Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP habe
 | ANSGR (aday ARASTIR) |  | ANSGR | 2026-12-30T18:25 | Borsatek KAP haberleri | [Anadolu Sigorta yönetim kurulunda Kurtuluş’un yerine Feyzioğlu seçildi](https://www.borsatek.com/ansgr-yonetim-kurulunda-uye-degisikligi/) |
 | GARAN (aday IZLE) |  | GARAN | 2026-12-30T18:22 | Borsatek KAP haberleri | [Garanti Bankası’nın sentetik seküritizasyon işlemine JCR’den AAA notu](https://www.borsatek.com/garan-sentetik-sekuritizasyon-anlasmasi/) |
 | IEYHO (fon krizi) |  | IEYHO | 2026-12-30T17:20 | Borsatek KAP haberleri | [Işıklar Enerji’de genel kurul 29 Ocak 2027’ye ertelendi](https://www.borsatek.com/ieyho-genel-kurul-ertelendi/) |
-| CCOLA (model portfoy MP1) |  | CCOLA | 2026-12-30T09:22 | Borsatek KAP haberleri | [Coca-Cola İçecek 2026 sonuçlarını 1 Mart 2027’de açıklamayı planlıyor](https://www.borsatek.com/ccola-2026-sonuc-aciklama-takvimi/) |
-| MGROS (takip seti) |  | MGROS | 2026-12-30T08:59 | Borsatek KAP haberleri | [Migros 2026 sonuçlarını 2 Mart 2027’de açıklamayı planlıyor](https://www.borsatek.com/mgros-2026-finansal-sonuc-takvimi/) |
 | - | ● | MACKO | 2026-12-31T21:42 | Borsatek KAP haberleri | [Maçkolik, Mynet’in sahibi MynetSPV’nin tamamını devraldı](https://www.borsatek.com/macko-mynetspv-pay-devri/) |
 | - | ● | KFEIN | 2026-12-31T21:30 | Borsatek KAP haberleri | [Kafein Yazılım’ın Türk Telekom Grubu ile sözleşmesi sona eriyor](https://www.borsatek.com/kfein-turk-telekom-sozlesmesi-sona-eriyor/) |
 | - | ● | BORSK | 2026-12-31T20:19 | Borsatek KAP haberleri | [Bor Şeker İcra Kurulu Başkanı Dişli’den 265.500 TL’lik pay alımı](https://www.borsatek.com/borsk-icra-kurulu-baskani-pay-alimi-5/) |
@@ -77,10 +74,13 @@ Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP habe
 | - | ● | CRFSA | 2026-12-30T19:46 | Borsatek KAP haberleri | [CarrefourSA, esas sözleşme değişikliği için Bakanlık izni aldı](https://www.borsatek.com/crfsa-esas-sozlesme-bakanlik-izni/) |
 | - | ● | QUICK | 2026-12-30T19:07 | Borsatek KAP haberleri | [Quick Sigorta’dan 318.604 TL nominal değerli pay geri alımı](https://www.borsatek.com/quick-pay-geri-alimi-30-aralik/) |
 | - | ● | FORTE | 2026-12-30T18:58 | Borsatek KAP haberleri | [Forte’den kamu kurumuyla 26,4 milyon TL’lik bilişim sözleşmesi](https://www.borsatek.com/forte-kamu-bilisim-tedarik-sozlesmesi/) |
+| - | ● | FORTE | 2026-12-30T18:57 | Borsatek KAP haberleri | [Forte’den kamu kurumuyla 28,68 milyon TL’lik bakım sözleşmesi](https://www.borsatek.com/forte-kamu-kurumu-bakim-onarim-sozlesmesi/) |
+| - | ● | KRPLS | 2026-12-30T18:37 | Borsatek KAP haberleri | [Koroplast, 30,23 milyon TL’lik rekabet cezasını yargıya taşıdı](https://www.borsatek.com/krpls-rekabet-cezasi-iptal-davasi/) |
+| - | ● | FZLGY | 2026-12-30T18:29 | Borsatek KAP haberleri | [SPK, Fuzul Gayrimenkul’ün bağlı ortaklığıyla birleşmesini onayladı](https://www.borsatek.com/fzlgy-bagli-ortaklik-birlesme-spk-onayi/) |
 
 ## Hak kullanimi gunleri (temettu, bedelsiz) - Yahoo, ikincil
 
-Uretim 2027-01-01T05:43 UTC; 112/112 hisse okundu (OK). Gecmiste KAP gunlerinin %96.4 kadarini yakaladi. Bedelli artirim cogu zaman gorunmez. O gun hissedeki dusus ve cikis alarmi 'fiyat duzeltmesi kaynakli olabilir' notuyla okunur.
+Uretim 2027-01-01T09:43 UTC; 112/112 hisse okundu (OK). Gecmiste KAP gunlerinin %96.4 kadarini yakaladi. Bedelli artirim cogu zaman gorunmez. O gun hissedeki dusus ve cikis alarmi 'fiyat duzeltmesi kaynakli olabilir' notuyla okunur.
 
 - Yaklasan: 2027-01-06 ENKAI (takip seti)
 - Son 7 gun: 2026-12-25 GWIND temettu 0.7407 TL/pay
