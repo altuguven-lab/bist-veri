@@ -8,7 +8,7 @@ Arşivdeki gün: 2466 (2017-03-06 → 2026-12-31). z-skor penceresi 60 gün, en 
 
 | Endeks | Yakın vade | Kalan gün | Uzlaşma | Baz % | Baz yıllık % | Baz z | Toplam AP | AP Δ | Hacim mlr TL | Takvim faizi % |
 |---|---|---|---|---|---|---|---|---|---|---|
-| XU030 | F_XU0301226 | 0 | 14911 | – | – | VERI_YETERSIZ | 499,954 | -18,246 | 58.67 | 25.25 |
+| XU030 | F_XU0301226 | 0 | 14911 | -0.028 | -10.28 | -2.43 | 499,954 | -18,246 | 58.67 | 25.25 |
 | XLBNK | F_XLBNK1226 | 0 | 14266 | – | – | VERI_YETERSIZ | 10,315 | -640 | 1.28 | 29.67 |
 
 ## USD/TRY vadeli eğrisi
