@@ -1,10 +1,10 @@
-# Retro Firsat Envanteri (2026-06-01 -> 2026-12-25)
-Evren: 32 sembol | Esik: T->T+3 >= +3% | Toplam pencere: 402 (haftada ort. 13.6)
+# Retro Firsat Envanteri (2026-06-01 -> 2027-01-01)
+Evren: 32 sembol | Esik: T->T+3 >= +3% | Toplam pencere: 433 (haftada ort. 14.2)
 
 ## Donem karsilastirmasi (taban orani)
 - Kulucka ONCESI (5 hafta): 75 firsat | kova: {'5-8%': 30, '8%+': 9, '3-5%': 36}
-- KULUCKA donemi: 327 firsat | kova: {'3-5%': 175, '8%+': 52, '5-8%': 100}
-- Kuluckada SINYALSIZ kacan: 327 / 327
+- KULUCKA donemi: 358 firsat | kova: {'3-5%': 188, '8%+': 55, '5-8%': 115}
+- Kuluckada SINYALSIZ kacan: 358 / 358
 
 ## Haftalik dagilim
 - 2026-W23: 19 firsat
@@ -35,10 +35,11 @@ Evren: 32 sembol | Esik: T->T+3 >= +3% | Toplam pencere: 402 (haftada ort. 13.6)
 - 2026-W49: 3 firsat
 - 2026-W50: 10 firsat
 - 2026-W51: 21 firsat
-- 2026-W52: 3 firsat
+- 2026-W52: 18 firsat
+- 2026-W53: 16 firsat
 
 ## Kaçan Fırsat: Olay-Tabanlı (bilanço) vs Teknik ayrımı (05.08 EKI)
-- Toplam kacan: 327 | Bilancoya yakin (+/-3 gun): 0 (%0.0) | Teknik/aciklanamayan: 327 (%100.0)
+- Toplam kacan: 358 | Bilancoya yakin (+/-3 gun): 0 (%0.0) | Teknik/aciklanamayan: 358 (%100.0)
 
 ## Kuluckada kacan pencereler (buyukten kucuge, [BILANCO] etiketli olanlar bilancoya yakin)
 - ISCTR | 2026-12-22 | +21.1%
@@ -54,13 +55,13 @@ Evren: 32 sembol | Esik: T->T+3 >= +3% | Toplam pencere: 402 (haftada ort. 13.6)
 - FROTO | 2026-11-05 | +11.9%
 - TTKOM | 2026-09-08 | +11.7%
 - HALKB | 2026-08-21 | +11.5%
+- ASTOR | 2026-12-23 | +11.4%
 - VAKBN | 2026-09-16 | +11.3%
 - AKBNK | 2026-09-16 | +11.1%
 - SISE | 2026-10-30 | +11.1%
 - ISCTR | 2026-09-16 | +11.0%
 - ISCTR | 2026-09-03 | +10.8%
 - ASTOR | 2026-11-26 | +10.7%
-- TUPRS | 2026-08-03 | +10.7%
 
 ## En buyuk 10 pencere (tum donem)
 - ISCTR | 2026-12-22 | +21.1% | KULUCKA
