@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-12-31T01:44:54",
+ "uretim_utc": "2027-01-01T01:56:17",
  "kaynak_config": "config/senaryo_esikleri.yml",
  "esikler": [
   {
@@ -9,10 +9,10 @@
    "seviye": "sari",
    "yon": "ust",
    "esik": 95,
-   "deger": null,
-   "tarih": null,
-   "durum": "veri yok",
-   "bilgi": "endeks serisi yok",
+   "deger": 84.98,
+   "tarih": "2026-12-30",
+   "durum": "normal",
+   "bilgi": "son bilinen deger; seri guncellenmiyor",
    "gerekce": "Morgan Stanley 1C27 Brent tahmini 95 $ (09.12.2026)"
   },
   {
@@ -22,10 +22,10 @@
    "seviye": "kirmizi",
    "yon": "ust",
    "esik": 100,
-   "deger": null,
-   "tarih": null,
-   "durum": "veri yok",
-   "bilgi": "endeks serisi yok",
+   "deger": 84.98,
+   "tarih": "2026-12-30",
+   "durum": "normal",
+   "bilgi": "son bilinen deger; seri guncellenmiyor",
    "gerekce": "v2 esigi korundu"
   },
   {
@@ -35,8 +35,8 @@
    "seviye": "sari",
    "yon": "ust",
    "esik": 5.5,
-   "deger": 5.056,
-   "tarih": "2026-12-29",
+   "deger": 5.2,
+   "tarih": "2026-12-30",
    "durum": "normal",
    "bilgi": null,
    "gerekce": "v2 esigi; Invesco: %5-5,5 tasinabilir"
@@ -48,8 +48,8 @@
    "seviye": "kirmizi",
    "yon": "ust",
    "esik": 6.0,
-   "deger": 5.056,
-   "tarih": "2026-12-29",
+   "deger": 5.2,
+   "tarih": "2026-12-30",
    "durum": "normal",
    "bilgi": null,
    "gerekce": "Invesco: %6 izlenecek seviye; ING risk senaryosu"
@@ -61,8 +61,8 @@
    "seviye": "kirmizi",
    "yon": "ust",
    "esik": 105,
-   "deger": 106.984,
-   "tarih": "2026-12-29",
+   "deger": 107.485,
+   "tarih": "2026-12-30",
    "durum": "TETIK",
    "bilgi": null,
    "gerekce": "Morgan Stanley DXY 105 hedefi; 09.12'de 104,63 - yakin izle"
@@ -74,8 +74,8 @@
    "seviye": "sari",
    "yon": "alt",
    "esik": 97,
-   "deger": 106.984,
-   "tarih": "2026-12-29",
+   "deger": 107.485,
+   "tarih": "2026-12-30",
    "durum": "normal",
    "bilgi": null,
    "gerekce": "ING DXY 97 yolu (GOP icin destekleyici; olumsuz isaret degil)"
@@ -87,8 +87,8 @@
    "seviye": "kirmizi",
    "yon": "ust",
    "esik": 30,
-   "deger": 16.84,
-   "tarih": "2026-12-29",
+   "deger": 17.65,
+   "tarih": "2026-12-30",
    "durum": "normal",
    "bilgi": null,
    "gerekce": "v2 esigi korundu"
@@ -100,10 +100,10 @@
    "seviye": "kirmizi",
    "yon": "alt",
    "esik": 6650,
-   "deger": null,
-   "tarih": null,
-   "durum": "veri yok",
-   "bilgi": "endeks serisi yok",
+   "deger": 7450.75,
+   "tarih": "2026-12-30",
+   "durum": "normal",
+   "bilgi": "son bilinen deger; seri guncellenmiyor",
    "gerekce": "S&P Ekim 2026 zirvesi ~7.819'dan -%15 (vadeli kontrat uzerinden yaklasik)"
   },
   {
@@ -113,10 +113,10 @@
    "seviye": "sari",
    "yon": "alt",
    "esik": 3500,
-   "deger": null,
-   "tarih": null,
-   "durum": "veri yok",
-   "bilgi": "endeks serisi yok",
+   "deger": 3559.8,
+   "tarih": "2026-12-30",
+   "durum": "YAKIN",
+   "bilgi": "son bilinen deger; seri guncellenmiyor",
    "gerekce": "Kurum altin yollarinin bozulmasi (UBS 2027 sonu 5.000, ING 2027 ort. ~4.200)"
   },
   {
@@ -126,10 +126,10 @@
    "seviye": "sari",
    "yon": "ust",
    "esik": 4500,
-   "deger": null,
-   "tarih": null,
-   "durum": "veri yok",
-   "bilgi": "endeks serisi yok",
+   "deger": 3559.8,
+   "tarih": "2026-12-30",
+   "durum": "normal",
+   "bilgi": "son bilinen deger; seri guncellenmiyor",
    "gerekce": "ING 4C27 ortalamasina (4.500 $) yaklasma"
   },
   {
@@ -152,10 +152,10 @@
    "seviye": "sari",
    "yon": null,
    "esik": 4,
-   "deger": 5.0,
-   "tarih": "18-12-2026",
-   "durum": "TETIK",
-   "bilgi": "son 4 hafta: -1185, -635, -235, -16",
+   "deger": 0.0,
+   "tarih": "25-12-2026",
+   "durum": "normal",
+   "bilgi": "son 4 hafta: -635, -235, -16, 46",
    "gerekce": "Yabanci DIBS net akimi 4 hafta ust uste negatif"
   }
  ],
