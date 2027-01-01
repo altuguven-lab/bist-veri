@@ -1,6 +1,6 @@
 # Yakalama orani ve getiri ayristirmasi (bilgi katmani; tavsiye degildir)
 
-Uretim 2026-12-31T23:44 UTC | on kayit: 2026-12-16
+Uretim 2027-01-01T23:52 UTC | on kayit: 2026-12-16
 
 R = P (piyasa, BIST 100 esit agirlik) + S (secim: ayni hissenin yakin pencerelerdeki ortalamasi - piyasa) + Z (zamanlama: secilen giris aninin yakin girislere ustunlugu). Yakalama = R / pencere icindeki en iyi tek alis-satis. Birim: olay basina %, maliyet sonrasi.
 
