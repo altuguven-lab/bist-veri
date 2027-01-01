@@ -1,4 +1,4 @@
-# Akşam denetimi — 2026-12-31 (üretim 2027-01-01 01:20 TR)
+# Akşam denetimi — 2026-12-31 (üretim 2027-01-01 16:00 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
@@ -24,7 +24,6 @@ Bilgi: schedule / workflow_run çalışmaları: Aday tablosu (schedule) 1, Aksam
 - Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: KAP arsivi: BAYAT_YA_DA_YOK (son gun None)
 - Erişilemeyen: kurum_taramasi/kontrol_edilemeyen: takvim: 2027-01-01 Pay Senedi Repo Pazari'nda yalniz BIST 30 paylari - birincil kaynakla teyit edilmedi
 - Erişilemeyen: arastirma/haber: ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi
-- Erişilemeyen: arastirma/kurum_yayin_sayfalari: BOS
 - Erişilemeyen: arastirma/kuresel_gorunum: ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi
 - Hedef/fiyat oranı tuhaf: MAVI Yatırım Finansman 2026-12-30 (oran 2.22)
 - Hedef/fiyat oranı tuhaf: MGROS Yatırım Finansman 2026-12-30 (oran 2.28)
