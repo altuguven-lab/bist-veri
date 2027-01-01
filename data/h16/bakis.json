@@ -1,0 +1,79 @@
+{
+ "not": "Yalniz ekleme; kayitlar sonradan degistirilmez (ON_KAYIT_H16.md).",
+ "bakislar": [
+  {
+   "uretim_utc": "2027-01-01T22:49",
+   "pencere": [
+    "2026-11-24",
+    "2026-12-31"
+   ],
+   "islem_gunu": 28,
+   "disarida": {
+    "kapsama_80_alti": 1
+   },
+   "yahoo_fiyatli_gunler": [],
+   "surumler": [
+    "v163.2"
+   ],
+   "olay_sayisi": 2128,
+   "sonuc": {
+    "H16a": {
+     "n": 25,
+     "b": -0.000623,
+     "t": -0.034,
+     "plasebo_p": 0.9922,
+     "yon": "negatif (karsit)",
+     "ek": {
+      "spearman": 0.081,
+      "ucte_bir_ort_getiri_pct": [
+       0.211,
+       0.373,
+       0.61
+      ],
+      "isabet": 0.64
+     },
+     "durum": "OK",
+     "karar": "DURUM_RAPORU (31.12 bakisi; karar verilmez)"
+    },
+    "H16b": {
+     "n": 23,
+     "b": 0.032689,
+     "t": 1.888,
+     "plasebo_p": 0.2142,
+     "yon": "pozitif (momentum)",
+     "ek": {
+      "spearman": 0.256,
+      "ucte_bir_ort_getiri_pct": [
+       0.077,
+       0.455,
+       1.647
+      ],
+      "isabet": 0.652
+     },
+     "durum": "OK",
+     "karar": "DURUM_RAPORU (31.12 bakisi; karar verilmez)"
+    },
+    "H16c": {
+     "n": 25,
+     "b": -0.021821,
+     "t": -3.215,
+     "plasebo_p": 0.0086,
+     "yon": "negatif (karsit)",
+     "ek": {
+      "spearman": -0.591,
+      "ucte_bir_ort_getiri_pct": [
+       1.462,
+       0.007,
+       -0.177
+      ],
+      "isabet": 0.292
+     },
+     "durum": "OK",
+     "karar": "DURUM_RAPORU (31.12 bakisi; karar verilmez)"
+    }
+   },
+   "bakis_gunu": "2026-12-31",
+   "resmi": true
+  }
+ ]
+}
