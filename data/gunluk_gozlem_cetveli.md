@@ -1,5 +1,5 @@
 # Gunluk Gozlem Cetveli
-Olusturma: 2027-01-01T06:21:18.590861+00:00
+Olusturma: 2027-01-01T15:25:27.624102+00:00
 VIOP bulten gunu: 2026-12-31
 
 **Kuresel baglam:** asya: NOTR (0.08%) | avrupa: NOTR (0.04%) [onceki gun] | amerika: RISK-OFF (-0.47%) [onceki gun]
