@@ -1,4 +1,4 @@
-# Akşam denetimi — 2026-12-31 (üretim 2027-01-01 16:00 TR)
+# Akşam denetimi — 2026-12-31 (üretim 2027-01-01 19:57 TR)
 
 Betik çıktısı (aksam_denetim.py). Yalnız okur. Salt veri, tavsiye değildir.
 
