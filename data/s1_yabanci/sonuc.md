@@ -1,8 +1,8 @@
 # S1 - yabanci akimi adaylari (ADAY ailesi, golge)
 
-Uretim 2026-12-25T21:31 UTC | on kayit onayi 2026-12-10 | veri politikasi: toplu istatistik; pay bazinda deger yazilmaz. Hukum bilgi; tavsiye degildir.
+Uretim 2027-01-01T22:26 UTC | on kayit onayi 2026-12-10 | veri politikasi: toplu istatistik; pay bazinda deger yazilmaz. Hukum bilgi; tavsiye degildir.
 
-S1A veri: 118 KAP bildirimi, 118 ay (2016-8..2026-11), yayim gecikmesi (is gunu) {'medyan': 5.0, 'min': 2, 'max': 16}. S1H: 328 hafta EVDS akim.
+S1A veri: 118 KAP bildirimi, 118 ay (2016-8..2026-11), yayim gecikmesi (is gunu) {'medyan': 5.0, 'min': 2, 'max': 16}. S1H: 329 hafta EVDS akim.
 
 ## Tarihsel kesif (bir kez; en fazla TARIHSEL_TEYIT)
 
@@ -22,7 +22,7 @@ Plasebo p: S1A 0.31, S1H 0.08 | eslesmis kontrol farki: S1A 0.033, S1H -0.1 | na
 ## Ileri donem (hukum burada)
 
 - S1A: 1/12 donem, ort None, t None -> KAPANDI_TARIHSEL
-- S1H: 0/24 donem, ort None, t None -> KAPANDI_TARIHSEL
+- S1H: 1/24 donem, ort None, t None -> KAPANDI_TARIHSEL
 
 Pay bazinda veri ve secilen paylar BIST telif sartlari nedeniyle bu dosyada yoktur.
 
