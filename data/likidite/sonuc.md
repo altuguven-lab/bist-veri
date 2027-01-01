@@ -1,6 +1,6 @@
 # Likidite rejimi x P1 (L1)
 
-Uretim 2026-12-25T20:51 UTC | on kayit sha `60d425463c9af8c9`. Salt olcum, tavsiye degildir.
+Uretim 2027-01-01T21:50 UTC | on kayit sha `60d425463c9af8c9`. Salt olcum, tavsiye degildir.
 
 ## Tarihsel 2016-07-01 .. 2026-11-30: **KENAR_YOK**
 
@@ -37,7 +37,7 @@ Uretim 2026-12-25T20:51 UTC | on kayit sha `60d425463c9af8c9`. Salt olcum, tavsi
 
 ## Ileri: BEKLIYOR
 
-Ileri baslangic 2026-12-10; 11 islem gunu, 12 SIKI gun (hukum: >= 120 gun ve >= 10 SIKI gun; en gec 250 gun).
+Ileri baslangic 2026-12-10; 14 islem gunu, 15 SIKI gun (hukum: >= 120 gun ve >= 10 SIKI gun; en gec 250 gun).
 
 ## Tekil bilesenler (bilgi, hukum vermez)
 
@@ -50,6 +50,6 @@ Ileri baslangic 2026-12-10; 11 islem gunu, 12 SIKI gun (hukum: >= 120 gun ve >= 
 - KU_DOLAR: {'GEVSEK': {'hafta': 188, 'ort_20g_fazla_pct': 0.98}, 'NOTR': {'hafta': 225, 'ort_20g_fazla_pct': 0.04}, 'SIKI': {'hafta': 171, 'ort_20g_fazla_pct': 0.97}}
 - KU_ABD10Y: {'GEVSEK': {'hafta': 167, 'ort_20g_fazla_pct': -0.19}, 'NOTR': {'hafta': 229, 'ort_20g_fazla_pct': 0.47}, 'SIKI': {'hafta': 188, 'ort_20g_fazla_pct': 1.5}}
 
-Defter bilgisi: defter toplam deneme 222; global esik z 3.51
+Defter bilgisi: defter toplam deneme 394; global esik z 3.66
 
 Gozlem amaclidir, tavsiye degildir.

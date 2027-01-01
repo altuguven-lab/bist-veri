@@ -1,5 +1,5 @@
 {
- "uretim_utc": "2026-12-25T20:51",
+ "uretim_utc": "2027-01-01T21:50",
  "sutunlar": {
   "FONLAMA": {
    "ad": "Fonlama",
@@ -9,34 +9,34 @@
      "grup": "TR",
      "seri": "TP.APIFON4",
      "son": 39.0,
-     "tarih": "2026-12-25",
-     "degisim_4h": 0.77,
-     "z": -0.3,
+     "tarih": "2026-12-31",
+     "degisim_4h": 0.0,
+     "z": -0.0,
      "yon": "YATAY"
     },
     {
      "ad": "TL mevduat faizi, 3 aya kadar (%)",
      "grup": "TR",
      "seri": "TP.TRY.MT02",
-     "son": 44.97,
-     "tarih": "2026-12-18",
-     "degisim_4h": 2.92,
-     "z": -0.78,
+     "son": 45.22,
+     "tarih": "2026-12-25",
+     "degisim_4h": 2.63,
+     "z": -0.7,
      "yon": "SIKISIYOR"
     },
     {
      "ad": "Chicago Fed NFCI, risk alt endeksi",
      "grup": "ABD",
      "seri": "NFCIRISK",
-     "son": -0.482,
-     "tarih": "2026-12-18",
-     "degisim_4h": -0.009,
-     "z": 0.27,
-     "yon": "YATAY"
+     "son": -0.521,
+     "tarih": "2026-12-25",
+     "degisim_4h": -0.051,
+     "z": 1.51,
+     "yon": "GEVSIYOR"
     }
    ],
-   "yon_TR": "SIKISIYOR",
-   "yon_ABD": "YATAY"
+   "yon_TR": "YATAY",
+   "yon_ABD": "GEVSIYOR"
   },
   "KREDI": {
    "ad": "Kredi",
@@ -45,30 +45,30 @@
      "ad": "Kredi stoku, son 13 hafta artisi (%)",
      "grup": "TR",
      "seri": "TP.HPBITABLO6.1",
-     "son": 5.742,
-     "tarih": "2026-12-18",
-     "degisim_4h": -0.068,
-     "z": -0.07,
-     "yon": "YATAY"
+     "son": 6.293,
+     "tarih": "2026-12-25",
+     "degisim_4h": 0.556,
+     "z": 0.55,
+     "yon": "GEVSIYOR"
     },
     {
      "ad": "TL ticari kredi faizi (%)",
      "grup": "TR",
      "seri": "TP.KTF17",
-     "son": 50.56,
-     "tarih": "2026-12-18",
-     "degisim_4h": -1.17,
-     "z": 0.34,
+     "son": 50.23,
+     "tarih": "2026-12-25",
+     "degisim_4h": 0.82,
+     "z": -0.24,
      "yon": "YATAY"
     },
     {
      "ad": "Chicago Fed NFCI, kredi alt endeksi",
      "grup": "ABD",
      "seri": "NFCICREDIT",
-     "son": 0.009,
-     "tarih": "2026-12-18",
-     "degisim_4h": 0.0,
-     "z": -0.0,
+     "son": 0.019,
+     "tarih": "2026-12-25",
+     "degisim_4h": 0.003,
+     "z": -0.16,
      "yon": "YATAY"
     }
    ],
@@ -82,25 +82,25 @@
      "ad": "Bankalar serbest mevduati (bin TL, 13 hafta %)",
      "grup": "TR",
      "seri": "TP.PPIBSM",
-     "son": 25.982,
-     "tarih": "2026-12-25",
-     "degisim_4h": 5.39,
-     "z": 0.11,
+     "son": -4.729,
+     "tarih": "2026-12-31",
+     "degisim_4h": -13.517,
+     "z": -0.28,
      "yon": "YATAY"
     },
     {
      "ad": "Chicago Fed NFCI, kaldirac alt endeksi",
      "grup": "ABD",
      "seri": "NFCILEVERAGE",
-     "son": -0.023,
-     "tarih": "2026-12-18",
-     "degisim_4h": -0.061,
-     "z": 0.54,
-     "yon": "GEVSIYOR"
+     "son": -0.036,
+     "tarih": "2026-12-25",
+     "degisim_4h": -0.042,
+     "z": 0.37,
+     "yon": "YATAY"
     }
    ],
    "yon_TR": "YATAY",
-   "yon_ABD": "GEVSIYOR"
+   "yon_ABD": "YATAY"
   },
   "PIYASA_LIKIDITESI": {
    "ad": "Piyasa likiditesi",
@@ -111,21 +111,21 @@
      "seri": "depo arsivi",
      "z": null,
      "yon": "GEVSIYOR",
-     "son": 0.672,
-     "onceki": 0.815,
-     "oran": 0.83,
-     "tarih": "2026-12-25",
+     "son": 0.642,
+     "onceki": 0.86,
+     "oran": 0.75,
+     "tarih": "2026-12-31",
      "hisse": 100,
-     "gunluk_medyan_hacim_mn": 180
+     "gunluk_medyan_hacim_mn": 231
     },
     {
      "ad": "VIX",
      "grup": "ABD",
      "seri": "^VIX",
-     "son": 14.82,
-     "tarih": "2026-12-24",
-     "degisim_4h": -8.99,
-     "z": 1.69,
+     "son": 17.69,
+     "tarih": "2026-12-31",
+     "degisim_4h": -3.98,
+     "z": 0.74,
      "yon": "GEVSIYOR"
     }
    ],

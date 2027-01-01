@@ -1,34 +1,33 @@
-# Likidite panosu — hafta 2026-12-25
+# Likidite panosu — hafta 2027-01-01
 
-Uretim 2026-12-25T20:49 UTC. Salt olcum, tavsiye degildir. Her bilesen yalniz o Cuma yayimlanmis veriyle hesaplanir.
+Uretim 2027-01-01T21:48 UTC. Salt olcum, tavsiye degildir. Her bilesen yalniz o Cuma yayimlanmis veriyle hesaplanir.
 
-**Bilesik z: -0.78 → SIKI** (TR -0.99, Kuresel -0.43; 8/8 bilesen)
+**Bilesik z: -0.57 → SIKI** (TR -0.66, Kuresel -0.42; 8/8 bilesen)
 
 | Bilesen | Grup | Son deger | z (isaretli) | Tarih | Yayim gecikmesi |
 |---|---|---|---|---|---|
-| TCMB ag. ort. fonlama maliyeti (AOFM) 13 hafta degisimi | TR | 2.0 | -0.4 | 2026-12-25 | 1 g |
-| Gun basi toplam likidite / M3 | TR | 0.007 | -0.09 | 2026-12-25 | 1 g |
-| M3 para arzi 13 hafta % degisimi | TR | 3.222 | -2.26 | 2026-12-25 | 13 g |
-| Yabanci hisse net alimi, 4 hafta toplami (mn USD) | TR | -537.86 | -0.92 | 2026-12-25 | 8 g |
-| TCMB brut rezerv 4 hafta degisimi (mn USD) | TR | -14649.584 | -1.29 | 2026-12-25 | 8 g |
-| Fed net likidite (WALCL - WTREGEN - RRPONTSYD) 13 hafta degisimi (mlr USD) | KURESEL | 119.973 | 0.84 | 2026-12-25 | 2 g |
-| DXY 4 hafta % degisimi | KURESEL | 2.305 | -1.33 | 2026-12-25 | 1 g |
-| ABD 10 yillik faiz 4 hafta degisimi (puan) | KURESEL | 0.18 | -0.79 | 2026-12-25 | 1 g |
+| TCMB ag. ort. fonlama maliyeti (AOFM) 13 hafta degisimi | TR | 2.0 | -0.42 | 2027-01-01 | 1 g |
+| Gun basi toplam likidite / M3 | TR | 0.007 | -0.27 | 2027-01-01 | 1 g |
+| M3 para arzi 13 hafta % degisimi | TR | 3.685 | -2.0 | 2027-01-01 | 13 g |
+| Yabanci hisse net alimi, 4 hafta toplami (mn USD) | TR | -421.47 | -0.73 | 2027-01-01 | 8 g |
+| TCMB brut rezerv 4 hafta degisimi (mn USD) | TR | 1287.486 | 0.11 | 2027-01-01 | 8 g |
+| Fed net likidite (WALCL - WTREGEN - RRPONTSYD) 13 hafta degisimi (mlr USD) | KURESEL | 67.789 | 0.54 | 2027-01-01 | 2 g |
+| DXY 4 hafta % degisimi | KURESEL | 2.285 | -1.3 | 2027-01-01 | 1 g |
+| ABD 10 yillik faiz 4 hafta degisimi (puan) | KURESEL | 0.124 | -0.5 | 2027-01-01 | 1 g |
 
 z > 0 daha bol likidite demektir (isaret uygulanmis). Esik ±0,5. Pencere: onceki 156 hafta.
 
 ## Yalniz bilgi (bilesige girmez)
 
-- TCMB net fonlama (bin TL) (`TP.APIFON3`): -546296.27 (2026-12-25); 4 hafta once 142869.76
-- Sterilizasyon (bin TL) (`TP.APIFON2.TOP`): 880864.28 (2026-12-25); 4 hafta once 595480.24
-- Bankalar serbest mevduati (bin TL) (`TP.PPIBSM`): 2097883.0 (2026-12-25); 4 hafta once 2033507.7
-- M2 (bin TL) (`TP.HPBITABLO1.11`): 30380553406.42 (2026-12-18); 4 hafta once 29778239280.54
+- TCMB net fonlama (bin TL) (`TP.APIFON3`): -140179.7 (2026-12-31); 4 hafta once 227050.03
+- Sterilizasyon (bin TL) (`TP.APIFON2.TOP`): 831455.7 (2026-12-31); 4 hafta once 600975.97
+- Bankalar serbest mevduati (bin TL) (`TP.PPIBSM`): 1988989.9 (2026-12-31); 4 hafta once 2041860.2
+- M2 (bin TL) (`TP.HPBITABLO1.11`): 30579863260.41 (2026-12-25); 4 hafta once 29877356334.62
 
 ## Son 12 hafta
 
 | Hafta | z | Rejim |
 |---|---|---|
-| 2026-10-09 | -0.52 | SIKI |
 | 2026-10-16 | -0.22 | NOTR |
 | 2026-10-23 | 0.06 | NOTR |
 | 2026-10-30 | 0.22 | NOTR |
@@ -39,4 +38,5 @@ z > 0 daha bol likidite demektir (isaret uygulanmis). Esik ±0,5. Pencere: oncek
 | 2026-12-04 | -1.08 | SIKI |
 | 2026-12-11 | -0.78 | SIKI |
 | 2026-12-18 | -0.82 | SIKI |
-| 2026-12-25 | -0.78 | SIKI |
+| 2026-12-25 | -0.8 | SIKI |
+| 2027-01-01 | -0.57 | SIKI |
