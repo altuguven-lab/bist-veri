@@ -1,6 +1,6 @@
 # KAP ikincil baslik takibi (ikincil - KAP'tan teyit edilmeli; tavsiye degildir)
 
-Uretim 2027-01-01 13:56 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 19.
+Uretim 2027-01-01 15:43 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 0.
 
 **Tazelik: TAZE** — en yeni baslik 2027-01-01T13:43 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
 
@@ -10,7 +10,7 @@ Uretim 2027-01-01 13:56 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni 
 | Google Haberler - KAP bildirimi | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
 | Google Haberler - KAP özel durum | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
 | CNN Türk Finans KAP haberleri | IZINLI | OK | 18 | - | TARIH_YOK |
-| Borsatek KAP haberleri | IZINLI | OK | 240 | 2026-12-31T23:00 | TAZE |
+| Borsatek KAP haberleri | IZINLI | OK | 165 | 2026-12-31T23:00 | TAZE |
 | Rota Borsa sirket haberleri | IZINLI | OK | 17 | 2027-01-01T13:43 | TAZE |
 
 Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP haberleri); json'da 'taze': false.
@@ -27,10 +27,6 @@ Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP habe
 | PEKGY (fon krizi) | ● | PEKGY | 2026-12-30T19:26 | Borsatek KAP haberleri | [SPK, Peker GYO’nun DIGH Maslak birleşmesine ilişkin duyuru metnini onayladı](https://www.borsatek.com/pekgy-digh-maslak-birlesme-spk-onayi/) |
 | EKGYO (takip seti) | ● | EKGYO | 2026-12-30T18:55 | Borsatek KAP haberleri | [Emlak Konut’un Van Edremit ihalesinde en yüksek teklif 2 milyar TL oldu](https://www.borsatek.com/ekgyo-van-edremit-ihalesi-teklif/) |
 | ISCTR (takip seti) | ● | ISCTR | 2026-12-30T18:47 | Borsatek KAP haberleri | [İş Bankası 1,49 milyar TL’lik pay geri aldı](https://www.borsatek.com/isatr-is-bankasi-pay-geri-alimi/) |
-| ISCTR (takip seti) | ● | ISCTR | 2026-12-30T18:16 | Borsatek KAP haberleri | [İş Bankası’nın 120 milyar TL’ye varan arzında özete SPK onayı](https://www.borsatek.com/isatr-120-milyar-tl-borclanma-araci-ozet-onayi/) |
-| ISCTR (takip seti) | ● | ISCTR | 2026-12-30T18:16 | Borsatek KAP haberleri | [İş Bankası’nın 120 milyar TL’lik halka arz notuna SPK onayı](https://www.borsatek.com/isatr-120-milyar-tl-borclanma-araci-spk-onayi-2/) |
-| ISCTR (takip seti) | ● | ISCTR | 2026-12-30T18:16 | Borsatek KAP haberleri | [İş Bankası’nın 120 milyar TL’lik ihraç belgesine SPK onayı](https://www.borsatek.com/isatr-120-milyar-tl-borclanma-araci-spk-onayi/) |
-| ISCTR (takip seti) | ● | ISCTR | 2026-12-30T18:15 | Borsatek KAP haberleri | [İş Bankası’nın 15 milyar TL’lik borçlanma aracı ihracına SPK onayı](https://www.borsatek.com/isatr-15-milyar-tl-ihrac-limiti-spk-onayi/) |
 | THYAO (takip seti) |  | THYAO | 2027-01-01T13:43 | Rota Borsa sirket haberleri | [THYAO ve KCHOL dahil 6 hissede özel emirle işlem yapıldı](https://rotaborsa.com/thyao-ve-kchol-dahil-6-hissede-ozel-emirle-islem-yapildi/) |
 | ASELS (takip seti) |  | ASELS | 2026-12-31T18:36 | Rota Borsa sirket haberleri | [Aselsan’da (ASELS) organizasyon değişikliği](https://rotaborsa.com/aselsanda-asels-organizasyon-degisikligi/) |
 | THYAO (takip seti) |  | THYAO | 2026-12-31T17:55 | Rota Borsa sirket haberleri | [Türk Hava Yolları’nın (THYAO) dev yatırımında yeni gelişme](https://rotaborsa.com/turk-hava-yollarinin-thyao-dev-yatiriminda-yeni-gelisme/) |
@@ -41,10 +37,6 @@ Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP habe
 | ANELE (fon krizi) |  | ANELE | 2026-12-30T20:15 | Borsatek KAP haberleri | [Anel Elektrik’in borç yapılandırmasında süre 31 Ocak 2027’ye uzadı](https://www.borsatek.com/anele-borc-yapilandirmada-sure-uzatildi/) |
 | EKGYO (takip seti) |  | EKGYO | 2026-12-30T18:56 | Borsatek KAP haberleri | [Emlak Konut, Kemerburgaz 3. Etap’ta yapı ruhsatlarını aldı](https://www.borsatek.com/ekgyo-kemerburgaz-3-etap-yapi-ruhsati/) |
 | RGYAS (model portfoy MP1) |  | RGYAS | 2026-12-30T18:40 | Borsatek KAP haberleri | [Rönesans Gayrimenkul’ün aldığı Burgazada’da yeni yönetim tescil edildi](https://www.borsatek.com/rgyas-burgazada-yonetim-tescili/) |
-| DOHOL (aday ARASTIR) |  | DOHOL | 2026-12-30T18:29 | Borsatek KAP haberleri | [Doğan Holding’in bağlı ortaklığından Karel’e 3,66 milyar TL’lik katılım](https://www.borsatek.com/dohol-oncu-gsyo-karel-sermaye-artirimi/) |
-| ANSGR (aday ARASTIR) |  | ANSGR | 2026-12-30T18:25 | Borsatek KAP haberleri | [Anadolu Sigorta yönetim kurulunda Kurtuluş’un yerine Feyzioğlu seçildi](https://www.borsatek.com/ansgr-yonetim-kurulunda-uye-degisikligi/) |
-| GARAN (aday IZLE) |  | GARAN | 2026-12-30T18:22 | Borsatek KAP haberleri | [Garanti Bankası’nın sentetik seküritizasyon işlemine JCR’den AAA notu](https://www.borsatek.com/garan-sentetik-sekuritizasyon-anlasmasi/) |
-| IEYHO (fon krizi) |  | IEYHO | 2026-12-30T17:20 | Borsatek KAP haberleri | [Işıklar Enerji’de genel kurul 29 Ocak 2027’ye ertelendi](https://www.borsatek.com/ieyho-genel-kurul-ertelendi/) |
 | - | ● | MACKO | 2026-12-31T21:42 | Borsatek KAP haberleri | [Maçkolik, Mynet’in sahibi MynetSPV’nin tamamını devraldı](https://www.borsatek.com/macko-mynetspv-pay-devri/) |
 | - | ● | KFEIN | 2026-12-31T21:30 | Borsatek KAP haberleri | [Kafein Yazılım’ın Türk Telekom Grubu ile sözleşmesi sona eriyor](https://www.borsatek.com/kfein-turk-telekom-sozlesmesi-sona-eriyor/) |
 | - | ● | BORSK | 2026-12-31T20:19 | Borsatek KAP haberleri | [Bor Şeker İcra Kurulu Başkanı Dişli’den 265.500 TL’lik pay alımı](https://www.borsatek.com/borsk-icra-kurulu-baskani-pay-alimi-5/) |
@@ -74,13 +66,21 @@ Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP habe
 | - | ● | QUICK | 2026-12-30T19:07 | Borsatek KAP haberleri | [Quick Sigorta’dan 318.604 TL nominal değerli pay geri alımı](https://www.borsatek.com/quick-pay-geri-alimi-30-aralik/) |
 | - | ● | FORTE | 2026-12-30T18:58 | Borsatek KAP haberleri | [Forte’den kamu kurumuyla 26,4 milyon TL’lik bilişim sözleşmesi](https://www.borsatek.com/forte-kamu-bilisim-tedarik-sozlesmesi/) |
 | - | ● | FORTE | 2026-12-30T18:57 | Borsatek KAP haberleri | [Forte’den kamu kurumuyla 28,68 milyon TL’lik bakım sözleşmesi](https://www.borsatek.com/forte-kamu-kurumu-bakim-onarim-sozlesmesi/) |
-| - | ● | KRPLS | 2026-12-30T18:37 | Borsatek KAP haberleri | [Koroplast, 30,23 milyon TL’lik rekabet cezasını yargıya taşıdı](https://www.borsatek.com/krpls-rekabet-cezasi-iptal-davasi/) |
-| - | ● | FZLGY | 2026-12-30T18:29 | Borsatek KAP haberleri | [SPK, Fuzul Gayrimenkul’ün bağlı ortaklığıyla birleşmesini onayladı](https://www.borsatek.com/fzlgy-bagli-ortaklik-birlesme-spk-onayi/) |
-| - | ● | ANGEN | 2026-12-30T18:27 | Borsatek KAP haberleri | [Anatolia Tanı’dan 64,8 milyon TL’lik laboratuvar hizmeti sözleşmesi](https://www.borsatek.com/angen-laboratuvar-hizmeti-sozlesmesi/) |
+| - |  | KLYPV | 2026-12-31T23:00 | Borsatek KAP haberleri | [Kalyon Güneş Teknolojileri yönetim kuruluna Mustafa Koçar atandı](https://www.borsatek.com/klypv-yonetim-kuruluna-mustafa-kocar/) |
+| - |  | MERKO | 2026-12-31T22:19 | Borsatek KAP haberleri | [Merko Gıda 150 bin adet payını geri aldı](https://www.borsatek.com/merko-150-bin-adet-pay-geri-alimi/) |
+| - |  | KLYPV | 2026-12-31T21:14 | Borsatek KAP haberleri | [Kalyon Güneş’in geri aldığı payların oranı yüzde 1,407’ye ulaştı](https://www.borsatek.com/klypv-pay-geri-alimi-orani-yuzde-1407/) |
+| - |  | PSGYO | 2026-12-31T21:03 | Borsatek KAP haberleri | [Pasifik GYO’nun Next Level İstanbul projesine 33,92 milyar TL değer](https://www.borsatek.com/psgyo-next-level-istanbul-degerleme-raporu/) |
+| - |  | PSGYO | 2026-12-31T21:03 | Borsatek KAP haberleri | [Pasifik GYO’nun İncek projesindeki haklarına 1 milyar 715 milyon TL değer](https://www.borsatek.com/psgyo-incek-projesi-degerleme-raporu/) |
+| - |  | PSGYO | 2026-12-31T21:02 | Borsatek KAP haberleri | [Pasifik GYO’nun Next Level Country payına 13,54 milyar TL değer](https://www.borsatek.com/psgyo-next-level-country-degerleme/) |
+| - |  | PSGYO | 2026-12-31T21:02 | Borsatek KAP haberleri | [Pasifik GYO’nun Merkez Ankara payına 20,74 milyar TL değer](https://www.borsatek.com/psgyo-merkez-ankara-degerleme-raporu/) |
+| - |  | PSGYO | 2026-12-31T21:02 | Borsatek KAP haberleri | [Pasifik GYO’nun Next Level Kemer payına 12,49 milyar TL değer](https://www.borsatek.com/psgyo-next-level-kemer-degerleme-raporu/) |
+| - |  | TUKAS | 2026-12-31T20:11 | Borsatek KAP haberleri | [Tukaş’ın geri aldığı paylar 350,5 milyon adede ulaştı](https://www.borsatek.com/tukas-pay-geri-alimi-350-milyon-adet/) |
+| - |  | BKRGY | 2026-12-31T20:00 | Borsatek KAP haberleri | [Bakırcı GYO’nun 3 işyerine 2026 sonu için 69,3 milyon TL değer](https://www.borsatek.com/bkrgy-2026-yil-sonu-degerleme-raporu/) |
+| - |  | BKRGY | 2026-12-31T19:51 | Borsatek KAP haberleri | [Bakırcı GYO’nun oteldeki payına 255,51 milyon TL değer biçildi](https://www.borsatek.com/bkrgy-serenity-suites-otel-degerleme-raporu/) |
 
 ## Hak kullanimi gunleri (temettu, bedelsiz) - Yahoo, ikincil
 
-Uretim 2027-01-01T13:56 UTC; 114/114 hisse okundu (OK). Gecmiste KAP gunlerinin %95.4 kadarini yakaladi. Bedelli artirim cogu zaman gorunmez. O gun hissedeki dusus ve cikis alarmi 'fiyat duzeltmesi kaynakli olabilir' notuyla okunur.
+Uretim 2027-01-01T15:43 UTC; 114/114 hisse okundu (OK). Gecmiste KAP gunlerinin %95.4 kadarini yakaladi. Bedelli artirim cogu zaman gorunmez. O gun hissedeki dusus ve cikis alarmi 'fiyat duzeltmesi kaynakli olabilir' notuyla okunur.
 
 - Yaklasan: 2027-01-06 ENKAI (takip seti)
 - Son 7 gun: 2026-12-28 ARDYZ temettu 0.0233 TL/pay
