@@ -1,6 +1,12 @@
 # Resmi Gazete - piyasa ile ilgili basliklar (son 7 gun; salt veri, tavsiye degildir)
 
-Uretim 2027-01-01T19:05 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+Uretim 2027-01-01T21:26 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+
+## 2027-01-02 - sayi 33478 (6 baslik, 1 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2027/01/20270102.htm)
+- [–– Mal ve Hizmet Tedarikinde Geç Ödemelerde Uygulanacak Temerrüt Faiz Oranı ve Alacağın Tahsili Masrafları İçin Talep Edilebilecek Asgari Giderim Tutarı Hakkında Tebliğ](https://www.resmigazete.gov.tr/eskiler/2027/01/20270102-2.pdf) — Türkiye Cumhuriyet Merkez Bankasından
+  - …n geç ödemelere ilişkin temerrüt faiz oranının sözleşmede öngörülmediği veya ilgili hükümlerin geçersiz olduğu hallerde uygulanacak faiz oranı yıllık yüzde 41.00, alacağın tahsili masrafları için talep edilebilecek asgari giderim tutarı 2.190,00 Türk lirası olarak tespit edilmiştir.
+  - Belirlenen bu oran ve tutar 1/1/2027 tarihinden geçerli olmak üzere yayımı tarihinde
+  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
 
 ## 2027-01-01 - sayi 33478 (hesaplandi) (1 baslik, 0 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2027/01/20270101.htm)
 - (ilgili baslik yok)
@@ -107,18 +113,5 @@ Uretim 2027-01-01T19:05 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil
 ## 2026-12-27 - sayi 33473 (8 baslik, 1 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261227.htm)
 - [– T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri](http://www.resmigazete.gov.tr/main.aspx?home=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261227.htm&main=http://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261227-5.htm)
   - (metin okunamadi: henuz okunmadi; baglantiyi acin)
-
-## 2026-12-26 - sayi 33472 (15 baslik, 4 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226.htm)
-- [–– 2027 Yılı Bilirkişilik Asgari Ücret Tarifesi](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-6.htm) — Adalet Bakanlığından
-  - Yururluk: MADDE 17- (1) Bu Tarife 1/1/ 2027 tarihinde yürürlüğe girer.
-  - MADDE 7- (1) Bu Tarifeye göre özel hukuk tüzel kişilerine 6 ncı maddede belirtilen dava ve işler için 9000,00 TL bilirkişi ücreti verilir.
-- [–– Hukuk Muhakemeleri Kanunu Gider Avansı Tarifesi](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-7.htm) — Adalet Bakanlığından
-  - Yururluk: MADDE 8- (1) Bu Tarife 1/1/2027 tarihinde yürürlüğe girer.
-  - MADDE 4- (1) Davacı veya talepte bulunan, taraf sayısının beş katı tutarında tebligat ücreti ile diğer iş ve işlemler için 700 TL toplamını avans olarak öder.
-  - MADDE 6- (1) 1/10/2011 tarihinden önce açılmış olan davalarda, tamamlanmış işlemleri etkilememek kaydıyla, Hukuk Muhakemeleri Kanununun 120 nci maddesinin ikinci fıkrasına göre gider avansı ikmal ettirilir.
-- [–– Malvarlığının Dondurulması Kararı (Karar Sayısı: 2026/5)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-10.pdf) — Hazine ve Maliye Bakanlığından
-  - MALV ARLIĞININ DONDURULMASI KARARI Karar Sayısı : 2026/5 Karar Tarihi : 25/12/2026 26 Aralık 2026 CUMARTESİ Resmî Gazete Sayı : 33472
-- [–– Malvarlığının Dondurulması Kararının Kaldırılması Kararı (Karar Sayısı: 2026/7)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-11.pdf) — Hazine ve Maliye Bakanlığından
-  - MALV ARLIĞININ DONDURULMASI KARARININ KALDIRILMASI KARARI Karar Sayısı : 2026/7 Karar Tarihi : 25/12/2026 26 Aralık 2026 CUMARTESİ Resmî Gazete Sayı : 33472
 
 Gozlem amaclidir, tavsiye degildir.
