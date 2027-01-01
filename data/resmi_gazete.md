@@ -1,6 +1,6 @@
 # Resmi Gazete - piyasa ile ilgili basliklar (son 7 gun; salt veri, tavsiye degildir)
 
-Uretim 2027-01-01T07:23 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+Uretim 2027-01-01T11:52 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
 
 ## 2027-01-01 - sayi 33478 (hesaplandi) (1 baslik, 0 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2027/01/20270101.htm)
 - (ilgili baslik yok)
