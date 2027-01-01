@@ -1,35 +1,42 @@
 {
- "uretim_utc": "2026-12-28T14:13",
- "donem": "2026Q4",
- "kaynak": "data/arsiv/endeks_agirlik/2026-11-04.csv.gz",
- "veri_tarihi": "30/09/2026",
- "duyuru_id": 15598,
+ "uretim_utc": "2027-01-01T13:38",
+ "donem": "2027Q1",
+ "kaynak": "duyuru 15665 (gecis)",
+ "veri_tarihi": null,
+ "duyuru_id": 15665,
  "teyit": {
   "T1_100_pay": {
-   "gecti": true,
-   "sayi": 100
+   "gecti": true
   },
   "T2_donem_duyurusu": {
    "gecti": true,
-   "alinan": 27,
-   "cikarilan": 27,
-   "listede_olmayan_alinan": [],
-   "listede_kalan_cikarilan": []
-  },
-  "T3_donem_ici": {
-   "gecti": true,
-   "donem_bas": "2026-10-01",
-   "listeyi_etkileyen": "yok",
-   "incelenen_cikis_olayi": 6
-  },
-  "T4_gecmis_kurulum": {
-   "gecti": true,
-   "fark": []
+   "kaynak": "duyuru"
   }
  },
  "hepsi_gecti": true,
+ "gecis": true,
  "eski_listeye_gore": {
-  "cikan": [],
-  "giren": []
+  "cikan": [
+   "AKCNS",
+   "ASTOR",
+   "BTCIM",
+   "ECZYT",
+   "EGEEN",
+   "ISDMR",
+   "KATMR",
+   "OTKAR",
+   "VESTL"
+  ],
+  "giren": [
+   "ARDYZ",
+   "ATATP",
+   "GSRAY",
+   "ORZAX",
+   "RYGYO",
+   "SARKY",
+   "SKBNK",
+   "SMRTG",
+   "YEOTK"
+  ]
  }
 }

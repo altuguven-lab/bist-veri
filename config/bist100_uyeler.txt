@@ -1,13 +1,12 @@
-# BIST 100 uyeleri - 2026Q4 donemi (resmi, otomatik). Uretim 2026-12-28T14:13 UTC, bist100_config_uret.py. ELLE DUZENLEMEYIN.
-# Birincil kaynak: Borsa Istanbul endeks agirlik dosyasi 2026-11-04.csv.gz (veri tarihi 30/09/2026, XU100).
-# Teyit: T1_100_pay GECTI; T2_donem_duyurusu GECTI; T3_donem_ici GECTI; T4_gecmis_kurulum GECTI
+# BIST 100 uyeleri - 2027Q1 donemi (GECIS: Borsa Istanbul donemsel degisiklik duyurusu 15665; agirlik dosyasi bekleniyor). Uretim 2027-01-01T13:38 UTC, bist100_config_uret.py. ELLE DUZENLEMEYIN.
+# Kaynak: data/arsiv/endeks_uyelik_geri/bist100.json donemler[2027Q1] (kesinlik DUYURU, alinan 9, cikarilan 9). Agirlik dosyasi gelince olagan teyitle yeniden uretilir.
+# Teyit: T1_100_pay GECTI; T2_donem_duyurusu GECTI (duyuru listesi); T3/T4 agirlik dosyasiyla yapilacak
 # Donem ici uygulanan: yok
 # 09.12.2026 duzeltme: 20.10'da elle turetilen listede 5 hata vardi (CLEBI, KONTR, TSPOR, TUREX, YEOTK yerine ALARK, BERA, CVKMD, EUREN, PAHOL). Bu tarihten itibaren dosya resmi kaynaktan otomatik uretilir; P3_E100 secimleri bir sonraki dengelemeden itibaren duzeltilmis evrenle yapilir.
 AEFES
 AGHOL
 AHGAZ
 AKBNK
-AKCNS
 AKFYE
 AKSA
 AKSEN
@@ -17,15 +16,15 @@ ALTNY
 ANHYT
 ANSGR
 ARCLK
+ARDYZ
 ASELS
-ASTOR
+ATATP
 AYGAZ
 BERA
 BIMAS
 BINHO
 BRSAN
 BRYAT
-BTCIM
 CANTE
 CCOLA
 CIMSA
@@ -34,8 +33,6 @@ CWENE
 DOAS
 DOHOL
 ECILC
-ECZYT
-EGEEN
 EGGUB
 EKGYO
 ENERY
@@ -50,15 +47,14 @@ GARAN
 GLRMK
 GLYHO
 GRSEL
+GSRAY
 GUBRF
 GWIND
 HALKB
 HEKTS
 ISCTR
-ISDMR
 ISMEN
 KARSN
-KATMR
 KCAER
 KCHOL
 KORDS
@@ -69,16 +65,20 @@ MGROS
 MPARK
 OBAMS
 ODAS
-OTKAR
+ORZAX
 OYAKC
 PAHOL
 PETKM
 PGSUS
 RGYAS
+RYGYO
 RYSAS
 SAHOL
+SARKY
 SASA
 SISE
+SKBNK
+SMRTG
 SNGYO
 SOKM
 TABGD
@@ -100,6 +100,6 @@ TUPRS
 TURSG
 ULKER
 VAKBN
-VESTL
+YEOTK
 YKBNK
 ZOREN
