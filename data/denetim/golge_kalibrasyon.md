@@ -3,7 +3,7 @@ SERH: vekiller V151'in golgesidir; sonuclar esik YONU soyler, kesin deger degil.
 
 ## Katman B - IP-2 vekili (EMA dizilim gecisi + hacim + rejim)
 - Toplam vekil-P1: 9 | T+3 isabet: 3/8 (37.5%) | IP-2 taban cizgisi: %54
-- Kulucka donemi vekil-P1: 5 (canli V151: 0) | firsat penceresi yakalama: 0/327
+- Kulucka donemi vekil-P1: 5 (canli V151: 0) | firsat penceresi yakalama: 0/358
   - 2026-W23: 2 vekil sinyal
   - 2026-W25: 1 vekil sinyal
   - 2026-W28: 1 vekil sinyal
@@ -2990,18 +2990,18 @@ Hipotez: sektoru o gun negatifken isabet dusuyor mu? Yalniz Bankacilik+Sinai kap
 D1 esigi: kulucka penceresi yakalama >= %50 VE T+3 isabet >= %55
 | kalicilik | temas | hacim | toplam | kulucka | isabet% | yakalama |
 |---|---|---|---|---|---|---|
-| 5 | 0.5% | 1.1 | 17 | 9 | 26.7 | 1/327 |
-| 5 | 0.5% | 1.2 | 14 | 9 | 25.0 | 1/327 |
-| 5 | 0.5% | 1.3 | 12 | 8 | 30.0 | 1/327 |
-| 5 | 1.0% | 1.1 | 22 | 13 | 27.8 | 1/327 |
-| 5 | 1.0% | 1.2 | 17 | 11 | 23.1 | 1/327 |
-| 5 | 1.0% | 1.3 | 14 | 9 | 27.3 | 1/327 |
-| 8 | 0.5% | 1.1 | 15 | 7 | 30.8 | 1/327 |
-| 8 | 0.5% | 1.2 | 11 | 6 | 33.3 | 1/327 |
-| 8 | 0.5% | 1.3 | 9 | 5 | 42.9 | 1/327 |
-| 8 | 1.0% | 1.1 | 19 | 10 | 31.2 | 1/327 |
-| 8 | 1.0% | 1.2 | 13 | 7 | 30.0 | 1/327 |
-| 8 | 1.0% | 1.3 | 10 | 5 | 37.5 | 1/327 |
+| 5 | 0.5% | 1.1 | 17 | 9 | 26.7 | 2/358 |
+| 5 | 0.5% | 1.2 | 14 | 9 | 25.0 | 2/358 |
+| 5 | 0.5% | 1.3 | 12 | 8 | 30.0 | 2/358 |
+| 5 | 1.0% | 1.1 | 22 | 13 | 27.8 | 2/358 |
+| 5 | 1.0% | 1.2 | 17 | 11 | 23.1 | 2/358 |
+| 5 | 1.0% | 1.3 | 14 | 9 | 27.3 | 2/358 |
+| 8 | 0.5% | 1.1 | 15 | 7 | 30.8 | 2/358 |
+| 8 | 0.5% | 1.2 | 11 | 6 | 33.3 | 2/358 |
+| 8 | 0.5% | 1.3 | 9 | 5 | 42.9 | 2/358 |
+| 8 | 1.0% | 1.1 | 19 | 10 | 31.2 | 2/358 |
+| 8 | 1.0% | 1.2 | 13 | 7 | 30.0 | 2/358 |
+| 8 | 1.0% | 1.3 | 10 | 5 | 37.5 | 2/358 |
 
 ### Varsayilan konfig (8 / 0.5% / 1.2) vaka dokumu
 - SAHOL | 2026-07-01 | 98.1 -> T+3 93.6 | MISS | ONCESI
