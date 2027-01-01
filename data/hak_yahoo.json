@@ -1,8 +1,8 @@
 {
- "uretim_utc": "2027-01-01T09:43",
+ "uretim_utc": "2027-01-01T13:56",
  "kaynak": "Yahoo Finance (yfinance; ikincil)",
- "hisse": 112,
- "okunan": 112,
+ "hisse": 114,
+ "okunan": 114,
  "hatali": [],
  "durum": "OK",
  "kapsam_son": "2026-12-31",
@@ -14,22 +14,25 @@
   }
  ],
  "dogrulama": {
-  "kap_gun": 251,
-  "kap_yakalanan": 242,
-  "yahoo_gun": 244,
-  "yahoo_kapta": 242,
-  "yakalama_pct": 96.4,
+  "kap_gun": 259,
+  "kap_yakalanan": 247,
+  "yahoo_gun": 249,
+  "yahoo_kapta": 247,
+  "yakalama_pct": 95.4,
   "yahoo_kapta_pct": 99.2,
   "kacan_son_15": [
+   "SKBNK 2024-06-13",
    "HEKTS 2024-09-18",
    "FENER 2024-12-17",
-   "KATMR 2025-04-14",
+   "GSRAY 2024-12-30",
    "FENER 2025-06-30",
+   "GSRAY 2025-07-07",
    "PEKGY 2025-07-09",
    "TEHOL 2025-10-21",
    "FENER 2026-01-05",
    "CANTE 2026-02-03",
-   "CVKMD 2026-08-05"
+   "CVKMD 2026-08-05",
+   "SKBNK 2026-10-22"
   ]
  },
  "olaylar": {
@@ -109,23 +112,6 @@
     "gun": "2026-03-26",
     "tur": "temettu",
     "deger": 2.2018
-   }
-  ],
-  "AKCNS": [
-   {
-    "gun": "2024-04-15",
-    "tur": "temettu",
-    "deger": 6.0069
-   },
-   {
-    "gun": "2025-03-24",
-    "tur": "temettu",
-    "deger": 6.2681
-   },
-   {
-    "gun": "2026-06-01",
-    "tur": "temettu",
-    "deger": 1.8804
    }
   ],
   "AKFYE": [
@@ -234,6 +220,23 @@
     "deger": 1.375
    }
   ],
+  "ARDYZ": [
+   {
+    "gun": "2024-07-03",
+    "tur": "temettu",
+    "deger": 0.0224
+   },
+   {
+    "gun": "2025-11-17",
+    "tur": "temettu",
+    "deger": 0.0324
+   },
+   {
+    "gun": "2026-12-28",
+    "tur": "temettu",
+    "deger": 0.0233
+   }
+  ],
   "ASELS": [
    {
     "gun": "2024-11-25",
@@ -266,6 +269,23 @@
     "gun": "2026-10-15",
     "tur": "temettu",
     "deger": 2.1911
+   }
+  ],
+  "ATATP": [
+   {
+    "gun": "2024-12-18",
+    "tur": "temettu",
+    "deger": 0.3167
+   },
+   {
+    "gun": "2025-06-20",
+    "tur": "temettu",
+    "deger": 0.6992
+   },
+   {
+    "gun": "2026-06-10",
+    "tur": "temettu",
+    "deger": 1.0
    }
   ],
   "AYGAZ": [
@@ -364,13 +384,6 @@
     "gun": "2026-04-08",
     "tur": "temettu",
     "deger": 166.1458
-   }
-  ],
-  "BTCIM": [
-   {
-    "gun": "2025-01-14",
-    "tur": "bedelsiz/bolunme",
-    "deger": 31.0
    }
   ],
   "CANTE": [
@@ -497,35 +510,6 @@
     "gun": "2026-05-06",
     "tur": "temettu",
     "deger": 1.7512
-   }
-  ],
-  "ECZYT": [
-   {
-    "gun": "2024-06-05",
-    "tur": "temettu",
-    "deger": 5.2
-   },
-   {
-    "gun": "2025-05-14",
-    "tur": "temettu",
-    "deger": 6.6667
-   },
-   {
-    "gun": "2026-05-06",
-    "tur": "temettu",
-    "deger": 5.7143
-   }
-  ],
-  "EGEEN": [
-   {
-    "gun": "2024-05-29",
-    "tur": "temettu",
-    "deger": 103.0
-   },
-   {
-    "gun": "2025-03-28",
-    "tur": "temettu",
-    "deger": 53.0
    }
   ],
   "EGGUB": [
@@ -840,23 +824,6 @@
     "deger": 0.5395
    }
   ],
-  "ISDMR": [
-   {
-    "gun": "2024-04-16",
-    "tur": "temettu",
-    "deger": 0.5
-   },
-   {
-    "gun": "2025-07-02",
-    "tur": "temettu",
-    "deger": 0.25
-   },
-   {
-    "gun": "2026-06-03",
-    "tur": "temettu",
-    "deger": 4.5
-   }
-  ],
   "ISMEN": [
    {
     "gun": "2024-05-29",
@@ -1105,6 +1072,13 @@
     "deger": 7.8201
    }
   ],
+  "RYGYO": [
+   {
+    "gun": "2024-07-24",
+    "tur": "bedelsiz/bolunme",
+    "deger": 4.0
+   }
+  ],
   "RYSAS": [
    {
     "gun": "2024-09-18",
@@ -1127,6 +1101,33 @@
     "gun": "2026-04-01",
     "tur": "temettu",
     "deger": 1.4136
+   }
+  ],
+  "SARKY": [
+   {
+    "gun": "2024-06-07",
+    "tur": "temettu",
+    "deger": 0.2222
+   },
+   {
+    "gun": "2024-08-20",
+    "tur": "bedelsiz/bolunme",
+    "deger": 1.2
+   },
+   {
+    "gun": "2025-04-25",
+    "tur": "temettu",
+    "deger": 0.2471
+   },
+   {
+    "gun": "2025-09-10",
+    "tur": "bedelsiz/bolunme",
+    "deger": 1.6667
+   },
+   {
+    "gun": "2026-05-18",
+    "tur": "temettu",
+    "deger": 0.3529
    }
   ],
   "SASA": [
@@ -1168,6 +1169,30 @@
     "gun": "2026-06-01",
     "tur": "temettu",
     "deger": 0.5876
+   }
+  ],
+  "SKBNK": [
+   {
+    "gun": "2024-05-13",
+    "tur": "temettu",
+    "deger": 0.0384
+   },
+   {
+    "gun": "2025-06-24",
+    "tur": "temettu",
+    "deger": 0.0389
+   },
+   {
+    "gun": "2026-06-08",
+    "tur": "temettu",
+    "deger": 0.0498
+   }
+  ],
+  "SMRTG": [
+   {
+    "gun": "2026-01-29",
+    "tur": "bedelsiz/bolunme",
+    "deger": 3.0
    }
   ],
   "SNGYO": [
@@ -1424,6 +1449,18 @@
     "gun": "2026-08-11",
     "tur": "bedelsiz/bolunme",
     "deger": 1.55
+   }
+  ],
+  "YEOTK": [
+   {
+    "gun": "2024-11-28",
+    "tur": "bedelsiz/bolunme",
+    "deger": 3.142
+   },
+   {
+    "gun": "2026-07-31",
+    "tur": "bedelsiz/bolunme",
+    "deger": 2.338
    }
   ],
   "YKBNK": [

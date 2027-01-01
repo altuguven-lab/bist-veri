@@ -1,8 +1,8 @@
 # KAP ikincil baslik takibi (ikincil - KAP'tan teyit edilmeli; tavsiye degildir)
 
-Uretim 2027-01-01 09:43 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 18.
+Uretim 2027-01-01 13:56 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 19.
 
-**Tazelik: TAZE** — en yeni baslik 2026-12-31T23:00 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
+**Tazelik: TAZE** — en yeni baslik 2027-01-01T13:43 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
 
 | Kaynak | robots | Sayfa | Baslik | En yeni | Tazelik |
 |---|---|---|---|---|---|
@@ -10,8 +10,8 @@ Uretim 2027-01-01 09:43 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni 
 | Google Haberler - KAP bildirimi | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
 | Google Haberler - KAP özel durum | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
 | CNN Türk Finans KAP haberleri | IZINLI | OK | 18 | - | TARIH_YOK |
-| Borsatek KAP haberleri | IZINLI | OK | 313 | 2026-12-31T23:00 | TAZE |
-| Rota Borsa sirket haberleri | IZINLI | OK | 18 | 2026-12-31T19:11 | TAZE |
+| Borsatek KAP haberleri | IZINLI | OK | 240 | 2026-12-31T23:00 | TAZE |
+| Rota Borsa sirket haberleri | IZINLI | OK | 17 | 2027-01-01T13:43 | TAZE |
 
 Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP haberleri); json'da 'taze': false.
 
@@ -26,13 +26,12 @@ Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP habe
 | THYAO (takip seti) | ● | THYAO | 2026-12-30T19:38 | Rota Borsa sirket haberleri | [Türk Hava Yolları’dan (THYAO) yeni uçak siparişleri](https://rotaborsa.com/turk-hava-yollaridan-thyao-yeni-ucak-siparisleri/) |
 | PEKGY (fon krizi) | ● | PEKGY | 2026-12-30T19:26 | Borsatek KAP haberleri | [SPK, Peker GYO’nun DIGH Maslak birleşmesine ilişkin duyuru metnini onayladı](https://www.borsatek.com/pekgy-digh-maslak-birlesme-spk-onayi/) |
 | EKGYO (takip seti) | ● | EKGYO | 2026-12-30T18:55 | Borsatek KAP haberleri | [Emlak Konut’un Van Edremit ihalesinde en yüksek teklif 2 milyar TL oldu](https://www.borsatek.com/ekgyo-van-edremit-ihalesi-teklif/) |
-| ISCTR (takip seti) | ● | ISCTR | 2026-12-30T18:49 | Rota Borsa sirket haberleri | [Türkiye İş Bankası’ndan (ISCTR) geri alım açıklaması](https://rotaborsa.com/turkiye-is-bankasindan-isctr-geri-alim-aciklamasi-4/) |
 | ISCTR (takip seti) | ● | ISCTR | 2026-12-30T18:47 | Borsatek KAP haberleri | [İş Bankası 1,49 milyar TL’lik pay geri aldı](https://www.borsatek.com/isatr-is-bankasi-pay-geri-alimi/) |
-| GARAN (aday IZLE) | ● | GARAN | 2026-12-30T18:19 | Rota Borsa sirket haberleri | [Garanti Bankası (GARAN) kredi derecelendirme notu açıklandı](https://rotaborsa.com/garanti-bankasi-garan-kredi-derecelendirme-notu-aciklandi-4/) |
 | ISCTR (takip seti) | ● | ISCTR | 2026-12-30T18:16 | Borsatek KAP haberleri | [İş Bankası’nın 120 milyar TL’ye varan arzında özete SPK onayı](https://www.borsatek.com/isatr-120-milyar-tl-borclanma-araci-ozet-onayi/) |
 | ISCTR (takip seti) | ● | ISCTR | 2026-12-30T18:16 | Borsatek KAP haberleri | [İş Bankası’nın 120 milyar TL’lik halka arz notuna SPK onayı](https://www.borsatek.com/isatr-120-milyar-tl-borclanma-araci-spk-onayi-2/) |
 | ISCTR (takip seti) | ● | ISCTR | 2026-12-30T18:16 | Borsatek KAP haberleri | [İş Bankası’nın 120 milyar TL’lik ihraç belgesine SPK onayı](https://www.borsatek.com/isatr-120-milyar-tl-borclanma-araci-spk-onayi/) |
 | ISCTR (takip seti) | ● | ISCTR | 2026-12-30T18:15 | Borsatek KAP haberleri | [İş Bankası’nın 15 milyar TL’lik borçlanma aracı ihracına SPK onayı](https://www.borsatek.com/isatr-15-milyar-tl-ihrac-limiti-spk-onayi/) |
+| THYAO (takip seti) |  | THYAO | 2027-01-01T13:43 | Rota Borsa sirket haberleri | [THYAO ve KCHOL dahil 6 hissede özel emirle işlem yapıldı](https://rotaborsa.com/thyao-ve-kchol-dahil-6-hissede-ozel-emirle-islem-yapildi/) |
 | ASELS (takip seti) |  | ASELS | 2026-12-31T18:36 | Rota Borsa sirket haberleri | [Aselsan’da (ASELS) organizasyon değişikliği](https://rotaborsa.com/aselsanda-asels-organizasyon-degisikligi/) |
 | THYAO (takip seti) |  | THYAO | 2026-12-31T17:55 | Rota Borsa sirket haberleri | [Türk Hava Yolları’nın (THYAO) dev yatırımında yeni gelişme](https://rotaborsa.com/turk-hava-yollarinin-thyao-dev-yatiriminda-yeni-gelisme/) |
 | THYAO (takip seti) |  | THYAO | 2026-12-31T17:52 | Borsatek KAP haberleri | [Türk Hava Yolları’nın Air Europa hisse alımı 2027’ye ertelendi](https://www.borsatek.com/thyao-air-europa-yatirimi-2027-ye-ertelendi/) |
@@ -77,12 +76,14 @@ Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP habe
 | - | ● | FORTE | 2026-12-30T18:57 | Borsatek KAP haberleri | [Forte’den kamu kurumuyla 28,68 milyon TL’lik bakım sözleşmesi](https://www.borsatek.com/forte-kamu-kurumu-bakim-onarim-sozlesmesi/) |
 | - | ● | KRPLS | 2026-12-30T18:37 | Borsatek KAP haberleri | [Koroplast, 30,23 milyon TL’lik rekabet cezasını yargıya taşıdı](https://www.borsatek.com/krpls-rekabet-cezasi-iptal-davasi/) |
 | - | ● | FZLGY | 2026-12-30T18:29 | Borsatek KAP haberleri | [SPK, Fuzul Gayrimenkul’ün bağlı ortaklığıyla birleşmesini onayladı](https://www.borsatek.com/fzlgy-bagli-ortaklik-birlesme-spk-onayi/) |
+| - | ● | ANGEN | 2026-12-30T18:27 | Borsatek KAP haberleri | [Anatolia Tanı’dan 64,8 milyon TL’lik laboratuvar hizmeti sözleşmesi](https://www.borsatek.com/angen-laboratuvar-hizmeti-sozlesmesi/) |
 
 ## Hak kullanimi gunleri (temettu, bedelsiz) - Yahoo, ikincil
 
-Uretim 2027-01-01T09:43 UTC; 112/112 hisse okundu (OK). Gecmiste KAP gunlerinin %96.4 kadarini yakaladi. Bedelli artirim cogu zaman gorunmez. O gun hissedeki dusus ve cikis alarmi 'fiyat duzeltmesi kaynakli olabilir' notuyla okunur.
+Uretim 2027-01-01T13:56 UTC; 114/114 hisse okundu (OK). Gecmiste KAP gunlerinin %95.4 kadarini yakaladi. Bedelli artirim cogu zaman gorunmez. O gun hissedeki dusus ve cikis alarmi 'fiyat duzeltmesi kaynakli olabilir' notuyla okunur.
 
 - Yaklasan: 2027-01-06 ENKAI (takip seti)
+- Son 7 gun: 2026-12-28 ARDYZ temettu 0.0233 TL/pay
 - Son 7 gun: 2026-12-25 GWIND temettu 0.7407 TL/pay
 
 Ikincil kaynaktir: KAP'taki asil bildirimle (elle) teyit edilmeden brifingde kesin bilgi olarak kullanilmaz.
