@@ -9,7 +9,7 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 | Basin Duyurulari | OK | 20 |
 | PPK Kararlari | OK | 21 |
 | Baskanin Konusmalari | OK | 30 |
-| Veri Yayimlama Takvimi | OK | 38 |
+| Veri Yayimlama Takvimi | OK | 40 |
 | Duyuru metinleri | OK | 39 |
 
 ## Son 7 gün yayımlananlar
@@ -26,24 +26,6 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 
 ## Önümüzdeki 14 gün (Veri Yayımlama Takvimi)
 
-- 2026-12-31 14:30 Aylık Para ve Banka İstatistikleri (Kasım 2026) (RİP)
-- 2026-12-31 14:30 Banka ve Kredi Kartı Sektörel Harcama İstatistikleri (52. Hafta 2026) (RİP)
-- 2026-12-31 14:30 Bankalarca Mevduatlara Fiilen Uygulanan Azami Faiz Oranları (Stok Veri %) (Aylık) (Kasım 2026) (RİP)
-- 2026-12-31 14:30 Bankalarca İşletme Kredilerine Fiilen Uygulanan Azami Faiz Oranları (Aylık) (Kasım 2026) (RİP)
-- 2026-12-31 14:30 Finansman Şirketleri Kredi Faiz Oranları (Aylık Stok, Ağırlıklı Ortalama) (Kasım 2026) (RİP)
-- 2026-12-31 14:30 Haftalık Para ve Banka İstatistikleri (52. Hafta 2026) (RİP)
-- 2026-12-31 14:30 Kamu Bankalarınca Mevduatlara Fiilen Uygulanan Azami Faiz Oranları (Stok Veri %) (Aylık) (Kasım 2026) (RİP)
-- 2026-12-31 14:30 Kredi Faiz Oranları (Aylık Stok, Ağırlıklı Ortalama) (Kasım 2026) (RİP)
-- 2026-12-31 14:30 Kredi Kâr Oranları (Aylık Stok, Ağırlıklı Ortalama) (Kasım 2026) (RİP)
-- 2026-12-31 14:30 Menkul Kıymet İstatistikleri (52. Hafta 2026) (RİP)
-- 2026-12-31 14:30 Mevduat Faiz Oranları (Aylık Stok, Ağırlıklı Ortalama) (Kasım 2026) (RİP)
-- 2026-12-31 14:30 Uluslararası Rezervler ve Döviz Likiditesi (Haftalık) (52. Hafta 2026) (RİP)
-- 2026-12-31 15:30 Zorunlu Karşılığa Tabi Katılım Fonları (51. Hafta 2026) (RİP)
-- 2026-12-31 15:30 Zorunlu Karşılığa Tabi Mevduatlar (51. Hafta 2026) (RİP)
-- 2026-12-31 17:00 Katılma  Hesabı  Kâr Oranları  (Haftalık Akım, Ağırlıklı Ortalama) (52. Hafta 2026) (RİP)
-- 2026-12-31 17:00 Kredi Faiz Oranları (Haftalık Akım, Ağırlıklı Ortalama) (52. Hafta 2026) (RİP)
-- 2026-12-31 17:00 Kredi Kâr Oranları (Haftalık Akım, Ağırlıklı Ortalama) (52. Hafta 2026) (RİP)
-- 2026-12-31 17:00 Mevduat Faiz Oranları (Haftalık Akım, Ağırlıklı Ortalama) (52. Hafta 2026) (RİP)
 - 2027-01-05 14:30 Reel Efektif Döviz Kuru (Aralık 2026) (RİP)
 - 2027-01-07 14:30 Banka ve Kredi Kartı Sektörel Harcama İstatistikleri (53. Hafta 2026) (RİP)
 - 2027-01-07 14:30 Haftalık Para ve Banka İstatistikleri (53. Hafta 2026) (RİP)
@@ -61,5 +43,7 @@ Kaynak: tcmb.gov.tr (birincil ✅). Salt veri, tavsiye değildir.
 - 2027-01-14 15:30 Zorunlu Karşılığa Tabi Katılım Fonları (53. Hafta 2026) (RİP)
 - 2027-01-14 15:30 Zorunlu Karşılığa Tabi Mevduatlar (53. Hafta 2026) (RİP)
 - 2027-01-14 17:00 Haftalık Akım Faiz ve Kar Payı İstatistikleri (1. Hafta 2027) (RİP)
+- 2027-01-15 10:00 Piyasa Katılımcıları Anketi (Ocak 2027) (RİP)
+- 2027-01-15 10:00 Ödemeler Dengesi İstatistikleri (Kasım 2026) (RİP)
 
 Gözlem amaçlıdır, tavsiye değildir.

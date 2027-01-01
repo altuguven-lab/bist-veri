@@ -1,6 +1,9 @@
 # Resmi Gazete - piyasa ile ilgili basliklar (son 7 gun; salt veri, tavsiye degildir)
 
-Uretim 2026-12-31T20:59 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+Uretim 2027-01-01T05:24 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil, GitHub Actions okumasi).
+
+## 2027-01-01 - sayi 33478 (hesaplandi) (1 baslik, 0 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2027/01/20270101.htm)
+- (ilgili baslik yok)
 
 ## 2026-12-31M3 - sayi 33477 (32 baslik, 2 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3.htm)
 - [–– İthalat Rejimi Kararında Değişiklik Yapılmasına İlişkin Karar (Karar Sayısı: 12203)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-1.pdf)
@@ -117,29 +120,5 @@ Uretim 2026-12-31T20:59 UTC. Kaynak: resmigazete.gov.tr gunluk fihrist (birincil
   - MALV ARLIĞININ DONDURULMASI KARARI Karar Sayısı : 2026/5 Karar Tarihi : 25/12/2026 26 Aralık 2026 CUMARTESİ Resmî Gazete Sayı : 33472
 - [–– Malvarlığının Dondurulması Kararının Kaldırılması Kararı (Karar Sayısı: 2026/7)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-11.pdf) — Hazine ve Maliye Bakanlığından
   - MALV ARLIĞININ DONDURULMASI KARARININ KALDIRILMASI KARARI Karar Sayısı : 2026/7 Karar Tarihi : 25/12/2026 26 Aralık 2026 CUMARTESİ Resmî Gazete Sayı : 33472
-
-## 2026-12-25 - sayi 33471 (26 baslik, 7 ilgili) - [fihrist](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225.htm)
-- [–– Elektrik ve Doğal Gaz İletim Sistemi Yatırımlarına İlişkin İş ve İşlemler ile İlgili 2026/16 Sayılı Cumhurbaşkanlığı Genelgesi](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-5.pdf) — Cumhurbaşkanlığından
-  - …oğrudan ilgilendiren bu süreçlerde TEİAŞ ve BOTAŞ ile iş birliği yapılarak gerekli desteğin sağlanması hususunda bilgilerini ve gereğini rica ederim. 24 Aralık 2026 Recep Tayyip ERDOĞAN CUMHURBAŞKANI
-  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
-- [–– Asgari Ücret Tespit Komisyonu Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-6-1.pdf) — Çalışma ve Sosyal Güvenlik Bakanlığından
-  - Asgari ücretin belirlenmesi sırasında, Komisyonumuz, bu çerçevede bir karar alınması için çalışmış, işçilerin geçim şartları ve enflasyon hedefi gibi faktörleri değerlendirmiştir.
-  - İşte bu çerçevede hareket eden Komisyonumuz; işçinin günlük asgari ücretini; 1/1/2027 ilâ 31/12/2027 tarihleri arasında 1432,20 Türk Lirası (bindörtyüzotuziki lira yirmi kuruş) olarak belirlemiştir.
-  - (taranmis PDF; alintilar OCR ile okundu, rakamlari baglantidan teyit edin ◐)
-- [–– 4646 Sayılı Doğal Gaz Piyasası Kanununun (Elektrik Piyasası Kanununda Değişiklik Yapılması ve Doğal Gaz Piyasası Hakkında Kanun) 9 uncu Maddesi Uyarınca 2027 Yılında Uygulanacak İdari Para Cezaları](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-11.htm) — Enerji Piyasası Düzenleme Kurumundan
-  - Yururluk: MADDE 4- (1) Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.
-  - …440 sayılı Resmî Gazete’de yayımlanan Vergi Usul Kanunu Genel Tebliği (Sıra No: 599)’ nde 2026 yılı için yeniden değerleme oranı olarak tespit edilen % 27,83 (yirmi yedi virgül seksen üç) oranında artırılarak yeniden belirlenmesidir.
-- [–– 5015 Sayılı Petrol Piyasası Kanununun 19 uncu Maddesi Uyarınca 2027 Yılında Uygulanacak İdari Para Cezaları Hakkında Tebliğ](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-12.htm) — Enerji Piyasası Düzenleme Kurumundan
-  - Yururluk: MADDE 5- (1) Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.
-  - …440 sayılı Resmî Gazete’de yayımlanan Vergi Usul Kanunu Genel Tebliği (Sıra No: 599)’ nde 2026 yılı için yeniden değerleme oranı olarak tespit edilen % 27,83 (yirmi yedi virgül seksen üç) oranında artırılarak yeniden belirlenmesidir.
-- [–– 5307 Sayılı Sıvılaştırılmış Petrol Gazları (LPG) Piyasası Kanunu ve Elektrik Piyasası Kanununda Değişiklik Yapılmasına Dair Kanunun 16 ncı Maddesi Uyarınca 2027 Yılında Uygulanacak İdari Para Cezal](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-13.htm) — Enerji Piyasası Düzenleme Kurumundan
-  - Yururluk: MADDE 4- (1) Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.
-  - …440 sayılı Resmî Gazete’de yayımlanan Vergi Usul Kanunu Genel Tebliği (Sıra No: 599)’ nde 2026 yılı için yeniden değerleme oranı olarak tespit edilen % 27,83 (yirmi yedi virgül seksen üç) oranında artırılarak yeniden belirlenmesidir.
-- [–– 6446 Sayılı Elektrik Piyasası Kanununun 16 ncı Maddesi Uyarınca 2027 Yılında Uygulanacak İdari Para Cezaları Hakkında Tebliğ](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-14.htm) — Enerji Piyasası Düzenleme Kurumundan
-  - Yururluk: MADDE 4- (1) Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.
-  - …440 sayılı Resmî Gazete’de yayımlanan Vergi Usul Kanunu Genel Tebliği (Sıra No: 599)’ nde 2026 yılı için yeniden değerleme oranı olarak tespit edilen % 27,83 (yirmi yedi virgül seksen üç) oranında artırılarak yeniden belirlenmesidir.
-- [–– Tehlikeli Maddeler İçin Yaptırılacak Zorunlu Sorumluluk Sigortalarına İlişkin Tarife ve Talimatta Değişiklik Yapılmasına Dair Tarife ve Talimat](https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-15.htm) — Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumundan
-  - Yururluk: MADDE 5- Bu Tarife ve Talimat 1/1/2027 tarihinde yürürlüğe girer.
-  - Hesaplamalar sonucunda bulunacak tutarlar 1.000 TL katlarına iblağ edilir.”
 
 Gozlem amaclidir, tavsiye degildir.
