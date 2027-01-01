@@ -1,6 +1,6 @@
 # Yatirilabilir stratejik referans (salt olcum; tavsiye degildir)
 
-Uretim 2026-12-31T22:01 UTC. Hisse araci: **ZPX30** (Ziraat Portfoy BIST 30 Endeksi Hisse Senedi Yogun BYF; veri ZPX30.IS). Likidite araci: **ZTLRK** (Ziraat Portfoy BIST TLREFK Endeksi Katilim (TL) BYF; veri ZTLRK.IS).
+Uretim 2027-01-01T22:23 UTC. Hisse araci: **ZPX30** (Ziraat Portfoy BIST 30 Endeksi Hisse Senedi Yogun BYF; veri ZPX30.IS). Likidite araci: **ZTLRK** (Ziraat Portfoy BIST TLREFK Endeksi Katilim (TL) BYF; veri ZTLRK.IS).
 
 Referans portfoy: w = 0.226 hisse araci + 0.774 likidite araci, ayin ilk islem gunu dengeleme, tek yon maliyet %0.125. **w, 2x2 deneyinin payidir; stratejik agirlik degildir** (vade, likidite ihtiyaci ve kabul edilebilir dusus ile ayrica belirlenecek).
 
