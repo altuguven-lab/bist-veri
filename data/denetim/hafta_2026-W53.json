@@ -1,0 +1,444 @@
+{
+  "olusturma_utc": "2027-01-01T15:24:01.802923+00:00",
+  "kulucka_gunu": "2026-08-18",
+  "M1": {
+    "hit": 0,
+    "miss": 0,
+    "beklemede": 0,
+    "hesaplanamadi": 0,
+    "oran": null
+  },
+  "M2": {
+    "hit": 0,
+    "miss": 0,
+    "beklemede": 0,
+    "hesaplanamadi": 0,
+    "oran": null
+  },
+  "M3": {
+    "toplam": 3,
+    "kirilim": {
+      "MANUEL_ALIM": 1,
+      "ETIKETSIZ": 2
+    },
+    "sinyalli_oran": 0.0,
+    "ragmen": 0,
+    "gecer_mi": false
+  },
+  "M4": {
+    "sembol_flip": {},
+    "gozlem": 32,
+    "not": "veri yalnizca gecerli GUNLUK_OZET kayitlarindan; seri kisa ise anlamsizdir"
+  },
+  "M5": {
+    "vakalar": [],
+    "medyan_gun": null,
+    "not": "takvim gunu bazli; seans bazina fiyat serisi girince gecilecek"
+  },
+  "M6": {
+    "trade_sinyal": 0,
+    "haberli": 0,
+    "not": "haber_akisi son ~77 kaydi tutar; tarihsel eslesme sinirlidir - arsivlenmis haber olmadan M6 kismi kalir"
+  },
+  "M7": {
+    "turler": {
+      "ACIL_CIK": {
+        "n": 45,
+        "gun_sayisi": 35,
+        "yon_beklentisi": "ASAGI_VEYA_NOTR",
+        "goreli_t3_ortalama_pct": 1.66,
+        "t_istatistigi": 1.51,
+        "t_kume_gun": 1.54,
+        "anlamli_mi": false,
+        "isabet_pct": 44.4,
+        "guven_araligi_95": [
+          -0.49,
+          3.809
+        ]
+      },
+      "P2_ADAY": {
+        "n": 154,
+        "gun_sayisi": 53,
+        "yon_beklentisi": "YUKARI",
+        "goreli_t3_ortalama_pct": -0.036,
+        "t_istatistigi": -0.11,
+        "t_kume_gun": -0.11,
+        "anlamli_mi": false,
+        "isabet_pct": 47.4,
+        "guven_araligi_95": [
+          -0.666,
+          0.593
+        ]
+      },
+      "P2_DIP_DONUS": {
+        "n": 34,
+        "gun_sayisi": 24,
+        "yon_beklentisi": "YUKARI",
+        "goreli_t3_ortalama_pct": 0.352,
+        "t_istatistigi": 0.29,
+        "t_kume_gun": 0.31,
+        "anlamli_mi": false,
+        "isabet_pct": 35.3,
+        "guven_araligi_95": [
+          -2.012,
+          2.716
+        ]
+      },
+      "P3_RADAR": {
+        "n": 312,
+        "gun_sayisi": 72,
+        "yon_beklentisi": "YUKARI",
+        "goreli_t3_ortalama_pct": -0.53,
+        "t_istatistigi": -2.72,
+        "t_kume_gun": -2.3,
+        "anlamli_mi": true,
+        "isabet_pct": 37.5,
+        "guven_araligi_95": [
+          -0.912,
+          -0.149
+        ]
+      },
+      "P3_SKOR_AL": {
+        "n": 392,
+        "gun_sayisi": 60,
+        "yon_beklentisi": "YUKARI",
+        "goreli_t3_ortalama_pct": -0.424,
+        "t_istatistigi": -1.99,
+        "t_kume_gun": -1.36,
+        "anlamli_mi": true,
+        "isabet_pct": 42.1,
+        "guven_araligi_95": [
+          -0.843,
+          -0.006
+        ]
+      },
+      "POZ_AZALT": {
+        "n": 14,
+        "gun_sayisi": 5,
+        "yon_beklentisi": "ASAGI_VEYA_NOTR",
+        "goreli_t3_ortalama_pct": 0.361,
+        "t_istatistigi": 0.29,
+        "t_kume_gun": 0.2,
+        "anlamli_mi": false,
+        "isabet_pct": 57.1,
+        "guven_araligi_95": [
+          -2.118,
+          2.841
+        ]
+      },
+      "STOP_KIRILDI": {
+        "n": 2,
+        "gun_sayisi": 2,
+        "yon_beklentisi": "ASAGI_VEYA_NOTR",
+        "goreli_t3_ortalama_pct": -0.085,
+        "t_istatistigi": -0.12,
+        "t_kume_gun": -0.12,
+        "anlamli_mi": false,
+        "isabet_pct": 50.0,
+        "guven_araligi_95": [
+          -1.41,
+          1.241
+        ]
+      }
+    },
+    "olu_sinyal_kurali": {
+      "P3_SKOR_AL": "TETIKLENMEDI (n=392, gun=60, t_kume=-1.36, naif t=-1.99)",
+      "P3_RADAR": "TETIKLENDI (n=312, gun=72, t_kume=-2.3, naif t=-2.72)",
+      "P2_ADAY": "BEKLEMEDE (n=154/250)"
+    },
+    "izleme_donusum": {
+      "P3_RADAR": {
+        "karar_verilmis": 353,
+        "donusen": 249,
+        "donusum_orani_pct": 70.5,
+        "ort_donusum_gun": 1.0
+      },
+      "P2_ADAY": {
+        "karar_verilmis": 186,
+        "donusen": 136,
+        "donusum_orani_pct": 73.1,
+        "ort_donusum_gun": 0.6
+      }
+    },
+    "not": "Yon beklentisi YUKARI icin isabet=goreli>0, ASAGI_VEYA_NOTR icin isabet=goreli<0. |t|>1.96 -> yaklasik %5 anlamlilikta sifirdan ayirt edilebilir - degilse KENAR YOK denir, ZARAR VAR denmez (ikisi farkli iddia)."
+  },
+  "O2": {
+    "islem_sinyali_toplam": 168,
+    "gun_ortalama": 168.0,
+    "en_yogun_gun": 168,
+    "tip_dagilimi": {
+      "IC_STOP": 44,
+      "P4_HAZIRLIK": 38,
+      "P3_HACIM_BEKLE": 31,
+      "P3_SKOR_AL": 15,
+      "P3_RADAR": 14,
+      "TASIMA": 12,
+      "P2_ADAY": 11,
+      "EKLEME_ADAYI": 2,
+      "P2_DIP_DONUS": 1
+    },
+    "yogun_saat_utc": 7,
+    "sembol_dagilimi": {
+      "BIMAS": 11,
+      "EREGL": 11,
+      "PETKM": 10,
+      "KCHOL": 10,
+      "TTKOM": 9,
+      "TCELL": 8,
+      "ASELS": 8,
+      "ALARK": 8,
+      "HALKB": 7,
+      "FROTO": 6,
+      "PGSUS": 6,
+      "YKBNK": 6,
+      "TRMET": 6,
+      "MGROS": 6,
+      "TUPRS": 6,
+      "ASTOR": 5,
+      "THYAO": 5,
+      "SISE": 4,
+      "ENJSA": 4,
+      "VAKBN": 4,
+      "ENKAI": 4,
+      "GARAN": 4,
+      "AEFES": 3,
+      "TOASO": 3,
+      "ISCTR": 3,
+      "EKGYO": 3,
+      "TAVHL": 3,
+      "AKBNK": 2,
+      "SAHOL": 2,
+      "TRALT": 1
+    }
+  },
+  "KF": {
+    "kacan": [
+      [
+        "HALKB",
+        "2026-08-25",
+        33.0,
+        34.65999984741211,
+        46.099998474121094
+      ],
+      [
+        "PETKM",
+        "2026-09-04",
+        29.1,
+        20.059999465942383,
+        25.899999618530273
+      ],
+      [
+        "ASTOR",
+        "2026-10-23",
+        23.8,
+        142.60000610351562,
+        176.5
+      ],
+      [
+        "ISCTR",
+        "2026-12-22",
+        21.1,
+        11.229999542236328,
+        13.600000381469727
+      ],
+      [
+        "OTKAR",
+        "2026-09-30",
+        21.0,
+        281.5,
+        340.5
+      ],
+      [
+        "THYAO",
+        "2026-10-30",
+        20.3,
+        242.1999969482422,
+        291.25
+      ],
+      [
+        "SISE",
+        "2026-09-03",
+        18.5,
+        38.68000030517578,
+        45.81999969482422
+      ],
+      [
+        "PGSUS",
+        "2026-10-30",
+        17.0,
+        115.0,
+        134.60000610351562
+      ],
+      [
+        "EKGYO",
+        "2026-09-04",
+        15.6,
+        19.440000534057617,
+        22.479999542236328
+      ],
+      [
+        "TRALT",
+        "2026-08-18",
+        14.6,
+        47.58000183105469,
+        54.54999923706055
+      ],
+      [
+        "ULKER",
+        "2026-12-28",
+        14.2,
+        57.25,
+        65.4000015258789
+      ],
+      [
+        "TRMET",
+        "2026-10-30",
+        14.1,
+        94.05000305175781,
+        107.30000305175781
+      ],
+      [
+        "YKBNK",
+        "2026-09-16",
+        13.9,
+        32.119998931884766,
+        36.58000183105469
+      ],
+      [
+        "EREGL",
+        "2026-11-25",
+        13.9,
+        28.68000030517578,
+        32.65999984741211
+      ],
+      [
+        "ENJSA",
+        "2026-10-30",
+        12.4,
+        105.5,
+        118.5999984741211
+      ],
+      [
+        "GARAN",
+        "2026-11-03",
+        12.0,
+        128.8000030517578,
+        144.3000030517578
+      ],
+      [
+        "TOASO",
+        "2026-09-03",
+        12.0,
+        260.5,
+        291.75
+      ],
+      [
+        "FROTO",
+        "2026-11-05",
+        11.9,
+        67.8499984741211,
+        75.9000015258789
+      ],
+      [
+        "TTKOM",
+        "2026-09-08",
+        11.7,
+        54.5,
+        60.849998474121094
+      ],
+      [
+        "TAVHL",
+        "2026-10-30",
+        11.5,
+        250.0,
+        278.75
+      ],
+      [
+        "ASELS",
+        "2026-12-28",
+        11.4,
+        365.0,
+        406.75
+      ],
+      [
+        "VAKBN",
+        "2026-09-16",
+        11.3,
+        30.860000610351562,
+        34.36000061035156
+      ],
+      [
+        "AKBNK",
+        "2026-09-16",
+        11.1,
+        65.19999694824219,
+        72.44999694824219
+      ],
+      [
+        "BIMAS",
+        "2026-08-14",
+        11.1,
+        374.75,
+        416.5
+      ],
+      [
+        "MGROS",
+        "2026-10-30",
+        9.8,
+        413.5,
+        454.0
+      ],
+      [
+        "ALARK",
+        "2026-08-14",
+        9.4,
+        103.4000015258789,
+        113.0999984741211
+      ],
+      [
+        "TUPRS",
+        "2026-08-14",
+        9.3,
+        361.75,
+        395.5
+      ],
+      [
+        "AEFES",
+        "2026-10-30",
+        8.2,
+        15.430000305175781,
+        16.690000534057617
+      ],
+      [
+        "SAHOL",
+        "2026-12-28",
+        8.0,
+        72.6500015258789,
+        78.44999694824219
+      ],
+      [
+        "KCHOL",
+        "2026-09-16",
+        7.7,
+        206.5,
+        222.3000030517578
+      ],
+      [
+        "ENKAI",
+        "2026-11-26",
+        6.7,
+        76.55000305175781,
+        81.6500015258789
+      ],
+      [
+        "TCELL",
+        "2026-11-05",
+        6.5,
+        91.80000305175781,
+        97.75
+      ]
+    ],
+    "erken_savunma": [],
+    "esik_yuzde": 3.0
+  }
+}
