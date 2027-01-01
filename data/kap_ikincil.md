@@ -1,8 +1,8 @@
 # KAP ikincil baslik takibi (ikincil - KAP'tan teyit edilmeli; tavsiye degildir)
 
-Uretim 2027-01-01 17:44 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 0.
+Uretim 2027-01-01 21:50 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni arsiv kaydi: 2.
 
-**Tazelik: TAZE** — en yeni baslik 2027-01-01T13:43 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
+**Tazelik: TAZE** — en yeni baslik 2027-01-01T21:37 (esik 2 gun; BAYAT ise brifingde kullanilmaz).
 
 | Kaynak | robots | Sayfa | Baslik | En yeni | Tazelik |
 |---|---|---|---|---|---|
@@ -10,8 +10,8 @@ Uretim 2027-01-01 17:44 UTC. KAP'a istek atilmadi (config/kap_erisim.yml). Yeni 
 | Google Haberler - KAP bildirimi | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
 | Google Haberler - KAP özel durum | DEVRE_DISI | ISTENMEDI | 0 | - | TARIH_YOK |
 | CNN Türk Finans KAP haberleri | IZINLI | OK | 18 | - | TARIH_YOK |
-| Borsatek KAP haberleri | IZINLI | OK | 137 | 2026-12-31T23:00 | TAZE |
-| Rota Borsa sirket haberleri | IZINLI | OK | 15 | 2027-01-01T13:43 | TAZE |
+| Borsatek KAP haberleri | IZINLI | OK | 132 | 2027-01-01T21:37 | TAZE |
+| Rota Borsa sirket haberleri | IZINLI | OK | 13 | 2027-01-01T13:43 | TAZE |
 
 Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP haberleri); json'da 'taze': false.
 
@@ -27,8 +27,6 @@ Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP habe
 | THYAO (takip seti) |  | THYAO | 2026-12-31T17:55 | Rota Borsa sirket haberleri | [Türk Hava Yolları’nın (THYAO) dev yatırımında yeni gelişme](https://rotaborsa.com/turk-hava-yollarinin-thyao-dev-yatiriminda-yeni-gelisme/) |
 | THYAO (takip seti) |  | THYAO | 2026-12-31T17:52 | Borsatek KAP haberleri | [Türk Hava Yolları’nın Air Europa hisse alımı 2027’ye ertelendi](https://www.borsatek.com/thyao-air-europa-yatirimi-2027-ye-ertelendi/) |
 | EREGL (takip seti) |  | EREGL | 2026-12-31T09:08 | Rota Borsa sirket haberleri | [Güzel Enerji’den Erdemir’de (EREGL) hisse satış açıklaması](https://rotaborsa.com/guzel-enerjiden-erdemirde-eregl-hisse-satis-aciklamasi-4/) |
-| ASELS (takip seti) |  | ASELS | 2026-12-30T22:07 | Rota Borsa sirket haberleri | [Aselsan (ASELS) hisselerinde Global Menkul üzerinden yüklü alım](https://rotaborsa.com/aselsan-asels-hisselerinde-global-menkul-uzerinden-yuklu-alim/) |
-| KTLEV (fon krizi) |  | KTLEV | 2026-12-30T21:32 | Rota Borsa sirket haberleri | [Katılımevim (KTLEV) hisseleri Bank of America üzerinden yüklü alımlarla tavan kapattı](https://rotaborsa.com/katilimevim-ktlev-hisseleri-bank-of-america-uzerinden-yuklu-alimlarla-tavan-kapatti-2/) |
 | - | ● | MACKO | 2026-12-31T21:42 | Borsatek KAP haberleri | [Maçkolik, Mynet’in sahibi MynetSPV’nin tamamını devraldı](https://www.borsatek.com/macko-mynetspv-pay-devri/) |
 | - | ● | KFEIN | 2026-12-31T21:30 | Borsatek KAP haberleri | [Kafein Yazılım’ın Türk Telekom Grubu ile sözleşmesi sona eriyor](https://www.borsatek.com/kfein-turk-telekom-sozlesmesi-sona-eriyor/) |
 | - | ● | BORSK | 2026-12-31T20:19 | Borsatek KAP haberleri | [Bor Şeker İcra Kurulu Başkanı Dişli’den 265.500 TL’lik pay alımı](https://www.borsatek.com/borsk-icra-kurulu-baskani-pay-alimi-5/) |
@@ -54,6 +52,8 @@ Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP habe
 | - | ● | FORTE | 2026-12-31T09:02 | Borsatek KAP haberleri | [Forte Bilgi İletişim, 1.945.000 dolarlık veri merkezi sözleşmesi imzaladı](https://www.borsatek.com/forte-veri-merkezi-danismanlik-sozlesmesi/) |
 | - | ● | KCAER | 2026-12-31T08:45 | Rota Borsa sirket haberleri | [Kocaer Çelik’ten (KCAER) geri alım açıklaması](https://rotaborsa.com/kocaer-celikten-kcaer-geri-alim-aciklamasi-3/) |
 | - | ● | KCAER | 2026-12-31T07:45 | Borsatek KAP haberleri | [Kocaer Çelik’in geri alımlarında pay adedi 2,6 milyona ulaştı](https://www.borsatek.com/kcaer-pay-geri-alimi-2-6-milyon-adet/) |
+| - |  | METEN | 2027-01-01T21:37 | Borsatek KAP haberleri | [Metgün Enerji 31 Aralık’ta 111.530 adet payını geri aldı](https://www.borsatek.com/meten-111530-adet-pay-geri-alimi/) |
+| - |  | AKYHO | 2027-01-01T20:58 | Borsatek KAP haberleri | [Akdeniz Yatırım’ın bağlı ortaklığı Milya üretime geçici ara veriyor](https://www.borsatek.com/akyho-milya-uretime-gecici-ara/) |
 | - |  | KLYPV | 2026-12-31T23:00 | Borsatek KAP haberleri | [Kalyon Güneş Teknolojileri yönetim kuruluna Mustafa Koçar atandı](https://www.borsatek.com/klypv-yonetim-kuruluna-mustafa-kocar/) |
 | - |  | MERKO | 2026-12-31T22:19 | Borsatek KAP haberleri | [Merko Gıda 150 bin adet payını geri aldı](https://www.borsatek.com/merko-150-bin-adet-pay-geri-alimi/) |
 | - |  | KLYPV | 2026-12-31T21:14 | Borsatek KAP haberleri | [Kalyon Güneş’in geri aldığı payların oranı yüzde 1,407’ye ulaştı](https://www.borsatek.com/klypv-pay-geri-alimi-orani-yuzde-1407/) |
@@ -80,11 +80,10 @@ Listelenmeyen: 18 baslik 2 gunden eski ya da tarihsiz (CNN Türk Finans KAP habe
 
 ## Hak kullanimi gunleri (temettu, bedelsiz) - Yahoo, ikincil
 
-Uretim 2027-01-01T17:44 UTC; 114/114 hisse okundu (OK). Gecmiste KAP gunlerinin %95.4 kadarini yakaladi. Bedelli artirim cogu zaman gorunmez. O gun hissedeki dusus ve cikis alarmi 'fiyat duzeltmesi kaynakli olabilir' notuyla okunur.
+Uretim 2027-01-01T21:50 UTC; 114/114 hisse okundu (OK). Gecmiste KAP gunlerinin %95.4 kadarini yakaladi. Bedelli artirim cogu zaman gorunmez. O gun hissedeki dusus ve cikis alarmi 'fiyat duzeltmesi kaynakli olabilir' notuyla okunur.
 
 - Yaklasan: 2027-01-06 ENKAI (takip seti)
 - Son 7 gun: 2026-12-28 ARDYZ temettu 0.0233 TL/pay
-- Son 7 gun: 2026-12-25 GWIND temettu 0.7407 TL/pay
 
 Ikincil kaynaktir: KAP'taki asil bildirimle (elle) teyit edilmeden brifingde kesin bilgi olarak kullanilmaz.
 
