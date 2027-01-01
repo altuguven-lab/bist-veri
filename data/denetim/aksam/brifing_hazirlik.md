@@ -1,11 +1,10 @@
-# Brifing hazırlık (2027-01-01 19:57 TR)
+# Brifing hazırlık (2027-01-02 01:28 TR)
 
 Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Açık maddeler (Teyitsiz listesinin başlangıcı)
 
 - kurum_taramasi/kontrol_edilemeyen: KAP arsivi: BAYAT_YA_DA_YOK (son gun None)
-- kurum_taramasi/kontrol_edilemeyen: takvim: 2027-01-01 Pay Senedi Repo Pazari'nda yalniz BIST 30 paylari - birincil kaynakla teyit edilmedi
 - arastirma/haber: ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi
 - arastirma/kuresel_gorunum: ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi
 - Bayat dosya: KAP PDF ozetleri (son uretim 2026-12-17 12:57)
@@ -23,27 +22,27 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 | Kaynak | Üretim (TR) | Yaş (sa) | İzin (sa) | Durum |
 |---|---|---|---|---|
-| TCMB yayin akisi | 2027-01-01 18:52 | 1.1 | 32 | GUNCEL |
-| TCMB duyuru metinleri | 2027-01-01 18:52 | 1.1 | 32 | GUNCEL |
-| TCMB PPK karar gecmisi | 2027-01-01 18:52 | 1.1 | 32 | GUNCEL |
-| TCMB EVDS (kur, politika faizi) | 2027-01-01 18:36 | 1.3 | 50 | GUNCEL |
-| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2027-01-01 19:45 | 0.2 | 50 | GUNCEL |
-| KAP PDF ozetleri | 2026-12-17 12:57 | 367.0 | 146 | BAYAT |
-| Arastirma akisi | 2027-01-01 18:51 | 1.1 | 50 | GUNCEL |
-| Kurum kumesi | 2027-01-01 19:45 | 0.2 | 50 | GUNCEL |
-| TUIK takvimi | 2027-01-01 18:52 | 1.1 | 50 | GUNCEL |
-| TUIK bultenleri | 2027-01-01 18:54 | 1.0 | 50 | GUNCEL |
-| TCMB faiz tablolari | 2027-01-01 18:54 | 1.0 | 50 | GUNCEL |
-| Resmi Gazete fihristi | 2027-01-01 18:54 | 1.1 | 50 | GUNCEL |
-| Endeks/kur (Yahoo) | 2027-01-01 18:39 | 1.3 | 42 | GUNCEL |
-| BIST resmi | 2027-01-01 19:33 | 0.4 | 50 | GUNCEL |
-| TL tahvil | 2026-12-31 18:12 | 25.7 | 50 | GUNCEL |
-| Likidite panosu (haftalik) | 2026-12-25 23:49 | 164.1 | 264 | GUNCEL |
-| Takvim (takvim.json) | 2026-12-31 12:00 | 32.0 | 192 | GUNCEL |
-| Kurum notlari | 2027-01-01 18:52 | 1.1 | 50 | GUNCEL |
-| Kuresel asya | 2027-01-01 18:21 | 1.6 | 50 | GUNCEL |
-| Kuresel avrupa | 2026-12-31 19:22 | 24.6 | 50 | GUNCEL (önceki gün) |
-| Kuresel amerika | 2026-12-31 23:40 | 20.3 | 50 | GUNCEL (önceki gün) |
+| TCMB yayin akisi | 2027-01-02 00:24 | 1.1 | 32 | GUNCEL |
+| TCMB duyuru metinleri | 2027-01-02 00:24 | 1.1 | 32 | GUNCEL |
+| TCMB PPK karar gecmisi | 2027-01-02 00:24 | 1.1 | 32 | GUNCEL |
+| TCMB EVDS (kur, politika faizi) | 2027-01-01 23:54 | 1.6 | 74 | GUNCEL |
+| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2027-01-01 23:45 | 1.7 | 74 | GUNCEL |
+| KAP PDF ozetleri | 2026-12-17 12:57 | 372.5 | 170 | BAYAT |
+| Arastirma akisi | 2027-01-02 00:52 | 0.6 | 50 | GUNCEL |
+| Kurum kumesi | 2027-01-02 00:41 | 0.8 | 50 | GUNCEL |
+| TUIK takvimi | 2027-01-02 00:24 | 1.1 | 50 | GUNCEL |
+| TUIK bultenleri | 2027-01-02 00:25 | 1.0 | 50 | GUNCEL |
+| TCMB faiz tablolari | 2027-01-02 00:26 | 1.0 | 50 | GUNCEL |
+| Resmi Gazete fihristi | 2027-01-02 00:26 | 1.0 | 50 | GUNCEL |
+| Endeks/kur (Yahoo) | 2027-01-01 18:39 | 6.8 | 66 | GUNCEL |
+| BIST resmi | 2027-01-02 00:44 | 0.7 | 50 | GUNCEL |
+| TL tahvil | 2026-12-31 18:12 | 31.3 | 74 | GUNCEL |
+| Likidite panosu (haftalik) | 2027-01-02 00:48 | 0.7 | 216 | GUNCEL |
+| Takvim (takvim.json) | 2026-12-31 12:00 | 37.5 | 216 | GUNCEL |
+| Kurum notlari | 2027-01-02 00:53 | 0.6 | 50 | GUNCEL |
+| Kuresel asya | 2027-01-01 18:21 | 7.1 | 74 | GUNCEL |
+| Kuresel avrupa | 2026-12-31 19:22 | 30.1 | 74 | GUNCEL (önceki gün) |
+| Kuresel amerika | 2026-12-31 23:40 | 25.8 | 74 | GUNCEL (önceki gün) |
 
 ## TCMB duyuruları (son 7 gün)
 
@@ -124,7 +123,7 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Görüş akışı (ekonomist, düşünce kuruluşu, uluslararası kurum, sektör bültenleri; bilgi)
 
-- Üretim 2027-01-01T15:52 UTC. robots.txt izinli 12/14; ⛔ olanlar: yok; haber sorgusuyla izlenenler (◐): Koç Üniv. EAF, TÜSİAD; sayfası okunamayan: yok
+- Üretim 2027-01-01T21:52 UTC. robots.txt izinli 12/14; ⛔ olanlar: yok; haber sorgusuyla izlenenler (◐): Koç Üniv. EAF, TÜSİAD; sayfası okunamayan: yok
 - Brifing kuralı: her makro başlıkta en az bir karşı görüş verilir; bulunamazsa 'karşı görüş bulunamadı' yazılır.
 
 - Karar panosu okunamadı: No module named 'numpy'
@@ -137,11 +136,15 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 - PPK son karar: {'tarih': '2026-12-10', 'duyuru_no': '2026-53', 'link': 'https://www.tcmb.gov.tr/wps/wcm/connect/tr/tcmb+tr/main+menu/duyurular/basin/2026/duy2026-53', 'politika_faizi': 36.0, 'onceki': 36.0, 'karar': 'sabit', 'ifade': 'politika faizi olan bir hafta vadeli repo ihale faiz oranının yüzde 36’da sabit', 'gecelik_borc_verme': 39.0, 'gecelik_borc_alma': 34.5}
 - EVDS (aylık BIS serisi): {'donem': '2026-11', 'deger': 36.0, 'seri': 'TP.BISPOLFAIZ.TUR (aylik, BIS)'}
-- TCMB faiz tabloları (2027-01-01 18:54, OK): bir_hafta_repo 2026-10-23 alma None / verme 36.0; gecelik 2026-10-23 alma 34.5 / verme 39.0; gec_likidite_penceresi 2026-10-23 alma 0.0 / verme 42.0; reeskont_avans 2026-12-17 alma None / verme None · PPK ile: UYUMLU
+- TCMB faiz tabloları (2027-01-02 00:26, OK): bir_hafta_repo 2026-10-23 alma None / verme 36.0; gecelik 2026-10-23 alma 34.5 / verme 39.0; gec_likidite_penceresi 2026-10-23 alma 0.0 / verme 42.0; reeskont_avans 2026-12-17 alma None / verme None · PPK ile: UYUMLU
 - Reeskont / avans (TCMB tablosu, yürürlük 2026-12-17): %36.75 / %37.75 ✅
 
-## Resmî Gazete — piyasa ile ilgili başlıklar (son 3 gün; ✅ resmigazete.gov.tr fihristi, depo 2027-01-01T15:54 UTC)
+## Resmî Gazete — piyasa ile ilgili başlıklar (son 3 gün; ✅ resmigazete.gov.tr fihristi, depo 2027-01-01T21:26 UTC)
 
+- **2027-01-02** (sayı 33478): 
+  - [Mal ve Hizmet Tedarikinde Geç Ödemelerde Uygulanacak Temerrüt Faiz Oranı ve Alacağın Tahsili Masrafları İçin Talep Edilebilecek Asgari Gider](https://www.resmigazete.gov.tr/eskiler/2027/01/20270102-2.pdf) — Türkiye Cumhuriyet Merkez Bankasından
+    - …n geç ödemelere ilişkin temerrüt faiz oranının sözleşmede öngörülmediği veya ilgili hükümlerin geçersiz olduğu hallerde uygulanacak faiz oranı yıllık yüzde 41.00, alacağın tahsili masrafları için talep edilebilecek asga
+    - Belirlenen bu oran ve tutar 1/1/2027 tarihinden geçerli olmak üzere yayımı tarihinde
 - **2027-01-01** (sayı 33478 hesaplandı): ilgili başlık yok
 - **2026-12-31M3** (sayı 33477): 
   - [İthalat Rejimi Kararında Değişiklik Yapılmasına İlişkin Karar (Karar Sayısı: 12203)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-1.pdf)
@@ -155,12 +158,11 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
     - …nci, 3283 sayılı Kanunun 2 nci, 4458 sayılı Kanunun 16 ncı, 22 nci ve 55 inci maddeleri ile 2976 sayılı Kanun hükümleri gereğince karar verilmiştir. 31 Aralık 2026 Recep Tayyip ERDOĞAN CUMHURBAŞKANI Yönetmelik Adı — | S
     - MADDE 1- Bu Karar kapsamında, 1/1/2027 tarihi itibarıyla ilave gümrük vergisi ve/veya ek mali yükümlülük ihdas edilen ya da ilave gümrük vergisi ve/veya ek mali yükümlülüğü artırılan eşyan…
 - **2026-12-31M2** (sayı 33477): ilgili başlık yok
-- **2026-12-31M1** (sayı 33477): ilgili başlık yok
 - İşaretleme: başlık ya da yayımlayan kurum (TCMB, BDDK, SPK, Hazine ve Maliye, TMSF, EPDK ...) eşleşmesi. Alıntılar metinden otomatik seçilir (oran/tutar/tarih cümleleri); yorum ve piyasa etkisi brifingde ayrıca ◐ olarak yazılır.
 
-## TÜİK bültenleri (2027-01-01 18:54; liste OK, içerik OK)
+## TÜİK bültenleri (2027-01-02 00:25; liste OK, içerik OK)
 
-- Veri durumu: GUNCEL · son başarılı liste: 2027-01-01T15:54:37.685917+00:00
+- Veri durumu: GUNCEL · son başarılı liste: 2027-01-01T21:25:56.004469+00:00
 - [Dış Ticaret İstatistikleri Kasım 2026](https://veriportali.tuik.gov.tr/tr/press/58245) · METIN_ALINDI
 - [İşgücü İstatistikleri Kasım 2026](https://veriportali.tuik.gov.tr/tr/press/57990) · METIN_ALINDI
 - [Hizmet Üretici Fiyat Endeksi Kasım 2026](https://veriportali.tuik.gov.tr/tr/press/58097) · OK · aylık %0.18, yıllık %35.11
@@ -174,7 +176,7 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
   - AKSİYON (karne KALİTELİ): - · İZLE (karne ADAY): IC_STOP 45, P2_DIP_DONUS 1
   - BİLGİ (işlem sinyali sayılmaz): EKLEME_ADAYI 2, P2_ADAY 12, P3_HACIM_BEKLE 34, P3_RADAR 16, P3_SKOR_AL 18, P4_HAZIRLIK 38, TASIMA 12
   - SPK süzgecindeki sembollerde alarm (BİLGİ): ASTOR IC_STOP 1, ASTOR P3_HACIM_BEKLE 1, ASTOR P4_HAZIRLIK 2, ASTOR TASIMA 1, TRALT IC_STOP 1, TRALT P3_SKOR_AL 1
-- 2027-01-01 (bugun): 0 alarm (GUNLUK_OZET hariç: 0)
+- 2027-01-02 (bugun): 0 alarm (GUNLUK_OZET hariç: 0)
   - AKSİYON (karne KALİTELİ): - · İZLE (karne ADAY): -
   - BİLGİ (işlem sinyali sayılmaz): -
 - Son alarm: 2026-12-31 18:11 TR · tekil kayıt 3673
@@ -197,8 +199,8 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Likidite (ölçüm; işlem kararı için kullanılmaz)
 
-- Hafta 2026-12-25: bileşik z -0.78 → SIKI (TR -0.99, küresel -0.43; 8 bileşen) · üretim 2026-12-25T20:49 UTC
-- En güçlü 3 bileşen (işaretli z): TR_M3 -2.26, KU_DOLAR -1.33, TR_REZERV -1.29
+- Hafta 2027-01-01: bileşik z -0.57 → SIKI (TR -0.66, küresel -0.42; 8 bileşen) · üretim 2027-01-01T21:48 UTC
+- En güçlü 3 bileşen (işaretli z): TR_M3 -2.0, KU_DOLAR -1.3, TR_YABANCI_HISSE -0.73
 
 - Açılış boşluğu (son 46 gün, |boşluk| ≥ %3.0): yukarı 71, bunların 57'i Pine evreni dışında; evrendekilerin 0/14'inde aynı gün giriş alarmı. Yukarı boşluk ort. %5.07, açılıştan kapanışa ort. %-1.2.
 
@@ -215,16 +217,16 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 - **DOHOL** (F+T): RS20 23.0 (sıra 5/100), sektöre göre 26.15 · likidite 358.3 mn TL (orta) · karar fiyatı 19.22 · tez iptal 14.34
 - **ANSGR** (F+T): RS20 10.01 (sıra 16/100), sektöre göre 10.69 · likidite 81.8 mn TL (dusuk) · karar fiyatı 23.06 · tez iptal 19.94
-- **AKBNK** (T+A): RS20 -0.24 (sıra 41/100), sektöre göre 1.7 · likidite 6630.7 mn TL (yuksek) · karar fiyatı 61.05 · tez iptal 55.2
+- **AKBNK** (T+A): RS20 -0.24 (sıra 41/100), sektöre göre 1.7 · likidite 6633.9 mn TL (yuksek) · karar fiyatı 61.05 · tez iptal 55.2
 
-### Adaylar için son 5 gün KAP / Resmî Gazete (bilgi katmanı; ölçüme girmez, KANIT YOK; 2026-12-31T22:48 UTC)
+### Adaylar için son 5 gün KAP / Resmî Gazete (bilgi katmanı; ölçüme girmez, KANIT YOK; 2027-01-01T17:37 UTC)
 
 - **AKBNK** (ARASTIR): RG sektör ◐ T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetl | T.C. Ziraat Bankası A.Ş. ve Tarım Kredi Kooperatiflerince Ta | Türkiye Halk Bankası Anonim Şirketince Esnaf ve Sanatkârlara
 - **TUPRS** (IZLE): RG sektör ◐ 4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (I) Sayılı Li | 4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı 
 - **PGSUS** (IZLE): RG sektör ◐ 4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (I) Sayılı Li | 4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı 
 - **YKBNK** (IZLE): RG sektör ◐ T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetl | T.C. Ziraat Bankası A.Ş. ve Tarım Kredi Kooperatiflerince Ta | Türkiye Halk Bankası Anonim Şirketince Esnaf ve Sanatkârlara
 - **PETKM** (IZLE): RG sektör ◐ 4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (I) Sayılı Li | 4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı 
-- **GARAN** (IZLE): KAP ikincil ◐ 1 başlık; RG sektör ◐ T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetl | T.C. Ziraat Bankası A.Ş. ve Tarım Kredi Kooperatiflerince Ta | Türkiye Halk Bankası Anonim Şirketince Esnaf ve Sanatkârlara
+- **GARAN** (IZLE): RG sektör ◐ T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetl | T.C. Ziraat Bankası A.Ş. ve Tarım Kredi Kooperatiflerince Ta | Türkiye Halk Bankası Anonim Şirketince Esnaf ve Sanatkârlara
 - **VAKBN** (IZLE): RG sektör ◐ T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetl | T.C. Ziraat Bankası A.Ş. ve Tarım Kredi Kooperatiflerince Ta | Türkiye Halk Bankası Anonim Şirketince Esnaf ve Sanatkârlara
 - Son 5 günde kayıt yok: DOHOL, ANSGR, TOASO, BIMAS, KCHOL, TTKOM (ikincil haber başlıkları ve Resmî Gazete taraması; haber siteleri her bildirimi yayımlamaz)
 
