@@ -1,6 +1,6 @@
 {
- "uretim_utc": "2027-01-01T22:28:52.078275+00:00",
- "uretim_tr": "2027-01-02 01:28",
+ "uretim_utc": "2027-01-02T11:39:22.379796+00:00",
+ "uretim_tr": "2027-01-02 14:39",
  "denetlenen_gun": "2026-12-31",
  "not": "Yalniz okur. Salt veri, tavsiye degildir.",
  "calisma_sayisi": 189,
@@ -708,7 +708,7 @@
  },
  "portfoy": {
   "son_guncelleme_utc": "2026-08-26T06:50:00.787081+00:00",
-  "yas_gun": 128,
+  "yas_gun": 129,
   "uyari": null
  },
  "hazirlik": {
@@ -717,13 +717,21 @@
     "dosya": "data/kap_pdf_ozet.json",
     "ad": "KAP PDF ozetleri",
     "uretim_tr": "2026-12-17 12:57",
-    "yas_saat": 372.5,
+    "yas_saat": 385.7,
     "izin_saat": 170,
     "durum": "BAYAT"
    }
   ],
   "acik_celiskiler": [],
   "erisilemeyen": [
+   {
+    "kaynak": "kurum_taramasi/takasbank",
+    "neden": "robots.txt izin vermiyor"
+   },
+   {
+    "kaynak": "kurum_taramasi/kontrol_edilemeyen",
+    "neden": "takasbank: ERISILEMEDI (robots.txt izin vermiyor)"
+   },
    {
     "kaynak": "kurum_taramasi/kontrol_edilemeyen",
     "neden": "KAP arsivi: BAYAT_YA_DA_YOK (son gun None)"

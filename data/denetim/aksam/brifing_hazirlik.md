@@ -1,9 +1,11 @@
-# Brifing hazırlık (2027-01-02 01:28 TR)
+# Brifing hazırlık (2027-01-02 14:39 TR)
 
 Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Açık maddeler (Teyitsiz listesinin başlangıcı)
 
+- kurum_taramasi/takasbank: robots.txt izin vermiyor
+- kurum_taramasi/kontrol_edilemeyen: takasbank: ERISILEMEDI (robots.txt izin vermiyor)
 - kurum_taramasi/kontrol_edilemeyen: KAP arsivi: BAYAT_YA_DA_YOK (son gun None)
 - arastirma/haber: ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi
 - arastirma/kuresel_gorunum: ROBOTS news.google.com YASAK: robots.txt bu yolu yasakliyor - istek atilmadi
@@ -22,27 +24,27 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 | Kaynak | Üretim (TR) | Yaş (sa) | İzin (sa) | Durum |
 |---|---|---|---|---|
-| TCMB yayin akisi | 2027-01-02 00:24 | 1.1 | 32 | GUNCEL |
-| TCMB duyuru metinleri | 2027-01-02 00:24 | 1.1 | 32 | GUNCEL |
-| TCMB PPK karar gecmisi | 2027-01-02 00:24 | 1.1 | 32 | GUNCEL |
-| TCMB EVDS (kur, politika faizi) | 2027-01-01 23:54 | 1.6 | 74 | GUNCEL |
-| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2027-01-01 23:45 | 1.7 | 74 | GUNCEL |
-| KAP PDF ozetleri | 2026-12-17 12:57 | 372.5 | 170 | BAYAT |
-| Arastirma akisi | 2027-01-02 00:52 | 0.6 | 50 | GUNCEL |
-| Kurum kumesi | 2027-01-02 00:41 | 0.8 | 50 | GUNCEL |
-| TUIK takvimi | 2027-01-02 00:24 | 1.1 | 50 | GUNCEL |
-| TUIK bultenleri | 2027-01-02 00:25 | 1.0 | 50 | GUNCEL |
-| TCMB faiz tablolari | 2027-01-02 00:26 | 1.0 | 50 | GUNCEL |
-| Resmi Gazete fihristi | 2027-01-02 00:26 | 1.0 | 50 | GUNCEL |
-| Endeks/kur (Yahoo) | 2027-01-01 18:39 | 6.8 | 66 | GUNCEL |
-| BIST resmi | 2027-01-02 00:44 | 0.7 | 50 | GUNCEL |
-| TL tahvil | 2026-12-31 18:12 | 31.3 | 74 | GUNCEL |
-| Likidite panosu (haftalik) | 2027-01-02 00:48 | 0.7 | 216 | GUNCEL |
-| Takvim (takvim.json) | 2026-12-31 12:00 | 37.5 | 216 | GUNCEL |
-| Kurum notlari | 2027-01-02 00:53 | 0.6 | 50 | GUNCEL |
-| Kuresel asya | 2027-01-01 18:21 | 7.1 | 74 | GUNCEL |
-| Kuresel avrupa | 2026-12-31 19:22 | 30.1 | 74 | GUNCEL (önceki gün) |
-| Kuresel amerika | 2026-12-31 23:40 | 25.8 | 74 | GUNCEL (önceki gün) |
+| TCMB yayin akisi | 2027-01-02 00:24 | 14.3 | 32 | GUNCEL |
+| TCMB duyuru metinleri | 2027-01-02 00:24 | 14.3 | 32 | GUNCEL |
+| TCMB PPK karar gecmisi | 2027-01-02 00:24 | 14.3 | 32 | GUNCEL |
+| TCMB EVDS (kur, politika faizi) | 2027-01-01 23:54 | 14.7 | 74 | GUNCEL |
+| Kurum taramasi (SPK/Takasbank/TSPB/BIST) | 2027-01-02 13:45 | 0.9 | 50 | GUNCEL |
+| KAP PDF ozetleri | 2026-12-17 12:57 | 385.7 | 170 | BAYAT |
+| Arastirma akisi | 2027-01-02 00:52 | 13.8 | 50 | GUNCEL |
+| Kurum kumesi | 2027-01-02 13:45 | 0.9 | 50 | GUNCEL |
+| TUIK takvimi | 2027-01-02 00:24 | 14.3 | 50 | GUNCEL |
+| TUIK bultenleri | 2027-01-02 00:25 | 14.2 | 50 | GUNCEL |
+| TCMB faiz tablolari | 2027-01-02 00:26 | 14.2 | 50 | GUNCEL |
+| Resmi Gazete fihristi | 2027-01-02 00:26 | 14.2 | 50 | GUNCEL |
+| Endeks/kur (Yahoo) | 2027-01-01 18:39 | 20.0 | 66 | GUNCEL |
+| BIST resmi | 2027-01-02 00:44 | 13.9 | 50 | GUNCEL |
+| TL tahvil | 2026-12-31 18:12 | 44.4 | 74 | GUNCEL |
+| Likidite panosu (haftalik) | 2027-01-02 00:48 | 13.9 | 216 | GUNCEL |
+| Takvim (takvim.json) | 2026-12-31 12:00 | 50.7 | 216 | GUNCEL |
+| Kurum notlari | 2027-01-02 00:53 | 13.8 | 50 | GUNCEL |
+| Kuresel asya | 2027-01-01 18:21 | 20.3 | 74 | GUNCEL |
+| Kuresel avrupa | 2026-12-31 19:22 | 43.3 | 74 | GUNCEL (önceki gün) |
+| Kuresel amerika | 2026-12-31 23:40 | 39.0 | 74 | GUNCEL (önceki gün) |
 
 ## TCMB duyuruları (son 7 gün)
 
@@ -219,15 +221,15 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 - **ANSGR** (F+T): RS20 10.01 (sıra 16/100), sektöre göre 10.69 · likidite 81.8 mn TL (dusuk) · karar fiyatı 23.06 · tez iptal 19.94
 - **AKBNK** (T+A): RS20 -0.24 (sıra 41/100), sektöre göre 1.7 · likidite 6633.9 mn TL (yuksek) · karar fiyatı 61.05 · tez iptal 55.2
 
-### Adaylar için son 5 gün KAP / Resmî Gazete (bilgi katmanı; ölçüme girmez, KANIT YOK; 2027-01-01T17:37 UTC)
+### Adaylar için son 5 gün KAP / Resmî Gazete (bilgi katmanı; ölçüme girmez, KANIT YOK; 2027-01-01T22:51 UTC)
 
-- **AKBNK** (ARASTIR): RG sektör ◐ T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetl | T.C. Ziraat Bankası A.Ş. ve Tarım Kredi Kooperatiflerince Ta | Türkiye Halk Bankası Anonim Şirketince Esnaf ve Sanatkârlara
+- **AKBNK** (ARASTIR): RG sektör ◐ Mal ve Hizmet Tedarikinde Geç Ödemelerde Uygulanacak Temerrü | T.C. Ziraat Bankası A.Ş. ve Tarım Kredi Kooperatiflerince Ta | Türkiye Halk Bankası Anonim Şirketince Esnaf ve Sanatkârlara
 - **TUPRS** (IZLE): RG sektör ◐ 4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (I) Sayılı Li | 4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı 
 - **PGSUS** (IZLE): RG sektör ◐ 4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (I) Sayılı Li | 4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı 
-- **YKBNK** (IZLE): RG sektör ◐ T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetl | T.C. Ziraat Bankası A.Ş. ve Tarım Kredi Kooperatiflerince Ta | Türkiye Halk Bankası Anonim Şirketince Esnaf ve Sanatkârlara
+- **YKBNK** (IZLE): RG sektör ◐ Mal ve Hizmet Tedarikinde Geç Ödemelerde Uygulanacak Temerrü | T.C. Ziraat Bankası A.Ş. ve Tarım Kredi Kooperatiflerince Ta | Türkiye Halk Bankası Anonim Şirketince Esnaf ve Sanatkârlara
 - **PETKM** (IZLE): RG sektör ◐ 4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (I) Sayılı Li | 4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı 
-- **GARAN** (IZLE): RG sektör ◐ T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetl | T.C. Ziraat Bankası A.Ş. ve Tarım Kredi Kooperatiflerince Ta | Türkiye Halk Bankası Anonim Şirketince Esnaf ve Sanatkârlara
-- **VAKBN** (IZLE): RG sektör ◐ T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetl | T.C. Ziraat Bankası A.Ş. ve Tarım Kredi Kooperatiflerince Ta | Türkiye Halk Bankası Anonim Şirketince Esnaf ve Sanatkârlara
+- **GARAN** (IZLE): RG sektör ◐ Mal ve Hizmet Tedarikinde Geç Ödemelerde Uygulanacak Temerrü | T.C. Ziraat Bankası A.Ş. ve Tarım Kredi Kooperatiflerince Ta | Türkiye Halk Bankası Anonim Şirketince Esnaf ve Sanatkârlara
+- **VAKBN** (IZLE): RG sektör ◐ Mal ve Hizmet Tedarikinde Geç Ödemelerde Uygulanacak Temerrü | T.C. Ziraat Bankası A.Ş. ve Tarım Kredi Kooperatiflerince Ta | Türkiye Halk Bankası Anonim Şirketince Esnaf ve Sanatkârlara
 - Son 5 günde kayıt yok: DOHOL, ANSGR, TOASO, BIMAS, KCHOL, TTKOM (ikincil haber başlıkları ve Resmî Gazete taraması; haber siteleri her bildirimi yayımlamaz)
 
 ## SPK bültenleri (son 7 gün)
@@ -237,9 +239,9 @@ Yalnız depo dosyalarından üretildi. Salt veri, tavsiye değildir.
 
 ## Düzenleme takvimi ve SPK süzgeci (spk_suzgec.py)
 
-- 2027-01-25 (24 gün): Dolayli pay sahipliginin hesaplanmasina iliskin i-SPK 15.2.a ilke karari uygulanmaya baslar · etki: Ortaklik yapisi aciklamalarinin kapsami degisir; KAP pay sahipligi tablolarinda bicim farki beklenir · teyit: birincil
-- 2027-01-29 (28 gün): Kredili islemlerde ozkaynak oraninin esnek uygulanmasi seans sonunda sona erer (yeni karar yoksa) · etki: Uzatilmazsa Subat basinda teminat tamamlama satislari; kaldiracli alimin yogun oldugu kucuk hisseler · teyit: birincil
-- 2027-01-31 (30 gün): Yatirim fonlarinda portfoy ve yatirim sinirlamalarina nihai ve tam uyum (kademeli uyum yok) · etki: Fonlarin yogunlastigi hisselerde Ocak sonuna kadar satis baskisi olasiligi · teyit: birincil
+- 2027-01-25 (23 gün): Dolayli pay sahipliginin hesaplanmasina iliskin i-SPK 15.2.a ilke karari uygulanmaya baslar · etki: Ortaklik yapisi aciklamalarinin kapsami degisir; KAP pay sahipligi tablolarinda bicim farki beklenir · teyit: birincil
+- 2027-01-29 (27 gün): Kredili islemlerde ozkaynak oraninin esnek uygulanmasi seans sonunda sona erer (yeni karar yoksa) · etki: Uzatilmazsa Subat basinda teminat tamamlama satislari; kaldiracli alimin yogun oldugu kucuk hisseler · teyit: birincil
+- 2027-01-31 (29 gün): Yatirim fonlarinda portfoy ve yatirim sinirlamalarina nihai ve tam uyum (kademeli uyum yok) · etki: Fonlarin yogunlastigi hisselerde Ocak sonuna kadar satis baskisi olasiligi · teyit: birincil
 - SPK yaptırım bölümlerinde geçen (90 gün ya da tedbir süresi): ALKLC, ANELE, BAYRK, BIGEN, BTCIM, DESPC, EDATA, EGEGY, EPLAS, ESEN, EUKYO, GESAN, GOZDE, GRTHO, GSDDE, HKTM, IEYHO, ISVEA, IZFAS, KARCL, KONYA, KTLEV, KUYAS, MANAS, ODINE, OZATD, PASEU, PEKGY, SELEC, SKBNK, SKYLP, SMRVA, SVGYO, TATEN, TEHOL, TERA, TMPOL, TRALT, TRHOL, TUKAS, VSNMD
 - Gerçek para süzgecinde hariç (manipülasyon/bilgi suistimali gerekçeli ya da suç duyurusu): ALKLC, ANELE, BAYRK, BIGEN, BTCIM, DESPC, EDATA, EGEGY, EPLAS, ESEN, EUKYO, GESAN, GOZDE, GRTHO, GSDDE, HKTM, IEYHO, ISVEA, IZFAS, KARCL, KONYA, KTLEV, KUYAS, MANAS, ODINE, OZATD, PASEU, PEKGY, SELEC, SKBNK, SKYLP, SMRVA, SVGYO, TATEN, TEHOL, TERA, TMPOL, TRALT, TRHOL, TUKAS, VSNMD
 - Pay satış bilgi formu (14 gün): -
