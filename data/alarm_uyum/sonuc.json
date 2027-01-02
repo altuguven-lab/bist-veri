@@ -1,67 +1,67 @@
 {
- "uretim_utc": "2026-12-29T08:16",
+ "uretim_utc": "2027-01-02T13:29",
  "surum": "v163.2",
  "donem": [
   "2026-11-11",
-  "2026-12-28"
+  "2026-12-31"
  ],
- "alarm": 4979,
+ "alarm": 5631,
  "kontroller": {
   "K1_fiyat": {
-   "uyumlu": 3191,
+   "uyumlu": 3603,
    "uyumsuz": 0,
-   "olculemedi": 1057,
+   "olculemedi": 1176,
    "uyum_pct": 100.0
   },
   "K2_relvol": {
-   "uyumlu": 3043,
-   "uyumsuz": 35,
-   "olculemedi": 1170,
+   "uyumlu": 3438,
+   "uyumsuz": 39,
+   "olculemedi": 1302,
    "uyum_pct": 98.9
   },
   "K3_p3_skor_al": {
-   "uyumlu": 119,
+   "uyumlu": 165,
    "uyumsuz": 0,
-   "olculemedi": 3,
+   "olculemedi": 4,
    "uyum_pct": 100.0
   },
   "K5_ic_stop": {
-   "uyumlu": 352,
+   "uyumlu": 450,
    "uyumsuz": 0,
-   "olculemedi": 5,
+   "olculemedi": 10,
    "uyum_pct": 100.0
   },
   "K6_bekleme": {
-   "uyumlu": 2845,
+   "uyumlu": 3151,
    "uyumsuz": 18,
    "olculemedi": 0,
    "uyum_pct": 99.4
   },
   "K7_gunluk_ozet": {
-   "uyumlu": 1020,
+   "uyumlu": 1116,
    "uyumsuz": 36,
    "olculemedi": 0,
-   "uyum_pct": 96.6
+   "uyum_pct": 96.9
   },
   "K8_mesaj": {
-   "uyumlu": 3507,
+   "uyumlu": 4132,
    "uyumsuz": 0,
    "olculemedi": 0,
    "uyum_pct": 100.0
   }
  },
  "K4_kacan_p3": {
-  "bakilan_bar": 136,
-  "p3_geldi": 101,
-  "aday_eksik": 35
+  "bakilan_bar": 194,
+  "p3_geldi": 143,
+  "aday_eksik": 51
  },
  "p3_bilgi": {
-  "htf<1": 10,
+  "htf<1": 14,
   "rejim<1": 9,
   "hesaplanan_relvol<1.2": 2
  },
  "fiyat_fark_medyan_pct": 0.0,
- "relvol_oran_medyan": 1.001,
+ "relvol_oran_medyan": 1.0,
  "yeniden_baslama": [
   {
    "sembol": "AEFES",
@@ -127,6 +127,15 @@
    ]
   },
   {
+   "sembol": "ALARK",
+   "gun": "2026-12-30",
+   "saat": "16:15",
+   "sayac": [
+    196,
+    174
+   ]
+  },
+  {
    "sembol": "ASELS",
    "gun": "2026-12-07",
    "saat": "14:15",
@@ -154,6 +163,15 @@
    ]
   },
   {
+   "sembol": "ASELS",
+   "gun": "2026-12-30",
+   "saat": "16:45",
+   "sayac": [
+    285,
+    265
+   ]
+  },
+  {
    "sembol": "ASTOR",
    "gun": "2026-12-10",
    "saat": "10:00",
@@ -169,6 +187,15 @@
    "sayac": [
     228,
     206
+   ]
+  },
+  {
+   "sembol": "ASTOR",
+   "gun": "2026-12-30",
+   "saat": "16:30",
+   "sayac": [
+    228,
+    207
    ]
   },
   {
@@ -289,6 +316,15 @@
    ]
   },
   {
+   "sembol": "FROTO",
+   "gun": "2026-12-30",
+   "saat": "17:00",
+   "sayac": [
+    152,
+    139
+   ]
+  },
+  {
    "sembol": "GARAN",
    "gun": "2026-12-10",
    "saat": "14:00",
@@ -340,6 +376,15 @@
    "sayac": [
     64,
     57
+   ]
+  },
+  {
+   "sembol": "ISCTR",
+   "gun": "2026-12-30",
+   "saat": "16:45",
+   "sayac": [
+    65,
+    58
    ]
   },
   {
@@ -403,6 +448,15 @@
    "sayac": [
     236,
     220
+   ]
+  },
+  {
+   "sembol": "MGROS",
+   "gun": "2026-12-30",
+   "saat": "17:45",
+   "sayac": [
+    237,
+    222
    ]
   },
   {
